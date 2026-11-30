@@ -10,7 +10,7 @@
 
 - A computer with an ethernet port. If not, please prepare an additional USB Ethernet Adapter.
 - An Ethernet cable.
-- Download the U-Boot file as per the instructions of the GL-iNet support staff. Make sure you are using the correct U-Boot file. If you don't know how to download the U-Boot file, contact us via email at support@gl-inet.com.
+- Download the U-Boot file as per the instructions of the GL.iNet support staff. Make sure you are using the correct U-Boot file. If you don't know how to download the U-Boot file, contact us via email at support@gl-inet.com.
 
 ## Upgrade Steps {#upgrade-steps}
 

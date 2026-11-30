@@ -1,12 +1,10 @@
 # DNS {#dns}
 
-**Note**: The content on this page is based on firmware version v4.10 and earlier. 
-
-If your device is running a different firmware version, use the selector below to switch to the corresponding guide.
+**Note**: The content on this page applies to firmware v4.10 and earlier. If your device is running a different firmware version, use the selector below to switch to the corresponding guide.
 
 <div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.10 and earlier" markdown="1">
 
-- [Firmware v4.11](dns_v4.11.md)
+- [Firmware v4.11 and later](dns_v4.11.md)
 
 </div>
 

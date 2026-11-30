@@ -1,6 +1,10 @@
 # Guest Network {#guest-network}
 
-The guest network settings have been separated from [LAN](lan.md) since firmware v4.5.
+**Note**: The content on this page applies to firmware from v4.5 to v4.9. 
+
+On firmware v4.10, the Guest Network is on the [Subnet](subnet.md) page; on firmware v4.11 and later, it is on the [LAN](lan_4.11.md) page.
+
+---
 
 On the left side of the web Admin Panel, go to **NETWORK** -> **Guest Network**. 
 

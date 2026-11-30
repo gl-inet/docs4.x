@@ -1,6 +1,12 @@
 # Parental Control {#parental-control}
 
-**Note**: This guide applies to firmware v4.8 and earlier. For newer versions, please click [here](parental_control_v4.9.md).
+The content on this page applies to firmware v4.8 and earlier. If your device is running a different firmware version, use the selector below to switch to the corresponding guide.
+
+<div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.8 and earlier" markdown="1">
+
+- [Firmware v4.9 and later](parental_control_v4.9.md)
+
+</div>
 
 ---
 
@@ -170,7 +176,7 @@ If your configured settings fail to take effect, check the following possible ca
 
 ## Bark Version {#bark-version}
 
-This guide applies to firmware v4.8 and earlier. For newer versions, please click [here](bark.md).
+This guide applies to firmware v4.8 and earlier. For later firmware versions, see [Bark](bark.md).
 
 The [Bark](https://www.bark.us/){target="_blank"} service can help protect your child's digital world and provide comprehensive online protection. It typically requires a paid subscription. However, as part of our partnership with Bark, GL.iNet offers the Bark Home plan for free **on select router models**, providing advanced monitoring and alerts at no extra cost.
 

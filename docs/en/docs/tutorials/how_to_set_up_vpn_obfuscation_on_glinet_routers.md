@@ -130,7 +130,7 @@ This scenario uses a single GL.iNet router **Brume 3 (GL-MT5000)** as a VPN clie
 
 In this case, you don't need to deploy your own server. Simply download an AmneziaWG configuration file from the [official Amnezia website](https://amnezia.org/){target="_blank"} or any VPN service provider that integrates AmneziaWG, then upload the file to your GL.iNet router. You will then be able to establish a VPN connection with obfuscation enabled.
 
-### Download Configuration {#download-configuration}
+### Download configuration {#download-configuration}
 
 <u>Option 1</u>: Download a config from Amnezia Official (Premium subscription required).
 
@@ -158,7 +158,7 @@ Take StarVPN as an example.
 
     Then follow the steps below to set up VPN client.
 
-### Set up VPN Client {#set-up-vpn-client_1}
+### Set up VPN client {#using-a-single-glinet-router-set-up-vpn-client}
 
 1. Log in to the Brume 3's web Admin Panel. 
 

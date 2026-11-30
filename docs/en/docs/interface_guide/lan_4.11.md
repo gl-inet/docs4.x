@@ -1,10 +1,11 @@
 # LAN {#lan}
 
-**Note**: The content on this page is based on firmware version v4.11 and above. If your device is running a different firmware version, use the selector below to switch to the corresponding guide.
+**Note**: The content on this page applies to firmware v4.11 and later. If your device is running a different firmware version, use the selector below to switch to the corresponding guide.
 
-<div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.11 and above" markdown="1">
+<div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.11 and later" markdown="1">
 
 - [Firmware v4.9 and earlier](lan.md)
+- [Firmware v4.10](subnet.md)
 
 </div>
 
@@ -84,7 +85,7 @@ Click **Advanced** for further configuration if needed.
 
 When you specify a reserved IP address for a client within the LAN, the client always receives the same IP address each time it accesses the router's DHCP server. You can assign reserved IP addresses to computers or servers that require permanent IP settings.
 
-**Note:** Configured clients have to reconnect the router to activate.
+**Note:** Clients with a reserved address must reconnect to the router for the reservation to take effect.
 
 Click **Add** to reserve an IP.
 

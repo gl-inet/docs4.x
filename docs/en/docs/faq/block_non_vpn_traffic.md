@@ -10,7 +10,7 @@ Log in to your router's web Admin Panel, navigate to **VPN** -> **VPN Dashboard*
 
 ![global options 1](https://static.gl-inet.com/docs/router/en/4/faq/block_non_vpn_traffic/4.7-global-options-1.png){class="glboxshadow"}
 
-Toggle on **Block Non-VPN Traffic** (also called Kill Switch in some firmware version), then click **Apply**.
+Toggle on **Block Non-VPN Traffic** (also called Kill Switch in some firmware versions), then click **Apply**.
 
 ![global options 2](https://static.gl-inet.com/docs/router/en/4/faq/block_non_vpn_traffic/4.7-global-options-2.png){class="glboxshadow gl-80-desktop"}
 

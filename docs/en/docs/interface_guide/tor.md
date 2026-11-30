@@ -1,6 +1,6 @@
 # Tor {#tor}
 
-Tor (derived from **The Onion Router**) is a free and open-source software for enabling anonymous communication. It helps users to explore the internet with privacy. [Learn More about the Tor](https://www.torproject.org/){target="_blank"}.
+Tor (derived from **The Onion Router**) is free and open-source software for enabling anonymous communication. It helps users to explore the internet with privacy. [Learn more about Tor](https://www.torproject.org/){target="_blank"}.
 
 The Tor feature allows your router to automatically route connected devices' Internet-bound TCP traffic through the Tor network. No proxy configuration is needed on individual devices. Public websites accessed through Tor see the Tor exit node's IP address instead of your public IP address.
 
@@ -65,7 +65,7 @@ Click the toggle switch to enable it, enable **Custom Exit Nodes** if required, 
 
 ![enable tor](https://static.gl-inet.com/docs/router/en/4/interface_guide/tor/enable_tor.png){class="glboxshadow"}
 
-It will start connecting. If your network meet the requirements, it will show connected.
+It will start connecting. If your network meets the requirements, it will show connected.
 
 ![tor connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/tor/connected.png){class="glboxshadow" width="672"}
 

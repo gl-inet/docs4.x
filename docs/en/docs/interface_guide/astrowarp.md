@@ -1,13 +1,10 @@
 # AstroWarp {#astrowarp}
 
-**Note**: This guide applies to the new version of AstroWarp. This feature was renamed to [GoodPAS](./goodpas.md) in firmware v4.11 (v4.10 for GL-MG1300).
-
-
-The new AstroWarp is integrated into the GL.iNet router SDK. It adopts the AmneziaWG protocol with built-in traffic obfuscation, delivering stable and secure connections for reliable remote access anytime, anywhere.
+This guide applies to the brand-new AstroWarp, which is integrated into the GL.iNet router SDK. It adopts the AmneziaWG protocol with built-in traffic obfuscation, delivering stable and secure connections for reliable remote access anytime, anywhere.
 
 This feature enables seamless remote access to your home network. You can directly set up and pair devices via a dynamic access code in the web Admin Panel, quickly establishing a secure connection between your travel router and home network in just seconds, with no registration or login required.
 
-The legacy AstroWarp, while visible in the web Admin Panel, relied on a standalone AstroWarp platform to establish remote network connections. Click [here](https://docs.astrowarp.net/){target="_blank"} for documentation on the legacy AstroWarp.
+The legacy AstroWarp, while visible in the web Admin Panel, relied on a standalone AstroWarp platform to establish remote network connections. Click [AstroWarp Docs](https://docs.astrowarp.net/){target="_blank"} for documentation on the legacy AstroWarp.
 
 **Note:** 
 
@@ -18,6 +15,8 @@ The legacy AstroWarp, while visible in the web Admin Panel, relied on a standalo
 3. When enabled, AstroWarp has the highest routing priority and cannot be cascaded with VPN Client. 
 
     For example, if Router A and Router B establish an AstroWarp network with Router B as the exit node, traffic forwarded through AstroWarp will exit to the Internet via Router B's WAN public IP, even when VPN Client is enabled on Router B. This traffic will not be forwarded through Router B's VPN Client tunnel.
+
+4. This feature has been renamed to [GoodPAS](./goodpas.md) in firmware v4.11 (v4.10 on the GL-MG1300).
 
 ## Supported Models {#supported-models}
 

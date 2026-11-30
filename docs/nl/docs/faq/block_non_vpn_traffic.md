@@ -62,7 +62,7 @@ Vanaf firmware v4.9 zijn er twee typen VPN Kill Switch: **Tunnel Kill Switch** e
 
 ### Tunnel Kill Switch {#for-firmware-v49-and-above-tunnel-kill-switch}
 
-On the router's web Admin Panel, navigate to **VPN** -> **VPN Dashboard**.
+Ga in het webbeheerpaneel van de router naar **VPN** -> **VPN Dashboard**.
 
 Als je de router als VPN-client instelt, wordt Kill Switch voor deze tunnel standaard ingeschakeld zodra de VPN wordt geactiveerd.
 

@@ -158,7 +158,7 @@ Take StarVPN as an example.
 
     Then follow the steps below to set up VPN client.
 
-### Set up VPN Client {#set-up-vpn-client_1}
+### Set up VPN client {#using-a-single-glinet-router-set-up-vpn-client}
 
 1. Log in to the Brume 3's web Admin Panel. 
 

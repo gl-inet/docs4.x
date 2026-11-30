@@ -1,6 +1,6 @@
 # NAT Settings {#nat-settings}
 
-This feature has been available since firmware v4.5 and was renamed to NAT Mode in v4.9.
+This feature has been available since firmware v4.5 and renamed to NAT Mode since v4.9.
 
 ---
 

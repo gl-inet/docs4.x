@@ -1,6 +1,6 @@
 # Hardware Acceleration {#hardware-acceleration}
 
-**Note**: This guide applies to firmware v4.2 and earlier. For newer versions, please refer to [Network Acceleration](network_acceleration.md). 
+**Note**: This guide applies to firmware v4.2 and earlier. For later firmware versions, see [Network Acceleration](network_acceleration.md). 
 
 ---
 

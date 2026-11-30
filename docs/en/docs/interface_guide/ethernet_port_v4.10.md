@@ -1,8 +1,8 @@
-# Ethernet Port (Firmware v4.10 and above) {#ethernet-port-firmware-v410}
+# Ethernet Port {#ethernet-port}
 
-**Note**: The content on this page is based on firmware version v4.10 and above. If your device is running a different firmware version, use the selector below to switch to the corresponding guide.
+**Note**: The content on this page applies to firmware v4.10 and later. If your device is running a different firmware version, use the selector below to switch to the corresponding guide.
 
-<div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.10 and above" markdown="1">
+<div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.10 and later" markdown="1">
 
 - [Firmware v4.9 and earlier](ethernet_port.md)
 

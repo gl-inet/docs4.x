@@ -1,6 +1,6 @@
 # GL.iNet Account {#glinet-account}
 
-**Note**: This guide applies to firmware v4.10 and above.
+**Note**: This feature was introduced in firmware v4.10.
 
 ---
 

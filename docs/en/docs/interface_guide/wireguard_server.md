@@ -56,7 +56,7 @@ Log in to the web Admin Panel, and navigate to **VPN** -> **WireGuard Server**.
 
         ![xfinity gateway](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_server/xfinitygateway.jpg){class="glboxshadow"}
 
-    - **IPv6 Address**: The IPv6 on GL.iNet is disabled by default. If you want to use IPv6 address, enable [IPv6](ipv6.md) on your router.
+    - **IPv6 Address**: IPv6 is disabled by default on GL.iNet routers. To use an IPv6 address, enable [IPv6](ipv6.md) on your router.
     
     - **Listen Port**: The UDP port the WireGuard server listens on. It is set to `51820` by default, which is the conventional WireGuard port. Keep the default unless that port is already in use on your network. If you change it, update each client's `Endpoint` and any upstream port forwarding rule to match your setup.
 

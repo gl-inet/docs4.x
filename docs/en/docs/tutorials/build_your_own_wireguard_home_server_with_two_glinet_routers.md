@@ -42,7 +42,7 @@ If you don't have a public IP address, here are some methods for your reference.
 
 ??? "GL.iNet as Main Router" 
 
-    If your GL.iNet Router is directly connected to a ISP modem via an Ethernet cable, the GL.iNet Router is the Main Router.
+    If your GL.iNet Router is directly connected to an ISP modem via an Ethernet cable, the GL.iNet Router is the Main Router.
 
     **How to check if your GL.iNet Router connects to the ISP modem directly?**
 
@@ -50,7 +50,7 @@ If you don't have a public IP address, here are some methods for your reference.
 
     If directly connected via Ethernet, you will see a section named "Ethernet" with details such as Protocol, IP address, Gateway, etc.
 
-    Taking the following image as an example, the marked IP Address is the WAN IP provided by the ISP for this GL-iNet router. 
+    Taking the following image as an example, the marked IP Address is the WAN IP provided by the ISP for this GL.iNet router. 
 
     ![mt6000-home](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/mt6000_home.png){class="glboxshadow"}
 
@@ -68,7 +68,7 @@ If you don't have a public IP address, here are some methods for your reference.
 
     Example: A TP-Link Router as your home main router.
 
-    Connect to the Wi-Fi or LAN of your home router. Then login to the web Admin Panel. Check the WAN IP address it obtains from your ISP. In the image below, you can see that your public IP is **42.200.00.00**.
+    Connect to the Wi-Fi or LAN of your home router. Then log in to the web Admin Panel. Check the WAN IP address it obtains from your ISP. In the image below, the public IP is **42.200.00.00**.
 
     ![tp_home](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/tp_home.png){class="glboxshadow"}
     
@@ -76,11 +76,11 @@ If you don't have a public IP address, here are some methods for your reference.
 
     Then set up the Port Forwarding on your Main router for the GL.iNet router.
 
-    1. Go to “Advanced” and click “virtual Server”, then “Add”.
+    1. Go to "Advanced" and click "Virtual Server", then "Add".
     
     2. Internal IP (Device IP): It is the IP address assigned to GL.iNet Router, you can find it in the client list of TP-Link
     
-    3. External/Internal port:  Please fill both are "51820"
+    3. External/Internal port:  Enter "51820" in both fields
     
     4. Protocol:  You can choose "All or UDP or TCP/UDP"
 
@@ -90,7 +90,7 @@ If you don't have a public IP address, here are some methods for your reference.
 
 ## Set up WireGuard server {#set-up-wireguard-server}
 
-1. Log in to the web Admin Panel, and navigate to **VPN** -> **WireGuard Server**. Click **Generate Configuration** (for vpn server initial setup only).
+1. Log in to the web Admin Panel, and navigate to **VPN** -> **WireGuard Server**. Click **Generate Configuration** (for the initial VPN server setup only).
 
     ![generate configuration](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/generate_configuration.png){class="glboxshadow"}
 
@@ -147,7 +147,7 @@ If you don't have a public IP address, here are some methods for your reference.
 
     After you add a profile and click **Apply**, the router makes the configuration available as a QR code, plain text, or a downloadable `.conf` file.
 
-    - **QR code**: Scan the code in the WireGuard app to import a standard WireGuard profile. If you enabled obfuscation, use the AmneziaWG app or another client that supports AmneziaWG obfuscation.
+    - **QR code**: Scan the QR code with the WireGuard app to import a standard profile. If you enabled obfuscation, use AmneziaWG or any app that supports it.
     
         ![client configuration qrcode](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/download_config_qrcode.png){class="glboxshadow"}
 
@@ -219,7 +219,7 @@ Turn to **VPN Dashboard**, and you will see that your client is connecting to th
 
 ![clientup](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgclientup.jpg){class="glboxshadow"}
 
-Log in back to the web Admin Panel of GL-MT6000 (the WireGuard server), go to **VPN** -> **WireGuard Server** (or go to **VPN** -> **VPN Dashboard** if you use firmware v.4.7 and earlier), and you will also see the connection status, indicating that the client is connected.
+Log in back to the web Admin Panel of GL-MT6000 (the WireGuard server), go to **VPN** -> **WireGuard Server** (or go to **VPN** -> **VPN Dashboard** if you use firmware v4.7 and earlier), and you will also see the connection status, indicating that the client is connected.
 
 ![servercon](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgservercon-4.8.png){class="glboxshadow"}
 <small>(WireGuard Server page in FW v4.8)</small>

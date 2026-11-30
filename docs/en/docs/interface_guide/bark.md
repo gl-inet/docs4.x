@@ -1,6 +1,6 @@
 # Bark {#bark}
 
-This guide applies to firmware v4.9 and later. For earlier versions, please click [here](parental_control.md#bark-version).
+This guide applies to firmware v4.9 and later. For earlier firmware versions, see [Parental Control](parental_control.md#bark-version).
 
 ---
 

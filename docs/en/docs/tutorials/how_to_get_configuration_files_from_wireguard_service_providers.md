@@ -178,7 +178,9 @@
 
     [Official Website](https://amnezia.org/){target="_blank"}
 
-    1. Log in to the [Amnezia Premium Dashboard](https://cp.amnezia.org/en/login){target="_blank"} with your active **Subscription Key**.
+    Setting up an Amnezia VPN on a GL.iNet router requires AmneziaWG protocol support. Make sure your router is running firmware v4.9 or later, then follow the steps below.
+
+    1. Log in to the [Amnezia Premium Dashboard](https://cp.amnezia.org/en/login){target="_blank"} using your active **Subscription Key**.
 
         ![amnezia1](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/amnezia/amnazia1.png){class="glboxshadow"}
 
@@ -413,7 +415,7 @@
 
     [Official Website](https://www.vpnuk.net/){target="_blank"}
 
-    1. Log in to the [WireGuard Config Manager](https://clientcp.vpnuk.info/vpnuk/clients/wireguard_v2.php){target="_blank"} with your active VPNUK username and password.
+    1. Log in to the [WireGuard Config Manager](https://clientcp.vpnuk.info/vpnuk/clients/wireguard_v2.php){target="_blank"} using your active VPNUK username and password.
 
         ![vpnuk1](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/vpnuk/vpnuk1.png){class="glboxshadow"}
     

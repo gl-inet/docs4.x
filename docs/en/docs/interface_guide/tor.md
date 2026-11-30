@@ -1,6 +1,6 @@
 # Tor {#tor}
 
-Tor (derived from **The Onion Router**) is a free and open-source software for enabling anonymous communication. It helps users to explore the internet with privacy. [Learn more about Tor](https://www.torproject.org/){target="_blank"}.
+Tor (derived from **The Onion Router**) is free and open-source software for enabling anonymous communication. It helps users to explore the internet with privacy. [Learn more about Tor](https://www.torproject.org/){target="_blank"}.
 
 The Tor feature allows your router to automatically route connected devices' Internet-bound TCP traffic through the Tor network. No proxy configuration is needed on individual devices. Public websites accessed through Tor see the Tor exit node's IP address instead of your public IP address.
 

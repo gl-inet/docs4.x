@@ -421,7 +421,7 @@
 
         ![vpnuk2](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/vpnuk/vpnuk2.png){class="glboxshadow"}
 
-    3. The system will fetch your WireGuard® configuration file from the VPNUK server. Click **Config** on the right to download it. If you want to connect with the WireGuard app, click **QR** button and scan with the WireGuard app.
+    3. The system will fetch your WireGuard® configuration file from the VPNUK server. Click **Config** on the right to download it. If you want to connect with the WireGuard app, click the **QR** button and scan the QR code with the app.
 
         ![vpnuk3](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/vpnuk/vpnuk3.png){class="glboxshadow"}
 

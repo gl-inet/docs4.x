@@ -1,6 +1,6 @@
 # Subnet {#subnet}
 
-**Note**: The content on this page applies only to firmware v4.9 on the GL-BE14000 and firmware v4.10 on all other models, the versions in which LAN was renamed to Subnet. If your device is running a different firmware version, use the selector below to switch to the corresponding guide.
+**Note**: The Subnet page is available on Flint 4 (GL-BE14000) with firmware v4.9 and was rolled out to additional models with firmware v4.10. If your device is running a different firmware version, use the selector below to switch to the corresponding guide.
 
 <div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.10" markdown="1">
 

@@ -176,6 +176,20 @@ Refer to this video tutorial or follow the procedures below to access the U-Boot
 
             ![macos ip manually](https://static.gl-inet.com/docs/router/en/4/faq/debrick/macos_ip_manually_2.png){class="glboxshadow"}
 
+    ??? "Linux"
+
+        The following steps use Ubuntu 24.04 LTS Desktop as an example.
+
+        1. Open **Settings** -> **Network**, then click the gear icon next to the **Wired** connection.
+
+            ![linux ip manually 1](https://static.gl-inet.com/docs/router/en/4/faq/debrick/linux_ip_manually_1.png){class="glboxshadow"}
+
+        2. Select the **IPv4** tab and set **IPv4 Method** to **Manual**. Under **Addresses**, set the **Address** to `192.168.1.2` and **Netmask** to `255.255.255.0`.
+            
+            ![linux ip manually 2](https://static.gl-inet.com/docs/router/en/4/faq/debrick/linux_ip_manually_2.png){class="glboxshadow"}
+
+        3. Click **Apply**, then toggle the wired connection off and back on for the changes to take effect.
+        
 5. Use your web browser to visit **http://192.168.1.1**. This is the U-Boot Web UI.
 
     ![Uboot web ui](https://static.gl-inet.com/docs/router/en/4/faq/debrick/uboot_ui.png){class="glboxshadow" width="700"}

@@ -66,7 +66,7 @@ This section displays information about the eSIM seed profile and normal profile
 
 ### Top-up Seed Profile {#top-up-seed-profile}
 
-GL.iNet provides a preloaded seed profile with 100MB of global data and 1GB of data valid in Europe and the U.S. for initial setup and eSIM profile activation. This plan is designed for downloading new eSIM profiles when you arrive at a destination with no internet access.
+GL.iNet provides a preloaded seed profile for initial setup and eSIM profile downloads when no other internet connection is available. The included data plan varies by product. GL.iNet physical eSIM cards include 100MB of global data and 1GB of data valid in Europe and the U.S. The built-in eSIM on the Mudi 7 (GL-E5800) includes only a test plan and does not include these data allowances.
 
 If you have used up the preloaded free data, or if the free data has expired and you wish to continue using the service, you can top up your seed profile. 
 

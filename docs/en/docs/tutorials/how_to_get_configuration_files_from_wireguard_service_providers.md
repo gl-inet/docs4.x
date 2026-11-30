@@ -190,7 +190,7 @@
 
         ![amnezia3](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/amnezia/amnazia3.png){class="glboxshadow"}
 
-    4. In the pop-up window, select the conneciton source conutry (i.e., your real location) and click Yes to download a corresponding configuration file to your local.
+    4. In the pop-up window, select the connection source country (where you are located) and click **Yes** to download the corresponding configuration file to your device.
 
         ![amnezia4](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/amnezia/amnazia4.png){class="glboxshadow"}
 

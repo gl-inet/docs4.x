@@ -1,6 +1,6 @@
 # User Guide {#user-guide}
 
-**Note**: To download the full PDF user manual for offline reading, go to [Downloads](../downloads/index.md) in the top navigation bar and select your model.
+**Note**: To download the full PDF user manual for offline reading, go to [Downloads](../downloads/index.md) in the top navigation bar and select your model (if listed).
 
 ---
 

@@ -20,7 +20,7 @@
 
 **Method 2. Upgrade via SSH**
 
-Take the upgrade of the RM520N module as an example.
+The following example shows how to upgrade the RM520N module via SSH. Replace the download URL, filenames, and folder paths as needed for your firmware version.
 
 1. SSH log in to your router. Please refer to [this link](ssh_log_in_to_the_router.md).
 

@@ -1,6 +1,6 @@
 # OpenVPN DCO {#openvpn-dco}
 
-OpenVPN DCO (Data Channel Offload) is an acceleration feature of OpenVPN. When both ends of a tunnel support it, the encryption and decryption of data packets are handled inside the kernel instead of in the user-space OpenVPN process, which greatly improves VPN throughput and reduces CPU usage.
+OpenVPN DCO (Data Channel Offload) is an acceleration feature of OpenVPN. If a device uses this feature, the encryption and decryption of data packets are handled inside the kernel instead of in the user-space OpenVPN process, which greatly improves VPN throughput and reduces CPU usage on that device.
 
 This article explains what OpenVPN DCO is, how it works on GL.iNet routers, and how to check whether a device from another vendor supports it.
 
@@ -28,18 +28,18 @@ The table below summarizes the difference:
 | -------------------- | ------------------------------------------ | ------------------------------------------- |
 | Data channel         | User space (`openvpn` process)             | Kernel space (DCO kernel module)            |
 | Control channel      | User space                                 | User space (unchanged)                      |
-| Packet copies        | Kernel <-> user space, one copy per packet | Minimal, handled inside the kernel          |
+| Packet copies        | Kernel to user space and back              | Minimal, handled inside the kernel          |
 | Multi-core usage     | Single-threaded, limited to one CPU core   | Parallel, spread across multiple CPU cores  |
-| Data channel cipher  | AES-GCM, CHACHA20-POLY1305 (AEAD)          | AES-GCM, CHACHA20-POLY1305 (AEAD, unchanged)|
+| Data channel cipher  | AEAD and compatible non-AEAD ciphers       | AEAD only, such as AES-GCM or CHACHA20-POLY1305 |
 | Typical throughput   | Hundreds of Mbps                           | Up to several Gbps, depending on hardware   |
 
 OpenVPN DCO requires **OpenVPN 2.6.0 or later** and a matching DCO kernel module. If the configuration contains an option that cannot coexist with DCO — for example compression — OpenVPN automatically disables DCO and falls back to the classic user-space data channel. The tunnel keeps working, only the acceleration is lost.
 
 ## 2. OpenVPN DCO on GL.iNet routers {#2-openvpn-dco-on-glinet-routers}
 
-### 2.1 Benifits {#21-benifits}
+### 2.1 Benefits {#21-benefits}
 
-On a GL.iNet router, OpenVPN DCO is a firmware-level feature, not an extra package you install. Once the router runs a firmware that includes it and the peer device supports OpenVPN DCO as well (which usually requires **OpenVPN 2.6.0 or later**), the VPN works in kernel-accelerated mode. See [3.3 Compatibility check](#33-compatibility-check) for the full requirements.
+On a GL.iNet router, OpenVPN DCO is a firmware-level feature, not an extra package you install. Once the router runs a firmware that includes it and the tunnel negotiated with the peer is compatible with DCO, the router handles the data channel in the kernel. See [3.3 Compatibility check](#33-compatibility-check) for the full requirements.
 
 The benefits are:
 
@@ -53,11 +53,11 @@ The benefits are:
 
 DCO applies both when the GL.iNet router works as an **OpenVPN client** (connecting to a VPN service or a remote server) and when it works as an **OpenVPN server** (accepting connections from remote clients). 
 
-OpenVPN speed also depends on the peer device. If the other end does not support DCO, the tunnel falls back to the user-space data channel and is limited by that end.
+OpenVPN speed also depends on the peer device. If the other end does not support DCO, it processes packets in user space, and the tunnel speed is limited by that end.
 
 ### 2.2 How to enable it {#22-how-to-enable-it}
 
-**No need to enable anything.** On supported models, OpenVPN DCO is built into the firmware and is used automatically.
+**No need to enable anything.** On supported GL.iNet router, OpenVPN DCO is built into the firmware and is used automatically.
 
 In practice, enabling DCO means making sure that the router and the tunnel meet **all of the requirements below**:
 
@@ -70,7 +70,7 @@ Once these conditions are met, OpenVPN uses DCO automatically when the tunnel is
 
 * When the tunnel starts, OpenVPN checks the conditions described in [3.3 Compatibility check](#33-compatibility-check). This applies in both roles, because the OpenVPN client and the OpenVPN server share one process.
 * If all the conditions are met, the data channel is handled by the DCO kernel module.
-* If any condition is not met, the tunnel falls back to the user-space data channel and still connects normally.
+* If DCO kernel support is unavailable or the configuration contains a DCO-incompatible option, OpenVPN falls back to the user-space data channel.
 * On models without DCO support, or on firmware older than v4.8, OpenVPN always runs in the classic user-space mode. DCO comes with the firmware, so upgrading the firmware is the only way to get it.
 
 ### 2.3 Supported models {#23-supported-models}
@@ -99,7 +99,7 @@ OpenVPN DCO is available on models that can be upgraded to **firmware v4.8 or la
     - ※ GL-MT2500/GL-MT2500A (Brume 2)
     - ※ GL-E750/E750V2 (Mudi)
 
-    **Note**: Models marked with ※ support OpenVPN-DCO in Beta firmware v4.8.2 or later.
+    **Note**: Models marked with ※ support OpenVPN DCO in Beta firmware v4.8.2 or later.
 
 ??? "Unsupported Models"
 
@@ -134,19 +134,19 @@ The steps are the same whichever device you use as the client:
 1. On the GL.iNet router, go to **VPN** -> **OpenVPN Server**, generate the configuration, then export the client configuration file.
 2. Start the OpenVPN Server.
 3. Import this `.ovpn` file (together with the credentials, if any) into the other device.
-4. Start the tunnel. If both ends meet the conditions in [3.3 Compatibility check](#33-compatibility-check), the data channel is offloaded to the kernel on both sides, and the whole tunnel runs at DCO speed.
+4. Start the tunnel. Each device checks the conditions in [3.3 Compatibility check](#33-compatibility-check) on its own side, and offloads the data channel to the kernel when they are met.
 
 Things to keep in mind:
 
-* **DCO is negotiated per tunnel and needs support on both ends.** If only one end supports DCO, the tunnel is still established normally, but it runs in the classic user-space mode. The speed is then limited by the side that does not support DCO.
-* **Public VPN services often do not use DCO.** Many commercial providers have not enabled it on their servers. If you use a third-party VPN service, ask the provider; a self-hosted server (for example a GL.iNet router) is the reliable way to get DCO on both ends.
+* **Each endpoint offloads independently.** A device uses DCO when its own setup and the negotiated tunnel settings are compatible. If the peer does not support DCO, the tunnel is still established normally and the peer simply processes packets in user space; your side keeps its offload, but the overall speed is limited by the side that does not offload.
+* **Public VPN services often do not use DCO.** Many commercial providers have not enabled it on their servers. Your router can still offload its own side, but the tunnel speed is then capped by the provider's user-space server. If you want both sides to offload, a self-hosted server (for example a GL.iNet router) is the reliable choice.
 * **Do not modify the exported file.** Adding options such as `compress` or `disable-dco` to the profile will disable DCO for that tunnel.
 
 ### 3.3 Compatibility check {#33-compatibility-check}
 
-OpenVPN DCO is actually used only when **all three conditions** below are met. OpenVPN Server and OpenVPN Client share the same process, so the same rules apply whether the device works as a client or as a server.
+Check the following requirements on each device that will use DCO, whether it works as an OpenVPN client or server.
 
-??? "Condition 1: OpenVPN version is 2.6.0 or above"
+??? "Condition 1: OpenVPN 2.6.0 or later with matching DCO kernel support"
 
     Run the following command on the device:
 
@@ -154,7 +154,11 @@ OpenVPN DCO is actually used only when **all three conditions** below are met. O
     openvpn --version
     ```
 
-    The version number must be **2.6.0 or higher**.
+    The version number must be **2.6.0 or higher**, the OpenVPN build must include DCO support, and a matching DCO kernel module must be available for the running kernel. The version number alone is not sufficient.
+
+    In OpenVPN 2.6, the `[DCO]` marker in the version output indicates that the OpenVPN build includes DCO support; it does not by itself confirm that the kernel module is available or that the tunnel uses DCO.
+
+    On Linux, start the tunnel and check the OpenVPN startup log. A message such as `DCO device tun0 opened` confirms that OpenVPN has opened a DCO interface (the interface name may differ). If the log reports `Kernel support for ovpn-dco missing, disabling data channel offload`, the required kernel support is unavailable and DCO is disabled. Also check for warnings about incompatible options that disable DCO.
 
 ??? "Condition 2: the cipher is AES-GCM or CHACHA20-POLY1305"
 
@@ -180,16 +184,12 @@ OpenVPN DCO is actually used only when **all three conditions** below are met. O
 
     If such an option is present, OpenVPN disables DCO automatically.
 
-**Note**:
-
-1. The server and the client are two roles of the same OpenVPN process. The rules above are therefore identical for both roles — checking one side is not enough, both ends of the tunnel must pass all three conditions.  
-2. Most GL.iNet models that can be upgraded to firmware v4.8 or later already ship OpenVPN 2.6.0 or above, so in practice this check is mainly used for the device at the other end of the tunnel.
-
 **Quick checklist**
 
 | Check                        | Pass condition                                                    |
 | ---------------------------- | ----------------------------------------------------------------- |
 | `openvpn --version`          | 2.6.0 or above                                                    |
+| DCO support                  | OpenVPN build includes DCO support and a matching kernel module is available; startup logs confirm DCO use |
 | Data cipher                  | AES-GCM or CHACHA20-POLY1305                                      |
 | Server push / client profile | No `disable-dco`, no `compress`, no other DCO-incompatible option |
 

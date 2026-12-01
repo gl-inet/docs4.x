@@ -82,10 +82,10 @@ Configure your Flint 4 using one of the supported internet connection methods: E
 
     ![Tethering Connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/internet/be14000_tethering.png){class="glboxshadow"}
 
-    1. Connect a mobile device (e.g., smartphone) to the Flint 4's USB port via a USB cable. 
+    1. Connect a mobile device (e.g., a smartphone) to either the USB-A or USB-C port on Flint 4 using a USB data cable.
     2. On your mobile device, go to Settings and enable **USB Tethering** or **Personal Hotspot**. For iPhone, tap **Trust This Device** if prompted. 
     3. On the Flint 4's touchscreen, select **Tethering** and tap **Connect**. It will then connect to your device.
-    4. Once successfully connected to the internet, the Tethering section on the touchscreen homepage will turn blue (active). You can either tap Tethering on the touchscreen or log in to the web admin panel to check connection details.
+    4. Once Flint 4 successfully connected to the internet, the Tethering section on the touchscreen homepage will turn blue (active). You can either tap Tethering on the touchscreen or log in to the web admin panel to check connection details.
 
     **Note**: If the connection fails, make sure you are using a 12V/4A power adapter, as insufficient power may prevent the USB port from properly powering the connected device. Then repeat the steps above, or log in to the web admin panel to check the Tethering connection status.
 

@@ -309,6 +309,32 @@ In the Notifications list, you can view the alert rules you've created. Individu
 
 ![notifications 6](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/notifications6.png){class="glboxshadow"}
 
+## Upgrade Firmware {#upgrade-firmware}
+
+**Note**: 
+
+1. Standard firmware updates are only available for personal GoodCloud accounts that are not part of an organization. If no available updates are detected, try leaving the organization and checking again.
+
+2. Even if the bound devices are offline, you can still submit upgrade tasks. The upgrades will run automatically when the devices next come online.
+
+You can upgrade the firmware on devices bound to GoodCloud, either individually or in batches.
+
+On the [GoodCloud](https://www.goodcloud.xyz){target="_blank"}, go to **Devices** ->**Bound Devices**. An upgrade icon with a red dot appears next to the firmware version of devices with an available update.
+
+![upgrade firmware 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-1.png){class="glboxshadow"}
+
+Select the devices you want to upgrade, then click **Settings** and select **Upgrade Firmware**.
+
+![upgrade firmware 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-2.png){class="glboxshadow"}
+
+In the pop-up window, select a **Target Version** for each task. To schedule the upgrade for a later time, enable **Scheduled Running**. Then click **Next**.
+
+![upgrade firmware 3](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-3.png){class="glboxshadow" width=700}
+
+Check the selected devices and firmware versions, then click **Apply**.
+
+![upgrade firmware 4](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-4.png){class="glboxshadow" width=700}
+
 ## Site to Site {#site-to-site}
 
 Please refer to [GoodCloud Site to Site](../tutorials/goodcloud_site_to_site.md).
@@ -351,7 +377,7 @@ If you no longer wish to have your device connected to the cloud platform, you c
 
     ![disabled cloud 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/disabled_cloud.png){class="glboxshadow"}
 
-??? "For firmware v4.7 or later"
+??? "For firmware v4.7 to v4.9"
 
     Log in to your router's web Admin Panel and click the cloud icon in the top right corner. In the **Cloud Service** pop-up, click the gear icon and select **Disable**.
 
@@ -360,6 +386,16 @@ If you no longer wish to have your device connected to the cloud platform, you c
     Once disabled, the interface will display as follows.
 
     ![disabled cloud 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/disabled_cloud_2.png){class="glboxshadow"}
+
+??? "For firmware v4.10 and above"
+
+    Log in to your router's web Admin Panel and click the cloud icon in the top right corner. You will be redirected to the **GL.iNet Account** page.
+
+    ![disable cloud 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/4.10_disable_cloud_1.png){class="glboxshadow"}
+
+    Click **Unbind** to unlink the router from your account, and the cloud service will be disabled automatically.
+
+    ![disable cloud 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/4.10_disable_cloud_2.png){class="glboxshadow"}
 
 ## Delete Account {#delete-account}
 

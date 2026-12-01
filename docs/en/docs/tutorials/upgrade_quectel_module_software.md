@@ -20,7 +20,7 @@
 
 **Method 2. Upgrade via SSH**
 
-The following example shows how to upgrade the RM520N module via SSH. Replace the download URL, filenames, and folder paths as needed for your firmware version.
+The following example shows how to upgrade the RM520N module via SSH. Use the URL for the firmware you want to install from the [Quectel module firmware download section](#quectel-module-firmware-download-url), then update the archive filename and extraction folder path in the commands below to match.
 
 1. SSH log in to your router. Please refer to [this link](ssh_log_in_to_the_router.md).
 

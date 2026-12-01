@@ -134,9 +134,9 @@
 
     X-VPN is integrated into GL.iNet routers starting from firmware v4.11. 
     
-    If your router runs firmware v4.11 and above, you can log in to X-VPN directly in the GL.iNet web Admin Panel using a login token. Click [here](../interface_guide/wireguard_client.md#set-up-x-vpn) for details.
+    If your router runs firmware v4.11 or later, you can log in to X-VPN directly in the GL.iNet web Admin Panel using a login token. Click [here](../interface_guide/wireguard_client.md#set-up-x-vpn) for details.
 
-    If your router runs firmware older than v4.11, or wish to download an X-VPN configuration file manually, follow the steps below.
+    If your router runs firmware older than v4.11, or if you want to download an X-VPN configuration file manually, follow the steps below.
 
     1. [Log in](https://xvpn.io/login){target="_blank"} to X-VPN, then go to **VPN** -> **VPN on Router**.
 
@@ -196,7 +196,7 @@
 
         ![amnezia4](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/amnezia/amnazia4.png){class="glboxshadow"}
 
-    5. Then log in to your router's web Admin Panel and upload this configuration file. Follow [this guide](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) to continue.
+    5. Follow the [WireGuard client manual setup guide](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) to upload the configuration file and connect.
 
 ??? "Astrill"
     ### Astrill {#astrill}
@@ -423,11 +423,11 @@
 
         ![vpnuk2](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/vpnuk/vpnuk2.png){class="glboxshadow"}
 
-    3. The system will fetch your WireGuard® configuration file from the VPNUK server. Click **Config** on the right to download it. If you want to connect with the WireGuard app, click the **QR** button and scan the QR code with the app.
+    3. The system will fetch your WireGuard® configuration file from the VPNUK server. Click the **Download** button on the right to download it. If you want to connect with the WireGuard app, click the **QR** button and scan the QR code with the app.
 
         ![vpnuk3](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/vpnuk/vpnuk3.png){class="glboxshadow"}
 
-    4. Then log in to your router's web Admin Panel and upload this configuration file. Follow [this guide](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) to continue.
+    4. Follow the [WireGuard client manual setup guide](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) to upload the configuration file and connect.
 
     Reference: [Setting up WireGuard® VPNUK on GL.iNet Routers](https://www.vpnuk.net/setup-wireguard-vpn-on-glinet-routers/){target="_blank"}
 

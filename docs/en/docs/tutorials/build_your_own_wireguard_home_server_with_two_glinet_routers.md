@@ -26,17 +26,16 @@ In the following steps, we take GL-MT6000 (Flint 2) and GL-MT3000 (Beryl AX) as 
 
 First, make sure the GL-MT6000 has a public IP address on its WAN side, so that it can be globally accessed. Otherwise your travel router cannot build up a VPN connection with it while you are traveling.
 
-To check if you have the public IP address, please open a web browser and type in [what is my ip](https://whatismyipaddress.com/){target="_blank"} in the address bar.
+To check if you have the public IP address, open a web browser and type in [ipcheck.ing](https://ipcheck.ing/){target="_blank"} in the address bar.
 
-![whatismyip](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/whatismyip.jpg){class="glboxshadow"}
+![ipcheck](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/ipcheck.png){class="glboxshadow"}
 
 It will show your public IP address. If it matches the WAN IP provided by your ISP for the GL-MT6000, you have a public IP address.
 
-If you don't have a public IP address, here are some methods for your reference.
+If you don't have a public IP address, here are a few workarounds:
 
-1. If you have a main router, login to it and check if it gets the public IP from your ISP.
-2. Ask your ISP for a public IP address. It may require an extra fee.
-3. If the above two methods don't work (e.g., if your network is behind CGNAT), you may try our SD-WAN solution [AstroWarp](../interface_guide/astrowarp.md){target="_blank"}. 
+1. If there's another router upstream of the server (e.g. your primary router), log in to it and check whether it gets a public IP from your ISP.
+2. Ask your ISP to assign you a public IP address. Note that there may be an additional charge.
 
 ### Check if Port Forwarding is required {#check-if-port-forwarding-is-required}
 
@@ -68,7 +67,7 @@ If you don't have a public IP address, here are some methods for your reference.
 
     Example: A TP-Link Router as your home main router.
 
-    Connect to the Wi-Fi or LAN of your home router. Then log in to the web Admin Panel. Check the WAN IP address it obtains from your ISP. In the image below, the public IP is **42.200.00.00**.
+    Connect to the Wi-Fi or LAN of your home router, then log in to the web Admin Panel. Check the WAN IP address it obtains from your ISP. In the image below, the public IP is **42.200.00.00** (redacted).
 
     ![tp_home](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/tp_home.png){class="glboxshadow"}
     

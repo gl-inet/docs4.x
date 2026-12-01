@@ -6,33 +6,39 @@ For models with a pinhole, use a pin, straightened paperclip or similar tool to 
 
 Ensure the router has fully booted up before performing a reset. **Do NOT** press the reset button immediately after power-up, as this may trigger U-Boot failsafe mode.
 
-## Repair network {#repair-network}
+## Network repair {#network-repair}
 
-Press and hold the reset button for **4 seconds** then release to perform a soft reset, which can repair your network.
+This operation restarts the Internet (WAN) interface and returns it to default settings, e.g., if your WAN connection is Ethernet, the connection protocol will be reset to DHCP, and any static IP, PPPoE credentials, custom DNS, and MTU values are cleared (if any). Wi-Fi settings, VPN settings, and other system settings are preserved.
 
-This operation will reboot the network interface and restore the Internet interface to default settings, while preserving Wi-Fi settings, VPN settings, system settings, etc. 
+Press and hold the Reset button for **4 seconds**, then release.
 
 **Note**: 
 
-1. If Wi-Fi has been disabled, a soft reset will restore Wi-Fi to its default enabled state.
+1. The current Internet connection will drop, and the LAN interface and its settings are left unchanged. Any VPN tunnel that uses the WAN connection will disconnect, whether the router is acting as a VPN client or a VPN server, and remote clients may need to reconnect once the WAN is restored. If the WAN interface obtains a new IP address, remote VPN clients configured with a fixed IP will need to be updated; clients using DDNS may take a few minutes to reconnect.
 
-2. A soft reset can also be used to quickly switch from non-router mode to router mode.
+2. Wi-Fi settings are kept, but if Wi-Fi was disabled it will be re-enabled.  
 
-## Reset to factory {#reset-to-factory}
+3. This can also be used to quickly switch the device from AP/Extender/WDS/Bridge mode back to Router mode.
 
-**For models without a touchscreen**, firmware reset can be performed in two ways: via the reset button or the web admin panel. Watch this video or follow the steps below.
+## Factory reset {#factory-reset}
+
+A factory reset erases all user configuration, credentials (including the admin password), and logs, and returns the device to its out-of-the-box state.
+
+**For models without a touchscreen**, firmware reset can be performed in two ways: via the reset button or the web admin panel. 
+
+Watch this video or follow the steps below.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/jguDqBWP-Fw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-1. Using the physical reset mechanism (button or pinhole).
+- **Method 1: Using the physical reset mechanism (button or pinhole)**
 
     Press and hold the reset button (or insert a pin into the pinhole) for **10 seconds** then release to reset the router to factory settings. All user data will be cleared.
 
     **Note:** If the factory reset does not work, you might need to follow the [Uboot tutorial](debrick.md) to unbrick your router.
 
-2. Reset firmware in web admin panel.
+- **Method 2: Reset firmware in the web admin panel**
 
-    Log in to your router's web admin panel, and navigate to SYSTEM -> Reset Firmware. Click on the button to reset firmware.
+    Log in to your router's web admin panel, and navigate to **SYSTEM** -> **Reset Firmware**. Click on the button to reset firmware.
 
     **Note:** All your current settings and data will be lost. The process will take about 2 minutes. DO NOT power off the router during this process.
 

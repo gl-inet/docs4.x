@@ -315,11 +315,11 @@ In the Notifications list, you can view the alert rules you've created. Individu
 
 1. Standard firmware updates are only available for personal GoodCloud accounts that are not part of an organization. If no available updates are detected, try leaving the organization and checking again.
 
-2. Even if the bound devices are offline, you can still submit upgrade tasks. The upgrades will run automatically when the devices next come online.
+2. Upgrade tasks can be submitted even if bound devices are offline. Unscheduled upgrades run when the devices come online. Scheduled upgrades run at the specified time if the devices are online; otherwise, they run automatically when the devices come back online, with no need to resubmit the tasks.
 
 You can upgrade the firmware on devices bound to GoodCloud, either individually or in batches.
 
-On the [GoodCloud](https://www.goodcloud.xyz){target="_blank"}, go to **Devices** ->**Bound Devices**. An upgrade icon with a red dot appears next to the firmware version of devices with an available update.
+On the [GoodCloud](https://www.goodcloud.xyz){target="_blank"}, go to **Devices** -> **Bound Devices**. An upgrade icon with a red dot appears next to the firmware version of devices with an available update.
 
 ![upgrade firmware 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-1.png){class="glboxshadow"}
 
@@ -391,7 +391,7 @@ If you no longer wish to have your device connected to the cloud platform, you c
 
     Log in to your router's web Admin Panel and click the cloud icon in the top right corner. You will be redirected to the **GL.iNet Account** page.
 
-    ![disable cloud 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/4.10_disable_cloud_1.png){class="glboxshadow"}
+    ![disable cloud 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/4.10_disable_cloud_1.png){class="glboxshadow"}
 
     Click **Unbind** to unlink the router from your account, and the cloud service will be disabled automatically.
 

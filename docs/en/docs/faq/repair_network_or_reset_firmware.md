@@ -32,7 +32,7 @@ Watch this video or follow the steps below.
 
     **Note:** If the factory reset does not work, you might need to follow the [Uboot tutorial](debrick.md) to unbrick your router.
 
-- **Method 2: Reset firmware in web admin panel**
+- **Method 2: Reset firmware in the web admin panel**
 
     Log in to your router's web admin panel, and navigate to **SYSTEM** -> **Reset Firmware**. Click on the button to reset firmware.
 

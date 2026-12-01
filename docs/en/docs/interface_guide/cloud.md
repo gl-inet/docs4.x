@@ -313,9 +313,9 @@ In the Notifications list, you can view the alert rules you've created. Individu
 
 **Note**: 
 
-1. Standard firmware updates are only available for personal GoodCloud accounts that are not part of an organization. If no available updates are detected, try leaving the organization and checking again.
+1. Standard firmware updates are only available for personal GoodCloud accounts that are not part of an organization. If your device is not up to date but no updates appear, try leaving the organization and checking again. Note that leaving an organization removes your account from it, so rejoining requires a new invitation.
 
-2. Upgrade tasks can be submitted even if bound devices are offline. Unscheduled upgrades run when the devices come online. Scheduled upgrades run at the specified time if the devices are online; otherwise, they run automatically when the devices come back online, with no need to resubmit the tasks.
+2. Upgrade tasks can be submitted even when bound devices are offline. Unscheduled upgrades run once the devices come online. Scheduled upgrades run at the specified time if the devices are online; otherwise, they run once the devices come back online, with no need to resubmit the tasks.
 
 You can upgrade the firmware on devices bound to GoodCloud, either individually or in batches.
 
@@ -327,7 +327,7 @@ Select the devices you want to upgrade, then click **Settings** and select **Upg
 
 ![upgrade firmware 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-2.png){class="glboxshadow"}
 
-In the pop-up window, select a **Target Version** for each task. To schedule the upgrade for a later time, enable **Scheduled Running**. Then click **Next**.
+In the pop-up window, select a **Target Version** for each task. To schedule the upgrade for a later time, enable **Scheduled Running** and set the running time. Then click **Next**.
 
 ![upgrade firmware 3](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-3.png){class="glboxshadow" width=700}
 

@@ -468,6 +468,7 @@ nav:
       - How to Block Non-VPN Traffic: faq/block_non_vpn_traffic.md
       - VPN Kill Switch: faq/block_non_vpn_traffic.md
       - TCP or UDP: faq/openvpn_tcp_udp.md
+      - OpenVPN DCO: faq/openvpn_dco.md
       - AmneziaWG Obfuscation: faq/amneziawg_obfuscation.md
       - Cannot connect to an obfuscated WireGuard server: faq/cannot_connect_to_obfuscated_wireguard_server.md
       - Do I have to configure Ethernet WAN when using VPN: faq/do_i_have_to_configure_ethernet_wan_when_using_vpn.md

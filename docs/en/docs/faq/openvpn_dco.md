@@ -20,7 +20,7 @@ OpenVPN DCO (Data Channel Offload, also written as `ovpn-dco`) moves the **data 
 
 * The work can be spread across multiple CPU cores, so throughput is no longer limited by a single process.
 
-* Cipher suites, certificates, authentication and Perfect Forward Secrecy are unchanged — DCO changes where the packets are processed, not how they are encrypted.
+* Certificates, authentication and Perfect Forward Secrecy work as before. The data channel must use a supported AEAD cipher.
 
 The table below summarizes the difference:
 

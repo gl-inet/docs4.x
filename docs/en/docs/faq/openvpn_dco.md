@@ -49,8 +49,6 @@ The benefits are:
 
 * **Better stability for long sessions.** Kernel-space processing avoids the bottlenecks of the user-space process under heavy traffic, which is helpful for site-to-site links and always-on tunnels.
 
-* **Transparent to the user.** No extra configuration is required: existing OpenVPN client and server profiles, certificates and credentials keep working as before.
-
 DCO applies both when the GL.iNet router works as an **OpenVPN client** (connecting to a VPN service or a remote server) and when it works as an **OpenVPN server** (accepting connections from remote clients). 
 
 OpenVPN speed also depends on the peer device. If the other end does not support DCO, it processes packets in user space, and the tunnel speed is limited by that end.

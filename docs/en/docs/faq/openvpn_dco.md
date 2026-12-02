@@ -57,7 +57,7 @@ OpenVPN speed also depends on the peer device. If the other end does not support
 
 ### 2.2 How to enable it {#22-how-to-enable-it}
 
-**No need to enable anything.** On supported GL.iNet router, OpenVPN DCO is built into the firmware and is used automatically.
+**No need to enable anything.** On supported GL.iNet routers, OpenVPN DCO is built into the firmware and is used automatically.
 
 In practice, enabling DCO means making sure that the router and the tunnel meet **all of the requirements below**:
 

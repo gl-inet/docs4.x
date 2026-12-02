@@ -174,7 +174,7 @@ Check the following requirements on each device that will use DCO, whether it wo
 
 ??? "Condition 3: the configuration has no option that is incompatible with DCO"
 
-    Look at the server push options (server side) or the client profile (`.ovpn` file) and make sure that none of the following exists:
+    Set **Device Mode** to **Tun** on the server and use a matching TUN client profile. Then check the local configuration at each endpoint and any options pushed by the server for settings that disable DCO:
 
     * `disable-dco`
 

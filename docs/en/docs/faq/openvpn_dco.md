@@ -144,7 +144,7 @@ Make sure the peer device meets all the conditions below.
     data-ciphers AES-256-GCM:AES-128-GCM:CHACHA20-POLY1305
     ```
 
-    On a GL.iNet router, the default **Encryption Algorithm** is **AES-256-GCM**, and the exported client profile carries it as `cipher AES-256-GCM`, so the default configuration already satisfies this condition. The `auth SHA256` line is only used with non-AEAD ciphers and has no effect on DCO.
+    On a GL.iNet router, the default **Encryption Algorithm** is **AES-256-GCM**. For OpenVPN 2.6, check the endpoints' `data-ciphers` settings and verify that the tunnel negotiates a supported AEAD cipher.
 
     If the tunnel is configured with an old cipher such as AES-256-CBC, DCO is not used.
 
@@ -173,15 +173,15 @@ Make sure the peer device meets all the conditions below.
 
 The steps are the same whichever device you use as the client:
 
-1. On the GL.iNet router, go to **VPN** -> **OpenVPN Server**, generate the configuration, then export the client configuration file.
+1. On the GL.iNet router, go to **VPN** -> **OpenVPN Server**. Click **Generate Configuration** for initial setup, ensure the **Device Mode** is **TUN** and the **Encryption Algorithm** is **AES-256-GCM**, then click **Export Client Configuration**.
 2. Start the OpenVPN Server.
 3. Import this `.ovpn` file (together with the credentials, if any) into the other device.
 4. Start the tunnel. Each device checks the conditions in [3.2 Compatibility check](#32-compatibility-check) on its own side, and offloads the data channel to the kernel when they are met.
 
 Things to keep in mind:
 
+* **Each endpoint checks its own setup.** The OpenVPN client and server each need local DCO support and compatible tunnel settings.
 * **Each endpoint offloads independently.** A device uses DCO when its own setup and the negotiated tunnel settings are compatible. If the peer does not support DCO, the tunnel is still established normally, but the peer processes packets in user space, which caps the overall speed; your side keeps its offload.
-* **The same rules apply to both roles.** The conditions in [3.2 Compatibility check](#32-compatibility-check) are identical for the OpenVPN client and the OpenVPN server, because they share one process. If DCO kernel support is unavailable, or the configuration contains a DCO-incompatible option, OpenVPN falls back to the user-space data channel.
 * **Public VPN services often do not use DCO.** Many commercial providers have not enabled it on their servers. Your router can still offload its own side, but the tunnel speed is then capped by the provider's user-space server. If you want both sides to offload, a self-hosted server (for example a GL.iNet router) is the reliable choice.
 
 ---

@@ -208,7 +208,7 @@ Refer to this video tutorial or follow the procedures below to access the U-Boot
 
     ![updating](https://static.gl-inet.com/docs/router/en/4/faq/debrick/updating.png){class="glboxshadow"}
 
-    For models with an LED indicator, they are ready when the LED keeps flashing blue; for some cellular models, it is ready once both the Power and Wi‑Fi LEDs are solid on.
+    After the router restarts, refer to the [LED Indicator Status](led.md) guide to check the indicators for your model.
 
 8. Revert the IP settings you did in step 4 and connect your computer to the router via an Ethernet cable or Wi-Fi. You will then be able to access the router's web Admin Panel through **192.168.8.1** again.
 

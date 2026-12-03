@@ -124,7 +124,7 @@ Flint 2 will act as the home router (Main Node), while Beryl AX will act as the 
 
     It will show the public IP address used by Beryl AX, indicating that Beryl AX is accessing the Internet through its local network.
 
-    ![ipcheck sz](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/ipcheck_hk.png){class="glboxshadow"}
+    ![ipcheck sz](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/ipcheck_sz.png){class="glboxshadow"}
 
 ## Link Speed Test {#link-speed-test}
 

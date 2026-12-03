@@ -8,7 +8,11 @@ If you bricked your router due to some DIY projects or flashing a wrong firmware
 
 ## Preparation {#preparation}
 
-Please prepare a computer or laptop with an Ethernet port. If your computer does not have an Ethernet port, an additional USB-Ethernet adapter is required.
+What you'll need:
+
+- A computer or laptop with an Ethernet port. If your computer does not have one, you will also need a USB-to-Ethernet adapter.
+- An Ethernet cable
+- A pin or paper clip (optional). You may need it to press the Reset button if your router has a recessed reset pinhole.
 
 **Note**: GL-E5800 (Mudi 7) currently does not support firmware flashing via U-Boot.
 
@@ -20,23 +24,21 @@ Refer to this video tutorial or follow the procedures below to access the U-Boot
 
 <small>The steps for using U-Boot to re-install firmware are roughly the same, and this video takes Mudi/Mudi V2 as an example. For other models, you may follow the procedures below.</small>
 
-1. Download U-Boot firmware [here](https://dl.gl-inet.com/){target="_blank"} to your computer.
+1. Download the U-Boot firmware from [Router Firmware Download Center](https://dl.gl-inet.com/){target="_blank"} to your computer.
 
     Some models offer two firmware variants. Please download the U‑Boot compatible firmware.
 
-2. Power off your router. Connect a computer to the router's **Ethernet LAN port**, and leave all the other ports unconnected.
+2. Remove the power of your router. Connect a computer to the router's **Ethernet LAN port**, and leave all the other ports unconnected.
 
     !!! note
 
         On some models, a specific individual LAN port can be switched to WAN. Please do not use this LAN port for firmware flashing. For example, on the GL-MT6000 (Flint 2), do not use LAN 1. Please use LAN 2, LAN 3, or LAN 4 instead.
 
-3. Press and hold the Reset button firmly, **at the same time power on the router**. If your router doesn't have a power button, plugging the power in will power it on automatically.
+3. Press and hold the Reset button firmly, **at the same time power on your router**. **Release the Reset button at the cue listed for your model below.** If your router has a touchscreen, release the button only when prompted on the screen.
 
-    Wait for the LED to flash in a regular sequence several times. Release the Reset button **after** the flashing pattern changes.
+    !!! note "Release cues by model"
 
-    !!! note "LED Flashing Patterns by Device Model"
-
-        **Note:** Identical router models from different production batches may have different LED colors or flashing sequences. This does not affect the U-Boot recovery process. Please focus on the change of the LED flashing state.
+        Identical router models from different production batches may have different LED colors or flashing sequences. This does not affect the U-Boot recovery process. Please focus on the change of the LED flashing state.
 
         - For **GL-MT6000 (Fortify)**: The blue LED flashes 6 times, then turns solid white.
 
@@ -192,7 +194,7 @@ Refer to this video tutorial or follow the procedures below to access the U-Boot
         
 5. Use your web browser to visit **http://192.168.1.1**. This is the U-Boot Web UI.
 
-    ![Uboot web ui](https://static.gl-inet.com/docs/router/en/4/faq/debrick/uboot_ui.png){class="glboxshadow" width="700"}
+    ![Uboot web ui](https://static.gl-inet.com/docs/router/en/4/faq/debrick/uboot_ui.png){class="glboxshadow"}
 
     !!! Note 
     
@@ -200,15 +202,17 @@ Refer to this video tutorial or follow the procedures below to access the U-Boot
     
         - The U-Boot Web UI above may not be exactly the same as what you see, because the U-Boot version is different for different production dates. In some extreme cases, we recommend upgrading the U-Boot version. Please refer to the tutorial [here](upgrade_uboot_version.md).
 
-6. Click **Choose file** button to find the firmware file. Then click **Update firmware** button.
+6. Click **Choose file** and select the firmware file. Then click **Update firmware** button.
 
-7. Wait for about 3 minutes. Don't power off your device during the firmware update. 
+7. Wait for about 3 minutes. **Do not power off your device during the firmware update.** The router will automatically restart after successful firmware flashing.
 
-    The router is ready when the LED keeps flashing blue; for some cellular models, it is ready once both the Power and Wi‑Fi LEDs are solid on.
+    ![updating](https://static.gl-inet.com/docs/router/en/4/faq/debrick/updating.png){class="glboxshadow"}
 
-8. Revert the IP settings you did in step 4 and connect your computer to the router's LAN or Wi-Fi. You will be able to access the router's web admin panel via **192.168.8.1** again.
+    For models with an LED indicator, they are ready when the LED keeps flashing blue; for some cellular models, it is ready once both the Power and Wi‑Fi LEDs are solid on.
 
-    **Note:** It might be required to use the incognito mode or to delete the browser cache and cookies to access the router.
+8. Revert the IP settings you did in step 4 and connect your computer to the router via an Ethernet cable or Wi-Fi. You will then be able to access the router's web Admin Panel through **192.168.8.1** again.
+
+    **Note:** You may need to open an Incognito/InPrivate window or clear your browser cache and cookies before you can access the router.
 
 ---
 

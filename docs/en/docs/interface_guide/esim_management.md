@@ -60,23 +60,23 @@ This section displays information about the eSIM seed profile and normal profile
 
 ![esim profile list](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/esim_profile_list.png){class="glboxshadow"}
 
-- **Seed Profile**: The seed profile comes preloaded with 1GB of free data for the U.S. and Europe, plus 100MB of global data, valid for 1 year from the date of activation. This data allows you to download other profiles anywhere in the world. You can also monitor usage of the seed profile, including remaining data, total data allowance, and expiration date. 
+- **Seed Profile**: In this section, you can monitor usage of the seed profile, including remaining data, total data allowance, and expiration date.
+
+    GL.iNet provides a preloaded seed profile for initial setup and eSIM profile downloads when no other internet connection is available. The included data plan varies by product. A GL.iNet physical eSIM card includes 100MB of global data and 1GB of data valid in Europe and the U.S. Both allowances are valid for 1 year from the date of activation. The built-in eSIM on the Mudi 7 (GL-E5800) includes only a test plan and does not include these data allowances.
 
 - **Normal Profile**: If you purchase an eSIM profile and upload it via a QR code or activation code, the profile will be displayed here.
 
 ### Top-up Seed Profile {#top-up-seed-profile}
 
-GL.iNet provides a preloaded seed profile for initial setup and eSIM profile downloads when no other internet connection is available. The included data plan varies by product. GL.iNet physical eSIM cards include 100MB of global data and 1GB of data valid in Europe and the U.S. The built-in eSIM on the Mudi 7 (GL-E5800) includes only a test plan and does not include these data allowances.
-
 If you have used up the preloaded free data, or if the free data has expired and you wish to continue using the service, you can top up your seed profile. 
 
-In the Seed Profile section, click the **Top-up** button on the right.
+In the **Seed Profile** section, click **Top-up** on the right.
 
 ![top-up seed profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/top-up_seed1.png){class="glboxshadow"}
 
 In the pop-up window, scan the QR code and follow the instructions to complete your top-up.
 
-![top-up seed profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/top-up_seed2.png){class="glboxshadow" width="400"}
+![top-up seed profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/top-up_seed2.png){class="glboxshadow" width="500"}
 
 ### Purchase eSIM Profile {#purchase-esim-profile}
 
@@ -86,7 +86,7 @@ You can purchase eSIM profiles from our recommended stores, tested stores, or ot
 
     There are two recommended stores: [EIOTCLUB eSIM Store](https://www.eiotclub.com/pages/esim){target="_blank"} and [Tuge eSIM Store](https://esim_store.gl-inet.com){target="_blank"}.
     
-    In the Normal Profile section, click **eSIM Profile Recommended Store** on the right.
+    In the **Normal Profile** section, click **eSIM Profile Recommended Store** on the right.
     
     ![esim recommended store](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/recommended_store1.png){class="glboxshadow"}
 
@@ -104,7 +104,7 @@ You can purchase eSIM profiles from our recommended stores, tested stores, or ot
 
 ??? note "Option 3: Purchase from other third-party eSIM providers"
 
-    You can also choose to buy eSIM profiles from other third-party providers of your choice.
+    You can buy eSIM profiles from other third-party providers.
     
     However, we cannot guarantee full compatibility with GL.iNet routers for eSIM profiles purchased from other third-party providers. Please purchase at your own discretion. GL.iNet is not responsible for any incompatibility issues. 
     
@@ -112,9 +112,9 @@ You can purchase eSIM profiles from our recommended stores, tested stores, or ot
 
 ### Upload eSIM Profile {#upload-esim-profile}
 
-After purchasing an eSIM profile, you will typically receive a QR code (or an activation code). Save this QR code locally, then follow the steps below to upload your eSIM profile.
+After purchasing an eSIM profile, you will typically receive a QR code (or an activation code). Save the code, then follow the steps below to upload your eSIM profile.
 
-1. In the Normal Profile section, click **Add eSIM Profile** at the bottom. 
+1. In the **Normal Profile** section, click **Add eSIM Profile** at the bottom. 
 
     ![add esim profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/add_esim_profile1.png){class="glboxshadow"}
 
@@ -140,19 +140,15 @@ After purchasing an eSIM profile, you will typically receive a QR code (or an ac
 
 4. Connect to the Internet.
 
-    After enabling your eSIM profile, go to **INTERNET** -> **Cellular**. Click **Connect** to establish an internet connection via your eSIM profile.
+    After enabling your eSIM profile, go to **INTERNET** -> **Cellular**. Click **Connect** to establish an internet connection.
 
     ![esim connect](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/esim_connect.png){class="glboxshadow"}
 
     **Note**: Some eSIM profiles may require additional configuration, such as APN, PIN, or TTL settings. If needed, click **Manual Setup** or **SIM Card Settings** to adjust these parameters. In some cases, you may need to reboot the device to establish an internet connection.
 
-5. Once the router connects successfully via the eSIM profile, the page will display as follows:
-
-    ![esim connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/esim_connected.png){class="glboxshadow"}
-
 ### Export Log for Support {#export-log-for-support}
 
-Click **Export Log for Support** to view all eSIM-related logs. If you encounter any issues and require technical support, export the eSIM logs and share them with our support team via email at [support@gl-inet.com](mailto:support@gl-inet.com).
+Click **Export Log for Support** to view all eSIM-related logs. If you encounter any issues and require technical support, export the eSIM logs and share them with our support team at [support@gl-inet.com](mailto:support@gl-inet.com).
 
 ![export log](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/export_log.png){class="glboxshadow"}
 

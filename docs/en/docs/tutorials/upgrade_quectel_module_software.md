@@ -20,7 +20,9 @@
 
 **Method 2. Upgrade via SSH**
 
-The following example shows how to upgrade the RM520N module via SSH. Use the URL for the firmware you want to install from the [Quectel module firmware download section](#quectel-module-firmware-download-url), then update the archive filename and extraction folder path in the commands below to match.
+The commands below use an RM520N firmware package as an example.
+
+**Note**: Before running these commands, find the firmware for your module in the [Quectel module firmware download](#quectel-module-firmware-download) section. Replace the example download URL, ZIP filename, and extracted firmware folder path in the commands with the corresponding values for the firmware package you want to install.
 
 1. SSH log in to your router. Please refer to [this link](ssh_log_in_to_the_router.md).
 
@@ -117,7 +119,7 @@ Take the upgrade of the EM060K module as an example.
     ```
     ![check module version](https://static.gl-inet.com/docs/router/en/4/tutorials/upgrade_quectel_module_software/other_model/check_module_version.png){class="glboxshadow"}
 
-## Quectel module firmware download URL {#quectel-module-firmware-download-url}
+## Quectel module firmware download {#quectel-module-firmware-download}
 
 EP06-A: [https://fw.gl-inet.com/download/EP06A-modem-firmware/EP06ALAR02A08M4G_01.009.01.009.zip](https://fw.gl-inet.com/download/EP06A-modem-firmware/EP06ALAR02A08M4G_01.009.01.009.zip)
 

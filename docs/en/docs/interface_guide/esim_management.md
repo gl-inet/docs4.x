@@ -62,7 +62,7 @@ This section displays information about the eSIM seed profile and normal profile
 
 - **Seed Profile**: In this section, you can monitor usage of the seed profile, including remaining data, total data allowance, and expiration date.
 
-    GL.iNet provides a preloaded seed profile for initial setup and eSIM profile downloads when no other internet connection is available. The included data plan varies by product. A GL.iNet physical eSIM card includes 100MB of global data and 1GB of data valid in Europe and the U.S. The built-in eSIM on the Mudi 7 (GL-E5800) includes only a test plan and does not include these data allowances. The seed profile is valid for 1 year from the date of activation. 
+    GL.iNet provides a preloaded seed profile for initial setup and eSIM profile downloads when no other internet connection is available. The included data plan varies by product. A GL.iNet physical eSIM card includes 100MB of global data and 1GB of data valid in Europe and the U.S. Both allowances are valid for 1 year from the date of activation. The built-in eSIM on the Mudi 7 (GL-E5800) includes only a test plan and does not include these data allowances.
 
 - **Normal Profile**: If you purchase an eSIM profile and upload it via a QR code or activation code, the profile will be displayed here.
 
@@ -112,7 +112,7 @@ You can purchase eSIM profiles from our recommended stores, tested stores, or ot
 
 ### Upload eSIM Profile {#upload-esim-profile}
 
-After purchasing an eSIM profile, you will typically receive a QR code (or an activation code). Save this QR code, then follow the steps below to upload your eSIM profile.
+After purchasing an eSIM profile, you will typically receive a QR code (or an activation code). Save the code, then follow the steps below to upload your eSIM profile.
 
 1. In the **Normal Profile** section, click **Add eSIM Profile** at the bottom. 
 

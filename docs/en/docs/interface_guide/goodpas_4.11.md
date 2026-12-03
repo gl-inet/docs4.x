@@ -194,7 +194,7 @@ On the travel router, expand **Access Mode** to enable or disable **Visible on L
 
 3. **Q: What happens to the travel router if I terminate the GoodPAS connection on the Main Node (home router or  GoodPAS dongle)?**
 
-    A: The travel router will disconnect from GoodPAS and lose network access. To reconnect, generate a new access code on the Main Node and enter it on the travel router.
+    A: The travel router will disconnect from GoodPAS and resume accessing the Internet through its local network. To reconnect to GoodPAS, generate a new Access Code on the Main Node and enter it on the travel router.
 
 4. **Q: In what scenarios will the travel router enter a pending state?**
     

@@ -44,7 +44,7 @@ Flint 2 will act as the home router (Main Node), while Beryl AX will act as the 
 
 1. Configure Flint 2 for Internet.
 
-    Log in to the Flint 2's web Admin Panel and navigate to the INTERNET page. Connect it to the Internet using one of the supported internet connection methods: Ethernet, Repeater, Tethering, and Cellular.
+    Log in to Flint 2's web Admin Panel and navigate to the **INTERNET** page. Connect it to the Internet using one of the supported internet connection methods: Ethernet, Repeater, Tethering, and Cellular.
 
     As shown below, the Flint 2 is connected to the ISP modem (Hong Kong Broadband Network Ltd) via an Ethernet cable.
 

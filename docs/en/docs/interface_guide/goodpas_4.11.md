@@ -214,7 +214,7 @@ On the travel router, expand **Access Mode** to enable or disable **Visible on L
 
 7. **Q: Why can't devices running the GoodPAS App connect to my home router?**
 
-    A: Make sure the home router is running firmware v4.11.1 or later and that the Access Code has not expired. If it has expired, generate a new one.
+    A: Make sure the home router is running firmware v4.11.1 or later and that the Access Code is unused and has not expired. If the code has already been used or has expired, generate a new one.
 
 ---
 

@@ -98,17 +98,17 @@ Flint 2 will act as the home router (Main Node), while Beryl AX will act as the 
 
     ![connected success 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/connect-success-1.png){class="glboxshadow"}
 
-    To rename a Main Node, click **Edit**, enter a new name, and click **Apply**.
+    To rename a Main Node, click **Edit**, enter a custom name, and click **Apply**.
 
-    ![edit client name](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/edit-client-name.png){class="glboxshadow" width=500}
+    ![edit main node name](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/edit-main-node-name.png){class="glboxshadow" width=500}
 
     On the home router, you can also view connected devices and their connection durations, disconnect devices, and manage expired Access Codes, as shown below.
     
     ![connected success 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/connect-success-2.png){class="glboxshadow"}
 
-    To rename a Client, click its pencil icon, enter a new name, and click **Apply**.
+    To rename a Client, click its pencil icon, enter a custom name, and click **Apply**.
 
-    ![edit client name](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/edit-client-name.png){class="glboxshadow" width=500}
+    ![edit client node name](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/edit-client-node-name.png){class="glboxshadow" width=500}
 
 ## Test Connectivity {#test-connectivity}
 
@@ -116,13 +116,13 @@ Flint 2 will act as the home router (Main Node), while Beryl AX will act as the 
 
 2. Open a browser and visit [ipcheck.ing](https://ipcheck.ing/){target="_blank"} or any other IP address lookup website.
 
-    It will show the public IP address of Flint 2, indicating that Beryl AX is accessing the Internet through your Flint 2.
+    It will show the public IP address used by Flint 2, indicating that Beryl AX is accessing the Internet through your Flint 2.
 
     ![ipcheck hk](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas/ipcheck_hk.png){class="glboxshadow"}
 
 3. Disconnect the GoodPAS connection on Beryl AX, then refresh the webpage to resubmit the IP query request. 
 
-    It will show the public IP address of Beryl AX, indicating that Beryl AX is accessing the Internet through its local network.
+    It will show the public IP address used by Beryl AX, indicating that Beryl AX is accessing the Internet through its local network.
 
     ![ipcheck sz](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas/ipcheck_sz.png){class="glboxshadow"}
 

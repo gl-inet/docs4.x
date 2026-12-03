@@ -22,7 +22,7 @@ You can pair Client Nodes with the Main Node using a temporary Access Code provi
 
 **Note**:
 
-1. In firmware versions earlier than v4.11.1, routers could be configured as either Main Nodes or Client Nodes, regardless of router type.
+1. In firmware versions that supported GoodPAS before v4.11.1, routers could be configured as either Main Nodes or Client Nodes, regardless of router type.
 
 2. If you want to connect a device running the GoodPAS App (Client Node) to a router (Main Node), the router must be running firmware v4.11.1 or later. Earlier versions do not support pairing with the GoodPAS App.
 

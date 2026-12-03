@@ -110,7 +110,7 @@ Follow the steps below to check the router's IP address.
 
     Some smartphones will disconnect from the router's Wi-Fi and use mobile data instead when they detect that the router has no Internet. However, disconnecting from the router will prevent access to the web admin panel.
 
-5. If above steps failed, try [Reset](repair_network_or_reset_firmware.md#reset-to-factory) the router to factory default.
+5. If above steps failed, try [Reset](repair_network_or_reset_firmware.md#factory-reset) the router to factory default.
 
 6. If the reset doesn't work, try [Unbrick via U-Boot](debrick.md).
 

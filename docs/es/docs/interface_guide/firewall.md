@@ -2,7 +2,7 @@
 
 Esta guía se aplica al firmware v4.5 y anteriores.
 
-Desde la versión v4.6, la página Firewall se ha dividido. Las funciones Port Forwarding y DMZ se trasladaron a [Port Forwarding](port_forwarding.md). La función Open Ports se trasladó a [Security](security.md).
+A partir del firmware v4.6, la página Firewall se dividió en dos. El reenvío de puertos y la DMZ se configuran en [Reenvío de puertos](port_forwarding.md), y los puertos abiertos se gestionan en [Seguridad](security.md).
 
 ---
 

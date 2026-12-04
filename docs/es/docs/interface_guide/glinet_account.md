@@ -1,6 +1,6 @@
 # Cuenta de GL.iNet {#glinet-account}
 
-**Nota**: Esta guía se aplica al firmware v4.10 y posteriores.
+**Nota**: Esta función se introdujo en el firmware v4.10.
 
 ---
 
@@ -44,7 +44,7 @@ Haga clic en **Go** en la esquina inferior derecha de la sección GoodCloud para
 
 ### GoodPAS {#goodpas}
 
-Haga clic en **Go** en la esquina inferior derecha de la sección GoodPAS para acceder a su página. Desde allí puede establecer una red segura entre su router de viaje y su red doméstica. Esto permite acceder de forma remota y sin interrupciones a la red doméstica, además de utilizar la dirección IP de su hogar para acceder a Internet. Para obtener más información, consulte [GoodPAS](./goodpas.md). En el firmware v4.10, esta sección se denomina AstroWarp en todos los modelos excepto el GL-MG1300; consulte [AstroWarp](./astrowarp.md).
+Haga clic en **Go** en la esquina inferior derecha de la sección GoodPAS para acceder a su página. Desde allí puede establecer una red segura entre su router de viaje y su red doméstica. Esto permite acceder de forma remota y sin interrupciones a la red doméstica, además de utilizar la dirección IP de su hogar para acceder a Internet. Para obtener más información, consulte [GoodPAS](./goodpas.md).
 
 ![goodpas 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/glinet_account/goodpas.png){class="glboxshadow"}
 

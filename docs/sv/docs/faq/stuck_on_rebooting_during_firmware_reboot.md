@@ -16,7 +16,7 @@ Kontrollera efter varje steg om problemet har lösts. Hoppa i så fall över åt
 
 5. Använd en annan webbläsare (t.ex. Chrome, Edge eller Safari) för att gå till `192.168.8.1`. Om omstarten lyckades omdirigeras du till routerns inloggningssida.
 
-6. Om du fortfarande inte kommer åt routerns webbadministrationspanel eller om routern inte fungerar korrekt kan du försöka återställa routern till fabriksinställningarna genom att följa [den här](repair_network_or_reset_firmware.md#reset-to-factory) guiden.
+6. Om du fortfarande inte kommer åt routerns webbadministrationspanel eller om routern inte fungerar korrekt kan du försöka återställa routern till fabriksinställningarna genom att följa [den här](repair_network_or_reset_firmware.md#factory-reset) guiden.
 
 ---
 

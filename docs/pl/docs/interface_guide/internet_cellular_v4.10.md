@@ -1,6 +1,6 @@
 # Połączenie z Internetem przez sieć komórkową (v4.10) {#connect-to-the-internet-via-cellular-v410}
 
-Treść tej strony dotyczy firmware w wersji v4.10 i nowszych. Jeśli urządzenie korzysta z innej wersji firmware, użyj poniższego selektora, aby przejść do odpowiedniego przewodnika.
+Ta strona dotyczy firmware w wersji v4.10 i nowszych. Jeśli urządzenie korzysta z innej wersji firmware, użyj poniższego selektora, aby przejść do odpowiedniego przewodnika.
 
 <div class="gl-link-select" data-label="Wersja firmware" data-placeholder="Firmware v4.10 i nowsze" markdown="1">
 

@@ -1,6 +1,12 @@
-# ペアレンタルコントロール（ファームウェア v4.9） {#parental-control-firmware-v49}
+# ペアレンタルコントロール {#parental-control}
 
-**注意**: このガイドはファームウェア v4.9 以降に適用されます。以前のバージョンについては [こちら](parental_control.md) をクリックしてください。
+このページはファームウェア v4.9 以降 を対象としています。お使いのデバイスのファームウェアが異なる場合は、下の一覧から該当するガイドを選択してください。
+
+<div class="gl-link-select" data-label="ファームウェアバージョン" data-placeholder="ファームウェア v4.9 以降" markdown="1">
+
+- [ファームウェア v4.8 以前](parental_control.md)
+
+</div>
 
 ---
 

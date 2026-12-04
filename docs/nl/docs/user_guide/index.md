@@ -1,5 +1,9 @@
 # Gebruikershandleidingen {#user-guide}
 
+**Opmerking**: Ga naar de Engelstalige pagina [Downloads](https://docs.gl-inet.com/router/en/4/downloads/) en selecteer je model als het in de lijst staat. Je kunt de volledige gebruikershandleiding als pdf downloaden en offline lezen.
+
+---
+
 ## Reisrouters en minirouters {#travel-mini-router}
 
 <div class="gl-product-row">

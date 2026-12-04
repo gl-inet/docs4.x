@@ -1,6 +1,6 @@
 # Port Ethernet {#ethernet-port}
 
-Treść tej strony dotyczy wersji firmware v4.7–v4.9. Jeśli urządzenie używa innej wersji firmware, użyj poniższego selektora, aby przejść do odpowiedniego przewodnika.
+Ta strona dotyczy firmware w wersji od v4.7 do v4.9. Jeśli urządzenie używa innej wersji firmware, użyj poniższego selektora, aby przejść do odpowiedniego przewodnika.
 
 <div class="gl-link-select" data-label="Wersja firmware" data-placeholder="Firmware v4.9 and earlier" markdown="1">
 

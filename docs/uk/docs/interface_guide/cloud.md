@@ -309,6 +309,32 @@ GoodCloud дає змогу:
 
 ![Список правил сповіщень](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/notifications6.png){class="glboxshadow"}
 
+## Оновлення прошивки {#upgrade-firmware}
+
+**Примітка**:
+
+1. Стандартні оновлення прошивки доступні лише для особистих облікових записів GoodCloud, що не входять до організації. Якщо на пристрої встановлено застарілу прошивку, але оновлення не відображаються, спробуйте вийти з організації та перевірити ще раз. Після виходу ваш обліковий запис буде вилучено з організації. Щоб знову приєднатися, потрібне нове запрошення.
+
+2. Завдання оновлення можна надсилати, навіть коли прив’язані пристрої не в мережі. Незаплановані оновлення виконуються, щойно пристрої підключаться до мережі. Заплановані оновлення виконуються в зазначений час, якщо пристрої в мережі. Інакше вони виконуються після повторного підключення пристроїв. Повторно надсилати завдання не потрібно.
+
+Прошивку пристроїв, прив’язаних до GoodCloud, можна оновлювати окремо або групами.
+
+У [GoodCloud](https://www.goodcloud.xyz){target="_blank"} відкрийте **Devices** -> **Bound Devices**. Біля версії прошивки кожного пристрою, для якого доступне оновлення, відобразиться значок оновлення з червоною крапкою.
+
+![upgrade firmware 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-1.png){class="glboxshadow"}
+
+Виберіть пристрої, які потрібно оновити, натисніть **Settings** і виберіть **Upgrade Firmware**.
+
+![upgrade firmware 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-2.png){class="glboxshadow"}
+
+У спливному вікні виберіть **Target Version** для кожного завдання. Щоб запланувати оновлення на пізніше, увімкніть **Scheduled Running** і вкажіть час виконання. Натисніть **Next**.
+
+![upgrade firmware 3](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-3.png){class="glboxshadow" width=700}
+
+Перевірте вибрані пристрої та версії прошивки, а потім натисніть **Apply**.
+
+![upgrade firmware 4](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-4.png){class="glboxshadow" width=700}
+
 ## З’єднання між мережами {#site-to-site}
 
 Див. [з’єднання між мережами через GoodCloud](../tutorials/goodcloud_site_to_site.md).
@@ -351,7 +377,7 @@ GoodCloud дає змогу:
 
     ![Хмарний сервіс вимкнено](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/disabled_cloud.png){class="glboxshadow"}
 
-??? "Для прошивки v4.7 і новіших версій"
+??? "Для прошивок від v4.7 до v4.9"
 
     Увійдіть у вебпанель адміністрування маршрутизатора та натисніть піктограму хмари у верхньому правому куті. У спливному вікні **Cloud Service** натисніть піктограму шестерні та виберіть **Disable**.
 
@@ -360,6 +386,16 @@ GoodCloud дає змогу:
     Після вимкнення інтерфейс матиме такий вигляд.
 
     ![Хмарний сервіс вимкнено](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/disabled_cloud_2.png){class="glboxshadow"}
+
+??? "Для прошивки v4.10 або новішої"
+
+    Увійдіть до вебпанелі адміністрування маршрутизатора й натисніть значок хмари вгорі праворуч. Відкриється сторінка **GL.iNet Account**.
+
+    ![disable cloud 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/4.10_disable_cloud_1.png){class="glboxshadow"}
+
+    Натисніть **Unbind**, щоб відв’язати маршрутизатор від облікового запису. Хмарний сервіс вимкнеться автоматично.
+
+    ![disable cloud 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/4.10_disable_cloud_2.png){class="glboxshadow"}
 
 ## Видалення облікового запису {#delete-account}
 

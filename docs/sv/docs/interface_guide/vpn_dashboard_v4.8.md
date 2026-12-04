@@ -1,6 +1,6 @@
 # VPN Dashboard (Firmware v4.8) {#vpn-dashboard-firmware-v48}
 
-Innehållet bygger på firmware v4.8.x. Använd väljaren för en annan version.
+Den här sidan gäller firmware v4.8. Använd väljaren för en annan version.
 
 <div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.8" markdown="1">
 

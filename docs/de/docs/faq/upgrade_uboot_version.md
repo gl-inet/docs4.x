@@ -74,6 +74,8 @@ Bitte befolgen Sie die untenstehenden Schritte, um die U-Boot-Aktualisierungssei
 
     ??? "macOS"
 
+        **Hinweis**: Die folgenden Schritte zeigen die Benutzeroberfläche von macOS Big Sur 11. Wählen Sie für andere macOS-Versionen beim [Apple Support](https://support.apple.com/guide/mac-help/mh11939/mac){target="_blank"} Ihre Version aus, um die passende Anleitung zu sehen.
+
         1. Klicken Sie oben links auf dem Bildschirm auf das **Apple**-Symbol und wählen Sie **System Preferences**.
 
             ![macos system preferences](https://static.gl-inet.com/docs/router/de/4/faq/upgrade_uboot_version/macos_system_preferences.png){class="glboxshadow"}
@@ -89,6 +91,20 @@ Bitte befolgen Sie die untenstehenden Schritte, um die U-Boot-Aktualisierungssei
         4. Geben Sie bei **IPv4 Address** `192.168.1.2`, bei **Subnet Mask** `255.255.255.0` und bei **Router** `192.168.1.1` ein und klicken Sie dann rechts unten auf die Schaltfläche Apply.
 
             ![macos ip manually](https://static.gl-inet.com/docs/router/de/4/faq/upgrade_uboot_version/macos_ip_manually_2.png){class="glboxshadow"}
+
+    ??? "Linux"
+
+        Die folgenden Schritte verwenden Ubuntu 24.04 LTS Desktop als Beispiel.
+
+        1. Öffnen Sie **Settings** -> **Network** und klicken Sie auf das Zahnradsymbol neben der Verbindung **Wired**.
+
+            ![linux ip manually 1](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/linux_ip_manually_1.png){class="glboxshadow"}
+
+        2. Wählen Sie die Registerkarte **IPv4** und stellen Sie **IPv4 Method** auf **Manual**. Tragen Sie unter **Addresses** für **Address** den Wert `192.168.1.2` und für **Netmask** den Wert `255.255.255.0` ein.
+
+            ![linux ip manually 2](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/linux_ip_manually_2.png){class="glboxshadow"}
+
+        3. Klicken Sie auf **Apply**. Deaktivieren Sie die kabelgebundene Verbindung und aktivieren Sie sie erneut, damit die Änderungen wirksam werden.
 
 4. **Verwenden Sie Google Chrome oder Microsoft Edge, um `http://192.168.1.1/uboot.html` aufzurufen**. Achten Sie darauf, die vollständige URL einzugeben, damit keine zwischengespeicherten Vorschläge auf eine falsche Adresse verweisen.
 

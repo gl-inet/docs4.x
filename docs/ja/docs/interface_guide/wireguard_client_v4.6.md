@@ -1,6 +1,6 @@
 # GL.iNet ルーターで WireGuard クライアントを設定する {#set-up-wireguard-client-on-glinet-routers}
 
-このページの内容はファームウェアv4.6以前に基づいています。デバイスで別のファームウェアバージョンを使用している場合は、次の選択メニューから対応するガイドへ切り替えてください。
+このページは、ファームウェア v4.6 以前に適用されます。デバイスで別のファームウェアバージョンを使用している場合は、次の選択メニューから対応するガイドへ切り替えてください。
 
 <div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.6 and earlier" markdown="1">
 

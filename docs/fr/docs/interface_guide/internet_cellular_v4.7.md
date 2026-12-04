@@ -1,6 +1,6 @@
 # Se connecter à Internet via le réseau cellulaire (v4.7 et versions antérieures) {#connect-to-the-internet-via-cellular-v47-and-earlier}
 
-Le contenu de cette page est basé sur les versions de firmware v4.7 et antérieures. Si votre appareil utilise une autre version de firmware, utilisez le sélecteur ci-dessous pour passer au guide correspondant.
+Cette page s’applique au firmware v4.7 et aux versions antérieures. Si votre appareil utilise une autre version de firmware, utilisez le sélecteur ci-dessous pour passer au guide correspondant.
 
 <div class="gl-link-select" data-label="Version du firmware" data-placeholder="Firmware v4.7 et versions antérieures" markdown="1">
 

@@ -1,6 +1,13 @@
 # Sous-réseau {#subnet}
 
-**Note** : Cette page est actuellement disponible sur Flint 4 (GL-BE14000) et sera déployée sur d'autres modèles avec le firmware v4.10.
+**Remarque** : la page Sous-réseau est disponible sur Flint 4 (GL-BE14000) avec le firmware v4.9. Elle a été déployée sur d’autres modèles avec le firmware v4.10. Si votre appareil utilise une autre version du firmware, sélectionnez le guide correspondant ci-dessous.
+
+<div class="gl-link-select" data-label="Version du firmware" data-placeholder="Firmware v4.10" markdown="1">
+
+- [Firmware v4.9 et versions antérieures](lan.md)
+- [Firmware v4.11 et versions ultérieures](lan_4.11.md)
+
+</div>
 
 ---
 

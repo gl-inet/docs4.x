@@ -5,6 +5,7 @@
 <div class="gl-link-select" data-label="Wersja oprogramowania sprzętowego" data-placeholder="Wersja v4.11 i nowsze" markdown="1">
 
 - [Wersja v4.9 i starsze](lan.md)
+- [Firmware v4.10](subnet.md)
 
 </div>
 

@@ -1,7 +1,6 @@
 # DNS {#dns}
 
-**注**：このページの内容は、ファームウェアv4.10以前に基づいています。
-
+**注**：このページは、ファームウェア v4.10 以前に適用されます。
 デバイスで別のファームウェアバージョンを使用している場合は、次のセレクターで対応するガイドに切り替えてください。
 
 <div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.10 and earlier" markdown="1">

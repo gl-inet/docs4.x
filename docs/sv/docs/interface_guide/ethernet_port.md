@@ -1,6 +1,6 @@
 # Ethernet Port {#ethernet-port}
 
-Innehållet på sidan bygger på firmwareversion v4.7-4.9. Om enheten kör en annan firmwareversion använder du väljaren nedan för att byta till motsvarande guide.
+Den här sidan gäller firmware från v4.7 till v4.9. Om enheten kör en annan firmwareversion använder du väljaren nedan för att byta till motsvarande guide.
 
 <div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.9 and earlier" markdown="1">
 

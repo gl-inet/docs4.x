@@ -6,33 +6,37 @@ Pour les modèles avec un trou de réinitialisation, utilisez une épingle, un t
 
 Assurez-vous que le routeur a complètement démarré avant d'effectuer une réinitialisation. **N'appuyez PAS** sur le bouton Reset immédiatement après la mise sous tension, car cela peut déclencher le mode failsafe U-Boot.
 
-## Réparer le réseau {#repair-network}
+## Réparation du réseau {#network-repair}
 
-Maintenez le bouton Reset enfoncé pendant **4 secondes**, puis relâchez-le pour effectuer une réinitialisation logicielle, ce qui peut réparer votre réseau.
+Cette opération redémarre l’interface Internet (WAN) et rétablit ses paramètres par défaut. Par exemple, si votre connexion WAN utilise Ethernet, le protocole repasse à DHCP et l’adresse IP statique, les identifiants PPPoE, le DNS personnalisé et les valeurs MTU sont effacés s’ils étaient configurés. Les paramètres Wi-Fi, VPN et les autres paramètres système sont conservés.
 
-Cette opération redémarre l'interface réseau et restaure l'interface Internet à ses paramètres par défaut, tout en conservant les paramètres Wi-Fi, les paramètres VPN, les paramètres système, etc.
+Maintenez le bouton Reset enfoncé pendant **4 secondes**, puis relâchez-le.
 
 **Remarque** :
 
-1. Si le Wi-Fi a été désactivé, une réinitialisation logicielle rétablira l'état activé par défaut du Wi-Fi.
+1. La connexion Internet en cours est interrompue. L’interface LAN et ses paramètres restent inchangés. Tout tunnel VPN utilisant la connexion WAN est déconnecté, que le routeur soit client ou serveur VPN. Les clients distants peuvent devoir se reconnecter une fois la connexion WAN rétablie. Si l’interface WAN obtient une nouvelle adresse IP, mettez à jour les clients VPN distants configurés avec une adresse IP fixe. Les clients utilisant DDNS peuvent mettre quelques minutes à se reconnecter.
+2. Les paramètres Wi-Fi sont conservés, mais le Wi-Fi est réactivé s’il était désactivé.
+3. Cette opération permet aussi de revenir rapidement du mode AP, Extender, WDS ou Bridge au mode Router.
 
-2. Une réinitialisation logicielle peut également être utilisée pour passer rapidement du mode non-routeur au mode routeur.
+## Réinitialisation d’usine {#factory-reset}
 
-## Réinitialiser aux paramètres d'usine {#reset-to-factory}
+Une réinitialisation d’usine efface la configuration utilisateur, les identifiants (y compris le mot de passe administrateur) et les journaux. L’appareil est rétabli dans son état d’origine.
 
-**Pour les modèles sans écran tactile**, la réinitialisation du firmware peut être effectuée de deux façons : via le bouton Reset ou le panneau d’administration web. Regardez cette vidéo ou suivez les étapes ci-dessous.
+**Sur les modèles sans écran tactile**, vous pouvez réinitialiser le firmware à l’aide du bouton Reset ou du panneau d’administration Web.
+
+Regardez la vidéo ou suivez les étapes ci-dessous.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/jguDqBWP-Fw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-1. Utiliser le mécanisme physique de réinitialisation (bouton ou trou de réinitialisation).
+- **Méthode 1 : utiliser le bouton ou l’orifice de réinitialisation**
 
     Maintenez le bouton Reset enfoncé (ou insérez une épingle dans le trou de réinitialisation) pendant **10 secondes**, puis relâchez-le pour réinitialiser le routeur aux paramètres d'usine. Toutes les données utilisateur seront effacées.
 
     **Remarque :** Si la réinitialisation d'usine ne fonctionne pas, vous devrez peut-être suivre le [tutoriel U-Boot](debrick.md) pour débricker votre routeur.
 
-2. Réinitialiser le firmware dans le panneau d'administration Web.
+- **Méthode 2 : réinitialiser le firmware depuis le panneau d’administration Web**
 
-    Connectez-vous au panneau d'administration Web de votre routeur, puis accédez à **SYSTEM -> Reset Firmware**. Cliquez sur le bouton pour réinitialiser le firmware.
+    Connectez-vous au panneau d'administration Web de votre routeur, puis accédez à **SYSTEM** -> **Reset Firmware**. Cliquez sur le bouton pour réinitialiser le firmware.
 
     **Remarque :** Tous vos paramètres et données actuels seront perdus. Le processus prendra environ 2 minutes. N'éteignez PAS le routeur pendant ce processus.
 

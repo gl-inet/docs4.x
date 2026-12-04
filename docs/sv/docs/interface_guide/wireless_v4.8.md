@@ -1,6 +1,6 @@
-# Wireless (firmware v4.8 och tidigare) {#wireless-firmware-v48-and-earlier}
+# Wireless {#wireless}
 
-Innehållet bygger på firmware v4.8.x och tidigare. Använd väljaren för en annan version.
+Den här sidan gäller firmware v4.8 och tidigare. Använd väljaren för en annan version.
 
 <div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.8 and earlier" markdown="1">
 

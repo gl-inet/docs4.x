@@ -1,8 +1,8 @@
 # Connettersi a Internet tramite rete cellulare (v4.10) {#connect-to-the-internet-via-cellular-v410}
 
-Il contenuto di questa pagina si basa sulle versioni firmware v4.10 e successive. Se il dispositivo usa una versione firmware diversa, usa il selettore seguente per passare alla guida corrispondente.
+Questa pagina si applica al firmware v4.10 e alle versioni successive. Se il dispositivo usa una versione firmware diversa, usa il selettore seguente per passare alla guida corrispondente.
 
-<div class="gl-link-select" data-label="Versione firmware" data-placeholder="Firmware v4.10 e successivi" markdown="1">
+<div class="gl-link-select" data-label="Versione firmware" data-placeholder="Firmware v4.10 e versioni successive" markdown="1">
 
 - [Firmware v4.8 - v4.9](internet_cellular.md)
 - [Firmware v4.7 e precedenti](internet_cellular_v4.7.md)

@@ -110,7 +110,7 @@ Befolgen Sie die folgenden Schritte, um die IP-Adresse des Routers zu prüfen.
 
     Einige Smartphones trennen die Verbindung zum Wi-Fi des Routers und verwenden stattdessen mobile Daten, wenn sie erkennen, dass der Router kein Internet hat. Wenn die Verbindung zum Router getrennt wird, ist jedoch kein Zugriff auf das web Admin Panel möglich.
 
-5. Wenn die oben genannten Schritte fehlschlagen, versuchen Sie, den Router über [Reset](repair_network_or_reset_firmware.md#reset-to-factory) auf die Werkseinstellungen zurückzusetzen.
+5. Wenn die bisherigen Schritte das Problem nicht lösen, versuchen Sie, [den Router auf die Werkseinstellungen zurückzusetzen](repair_network_or_reset_firmware.md#factory-reset).
 
 6. Wenn das Zurücksetzen nicht funktioniert, versuchen Sie [Unbrick via U-Boot](debrick.md).
 

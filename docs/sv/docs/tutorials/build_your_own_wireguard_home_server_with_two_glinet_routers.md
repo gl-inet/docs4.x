@@ -26,17 +26,16 @@ I följande steg används GL-MT6000 (Flint 2) och GL-MT3000 (Beryl AX) som exemp
 
 Kontrollera först att GL-MT6000 har en offentlig IP-adress på WAN-sidan så att den kan nås globalt. Annars kan reseroutern inte upprätta en VPN-anslutning till den när du reser.
 
-Kontrollera den offentliga IP-adressen genom att öppna en webbläsare och ange [what is my ip](https://whatismyipaddress.com/){target="_blank"} i adressfältet.
+Kontrollera den offentliga IP-adressen genom att öppna en webbläsare och ange [ipcheck.ing](https://ipcheck.ing/){target="_blank"} i adressfältet.
 
-![whatismyip](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/whatismyip.jpg){class="glboxshadow"}
+![ipcheck](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/ipcheck.png){class="glboxshadow"}
 
 Din offentliga IP-adress visas. Om den stämmer överens med WAN-IP-adressen som internetleverantören har tilldelat GL-MT6000 har du en offentlig IP-adress.
 
-Om du inte har en offentlig IP-adress kan du prova följande metoder.
+Om du saknar en offentlig IP-adress kan du prova följande lösningar.
 
-1. Om du har en primär router loggar du in på den och kontrollerar om den får en offentlig IP-adress från internetleverantören.
-2. Be internetleverantören om en offentlig IP-adress. Det kan tillkomma en avgift.
-3. Om de två metoderna ovan inte fungerar, till exempel om nätverket ligger bakom CGNAT, kan du prova vår SD-WAN-lösning [AstroWarp](../interface_guide/astrowarp.md){target="_blank"}.
+1. Om det finns en annan router uppströms från servern, till exempel din huvudrouter, loggar du in på den och kontrollerar om internetleverantören tilldelar den en offentlig IP-adress.
+2. Be internetleverantören tilldela dig en offentlig IP-adress. Det kan tillkomma en avgift.
 
 ### Kontrollera om portvidarebefordran krävs {#check-if-port-forwarding-is-required}
 
@@ -68,7 +67,7 @@ Om du inte har en offentlig IP-adress kan du prova följande metoder.
 
     Exempel: En TP-Link-router används som primär hemrouter.
 
-    Anslut till hemrouterns Wi-Fi eller LAN. Logga sedan in på webbadministrationspanelen. Kontrollera WAN-IP-adressen som routern får från internetleverantören. I bilden nedan är den offentliga IP-adressen **42.200.00.00**.
+    Anslut till hemrouterns Wi-Fi eller LAN. Logga sedan in på webbadministrationspanelen. Kontrollera WAN-IP-adressen som routern får från internetleverantören. I bilden nedan är den offentliga IP-adressen **42.200.00.00** (delvis maskerad).
 
     ![tp_home](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/tp_home.png){class="glboxshadow"}
 
@@ -76,7 +75,7 @@ Om du inte har en offentlig IP-adress kan du prova följande metoder.
 
     Konfigurera sedan portvidarebefordran på den primära routern för GL.iNet-routern.
 
-    1. Gå till “Advanced”, klicka på “virtual Server” och sedan på “Add”.
+    1. Gå till “Advanced”, klicka på “Virtual Server” och sedan på “Add”.
 
     2. Internal IP (Device IP): IP-adressen som har tilldelats GL.iNet-routern. Du hittar den i TP-Link-routerns klientlista.
 
@@ -147,7 +146,7 @@ Om du inte har en offentlig IP-adress kan du prova följande metoder.
 
     När du har lagt till en profil och klickat på **Apply** blir konfigurationen tillgänglig som QR-kod, klartext eller en nedladdningsbar `.conf`-fil.
 
-    - **QR-kod** – Skanna koden i WireGuard-appen för att importera en vanlig WireGuard-profil. Om du har aktiverat obfuskering använder du AmneziaWG-appen eller en annan klient med stöd för AmneziaWG-obfuskering.
+    - **QR-kod** – Skanna QR-koden med WireGuard-appen för att importera en standardprofil. Om du har aktiverat obfuskering använder du AmneziaWG eller en app som stöder det.
 
         ![klientkonfiguration som QR-kod](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/download_config_qrcode.png){class="glboxshadow"}
 
@@ -219,7 +218,7 @@ Gå till **VPN Dashboard**. Där visas att klienten är ansluten till servern me
 
 ![clientup](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgclientup.jpg){class="glboxshadow"}
 
-Logga in igen på webbadministrationspanelen för GL-MT6000 (WireGuard-servern) och gå till **VPN** -> **WireGuard Server** (eller **VPN** -> **VPN Dashboard** om du använder firmware v.4.7 eller tidigare). Där visas även anslutningsstatusen, som anger att klienten är ansluten.
+Logga in igen på webbadministrationspanelen för GL-MT6000 (WireGuard-servern) och gå till **VPN** -> **WireGuard Server** (eller **VPN** -> **VPN Dashboard** om du använder firmware v4.7 eller tidigare). Där visas även anslutningsstatusen, som anger att klienten är ansluten.
 
 ![servercon](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgservercon-4.8.png){class="glboxshadow"}
 <small>(Sidan WireGuard Server i FW v4.8)</small>

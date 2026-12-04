@@ -1,6 +1,6 @@
 # Via een mobiel netwerk verbinding maken met internet (v4.7 en ouder) {#connect-to-the-internet-via-cellular-v47-and-earlier}
 
-De inhoud van deze pagina is gebaseerd op firmwareversie v4.7 en ouder. Als je apparaat een andere firmwareversie gebruikt, selecteer je hieronder de bijbehorende handleiding.
+Deze pagina geldt voor firmware v4.7 en ouder. Als je apparaat een andere firmwareversie gebruikt, selecteer je hieronder de bijbehorende handleiding.
 
 <div class="gl-link-select" data-label="Firmwareversie" data-placeholder="Firmware v4.7 en ouder" markdown="1">
 

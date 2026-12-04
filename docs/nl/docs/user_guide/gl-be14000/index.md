@@ -59,7 +59,7 @@ Configureer je Flint 4 met een van de ondersteunde methoden voor internetverbind
 
     1. Plaats een compatibele 10G SFP+-transceiver in de SFP+-poort van Flint 4 en verbind deze vervolgens met de glasvezeluplink van je internetprovider.
     2. Flint 4 probeert automatisch via DHCP netwerkparameters (IP-adres, gateway en DNS) te verkrijgen. Als je internetprovider PPPoE of statische IP-adressering vereist, pas je de instellingen van de WAN-verbinding in het webbeheerpaneel dienovereenkomstig aan.
-    3. Zodra de internetverbinding tot stand is gebracht, wordt het gedeelte Ethernet op de startpagina van het touchscreen blauw (actief). Tik op het touchscreen op Ethernet of meld je aan bij het webbeheerpaneel om de verbindingsgegevens te bekijken.
+    3. Zodra Flint 4 verbinding met internet heeft, wordt het gedeelte Ethernet op de startpagina van het touchscreen blauw (actief). Tik op het touchscreen op Ethernet of meld je aan bij het webbeheerpaneel om de verbindingsgegevens te bekijken.
 
 === "Ethernet (RJ45)"
 
@@ -67,7 +67,7 @@ Configureer je Flint 4 met een van de ondersteunde methoden voor internetverbind
 
     1. Sluit de WAN-poort van Flint 4 met een Ethernet-kabel aan op een upstream apparaat, zoals een internetmodem, netwerkswitch of Ethernet-wandaansluiting.
     2. Flint 4 probeert automatisch via DHCP netwerkparameters (IP-adres, gateway en DNS) te verkrijgen. Als je internetprovider PPPoE of statische IP-adressering vereist, pas je de instellingen van de WAN-verbinding in het webbeheerpaneel dienovereenkomstig aan.
-    3. Zodra de internetverbinding tot stand is gebracht, wordt het gedeelte Ethernet op de startpagina van het touchscreen blauw (actief). Tik op het touchscreen op Ethernet of meld je aan bij het webbeheerpaneel om de verbindingsgegevens te bekijken.
+    3. Zodra Flint 4 verbinding met internet heeft, wordt het gedeelte Ethernet op de startpagina van het touchscreen blauw (actief). Tik op het touchscreen op Ethernet of meld je aan bij het webbeheerpaneel om de verbindingsgegevens te bekijken.
 
 === "Repeater"
 
@@ -76,16 +76,16 @@ Configureer je Flint 4 met een van de ondersteunde methoden voor internetverbind
     1. Tik op het touchscreen op **Repeater**. Het apparaat scant vervolgens naar beschikbare Wi-Fi-netwerken.
     2. Selecteer het Wi-Fi-netwerk dat je met Flint 4 wilt uitbreiden.
     3. Voer het wachtwoord in en tik op **Apply**.
-    4. Zodra de internetverbinding tot stand is gebracht, wordt het gedeelte Repeater op de startpagina van het touchscreen blauw (actief). Tik op het touchscreen op Repeater of meld je aan bij het webbeheerpaneel om de verbindingsgegevens te bekijken.
+    4. Zodra Flint 4 verbinding met internet heeft, wordt het gedeelte Repeater op de startpagina van het touchscreen blauw (actief). Tik op het touchscreen op Repeater of meld je aan bij het webbeheerpaneel om de verbindingsgegevens te bekijken.
 
 === "Tethering"
 
     ![Tethering Connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/internet/be14000_tethering.png){class="glboxshadow"}
 
-    1. Sluit een mobiel apparaat, zoals een smartphone, met een USB-kabel aan op de USB-poort van Flint 4.
+    1. Sluit een mobiel apparaat, zoals een smartphone, met een USB-datakabel aan op de USB-A- of USB-C-poort van Flint 4.
     2. Ga op je mobiele apparaat naar Settings en schakel **USB Tethering** of **Personal Hotspot** in. Tik op een iPhone op **Trust This Device** als daarom wordt gevraagd.
     3. Selecteer op het touchscreen van Flint 4 **Tethering** en tik op **Connect**. De router maakt vervolgens verbinding met je apparaat.
-    4. Zodra de internetverbinding tot stand is gebracht, wordt het gedeelte Tethering op de startpagina van het touchscreen blauw (actief). Tik op het touchscreen op Tethering of meld je aan bij het webbeheerpaneel om de verbindingsgegevens te bekijken.
+    4. Zodra Flint 4 verbinding met internet heeft, wordt het gedeelte Tethering op de startpagina van het touchscreen blauw (actief). Tik op het touchscreen op **Tethering** of meld je aan bij het webbeheerpaneel om de verbindingsgegevens te bekijken.
 
     **Opmerking**: controleer bij een mislukte verbinding of je een voedingsadapter van 12V/4A gebruikt. Bij onvoldoende voeding kan de USB-poort het aangesloten apparaat mogelijk niet goed van stroom voorzien. Herhaal vervolgens de bovenstaande stappen of meld je aan bij het webbeheerpaneel om de status van de Tethering-verbinding te controleren.
 
@@ -94,7 +94,7 @@ Configureer je Flint 4 met een van de ondersteunde methoden voor internetverbind
     ![cellular connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/internet/be14000_cellular.png){class="glboxshadow"}
 
     1. Sluit een mobiele modem of USB-dongle aan op de USB-poort van Flint 4. Hiermee kun je de internetverbinding van een USB-modem delen met alle verbonden apparaten.
-    2. Zodra de internetverbinding tot stand is gebracht, wordt het gedeelte Cellular op de startpagina van het touchscreen blauw (actief). Tik op het touchscreen op Cellular of meld je aan bij het webbeheerpaneel om de verbindingsgegevens te bekijken.
+    2. Zodra Flint 4 verbinding met internet heeft, wordt het gedeelte Cellular op de startpagina van het touchscreen blauw (actief). Tik op het touchscreen op Cellular of meld je aan bij het webbeheerpaneel om de verbindingsgegevens te bekijken.
 
 ---
 

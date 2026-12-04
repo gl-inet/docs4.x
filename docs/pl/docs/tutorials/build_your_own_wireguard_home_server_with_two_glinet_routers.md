@@ -26,17 +26,16 @@ W poniższych krokach jako przykłady wykorzystamy GL-MT6000 (Flint 2) i GL-MT30
 
 Najpierw upewnij się, że GL-MT6000 ma publiczny adres IP po stronie WAN, aby był dostępny globalnie. W przeciwnym razie router podróżny nie będzie mógł nawiązać połączenia VPN podczas podróży.
 
-Aby sprawdzić, czy masz publiczny adres IP, otwórz przeglądarkę internetową i wpisz [what is my ip](https://whatismyipaddress.com/){target="_blank"} w pasku adresu.
+Aby sprawdzić, czy masz publiczny adres IP, otwórz przeglądarkę internetową i wpisz [ipcheck.ing](https://ipcheck.ing/){target="_blank"} w pasku adresu.
 
-![whatismyip](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/whatismyip.jpg){class="glboxshadow"}
+![ipcheck](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/ipcheck.png){class="glboxshadow"}
 
 Pokaże Twój publiczny adres IP. Jeśli zgadza się z adresem IP WAN dostarczonym przez Twojego dostawcę internetu dla GL-MT6000, masz publiczny adres IP.
 
-Jeśli nie masz publicznego adresu IP, oto kilka metod dla Ciebie.
+Jeśli nie masz publicznego adresu IP, możesz skorzystać z poniższych rozwiązań.
 
-1. Jeśli masz router główny, zaloguj się do niego i sprawdź, czy otrzymuje publiczny adres IP od dostawcy internetu.
-2. Poproś swojego dostawcę internetu o publiczny adres IP. Może to wymagać dodatkowej opłaty.
-3. Jeśli powyższe dwie metody nie działają (np. sieć znajduje się za CGNAT), możesz wypróbować nasze rozwiązanie SD-WAN [AstroWarp](../interface_guide/astrowarp.md){target="_blank"}.
+1. Jeśli przed serwerem w sieci znajduje się inny router, na przykład router główny, zaloguj się do jego panelu i sprawdź, czy dostawca internetu przydziela mu publiczny adres IP.
+2. Poproś dostawcę internetu o przydzielenie publicznego adresu IP. Może się to wiązać z dodatkową opłatą.
 
 ### Sprawdź, czy wymagane jest przekierowanie portów {#check-if-port-forwarding-is-required}
 
@@ -68,7 +67,7 @@ Jeśli nie masz publicznego adresu IP, oto kilka metod dla Ciebie.
 
     Przykład: Router TP-Link jako Twój domowy router główny.
 
-    Podłącz się do Wi-Fi lub LAN routera domowego. Następnie zaloguj się do panelu administracyjnego. Sprawdź adres IP WAN, który otrzymuje od Twojego ISP. Na poniższym obrazku widać, że Twój publiczny IP to **42.200.00.00**.
+    Podłącz się do Wi-Fi lub LAN routera domowego. Następnie zaloguj się do panelu administracyjnego. Sprawdź adres IP WAN, który otrzymuje od Twojego ISP. Na poniższej ilustracji publiczny adres IP to **42.200.00.00** (częściowo ukryty).
 
     ![tp_home](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/tp_home.png){class="glboxshadow"}
     
@@ -76,11 +75,11 @@ Jeśli nie masz publicznego adresu IP, oto kilka metod dla Ciebie.
 
     Następnie skonfiguruj przekierowanie portów na routerze głównym dla routera GL.iNet.
 
-    1. Przejdź do "Advanced" i kliknij "virtual Server", następnie "Add".
+    1. Przejdź do "Advanced" i kliknij "Virtual Server", następnie "Add".
     
     2. Internal IP (Device IP): To jest adres IP przypisany routerowi GL.iNet, możesz go znaleźć na liście klientów TP-Link
     
-    3. External/Internal port:  Proszę wypełnić obie jako "51820"
+    3. External/Internal port: Wpisz "51820" w obu polach.
     
     4. Protocol:  Możesz wybrać "All or UDP or TCP/UDP"
 
@@ -147,7 +146,7 @@ Jeśli nie masz publicznego adresu IP, oto kilka metod dla Ciebie.
 
     Po dodaniu profilu i kliknięciu **Apply** router udostępnia konfigurację jako kod QR, zwykły tekst lub plik `.conf` do pobrania.
 
-    - **Kod QR**: Zeskanuj kod w aplikacji WireGuard, aby zaimportować standardowy profil WireGuard. Jeśli włączono maskowanie, użyj aplikacji AmneziaWG lub innego klienta obsługującego maskowanie AmneziaWG.
+    - **Kod QR**: Zeskanuj kod QR w aplikacji WireGuard, aby zaimportować standardowy profil. Jeśli włączono maskowanie, użyj AmneziaWG lub aplikacji, która je obsługuje.
 
         ![client configuration qrcode](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/download_config_qrcode.png){class="glboxshadow"}
 
@@ -219,7 +218,7 @@ Przejdź do **VPN Dashboard** i zobaczysz, że Twój klient łączy się z serwe
 
 ![clientup](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgclientup.jpg){class="glboxshadow"}
 
-Zaloguj się z powrotem do panelu administracyjnego GL-MT6000 (serwera WireGuard), przejdź do **VPN** -> **WireGuard Server** (lub przejdź do **VPN** -> **VPN Dashboard**, jeśli używasz oprogramowania v.4.7 i wcześniejszych), a także zobaczysz status połączenia, wskazujący, że klient jest połączony.
+Zaloguj się ponownie do panelu administracyjnego GL-MT6000 (serwera WireGuard) i przejdź do **VPN** -> **WireGuard Server**. Jeśli korzystasz z firmware v4.7 lub wcześniejszego, przejdź do **VPN** -> **VPN Dashboard**. Stan połączenia wskaże, czy klient jest połączony.
 
 ![servercon](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgservercon-4.8.png){class="glboxshadow"}
 <small>(Strona WireGuard Server w FW v4.8)</small>

@@ -1,6 +1,6 @@
-# Sans fil (firmware v4.8 et versions antérieures) {#wireless-firmware-v48-and-earlier}
+# Sans fil {#wireless}
 
-Le contenu de cette page est basé sur la version de firmware v4.8.x et les versions antérieures. Si votre appareil utilise une autre version de firmware, utilisez le sélecteur ci-dessous pour passer au guide correspondant.
+Cette page s’applique au firmware v4.8 et aux versions antérieures. Si votre appareil utilise une autre version de firmware, utilisez le sélecteur ci-dessous pour passer au guide correspondant.
 
 <div class="gl-link-select" data-label="Version du firmware" data-placeholder="Firmware v4.8 et versions antérieures" markdown="1">
 

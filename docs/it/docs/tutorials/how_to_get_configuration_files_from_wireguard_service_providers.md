@@ -58,6 +58,35 @@
 
     <iframe width="560" height="315" src="https://www.youtube.com/embed/Fc7NTdQ9QFo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+??? "PureVPN"
+    ### PureVPN {#purevpn}
+
+    [Sito ufficiale](https://billing.purevpn.com/aff.php?aff=35535){target="_blank"}
+
+    Fai riferimento a [questa guida](https://support.purevpn.com/router/how-to-setup-purevpn-on-glinet-router){target="_blank"} oppure ai passaggi seguenti per ottenere manualmente il file di configurazione PureVPN.
+
+    1. Accedi con il tuo account alla [PureVPN Member Area](https://my.puremember.com/){target="_blank"}. Dopo l'accesso, fai clic su **Manual Configuration** nel menu a sinistra.
+
+        ![purevpn manual1](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/purevpn/purevpn-manual-1.png){class="glboxshadow"}
+
+    2. Seleziona la città di destinazione e fai clic su **Download** sulla destra.
+
+        ![purevpn manual2](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/purevpn/purevpn-manual-2.png){class="glboxshadow"}
+
+    3. Nella finestra pop-up, seleziona **WireGuard** come protocollo.
+
+        ![purevpn manual3](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/purevpn/purevpn-manual-3.png){class="glboxshadow"}
+
+    4. Seleziona **Linux** come tipo di dispositivo, quindi fai clic su **Generate Configuration**. Il file di configurazione verrà scaricato sul tuo dispositivo locale.
+
+        ![purevpn manual4](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/purevpn/purevpn-manual-4.png){class="glboxshadow"}
+
+        **Nota**: La configurazione WireGuard scade dopo 30 minuti. Attiva la connessione entro il periodo di validità. In caso contrario, dovrai generarne una nuova.
+
+    5. Poi continua seguendo [questa guida](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) per completare la configurazione.
+
+    Riferimento: [How to set up PureVPN on GL.iNet router](https://support.purevpn.com/router/how-to-setup-purevpn-on-glinet-router){target="_blank"}
+
 ??? "Surfshark"
     ### Surfshark {#surfshark}
 
@@ -85,6 +114,46 @@
 
     6. Poi continua seguendo [questa guida](../interface_guide/wireguard_client.md#set-up-surfshark).
 
+??? "Windscribe"
+    ### Windscribe {#windscribe}
+
+    [Sito ufficiale](https://windscribe.com/yo/1u2h9ndl){target="_blank"}
+
+    1. Accedi al tuo account Windscribe [qui](https://windscribe.com/login?auth_required){target="_blank"}, poi apri il [WireGuard Config Generator](https://windscribe.com/getconfig/wireguard){target="_blank"}.
+
+    2. Seleziona la posizione del server e la porta che vuoi usare, poi fai clic su **Download Config**.
+
+        ![windscribe WireGuard Config Generator](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/windscribe/windscribe_01.jpg){class="glboxshadow"}
+
+    3. Continua seguendo [questa guida](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers).
+
+??? "X-VPN"
+    ### X-VPN {#x-vpn}
+
+    [Sito ufficiale](https://xvpn.io/go?aff_id=nk5bu995){target="_blank"}
+
+    X-VPN è integrato nei router GL.iNet a partire dal firmware v4.11.
+
+    Se il router esegue il firmware v4.11 o successivo, puoi accedere a X-VPN direttamente dal pannello di amministrazione web GL.iNet usando un token di accesso. Fai clic [qui](../interface_guide/wireguard_client.md#set-up-x-vpn) per i dettagli.
+
+    Se il router esegue un firmware precedente alla v4.11 o vuoi scaricare manualmente un file di configurazione X-VPN, segui i passaggi seguenti.
+
+    1. [Accedi](https://xvpn.io/login){target="_blank"} a X-VPN, quindi vai a **VPN** -> **VPN on Router**.
+
+        ![xvpn wg config](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/xvpn/xvpn1.png){class="glboxshadow"}
+
+    2. Sul lato destro, individua **Step 1** e seleziona **WireGuard** come protocollo.
+
+        ![xvpn wg config](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/xvpn/xvpn2.png){class="glboxshadow"}
+
+    3. In **Step 2**, scegli la **Region** e la **State/City** che preferisci, quindi fai clic sul pulsante **Search**.
+
+        ![xvpn wg config](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/xvpn/xvpn3.png){class="glboxshadow"}
+
+    4. Nei risultati della ricerca, fai clic sul pulsante di download per ottenere il file di configurazione del server desiderato.
+
+    Poi continua seguendo [questa guida](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers).
+
 ??? "AirVPN"
     ### AirVPN {#airvpn}
 
@@ -103,6 +172,31 @@
         ![airvpn select server](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/airvpn/airvpn_select_server.png){class="glboxshadow" width="600"}
 
     4. Poi continua seguendo [questa guida](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers).
+
+??? "Amnezia"
+    ### Amnezia {#amnezia}
+
+    [Sito ufficiale](https://amnezia.org/){target="_blank"}
+
+    Per configurare una VPN Amnezia su un router GL.iNet è necessario il supporto del protocollo AmneziaWG. Assicurati che il router usi il firmware v4.9 o successivo, poi segui i passaggi qui sotto.
+
+    1. Accedi al [pannello Amnezia Premium](https://cp.amnezia.org/en/login){target="_blank"} usando la tua chiave di abbonamento attiva (**Subscription Key**).
+
+        ![amnezia1](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/amnezia/amnazia1.png){class="glboxshadow"}
+
+    2. Nel pannello di Amnezia, vai su **Connection Assets** -> **Configuration Files**. Fai clic su **Open** a destra.
+
+        ![amnezia2](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/amnezia/amnazia2.png){class="glboxshadow"}
+
+    3. Seleziona il Paese in cui si trova il server VPN, poi fai clic sul pulsante di download a destra.
+
+        ![amnezia3](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/amnezia/amnazia3.png){class="glboxshadow"}
+
+    4. Nella finestra popup, seleziona il Paese da cui ti connetti e fai clic su **Yes** per scaricare il file di configurazione corrispondente sul dispositivo.
+
+        ![amnezia4](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/amnezia/amnazia4.png){class="glboxshadow"}
+
+    5. Segui la [guida alla configurazione manuale del client WireGuard](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) per caricare il file di configurazione e connetterti.
 
 ??? "Astrill"
     ### Astrill {#astrill}
@@ -198,35 +292,6 @@
     Se usi [Proton VPN](https://go.getproton.me/aff_c?offer_id=26&aff_id=1612){target="_blank"}, segui la guida [qui](https://protonvpn.com/support/wireguard-configurations/){target="_blank"} per generare il file di configurazione WireGuard.
 
     Poi continua seguendo [questa guida](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers).
-
-??? "PureVPN"
-    ### PureVPN {#purevpn}
-
-    [Sito ufficiale](https://billing.purevpn.com/aff.php?aff=35535){target="_blank"}
-
-    Fai riferimento a [questa guida](https://support.purevpn.com/router/how-to-setup-purevpn-on-glinet-router){target="_blank"} oppure ai passaggi seguenti per ottenere manualmente il file di configurazione PureVPN.
-
-    1. Accedi con il tuo account alla [PureVPN Member Area](https://my.puremember.com/){target="_blank"}. Dopo l'accesso, fai clic su **Manual Configuration** nel menu a sinistra.
-
-        ![purevpn manual1](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/purevpn/purevpn-manual-1.png){class="glboxshadow"}
-
-    2. Seleziona la città di destinazione e fai clic su **Download** sulla destra.
-
-        ![purevpn manual2](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/purevpn/purevpn-manual-2.png){class="glboxshadow"}
-
-    3. Nella finestra pop-up, seleziona **WireGuard** come protocollo.
-
-        ![purevpn manual3](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/purevpn/purevpn-manual-3.png){class="glboxshadow"}
-
-    4. Seleziona **Linux** come tipo di dispositivo, quindi fai clic su **Generate Configuration**. Il file di configurazione verrà scaricato sul tuo dispositivo locale.
-
-        ![purevpn manual4](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/purevpn/purevpn-manual-4.png){class="glboxshadow"}
-
-        **Nota**: La configurazione WireGuard scade dopo 30 minuti. Attiva la connessione entro il periodo di validità. In caso contrario, dovrai generarne una nuova.
-
-    5. Poi continua seguendo [questa guida](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) per completare la configurazione.
-
-    Riferimento: [How to set up PureVPN on GL.iNet router](https://support.purevpn.com/router/how-to-setup-purevpn-on-glinet-router){target="_blank"}
 
 ??? "SpiderVPN"
     ### SpiderVPN {#spidervpn}
@@ -345,12 +410,33 @@
 
     Riferimento: [How to Add a VPN Safe WireGuard Config to a GL.iNet Router](https://www.youtube.com/watch?v=W-ycLZPeygA&list=PLY3TuHSEidyQ&index=12){target="_blank"}
 
+??? "VPNUK"
+    ### VPNUK {#vpnuk}
+
+    [Sito ufficiale](https://www.vpnuk.net/){target="_blank"}
+
+    1. Accedi a [WireGuard Config Manager](https://clientcp.vpnuk.info/vpnuk/clients/wireguard_v2.php){target="_blank"} con il nome utente e la password del tuo account VPNUK attivo.
+
+        ![vpnuk1](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/vpnuk/vpnuk1.png){class="glboxshadow"}
+
+    2. Fai clic su **Add New Config** in basso per generare un file di configurazione WireGuard®.
+
+        ![vpnuk2](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/vpnuk/vpnuk2.png){class="glboxshadow"}
+
+    3. Il sistema recupera il file di configurazione WireGuard® dal server VPNUK. Fai clic su **Download** a destra per scaricarlo. Per connetterti tramite l’app WireGuard, fai clic su **QR** e scansiona il codice con l’app.
+
+        ![vpnuk3](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/vpnuk/vpnuk3.png){class="glboxshadow"}
+
+    4. Segui la [guida alla configurazione manuale del client WireGuard](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) per caricare il file di configurazione e connetterti.
+
+    Riferimento [Configurare WireGuard® di VPNUK sui router GL.iNet](https://www.vpnuk.net/setup-wireguard-vpn-on-glinet-routers/){target="_blank"}
+
 ??? "VPN Unlimited(KeepSolid)"
     ### VPN Unlimited(KeepSolid) {#vpn-unlimitedkeepsolid}
 
-    [Sito ufficiale](https://keepsolid.g2afse.com/click?pid=270&offer_id=7){target="_blank"}
+    [Sito ufficiale](https://www.vpnunlimited.com/){target="_blank"}
 
-    1. Se usi [VPN Unlimited](https://keepsolid.g2afse.com/click?pid=270&offer_id=7){target="_blank"}, accedi al tuo [User Office](https://my.keepsolid.com/){target="_blank"} > seleziona l'applicazione VPN Unlimited® > fai clic su **Manage**.
+    1. Se usi [VPN Unlimited](https://www.vpnunlimited.com/){target="_blank"}, accedi al tuo [User Office](https://my.keepsolid.com/){target="_blank"} > seleziona l'applicazione VPN Unlimited® > fai clic su **Manage**.
 
         ![vpn unlimited setup on gl.inet router](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/vpnunlimited/01.jpg){class="glboxshadow"}
 
@@ -381,46 +467,6 @@
     4. Poi continua seguendo [questa guida](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers).
 
     Riferimento: [How to Configure WireGuard Client on GLiNet Router](https://www.vpnunlimited.com/help/manuals/wireguard-setup-on-glinet-router){target="_blank"}
-
-??? "Windscribe"
-    ### Windscribe {#windscribe}
-
-    [Sito ufficiale](https://windscribe.com/yo/1u2h9ndl){target="_blank"}
-
-    1. Accedi al tuo account Windscribe [qui](https://windscribe.com/login?auth_required){target="_blank"}, poi apri il [WireGuard Config Generator](https://windscribe.com/getconfig/wireguard){target="_blank"}.
-
-    2. Seleziona la posizione del server e la porta che vuoi usare, poi fai clic su **Download Config**.
-
-        ![windscribe WireGuard Config Generator](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/windscribe/windscribe_01.jpg){class="glboxshadow"}
-
-    3. Continua seguendo [questa guida](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers).
-
-??? "X-VPN"
-    ### X-VPN {#x-vpn}
-
-    [Sito ufficiale](https://xvpn.io/go?aff_id=nk5bu995){target="_blank"}
-
-    X-VPN è integrato nei router GL.iNet a partire dal firmware v4.11.
-
-    Se il router esegue il firmware v4.11 o successivo, puoi accedere a X-VPN direttamente dal pannello di amministrazione web GL.iNet usando un token di accesso. Fai clic [qui](../interface_guide/wireguard_client.md#set-up-x-vpn) per i dettagli.
-
-    Se il router esegue un firmware precedente alla v4.11 o vuoi scaricare manualmente un file di configurazione X-VPN, segui i passaggi seguenti.
-
-    1. [Accedi](https://xvpn.io/login){target="_blank"} a X-VPN, quindi vai a **VPN** -> **VPN on Router**.
-
-        ![xvpn wg config](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/xvpn/xvpn1.png){class="glboxshadow"}
-
-    2. Sul lato destro, individua **Step 1** e seleziona **WireGuard** come protocollo.
-
-        ![xvpn wg config](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/xvpn/xvpn2.png){class="glboxshadow"}
-
-    3. In **Step 2**, scegli la **Region** e la **State/City** che preferisci, quindi fai clic sul pulsante **Search**.
-
-        ![xvpn wg config](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/xvpn/xvpn3.png){class="glboxshadow"}
-
-    4. Nei risultati della ricerca, fai clic sul pulsante di download per ottenere il file di configurazione del server desiderato.
-
-    Poi continua seguendo [questa guida](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers).
 
 ??? "12VPX"
     ### 12VPX {#12vpx}

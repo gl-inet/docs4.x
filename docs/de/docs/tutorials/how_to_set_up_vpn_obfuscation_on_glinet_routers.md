@@ -159,7 +159,7 @@ Nehmen Sie StarVPN als Beispiel.
 
     Folgen Sie anschließend den nachstehenden Schritten, um den VPN-Client einzurichten.
 
-### VPN-Client einrichten {#set-up-vpn-client_1}
+### VPN-Client einrichten {#using-a-single-glinet-router-set-up-vpn-client}
 
 1. Melden Sie sich am Web-Admin-Panel des Brume 3 an.
 

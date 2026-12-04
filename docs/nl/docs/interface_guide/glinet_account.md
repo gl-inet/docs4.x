@@ -1,6 +1,6 @@
 # GL.iNet Account {#glinet-account}
 
-**Opmerking**: deze handleiding geldt voor firmware v4.10 en hoger.
+**Opmerking**: deze functie is geïntroduceerd in firmware v4.10.
 
 ---
 
@@ -44,7 +44,7 @@ Klik rechtsonder in het gedeelte GoodCloud op **Go** om het GoodCloud-platform t
 
 ### GoodPAS {#goodpas}
 
-Klik rechtsonder in het gedeelte GoodPAS op **Go** om de pagina GoodPAS te openen. Daar kun je een beveiligd netwerk tussen je reisrouter en thuisnetwerk tot stand brengen. Dit biedt naadloze externe toegang tot je thuisnetwerk en internettoegang via je thuis-IP. Raadpleeg [GoodPAS](./goodpas.md) voor meer informatie. In firmware v4.10 heet dit gedeelte AstroWarp op andere modellen dan GL-MG1300; raadpleeg [AstroWarp](./astrowarp.md).
+Klik rechtsonder in het gedeelte GoodPAS op **Go** om de pagina GoodPAS te openen. Daar kun je een beveiligd netwerk tussen je reisrouter en thuisnetwerk tot stand brengen. Dit biedt naadloze externe toegang tot je thuisnetwerk en internettoegang via je thuis-IP. Raadpleeg [GoodPAS](./goodpas.md) voor meer informatie.
 
 ![goodpas 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/glinet_account/goodpas.png){class="glboxshadow"}
 

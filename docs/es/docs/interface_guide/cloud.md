@@ -309,6 +309,32 @@ En la lista Notifications, puede ver las reglas de alerta que ha creado. Los usu
 
 ![notifications 6](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/notifications6.png){class="glboxshadow"}
 
+## Actualizar el firmware {#upgrade-firmware}
+
+**Nota**:
+
+1. Las actualizaciones de firmware estándar solo están disponibles para las cuentas personales de GoodCloud que no pertenecen a una organización. Si su dispositivo tiene el firmware desactualizado y no aparecen actualizaciones, salga de la organización y vuelva a comprobarlo. Al salir, su cuenta deja de pertenecer a la organización y necesitará otra invitación para reincorporarse.
+
+2. Puede enviar tareas de actualización aunque los dispositivos vinculados estén desconectados. Las actualizaciones sin programar se ejecutan cuando los dispositivos se conectan. Las programadas se ejecutan a la hora especificada si los dispositivos están conectados, o cuando vuelven a conectarse. No es necesario volver a enviar las tareas.
+
+Puede actualizar el firmware de los dispositivos vinculados a GoodCloud individualmente o por lotes.
+
+En [GoodCloud](https://www.goodcloud.xyz){target="_blank"}, vaya a **Devices** -> **Bound Devices**. Aparecerá un icono de actualización con un punto rojo junto a la versión de firmware de cada dispositivo con una actualización disponible.
+
+![upgrade firmware 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-1.png){class="glboxshadow"}
+
+Seleccione los dispositivos que desea actualizar, haga clic en **Settings** y seleccione **Upgrade Firmware**.
+
+![upgrade firmware 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-2.png){class="glboxshadow"}
+
+En la ventana emergente, seleccione una **Target Version** para cada tarea. Para programar la actualización para otro momento, active **Scheduled Running** e indique la hora de ejecución. A continuación, haga clic en **Next**.
+
+![upgrade firmware 3](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-3.png){class="glboxshadow" width=700}
+
+Compruebe los dispositivos seleccionados y las versiones de firmware. Después, haga clic en **Apply**.
+
+![upgrade firmware 4](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-4.png){class="glboxshadow" width=700}
+
 ## Site to Site {#site-to-site}
 
 Consulte [GoodCloud Site to Site](../tutorials/goodcloud_site_to_site.md).
@@ -351,7 +377,7 @@ Si ya no desea que su dispositivo esté conectado a la plataforma en la nube, pu
 
     ![disabled cloud 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/disabled_cloud.png){class="glboxshadow"}
 
-??? "Para firmware v4.7 o posterior"
+??? "Para firmware v4.7 a v4.9"
 
     Inicie sesión en el panel de administración web del router y haga clic en el icono de la nube en la esquina superior derecha. En la ventana emergente **Cloud Service**, haga clic en el icono de engranaje y seleccione **Disable**.
 
@@ -360,6 +386,16 @@ Si ya no desea que su dispositivo esté conectado a la plataforma en la nube, pu
     Una vez deshabilitado, la interfaz se mostrará de la siguiente manera.
 
     ![disabled cloud 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/disabled_cloud_2.png){class="glboxshadow"}
+
+??? "Para firmware v4.10 y posteriores"
+
+    Inicie sesión en el panel de administración web del router y haga clic en el icono de la nube en la esquina superior derecha. Se abrirá la página **GL.iNet Account**.
+
+    ![disable cloud 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/4.10_disable_cloud_1.png){class="glboxshadow"}
+
+    Haga clic en **Unbind** para desvincular el router de su cuenta. El servicio en la nube se deshabilitará automáticamente.
+
+    ![disable cloud 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/4.10_disable_cloud_2.png){class="glboxshadow"}
 
 ## Eliminar cuenta {#delete-account}
 

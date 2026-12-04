@@ -1,10 +1,11 @@
 # LAN {#lan}
 
-**Nota**. Esta página se aplica al firmware v4.11 y versiones posteriores. Si su dispositivo utiliza otra versión del firmware, seleccione la guía correspondiente en la lista siguiente.
+**Nota**: El contenido de esta página se aplica al firmware v4.11 y posteriores. Si su dispositivo ejecuta otra versión de firmware, use el selector siguiente para abrir la guía correspondiente.
 
 <div class="gl-link-select" data-label="Versión del firmware" data-placeholder="Firmware v4.11 y posteriores" markdown="1">
 
 - [Firmware v4.9 y anteriores](lan.md)
+- [Firmware v4.10](subnet.md)
 
 </div>
 
@@ -84,7 +85,7 @@ Si necesita configurar más opciones, haga clic en **Advanced**.
 
 Si reserva una dirección IP para un cliente de la LAN, ese cliente recibirá siempre la misma dirección IP cuando acceda al servidor DHCP del router. Puede reservar direcciones IP para equipos o servidores que necesiten una configuración IP permanente.
 
-**Nota**. Para que se aplique la reserva, vuelva a conectar al router los dispositivos cliente configurados.
+**Nota:** Los clientes con una dirección reservada deben volver a conectarse al router para que se aplique la reserva.
 
 Haga clic en **Add** para reservar una dirección IP.
 

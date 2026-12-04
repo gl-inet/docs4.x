@@ -74,6 +74,8 @@ Veuillez suivre la procédure ci-dessous pour accéder à la page de mise à niv
 
     ??? "macOS"
 
+        **Remarque** : les étapes suivantes illustrent l’interface de macOS Big Sur 11. Pour les autres versions de macOS, sélectionnez votre version sur le site de l’[assistance Apple](https://support.apple.com/guide/mac-help/mh11939/mac){target="_blank"} pour afficher les instructions correspondantes.
+
         1. Cliquez sur l'icône **Apple** en haut à gauche de l'écran, puis sélectionnez **System Preferences**.
 
             ![macos system preferences](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/macos_system_preferences.png){class="glboxshadow"}
@@ -89,6 +91,20 @@ Veuillez suivre la procédure ci-dessous pour accéder à la page de mise à niv
         4. Saisissez **IPv4 Address** : `192.168.1.2`, **Subnet Mask** : `255.255.255.0`, **Router** : `192.168.1.1`, puis cliquez sur le bouton Apply en bas à droite.
 
             ![macos ip manually](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/macos_ip_manually_2.png){class="glboxshadow"}
+
+    ??? "Linux"
+
+        Les étapes ci-dessous prennent Ubuntu 24.04 LTS Desktop comme exemple.
+
+        1. Ouvrez **Settings** -> **Network**, puis cliquez sur l’icône d’engrenage à côté de la connexion **Wired**.
+
+            ![linux ip manually 1](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/linux_ip_manually_1.png){class="glboxshadow"}
+
+        2. Sélectionnez l’onglet **IPv4**, puis réglez **IPv4 Method** sur **Manual**. Sous **Addresses**, saisissez `192.168.1.2` dans **Address** et `255.255.255.0` dans **Netmask**.
+
+            ![linux ip manually 2](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/linux_ip_manually_2.png){class="glboxshadow"}
+
+        3. Cliquez sur **Apply**, puis désactivez et réactivez la connexion filaire pour appliquer les modifications.
 
 4. **Utilisez Google Chrome ou Microsoft Edge pour accéder à `http://192.168.1.1/uboot.html`**. Assurez-vous de saisir l'URL complète pour éviter les suggestions en cache qui mènent à une mauvaise adresse.
 

@@ -1,9 +1,10 @@
 # LAN {#lan}
 
-**Hinweis:** Diese Seite gilt für Firmware v4.9 und älter. Wählen Sie bei einer anderen Firmware-Version unten die entsprechende Anleitung aus.
+**Hinweis**: Diese Seite gilt für Firmware v4.9 und früher. Falls auf Ihrem Gerät eine andere Firmwareversion installiert ist, wählen Sie unten die passende Anleitung aus.
 
-<div class="gl-link-select" data-label="Firmware-Version" data-placeholder="Firmware v4.9 und älter" markdown="1">
+<div class="gl-link-select" data-label="Firmwareversion" data-placeholder="Firmware v4.9 und früher" markdown="1">
 
+- [Firmware v4.10](subnet.md)
 - [Firmware v4.11 und neuer](lan_4.11.md)
 
 </div>

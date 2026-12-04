@@ -1,6 +1,6 @@
 # VPN Dashboard (firmware v4.7 och tidigare) {#vpn-dashboard-firmware-v47-and-earlier}
 
-Innehållet bygger på firmware v4.7.x och tidigare. Använd väljaren för en annan version.
+Den här sidan gäller firmware v4.7 och tidigare. Använd väljaren för en annan version.
 
 <div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.7 and earlier" markdown="1">
 

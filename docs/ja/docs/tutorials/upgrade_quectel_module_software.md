@@ -20,7 +20,9 @@
 
 **方法2. SSH経由でアップグレードする**
 
-ここでは RM520N モジュールのアップグレードを例にします。
+以下のコマンドでは、RM520N のファームウェアパッケージを例として使用します。
+
+**注**: コマンドを実行する前に、[Quectelモジュールファームウェアのダウンロード](#quectel-module-firmware-download)セクションでお使いのモジュールに対応するファームウェアを確認してください。コマンド内のダウンロード URL、ZIP ファイル名、展開先フォルダーのパスを、インストールするファームウェアパッケージに対応する値に置き換えてください。
 
 1. ルーターへSSHログインします。詳細は[このリンク](ssh_log_in_to_the_router.md)を参照してください。
 
@@ -117,7 +119,7 @@
     ```
     ![check module version](https://static.gl-inet.com/docs/router/en/4/tutorials/upgrade_quectel_module_software/other_model/check_module_version.png){class="glboxshadow"}
 
-## QuectelモジュールファームウェアのダウンロードURL {#quectel-module-firmware-download-url}
+## Quectelモジュールファームウェアのダウンロード {#quectel-module-firmware-download}
 
 EP06-A: [https://fw.gl-inet.com/download/EP06A-modem-firmware/EP06ALAR02A08M4G_01.009.01.009.zip](https://fw.gl-inet.com/download/EP06A-modem-firmware/EP06ALAR02A08M4G_01.009.01.009.zip)
 
@@ -125,7 +127,7 @@ EP06-E: [https://fw.gl-inet.com/download/EP06E-modem-firmware/EP06ELAR04A22M4G.z
 
 EM060K: [https://fw.gl-inet.com/download/EM060K-modem-firmware/EM060KGLAAR01A12M2GA.zip](https://fw.gl-inet.com/download/EM060K-modem-firmware/EM060KGLAAR01A12M2GA.zip)
 
-RM520N-GL_AA: [https://fw.gl-inet.com/download/RM520GL-modem_firmware/RM520NGLAAR03A04M4G_01.202.01.202.zip](https://fw.gl-inet.com/download/RM520GL-modem_firmware/RM520NGLAAR03A04M4G_01.202.01.202.zip)
+RM520N-GL_AA: [https://fw.gl-inet.com/tools/quectel_tool/RM520NGLAAR03A03M4G_A0.305.A0.305.zip](https://fw.gl-inet.com/tools/quectel_tool/RM520NGLAAR03A03M4G_A0.305.A0.305.zip)
 
 ---
 

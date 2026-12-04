@@ -24,10 +24,14 @@
 
     ![U Flash Drive Path](https://static.gl-inet.com/docs/router/en/4/tutorials/get_module_logs/E5800_u_flash_drive_path.png){class="glboxshadow"}
 
-2. cfg設定ファイルをダウンロードします。
+2. cfg 設定ファイルをダウンロードし、バッファーサイズを調整します。
 
     ```
     cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/4G_5G_2.cfg
+    ```
+
+    ```
+    echo 0x2000000> /sys/bus/coresight/devices/coresight-tmc-etr/buffer_size
     ```
 
 3. 次のコマンドを実行して、モデムログの取得を開始します。`/tmp/mountd/disk1_part1` は、USBメモリーの実際のマウントパスに置き換えてください。
@@ -185,7 +189,7 @@
 4. モデムを再起動します。
 
     ```
-    gl_modem -B 0001:01:00.0 SAT sp AT+CFUN=0; sleep 1; gl_modem -B 0001:01:00.0 SAT sp AT+CFUN=1
+    gl_modem -B 0001:01:00.0 AT AT+CFUN=0; sleep 1; gl_modem -B 0001:01:00.0 AT AT+CFUN=1
     ```
 
 5. 3分待ってから、次のコマンドを実行してqlogを停止します。

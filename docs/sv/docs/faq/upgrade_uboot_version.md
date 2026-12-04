@@ -74,6 +74,8 @@ Följ proceduren nedan för att öppna sidan för U-Boot-uppgradering.
 
     ??? "macOS"
 
+        **Obs!** Följande steg använder gränssnittet i macOS Big Sur 11 som exempel. För andra macOS-versioner, välj den version du använder på [Apples supportsida](https://support.apple.com/guide/mac-help/mh11939/mac){target="_blank"} för att se instruktionerna.
+
         1. Klicka på **Apple**-ikonen i det övre vänstra hörnet och välj **System Preferences**.
 
             ![macos system preferences](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/macos_system_preferences.png){class="glboxshadow"}
@@ -89,6 +91,20 @@ Följ proceduren nedan för att öppna sidan för U-Boot-uppgradering.
         4. Ange `192.168.1.2` som **IPv4 Address**, `255.255.255.0` som **Subnet Mask** och `192.168.1.1` som **Router**. Klicka sedan på knappen Apply i det nedre högra hörnet.
 
             ![macos ip manually](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/macos_ip_manually_2.png){class="glboxshadow"}
+
+    ??? "Linux"
+
+        Följande steg använder Ubuntu 24.04 LTS Desktop som exempel.
+
+        1. Öppna **Settings** -> **Network** och klicka på kugghjulet bredvid anslutningen **Wired**.
+
+            ![linux ip manually 1](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/linux_ip_manually_1.png){class="glboxshadow"}
+
+        2. Välj fliken **IPv4** och ställ in **IPv4 Method** på **Manual**. Ange `192.168.1.2` i **Address** och `255.255.255.0` i **Netmask** under **Addresses**.
+
+            ![linux ip manually 2](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/linux_ip_manually_2.png){class="glboxshadow"}
+
+        3. Klicka på **Apply**. Stäng av och slå sedan på den trådbundna anslutningen igen för att tillämpa ändringarna.
 
 4. **Använd Google Chrome eller Microsoft Edge för att öppna `http://192.168.1.1/uboot.html`**. Ange hela webbadressen så att en cachad rekommendation inte leder till fel adress.
 

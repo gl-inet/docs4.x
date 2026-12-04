@@ -1,12 +1,10 @@
 # AstroWarp {#astrowarp}
 
-**Hinweis**: Dieser Leitfaden gilt für die neue Version von AstroWarp. Diese Funktion wurde in Firmware v4.11 (v4.10 für GL-MG1300) in [GoodPAS](./goodpas.md) umbenannt.
-
-Das neue AstroWarp ist in das GL.iNet Router SDK integriert. Es verwendet das AmneziaWG-Protokoll mit integrierter Datenverkehrsverschleierung und bietet dadurch stabile und sichere Verbindungen für zuverlässigen Fernzugriff jederzeit und überall.
+Diese Anleitung gilt für das neue AstroWarp, das in das GL.iNet Router SDK integriert ist. Es verwendet das AmneziaWG-Protokoll mit integrierter Datenverkehrsverschleierung und bietet dadurch stabile und sichere Verbindungen für zuverlässigen Fernzugriff jederzeit und überall.
 
 Diese Funktion ermöglicht nahtlosen Fernzugriff auf Ihr Heimnetzwerk. Sie können Geräte direkt im Web-Admin-Panel über einen dynamischen Zugriffscode einrichten und koppeln, sodass in nur wenigen Sekunden eine sichere Verbindung zwischen Ihrem Reiserouter und Ihrem Heimnetzwerk hergestellt wird – ganz ohne Registrierung oder Anmeldung.
 
-Das ältere AstroWarp war zwar im Web-Admin-Panel sichtbar, nutzte jedoch eine eigenständige AstroWarp-Plattform, um Remote-Netzwerkverbindungen herzustellen. Klicken Sie [hier](https://docs.astrowarp.net/){target="_blank"}, um die Dokumentation zum älteren AstroWarp aufzurufen.
+Das ältere AstroWarp war zwar im Web-Admin-Panel sichtbar, nutzte jedoch eine eigenständige AstroWarp-Plattform, um Remote-Netzwerkverbindungen herzustellen. Die Dokumentation zur älteren Version finden Sie unter [AstroWarp Docs](https://docs.astrowarp.net/){target="_blank"}.
 
 **Hinweis:**
 
@@ -17,6 +15,8 @@ Das ältere AstroWarp war zwar im Web-Admin-Panel sichtbar, nutzte jedoch eine e
 3. Wenn AstroWarp aktiviert ist, hat es die höchste Routing-Priorität und kann nicht mit dem VPN-Client kaskadiert werden.
 
     Wenn beispielsweise Router A und Router B ein AstroWarp-Netzwerk mit Router B als Ausgangsknoten bilden, gelangt der über AstroWarp weitergeleitete Datenverkehr über die öffentliche WAN-IP von Router B ins Internet, selbst wenn auf Router B ein VPN-Client aktiviert ist. Dieser Datenverkehr wird nicht durch den VPN-Client-Tunnel von Router B weitergeleitet.
+
+4. Die Funktion wurde mit Firmware v4.11 (v4.10 auf dem GL-MG1300) in [GoodPAS](./goodpas.md) umbenannt.
 
 ## Unterstützte Modelle {#supported-models}
 

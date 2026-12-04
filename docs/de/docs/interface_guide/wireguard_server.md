@@ -56,7 +56,7 @@ Melden Sie sich im web Admin Panel an und wechseln Sie zu **VPN** -> **WireGuard
 
         ![xfinity gateway](https://static.gl-inet.com/docs/router/de/4/interface_guide/wireguard_server/xfinitygateway.jpg){class="glboxshadow"}
 
-    - **IPv6 Address**: IPv6 ist auf GL.iNet-Routern standardmäßig deaktiviert. Wenn Sie eine IPv6-Adresse verwenden möchten, aktivieren Sie [IPv6](ipv6.md) auf Ihrem Router.
+    - **IPv6 Address**: IPv6 ist auf GL.iNet-Routern standardmäßig deaktiviert. Um eine IPv6-Adresse zu verwenden, aktivieren Sie [IPv6](ipv6.md) auf Ihrem Router.
 
     - **Listen Port**: Der UDP-Port, auf dem der WireGuard-Server Verbindungen annimmt. Standardmäßig ist der übliche WireGuard-Port `51820` eingestellt. Behalten Sie ihn bei, sofern er nicht bereits in Ihrem Netzwerk verwendet wird. Wenn Sie ihn ändern, passen Sie `Endpoint` für jeden Client und alle Portweiterleitungsregeln auf vorgeschalteten Geräten entsprechend an.
 

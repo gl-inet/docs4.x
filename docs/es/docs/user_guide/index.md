@@ -1,5 +1,9 @@
 # Guía del usuario {#user-guide}
 
+**Nota**: Para descargar el manual de usuario completo en PDF y consultarlo sin conexión, vaya a [Descargas](../downloads/index.md) en la barra de navegación superior y seleccione su modelo si aparece en la lista.
+
+---
+
 ## Routers de viaje y mini routers {#travel-mini-router}
 
 <div class="gl-product-row">

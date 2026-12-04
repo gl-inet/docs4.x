@@ -59,7 +59,7 @@ Konfigurera Flint 4 med någon av de internetanslutningsmetoder som stöds: Ethe
 
     1. Sätt in en kompatibel 10G SFP+-transceiver i SFP+-porten på Flint 4 och anslut den sedan till internetleverantörens fiberupplänk.
     2. Flint 4 försöker automatiskt hämta nätverksparametrar (IP-adress, gateway och DNS) via DHCP. Om internetleverantören kräver PPPoE eller statisk IP-adressering ändrar du WAN-anslutningsinställningarna i webbadministrationspanelen.
-    3. När internetanslutningen har upprättats blir avsnittet Ethernet på pekskärmens startsida blått (aktivt). Tryck på Ethernet på pekskärmen eller logga in på webbadministrationspanelen för att kontrollera anslutningsinformationen.
+    3. När Flint 4 har anslutit till internet blir avsnittet Ethernet på pekskärmens startsida blått (aktivt). Tryck på Ethernet på pekskärmen eller logga in på webbadministrationspanelen för att kontrollera anslutningsinformationen.
 
 === "Ethernet (RJ45)"
 
@@ -67,7 +67,7 @@ Konfigurera Flint 4 med någon av de internetanslutningsmetoder som stöds: Ethe
 
     1. Anslut WAN-porten på Flint 4 till en uppströms enhet (t.ex. ett modem från internetleverantören, en nätverksswitch eller ett Ethernet-uttag i väggen) med en Ethernet-kabel.
     2. Flint 4 försöker automatiskt hämta nätverksparametrar (IP-adress, gateway och DNS) via DHCP. Om internetleverantören kräver PPPoE eller statisk IP-adressering ändrar du WAN-anslutningsinställningarna i webbadministrationspanelen.
-    3. När internetanslutningen har upprättats blir avsnittet Ethernet på pekskärmens startsida blått (aktivt). Tryck på Ethernet på pekskärmen eller logga in på webbadministrationspanelen för att kontrollera anslutningsinformationen.
+    3. När Flint 4 har anslutit till internet blir avsnittet Ethernet på pekskärmens startsida blått (aktivt). Tryck på Ethernet på pekskärmen eller logga in på webbadministrationspanelen för att kontrollera anslutningsinformationen.
 
 === "Repeater"
 
@@ -76,16 +76,16 @@ Konfigurera Flint 4 med någon av de internetanslutningsmetoder som stöds: Ethe
     1. Tryck på **Repeater** på pekskärmen. Enheten börjar söka efter tillgängliga Wi-Fi-nätverk.
     2. Välj det Wi-Fi-nätverk som du vill utöka med Flint 4.
     3. Ange lösenordet och tryck på **Apply**.
-    4. När internetanslutningen har upprättats blir avsnittet Repeater på pekskärmens startsida blått (aktivt). Tryck på Repeater på pekskärmen eller logga in på webbadministrationspanelen för att kontrollera anslutningsinformationen.
+    4. När Flint 4 har anslutit till internet blir avsnittet Repeater på pekskärmens startsida blått (aktivt). Tryck på Repeater på pekskärmen eller logga in på webbadministrationspanelen för att kontrollera anslutningsinformationen.
 
 === "Tethering"
 
     ![Tethering Connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/internet/be14000_tethering.png){class="glboxshadow"}
 
-    1. Anslut en mobil enhet (t.ex. en smartphone) till USB-porten på Flint 4 med en USB-kabel.
+    1. Anslut en mobil enhet (t.ex. en smartphone) till USB-A- eller USB-C-porten på Flint 4 med en USB-datakabel.
     2. Öppna Settings på den mobila enheten och aktivera **USB Tethering** eller **Personal Hotspot**. På iPhone trycker du på **Trust This Device** om du uppmanas att göra det.
     3. Välj **Tethering** på pekskärmen på Flint 4 och tryck på **Connect**. Routern ansluter sedan till enheten.
-    4. När internetanslutningen har upprättats blir avsnittet Tethering på pekskärmens startsida blått (aktivt). Tryck på Tethering på pekskärmen eller logga in på webbadministrationspanelen för att kontrollera anslutningsinformationen.
+    4. När Flint 4 har anslutit till internet blir avsnittet Tethering på pekskärmens startsida blått (aktivt). Tryck på **Tethering** på pekskärmen eller logga in på webbadministrationspanelen för att kontrollera anslutningsinformationen.
 
     **Obs!** Om anslutningen misslyckas kontrollerar du att du använder en nätadapter på 12V/4A, eftersom otillräcklig effekt kan hindra USB-porten från att strömförsörja den anslutna enheten korrekt. Upprepa sedan stegen ovan eller logga in på webbadministrationspanelen för att kontrollera statusen för Tethering-anslutningen.
 
@@ -94,7 +94,7 @@ Konfigurera Flint 4 med någon av de internetanslutningsmetoder som stöds: Ethe
     ![cellular connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/internet/be14000_cellular.png){class="glboxshadow"}
 
     1. Anslut ett mobilmodem eller en USB-dongel till USB-porten på Flint 4. På så sätt kan internetanslutningen från ett USB-modem delas med alla anslutna enheter.
-    2. När internetanslutningen har upprättats blir avsnittet Cellular på pekskärmens startsida blått (aktivt). Tryck på Cellular på pekskärmen eller logga in på webbadministrationspanelen för att kontrollera anslutningsinformationen.
+    2. När Flint 4 har anslutit till internet blir avsnittet Cellular på pekskärmens startsida blått (aktivt). Tryck på Cellular på pekskärmen eller logga in på webbadministrationspanelen för att kontrollera anslutningsinformationen.
 
 ---
 

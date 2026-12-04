@@ -74,6 +74,8 @@ Volg de onderstaande procedure om de U-Boot-upgradepagina te openen.
 
     ??? "macOS"
 
+        **Opmerking**: In deze stappen wordt de interface van macOS Big Sur 11 als voorbeeld gebruikt. Selecteer voor andere macOS-versies je versie op de website van [Apple Support](https://support.apple.com/guide/mac-help/mh11939/mac){target="_blank"} om de bijbehorende instructies te bekijken.
+
         1. Klik linksboven op het **Apple**-pictogram en selecteer **System Preferences**.
 
             ![macos system preferences](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/macos_system_preferences.png){class="glboxshadow"}
@@ -89,6 +91,20 @@ Volg de onderstaande procedure om de U-Boot-upgradepagina te openen.
         4. Stel **IPv4 Address** in op `192.168.1.2`, **Subnet Mask** op `255.255.255.0` en **Router** op `192.168.1.1`. Klik daarna rechtsonder op Apply.
 
             ![macos ip manually](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/macos_ip_manually_2.png){class="glboxshadow"}
+
+    ??? "Linux"
+
+        In de volgende stappen wordt Ubuntu 24.04 LTS Desktop als voorbeeld gebruikt.
+
+        1. Open **Settings** -> **Network** en klik op het tandwiel naast de verbinding **Wired**.
+
+            ![linux ip manually 1](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/linux_ip_manually_1.png){class="glboxshadow"}
+
+        2. Selecteer het tabblad **IPv4** en stel **IPv4 Method** in op **Manual**. Stel onder **Addresses** het veld **Address** in op `192.168.1.2` en **Netmask** op `255.255.255.0`.
+
+            ![linux ip manually 2](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/linux_ip_manually_2.png){class="glboxshadow"}
+
+        3. Klik op **Apply**. Schakel daarna de bekabelde verbinding uit en weer in om de wijzigingen toe te passen.
 
 4. **Open `http://192.168.1.1/uboot.html` met Google Chrome of Microsoft Edge**. Voer de volledige URL in om onjuiste suggesties uit de browsercache te voorkomen.
 

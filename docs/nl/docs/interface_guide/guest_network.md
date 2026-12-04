@@ -1,6 +1,7 @@
 # Guest Network {#guest-network}
 
-De instellingen voor het gastnetwerk zijn sinds firmware v4.5 van [LAN](lan.md) gescheiden.
+**Opmerking**: deze pagina geldt voor firmware van v4.5 tot en met v4.9.
+In firmware v4.10 vind je het gastnetwerk op de pagina [Subnet](subnet.md). Vanaf firmware v4.11 staat het op de pagina [LAN](lan_4.11.md).
 
 Ga links in het webbeheerpaneel naar **NETWORK** -> **Guest Network**.
 

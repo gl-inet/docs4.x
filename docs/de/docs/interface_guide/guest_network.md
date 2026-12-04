@@ -1,6 +1,10 @@
 # Gastnetzwerk {#guest-network}
 
-Die Einstellungen für das Gastnetzwerk wurden seit Firmware v4.5 von [LAN](lan.md) getrennt.
+**Hinweis**: Diese Seite gilt für Firmware v4.5 bis v4.9.
+
+In Firmware v4.10 finden Sie das Gastnetzwerk unter [Subnetz](subnet.md). Ab Firmware v4.11 finden Sie es unter [LAN](lan_4.11.md).
+
+---
 
 Gehen Sie auf der linken Seite des Web-Admin-Panels zu **NETWORK** -> **Guest Network**. 
 

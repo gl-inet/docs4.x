@@ -698,7 +698,7 @@ Si el proveedor de servicios al que está suscrito no aparece en la lista siguie
 ??? "VPN Unlimited(KeepSolid)"
     ### VPN Unlimited(KeepSolid) {#vpn-unlimitedkeepsolid}
 
-    [Sitio web oficial](https://keepsolid.g2afse.com/click?pid=270&offer_id=7){target="_blank"}
+    [Sitio web oficial](https://www.vpnunlimited.com/){target="_blank"}
 
     Información citada de la [instrucción oficial de VPN Unlimited](https://www.vpnunlimitedapp.com/en/info/manuals/how-to-manually-create-vpn-conf){target="_blank"}
 

@@ -1,6 +1,14 @@
-# Kontrola rodzicielska (Firmware v4.9) {#parental-control-firmware-v49}
+# Kontrola rodzicielska {#parental-control}
 
-> Ten przewodnik dotyczy firmware v4.9 i nowszego. W przypadku wcześniejszych wersji kliknij [tutaj](parental_control.md).
+Ta strona dotyczy firmware v4.9 i nowszego. Jeśli urządzenie korzysta z innej wersji firmware, wybierz odpowiedni przewodnik z listy poniżej.
+
+<div class="gl-link-select" data-label="Wersja firmware" data-placeholder="Firmware v4.9 i nowsze" markdown="1">
+
+- [Firmware v4.8 i wcześniejsze](parental_control.md)
+
+</div>
+
+---
 
 Po lewej stronie webowego panelu administracyjnego przejdź do **FLOW CONTROL** -> **Parental Control**.
 

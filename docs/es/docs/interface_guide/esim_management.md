@@ -60,23 +60,23 @@ Esta sección muestra información sobre el seed profile y los perfiles normales
 
 ![esim profile list](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/esim_profile_list.png){class="glboxshadow"}
 
-- **Seed Profile**: El seed profile viene precargado con 1 GB de datos gratuitos para EE. UU. y Europa, además de 100 MB de Global Data, válidos durante 1 año desde la fecha de activación. Estos datos le permiten descargar otros perfiles en cualquier parte del mundo. También puede supervisar su uso, incluidos los datos restantes, la asignación total y la fecha de caducidad.
+- **Seed Profile**: En esta sección puede consultar el uso del perfil inicial, incluidos los datos restantes, la cuota total y la fecha de caducidad.
+
+    GL.iNet incluye un perfil inicial precargado para configurar el dispositivo por primera vez y descargar perfiles eSIM cuando no hay otra conexión a Internet disponible. El plan de datos incluido varía según el producto. La tarjeta eSIM física de GL.iNet incluye 100 MB de datos de cobertura mundial y 1 GB de datos válidos en Europa y EE. UU. Ambas cuotas son válidas durante un año desde la fecha de activación. La eSIM integrada del Mudi 7 (GL-E5800) solo incluye un plan de prueba y no ofrece estas cuotas de datos.
 
 - **Normal Profile**: Si compra un perfil eSIM y lo carga mediante un código QR o un código de activación, el perfil aparecerá aquí.
 
-### Recargar el seed profile {#top-up-seed-profile}
+### Recargar el perfil inicial {#top-up-seed-profile}
 
-GL.iNet ofrece un seed profile precargado con 100 MB de Global Data y 1 GB de datos válidos en Europa y EE. UU. para la configuración inicial y la activación de perfiles eSIM. Este plan está pensado para descargar nuevos perfiles eSIM cuando llegue a un destino sin acceso a Internet.
+Si ya ha consumido los datos gratuitos precargados, o si estos han caducado y desea seguir usando el servicio, puede recargar su perfil inicial.
 
-Si ya ha consumido los datos gratuitos precargados, o si estos han caducado y desea seguir usando el servicio, puede recargar su seed profile.
-
-En la sección **Seed Profile**, haga clic en el botón **Top-up** que aparece a la derecha.
+En la sección **Seed Profile**, haga clic en **Top-up** a la derecha.
 
 ![top-up seed profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/top-up_seed1.png){class="glboxshadow"}
 
 En la ventana emergente, escanee el código QR y siga las instrucciones para completar la recarga.
 
-![top-up seed profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/top-up_seed2.png){class="glboxshadow" width="400"}
+![top-up seed profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/top-up_seed2.png){class="glboxshadow" width="500"}
 
 ### Comprar un perfil eSIM {#purchase-esim-profile}
 
@@ -104,7 +104,7 @@ Puede comprar perfiles eSIM en nuestras tiendas recomendadas, en tiendas probada
 
 ??? note "Opción 3: Comprar a otros proveedores externos de eSIM"
 
-    También puede optar por comprar perfiles eSIM a otros proveedores externos de su elección.
+    Puede comprar perfiles eSIM a otros proveedores externos.
 
     Sin embargo, no podemos garantizar la compatibilidad total con los routers GL.iNet de los perfiles eSIM adquiridos a otros proveedores externos. Realice la compra bajo su propio criterio. GL.iNet no se hace responsable de problemas de incompatibilidad.
 
@@ -112,7 +112,7 @@ Puede comprar perfiles eSIM en nuestras tiendas recomendadas, en tiendas probada
 
 ### Cargar un perfil eSIM {#upload-esim-profile}
 
-Después de comprar un perfil eSIM, normalmente recibirá un código QR o un código de activación. Guarde ese código QR localmente y siga los pasos siguientes para cargar su perfil eSIM.
+Después de comprar un perfil eSIM, normalmente recibirá un código QR o un código de activación. Guarde el código y siga los pasos siguientes para cargar su perfil eSIM.
 
 1. En la sección **Normal Profile**, haga clic en **Add eSIM Profile** en la parte inferior.
 
@@ -140,19 +140,15 @@ Después de comprar un perfil eSIM, normalmente recibirá un código QR o un có
 
 4. Conéctese a Internet.
 
-    Después de activar su perfil eSIM, vaya a **INTERNET** -> **Cellular**. Haga clic en **Connect** para establecer una conexión a Internet mediante su perfil eSIM.
+    Después de activar su perfil eSIM, vaya a **INTERNET** -> **Cellular**. Haga clic en **Connect** para establecer una conexión a Internet.
 
     ![esim connect](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/esim_connect.png){class="glboxshadow"}
 
     **Nota**: Algunos perfiles eSIM pueden requerir configuraciones adicionales, como APN, PIN o TTL. Si es necesario, haga clic en **Manual Setup** o **SIM Card Settings** para ajustar esos parámetros. En algunos casos, puede ser necesario reiniciar el dispositivo para establecer la conexión a Internet.
 
-5. Una vez que el router se conecte correctamente mediante el perfil eSIM, la página se mostrará de la siguiente manera:
-
-    ![esim connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/esim_connected.png){class="glboxshadow"}
-
 ### Exportar registros para soporte {#export-log-for-support}
 
-Haga clic en **Export Log for Support** para ver todos los registros relacionados con la eSIM. Si encuentra algún problema y necesita soporte técnico, exporte los registros de eSIM y compártalos con nuestro equipo de soporte por correo electrónico en [support@gl-inet.com](mailto:support@gl-inet.com).
+Haga clic en **Export Log for Support** para ver todos los registros relacionados con la eSIM. Si encuentra algún problema y necesita soporte técnico, exporte los registros de eSIM y compártalos con nuestro equipo de soporte en [support@gl-inet.com](mailto:support@gl-inet.com).
 
 ![export log](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/export_log.png){class="glboxshadow"}
 

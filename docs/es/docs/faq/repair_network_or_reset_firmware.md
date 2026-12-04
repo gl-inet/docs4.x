@@ -6,37 +6,43 @@ En los modelos con orificio para pin, use un pin, un clip enderezado o una herra
 
 Asegúrese de que el router haya arrancado completamente antes de realizar el restablecimiento. **NO** pulse el botón de reset inmediatamente después de encenderlo, ya que esto puede activar el modo failsafe de U-Boot.
 
-## Reparar la red {#repair-network}
+## Reparación de la red {#network-repair}
 
-Mantenga pulsado el botón de reset durante **4 segundos** y luego suéltelo para realizar un restablecimiento suave, que puede reparar la red.
+Esta operación reinicia la interfaz de Internet (WAN) y restablece su configuración predeterminada. Por ejemplo, si la conexión WAN es Ethernet, el protocolo de conexión volverá a ser DHCP y se borrarán la IP estática, las credenciales de PPPoE, los DNS personalizados y los valores de MTU, si se habían configurado. Se conserva la configuración de Wi-Fi, VPN y del resto del sistema.
 
-Esta operación reiniciará la interfaz de red y restaurará la interfaz de Internet a la configuración predeterminada, conservando la configuración de Wi-Fi, la configuración de VPN, la configuración del sistema, etc.
+Mantenga pulsado el botón Reset durante **4 segundos** y suéltelo.
 
 **Nota**:
 
-1. Si el Wi-Fi ha sido deshabilitado, un restablecimiento suave volverá a activarlo con su estado predeterminado.
+1. Se interrumpirá la conexión a Internet y se conservarán la interfaz LAN y su configuración. Se desconectarán todos los túneles VPN que utilicen la conexión WAN, tanto si el router actúa como cliente VPN como si actúa como servidor VPN. Es posible que los clientes remotos deban volver a conectarse cuando se restablezca la conexión WAN. Si la interfaz WAN obtiene una nueva dirección IP, deberá actualizar la configuración de los clientes VPN remotos que usen una IP fija. Los clientes que usen DDNS pueden tardar unos minutos en volver a conectarse.
 
-2. Un restablecimiento suave también puede utilizarse para cambiar rápidamente del modo no router al modo router.
+2. Se conserva la configuración de Wi-Fi. Si el Wi-Fi estaba desactivado, volverá a activarse.
 
-## Restablecer a fábrica {#reset-to-factory}
+3. Esta operación también permite volver rápidamente del modo AP/Extender/WDS/Bridge al modo Router.
 
-**Para los modelos sin pantalla táctil**, el firmware se puede restablecer de dos formas: mediante el botón de reset o desde el panel de administración web. Vea este vídeo o siga los pasos que se indican a continuación.
+## Restablecimiento de fábrica {#factory-reset}
+
+El restablecimiento de fábrica borra toda la configuración del usuario, las credenciales (incluida la contraseña de administración) y los registros. El dispositivo vuelve a su estado de fábrica.
+
+**En los modelos sin pantalla táctil**, puede restablecer el firmware con el botón Reset o desde el panel de administración web.
+
+Vea este vídeo o siga los pasos siguientes.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/jguDqBWP-Fw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-1. Usar el mecanismo físico de restablecimiento, botón o pinhole.
+- **Método 1: Usar el mecanismo físico de restablecimiento (botón u orificio)**
 
-   Mantenga pulsado el botón de reset, o inserte un pin en el pinhole, durante **10 segundos** y luego suéltelo para restablecer el router a los valores de fábrica. Se borrarán todos los datos del usuario.
+    Mantenga pulsado el botón de reset, o inserte un pin en el pinhole, durante **10 segundos** y luego suéltelo para restablecer el router a los valores de fábrica. Se borrarán todos los datos del usuario.
 
-   **Nota:** Si el restablecimiento de fábrica no funciona, puede que tenga que seguir el [tutorial de Uboot](debrick.md) para recuperar su router.
+    **Nota:** Si el restablecimiento de fábrica no funciona, puede que tenga que seguir el [tutorial de Uboot](debrick.md) para recuperar su router.
 
-2. Restablecer el firmware desde el panel de administración web.
+- **Método 2: Restablecer el firmware desde el panel de administración web**
 
-   Inicie sesión en el panel de administración web del router y vaya a SYSTEM -> Reset Firmware. Haga clic en el botón para restablecer el firmware.
+    Inicie sesión en el panel de administración web del router y vaya a **SYSTEM** -> **Reset Firmware**. Haga clic en el botón para restablecer el firmware.
 
-   **Nota:** Se perderán todos sus ajustes y datos actuales. El proceso tardará unos 2 minutos. NO apague el router durante este proceso.
+    **Nota:** Se perderán todos sus ajustes y datos actuales. El proceso tardará unos 2 minutos. NO apague el router durante este proceso.
 
-   ![glinet reset firmware](https://static.gl-inet.com/docs/router/en/4/faq/repair_network_or_reset_firmware/reset_firmware_4.8.png){class="glboxshadow"}
+    ![glinet reset firmware](https://static.gl-inet.com/docs/router/en/4/faq/repair_network_or_reset_firmware/reset_firmware_4.8.png){class="glboxshadow"}
 
 **Para los modelos con pantalla táctil**, el firmware se puede restablecer de tres formas: mediante la pantalla táctil, el botón de reset o el panel de administración web.
 

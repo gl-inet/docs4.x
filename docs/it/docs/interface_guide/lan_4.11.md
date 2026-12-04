@@ -1,10 +1,11 @@
 # LAN {#lan}
 
-**Nota**. Questa guida si riferisce al firmware v4.11 e versioni successive. Se il dispositivo usa una versione diversa, selezionarla qui sotto per consultare la guida corrispondente.
+**Nota**: Questa pagina si applica al firmware v4.11 e versioni successive. Se il dispositivo usa una versione diversa, utilizzare il selettore qui sotto per consultare la guida corrispondente.
 
 <div class="gl-link-select" data-label="Versione del firmware" data-placeholder="Firmware v4.11 e versioni successive" markdown="1">
 
 - [Firmware v4.9 e versioni precedenti](lan.md)
+- [Firmware v4.10](subnet.md)
 
 </div>
 
@@ -84,7 +85,7 @@ Per accedere alle impostazioni avanzate, fare clic su **Advanced**.
 
 Quando si riserva un indirizzo IP per un client della LAN, il server DHCP del router assegna sempre lo stesso indirizzo a quel client. È possibile riservare indirizzi IP per computer o server che richiedono impostazioni IP permanenti.
 
-**Nota.** Per applicare la prenotazione, i client interessati devono riconnettersi al router.
+**Nota:** I client con un indirizzo riservato devono riconnettersi al router perché la prenotazione abbia effetto.
 
 Fare clic su **Add** per riservare un indirizzo IP.
 

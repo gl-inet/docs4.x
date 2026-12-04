@@ -2,7 +2,7 @@
 
 Ce guide s'applique au firmware v4.5 et aux versions antérieures.
 
-Depuis la v4.6, la page Pare-feu a été scindée. Les fonctions **Port Forwarding** et **DMZ** ont été déplacées vers [Port Forwarding](port_forwarding.md). La fonction **Open Ports** a été déplacée vers [Security](security.md).
+À partir du firmware v4.6, la page Pare-feu est répartie sur deux pages. Les fonctions de redirection de ports et de DMZ se trouvent sous [Port Forwarding](port_forwarding.md), et la fonction d’ouverture des ports se trouve sous [Security](security.md).
 
 ---
 

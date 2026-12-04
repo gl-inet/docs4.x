@@ -1,6 +1,6 @@
 # Anslut till internet via mobilnät (v4.8-v4.9) {#connect-to-the-internet-via-cellular-v48-v49}
 
-Innehållet bygger på firmwareversionerna v4.8-v4.9. Om enheten kör en annan version använder du väljaren nedan för att byta guide.
+Den här sidan gäller firmware från v4.8 till v4.9. Om enheten kör en annan version använder du väljaren nedan för att byta guide.
 
 <div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.8 - v4.9" markdown="1">
 

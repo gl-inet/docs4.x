@@ -1,10 +1,10 @@
 # WireGuard-Client auf GL.iNet-Routern einrichten {#set-up-wireguard-client-on-glinet-routers}
 
-Der Inhalt dieser Seite basiert auf Firmware v4.6 und älter. Wenn auf Ihrem Gerät eine andere Firmwareversion ausgeführt wird, verwenden Sie die nachfolgende Auswahl, um zur entsprechenden Anleitung zu wechseln.
+Diese Seite gilt für Firmware v4.6 und früher. Falls auf Ihrem Gerät eine andere Firmwareversion installiert ist, wählen Sie unten die passende Anleitung aus.
 
-<div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.6 and earlier" markdown="1">
+<div class="gl-link-select" data-label="Firmwareversion" data-placeholder="Firmware v4.6 und früher" markdown="1">
 
-- [Firmware v4.7 und höher](wireguard_client.md)
+- [Firmware v4.7 und neuer](wireguard_client.md)
 
 </div>
 

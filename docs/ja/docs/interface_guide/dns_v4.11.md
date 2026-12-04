@@ -1,10 +1,9 @@
 # DNS {#dns}
 
-**注**：このページの内容は、ファームウェアv4.11で初めて導入されました。
-
+**注**：このページは、ファームウェア v4.11 以降に適用されます。
 デバイスで別のファームウェアバージョンを使用している場合は、次のセレクターで対応するガイドに切り替えてください。
 
-<div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.11" markdown="1">
+<div class="gl-link-select" data-label="ファームウェアバージョン" data-placeholder="ファームウェア v4.11 以降" markdown="1">
 
 - [ファームウェアv4.10以前](dns.md)
 

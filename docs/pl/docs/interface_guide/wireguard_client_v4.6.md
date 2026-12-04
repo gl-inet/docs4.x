@@ -1,6 +1,6 @@
 # Konfiguracja klienta WireGuard na routerach GL.iNet {#set-up-wireguard-client-on-glinet-routers}
 
-Treść tej strony dotyczy wersji firmware v4.6 i wcześniejszych. Jeśli urządzenie używa innej wersji firmware, użyj poniższego selektora, aby przejść do odpowiedniego przewodnika.
+Ta strona dotyczy firmware w wersji v4.6 i wcześniejszych. Jeśli urządzenie używa innej wersji firmware, użyj poniższego selektora, aby przejść do odpowiedniego przewodnika.
 
 <div class="gl-link-select" data-label="Wersja firmware" data-placeholder="Firmware v4.6 and earlier" markdown="1">
 

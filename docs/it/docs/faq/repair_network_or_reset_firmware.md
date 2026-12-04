@@ -6,33 +6,37 @@ Per i modelli dotati di foro pinhole, usa uno spillo, una graffetta raddrizzata 
 
 Assicurati che il router abbia completato l'avvio prima di eseguire un reset. **NON** premere il pulsante reset subito dopo l'accensione, perché potresti attivare la modalità failsafe U-Boot.
 
-## Riparare la rete {#repair-network}
+## Riparazione della rete {#network-repair}
 
-Tieni premuto il pulsante reset per **4 secondi**, quindi rilascialo per eseguire un soft reset, che può riparare la rete.
+Questa operazione riavvia l’interfaccia Internet (WAN) e ne ripristina le impostazioni predefinite. Per esempio, se la connessione WAN usa Ethernet, il protocollo torna a DHCP. Eventuali indirizzi IP statici, credenziali PPPoE, DNS personalizzati e valori MTU vengono cancellati. Le impostazioni Wi-Fi, VPN e le altre impostazioni di sistema vengono conservate.
 
-Questa operazione riavvia l'interfaccia di rete e ripristina l'interfaccia Internet alle impostazioni predefinite, mantenendo però impostazioni Wi-Fi, impostazioni VPN, impostazioni di sistema e così via.
+Tieni premuto il pulsante Reset per **4 secondi**, quindi rilascialo.
 
 **Nota**:
 
-1. Se il Wi-Fi è stato disabilitato, un soft reset lo ripristinerà allo stato abilitato predefinito.
+1. La connessione Internet in corso si interrompe. L’interfaccia LAN e le relative impostazioni restano invariate. Tutti i tunnel VPN che usano la WAN si disconnettono, sia che il router funzioni come client sia che funzioni come server VPN. I client remoti potrebbero dover riconnettersi una volta ripristinata la WAN. Se l’interfaccia WAN riceve un nuovo indirizzo IP, aggiorna i client VPN remoti configurati con un IP fisso. I client che usano DDNS potrebbero impiegare alcuni minuti per riconnettersi.
+2. Le impostazioni Wi-Fi vengono conservate. Se il Wi-Fi era disattivato, viene riattivato.
+3. Puoi usare questa operazione anche per tornare rapidamente alla modalità Router dalle modalità AP, Extender, WDS o Bridge.
 
-2. Un soft reset può essere usato anche per passare rapidamente dalla modalità non-router alla modalità router.
+## Ripristino delle impostazioni di fabbrica {#factory-reset}
 
-## Ripristino di fabbrica {#reset-to-factory}
+Il ripristino delle impostazioni di fabbrica cancella tutte le configurazioni utente, le credenziali (inclusa la password di amministrazione) e i log. Il dispositivo torna allo stato iniziale.
 
-**Per i modelli senza touchscreen**, il firmware può essere ripristinato in due modi: tramite il pulsante reset oppure dal pannello di amministrazione web. Guarda questo video oppure segui i passaggi seguenti.
+**Sui modelli senza touchscreen**, puoi ripristinare il firmware con il pulsante Reset o dal pannello di amministrazione web.
+
+Guarda il video o segui i passaggi riportati di seguito.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/jguDqBWP-Fw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-1. Usando il meccanismo di reset fisico (pulsante o foro pinhole).
+- **Metodo 1: usa il pulsante o il foro di ripristino**
 
     Tieni premuto il pulsante reset (oppure inserisci un perno nel foro pinhole) per **10 secondi**, quindi rilascialo per riportare il router alle impostazioni di fabbrica. Tutti i dati utente verranno cancellati.
 
     **Nota:** se il ripristino di fabbrica non funziona, potrebbe essere necessario seguire il [tutorial Uboot](debrick.md) per sbloccare il router.
 
-2. Ripristino del firmware dal pannello di amministrazione web.
+- **Metodo 2: ripristina il firmware dal pannello di amministrazione web**
 
-    Accedi al pannello di amministrazione web del router e vai su SYSTEM -> Reset Firmware. Fai clic sul pulsante per ripristinare il firmware.
+    Accedi al pannello di amministrazione web del router e vai su **SYSTEM** -> **Reset Firmware**. Fai clic sul pulsante per ripristinare il firmware.
 
     **Nota:** tutte le impostazioni e i dati attuali andranno persi. Il processo richiederà circa 2 minuti. **NON** spegnere il router durante il processo.
 

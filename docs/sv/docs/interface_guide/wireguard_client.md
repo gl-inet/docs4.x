@@ -1,8 +1,8 @@
 # Set Up WireGuard Client on GL.iNet Routers {#set-up-wireguard-client-on-glinet-routers}
 
-Innehållet bygger på firmware v4.7 och senare. Använd väljaren för en annan version.
+Den här sidan gäller firmware v4.7 och senare. Använd väljaren för en annan version.
 
-<div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.7 and above" markdown="1">
+<div class="gl-link-select" data-label="Firmwareversion" data-placeholder="Firmware v4.7 och senare" markdown="1">
 
 - [Firmware v4.6 and earlier](wireguard_client_v4.6.md)
 

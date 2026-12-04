@@ -26,17 +26,16 @@ Dans les étapes suivantes, nous prenons les modèles GL-MT6000 (Flint 2) et GL-
 
 Tout d'abord, assurez-vous que le GL-MT6000 dispose d'une adresse IP publique sur son interface WAN, afin qu'il soit accessible depuis Internet. Sinon, votre routeur de voyage ne pourra pas établir de connexion VPN avec lui pendant vos déplacements.
 
-Pour vérifier si vous avez une adresse IP publique, ouvrez un navigateur Web et saisissez [what is my ip](https://whatismyipaddress.com/){target="_blank"} dans la barre d'adresse.
+Pour vérifier si vous avez une adresse IP publique, ouvrez un navigateur Web et saisissez [ipcheck.ing](https://ipcheck.ing/){target="_blank"} dans la barre d'adresse.
 
-![whatismyip](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/whatismyip.jpg){class="glboxshadow"}
+![ipcheck](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/ipcheck.png){class="glboxshadow"}
 
 Votre adresse IP publique s'affichera. Si elle correspond à l'adresse IP WAN fournie par votre FAI au GL-MT6000, vous disposez bien d'une adresse IP publique.
 
 Si vous ne disposez pas d'une adresse IP publique, voici quelques méthodes possibles.
 
-1. Si vous avez un routeur principal, connectez-vous-y et vérifiez s'il reçoit l'adresse IP publique de votre FAI.
+1. Si un autre routeur est installé en amont du serveur, par exemple votre routeur principal, connectez-vous à ce routeur et vérifiez si votre FAI lui attribue une adresse IP publique.
 2. Demandez une adresse IP publique à votre FAI. Cela peut entraîner des frais supplémentaires.
-3. Si les deux méthodes ci-dessus ne fonctionnent pas (par exemple si votre réseau est derrière un CGNAT), vous pouvez essayer notre solution SD-WAN [AstroWarp](../interface_guide/astrowarp.md){target="_blank"}.
 
 ### Vérifier si une redirection de port est nécessaire {#check-if-port-forwarding-is-required}
 
@@ -68,7 +67,7 @@ Si vous ne disposez pas d'une adresse IP publique, voici quelques méthodes poss
 
     Exemple : un routeur TP-Link comme routeur principal de votre domicile.
 
-    Connectez-vous au Wi-Fi ou au LAN de votre routeur domestique. Connectez-vous ensuite au panneau d'administration Web. Vérifiez l'adresse IP WAN qu'il reçoit de votre FAI. Dans l'image ci-dessous, vous pouvez voir que votre adresse IP publique est **42.200.00.00**.
+    Connectez-vous au Wi-Fi ou au LAN de votre routeur domestique. Connectez-vous ensuite au panneau d'administration Web. Vérifiez l'adresse IP WAN qu'il reçoit de votre FAI. Dans l’image ci-dessous, l’adresse IP publique est **42.200.00.00** (masquée).
 
     ![tp_home](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/tp_home.png){class="glboxshadow"}
     
@@ -76,11 +75,11 @@ Si vous ne disposez pas d'une adresse IP publique, voici quelques méthodes poss
 
     Configurez ensuite la redirection de port (**Port Forwarding**) sur votre routeur principal pour le routeur GL.iNet.
 
-    1. Allez dans “Advanced”, cliquez sur “virtual Server”, puis sur “Add”.
+    1. Allez dans **Advanced**, cliquez sur **Virtual Server**, puis sur **Add**.
     
     2. Internal IP (Device IP) : il s'agit de l'adresse IP attribuée au routeur GL.iNet ; vous pouvez la trouver dans la liste des clients TP-Link.
     
-    3. External/Internal port : renseignez "51820" pour les deux champs.
+    3. External/Internal port : saisissez `51820` dans les deux champs.
     
     4. Protocol : vous pouvez choisir "All or UDP or TCP/UDP"
 
@@ -147,7 +146,7 @@ Si vous ne disposez pas d'une adresse IP publique, voici quelques méthodes poss
 
     Une fois que vous avez ajouté un profil et cliqué sur **Apply**, le routeur met la configuration à disposition sous forme de code QR, de texte brut ou de fichier `.conf` téléchargeable.
 
-    - **Code QR** : scannez le code dans l’application WireGuard pour importer un profil WireGuard standard. Si vous avez activé l’obfuscation, utilisez l’application AmneziaWG ou un autre client compatible avec l’obfuscation AmneziaWG.
+    - **Code QR** : scannez le code avec l’application WireGuard pour importer un profil standard. Si vous avez activé l’obfuscation, utilisez AmneziaWG ou une autre application compatible.
 
         ![client configuration qrcode](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/download_config_qrcode.png){class="glboxshadow"}
 
@@ -217,7 +216,7 @@ Accédez à **VPN Dashboard** ; vous verrez que votre client se connecte au serv
 
 ![clientup](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgclientup.jpg){class="glboxshadow"}
 
-Reconnectez-vous au panneau d'administration web du GL-MT6000 (le serveur WireGuard), allez dans **VPN** -> **WireGuard Server** (ou dans **VPN** -> **VPN Dashboard** si vous utilisez le firmware v.4.7 ou une version antérieure) ; vous verrez également l'état de la connexion, indiquant que le client est bien connecté.
+Reconnectez-vous au panneau d'administration web du GL-MT6000 (le serveur WireGuard), puis accédez à **VPN** -> **WireGuard Server** (ou à **VPN** -> **VPN Dashboard** avec le firmware v4.7 ou une version antérieure). L’état de la connexion indique que le client est connecté.
 
 ![servercon](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgservercon-4.8.png){class="glboxshadow"}
 <small>(Page WireGuard Server dans le firmware v4.8)</small>

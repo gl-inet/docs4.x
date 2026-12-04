@@ -1,6 +1,7 @@
 # Guest Network {#guest-network}
 
-Inställningarna för gästnätverk är separerade från [LAN](lan.md) sedan firmware v4.5.
+**Obs!** Den här sidan gäller firmware från v4.5 till v4.9.
+I firmware v4.10 finns gästnätverket på sidan [Subnet](subnet.md). Från och med firmware v4.11 finns det på sidan [LAN](lan_4.11.md).
 
 Öppna **NETWORK** -> **Guest Network** på vänster sida i webbadministrationspanelen.
 

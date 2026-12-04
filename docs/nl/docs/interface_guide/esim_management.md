@@ -60,23 +60,23 @@ Dit gedeelte toont informatie over het seed-profiel en normale eSIM-profielen.
 
 ![esim profile list](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/esim_profile_list.png){class="glboxshadow"}
 
-- **Seed Profile**: het seed-profiel bevat vooraf 1GB gratis data voor de VS en Europa en 100MB wereldwijde data, geldig tot 1 jaar na activering. Hiermee kun je wereldwijd andere profielen downloaden. Je kunt het resterende en totale datategoed en de vervaldatum bewaken.
+- **Seed Profile**: hier kun je het gebruik van het seed-profiel bekijken, inclusief het resterende en totale datategoed en de vervaldatum.
+
+    GL.iNet levert een vooraf geladen seed-profiel voor de eerste installatie en voor het downloaden van eSIM-profielen wanneer er geen andere internetverbinding beschikbaar is. Het inbegrepen data-abonnement verschilt per product. Een fysieke GL.iNet-eSIM-kaart bevat 100MB aan wereldwijd datategoed en 1GB aan datategoed voor Europa en de VS. Beide tegoeden zijn vanaf de activeringsdatum 1 jaar geldig. De ingebouwde eSIM van de Mudi 7 (GL-E5800) bevat alleen een testabonnement zonder deze datategoeden.
 
 - **Normal Profile**: een gekocht eSIM-profiel dat je via een QR-code of activeringscode uploadt, wordt hier weergegeven.
 
 ### Seed-profiel aanvullen {#top-up-seed-profile}
 
-GL.iNet levert een vooraf geïnstalleerd seed-profiel met 100MB wereldwijde data en 1GB data voor Europa en de VS voor de eerste installatie en activering van eSIM-profielen. Hiermee kun je op een bestemming zonder internettoegang nieuwe eSIM-profielen downloaden.
-
 Als de vooraf geïnstalleerde gratis data op of verlopen is, kun je het seed-profiel aanvullen om de dienst te blijven gebruiken.
 
-Klik in het gedeelte Seed Profile rechts op **Top-up**.
+Klik in het gedeelte **Seed Profile** rechts op **Top-up**.
 
 ![top-up seed profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/top-up_seed1.png){class="glboxshadow"}
 
 Scan in het pop-upvenster de QR-code en volg de instructies om het aanvullen te voltooien.
 
-![top-up seed profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/top-up_seed2.png){class="glboxshadow" width="400"}
+![top-up seed profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/top-up_seed2.png){class="glboxshadow" width="500"}
 
 ### eSIM-profiel kopen {#purchase-esim-profile}
 
@@ -86,7 +86,7 @@ Je kunt eSIM-profielen kopen bij aanbevolen winkels, geteste winkels of andere e
 
     Er zijn twee aanbevolen winkels: [EIOTCLUB eSIM Store](https://www.eiotclub.com/pages/esim){target="_blank"} en [Tuge eSIM Store](https://esim_store.gl-inet.com){target="_blank"}.
 
-    Klik in het gedeelte Normal Profile rechts op **eSIM Profile Recommended Store**.
+    Klik in het gedeelte **Normal Profile** rechts op **eSIM Profile Recommended Store**.
 
     ![esim recommended store](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/recommended_store1.png){class="glboxshadow"}
 
@@ -104,7 +104,7 @@ Je kunt eSIM-profielen kopen bij aanbevolen winkels, geteste winkels of andere e
 
 ??? note "Optie 3: kopen bij andere eSIM-providers"
 
-    Je kunt ook eSIM-profielen bij een andere provider kopen.
+    Je kunt eSIM-profielen kopen bij andere externe providers.
 
     We kunnen niet garanderen dat eSIM-profielen van andere providers volledig compatibel zijn met GL.iNet-routers. Koop deze naar eigen inzicht. GL.iNet is niet verantwoordelijk voor compatibiliteitsproblemen.
 
@@ -112,9 +112,9 @@ Je kunt eSIM-profielen kopen bij aanbevolen winkels, geteste winkels of andere e
 
 ### eSIM-profiel uploaden {#upload-esim-profile}
 
-Na aankoop van een eSIM-profiel ontvang je gewoonlijk een QR-code of activeringscode. Sla de QR-code lokaal op en volg de onderstaande stappen om het profiel te uploaden.
+Na aankoop van een eSIM-profiel ontvang je gewoonlijk een QR-code of activeringscode. Sla de code op en volg de onderstaande stappen om het profiel te uploaden.
 
-1. Klik onderaan het gedeelte Normal Profile op **Add eSIM Profile**.
+1. Klik onderaan het gedeelte **Normal Profile** op **Add eSIM Profile**.
 
     ![add esim profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/add_esim_profile1.png){class="glboxshadow"}
 
@@ -140,15 +140,11 @@ Na aankoop van een eSIM-profiel ontvang je gewoonlijk een QR-code of activerings
 
 4. Maak verbinding met internet.
 
-    Ga na het inschakelen van je eSIM-profiel naar **INTERNET** -> **Cellular**. Klik op **Connect** om via het profiel verbinding met internet te maken.
+    Ga na het inschakelen van je eSIM-profiel naar **INTERNET** -> **Cellular**. Klik op **Connect** om verbinding met internet te maken.
 
     ![esim connect](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/esim_connect.png){class="glboxshadow"}
 
     **Opmerking**: sommige eSIM-profielen vereisen aanvullende configuratie, zoals APN-, PIN- of TTL-instellingen. Klik zo nodig op **Manual Setup** of **SIM Card Settings** om deze parameters aan te passen. Soms moet je het apparaat opnieuw opstarten om verbinding met internet te maken.
-
-5. Nadat de router via het eSIM-profiel verbinding heeft gemaakt, wordt de pagina als volgt weergegeven:
-
-    ![esim connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/esim_connected.png){class="glboxshadow"}
 
 ### Logboek voor ondersteuning exporteren {#export-log-for-support}
 

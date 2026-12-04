@@ -10,7 +10,7 @@ På sidan kan du aktivera och konfigurera IPv6 på routern.
 
 När IPv6 är aktiverat hämtar WAN-gränssnitt som Ethernet sina IPv6-adresser via DHCPv6. Du kan även ändra IPv6-adressen manuellt på sidan med Ethernet-inställningar.
 
-**Obs!** Vissa funktioner, till exempel brandvägg, GoodCloud och OpenVPN DCO, stöder ännu inte IPv6. Om dessa funktioner och IPv6 används samtidigt kan anslutningsproblem uppstå.
+**Obs!** Vissa funktioner, till exempel portvidarebefordran, GoodCloud och GoodPAS, stöder ännu inte IPv6. Om dessa funktioner och IPv6 används samtidigt kan anslutningsproblem uppstå.
 
 Aktivera **Enable IPv6**, välj läge för huvudnätverket och metod för DNS-hämtning och klicka sedan på **Apply**.
 

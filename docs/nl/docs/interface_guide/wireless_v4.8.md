@@ -1,6 +1,6 @@
-# Wireless (firmware v4.8 en ouder) {#wireless-firmware-v48-and-earlier}
+# Wireless {#wireless}
 
-De inhoud van deze pagina is gebaseerd op firmwareversie v4.8.x en ouder. Als je apparaat een andere firmwareversie gebruikt, selecteer je hieronder de bijbehorende handleiding.
+Deze pagina geldt voor firmware v4.8 en ouder. Als je apparaat een andere firmwareversie gebruikt, selecteer je hieronder de bijbehorende handleiding.
 
 <div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.8 and earlier" markdown="1">
 

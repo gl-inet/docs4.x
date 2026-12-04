@@ -74,6 +74,8 @@
 
     ??? "macOS"
 
+        **Примітка:** у наведених нижче кроках використано інтерфейс macOS Big Sur 11. Якщо у вас інша версія macOS, виберіть її на сайті [служби підтримки Apple](https://support.apple.com/guide/mac-help/mh11939/mac){target="_blank"}, щоб переглянути відповідні інструкції.
+
         1. Натисніть піктограму **Apple** у верхньому лівому куті та виберіть **System Preferences**.
 
             ![Системні налаштування macOS](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/macos_system_preferences.png){class="glboxshadow"}
@@ -89,6 +91,20 @@
         4. Задайте **IPv4 Address** `192.168.1.2`, **Subnet Mask** `255.255.255.0` і **Router** `192.168.1.1`, а потім натисніть Apply у нижньому правому куті.
 
             ![Ручне налаштування IP у macOS](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/macos_ip_manually_2.png){class="glboxshadow"}
+
+    ??? "Linux"
+
+        Нижче наведено приклад для Ubuntu 24.04 LTS Desktop.
+
+        1. Відкрийте **Settings** -> **Network** і натисніть значок шестірні поруч із підключенням **Wired**.
+
+            ![Параметри дротового підключення в Linux](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/linux_ip_manually_1.png){class="glboxshadow"}
+
+        2. На вкладці **IPv4** установіть для **IPv4 Method** значення **Manual**. У розділі **Addresses** введіть `192.168.1.2` у поле **Address** і `255.255.255.0` у поле **Netmask**.
+
+            ![Ручне налаштування IPv4 у Linux](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/linux_ip_manually_2.png){class="glboxshadow"}
+
+        3. Натисніть **Apply**, потім вимкніть і знову ввімкніть дротове підключення, щоб застосувати зміни.
 
 4. **Використовуйте Google Chrome або Microsoft Edge, щоб відкрити `http://192.168.1.1/uboot.html`**. Введіть повний URL, щоб кешовані підказки не спрямували вас на неправильну адресу.
 

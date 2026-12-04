@@ -1,6 +1,6 @@
 # Bark {#bark}
 
-> Diese Anleitung gilt für Firmware v4.9 und höher. Für frühere Versionen klicken Sie bitte [hier](parental_control.md#bark-version).
+Diese Anleitung gilt ab Firmware v4.9. Informationen zu früheren Firmwareversionen finden Sie unter [Kindersicherung](parental_control.md#bark-version).
 
 Der Dienst [Bark](https://www.bark.us/){target="_blank"} kann helfen, die digitale Welt Ihres Kindes zu schützen und umfassenden Online-Schutz zu bieten. In der Regel ist dafür ein kostenpflichtiges Abonnement erforderlich. Im Rahmen unserer Partnerschaft mit Bark bietet GL.iNet jedoch den Bark-Home-Plan **auf ausgewählten Routermodellen** kostenlos an und ermöglicht so erweiterte Überwachung und Warnmeldungen ohne zusätzliche Kosten.
 

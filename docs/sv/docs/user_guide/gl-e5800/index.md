@@ -80,9 +80,13 @@ Konfigurera Mudi 7 med någon av de internetanslutningsmetoder som stöds: Cellu
 
     2. Klicka på **Add eSIM Profile** längst ned i popup-fönstret.
 
+        Kontrollera att enheten är ansluten till internet innan du laddar upp. Ett nätverksfel gör att eSIM-konfigurationsfilen inte kan laddas upp.
+
         ![add esim profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/add_esim_profile1.png){class="glboxshadow" width="590"}
 
-        **Obs!** Kontrollera att enheten är ansluten till internet innan du laddar upp. Ett nätverksfel gör att eSIM-konfigurationsfilen inte kan laddas upp.
+        !!! Note
+
+            Startprofiler är en kostnadsfri tjänst från GL.iNet. Du kan använda startprofilens data för att hämta andra profiler eller testa anslutningen. Du kan också se hur mycket data som återstår och när giltighetstiden löper ut. Om startprofilens kostnadsfria data tar slut eller går ut kan du ansluta till internet via Ethernet eller Repeater och hämta fler profiler.
 
         Ladda upp eSIM-profilen via en QR-kod eller aktiveringskod och klicka på **Install**. Observera att de flesta eSIM-profiler bara kan hämtas och läggas till en gång.
 

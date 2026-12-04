@@ -472,6 +472,7 @@ nav:
       - Блокування трафіку поза VPN: faq/block_non_vpn_traffic.md
       - Аварійне блокування VPN (Kill Switch): faq/block_non_vpn_traffic.md
       - TCP чи UDP: faq/openvpn_tcp_udp.md
+      - OpenVPN DCO: faq/openvpn_dco.md
       - Обфускація AmneziaWG: faq/amneziawg_obfuscation.md
       - Не вдається підключитися до сервера WireGuard з обфускацією: faq/cannot_connect_to_obfuscated_wireguard_server.md
       - Чи потрібно налаштовувати Ethernet WAN для використання VPN: faq/do_i_have_to_configure_ethernet_wan_when_using_vpn.md

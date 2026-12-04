@@ -1,12 +1,10 @@
 # AstroWarp {#astrowarp}
 
-**Remarque** : ce guide s’applique à la nouvelle version d’AstroWarp. Cette fonction a été renommée [GoodPAS](./goodpas.md) dans le firmware v4.11 (v4.10 pour le GL-MG1300).
-
-La nouvelle version d’AstroWarp est intégrée au SDK des routeurs GL.iNet. Elle adopte le protocole AmneziaWG avec obfuscation de trafic intégrée, offrant des connexions stables et sécurisées pour un accès à distance fiable à tout moment, où que vous soyez.
+Ce guide concerne la nouvelle version d’AstroWarp, intégrée au SDK des routeurs GL.iNet. Elle utilise le protocole AmneziaWG avec obfuscation de trafic intégrée, offrant des connexions stables et sécurisées pour un accès à distance fiable à tout moment, où que vous soyez.
 
 Cette fonctionnalité permet un accès à distance fluide à votre réseau domestique. Vous pouvez configurer et appairer directement les appareils via un code d’accès dynamique dans le panneau d’administration web, afin d’établir rapidement une connexion sécurisée entre votre routeur de voyage et votre réseau domestique en quelques secondes, sans inscription ni connexion.
 
-L’ancienne version d’AstroWarp, bien que visible dans le panneau d’administration web, reposait sur une plateforme AstroWarp autonome pour établir des connexions réseau à distance. Cliquez [ici](https://docs.astrowarp.net/){target="_blank"} pour consulter la documentation de l’ancienne version d’AstroWarp.
+L’ancienne version d’AstroWarp, bien que visible dans le panneau d’administration web, reposait sur une plateforme AstroWarp autonome pour établir des connexions réseau à distance. La documentation de cette version est disponible sur le site [AstroWarp Docs](https://docs.astrowarp.net/){target="_blank"}.
 
 **Remarque** :
 
@@ -17,6 +15,8 @@ L’ancienne version d’AstroWarp, bien que visible dans le panneau d’adminis
 3. Lorsque AstroWarp est activé, il bénéficie de la priorité de routage la plus élevée et ne peut pas être utilisé en cascade avec le client VPN.
 
     Par exemple, si les routeurs A et B établissent un réseau AstroWarp avec le routeur B comme nœud de sortie, le trafic acheminé par AstroWarp accède à Internet via l’adresse IP publique WAN du routeur B, même si le client VPN est activé sur ce routeur. Ce trafic ne passe pas par le tunnel du client VPN du routeur B.
+
+4. Cette fonctionnalité a été renommée [GoodPAS](./goodpas.md) dans le firmware v4.11 (v4.10 sur le GL-MG1300).
 
 ## Modèles pris en charge {#supported-models}
 

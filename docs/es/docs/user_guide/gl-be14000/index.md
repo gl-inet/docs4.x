@@ -59,7 +59,7 @@ Configure Flint 4 mediante uno de los métodos de conexión a Internet compatibl
 
     1. Inserte un transceptor SFP+ de 10G compatible en el puerto SFP+ de Flint 4 y conéctelo al enlace ascendente de fibra de su proveedor de Internet.
     2. Flint 4 intentará obtener automáticamente mediante DHCP los parámetros de red (dirección IP, puerta de enlace y DNS). Si su proveedor requiere PPPoE o una dirección IP estática, ajuste la configuración de la conexión WAN en el panel de administración web.
-    3. Cuando se conecte correctamente a Internet, la sección Ethernet de la pantalla de inicio se pondrá azul (activa). Puede tocar Ethernet en la pantalla táctil o iniciar sesión en el panel de administración web para consultar los detalles de la conexión.
+    3. Cuando Flint 4 se conecte a Internet, la sección Ethernet en la pantalla de inicio se pondrá azul (activa). Puede tocar Ethernet en la pantalla táctil o iniciar sesión en el panel de administración web para consultar los detalles de la conexión.
 
 === "Ethernet (RJ45)"
 
@@ -67,7 +67,7 @@ Configure Flint 4 mediante uno de los métodos de conexión a Internet compatibl
 
     1. Conecte el puerto WAN de Flint 4 a un dispositivo ascendente, por ejemplo un módem del proveedor, un switch de red o una toma Ethernet de pared, mediante un cable Ethernet.
     2. Flint 4 intentará obtener automáticamente mediante DHCP los parámetros de red (dirección IP, puerta de enlace y DNS). Si su proveedor requiere PPPoE o una dirección IP estática, ajuste la configuración de la conexión WAN en el panel de administración web.
-    3. Cuando se conecte correctamente a Internet, la sección Ethernet de la pantalla de inicio se pondrá azul (activa). Puede tocar Ethernet en la pantalla táctil o iniciar sesión en el panel de administración web para comprobar los detalles de la conexión.
+    3. Cuando Flint 4 se conecte a Internet, la sección Ethernet en la pantalla de inicio se pondrá azul (activa). Puede tocar Ethernet en la pantalla táctil o iniciar sesión en el panel de administración web para comprobar los detalles de la conexión.
 
 === "Repeater"
 
@@ -76,16 +76,16 @@ Configure Flint 4 mediante uno de los métodos de conexión a Internet compatibl
     1. Toque **Repeater** en la pantalla táctil. Empezará a buscar redes Wi-Fi disponibles.
     2. Seleccione la red Wi-Fi que desea ampliar con Flint 4.
     3. Introduzca la contraseña y toque **Apply**.
-    4. Cuando se conecte correctamente a Internet, la sección Repeater de la pantalla de inicio se pondrá azul (activa). Puede tocar Repeater en la pantalla táctil o iniciar sesión en el panel de administración web para comprobar los detalles de la conexión.
+    4. Cuando Flint 4 se conecte a Internet, la sección Repeater en la pantalla de inicio se pondrá azul (activa). Puede tocar Repeater en la pantalla táctil o iniciar sesión en el panel de administración web para comprobar los detalles de la conexión.
 
 === "Tethering"
 
     ![Tethering Connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/internet/be14000_tethering.png){class="glboxshadow"}
 
-    1. Conecte un dispositivo móvil, por ejemplo un smartphone, al puerto USB de Flint 4 mediante un cable USB.
+    1. Conecte un dispositivo móvil, por ejemplo un smartphone, al puerto USB-A o USB-C de Flint 4 mediante un cable USB de datos.
     2. En su dispositivo móvil, vaya a Settings y active **USB Tethering** o **Personal Hotspot**. Si usa iPhone, pulse **Trust This Device** si se lo solicita.
     3. En la pantalla táctil de Flint 4, seleccione **Tethering** y pulse **Connect**. El router se conectará a su dispositivo.
-    4. Cuando se conecte correctamente a Internet, la sección Tethering de la pantalla de inicio se pondrá azul (activa). Puede tocar Tethering en la pantalla táctil o iniciar sesión en el panel de administración web para comprobar los detalles de la conexión.
+    4. Cuando Flint 4 se conecte a Internet, la sección Tethering en la pantalla de inicio se pondrá azul (activa). Puede tocar **Tethering** en la pantalla táctil o iniciar sesión en el panel de administración web para comprobar los detalles de la conexión.
 
     **Nota**: Si la conexión falla, asegúrese de utilizar un adaptador de corriente de 12V/4A, ya que una alimentación insuficiente puede impedir que el puerto USB suministre energía correctamente al dispositivo conectado. A continuación, repita los pasos anteriores o inicie sesión en el panel de administración web para comprobar el estado de la conexión Tethering.
 
@@ -94,7 +94,7 @@ Configure Flint 4 mediante uno de los métodos de conexión a Internet compatibl
     ![cellular connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/internet/be14000_cellular.png){class="glboxshadow"}
 
     1. Conecte un módem celular o un dongle USB al puerto USB de Flint 4. Esto permite compartir la conexión a Internet de un módem USB con todos los dispositivos conectados.
-    2. Cuando se conecte correctamente a Internet, la sección Cellular de la pantalla de inicio se pondrá azul (activa). Puede tocar Cellular en la pantalla táctil o iniciar sesión en el panel de administración web para comprobar los detalles de la conexión.
+    2. Cuando Flint 4 se conecte a Internet, la sección Cellular en la pantalla de inicio se pondrá azul (activa). Puede tocar Cellular en la pantalla táctil o iniciar sesión en el panel de administración web para comprobar los detalles de la conexión.
 
 ---
 

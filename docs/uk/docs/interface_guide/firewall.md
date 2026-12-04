@@ -2,7 +2,7 @@
 
 Ця інструкція стосується прошивки v4.5 і попередніх версій.
 
-Починаючи з v4.6, сторінку Firewall розділено: функції Port Forwarding і DMZ перенесено на сторінку [Port Forwarding](port_forwarding.md), а функцію Open Ports — на сторінку [Security](security.md).
+Починаючи з прошивки v4.6, функції сторінки Firewall розділено між двома сторінками. Налаштування перенаправлення портів і DMZ доступні на сторінці [Port Forwarding](port_forwarding.md), а налаштування відкритих портів — на сторінці [Security](security.md).
 
 ---
 

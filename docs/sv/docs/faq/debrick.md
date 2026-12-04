@@ -8,7 +8,11 @@ Om routern har slutat fungera på grund av ett eget projekt eller installation a
 
 ## Förberedelser {#preparation}
 
-Förbered en stationär eller bärbar dator med en Ethernet-port. Om datorn saknar Ethernet-port behöver du även en USB-till-Ethernet-adapter.
+Du behöver följande.
+
+- En stationär eller bärbar dator med en Ethernet-port. Om datorn saknar Ethernet-port behöver du även en USB-till-Ethernet-adapter.
+- En Ethernet-kabel.
+- Ett stift eller gem (valfritt). Det kan behövas för att trycka på Reset-knappen om den sitter i ett försänkt hål.
 
 **Obs!** GL-E5800 (Mudi 7) stöder för närvarande inte installation av firmware via U-Boot.
 
@@ -20,23 +24,21 @@ Titta på videoguiden eller följ proceduren nedan för att öppna U-Boot-webbgr
 
 <small>Stegen för ominstallation av firmware med U-Boot är i stort sett desamma. Videon använder Mudi/Mudi V2 som exempel. Följ proceduren nedan för andra modeller.</small>
 
-1. Ladda ned U-Boot-firmware [här](https://dl.gl-inet.com/){target="_blank"} till datorn.
+1. Ladda ned U-Boot-firmware från [nedladdningscentret för routerfirmware](https://dl.gl-inet.com/){target="_blank"} till datorn.
 
     Vissa modeller har två firmwarevarianter. Ladda ned den firmware som är kompatibel med U-Boot.
 
-2. Stäng av routern. Anslut en dator till routerns **Ethernet LAN port** och låt alla andra portar vara oanslutna.
+2. Koppla bort strömmen till routern. Anslut en dator till routerns **Ethernet-LAN-port** och låt alla andra portar vara oanslutna.
 
     !!! note
 
         På vissa modeller kan en viss LAN-port ändras till WAN. Använd inte den LAN-porten för att installera firmware. På GL-MT6000 (Flint 2) ska du till exempel inte använda LAN 1. Använd LAN 2, LAN 3 eller LAN 4 i stället.
 
-3. Håll Reset-knappen ordentligt intryckt och **slå samtidigt på routern**. Om routern saknar strömknapp startar den automatiskt när du ansluter strömmen.
+3. Håll Reset-knappen ordentligt intryckt **medan du slår på routern**. **Släpp Reset-knappen vid signalen som anges för din modell nedan.** Om routern har en pekskärm släpper du knappen först när skärmen uppmanar dig att göra det.
 
-    Vänta tills lysdioden har blinkat regelbundet flera gånger. Släpp Reset-knappen **när** blinkmönstret ändras.
+    !!! note "Signaler för när du ska släppa knappen, per modell"
 
-    !!! note "Lysdiodernas blinkmönster efter enhetsmodell"
-
-        **Obs!** Identiska routermodeller från olika produktionsserier kan ha olika lysdiodsfärger eller blinksekvenser. Det påverkar inte återställningen med U-Boot. Fokusera på förändringen av lysdiodens blinkstatus.
+        Identiska routermodeller från olika produktionsserier kan ha olika lysdiodsfärger eller blinksekvenser. Det påverkar inte återställningen med U-Boot. Titta efter förändringen i lysdiodens blinkmönster.
 
         - För **GL-MT6000 (Fortify)**: Den blå lysdioden blinkar 6 gånger och lyser sedan med fast vitt sken.
 
@@ -150,7 +152,7 @@ Titta på videoguiden eller följ proceduren nedan för att öppna U-Boot-webbgr
 
     ??? "macOS"
 
-        **Obs:** Följande steg visar gränssnittet i macOS Big Sur 11. Om du använder en annan version väljer du din macOS-version på [Apple-supporten](https://support.apple.com/guide/mac-help/mh11939/mac){target="blank"} för att se instruktionerna.
+        **Obs:** Följande steg visar gränssnittet i macOS Big Sur 11. Om du använder en annan version väljer du din macOS-version på [Apple-supporten](https://support.apple.com/guide/mac-help/mh11939/mac){target="_blank"} för att se instruktionerna.
 
         1. Klicka på **Apple**-ikonen i det övre vänstra hörnet och välj **System Preferences**.
 
@@ -168,9 +170,23 @@ Titta på videoguiden eller följ proceduren nedan för att öppna U-Boot-webbgr
 
             ![macos ip manually](https://static.gl-inet.com/docs/router/en/4/faq/debrick/macos_ip_manually_2.png){class="glboxshadow"}
 
+    ??? "Linux"
+
+        Följande steg använder Ubuntu 24.04 LTS Desktop som exempel.
+
+        1. Öppna **Settings** -> **Network** och klicka på kugghjulet bredvid anslutningen **Wired**.
+
+            ![linux ip manually 1](https://static.gl-inet.com/docs/router/en/4/faq/debrick/linux_ip_manually_1.png){class="glboxshadow"}
+
+        2. Välj fliken **IPv4** och ställ in **IPv4 Method** på **Manual**. Ange `192.168.1.2` i **Address** och `255.255.255.0` i **Netmask** under **Addresses**.
+
+            ![linux ip manually 2](https://static.gl-inet.com/docs/router/en/4/faq/debrick/linux_ip_manually_2.png){class="glboxshadow"}
+
+        3. Klicka på **Apply**. Stäng av och slå sedan på den trådbundna anslutningen igen för att tillämpa ändringarna.
+
 5. Öppna **http://192.168.1.1** i webbläsaren. Detta är U-Boot-webbgränssnittet.
 
-    ![Uboot web ui](https://static.gl-inet.com/docs/router/en/4/faq/debrick/uboot_ui.png){class="glboxshadow" width="700"}
+    ![Uboot web ui](https://static.gl-inet.com/docs/router/en/4/faq/debrick/uboot_ui.png){class="glboxshadow"}
 
     !!! Note
 
@@ -178,15 +194,17 @@ Titta på videoguiden eller följ proceduren nedan för att öppna U-Boot-webbgr
 
         - U-Boot-webbgränssnittet ovan kan skilja sig från det du ser, eftersom U-Boot-versionen varierar beroende på produktionsdatum. I vissa sällsynta fall rekommenderar vi att U-Boot-versionen uppgraderas. Följ guiden [här](upgrade_uboot_version.md).
 
-6. Klicka på knappen **Choose file** för att leta reda på firmwarefilen. Klicka sedan på knappen **Update firmware**.
+6. Klicka på **Choose file** och välj firmwarefilen. Klicka sedan på **Update firmware**.
 
-7. Vänta i cirka 3 minuter. Stäng inte av enheten under firmwareuppdateringen.
+7. Vänta i cirka 3 minuter. **Stäng inte av enheten under firmwareuppdateringen.** Routern startar om automatiskt när installationen är klar.
 
-    Routern är klar när den blå lysdioden fortsätter att blinka. På vissa mobilroutermodeller är den klar när både Power- och Wi-Fi-lysdioderna lyser med fast sken.
+    ![updating](https://static.gl-inet.com/docs/router/en/4/faq/debrick/updating.png){class="glboxshadow"}
 
-8. Återställ IP-inställningarna från steg 4 och anslut datorn till routerns LAN eller Wi-Fi. Du kan sedan öppna routerns webbadministrationspanel via **192.168.8.1** igen.
+    När routern har startat om kan du se vad lysdioderna betyder för din modell i guiden [Lysdiodernas status](led.md).
 
-    **Obs!** Du kan behöva använda inkognitoläget eller radera webbläsarens cache och cookies för att öppna routern.
+8. Återställ IP-inställningarna som du ändrade i steg 4. Anslut sedan datorn till routerns LAN-port via en Ethernet-kabel eller anslut via Wi-Fi. Du kan därefter öppna routerns webbadministrationspanel via **192.168.8.1** igen.
+
+    **Obs!** Du kan behöva öppna ett inkognito- eller InPrivate-fönster eller rensa webbläsarens cache och cookies för att komma åt routern.
 
 ---
 

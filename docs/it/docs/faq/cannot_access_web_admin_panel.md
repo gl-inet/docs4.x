@@ -110,7 +110,7 @@ Segui i passaggi seguenti per controllare l'indirizzo IP del router.
 
     Alcuni smartphone si disconnettono dal Wi-Fi del router e usano invece i dati mobili quando rilevano che il router non ha accesso a Internet. Tuttavia, la disconnessione dal router impedisce l'accesso al pannello di amministrazione web.
 
-5. Se i passaggi sopra non hanno funzionato, prova a [ripristinare](repair_network_or_reset_firmware.md#reset-to-factory) il router alle impostazioni di fabbrica.
+5. Se i passaggi sopra non hanno funzionato, prova a [ripristinare](repair_network_or_reset_firmware.md#factory-reset) il router alle impostazioni di fabbrica.
 
 6. Se il ripristino non funziona, prova a [sbloccare tramite U-Boot](debrick.md).
 

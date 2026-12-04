@@ -6,33 +6,37 @@ Gebruik bij modellen met een gaatje een speld, rechtgebogen paperclip of vergeli
 
 Controleer vóór een reset of de router volledig is opgestart. Druk **NIET** direct na het inschakelen op de resetknop, omdat dit de U-Boot-failsafemodus kan activeren.
 
-## Repair network {#repair-network}
+## Netwerkherstel {#network-repair}
 
-Houd de resetknop **4 seconden** ingedrukt en laat hem los voor een zachte reset waarmee je het netwerk kunt herstellen.
+Met deze handeling start je de internetinterface (WAN) opnieuw en herstel je de standaardinstellingen. Bij een Ethernet-WAN-verbinding wordt bijvoorbeeld DHCP weer het verbindingsprotocol. Een ingesteld statisch IP-adres, PPPoE-inloggegevens, aangepaste DNS-instellingen en MTU-waarden worden gewist. Instellingen voor wifi, VPN en andere systeemfuncties blijven behouden.
 
-Hiermee wordt de netwerkinterface opnieuw gestart en de internetinterface hersteld naar de standaardinstellingen. Wifi-, VPN- en systeeminstellingen blijven behouden.
+Houd de Reset-knop **4 seconden** ingedrukt en laat hem dan los.
 
-**Note**:
+**Opmerking**:
 
-1. Als wifi is uitgeschakeld, schakelt een zachte reset wifi weer standaard in.
+1. De huidige internetverbinding wordt verbroken. De LAN-interface en de bijbehorende instellingen blijven behouden. Alle VPN-tunnels die de WAN-verbinding gebruiken, worden verbroken, ongeacht of de router als VPN-client of VPN-server werkt. Externe clients moeten mogelijk opnieuw verbinding maken zodra de WAN-verbinding is hersteld. Krijgt de WAN-interface een nieuw IP-adres, werk dan de instellingen bij op externe VPN-clients die een vast IP-adres gebruiken. Clients die DDNS gebruiken, kunnen enkele minuten nodig hebben om opnieuw verbinding te maken.
+2. De wifi-instellingen blijven behouden. Was wifi uitgeschakeld, dan wordt het weer ingeschakeld.
+3. Je kunt zo ook snel terugkeren naar de routermodus vanuit de AP-, extender-, WDS- of bridgemodus.
 
-2. Met een zachte reset kun je ook snel van een andere modus naar routermodus schakelen.
+## Fabrieksinstellingen herstellen {#factory-reset}
 
-## Reset to factory {#reset-to-factory}
+Bij het herstellen van de fabrieksinstellingen worden alle gebruikersinstellingen, aanmeldgegevens (inclusief het beheerderswachtwoord) en logboeken gewist. Het apparaat keert terug naar de oorspronkelijke staat.
 
-**Bij modellen zonder touchscreen** kun je de firmware via de resetknop of het webbeheerpaneel herstellen. Bekijk de video of volg de onderstaande stappen.
+**Op modellen zonder touchscreen** kun je de firmware resetten met de Reset-knop of via het webbeheerpaneel.
+
+Bekijk de video of volg de stappen hieronder.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/jguDqBWP-Fw" title="YouTube-videospeler" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-1. Using the physical reset mechanism (button or pinhole).
+- **Methode 1: gebruik de resetknop of de resetopening**
 
     Houd de resetknop, of een speld in het gaatje, **10 seconden** ingedrukt en laat los om de fabrieksinstellingen te herstellen. Alle gebruikersgegevens worden gewist.
 
     **Opmerking:** als de fabrieksreset niet werkt, volg je mogelijk de [U-Boot-handleiding](debrick.md) om de router te herstellen.
 
-2. Reset firmware in web admin panel.
+- **Methode 2: reset de firmware via het webbeheerpaneel**
 
-    Meld je aan bij het webbeheerpaneel en ga naar SYSTEM -> Reset Firmware. Klik op de knop om de firmware te herstellen.
+    Meld je aan bij het webbeheerpaneel en ga naar **SYSTEM** -> **Reset Firmware**. Klik op de knop om de firmware te herstellen.
 
     **Opmerking:** alle huidige instellingen en gegevens gaan verloren. Het proces duurt ongeveer 2 minuten. Schakel de router hierbij NIET uit.
 

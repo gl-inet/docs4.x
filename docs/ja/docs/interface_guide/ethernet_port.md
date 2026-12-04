@@ -1,6 +1,6 @@
 # イーサネットポート {#ethernet-port}
 
-このページの内容はファームウェアv4.7-4.9に基づいています。デバイスで別のファームウェアバージョンを使用している場合は、次の選択メニューから対応するガイドへ切り替えてください。
+このページは、ファームウェア v4.7 から v4.9 までに適用されます。デバイスで別のファームウェアバージョンを使用している場合は、次の選択メニューから対応するガイドへ切り替えてください。
 
 <div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.9 and earlier" markdown="1">
 

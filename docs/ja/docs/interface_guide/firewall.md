@@ -2,7 +2,7 @@
 
 このガイドはファームウェア v4.5 以前に適用されます。
 
-v4.6 以降、Firewall ページは分割されました。Port Forwarding と DMZ の機能は [Port Forwarding](port_forwarding.md) に移動し、Open Ports 機能は [Security](security.md) に移動しました。
+ファームウェア v4.6 以降では、Firewall ページの機能が 2 つのページに分かれています。ポートフォワーディングと DMZ の設定は [Port Forwarding](port_forwarding.md) ページ、ポートの開放設定は [Security](security.md) ページにあります。
 
 ---
 

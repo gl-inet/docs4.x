@@ -89,7 +89,7 @@ Richten Sie Ihren Flint 4 mit einer der unterstützten Methoden für den Interne
 
     1. Stecken Sie einen kompatiblen 10G-SFP+-Transceiver in den SFP+-Port des Flint 4 und verbinden Sie ihn anschließend mit dem Glasfaser-Uplink Ihres Internetanbieters.
     2. Flint 4 versucht, die Netzwerkparameter (IP-Adresse, Gateway und DNS) automatisch über DHCP abzurufen. Wenn Ihr Internetanbieter PPPoE oder eine statische IP-Adresse voraussetzt, passen Sie die WAN-Verbindungseinstellungen im webbasierten Admin Panel entsprechend an.
-    3. Sobald die Internetverbindung erfolgreich hergestellt wurde, wird der Ethernet-Bereich auf der Touchscreen-Startseite blau angezeigt (aktiv). Sie können auf dem Touchscreen auf Ethernet tippen oder sich am webbasierten Admin Panel anmelden, um die Verbindungsdetails zu prüfen.
+    3. Sobald der Flint 4 mit dem Internet verbunden ist, wird der Ethernet-Bereich auf der Touchscreen-Startseite blau angezeigt (aktiv). Sie können auf dem Touchscreen auf Ethernet tippen oder sich am webbasierten Admin Panel anmelden, um die Verbindungsdetails zu prüfen.
 
 === "Ethernet (RJ45)"
 
@@ -97,7 +97,7 @@ Richten Sie Ihren Flint 4 mit einer der unterstützten Methoden für den Interne
 
     1. Verbinden Sie den WAN-Port des Flint 4 per Ethernet-Kabel mit einem Upstream-Gerät (z. B. ISP-Modem, Netzwerkswitch oder Ethernet-Wandanschluss).
     2. Flint 4 versucht, die Netzwerkparameter (IP-Adresse, Gateway und DNS) automatisch über DHCP abzurufen. Wenn Ihr Internetanbieter PPPoE oder eine statische IP-Adresse voraussetzt, passen Sie die WAN-Verbindungseinstellungen im webbasierten Admin Panel entsprechend an.
-    3. Sobald die Internetverbindung erfolgreich hergestellt wurde, wird der Ethernet-Bereich auf der Touchscreen-Startseite blau angezeigt (aktiv). Sie können entweder auf der Touchscreen-Startseite auf Ethernet tippen oder sich im Web-Admin-Panel anmelden, um die Verbindungsdetails zu prüfen.
+    3. Sobald der Flint 4 mit dem Internet verbunden ist, wird der Ethernet-Bereich auf der Touchscreen-Startseite blau angezeigt (aktiv). Sie können entweder auf der Touchscreen-Startseite auf Ethernet tippen oder sich im Web-Admin-Panel anmelden, um die Verbindungsdetails zu prüfen.
 
 === "Repeater"
 
@@ -106,16 +106,16 @@ Richten Sie Ihren Flint 4 mit einer der unterstützten Methoden für den Interne
     1. Tippen Sie auf dem Touchscreen auf **Repeater**. Das Gerät beginnt dann mit der Suche nach verfügbaren Wi-Fi-Netzwerken.
     2. Wählen Sie das Wi-Fi-Netzwerk aus, das Flint 4 erweitern soll.
     3. Geben Sie das Passwort ein und tippen Sie auf **Apply**.
-    4. Sobald die Internetverbindung erfolgreich hergestellt wurde, wird der Repeater-Bereich auf der Touchscreen-Startseite blau angezeigt (aktiv). Sie können entweder auf der Touchscreen-Startseite auf Repeater tippen oder sich im Web-Admin-Panel anmelden, um die Verbindungsdetails zu prüfen.
+    4. Sobald der Flint 4 mit dem Internet verbunden ist, wird der Repeater-Bereich auf der Touchscreen-Startseite blau angezeigt (aktiv). Sie können entweder auf der Touchscreen-Startseite auf Repeater tippen oder sich im Web-Admin-Panel anmelden, um die Verbindungsdetails zu prüfen.
 
 === "Tethering"
 
     ![Tethering Connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/internet/be14000_tethering.png){class="glboxshadow"}
 
-    1. Verbinden Sie ein Mobilgerät (z. B. ein Smartphone) über ein USB-Kabel mit dem USB-Port des Flint 4.
+    1. Verbinden Sie ein Mobilgerät (z. B. ein Smartphone) über ein USB-Datenkabel mit dem USB-A- oder dem USB-C-Port des Flint 4.
     2. Gehen Sie auf Ihrem Mobilgerät zu den Einstellungen und aktivieren Sie **USB Tethering** oder **Personal Hotspot**. Beim iPhone tippen Sie bei Bedarf auf **Trust This Device**.
     3. Wählen Sie auf dem Touchscreen des Flint 4 **Tethering** und tippen Sie auf **Connect**. Der Router stellt daraufhin die Verbindung zu Ihrem Gerät her.
-    4. Sobald die Internetverbindung erfolgreich hergestellt wurde, wird der Tethering-Bereich auf der Touchscreen-Startseite blau angezeigt (aktiv). Sie können entweder auf der Touchscreen-Startseite auf Tethering tippen oder sich im Web-Admin-Panel anmelden, um die Verbindungsdetails zu prüfen.
+    4. Sobald der Flint 4 mit dem Internet verbunden ist, wird der Tethering-Bereich auf der Touchscreen-Startseite blau angezeigt (aktiv). Sie können entweder auf der Touchscreen-Startseite auf **Tethering** tippen oder sich im Web-Admin-Panel anmelden, um die Verbindungsdetails zu prüfen.
 
     **Hinweis**: Wenn die Verbindung fehlschlägt, stellen Sie sicher, dass Sie ein 12V/4A-Netzteil verwenden. Bei unzureichender Leistung kann der USB-Port das angeschlossene Gerät möglicherweise nicht ordnungsgemäß mit Strom versorgen. Wiederholen Sie dann die obigen Schritte oder melden Sie sich im Web-Admin-Panel an, um den Status der Tethering-Verbindung zu prüfen.
 
@@ -124,7 +124,7 @@ Richten Sie Ihren Flint 4 mit einer der unterstützten Methoden für den Interne
     ![cellular connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/internet/be14000_cellular.png){class="glboxshadow"}
 
     1. Schließen Sie ein Mobilfunkmodem oder einen USB-Dongle an den USB-Port des Flint 4 an. So können Sie die Internetverbindung eines USB-Modems mit allen verbundenen Geräten teilen.
-    2. Sobald die Internetverbindung erfolgreich hergestellt wurde, wird der Cellular-Bereich auf der Touchscreen-Startseite blau angezeigt (aktiv). Sie können entweder auf der Touchscreen-Startseite auf Cellular tippen oder sich im Web-Admin-Panel anmelden, um die Verbindungsdetails zu prüfen.
+    2. Sobald der Flint 4 mit dem Internet verbunden ist, wird der Cellular-Bereich auf der Touchscreen-Startseite blau angezeigt (aktiv). Sie können entweder auf der Touchscreen-Startseite auf Cellular tippen oder sich im Web-Admin-Panel anmelden, um die Verbindungsdetails zu prüfen.
 
 ---
 

@@ -8,7 +8,11 @@ Wenn Sie Ihren Router aufgrund von DIY-Projekten oder dem Flashen einer falschen
 
 ## Vorbereitung {#preparation}
 
-Bitte bereiten Sie einen Computer oder Laptop mit einem Ethernet-Port vor. Falls Ihr Computer keinen Ethernet-Port besitzt, wird ein zusätzlicher USB-Ethernet-Adapter benötigt.
+Sie benötigen Folgendes.
+
+- Einen Computer oder Laptop mit Ethernet-Port. Falls kein Ethernet-Port vorhanden ist, benötigen Sie zusätzlich einen USB-Ethernet-Adapter.
+- Ein Ethernet-Kabel
+- Einen Stift oder eine Büroklammer (optional), falls die Reset-Taste Ihres Routers in einer kleinen Öffnung versenkt ist.
 
 **Hinweis**: GL-E5800 (Mudi 7) unterstützt derzeit kein Firmware-Flashen über U-Boot.
 
@@ -20,23 +24,21 @@ Sehen Sie sich dieses Video-Tutorial an oder folgen Sie den nachstehenden Schrit
 
 <small>Die Schritte zur Verwendung von U-Boot für die Neuinstallation der Firmware sind im Wesentlichen gleich, und dieses Video verwendet Mudi/Mudi V2 als Beispiel. Für andere Modelle können Sie den nachfolgenden Anweisungen folgen.</small>
 
-1. Laden Sie die U-Boot-Firmware [hier](https://dl.gl-inet.com/){target="_blank"} auf Ihren Computer herunter.
+1. Laden Sie die U-Boot-Firmware aus dem [Download-Center für Router-Firmware](https://dl.gl-inet.com/){target="_blank"} auf Ihren Computer herunter.
 
     Einige Modelle bieten zwei Firmware-Varianten. Bitte laden Sie die U‑Boot-kompatible Firmware herunter.
 
-2. Schalten Sie Ihren Router aus. Verbinden Sie einen Computer mit dem **Ethernet-LAN-Port** des Routers und lassen Sie alle anderen Ports unverbunden.
+2. Trennen Sie den Router von der Stromversorgung. Verbinden Sie einen Computer mit dem **Ethernet-LAN-Port** des Routers und lassen Sie alle anderen Ports unverbunden.
 
     !!! note
 
         Bei einigen Modellen kann ein bestimmter einzelner LAN-Port auf WAN umgeschaltet werden. Bitte verwenden Sie diesen LAN-Port nicht zum Flashen der Firmware. Zum Beispiel beim GL-MT6000 (Flint 2) verwenden Sie nicht LAN 1. Bitte verwenden Sie stattdessen LAN 2, LAN 3 oder LAN 4.
 
-3. Drücken und halten Sie die Reset-Taste fest, **schalten Sie gleichzeitig den Router ein**. Falls Ihr Router keinen Power-Schalter hat, wird das Einstecken des Netzsteckers ihn automatisch einschalten.
+3. Halten Sie die Reset-Taste fest gedrückt, **während Sie den Router einschalten**. **Lassen Sie die Reset-Taste beim unten angegebenen Signal für Ihr Modell los.** Bei einem Router mit Touchscreen lassen Sie sie erst los, wenn der Bildschirm Sie dazu auffordert.
 
-    Warten Sie, bis die LED mehrmals in einer regelmäßigen Sequenz blinkt. Lassen Sie die Reset-Taste **nach** dem Wechsel des Blinkmusters los.
+    !!! note "Signale zum Loslassen der Reset-Taste nach Modell"
 
-    !!! note "LED-Blinkmuster nach Gerätemodell"
-
-        **Hinweis:** Identische Router-Modelle aus verschiedenen Produktionschargen können unterschiedliche LED-Farben oder Blinksequenzen aufweisen. Dies beeinflusst den U-Boot-Wiederherstellungsprozess nicht. Bitte achten Sie auf die Änderung des LED-Blinkzustands.
+        Bei identischen Routermodellen aus unterschiedlichen Produktionschargen können die LED-Farben und Blinkmuster abweichen. Der U-Boot-Wiederherstellungsvorgang bleibt gleich. Achten Sie auf die Änderung des Blinkmusters.
 
         - Für **GL-MT6000 (Fortify)**: Die blaue LED blinkt 6-mal, dann leuchtet sie dauerhaft weiß.
 
@@ -158,7 +160,7 @@ Sehen Sie sich dieses Video-Tutorial an oder folgen Sie den nachstehenden Schrit
 
     ??? "macOS"
 
-        **Hinweis:** Die folgenden Schritte zeigen die Benutzeroberfläche von macOS Big Sur 11. Wählen Sie für andere macOS-Versionen Ihre Version beim [Apple Support](https://support.apple.com/guide/mac-help/mh11939/mac){target="blank"} aus, um die passende Anleitung zu sehen.
+        **Hinweis:** Die folgenden Schritte zeigen die Benutzeroberfläche von macOS Big Sur 11. Wählen Sie für andere macOS-Versionen Ihre Version beim [Apple Support](https://support.apple.com/guide/mac-help/mh11939/mac){target="_blank"} aus, um die passende Anleitung zu sehen.
 
         1. Klicken Sie auf das **Apple**-Symbol in der oberen linken Ecke des Bildschirms und wählen Sie **Systemeinstellungen**.
 
@@ -176,9 +178,23 @@ Sehen Sie sich dieses Video-Tutorial an oder folgen Sie den nachstehenden Schrit
 
             ![macos ip manually](https://static.gl-inet.com/docs/router/de/4/faq/debrick/macos_ip_manually_2.png){class="glboxshadow"}
 
+    ??? "Linux"
+
+        Die folgenden Schritte verwenden Ubuntu 24.04 LTS Desktop als Beispiel.
+
+        1. Öffnen Sie **Settings** -> **Network** und klicken Sie auf das Zahnradsymbol neben der Verbindung **Wired**.
+
+            ![linux ip manually 1](https://static.gl-inet.com/docs/router/en/4/faq/debrick/linux_ip_manually_1.png){class="glboxshadow"}
+
+        2. Wählen Sie die Registerkarte **IPv4** und stellen Sie **IPv4 Method** auf **Manual**. Tragen Sie unter **Addresses** für **Address** den Wert `192.168.1.2` und für **Netmask** den Wert `255.255.255.0` ein.
+
+            ![linux ip manually 2](https://static.gl-inet.com/docs/router/en/4/faq/debrick/linux_ip_manually_2.png){class="glboxshadow"}
+
+        3. Klicken Sie auf **Apply**. Deaktivieren Sie die kabelgebundene Verbindung und aktivieren Sie sie erneut, damit die Änderungen wirksam werden.
+
 5. Verwenden Sie Ihren Webbrowser, um **http://192.168.1.1** aufzurufen. Dies ist die U-Boot-Web-Oberfläche.
 
-    ![Uboot web ui](https://static.gl-inet.com/docs/router/de/4/faq/debrick/uboot_ui.png){class="glboxshadow" width="700"}
+    ![Uboot web ui](https://static.gl-inet.com/docs/router/de/4/faq/debrick/uboot_ui.png){class="glboxshadow"}
 
     !!! Note
 
@@ -186,15 +202,17 @@ Sehen Sie sich dieses Video-Tutorial an oder folgen Sie den nachstehenden Schrit
 
         - Die oben gezeigte U-Boot-Web-Oberfläche entspricht möglicherweise nicht genau dem, was Sie sehen, da die U-Boot-Version für verschiedene Produktionsdaten unterschiedlich ist. In einigen Extremfällen empfehlen wir, die U-Boot-Version zu aktualisieren. Bitte beziehen Sie sich auf das Tutorial [hier](upgrade_uboot_version.md).
 
-6. Klicken Sie auf die Schaltfläche **Choose file**, um die Firmware-Datei zu finden. Klicken Sie dann auf die Schaltfläche **Update firmware**.
+6. Klicken Sie auf **Choose file** und wählen Sie die Firmwaredatei aus. Klicken Sie dann auf **Update firmware**.
 
-7. Warten Sie etwa 3 Minuten. Schalten Sie Ihr Gerät während des Firmware-Updates nicht aus.
+7. Warten Sie etwa 3 Minuten. **Schalten Sie das Gerät während der Firmwareaktualisierung nicht aus.** Nach erfolgreicher Installation der Firmware startet der Router automatisch neu.
 
-    Der Router ist bereit, wenn die LED kontinuierlich blau blinkt; bei einigen Mobilfunkmodellen ist er bereit, sobald sowohl die Power- als auch die Wi‑Fi-LEDs dauerhaft leuchten.
+    ![updating](https://static.gl-inet.com/docs/router/en/4/faq/debrick/updating.png){class="glboxshadow"}
 
-8. Machen Sie die IP-Einstellungen aus Schritt 4 rückgängig und verbinden Sie Ihren Computer mit dem LAN oder Wi-Fi des Routers. Sie können dann über **192.168.8.1** wieder auf das Web-Admin-Panel des Routers zugreifen.
+    Prüfen Sie nach dem Neustart anhand der [LED-Statusanzeigen](led.md), was die LEDs für Ihr Modell anzeigen.
 
-    **Hinweis:** Es kann erforderlich sein, den Inkognito-Modus zu verwenden oder den Browser-Cache und Cookies zu löschen, um auf den Router zuzugreifen.
+8. Machen Sie die in Schritt 4 geänderten IP-Einstellungen rückgängig. Verbinden Sie Ihren Computer per Ethernet-Kabel mit dem LAN-Port des Routers oder stellen Sie eine WLAN-Verbindung her. Sie können dann über **192.168.8.1** wieder auf das Web-Admin-Panel des Routers zugreifen.
+
+    **Hinweis:** Möglicherweise müssen Sie ein Inkognito- oder InPrivate-Fenster öffnen oder den Browsercache und die Cookies löschen, bevor Sie auf den Router zugreifen können.
 
 ---
 

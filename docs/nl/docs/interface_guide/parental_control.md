@@ -1,6 +1,12 @@
 # Parental Control {#parental-control}
 
-**Opmerking**: deze handleiding geldt voor firmware v4.8 en ouder. Klik voor nieuwere versies [hier](parental_control_v4.9.md).
+Deze pagina geldt voor firmware v4.8 en ouder. Gebruik de keuzelijst hieronder om de juiste handleiding te openen als je apparaat een andere firmwareversie gebruikt.
+
+<div class="gl-link-select" data-label="Firmwareversie" data-placeholder="Firmware v4.8 en ouder" markdown="1">
+
+- [Firmware v4.9 en hoger](parental_control_v4.9.md)
+
+</div>
 
 ---
 
@@ -170,7 +176,7 @@ Controleer de volgende mogelijke oorzaken als instellingen niet werken.
 
 ## Bark-versie {#bark-version}
 
-Deze handleiding geldt voor firmware v4.8 en ouder. Klik voor nieuwere versies [hier](bark.md).
+Deze handleiding geldt voor firmware v4.8 en ouder. Raadpleeg voor nieuwere versies [Bark](bark.md).
 
 De dienst [Bark](https://www.bark.us/){target="_blank"} helpt de digitale wereld van je kind te beschermen en biedt uitgebreide online beveiliging. Normaal is hiervoor een betaald abonnement vereist. Door onze samenwerking met Bark biedt GL.iNet het Bark Home-abonnement echter gratis aan **op bepaalde routermodellen**, met geavanceerde bewaking en waarschuwingen zonder extra kosten.
 

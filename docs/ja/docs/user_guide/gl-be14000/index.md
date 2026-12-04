@@ -59,7 +59,7 @@ Ethernet（SFP+）、Ethernet（RJ45）、Repeater、Tethering、Cellularのい�
 
     1. 対応する10G SFP+トランシーバーをFlint 4のSFP+ポートに挿入し、ISPの光ファイバーアップリンクへ接続します。  
     2. Flint 4は、DHCPを使用してネットワークパラメーター（IPアドレス、ゲートウェイ、DNS）を自動的に取得しようとします。ISPがPPPoEまたは静的IPアドレスを要求する場合は、Web管理パネルでWAN接続を設定してください。
-    3. インターネットに接続すると、タッチスクリーンのホームページにあるEthernetセクションが青色（有効）になります。タッチスクリーンでEthernetをタップするか、Web管理パネルにログインして接続の詳細を確認できます。
+    3. Flint 4 がインターネットに接続すると、タッチスクリーンのホーム画面にあるEthernetセクションが青色（有効）になります。タッチスクリーンでEthernetをタップするか、Web管理パネルにログインして接続の詳細を確認できます。
 
 === "Ethernet (RJ45)"
 
@@ -67,7 +67,7 @@ Ethernet（SFP+）、Ethernet（RJ45）、Repeater、Tethering、Cellularのい�
     
     1. Ethernetケーブルを使用して、Flint 4のWANポートをISPモデム、ネットワークスイッチ、壁面のEthernetジャックなどの上流デバイスに接続します。
     2. Flint 4は、DHCPを使用してネットワークパラメーター（IPアドレス、ゲートウェイ、DNS）を自動的に取得しようとします。ISPがPPPoEまたは静的IPアドレスを要求する場合は、Web管理パネルでWAN接続を設定してください。
-    3. インターネットに接続すると、タッチスクリーンのホームページにあるEthernetセクションが青色（有効）になります。タッチスクリーンでEthernetをタップするか、Web管理パネルにログインして接続の詳細を確認できます。
+    3. Flint 4 がインターネットに接続すると、タッチスクリーンのホーム画面にあるEthernetセクションが青色（有効）になります。タッチスクリーンでEthernetをタップするか、Web管理パネルにログインして接続の詳細を確認できます。
 
 === "Repeater"
 
@@ -76,16 +76,16 @@ Ethernet（SFP+）、Ethernet（RJ45）、Repeater、Tethering、Cellularのい�
     1. タッチスクリーンで**Repeater**をタップします。利用可能なWi-Fiネットワークのスキャンが開始されます。
     2. Flint 4で拡張するWi-Fiネットワークを選択します。
     3. パスワードを入力して**Apply**をタップします。
-    4. インターネットに接続すると、タッチスクリーンのホームページにあるRepeaterセクションが青色（有効）になります。タッチスクリーンでRepeaterをタップするか、Web管理パネルにログインして接続の詳細を確認できます。
+    4. Flint 4 がインターネットに接続すると、タッチスクリーンのホーム画面にあるRepeaterセクションが青色（有効）になります。タッチスクリーンでRepeaterをタップするか、Web管理パネルにログインして接続の詳細を確認できます。
 
 === "Tethering"
 
     ![Tethering Connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/internet/be14000_tethering.png){class="glboxshadow"}
 
-    1. USBケーブルを使用して、スマートフォンなどのモバイルデバイスをFlint 4のUSBポートに接続します。
+    1. USB データケーブルを使い、スマートフォンなどのモバイルデバイスを Flint 4 の USB-A ポートまたは USB-C ポートに接続します。
     2. モバイルデバイスのSettingsを開き、**USB Tethering**または**Personal Hotspot**を有効にします。iPhoneで確認が表示された場合は、**Trust This Device**をタップします。
     3. Flint 4のタッチスクリーンで**Tethering**を選択し、**Connect**をタップします。ルーターがデバイスに接続します。
-    4. インターネットに接続すると、タッチスクリーンのホームページにあるTetheringセクションが青色（有効）になります。タッチスクリーンでTetheringをタップするか、Web管理パネルにログインして接続の詳細を確認できます。
+    4. Flint 4 がインターネットに接続すると、タッチスクリーンのホーム画面にあるTetheringセクションが青色（有効）になります。タッチスクリーンで **Tethering** をタップするか、Web管理パネルにログインして接続の詳細を確認できます。
 
     **注：** 接続に失敗する場合は、12V/4A電源アダプターを使用していることを確認してください。電力が不足すると、USBポートから接続デバイスに正常に給電できないことがあります。その後、上記の手順を繰り返すか、Web管理パネルにログインしてTethering接続の状態を確認してください。
 
@@ -94,7 +94,7 @@ Ethernet（SFP+）、Ethernet（RJ45）、Repeater、Tethering、Cellularのい�
     ![cellular connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/internet/be14000_cellular.png){class="glboxshadow"}
 
     1. セルラーモデムまたはUSBドングルをFlint 4のUSBポートに接続します。USBモデムのインターネット接続を、接続中のすべてのデバイスで共有できます。
-    2. インターネットに接続すると、タッチスクリーンのホームページにあるCellularセクションが青色（有効）になります。タッチスクリーンでCellularをタップするか、Web管理パネルにログインして接続の詳細を確認できます。
+    2. Flint 4 がインターネットに接続すると、タッチスクリーンのホーム画面にあるCellularセクションが青色（有効）になります。タッチスクリーンでCellularをタップするか、Web管理パネルにログインして接続の詳細を確認できます。
 
 ---
 

@@ -58,6 +58,35 @@
 
     <iframe width="560" height="315" src="https://www.youtube.com/embed/Fc7NTdQ9QFo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+??? "PureVPN"
+    ### PureVPN {#purevpn}
+
+    [Officiële website](https://billing.purevpn.com/aff.php?aff=35535){target="_blank"}
+
+    Raadpleeg [deze handleiding](https://support.purevpn.com/router/how-to-setup-purevpn-on-glinet-router){target="_blank"} of volg de onderstaande stappen om het PureVPN-configuratiebestand handmatig te verkrijgen.
+
+    1. Meld je met je account aan bij de [PureVPN Member Area](https://my.puremember.com/){target="_blank"}. Klik na het aanmelden in het linkermenu op **Manual Configuration**.
+
+        ![purevpn manual1](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/purevpn/purevpn-manual-1.png){class="glboxshadow"}
+
+    2. Selecteer de gewenste plaats en klik rechts op **Download**.
+
+        ![purevpn manual2](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/purevpn/purevpn-manual-2.png){class="glboxshadow"}
+
+    3. Selecteer in het pop-upvenster **WireGuard** als protocol.
+
+        ![purevpn manual3](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/purevpn/purevpn-manual-3.png){class="glboxshadow"}
+
+    4. Selecteer **Linux** als apparaattype en klik op **Generate Configuration**. Het configuratiebestand wordt naar je lokale apparaat gedownload.
+
+        ![purevpn manual4](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/purevpn/purevpn-manual-4.png){class="glboxshadow"}
+
+        **Opmerking**: de WireGuard-configuratie verloopt na 30 minuten. Activeer de verbinding binnen de geldigheidsduur. Anders moet je een nieuwe configuratie genereren.
+
+    5. Volg daarna [deze handleiding](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) om de configuratie te voltooien.
+
+    Referentie: [How to set up PureVPN on GL.iNet router](https://support.purevpn.com/router/how-to-setup-purevpn-on-glinet-router){target="_blank"}
+
 ??? "Surfshark"
     ### Surfshark {#surfshark}
 
@@ -85,6 +114,46 @@
 
     6. Volg daarna [deze handleiding](../interface_guide/wireguard_client.md#set-up-surfshark) om door te gaan.
 
+??? "Windscribe"
+    ### Windscribe {#windscribe}
+
+    [Officiële website](https://windscribe.com/yo/1u2h9ndl){target="_blank"}
+
+    1. Meld je [hier](https://windscribe.com/login?auth_required){target="_blank"} aan bij je Windscribe-account en open vervolgens de [WireGuard Config Generator](https://windscribe.com/getconfig/wireguard){target="_blank"}.
+
+    2. Selecteer de serverlocatie en poort die je wilt gebruiken en klik op **Download Config**.
+
+        ![windscribe WireGuard Config Generator](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/windscribe/windscribe_01.jpg){class="glboxshadow"}
+
+    3. Volg [deze handleiding](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) om door te gaan.
+
+??? "X-VPN"
+    ### X-VPN {#x-vpn}
+
+    [Officiële website](https://xvpn.io/go?aff_id=nk5bu995){target="_blank"}
+
+    X-VPN is vanaf firmware v4.11 geïntegreerd in GL.iNet-routers.
+
+    Als je router firmware v4.11 of nieuwer gebruikt, kun je je met een aanmeldingstoken rechtstreeks in het GL.iNet-webbeheerpaneel aanmelden bij X-VPN. Klik [hier](../interface_guide/wireguard_client.md#set-up-x-vpn) voor meer informatie.
+
+    Volg de onderstaande stappen als je router firmware ouder dan v4.11 gebruikt of als je handmatig een X-VPN-configuratiebestand wilt downloaden.
+
+    1. [Meld je aan](https://xvpn.io/login){target="_blank"} bij X-VPN en ga naar **VPN** -> **VPN on Router**.
+
+        ![xvpn wg config](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/xvpn/xvpn1.png){class="glboxshadow"}
+
+    2. Zoek rechts **Step 1** en selecteer **WireGuard** als protocol.
+
+        ![xvpn wg config](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/xvpn/xvpn2.png){class="glboxshadow"}
+
+    3. Kies bij **Step 2** de gewenste **Region** en **State/City** en klik op **Search**.
+
+        ![xvpn wg config](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/xvpn/xvpn3.png){class="glboxshadow"}
+
+    4. Klik in de zoekresultaten op de downloadknop om het configuratiebestand voor de gewenste server op te halen.
+
+    Volg daarna [deze handleiding](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) om door te gaan.
+
 ??? "AirVPN"
     ### AirVPN {#airvpn}
 
@@ -103,6 +172,31 @@
         ![airvpn select server](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/airvpn/airvpn_select_server.png){class="glboxshadow" width="600"}
 
     4. Volg daarna [deze handleiding](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) om door te gaan.
+
+??? "Amnezia"
+    ### Amnezia {#amnezia}
+
+    [Officiële website](https://amnezia.org/){target="_blank"}
+
+    Om een Amnezia-VPN op een GL.iNet-router in te stellen, moet de router het AmneziaWG-protocol ondersteunen. Controleer of je router firmware v4.9 of hoger gebruikt en volg de onderstaande stappen.
+
+    1. Meld je aan bij het [Amnezia Premium-dashboard](https://cp.amnezia.org/en/login){target="_blank"} met je actieve abonnementssleutel (**Subscription Key**).
+
+        ![amnezia1](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/amnezia/amnazia1.png){class="glboxshadow"}
+
+    2. Ga in het Amnezia-dashboard naar **Connection Assets** -> **Configuration Files**. Klik rechts op **Open**.
+
+        ![amnezia2](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/amnezia/amnazia2.png){class="glboxshadow"}
+
+    3. Selecteer een land waarin de VPN-server zich bevindt en klik rechts op de downloadknop.
+
+        ![amnezia3](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/amnezia/amnazia3.png){class="glboxshadow"}
+
+    4. Selecteer in het pop-upvenster het land waarvandaan je verbinding maakt en klik op **Yes** om het bijbehorende configuratiebestand naar je apparaat te downloaden.
+
+        ![amnezia4](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/amnezia/amnazia4.png){class="glboxshadow"}
+
+    5. Volg de [handleiding om de WireGuard-client handmatig in te stellen](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) om het configuratiebestand te uploaden en verbinding te maken.
 
 ??? "Astrill"
     ### Astrill {#astrill}
@@ -198,35 +292,6 @@
     Als je [Proton VPN](https://go.getproton.me/aff_c?offer_id=26&aff_id=1612){target="_blank"} gebruikt, volg je de handleiding [hier](https://protonvpn.com/support/wireguard-configurations/){target="_blank"} om het WireGuard-configuratiebestand te genereren.
 
     Volg daarna [deze handleiding](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) om door te gaan.
-
-??? "PureVPN"
-    ### PureVPN {#purevpn}
-
-    [Officiële website](https://billing.purevpn.com/aff.php?aff=35535){target="_blank"}
-
-    Raadpleeg [deze handleiding](https://support.purevpn.com/router/how-to-setup-purevpn-on-glinet-router){target="_blank"} of volg de onderstaande stappen om het PureVPN-configuratiebestand handmatig te verkrijgen.
-
-    1. Meld je met je account aan bij de [PureVPN Member Area](https://my.puremember.com/){target="_blank"}. Klik na het aanmelden in het linkermenu op **Manual Configuration**.
-
-        ![purevpn manual1](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/purevpn/purevpn-manual-1.png){class="glboxshadow"}
-
-    2. Selecteer de gewenste plaats en klik rechts op **Download**.
-
-        ![purevpn manual2](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/purevpn/purevpn-manual-2.png){class="glboxshadow"}
-
-    3. Selecteer in het pop-upvenster **WireGuard** als protocol.
-
-        ![purevpn manual3](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/purevpn/purevpn-manual-3.png){class="glboxshadow"}
-
-    4. Selecteer **Linux** als apparaattype en klik op **Generate Configuration**. Het configuratiebestand wordt naar je lokale apparaat gedownload.
-
-        ![purevpn manual4](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/purevpn/purevpn-manual-4.png){class="glboxshadow"}
-
-        **Opmerking**: de WireGuard-configuratie verloopt na 30 minuten. Activeer de verbinding binnen de geldigheidsduur. Anders moet je een nieuwe configuratie genereren.
-
-    5. Volg daarna [deze handleiding](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) om de configuratie te voltooien.
-
-    Referentie: [How to set up PureVPN on GL.iNet router](https://support.purevpn.com/router/how-to-setup-purevpn-on-glinet-router){target="_blank"}
 
 ??? "SpiderVPN"
     ### SpiderVPN {#spidervpn}
@@ -345,12 +410,33 @@
 
     Referentie: [How to Add a VPN Safe WireGuard Config to a GL.iNet Router](https://www.youtube.com/watch?v=W-ycLZPeygA&list=PLY3TuHSEidyQ&index=12){target="_blank"}
 
+??? "VPNUK"
+    ### VPNUK {#vpnuk}
+
+    [Officiële website](https://www.vpnuk.net/){target="_blank"}
+
+    1. Meld je aan bij [WireGuard Config Manager](https://clientcp.vpnuk.info/vpnuk/clients/wireguard_v2.php){target="_blank"} met de gebruikersnaam en het wachtwoord van je actieve VPNUK-account.
+
+        ![vpnuk1](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/vpnuk/vpnuk1.png){class="glboxshadow"}
+
+    2. Klik onderaan op **Add New Config** om een WireGuard®-configuratiebestand te genereren.
+
+        ![vpnuk2](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/vpnuk/vpnuk2.png){class="glboxshadow"}
+
+    3. Het systeem haalt het WireGuard®-configuratiebestand op bij de VPNUK-server. Klik rechts op **Download** om het bestand te downloaden. Als je via de WireGuard-app verbinding wilt maken, klik je op **QR** en scan je de code met de app.
+
+        ![vpnuk3](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/vpnuk/vpnuk3.png){class="glboxshadow"}
+
+    4. Volg de [handleiding om de WireGuard-client handmatig in te stellen](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) om het configuratiebestand te uploaden en verbinding te maken.
+
+    Zie ook [WireGuard® van VPNUK instellen op GL.iNet-routers](https://www.vpnuk.net/setup-wireguard-vpn-on-glinet-routers/){target="_blank"}
+
 ??? "VPN Unlimited(KeepSolid)"
     ### VPN Unlimited(KeepSolid) {#vpn-unlimitedkeepsolid}
 
-    [Officiële website](https://keepsolid.g2afse.com/click?pid=270&offer_id=7){target="_blank"}
+    [Officiële website](https://www.vpnunlimited.com/){target="_blank"}
 
-    1. Als je [VPN Unlimited](https://keepsolid.g2afse.com/click?pid=270&offer_id=7){target="_blank"} gebruikt, meld je je aan bij je [User Office](https://my.keepsolid.com/){target="_blank"} > selecteer je de toepassing VPN Unlimited® > en klik je op **Manage**.
+    1. Als je [VPN Unlimited](https://www.vpnunlimited.com/){target="_blank"} gebruikt, meld je je aan bij je [User Office](https://my.keepsolid.com/){target="_blank"} > selecteer je de toepassing VPN Unlimited® > en klik je op **Manage**.
 
         ![vpn unlimited setup on gl.inet router](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/vpnunlimited/01.jpg){class="glboxshadow"}
 
@@ -381,46 +467,6 @@
     4. Volg daarna [deze handleiding](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) om door te gaan.
 
     Referentie: [How to Configure WireGuard Client on GLiNet Router](https://www.vpnunlimited.com/help/manuals/wireguard-setup-on-glinet-router){target="_blank"}
-
-??? "Windscribe"
-    ### Windscribe {#windscribe}
-
-    [Officiële website](https://windscribe.com/yo/1u2h9ndl){target="_blank"}
-
-    1. Meld je [hier](https://windscribe.com/login?auth_required){target="_blank"} aan bij je Windscribe-account en open vervolgens de [WireGuard Config Generator](https://windscribe.com/getconfig/wireguard){target="_blank"}.
-
-    2. Selecteer de serverlocatie en poort die je wilt gebruiken en klik op **Download Config**.
-
-        ![windscribe WireGuard Config Generator](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/windscribe/windscribe_01.jpg){class="glboxshadow"}
-
-    3. Volg [deze handleiding](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) om door te gaan.
-
-??? "X-VPN"
-    ### X-VPN {#x-vpn}
-
-    [Officiële website](https://xvpn.io/go?aff_id=nk5bu995){target="_blank"}
-
-    X-VPN is vanaf firmware v4.11 geïntegreerd in GL.iNet-routers.
-
-    Als je router firmware v4.11 of nieuwer gebruikt, kun je je met een aanmeldingstoken rechtstreeks in het GL.iNet-webbeheerpaneel aanmelden bij X-VPN. Klik [hier](../interface_guide/wireguard_client.md#set-up-x-vpn) voor meer informatie.
-
-    Volg de onderstaande stappen als je router firmware ouder dan v4.11 gebruikt of als je handmatig een X-VPN-configuratiebestand wilt downloaden.
-
-    1. [Meld je aan](https://xvpn.io/login){target="_blank"} bij X-VPN en ga naar **VPN** -> **VPN on Router**.
-
-        ![xvpn wg config](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/xvpn/xvpn1.png){class="glboxshadow"}
-
-    2. Zoek rechts **Step 1** en selecteer **WireGuard** als protocol.
-
-        ![xvpn wg config](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/xvpn/xvpn2.png){class="glboxshadow"}
-
-    3. Kies bij **Step 2** de gewenste **Region** en **State/City** en klik op **Search**.
-
-        ![xvpn wg config](https://static.gl-inet.com/docs/router/en/4/tutorials/get_wg_configs/xvpn/xvpn3.png){class="glboxshadow"}
-
-    4. Klik in de zoekresultaten op de downloadknop om het configuratiebestand voor de gewenste server op te halen.
-
-    Volg daarna [deze handleiding](../interface_guide/wireguard_client.md#set-up-wireguard-client-manually-for-other-providers) om door te gaan.
 
 ??? "12VPX"
     ### 12VPX {#12vpx}

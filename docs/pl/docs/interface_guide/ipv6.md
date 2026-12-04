@@ -10,7 +10,7 @@ Ta strona umożliwia włączenie i skonfigurowanie IPv6 na routerze.
 
 Po włączeniu IPv6 interfejsy WAN, takie jak Ethernet, będą pobierać swoje adresy IPv6 przez DHCPv6. Adres IPv6 możesz też zmienić ręcznie na stronie ustawień Ethernet.
 
-**Uwaga**: Niektóre funkcje, na przykład firewall, GoodCloud i OpenVPN DCO, nie obsługują jeszcze IPv6. Jeśli korzystasz z tych funkcji i jednocześnie z IPv6, prawdopodobnie spowoduje to problemy z łącznością.
+**Uwaga**: Niektóre funkcje, na przykład przekierowanie portów, GoodCloud i GoodPAS, nie obsługują jeszcze IPv6. Jeśli korzystasz z tych funkcji i jednocześnie z IPv6, prawdopodobnie spowoduje to problemy z łącznością.
 
 Włącz przełącznik **Enable IPv6**, wybierz tryb dla sieci głównej oraz metodę pobierania DNS, a następnie kliknij **Apply**.
 

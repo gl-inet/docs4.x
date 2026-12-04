@@ -6,33 +6,37 @@ På modeller med ett hål använder du en nål, ett uträtat gem eller ett likna
 
 Kontrollera att routern har startat helt innan du återställer den. Tryck **INTE** på återställningsknappen omedelbart efter att strömmen har slagits på, eftersom det kan aktivera U-Boots felsäkra läge.
 
-## Reparera nätverket {#repair-network}
+## Reparera nätverket {#network-repair}
 
-Håll återställningsknappen intryckt i **4 sekunder** och släpp den sedan för att utföra en mjuk återställning som kan reparera nätverket.
+Åtgärden startar om internetgränssnittet (WAN) och återställer dess standardinställningar. Om WAN-anslutningen till exempel använder Ethernet återställs anslutningsprotokollet till DHCP. Eventuella statiska IP-adresser, PPPoE-inloggningsuppgifter, anpassade DNS-inställningar och MTU-värden rensas. Inställningarna för Wi-Fi, VPN och övriga systemfunktioner bevaras.
 
-Åtgärden startar om nätverksgränssnittet och återställer internetgränssnittet till standardinställningarna, samtidigt som Wi-Fi-inställningar, VPN-inställningar, systeminställningar osv. behålls.
+Håll Reset-knappen intryckt i **4 sekunder** och släpp den sedan.
 
 **Obs!**
 
-1. Om Wi-Fi har inaktiverats återställer en mjuk återställning Wi-Fi till standardläget aktiverat.
+1. Den aktuella internetanslutningen bryts. LAN-gränssnittet och dess inställningar påverkas inte. Alla VPN-tunnlar som använder WAN-anslutningen kopplas från, både när routern fungerar som VPN-klient och när den fungerar som VPN-server. Fjärrklienter kan behöva återansluta när WAN-anslutningen fungerar igen. Om WAN-gränssnittet får en ny IP-adress behöver du uppdatera fjärrklienter vars VPN har konfigurerats med en fast IP-adress. För klienter som använder DDNS kan det ta några minuter att återansluta.
+2. Wi-Fi-inställningarna bevaras. Om Wi-Fi var inaktiverat aktiveras det igen.
+3. Du kan också använda åtgärden för att snabbt återgå till routerläget från AP-, Extender-, WDS- eller Bridge-läget.
 
-2. En mjuk återställning kan även användas för att snabbt växla från ett annat driftläge till routerläget.
+## Återställ till fabriksinställningarna {#factory-reset}
 
-## Återställ fabriksinställningarna {#reset-to-factory}
+En fabriksåterställning raderar alla användarinställningar, inloggningsuppgifter (inklusive administratörslösenordet) och loggar. Enheten återgår till sitt ursprungliga skick.
 
-**På modeller utan pekskärm** kan firmware återställas på två sätt: med återställningsknappen eller via webbadministrationspanelen. Titta på videon eller följ stegen nedan.
+**På modeller utan pekskärm** kan du återställa firmware med Reset-knappen eller via webbadministrationspanelen.
+
+Titta på videon eller följ stegen nedan.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/jguDqBWP-Fw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-1. Använd den fysiska återställningsmekanismen (knapp eller hål för en nål).
+- **Metod 1: använd återställningsknappen eller återställningshålet**
 
     Håll återställningsknappen intryckt (eller för in en nål i hålet) i **10 sekunder** och släpp den sedan för att återställa routern till fabriksinställningarna. Alla användardata raderas.
 
     **Obs!** Om fabriksåterställningen inte fungerar kan du behöva följa [U-Boot-guiden](debrick.md) för att återställa routern.
 
-2. Återställ firmware i webbadministrationspanelen.
+- **Metod 2: återställ firmware via webbadministrationspanelen**
 
-    Logga in på routerns webbadministrationspanel och gå till SYSTEM -> Reset Firmware. Klicka på knappen för att återställa firmware.
+    Logga in på routerns webbadministrationspanel och gå till **SYSTEM** -> **Reset Firmware**. Klicka på knappen för att återställa firmware.
 
     **Obs!** Alla aktuella inställningar och data går förlorade. Processen tar cirka 2 minuter. Stäng **INTE** av routern under processen.
 

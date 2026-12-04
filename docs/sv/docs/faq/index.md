@@ -53,6 +53,7 @@ Lär dig att använda våra enheter och lösa vanliga problem.
 * [Hur blockerar jag trafik utan VPN?](block_non_vpn_traffic.md)
 * [VPN Kill Switch](block_non_vpn_traffic.md)
 * [Vilket protokoll ska jag välja för OpenVPN, TCP eller UDP?](openvpn_tcp_udp.md)
+* [Vad är OpenVPN DCO och hur fungerar det på GL.iNet-routrar?](openvpn_dco.md)
 * [AmneziaWG-obfuskering på GL.iNet-routrar](amneziawg_obfuscation.md)
 * [Det går inte att ansluta till en obfuskerad WireGuard-server](cannot_connect_to_obfuscated_wireguard_server.md)
 * [Måste jag konfigurera Ethernet WAN när jag använder VPN?](do_i_have_to_configure_ethernet_wan_when_using_vpn.md)

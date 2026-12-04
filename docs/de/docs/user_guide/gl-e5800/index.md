@@ -112,7 +112,11 @@ Richten Sie Mudi 7 mit einer der unterstützten Internetverbindungsmethoden ein:
 
         ![add esim profile](https://static.gl-inet.com/docs/router/de/4/user_guide/gl-e5800/esim/add_esim_profile1.png){class="glboxshadow" width="590"}
 
-        **Hinweis**: Stellen Sie vor dem Hochladen sicher, dass Ihr Gerät mit dem Internet verbunden ist. Ein Netzwerkfehler führt dazu, dass das Hochladen der eSIM-Konfigurationsdatei fehlschlägt.
+        Stellen Sie vor dem Hochladen sicher, dass Ihr Gerät mit dem Internet verbunden ist. Ein Netzwerkfehler führt dazu, dass das Hochladen der eSIM-Konfigurationsdatei fehlschlägt.
+
+        !!! Note
+
+            Seed-Profile sind ein kostenloser Service von GL.iNet. Sie können das Datenvolumen des Seed-Profils verwenden, um andere Profile herunterzuladen oder erste Tests durchzuführen. Das verbleibende Datenvolumen und das Ablaufdatum werden angezeigt. Wenn das kostenlose Datenvolumen aufgebraucht oder abgelaufen ist, können Sie weitere Profile auch über eine Ethernet- oder Repeater-Verbindung herunterladen.
 
         Laden Sie Ihr eSIM-Profil per QR-Code oder Aktivierungscode hoch und klicken Sie auf **Install**. Beachten Sie, dass die meisten eSIM-Profile nur einmal heruntergeladen und hinzugefügt werden können.
 

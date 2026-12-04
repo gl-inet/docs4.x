@@ -1,8 +1,8 @@
-# Ethernet Port (Firmware v4.10 en hoger) {#ethernet-port-firmware-v410}
+# Ethernet Port {#ethernet-port}
 
-**Opmerking**: de inhoud van deze pagina is gebaseerd op firmwareversie v4.10 en hoger. Als je apparaat een andere firmwareversie gebruikt, selecteer je hieronder de bijbehorende handleiding.
+**Opmerking**: Deze pagina geldt voor firmware v4.10 en hoger. Als je apparaat een andere firmwareversie gebruikt, selecteer je hieronder de bijbehorende handleiding.
 
-<div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.10 en hoger" markdown="1">
+<div class="gl-link-select" data-label="Firmwareversie" data-placeholder="Firmware v4.10 en hoger" markdown="1">
 
 - [Firmware v4.9 en ouder](ethernet_port.md)
 

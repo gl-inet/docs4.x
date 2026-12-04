@@ -1,5 +1,9 @@
 # Användarhandbok {#user-guide}
 
+**Obs!** Öppna den engelska sidan [Downloads](https://docs.gl-inet.com/router/en/4/downloads/) och välj din modell om den finns med i listan. Där kan du ladda ner hela användarhandboken som PDF för att läsa den offline.
+
+---
+
 ## Reseroutrar och miniroutrar {#travel-mini-router}
 
 <div class="gl-product-row">

@@ -699,7 +699,7 @@ OpenVPN — протокол VPN із відкритим вихідним код
 ??? "VPN Unlimited(KeepSolid)"
     ### VPN Unlimited(KeepSolid) {#vpn-unlimitedkeepsolid}
 
-    [Офіційний сайт](https://keepsolid.g2afse.com/click?pid=270&offer_id=7){target="_blank"}
+    [Офіційний сайт](https://www.vpnunlimited.com/){target="_blank"}
 
     Інформацію наведено за [офіційною інструкцією VPN unlimited](https://www.vpnunlimitedapp.com/en/info/manuals/how-to-manually-create-vpn-conf){target="_blank"}.
 

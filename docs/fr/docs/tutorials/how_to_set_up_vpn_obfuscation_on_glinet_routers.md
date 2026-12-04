@@ -158,7 +158,7 @@ Prenons StarVPN comme exemple.
 
     Suivez ensuite les étapes ci-dessous pour configurer le client VPN.
 
-### Configurer le client VPN {#set-up-vpn-client_1}
+### Configurer le client VPN {#using-a-single-glinet-router-set-up-vpn-client}
 
 1. Connectez-vous au panneau d’administration web du Brume 3.
 

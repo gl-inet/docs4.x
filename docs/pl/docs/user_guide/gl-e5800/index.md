@@ -80,9 +80,13 @@ Skonfiguruj Mudi 7, korzystając z jednej z obsługiwanych metod połączenia z 
 
     2. W wyskakującym oknie kliknij na dole **Add eSIM Profile**.
 
+        Przed przesłaniem pliku upewnij się, że urządzenie jest połączone z internetem. Błąd sieci spowoduje niepowodzenie przesyłania pliku konfiguracji eSIM.
+
         ![add esim profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/add_esim_profile1.png){class="glboxshadow" width="590"}
 
-        **Uwaga**: Przed przesłaniem pliku upewnij się, że urządzenie jest połączone z internetem. Błąd sieci spowoduje niepowodzenie przesyłania pliku konfiguracji eSIM.
+        !!! Note
+
+            Profile startowe to bezpłatna usługa GL.iNet. Danych z profilu startowego możesz użyć do pobrania innych profili lub przeprowadzenia pierwszych testów. Możesz też sprawdzić pozostałą ilość danych i datę ich wygaśnięcia. Jeśli bezpłatne dane z profilu startowego się skończą lub wygasną, możesz połączyć się z internetem przez Ethernet lub Repeater, aby pobrać kolejne profile.
 
         Prześlij profil eSIM za pomocą kodu QR albo kodu aktywacyjnego, a następnie kliknij **Install**. Pamiętaj, że większość profili eSIM można pobrać i dodać tylko raz.
 

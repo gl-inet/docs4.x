@@ -53,6 +53,7 @@ hide:
 * [Як заблокувати трафік поза VPN?](block_non_vpn_traffic.md)
 * [Аварійне блокування VPN (Kill Switch)](block_non_vpn_traffic.md)
 * [Який протокол вибрати для OpenVPN: TCP чи UDP?](openvpn_tcp_udp.md)
+* [Що таке OpenVPN DCO та як він працює на маршрутизаторах GL.iNet?](openvpn_dco.md)
 * [Маскування трафіку AmneziaWG на маршрутизаторах GL.iNet](amneziawg_obfuscation.md)
 * [Не вдається підключитися до сервера WireGuard з обфускацією](cannot_connect_to_obfuscated_wireguard_server.md)
 * [Чи потрібно налаштовувати Ethernet WAN для використання VPN?](do_i_have_to_configure_ethernet_wan_when_using_vpn.md)

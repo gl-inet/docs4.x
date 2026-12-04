@@ -53,6 +53,7 @@ Erfahren Sie, wie Sie unsere Geräte verwenden und einige häufige Probleme lös
 * [Wie blockiere ich Nicht-VPN-Datenverkehr?](block_non_vpn_traffic.md)
 * [VPN Kill Switch](block_non_vpn_traffic.md)
 * [Welches Protokoll soll ich für OpenVPN wählen, TCP oder UDP?](openvpn_tcp_udp.md)
+* [Was ist OpenVPN DCO und wie funktioniert es auf GL.iNet-Routern?](openvpn_dco.md)
 * [AmneziaWG-Verschleierung auf GL.iNet-Routern](amneziawg_obfuscation.md)
 * [Verbindung zu einem verschleierten WireGuard-Server nicht möglich](cannot_connect_to_obfuscated_wireguard_server.md)
 * [Muss ich Ethernet WAN konfigurieren, wenn ich VPN verwende?](do_i_have_to_configure_ethernet_wan_when_using_vpn.md)

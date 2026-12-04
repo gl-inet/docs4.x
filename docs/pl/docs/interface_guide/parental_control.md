@@ -1,6 +1,14 @@
 # Kontrola rodzicielska {#parental-control}
 
-> Ten przewodnik dotyczy firmware v4.8 i wcześniejszych. W przypadku nowszych wersji kliknij [tutaj](parental_control_v4.9.md).
+Ta strona dotyczy firmware v4.8 i wcześniejszego. Jeśli urządzenie korzysta z innej wersji firmware, wybierz odpowiedni przewodnik z listy poniżej.
+
+<div class="gl-link-select" data-label="Wersja firmware" data-placeholder="Firmware v4.8 i wcześniejsze" markdown="1">
+
+- [Firmware v4.9 i nowsze](parental_control_v4.9.md)
+
+</div>
+
+---
 
 Po lewej stronie webowego panelu administracyjnego przejdź do **APPLICATIONS** -> **Parental Control**.
 
@@ -167,7 +175,7 @@ Jeśli skonfigurowane ustawienia nie działają, sprawdź poniższe możliwe prz
 
 ## Wersja Bark {#bark-version}
 
-> Ten przewodnik dotyczy firmware v4.8 i wcześniejszych. W przypadku nowszych wersji kliknij [tutaj](bark.md).
+Ten przewodnik dotyczy firmware v4.8 i wcześniejszego. W przypadku nowszych wersji zobacz [Bark](bark.md).
 
 Usługa [Bark](https://www.bark.us/){target="_blank"} pomaga chronić cyfrowy świat dziecka i zapewnia kompleksową ochronę online. Zwykle wymaga płatnej subskrypcji. Jednak w ramach partnerstwa z Bark, GL.iNet oferuje plan Bark Home bezpłatnie **na wybranych modelach routerów**, zapewniając zaawansowane monitorowanie i alerty bez dodatkowych kosztów.
 

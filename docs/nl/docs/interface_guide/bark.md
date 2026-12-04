@@ -1,6 +1,6 @@
 # Bark {#bark}
 
-Deze handleiding geldt voor firmware v4.9 en hoger. Klik voor eerdere versies [hier](parental_control.md#bark-version).
+Deze handleiding geldt voor firmware v4.9 en hoger. Raadpleeg voor eerdere versies [Ouderlijk toezicht](parental_control.md#bark-version).
 
 ---
 

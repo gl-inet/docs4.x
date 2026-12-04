@@ -182,7 +182,7 @@ On the travel router, expand **Access Mode** to enable or disable **Visible on L
 
     A: No. Each Access Code can be used to connect only one device. If you need to connect another device, generate a new Access Code.
 
-3. **Q: What happens to the travel router if I terminate the GoodPAS connection on the Main Node (home router or  GoodPAS dongle)?**
+3. **Q: What happens to the travel router if I remove it from the client list on the Main Node (home router or GoodPAS dongle)?**
 
     A: The travel router will disconnect from GoodPAS and use its local network for Internet access. To reconnect, generate a new Access Code on the Main Node and enter it on the travel router.
 

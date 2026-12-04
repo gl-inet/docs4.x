@@ -168,9 +168,9 @@ On the travel router, expand **Access Mode** to enable or disable **Visible on L
 
 ![visible on lan](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/visible-on-lan.png){class="glboxshadow"}
 
-- **Enabled**: Your devices can communicate directly with local devices, while all Internet traffic still goes through the secure tunnel. However, access to the local network of the Main Node (home router or GoodPAS dongle) may be unavailable.
+- **Enabled**: Your devices can communicate directly with local devices, while all Internet traffic still goes through the secure tunnel. However, access to the local network of the Main Node may be unavailable.
 
-- **Disabled**: Your devices are hidden from other devices on the local network where the Client Node is located. Local services such as CarPlay, screen sharing, and smart home connectivity may not work. You can access the local network of the Main Node (home router or GoodPAS dongle), and all Internet traffic goes through the secure tunnel.
+- **Disabled**: Your devices are hidden from other devices on the local network where the Client Node is located. Local services such as CarPlay, screen sharing, and smart home connectivity may not work. You can access the local network of the Main Node, and all Internet traffic goes through the secure tunnel.
 
 ## FAQ {#faq}
 
@@ -182,13 +182,13 @@ On the travel router, expand **Access Mode** to enable or disable **Visible on L
 
     A: No. Each Access Code can be used to connect only one device. If you need to connect another device, generate a new Access Code.
 
-3. **Q: What happens to the travel router if I remove it from the client list on the Main Node (home router or GoodPAS dongle)?**
+3. **Q: What happens to a Client Node if I remove it from the GoodPAS client list on the Main Node?**
 
-    A: The travel router will disconnect from GoodPAS and use its local network for Internet access. To reconnect, generate a new Access Code on the Main Node and enter it on the travel router.
+    A: The Client Node will disconnect from GoodPAS and use its local network for Internet access. To reconnect, generate a new Access Code on the Main Node and enter it on the Client Node.
 
 4. **Q: In what scenarios will the travel router enter a pending state?**
     
-    A: The travel router will enter a pending state if the Main Node (home router or GoodPAS dongle) loses Internet access.
+    A: The travel router will enter a pending state if the Main Node loses Internet access.
 
 5. **Q: What does the Reset button in the top right corner of the travel router's GoodPAS page do?**
 

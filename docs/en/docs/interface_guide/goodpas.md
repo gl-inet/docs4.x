@@ -1,10 +1,16 @@
 # GoodPAS {#goodpas}
 
-**Note**: This feature was introduced in firmware v4.11 (v4.10 on the GL-MG1300), the versions in which AstroWarp has been renamed GoodPAS. If your device is running an older firmware version, see [AstroWarp](./astrowarp.md).
+**Note**: This feature was introduced in firmware v4.11.0 (v4.10 on the GL-MG1300), the versions in which AstroWarp has been renamed GoodPAS. If your device is running an older firmware version, see [AstroWarp](./astrowarp.md).
+
+<div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.11.0 and earlier" markdown="1">
+
+- [Firmware v4.11.1 and later](goodpas_4.11.md)
+
+</div>
 
 ---
 
-On the left side of web Admin Panel, go to the **CLOUD SERVICES** -> **GoodPAS**.
+On the left side of the web Admin Panel, go to the **CLOUD SERVICES** -> **GoodPAS**.
 
 GoodPAS is an advanced remote access solution integrated into the GL.iNet router SDK. It adopts the AmneziaWG protocol with built-in traffic obfuscation, delivering stable and secure connections for reliable remote access anytime, anywhere.
 
@@ -38,7 +44,7 @@ Flint 3 will act as the home router, while Mango 2 will act as the travel router
 
 2. Generate Access Code.
 
-    On the Flint 3's web admin panel, navigate to **CLOUD SERVICES** -> **GoodPAS**. Click **Use At Home**.
+    On the Flint 3's web Admin Panel, navigate to **CLOUD SERVICES** -> **GoodPAS**. Click **Use At Home**.
 
     ![use at home](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas/use_at_home.png){class="glboxshadow"}
 

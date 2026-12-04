@@ -27,7 +27,7 @@ The package includes:
 | ![set up network](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-pas100/touchscreen/network.png){width="400"} | **Network connection**<br>Set up an Internet connection via Ethernet or Wi-Fi. |
 | ![home](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-pas100/touchscreen/home.png){width="400"} | **Home screen**<br>**Account**: Generate a binding code to bind PAS100 to your account for remote management via the GoodPAS App.<br>**Device**: Generate an Access Code for remote access and manage connected clients.<br>**Settings**: Manage the touchscreen passcode, firmware updates, and network settings.|
 |![Basic settings](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-pas100/touchscreen/settings.png){width="300"} | **Basic settings**<br>**Passcode**: Enable or disable the touchscreen lock, or change its passcode.<br>**Update**: Update the device firmware.<br>**Network**: Configure Internet connections and failover settings.|
-| ![network settings](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-pas100/touchscreen/network-settings.png){width="300"} | **Network settings**<br>**Ethernet**: Configure the wired network connection.<br>**Wi-Fi**: Connect to a Wi-Fi network.<br>**Failover**: Automatically switch to Wi-Fi if the Ethernet connection fails. |
+| ![network settings](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-pas100/touchscreen/network-settings.png){width="300"} | **Network settings**<br>**Ethernet**: Configure the wired network connection.<br>**Wi-Fi**: Connect to a Wi-Fi network.<br>**Failover**: When enabled, automatically switch to Wi-Fi if the Ethernet link is disconnected. |
 
 ## How to connect to PAS100 {#how-to-connect-to-pas100}
 

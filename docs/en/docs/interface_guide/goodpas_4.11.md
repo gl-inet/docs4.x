@@ -4,7 +4,7 @@
 
 <div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.11.1 and later" markdown="1">
 
-- [Firmware v4.11 and earlier](goodpas.md)
+- [Firmware v4.11.0 and earlier](goodpas.md)
 
 </div>
 
@@ -16,25 +16,23 @@ GoodPAS is an advanced private remote access solution from GL.iNet that combines
 
 GoodPAS establishes secure connections between a Main Node and one or more Client Nodes for seamless remote access. The Main Node provides access to its local network and serves as the Internet exit node for Client Nodes. Internet traffic from Client Nodes exits through the Main Node's network using its public IP.
 
-Home routers and GoodPAS dongles can operate only as Main Nodes. Travel routers and devices running the GoodPAS App can operate only as Client Nodes. Both types of Client Nodes can connect to a Main Node (a home router or GoodPAS dongle).
+Home routers and GoodPAS dongles can operate only as Main Nodes. Travel routers and devices running the GoodPAS App can operate only as Client Nodes. 
 
 You can pair Client Nodes with the Main Node using a temporary Access Code provided by the Main Node, with no account registration or login required. This makes it easy to access your home network while traveling or working remotely.
 
 **Note**:
 
-1. In firmware versions that supported GoodPAS before v4.11.1, routers could be configured as either Main Nodes or Client Nodes, regardless of router type.
+1. To connect a device running the GoodPAS App (Client Node) to a router (Main Node), the router must be running firmware v4.11.1 or later.
 
-2. If you want to connect a device running the GoodPAS App (Client Node) to a router (Main Node), the router must be running firmware v4.11.1 or later. Earlier versions do not support pairing with the GoodPAS App.
+2. It is not recommended to use GoodPAS with any of the following features at the same time, as this may cause routing conflicts: OpenVPN Client, WireGuard Client, GoodCloud Site to Site, ZeroTier, Tailscale, Tor.
 
-3. It is not recommended to use GoodPAS with any of the following features at the same time, as this may cause routing conflicts: OpenVPN Client, WireGuard Client, GoodCloud Site to Site, ZeroTier, Tailscale, Tor.
+3. When GoodPAS is enabled, the Network Mode cannot be used.
 
-4. When GoodPAS is enabled, the Network Mode cannot be used.
-
-5. When enabled, GoodPAS has the highest routing priority and cannot be cascaded with VPN Client. 
+4. When enabled, GoodPAS has the highest routing priority and cannot be cascaded with VPN Client. 
     
     For example, if Router A and Router B establish a GoodPAS network with Router B as the exit node, traffic forwarded through GoodPAS will exit to the Internet via Router B's WAN public IP, even when VPN Client is enabled on Router B. This traffic will not be forwarded through Router B's VPN Client tunnel.
 
-## Quick setup {#quick-setup}
+## Quick Setup {#quick-setup}
 
 In the following example, we'll use **Flint 2 (GL-MT6000)** and **Beryl AX (GL-MT3000)** to set up a GoodPAS network.
 
@@ -52,7 +50,7 @@ Flint 2 will act as the home router (Main Node), while Beryl AX will act as the 
 
 2. Generate an Access Code.
 
-    On the Flint 2's web Admin Panel, navigate to **CLOUD SERVICES** -> **GoodPAS**. Click **Get started**.
+    On the Flint 2's web Admin Panel, navigate to **CLOUD SERVICES** -> **GoodPAS**. Click **Get Started**.
 
     ![main node](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/main-node.png){class="glboxshadow"}
 
@@ -78,7 +76,7 @@ Flint 2 will act as the home router (Main Node), while Beryl AX will act as the 
 
 4. Enter the Access Code.
 
-    On the Beryl AX's web Admin Panel, navigate to **CLOUD SERVICES** -> **GoodPAS**. Click **Get started**.
+    On the Beryl AX's web Admin Panel, navigate to **CLOUD SERVICES** -> **GoodPAS**. Click **Get Started**.
 
     ![client node](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/client-node.png){class="glboxshadow"}
 
@@ -92,23 +90,15 @@ Flint 2 will act as the home router (Main Node), while Beryl AX will act as the 
 
     Beryl AX will then connect to the Flint 2 successfully. Now you can browse the Internet securely through your home network. 
 
-5. Check and manage the GoodPAS connection.
+5. Manage the GoodPAS connection.
 
-    On the travel router, you can view the connection status, run a link speed test, sync wireless settings, and enable Visible on LAN.
+    On the travel router, you can view the connection status, run a link speed test, and sync wireless settings.
 
     ![connected success 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/connect-success-1.png){class="glboxshadow"}
 
-    To rename a Main Node, click **Edit**, enter a custom name, and click **Apply**.
-
-    ![edit main node name](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/edit-main-node-name.png){class="glboxshadow" width=500}
-
-    On the home router, you can also view connected devices and their connection durations, disconnect devices, and manage expired Access Codes, as shown below.
+    On the home router, you can also view connected devices and their connection durations, disconnect devices, and manage expired Access Codes.
     
     ![connected success 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/connect-success-2.png){class="glboxshadow"}
-
-    To rename a Client, click its pencil icon, enter a custom name, and click **Apply**.
-
-    ![edit client node name](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/edit-client-node-name.png){class="glboxshadow" width=500}
 
 ## Test Connectivity {#test-connectivity}
 
@@ -176,7 +166,7 @@ You can also go to the **WIRELESS** page on the travel router to check the updat
 
 On the travel router, expand **Access Mode** to enable or disable **Visible on LAN** as needed.
 
-![visible on lan 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/visible-on-lan.png){class="glboxshadow"}
+![visible on lan](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/visible-on-lan.png){class="glboxshadow"}
 
 - **Enabled**: Your devices can communicate directly with local devices, while all Internet traffic still goes through the secure tunnel. However, access to the local network of the Main Node (home router or GoodPAS dongle) may be unavailable.
 
@@ -194,7 +184,7 @@ On the travel router, expand **Access Mode** to enable or disable **Visible on L
 
 3. **Q: What happens to the travel router if I terminate the GoodPAS connection on the Main Node (home router or  GoodPAS dongle)?**
 
-    A: The travel router will disconnect from GoodPAS and resume accessing the Internet through its local network. To reconnect to GoodPAS, generate a new Access Code on the Main Node and enter it on the travel router.
+    A: The travel router will disconnect from GoodPAS and use its local network for Internet access. To reconnect, generate a new Access Code on the Main Node and enter it on the travel router.
 
 4. **Q: In what scenarios will the travel router enter a pending state?**
     

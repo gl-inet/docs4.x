@@ -127,7 +127,7 @@ In the following example, we'll use **PAS100** and **Beryl AX (GL-MT3000)** to s
 
 The GoodPAS App is an application developed by GL.iNet for remote access and PAS device management. In this app, you can bind PAS100 to your account to view its information and manage its clients remotely. 
 
-### Sign in and bind a device {#sign-in-and-bind-device}
+### Sign in and bind a device {#sign-in-and-bind-a-device}
 
 1. Go to the **Sign in** page in the GoodPAS App and log in with your GL.iNet account. If you don't have an account, sign up for one first. 
 

@@ -1,6 +1,6 @@
 # VPN Dashboard (Firmware v4.8) {#vpn-dashboard-firmware-v48}
 
-Le contenu de cette page est basé sur la version de firmware v4.8.x. Si votre appareil utilise une autre version du firmware, utilisez le sélecteur ci-dessous pour passer au guide correspondant.
+Cette page s’applique au firmware v4.8. Si votre appareil utilise une autre version du firmware, utilisez le sélecteur ci-dessous pour passer au guide correspondant.
 
 <div class="gl-link-select" data-label="Version du firmware" data-placeholder="Firmware v4.8" markdown="1">
 

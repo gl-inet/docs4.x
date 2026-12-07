@@ -1,10 +1,10 @@
-# WLAN (Firmware v4.8 und früher) {#wireless-firmware-v48-and-earlier}
+# WLAN {#wireless}
 
-Der Inhalt dieser Seite basiert auf Firmwareversion v4.8.x und früher. Wenn auf Ihrem Gerät eine andere Firmwareversion ausgeführt wird, verwenden Sie die folgende Auswahl, um zur entsprechenden Anleitung zu wechseln.
+Diese Seite gilt für Firmware v4.8 und früher. Falls auf Ihrem Gerät eine andere Firmwareversion installiert ist, wählen Sie unten die passende Anleitung aus.
 
 <div class="gl-link-select" data-label="Firmwareversion" data-placeholder="Firmware v4.8 und früher" markdown="1">
 
-- [Firmware v4.9 und höher](wireless.md)
+- [Firmware v4.9 und neuer](wireless.md)
 
 </div>
 

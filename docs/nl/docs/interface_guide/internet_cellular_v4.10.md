@@ -1,6 +1,6 @@
 # Via een mobiel netwerk verbinding maken met internet (v4.10) {#connect-to-the-internet-via-cellular-v410}
 
-De inhoud van deze pagina is gebaseerd op firmwareversie v4.10 en hoger. Als je apparaat een andere firmwareversie gebruikt, selecteer je hieronder de bijbehorende handleiding.
+Deze pagina geldt voor firmware v4.10 en hoger. Als je apparaat een andere firmwareversie gebruikt, selecteer je hieronder de bijbehorende handleiding.
 
 <div class="gl-link-select" data-label="Firmwareversie" data-placeholder="Firmware v4.10 en hoger" markdown="1">
 

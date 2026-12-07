@@ -1,8 +1,6 @@
 # DNS {#dns}
 
-**Uwaga**: zawartość tej strony dotyczy firmware v4.10 i wcześniejszych wersji.
-
-Jeśli urządzenie korzysta z innej wersji firmware, użyj poniższego selektora, aby przejść do odpowiedniego przewodnika.
+**Uwaga**: Ta strona dotyczy firmware w wersji v4.10 i wcześniejszych. Jeśli urządzenie korzysta z innej wersji firmware, użyj poniższego selektora, aby przejść do odpowiedniego przewodnika.
 
 <div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.10 and earlier" markdown="1">
 

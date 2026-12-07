@@ -110,7 +110,7 @@ Följ stegen nedan för att kontrollera routerns IP-adress.
 
     Vissa smarttelefoner kopplar från routerns Wi-Fi och använder mobildata i stället när de upptäcker att routern saknar internetanslutning. Om telefonen kopplas från routern går det dock inte att öppna webbadministrationspanelen.
 
-5. Om stegen ovan misslyckas försöker du [återställa](repair_network_or_reset_firmware.md#reset-to-factory) routern till fabriksinställningarna.
+5. Om stegen ovan misslyckas försöker du [återställa](repair_network_or_reset_firmware.md#factory-reset) routern till fabriksinställningarna.
 
 6. Om återställningen inte fungerar försöker du [återställa routern via U-Boot](debrick.md).
 

@@ -1,6 +1,10 @@
 # Rete ospite {#guest-network}
 
-Le impostazioni della rete ospite sono state separate da [LAN](lan.md) a partire dal firmware v4.5.
+**Nota**: Questa pagina si applica al firmware da v4.5 a v4.9.
+
+Nel firmware v4.10 la rete ospite si configura nella pagina [Sottorete](subnet.md). Nel firmware v4.11 e versioni successive si configura nella pagina [LAN](lan_4.11.md).
+
+---
 
 Sul lato sinistro del pannello di amministrazione web, vai su **NETWORK** -> **Guest Network**.
 

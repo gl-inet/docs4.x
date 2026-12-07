@@ -6,33 +6,37 @@ Verwenden Sie bei Modellen mit einer kleinen Öffnung einen Stift, eine aufgebog
 
 Stellen Sie sicher, dass der Router vollständig hochgefahren ist, bevor Sie ein Zurücksetzen durchführen. Drücken Sie die Reset-Taste **NICHT** direkt nach dem Einschalten, da dies den U-Boot-Failsafe-Modus auslösen kann.
 
-## Netzwerk reparieren {#repair-network}
+## Netzwerk reparieren {#network-repair}
 
-Halten Sie die Reset-Taste **4 Sekunden** lang gedrückt und lassen Sie sie dann los, um einen Soft-Reset durchzuführen, der Ihr Netzwerk reparieren kann.
+Dabei wird die Internetschnittstelle (WAN) neu gestartet und auf die Standardeinstellungen zurückgesetzt. Bei einer Ethernet-WAN-Verbindung wird beispielsweise DHCP wieder als Verbindungsprotokoll eingestellt. Eine statische IP-Adresse, PPPoE-Zugangsdaten, benutzerdefinierte DNS-Einstellungen und MTU-Werte werden dabei gelöscht, sofern sie konfiguriert waren. WLAN-, VPN- und andere Systemeinstellungen bleiben erhalten.
 
-Dabei wird die Netzwerkschnittstelle neu gestartet und die Internetschnittstelle auf die Standardeinstellungen zurückgesetzt, während Wi-Fi-Einstellungen, VPN-Einstellungen, Systemeinstellungen usw. erhalten bleiben.
+Halten Sie die Reset-Taste **4 Sekunden** lang gedrückt und lassen Sie sie dann los.
 
 **Hinweis**:
 
-1. Wenn Wi-Fi deaktiviert wurde, stellt ein Soft-Reset Wi-Fi wieder auf den standardmäßig aktivierten Zustand zurück.
+1. Die aktuelle Internetverbindung wird getrennt. Die LAN-Schnittstelle und ihre Einstellungen bleiben erhalten. Alle VPN-Tunnel, die die WAN-Verbindung nutzen, werden getrennt, unabhängig davon, ob der Router als VPN-Client oder VPN-Server arbeitet. Nach Wiederherstellung der WAN-Verbindung müssen sich entfernte Clients gegebenenfalls erneut verbinden. Erhält die WAN-Schnittstelle eine neue IP-Adresse, müssen entfernte VPN-Clients mit fest konfigurierter IP-Adresse angepasst werden. Bei Clients mit DDNS kann die Wiederverbindung einige Minuten dauern.
+2. Die WLAN-Einstellungen bleiben erhalten. War WLAN deaktiviert, wird es wieder aktiviert.
+3. So können Sie das Gerät auch schnell vom AP-, Extender-, WDS- oder Bridge-Modus zurück in den Router-Modus schalten.
 
-2. Ein Soft-Reset kann auch verwendet werden, um schnell vom Nicht-Router-Modus in den Router-Modus zu wechseln.
+## Auf Werkseinstellungen zurücksetzen {#factory-reset}
 
-## Auf Werkseinstellungen zurücksetzen {#reset-to-factory}
+Beim Zurücksetzen auf die Werkseinstellungen werden alle Benutzerkonfigurationen, Zugangsdaten (einschließlich des Admin-Passworts) und Protokolle gelöscht. Das Gerät kehrt in den Auslieferungszustand zurück.
 
-**Bei Modellen ohne Touchscreen** kann die Firmware auf zwei Arten zurückgesetzt werden: über die Reset-Taste oder das Web-Admin-Panel. Sehen Sie sich dieses Video an oder folgen Sie den unten stehenden Schritten.
+**Bei Modellen ohne Touchscreen** können Sie die Firmware auf zwei Arten zurücksetzen, über die Reset-Taste oder das Web-Admin-Panel.
+
+Sehen Sie sich dieses Video an oder folgen Sie den unten stehenden Schritten.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/jguDqBWP-Fw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-1. Über den physischen Zurücksetzmechanismus (Taste oder Pin-Öffnung).
+- **Methode 1: Über den physischen Zurücksetzmechanismus (Taste oder Öffnung für einen Stift)**
 
     Halten Sie die Reset-Taste **10 Sekunden** lang gedrückt (oder führen Sie einen Pin in die Öffnung ein) und lassen Sie sie dann los, um den Router auf die Werkseinstellungen zurückzusetzen. Alle Benutzerdaten werden gelöscht.
 
     **Hinweis:** Wenn das Zurücksetzen auf Werkseinstellungen nicht funktioniert, müssen Sie möglicherweise der [U-Boot-Anleitung](debrick.md) folgen, um Ihren Router wiederherzustellen.
 
-2. Firmware im Web-Admin-Panel zurücksetzen.
+- **Methode 2: Firmware im Web-Admin-Panel zurücksetzen**
 
-    Melden Sie sich im Web-Admin-Panel Ihres Routers an und navigieren Sie zu SYSTEM -> Reset Firmware. Klicken Sie auf die Schaltfläche, um die Firmware zurückzusetzen.
+    Melden Sie sich im Web-Admin-Panel Ihres Routers an und navigieren Sie zu **SYSTEM** -> **Reset Firmware**. Klicken Sie auf die Schaltfläche, um die Firmware zurückzusetzen.
 
     **Hinweis:** Alle Ihre aktuellen Einstellungen und Daten gehen verloren. Der Vorgang dauert etwa 2 Minuten. Schalten Sie den Router während dieses Vorgangs NICHT aus.
 

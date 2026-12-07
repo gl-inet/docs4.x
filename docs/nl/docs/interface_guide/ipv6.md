@@ -10,7 +10,7 @@ Op deze pagina kun je IPv6 op je router inschakelen en configureren.
 
 Wanneer IPv6 is ingeschakeld, ontvangen WAN-interfaces zoals Ethernet hun IPv6-adres via DHCPv6. Je kunt het IPv6-adres ook handmatig wijzigen op de instellingenpagina van Ethernet.
 
-**Opmerking**: sommige functies, zoals firewall, GoodCloud en OpenVPN DCO, ondersteunen IPv6 nog niet. Als je deze functies tegelijk met IPv6 gebruikt, kunnen verbindingsproblemen optreden.
+**Opmerking**: sommige functies, zoals port forwarding, GoodCloud en GoodPAS, ondersteunen IPv6 nog niet. Als je deze functies tegelijk met IPv6 gebruikt, kunnen verbindingsproblemen optreden.
 
 Schakel **Enable IPv6** in, selecteer de modus voor je hoofdnetwerk en de methode om DNS te verkrijgen en klik op **Apply**.
 

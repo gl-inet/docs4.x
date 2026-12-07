@@ -1,6 +1,10 @@
 # Red de invitados {#guest-network}
 
-La configuración de la red de invitados se separó de [LAN](lan.md) a partir del firmware v4.5.
+**Nota**: El contenido de esta página se aplica al firmware de v4.5 a v4.9.
+
+En el firmware v4.10, la red de invitados se configura en la página [Subred](subnet.md). En el firmware v4.11 y posteriores, se configura en la página [LAN](lan_4.11.md).
+
+---
 
 En el lado izquierdo del panel de administración web, vaya a **NETWORK** -> **Guest Network**.
 

@@ -74,6 +74,8 @@ Wykonaj poniższe czynności, aby przejść do strony aktualizacji U-Boot.
 
     ??? "macOS"
 
+        **Uwaga**: Poniższe kroki przedstawiono na przykładzie interfejsu macOS Big Sur 11. Jeśli korzystasz z innej wersji macOS, wybierz ją na stronie [Wsparcia Apple](https://support.apple.com/guide/mac-help/mh11939/mac){target="_blank"}, aby wyświetlić odpowiednie instrukcje.
+
         1. Kliknij ikonę **Apple** w lewym górnym rogu ekranu i wybierz **System Preferences**.
 
             ![macos system preferences](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/macos_system_preferences.png){class="glboxshadow"}
@@ -89,6 +91,20 @@ Wykonaj poniższe czynności, aby przejść do strony aktualizacji U-Boot.
         4. Wprowadź **IPv4 Address** `192.168.1.2`, **Subnet Mask** `255.255.255.0`, **Router** `192.168.1.1`, a następnie kliknij przycisk Apply w prawym dolnym rogu.
 
             ![macos ip manually](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/macos_ip_manually_2.png){class="glboxshadow"}
+
+    ??? "Linux"
+
+        Poniższe kroki przedstawiono na przykładzie Ubuntu 24.04 LTS Desktop.
+
+        1. Otwórz **Settings** -> **Network**, a następnie kliknij ikonę koła zębatego obok połączenia **Wired**.
+
+            ![linux ip manually 1](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/linux_ip_manually_1.png){class="glboxshadow"}
+
+        2. Wybierz kartę **IPv4** i ustaw **IPv4 Method** na **Manual**. W sekcji **Addresses** wpisz `192.168.1.2` w polu **Address** oraz `255.255.255.0` w polu **Netmask**.
+
+            ![linux ip manually 2](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/linux_ip_manually_2.png){class="glboxshadow"}
+
+        3. Kliknij **Apply**, a następnie wyłącz i ponownie włącz połączenie przewodowe, aby zastosować zmiany.
 
 4. **Użyj Google Chrome lub Microsoft Edge, aby otworzyć `http://192.168.1.1/uboot.html`**. Upewnij się, że wpisujesz pełny adres URL, aby uniknąć zapisanych sugestii prowadzących pod niewłaściwy adres.
 

@@ -6,31 +6,35 @@ W modelach z otworem na szpilkę użyj szpilki, wyprostowanego spinacza lub podo
 
 Przed wykonaniem resetu upewnij się, że router całkowicie się uruchomił. **NIE** naciskaj przycisku resetowania bezpośrednio po włączeniu zasilania, ponieważ może to uruchomić tryb U-Boot failsafe.
 
-## Naprawa sieci {#repair-network}
+## Naprawa sieci {#network-repair}
 
-Naciśnij i przytrzymaj przycisk resetowania przez **4 sekundy**, a następnie puść go, aby wykonać miękki reset, który może naprawić sieć.
+Ta operacja uruchamia ponownie interfejs internetowy (WAN) i przywraca jego ustawienia domyślne. Jeśli na przykład połączenie WAN korzysta z Ethernetu, protokół połączenia zostanie zmieniony z powrotem na DHCP. Skonfigurowany statyczny adres IP, dane logowania PPPoE, niestandardowe ustawienia DNS i wartości MTU zostaną usunięte. Ustawienia Wi-Fi, VPN i pozostałe ustawienia systemowe zostaną zachowane.
 
-Ta operacja uruchomi ponownie interfejs sieciowy i przywróci domyślne ustawienia interfejsu Internet, zachowując ustawienia Wi-Fi, ustawienia VPN, ustawienia systemowe itd.
+Naciśnij i przytrzymaj przycisk Reset przez **4 sekundy**, a następnie go zwolnij.
 
-**Uwaga**: 
+**Uwaga**:
 
-1. Jeśli Wi-Fi zostało wyłączone, miękki reset przywróci domyślny stan Wi-Fi, czyli włączony.
+1. Bieżące połączenie z Internetem zostanie przerwane. Interfejs LAN i jego ustawienia pozostaną bez zmian. Wszystkie tunele VPN korzystające z połączenia WAN zostaną rozłączone bez względu na to, czy router działa jako klient, czy jako serwer VPN. Po przywróceniu połączenia WAN klienci zdalni mogą potrzebować ponownego połączenia. Jeśli interfejs WAN otrzyma nowy adres IP, zaktualizuj konfigurację klientów zdalnych VPN korzystających ze stałego adresu IP. Klienci korzystający z DDNS mogą potrzebować kilku minut na ponowne połączenie.
+2. Ustawienia Wi-Fi zostaną zachowane. Jeśli Wi-Fi było wyłączone, zostanie ponownie włączone.
+3. Tej operacji można też użyć, aby szybko wrócić do trybu routera z trybu AP, Extender, WDS lub Bridge.
 
-2. Miękki reset można także wykorzystać do szybkiego przełączenia z trybu innego niż router do trybu routera.
+## Przywracanie ustawień fabrycznych {#factory-reset}
 
-## Przywracanie ustawień fabrycznych {#reset-to-factory}
+Przywrócenie ustawień fabrycznych usuwa wszystkie ustawienia użytkownika, dane logowania (w tym hasło administratora) i logi. Urządzenie wraca do stanu fabrycznego.
 
-**W modelach bez ekranu dotykowego** reset firmware można wykonać na dwa sposoby: za pomocą przycisku resetowania lub z poziomu panelu administracyjnego WWW. Obejrzyj ten film lub wykonaj poniższe kroki.
+**W modelach bez ekranu dotykowego** można zresetować oprogramowanie sprzętowe przyciskiem Reset lub z poziomu panelu administracyjnego WWW.
+
+Obejrzyj film lub wykonaj poniższe kroki.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/jguDqBWP-Fw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-1. Korzystając z fizycznego mechanizmu resetowania (przycisku lub otworu na szpilkę).
+- **Metoda 1: użycie przycisku lub otworu resetowania**
 
     Naciśnij i przytrzymaj przycisk resetowania (lub włóż szpilkę do otworu) przez **10 sekund**, a następnie puść go, aby przywrócić router do ustawień fabrycznych. Wszystkie dane użytkownika zostaną usunięte.
 
     **Uwaga:** Jeśli przywracanie ustawień fabrycznych nie działa, może być konieczne skorzystanie z [samouczka U-Boot](debrick.md), aby odratować router.
 
-2. Resetowanie firmware w panelu administracyjnym WWW.
+- **Metoda 2: reset oprogramowania sprzętowego w panelu administracyjnym WWW**
 
     Zaloguj się do panelu administracyjnego WWW routera i przejdź do **SYSTEM -> Reset Firmware**. Kliknij przycisk, aby zresetować firmware.
 

@@ -26,17 +26,16 @@ In den folgenden Schritten verwenden wir GL-MT6000 (Flint 2) und GL-MT3000 (Bery
 
 Stellen Sie zunächst sicher, dass der GL-MT6000 auf seiner WAN-Seite eine öffentliche IP-Adresse hat, damit er weltweit erreichbar ist. Andernfalls kann Ihr Reiserouter während der Reise keine VPN-Verbindung mit ihm aufbauen.
 
-Um zu prüfen, ob Sie eine öffentliche IP-Adresse haben, öffnen Sie bitte einen Webbrowser und geben Sie [what is my ip](https://whatismyipaddress.com/){target="_blank"} in die Adresszeile ein.
+Öffnen Sie einen Webbrowser und geben Sie [ipcheck.ing](https://ipcheck.ing/){target="_blank"} in die Adresszeile ein, um zu prüfen, ob Sie eine öffentliche IP-Adresse haben.
 
-![whatismyip](https://static.gl-inet.com/docs/router/de/4/tutorials/build_your_own_wireguard_server/whatismyip.jpg){class="glboxshadow"}
+![ipcheck](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/ipcheck.png){class="glboxshadow"}
 
 Dort wird Ihre öffentliche IP-Adresse angezeigt. Wenn sie mit der WAN-IP übereinstimmt, die Ihr ISP dem GL-MT6000 zuweist, verfügen Sie über eine öffentliche IP-Adresse.
 
-Wenn Sie keine öffentliche IP-Adresse haben, finden Sie hier einige mögliche Lösungen.
+Wenn Sie keine öffentliche IP-Adresse haben, können Sie Folgendes versuchen.
 
-1. Wenn Sie einen Hauptrouter haben, melden Sie sich dort an und prüfen Sie, ob er die öffentliche IP von Ihrem ISP erhält.
-2. Fragen Sie Ihren ISP nach einer öffentlichen IP-Adresse. Dies kann zusätzliche Kosten verursachen.
-3. Wenn die beiden oben genannten Methoden nicht funktionieren (z. B. wenn sich Ihr Netzwerk hinter CGNAT befindet), können Sie unsere SD-WAN-Lösung [AstroWarp](../interface_guide/astrowarp.md){target="_blank"} ausprobieren.
+1. Wenn dem Server ein Router vorgeschaltet ist, etwa Ihr Hauptrouter, melden Sie sich dort an und prüfen Sie, ob Ihr Internetanbieter ihm eine öffentliche IP-Adresse zuweist.
+2. Bitten Sie Ihren Internetanbieter, Ihnen eine öffentliche IP-Adresse zuzuweisen. Dafür können zusätzliche Kosten anfallen.
 
 ### Prüfen, ob eine Portweiterleitung erforderlich ist {#check-if-port-forwarding-is-required}
 
@@ -50,7 +49,7 @@ Wenn Sie keine öffentliche IP-Adresse haben, finden Sie hier einige mögliche L
 
     Bei einer direkten Ethernet-Verbindung sehen Sie einen Abschnitt mit dem Namen „Ethernet“ samt Details wie Protokoll, IP-Adresse, Gateway usw.
 
-    Im folgenden Bild ist die markierte IP Address die WAN-IP, die der ISP diesem GL.iNet-Router zuweist.
+    Im folgenden Bild ist die markierte IP-Adresse die WAN-IP, die der Internetanbieter diesem GL.iNet-Router zuweist.
 
     ![mt6000-home](https://static.gl-inet.com/docs/router/de/4/tutorials/build_your_own_wireguard_server/mt6000_home.png){class="glboxshadow"}
 
@@ -68,7 +67,7 @@ Wenn Sie keine öffentliche IP-Adresse haben, finden Sie hier einige mögliche L
 
     Beispiel: Ein TP-Link-Router als Hauptrouter zu Hause.
 
-    Verbinden Sie sich mit dem Wi-Fi oder LAN Ihres Heimrouters. Melden Sie sich dann am webbasierten Admin Panel an und prüfen Sie die WAN-IP-Adresse, die er von Ihrem ISP erhält. Im folgenden Bild sehen Sie, dass Ihre öffentliche IP **42.200.00.00** ist.
+    Verbinden Sie sich mit dem WLAN oder LAN Ihres Heimrouters und melden Sie sich im Web-Admin-Panel an. Prüfen Sie die WAN-IP-Adresse, die der Router von Ihrem Internetanbieter erhält. Im folgenden Bild lautet die öffentliche IP-Adresse **42.200.00.00** (unkenntlich gemacht).
 
     ![tp_home](https://static.gl-inet.com/docs/router/de/4/tutorials/build_your_own_wireguard_server/tp_home.png){class="glboxshadow"}
     
@@ -76,7 +75,7 @@ Wenn Sie keine öffentliche IP-Adresse haben, finden Sie hier einige mögliche L
 
     Richten Sie anschließend die Portweiterleitung auf Ihrem Hauptrouter für den GL.iNet-Router ein.
 
-    1. Gehen Sie zu „Advanced“, klicken Sie auf „virtual Server“ und dann auf „Add“.
+    1. Gehen Sie zu „Advanced“, klicken Sie auf „Virtual Server“ und dann auf „Add“.
     
     2. Internal IP (Device IP): Das ist die dem GL.iNet-Router zugewiesene IP-Adresse; Sie finden sie in der Client-Liste von TP-Link.
     
@@ -147,7 +146,7 @@ Wenn Sie keine öffentliche IP-Adresse haben, finden Sie hier einige mögliche L
 
     Nachdem Sie ein Profil hinzugefügt und auf **Apply** geklickt haben, stellt der Router die Konfiguration als QR-Code, als Klartext oder als herunterladbare `.conf`-Datei bereit.
 
-    - **QR code**: Scannen Sie den QR-Code mit der WireGuard-App, um ein Standard-WireGuard-Profil zu importieren. Wenn Sie die Verschleierung aktiviert haben, verwenden Sie die AmneziaWG-App oder einen anderen Client, der AmneziaWG-Verschleierung unterstützt.
+    - **QR code**: Scannen Sie den QR-Code mit der WireGuard-App, um ein Standardprofil zu importieren. Wenn Sie die Verschleierung aktiviert haben, verwenden Sie AmneziaWG oder eine andere App, die diese Funktion unterstützt.
 
         ![client configuration qrcode](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/download_config_qrcode.png){class="glboxshadow"}
 

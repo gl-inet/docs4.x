@@ -1,8 +1,8 @@
 # VPN Dashboard {#vpn-dashboard}
 
-Il contenuto di questa pagina si basa sulla versione firmware v4.9.x e successive. Se il dispositivo esegue una versione firmware diversa, usa il selettore seguente per passare alla guida corrispondente.
+Questa pagina si applica al firmware v4.9 e alle versioni successive. Se il dispositivo esegue una versione firmware diversa, usa il selettore seguente per passare alla guida corrispondente.
 
-<div class="gl-link-select" data-label="Versione firmware" data-placeholder="Firmware v4.9 e successivi" markdown="1">
+<div class="gl-link-select" data-label="Versione firmware" data-placeholder="Firmware v4.9 e versioni successive" markdown="1">
 
 - [Firmware v4.7 e precedenti](vpn_dashboard_v4.7.md)
 - [Firmware v4.8](vpn_dashboard_v4.8.md)

@@ -24,10 +24,14 @@ Wählen Sie die für Ihr Gerätemodell geeigneten Schritte aus.
 
     ![U Flash Drive Path](https://static.gl-inet.com/docs/router/en/4/tutorials/get_module_logs/E5800_u_flash_drive_path.png){class="glboxshadow"}
 
-2. Laden Sie die cfg-Konfigurationsdatei herunter.
+2. Laden Sie die cfg-Konfigurationsdatei herunter und passen Sie die Puffergröße an.
 
     ```
     cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/4G_5G_2.cfg
+    ```
+
+    ```
+    echo 0x2000000> /sys/bus/coresight/devices/coresight-tmc-etr/buffer_size
     ```
 
 3. Führen Sie den folgenden Befehl aus, um die Modemprotokollerfassung zu starten. Ersetzen Sie `/tmp/mountd/disk1_part1` durch den tatsächlichen Einhängepfad Ihres USB-Sticks.
@@ -185,7 +189,7 @@ Wählen Sie die für Ihr Gerätemodell geeigneten Schritte aus.
 4. Starten Sie das Modem neu.
 
     ```
-    gl_modem -B 0001:01:00.0 SAT sp AT+CFUN=0; sleep 1; gl_modem -B 0001:01:00.0 SAT sp AT+CFUN=1
+    gl_modem -B 0001:01:00.0 AT AT+CFUN=0; sleep 1; gl_modem -B 0001:01:00.0 AT AT+CFUN=1
     ```
 
 5. Warten Sie 3 Minuten und führen Sie dann den folgenden Befehl aus, um qlog zu beenden.

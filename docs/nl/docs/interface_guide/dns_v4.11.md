@@ -1,10 +1,8 @@
 # DNS {#dns}
 
-**Opmerking**: de inhoud van deze pagina is voor het eerst geïntroduceerd in firmware v4.11.
+**Opmerking**: Deze pagina geldt voor firmware v4.11 en hoger. Als je apparaat een andere firmwareversie gebruikt, selecteer je hieronder de bijbehorende handleiding.
 
-Als je apparaat een andere firmwareversie gebruikt, selecteer je hieronder de bijbehorende handleiding.
-
-<div class="gl-link-select" data-label="Firmwareversie" data-placeholder="Firmware v4.11" markdown="1">
+<div class="gl-link-select" data-label="Firmwareversie" data-placeholder="Firmware v4.11 en hoger" markdown="1">
 
 - [Firmware v4.10 en ouder](dns.md)
 

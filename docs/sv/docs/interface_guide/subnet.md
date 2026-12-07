@@ -1,6 +1,13 @@
 # Subnet {#subnet}
 
-**Obs!** Sidan är tillgänglig på Flint 4 (GL-BE14000) och lanseras för andra modeller med firmware v4.10.
+**Obs!** Sidan Subnet finns på Flint 4 (GL-BE14000) med firmware v4.9. Den blev tillgänglig på fler modeller i firmware v4.10. Om enheten kör en annan firmwareversion väljer du motsvarande guide nedan.
+
+<div class="gl-link-select" data-label="Firmwareversion" data-placeholder="Firmware v4.10" markdown="1">
+
+- [Firmware v4.9 och tidigare](lan.md)
+- [Firmware v4.11 och senare](lan_4.11.md)
+
+</div>
 
 ---
 

@@ -10,7 +10,7 @@ Melden Sie sich im Web-Admin-Panel Ihres Routers an, navigieren Sie zu **VPN** -
 
 ![global options 1](https://static.gl-inet.com/docs/router/de/4/faq/block_non_vpn_traffic/4.7-global-options-1.png){class="glboxshadow"}
 
-Aktivieren Sie **Block Non-VPN Traffic** (in einigen Firmware-Versionen auch Kill Switch genannt) und klicken Sie dann auf **Apply**.
+Aktivieren Sie **Block Non-VPN Traffic** (in einigen Firmwareversionen auch „Kill Switch“ genannt) und klicken Sie dann auf **Apply**.
 
 ![global options 2](https://static.gl-inet.com/docs/router/de/4/faq/block_non_vpn_traffic/4.7-global-options-2.png){class="glboxshadow gl-80-desktop"}
 

@@ -1,6 +1,6 @@
 # GL.iNet Account {#glinet-account}
 
-**Obs!** Guiden gäller firmware v4.10 och senare.
+**Obs!** Funktionen infördes i firmware v4.10.
 
 ---
 
@@ -44,7 +44,7 @@ Klicka på **Go** i det nedre högra hörnet av avsnittet GoodCloud för att öp
 
 ### GoodPAS {#goodpas}
 
-Klicka på **Go** i det nedre högra hörnet av avsnittet GoodPAS för att öppna sidan GoodPAS och upprätta ett säkert nätverk mellan reseroutern och hemnätverket. Det ger smidig fjärråtkomst till hemnätverket och låter dig använda hemmets IP-adress för internetåtkomst. Mer information finns i [GoodPAS](./goodpas.md). I firmware v4.10 heter avsnittet AstroWarp på andra modeller än GL-MG1300; se [AstroWarp](./astrowarp.md).
+Klicka på **Go** i det nedre högra hörnet av avsnittet GoodPAS för att öppna sidan GoodPAS och upprätta ett säkert nätverk mellan reseroutern och hemnätverket. Det ger smidig fjärråtkomst till hemnätverket och låter dig använda hemmets IP-adress för internetåtkomst. Mer information finns i [GoodPAS](./goodpas.md).
 
 ![goodpas 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/glinet_account/goodpas.png){class="glboxshadow"}
 

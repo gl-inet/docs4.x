@@ -1,10 +1,8 @@
 # DNS {#dns}
 
-**Hinweis**: Der Inhalt dieser Seite wurde erstmals mit Firmware v4.11 eingeführt.
+**Hinweis**: Diese Seite gilt ab Firmware v4.11. Falls auf Ihrem Gerät eine andere Firmwareversion installiert ist, wählen Sie unten die passende Anleitung aus.
 
-Wenn auf Ihrem Gerät eine andere Firmwareversion ausgeführt wird, wechseln Sie über die Auswahl unten zur entsprechenden Anleitung.
-
-<div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.11" markdown="1">
+<div class="gl-link-select" data-label="Firmwareversion" data-placeholder="Firmware v4.11 und neuer" markdown="1">
 
 - [Firmware v4.10 und früher](dns.md)
 

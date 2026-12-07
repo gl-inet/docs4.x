@@ -1,6 +1,12 @@
-# Parental Control {#parental-control}
+# Föräldrakontroll {#parental-control}
 
-**Obs!** Guiden gäller firmware v4.8 och tidigare. För senare versioner, klicka [här](parental_control_v4.9.md).
+Den här sidan gäller firmware v4.8 och tidigare. Om enheten använder en annan firmwareversion väljer du rätt guide i listan nedan.
+
+<div class="gl-link-select" data-label="Firmwareversion" data-placeholder="Firmware v4.8 och tidigare" markdown="1">
+
+- [Firmware v4.9 och senare](parental_control_v4.9.md)
+
+</div>
 
 ---
 
@@ -170,7 +176,7 @@ Om inställningarna inte får effekt kontrollerar du följande orsaker.
 
 ## Bark Version {#bark-version}
 
-Guiden gäller firmware v4.8 och tidigare. För senare versioner, klicka [här](bark.md).
+Den här guiden gäller firmware v4.8 och tidigare. För senare versioner, se [Bark](bark.md).
 
 Tjänsten [Bark](https://www.bark.us/){target="_blank"} kan skydda ditt barns digitala miljö och ge heltäckande skydd online. Den kräver vanligtvis en betalprenumeration. Genom vårt samarbete med Bark erbjuder GL.iNet dock abonnemanget Bark Home utan kostnad **på utvalda routermodeller**, med avancerad övervakning och varningar utan extra kostnad.
 

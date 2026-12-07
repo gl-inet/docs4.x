@@ -1,13 +1,10 @@
 # AstroWarp {#astrowarp}
 
-**Obs!** Guiden gäller den nya versionen av AstroWarp. Funktionen bytte namn till [GoodPAS](./goodpas.md) i firmware v4.11 (v4.10 för GL-MG1300).
-
-
-Nya AstroWarp är integrerat i GL.iNets router-SDK. Det använder AmneziaWG-protokollet med inbyggd trafikobfuskering och ger stabila, säkra anslutningar för tillförlitlig fjärråtkomst.
+Den här guiden gäller den nya versionen av AstroWarp, som är integrerad i GL.iNets router-SDK. Den använder AmneziaWG-protokollet med inbyggd trafikobfuskering och ger stabila, säkra anslutningar för tillförlitlig fjärråtkomst.
 
 Funktionen ger smidig fjärråtkomst till hemnätverket. Du kan konfigurera och parkoppla enheter direkt med en dynamisk åtkomstkod i webbadministrationspanelen och snabbt upprätta en säker anslutning mellan reseroutern och hemnätverket utan registrering eller inloggning.
 
-Äldre AstroWarp visas i webbadministrationspanelen men använde en fristående AstroWarp-plattform för fjärrnätverksanslutningar. Dokumentation om äldre AstroWarp finns [här](https://docs.astrowarp.net/){target="_blank"}.
+Den tidigare versionen av AstroWarp visades i webbadministrationspanelen men använde en fristående AstroWarp-plattform för att upprätta fjärranslutningar. Se [AstroWarp-dokumentationen](https://docs.astrowarp.net/){target="_blank"} för information om den tidigare versionen.
 
 **Note:**
 
@@ -18,6 +15,8 @@ Funktionen ger smidig fjärråtkomst till hemnätverket. Du kan konfigurera och 
 3. När AstroWarp är aktiverat har tjänsten högst routningsprioritet och kan inte kaskadkopplas med VPN Client.
 
     Om Router A och Router B upprättar ett AstroWarp-nätverk med Router B som utgångsnod går trafik via AstroWarp ut på internet genom Router B:s offentliga WAN-IP, även om VPN Client är aktiverad på Router B. Trafiken vidarebefordras inte genom VPN Client-tunneln på Router B.
+
+4. Funktionen bytte namn till [GoodPAS](./goodpas.md) i firmware v4.11 (v4.10 för GL-MG1300).
 
 ## Supported Models {#supported-models}
 

@@ -1,8 +1,8 @@
-# Ethernet Port（ファームウェアv4.10以降） {#ethernet-port-firmware-v410}
+# イーサネットポート {#ethernet-port}
 
-**注**：このページの内容はファームウェアv4.10以降に基づいています。デバイスで別のファームウェアバージョンを使用している場合は、次の選択メニューから対応するガイドへ切り替えてください。
+**注**：このページは、ファームウェア v4.10 以降に適用されます。デバイスで別のファームウェアバージョンを使用している場合は、次の選択メニューから対応するガイドへ切り替えてください。
 
-<div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.10以降" markdown="1">
+<div class="gl-link-select" data-label="ファームウェアバージョン" data-placeholder="ファームウェア v4.10 以降" markdown="1">
 
 - [ファームウェアv4.9以前](ethernet_port.md)
 

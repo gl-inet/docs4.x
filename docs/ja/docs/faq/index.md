@@ -53,6 +53,7 @@ hide:
 * [非VPNトラフィックをブロックする方法は？](block_non_vpn_traffic.md)
 * [VPNキルスイッチ](block_non_vpn_traffic.md)
 * [OpenVPNでは、TCPとUDPのどちらのプロトコルを選ぶべきですか？](openvpn_tcp_udp.md)
+* [OpenVPN DCO とは何ですか？ GL.iNet ルーターではどのように動作しますか？](openvpn_dco.md)
 * [GL.iNet ルーターでの AmneziaWG 難読化](amneziawg_obfuscation.md)
 * [難読化された WireGuard サーバーに接続できない](cannot_connect_to_obfuscated_wireguard_server.md)
 * [VPN使用時にイーサネットWANを設定する必要がありますか？](do_i_have_to_configure_ethernet_wan_when_using_vpn.md)

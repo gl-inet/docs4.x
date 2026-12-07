@@ -16,7 +16,7 @@ Controleer na elke stap of het probleem is opgelost. Sla in dat geval de restere
 
 5. Gebruik een andere browser, zoals Chrome, Edge of Safari, om `192.168.8.1` te openen. Als het herstel is geslaagd, word je naar de installatiehandleiding geleid.
 
-6. Als je nog steeds geen toegang tot het webbeheerpaneel hebt of de router niet goed werkt, volg je [deze](repair_network_or_reset_firmware.md#reset-to-factory) handleiding om de fabrieksinstellingen te herstellen.
+6. Als je nog steeds geen toegang tot het webbeheerpaneel hebt of de router niet goed werkt, volg je [deze](repair_network_or_reset_firmware.md#factory-reset) handleiding om de fabrieksinstellingen te herstellen.
 
 ---
 

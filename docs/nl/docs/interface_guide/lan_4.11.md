@@ -5,6 +5,7 @@
 <div class="gl-link-select" data-label="Firmwareversie" data-placeholder="Firmware v4.11 en hoger" markdown="1">
 
 - [Firmware v4.9 en ouder](lan.md)
+- [Firmware v4.10](subnet.md)
 
 </div>
 

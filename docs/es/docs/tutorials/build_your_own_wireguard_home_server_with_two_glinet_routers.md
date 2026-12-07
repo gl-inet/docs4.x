@@ -26,17 +26,16 @@ En los siguientes pasos, tomamos como ejemplo GL-MT6000 (Flint 2) y GL-MT3000 (B
 
 Primero, asegúrese de que el GL-MT6000 tenga una dirección IP pública en el lado WAN, para que pueda accederse a él globalmente. De lo contrario, su router de viaje no podrá establecer una conexión VPN con él mientras esté de viaje.
 
-Para comprobar si dispone de una dirección IP pública, abra un navegador web y escriba [what is my ip](https://whatismyipaddress.com/){target="_blank"} en la barra de direcciones.
+Para comprobar si dispone de una dirección IP pública, abra un navegador web y escriba [ipcheck.ing](https://ipcheck.ing/){target="_blank"} en la barra de direcciones.
 
-![whatismyip](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/whatismyip.jpg){class="glboxshadow"}
+![ipcheck](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/ipcheck.png){class="glboxshadow"}
 
 Se mostrará su dirección IP pública. Si coincide con la IP WAN que su ISP proporciona al GL-MT6000, entonces dispone de una IP pública.
 
-Si no dispone de una IP pública, aquí tiene algunos métodos de referencia.
+Si no dispone de una dirección IP pública, puede probar las siguientes opciones.
 
-1. Si tiene un router principal, inicie sesión en él y compruebe si recibe la IP pública de su ISP.
-2. Solicite a su ISP una dirección IP pública. Puede requerir un coste adicional.
-3. Si los dos métodos anteriores no funcionan, por ejemplo, si su red está detrás de CGNAT, puede probar nuestra solución SD-WAN [AstroWarp](../interface_guide/astrowarp.md){target="_blank"}.
+1. Si hay otro router aguas arriba del servidor, por ejemplo, su router principal, inicie sesión en él y compruebe si su ISP le asigna una dirección IP pública.
+2. Pida a su ISP que le asigne una dirección IP pública. Es posible que deba pagar un cargo adicional.
 
 ### Compruebe si necesita Port Forwarding {#check-if-port-forwarding-is-required}
 
@@ -68,7 +67,7 @@ Si no dispone de una IP pública, aquí tiene algunos métodos de referencia.
 
     Ejemplo: un router TP-Link como router principal de su hogar.
 
-    Conéctese al Wi-Fi o a la LAN de su router doméstico. Luego inicie sesión en el panel de administración web. Compruebe la dirección IP WAN que recibe de su ISP. En la siguiente imagen puede ver que su IP pública es **42.200.00.00**.
+    Conéctese al Wi-Fi o a la LAN de su router doméstico e inicie sesión en el panel de administración web. Compruebe la dirección IP WAN que recibe de su ISP. En la imagen siguiente, la IP pública es **42.200.00.00** (parcialmente oculta).
 
     ![tp_home](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/tp_home.png){class="glboxshadow"}
 
@@ -76,11 +75,11 @@ Si no dispone de una IP pública, aquí tiene algunos métodos de referencia.
 
     A continuación, configure Port Forwarding en su router principal para el router GL.iNet.
 
-    1. Vaya a “Advanced”, haga clic en “virtual Server” y luego en “Add”.
+    1. Vaya a “Advanced”, haga clic en “Virtual Server” y luego en “Add”.
 
     2. Internal IP (Device IP): es la dirección IP asignada al router GL.iNet, que puede encontrar en la lista de clientes de TP-Link.
 
-    3. External/Internal port: rellene ambos con "51820".
+    3. External/Internal port: introduzca "51820" en ambos campos.
 
     4. Protocol: puede elegir "All o UDP o TCP/UDP".
 
@@ -219,7 +218,7 @@ Vaya a **VPN Dashboard** y verá que su cliente se está conectando al servidor 
 
 ![clientup](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgclientup.jpg){class="glboxshadow"}
 
-Vuelva a iniciar sesión en el panel de administración web del GL-MT6000, el servidor WireGuard, vaya a **VPN** -> **WireGuard Server**, o a **VPN** -> **VPN Dashboard** si usa firmware v4.7 o anterior, y también verá el estado de la conexión, lo que indica que el cliente está conectado.
+Vuelva a iniciar sesión en el panel de administración web del GL-MT6000 (el servidor WireGuard). Vaya a **VPN** -> **WireGuard Server**, o a **VPN** -> **VPN Dashboard** si utiliza el firmware v4.7 o anterior. El estado de la conexión indicará si el cliente está conectado.
 
 ![servercon](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgservercon-4.8.png){class="glboxshadow"}
 <small>(Página WireGuard Server en FW v4.8)</small>

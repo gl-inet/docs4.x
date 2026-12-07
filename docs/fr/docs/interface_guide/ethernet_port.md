@@ -1,6 +1,6 @@
 # Port Ethernet {#ethernet-port}
 
-Le contenu de cette page est basé sur les versions de micrologiciel v4.7 à v4.9. Si votre appareil utilise une autre version, utilisez le sélecteur ci-dessous pour afficher le guide correspondant.
+Cette page s’applique au firmware de v4.7 à v4.9. Si votre appareil utilise une autre version, utilisez le sélecteur ci-dessous pour afficher le guide correspondant.
 
 <div class="gl-link-select" data-label="Version du micrologiciel" data-placeholder="Micrologiciel v4.9 et versions antérieures" markdown="1">
 

@@ -1,10 +1,10 @@
 # Verbindung mit dem Internet über Mobilfunk (v4.10) {#connect-to-the-internet-via-cellular-v410}
 
-Der Inhalt dieser Seite basiert auf Firmwareversion v4.10 und höher. Wenn auf Ihrem Gerät eine andere Firmwareversion ausgeführt wird, verwenden Sie die folgende Auswahl, um zur entsprechenden Anleitung zu wechseln.
+Diese Seite gilt ab Firmware v4.10. Falls auf Ihrem Gerät eine andere Firmwareversion installiert ist, wählen Sie unten die passende Anleitung aus.
 
-<div class="gl-link-select" data-label="Firmwareversion" data-placeholder="Firmware v4.10 und höher" markdown="1">
+<div class="gl-link-select" data-label="Firmwareversion" data-placeholder="Firmware v4.10 und neuer" markdown="1">
 
-- [Firmware v4.8–v4.9](internet_cellular.md)
+- [Firmware v4.8 - v4.9](internet_cellular.md)
 - [Firmware v4.7 und früher](internet_cellular_v4.7.md)
 
 </div>

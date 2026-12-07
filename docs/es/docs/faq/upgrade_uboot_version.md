@@ -74,6 +74,8 @@ Siga los procedimientos que se indican a continuación para acceder a la página
 
     ??? "macOS"
 
+        **Nota**: Los pasos siguientes muestran la interfaz de macOS Big Sur 11. Si utiliza otra versión de macOS, selecciónela en [Soporte de Apple](https://support.apple.com/guide/mac-help/mh11939/mac){target="_blank"} para consultar las instrucciones correspondientes.
+
         1. Haga clic en el icono **Apple** en la esquina superior izquierda de la pantalla y seleccione **System Preferences**.
 
             ![macos system preferences](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/macos_system_preferences.png){class="glboxshadow"}
@@ -89,6 +91,20 @@ Siga los procedimientos que se indican a continuación para acceder a la página
         4. Introduzca **IPv4 Address** como `192.168.1.2`, **Subnet Mask** como `255.255.255.0`, **Router** como `192.168.1.1` y luego haga clic en el botón Apply en la esquina inferior derecha.
 
             ![macos ip manually](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/macos_ip_manually_2.png){class="glboxshadow"}
+
+    ??? "Linux"
+
+        Los pasos siguientes toman como ejemplo Ubuntu 24.04 LTS Desktop.
+
+        1. Abra **Settings** -> **Network** y haga clic en el icono de engranaje junto a la conexión **Wired**.
+
+            ![linux ip manually 1](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/linux_ip_manually_1.png){class="glboxshadow"}
+
+        2. Abra la pestaña **IPv4** y seleccione **Manual** en **IPv4 Method**. En **Addresses**, introduzca `192.168.1.2` en **Address** y `255.255.255.0` en **Netmask**.
+
+            ![linux ip manually 2](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/linux_ip_manually_2.png){class="glboxshadow"}
+
+        3. Haga clic en **Apply**. Desactive y vuelva a activar la conexión por cable para aplicar los cambios.
 
 4.  **Use Google Chrome o Microsoft Edge para visitar `http://192.168.1.1/uboot.html`**. Asegúrese de introducir la URL completa para evitar sugerencias almacenadas en caché que lleven a una dirección incorrecta.
 

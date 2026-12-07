@@ -24,10 +24,14 @@ Selecteer de stappen voor je apparaatmodel.
 
     ![U Flash Drive Path](https://static.gl-inet.com/docs/router/en/4/tutorials/get_module_logs/E5800_u_flash_drive_path.png){class="glboxshadow"}
 
-2. Download het cfg-configuratiebestand.
+2. Download het cfg-configuratiebestand en pas de buffergrootte aan.
 
     ```
     cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/4G_5G_2.cfg
+    ```
+
+    ```
+    echo 0x2000000> /sys/bus/coresight/devices/coresight-tmc-etr/buffer_size
     ```
 
 3. Voer de volgende opdracht uit om het vastleggen van modemlogboeken te starten. Vervang `/tmp/mountd/disk1_part1` door het werkelijke koppelpad van je USB-stick.
@@ -185,7 +189,7 @@ Selecteer de stappen voor je apparaatmodel.
 4. Start de modem opnieuw op.
 
     ```
-    gl_modem -B 0001:01:00.0 SAT sp AT+CFUN=0; sleep 1; gl_modem -B 0001:01:00.0 SAT sp AT+CFUN=1
+    gl_modem -B 0001:01:00.0 AT AT+CFUN=0; sleep 1; gl_modem -B 0001:01:00.0 AT AT+CFUN=1
     ```
 
 5. Wacht 3 minuten en voer de volgende opdracht uit om qlog te stoppen.

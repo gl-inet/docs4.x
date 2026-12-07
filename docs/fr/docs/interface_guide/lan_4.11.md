@@ -5,6 +5,7 @@
 <div class="gl-link-select" data-label="Version du firmware" data-placeholder="Firmware v4.11 et versions ultérieures" markdown="1">
 
 - [Firmware v4.9 et versions antérieures](lan.md)
+- [Firmware v4.10](subnet.md)
 
 </div>
 
@@ -84,7 +85,7 @@ Cliquez sur **Advanced** pour accéder aux paramètres avancés.
 
 Lorsqu’une adresse IP est réservée à un client du réseau local, le serveur DHCP du routeur lui attribue cette même adresse à chaque demande. Vous pouvez réserver une adresse IP aux ordinateurs ou aux serveurs qui nécessitent une configuration IP permanente.
 
-**Remarque** : Les appareils clients concernés doivent se reconnecter au routeur pour que la réservation prenne effet.
+**Remarque** : Les clients disposant d’une adresse réservée doivent se reconnecter au routeur pour que la réservation prenne effet.
 
 Cliquez sur **Add** pour réserver une adresse IP.
 

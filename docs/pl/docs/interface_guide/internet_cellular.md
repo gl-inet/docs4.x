@@ -1,6 +1,6 @@
 # Połączenie z Internetem przez sieć komórkową (v4.8-v4.9) {#connect-to-the-internet-via-cellular-v48-v49}
 
-Treść tej strony dotyczy firmware w wersjach od v4.8 do v4.9. Jeśli urządzenie korzysta z innej wersji firmware, użyj poniższego selektora, aby przejść do odpowiedniego przewodnika.
+Ta strona dotyczy firmware w wersji od v4.8 do v4.9. Jeśli urządzenie korzysta z innej wersji firmware, użyj poniższego selektora, aby przejść do odpowiedniego przewodnika.
 
 <div class="gl-link-select" data-label="Wersja firmware" data-placeholder="Firmware v4.8 - v4.9" markdown="1">
 

@@ -1,6 +1,12 @@
-# Parental Control (Firmware v4.9) {#parental-control-firmware-v49}
+# Parental Control {#parental-control}
 
-**Opmerking**: deze handleiding geldt voor firmware v4.9 en hoger. Klik voor eerdere versies [hier](parental_control.md).
+Deze pagina geldt voor firmware v4.9 en hoger. Gebruik de keuzelijst hieronder om de juiste handleiding te openen als je apparaat een andere firmwareversie gebruikt.
+
+<div class="gl-link-select" data-label="Firmwareversie" data-placeholder="Firmware v4.9 en hoger" markdown="1">
+
+- [Firmware v4.8 en ouder](parental_control.md)
+
+</div>
 
 ---
 

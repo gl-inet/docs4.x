@@ -26,17 +26,16 @@
 
 まず、GL-MT6000 の WAN 側にパブリックIPアドレスがあることを確認してください。そうでない場合、旅行中にトラベルルーターからVPN接続を確立できません。
 
-パブリックIPアドレスを確認するには、Webブラウザーを開き、アドレスバーに [what is my ip](https://whatismyipaddress.com/){target="_blank"} と入力します。
+パブリックIPアドレスを確認するには、Webブラウザーを開き、アドレスバーに [ipcheck.ing](https://ipcheck.ing/){target="_blank"} と入力します。
 
-![whatismyip](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/whatismyip.jpg){class="glboxshadow"}
+![ipcheck](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/ipcheck.png){class="glboxshadow"}
 
 パブリックIPアドレスが表示されます。その値が ISP が GL-MT6000 に割り当てた WAN IP と一致していれば、パブリックIPアドレスを利用しています。
 
 パブリックIPアドレスがない場合は、以下を参考にしてください。
 
-1. メインルーターがある場合は、その管理パネルにログインし、ISP からパブリックIPを取得しているか確認します。
+1. サーバーの上位にメインルーターなど別のルーターがある場合は、そのルーターにログインし、ISP からパブリック IP アドレスを取得しているか確認します。
 2. ISP にパブリックIPアドレスの提供を依頼します。追加料金が必要な場合があります。
-3. 上記 2 つの方法が使えない場合（ネットワークが CGNAT 配下にある場合など）は、SD-WAN ソリューション [AstroWarp](../interface_guide/astrowarp.md){target="_blank"} の利用をご検討ください。
 
 ### ポートフォワーディングが必要か確認する {#check-if-port-forwarding-is-required}
 
@@ -68,7 +67,7 @@
 
     例: 自宅のメインルーターが TP-Link ルーターの場合。
 
-    自宅ルーターの Wi-Fi または LAN に接続して Web 管理パネルにログインします。ISP から取得している WAN IP アドレスを確認してください。下の画像では、パブリックIP が **42.200.00.00** であることが分かります。
+    自宅ルーターの Wi-Fi または LAN に接続して Web 管理パネルにログインします。ISP から取得している WAN IP アドレスを確認してください。下の画像では、パブリック IP アドレスを **42.200.00.00** と表示しています（一部を伏せています）。
 
     ![tp_home](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/tp_home.png){class="glboxshadow"}
 
@@ -76,11 +75,11 @@
 
     その後、メインルーター側で GL.iNetルーター向けの Port Forwarding を設定します。
 
-    1. 「Advanced」に移動して「virtual Server」をクリックし、「Add」をクリックします。
+    1. 「Advanced」に移動して「Virtual Server」をクリックし、「Add」をクリックします。
 
     2. Internal IP (Device IP): GL.iNet Router に割り当てられている IP アドレスです。TP-Link のクライアント一覧で確認できます。
 
-    3. External/Internal port:  両方とも "51820" を入力してください。
+    3. External/Internal port:  両方の欄に `51820` を入力します。
 
     4. Protocol:  "All"、"UDP"、または "TCP/UDP" を選択できます。
 
@@ -147,7 +146,7 @@
 
     プロファイルを追加して **Apply** をクリックすると、設定を QR コード、プレーンテキスト、ダウンロード可能な `.conf` ファイルの 3 形式で取得できます。
 
-    - **QR コード**：標準の WireGuard プロファイルをインポートするには、WireGuard アプリで QR コードを読み取ります。難読化を有効にした場合は、AmneziaWG アプリか、AmneziaWG の難読化に対応する別のクライアントを使用してください。
+    - **QR コード**：標準プロファイルをインポートするには、WireGuard アプリで QR コードを読み取ります。難読化を有効にした場合は、AmneziaWG または対応する別のアプリを使用してください。
 
         ![client configuration qrcode](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/download_config_qrcode.png){class="glboxshadow"}
 

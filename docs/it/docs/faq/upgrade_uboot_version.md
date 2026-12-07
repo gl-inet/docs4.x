@@ -74,6 +74,8 @@ Segui la procedura riportata di seguito per accedere alla pagina di aggiornament
 
     ??? "macOS"
 
+        **Nota**: I passaggi seguenti usano come esempio l’interfaccia di macOS Big Sur 11. Per le altre versioni di macOS, seleziona la tua versione sul sito del [supporto Apple](https://support.apple.com/guide/mac-help/mh11939/mac){target="_blank"} per visualizzare le istruzioni.
+
         1. Fai clic sull'icona **Apple** nell'angolo in alto a sinistra dello schermo e seleziona **System Preferences**.
 
             ![macos system preferences](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/macos_system_preferences.png){class="glboxshadow"}
@@ -89,6 +91,20 @@ Segui la procedura riportata di seguito per accedere alla pagina di aggiornament
         4. Inserisci **IPv4 Address** come `192.168.1.2`, **Subnet Mask** come `255.255.255.0`, **Router** come `192.168.1.1`, quindi fai clic sul pulsante Apply in basso a destra.
 
             ![macos ip manually](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/macos_ip_manually_2.png){class="glboxshadow"}
+
+    ??? "Linux"
+
+        I passaggi seguenti usano come esempio Ubuntu 24.04 LTS Desktop.
+
+        1. Apri **Settings** -> **Network** e fai clic sull’icona dell’ingranaggio accanto alla connessione **Wired**.
+
+            ![linux ip manually 1](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/linux_ip_manually_1.png){class="glboxshadow"}
+
+        2. Seleziona la scheda **IPv4** e imposta **IPv4 Method** su **Manual**. In **Addresses**, imposta **Address** su `192.168.1.2` e **Netmask** su `255.255.255.0`.
+
+            ![linux ip manually 2](https://static.gl-inet.com/docs/router/en/4/faq/upgrade_uboot_version/linux_ip_manually_2.png){class="glboxshadow"}
+
+        3. Fai clic su **Apply**, poi disattiva e riattiva la connessione cablata per applicare le modifiche.
 
 4. **Usa Google Chrome o Microsoft Edge per visitare `http://192.168.1.1/uboot.html`**. Assicurati di inserire l'URL completo per evitare suggerimenti memorizzati nella cache che portano all'indirizzo sbagliato.
 

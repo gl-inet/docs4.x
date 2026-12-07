@@ -20,7 +20,9 @@
 
 **Спосіб 2. Оновлення через SSH**
 
-Розглянемо оновлення на прикладі модуля RM520N.
+У наведених нижче командах як приклад використано пакет прошивки для модуля RM520N.
+
+**Примітка**: Перш ніж виконувати ці команди, знайдіть прошивку для свого модуля в розділі [Завантаження прошивки для модулів Quectel](#quectel-module-firmware-download). Замініть у командах адресу завантаження, назву ZIP-файлу та шлях до розпакованої папки на відповідні значення для пакета прошивки, який ви хочете встановити.
 
 1. Увійдіть до маршрутизатора через SSH за [цією інструкцією](ssh_log_in_to_the_router.md).
 
@@ -117,7 +119,7 @@
     ```
     ![Перевірка версії модуля](https://static.gl-inet.com/docs/router/en/4/tutorials/upgrade_quectel_module_software/other_model/check_module_version.png){class="glboxshadow"}
 
-## Посилання для завантаження прошивки модуля Quectel {#quectel-module-firmware-download-url}
+## Завантаження прошивки для модулів Quectel {#quectel-module-firmware-download}
 
 EP06-A: [https://fw.gl-inet.com/download/EP06A-modem-firmware/EP06ALAR02A08M4G_01.009.01.009.zip](https://fw.gl-inet.com/download/EP06A-modem-firmware/EP06ALAR02A08M4G_01.009.01.009.zip)
 
@@ -125,7 +127,7 @@ EP06-E: [https://fw.gl-inet.com/download/EP06E-modem-firmware/EP06ELAR04A22M4G.z
 
 EM060K: [https://fw.gl-inet.com/download/EM060K-modem-firmware/EM060KGLAAR01A12M2GA.zip](https://fw.gl-inet.com/download/EM060K-modem-firmware/EM060KGLAAR01A12M2GA.zip)
 
-RM520N-GL_AA: [https://fw.gl-inet.com/download/RM520GL-modem_firmware/RM520NGLAAR03A04M4G_01.202.01.202.zip](https://fw.gl-inet.com/download/RM520GL-modem_firmware/RM520NGLAAR03A04M4G_01.202.01.202.zip)
+RM520N-GL_AA: [https://fw.gl-inet.com/tools/quectel_tool/RM520NGLAAR03A03M4G_A0.305.A0.305.zip](https://fw.gl-inet.com/tools/quectel_tool/RM520NGLAAR03A03M4G_A0.305.A0.305.zip)
 
 ---
 

@@ -1,6 +1,6 @@
 # Configurer le client WireGuard sur les routeurs GL.iNet {#set-up-wireguard-client-on-glinet-routers}
 
-Le contenu de cette page est basé sur le micrologiciel v4.6 et les versions antérieures. Si votre appareil utilise une autre version, utilisez le sélecteur ci-dessous pour afficher le guide correspondant.
+Cette page s’applique au firmware v4.6 et aux versions antérieures. Si votre appareil utilise une autre version, utilisez le sélecteur ci-dessous pour afficher le guide correspondant.
 
 <div class="gl-link-select" data-label="Version du micrologiciel" data-placeholder="Micrologiciel v4.6 et versions antérieures" markdown="1">
 

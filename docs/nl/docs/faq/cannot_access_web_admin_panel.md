@@ -110,7 +110,7 @@ Follow the steps below to check the router's IP address.
 
     Sommige smartphones verbreken de wifi wanneer de router geen internet heeft en gebruiken mobiele data. Na verbreking kun je het webbeheerpaneel niet openen.
 
-5. If above steps failed, try [Reset](repair_network_or_reset_firmware.md#reset-to-factory) the router to factory default.
+5. Als de stappen hierboven het probleem niet oplossen, probeer dan [de fabrieksinstellingen te herstellen](repair_network_or_reset_firmware.md#factory-reset).
 
 6. Als de reset niet werkt, probeer je [herstel via U-Boot](debrick.md).
 

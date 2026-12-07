@@ -1,6 +1,6 @@
 # Wireless {#wireless}
 
-Treść tej strony dotyczy wersji firmware v4.9 i nowszych. Jeśli urządzenie używa innej wersji firmware, użyj poniższego selektora, aby przejść do odpowiedniego przewodnika.
+Ta strona dotyczy firmware w wersji v4.9 i nowszych. Jeśli urządzenie używa innej wersji firmware, użyj poniższego selektora, aby przejść do odpowiedniego przewodnika.
 
 <div class="gl-link-select" data-label="Wersja firmware" data-placeholder="Firmware v4.9 i nowsze" markdown="1">
 

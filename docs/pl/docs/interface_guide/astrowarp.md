@@ -1,12 +1,10 @@
 # AstroWarp {#astrowarp}
 
-**Uwaga**: ten przewodnik dotyczy nowej wersji AstroWarp. W firmware v4.11 (v4.10 w przypadku GL-MG1300) nazwa tej funkcji została zmieniona na [GoodPAS](./goodpas.md).
-
-Nowa wersja AstroWarp jest zintegrowana z SDK routerów GL.iNet. Korzysta z protokołu AmneziaWG z wbudowanym maskowaniem ruchu, zapewniając stabilne i bezpieczne połączenia dla niezawodnego zdalnego dostępu w dowolnym miejscu i czasie.
+Ten przewodnik dotyczy nowej wersji AstroWarp, zintegrowanej z SDK routerów GL.iNet. Ta wersja korzysta z protokołu AmneziaWG z wbudowanym maskowaniem ruchu, zapewniając stabilne i bezpieczne połączenia dla niezawodnego zdalnego dostępu w dowolnym miejscu i czasie.
 
 Ta funkcja umożliwia płynny zdalny dostęp do sieci domowej. Urządzenia można bezpośrednio skonfigurować i sparować w webowym panelu administracyjnym za pomocą dynamicznego kodu dostępu, dzięki czemu bez rejestracji i logowania w kilka sekund zestawisz bezpieczne połączenie między routerem podróżnym a siecią domową.
 
-Starsza wersja AstroWarp, choć nadal widoczna w webowym panelu administracyjnym, opierała się na osobnej platformie AstroWarp do zestawiania zdalnych połączeń sieciowych. Kliknij [tutaj](https://docs.astrowarp.net/){target="_blank"}, aby wyświetlić dokumentację starszej wersji AstroWarp.
+Wcześniejsza wersja AstroWarp była widoczna w panelu administracyjnym, ale do nawiązywania połączeń zdalnych wykorzystywała oddzielną platformę AstroWarp. Informacje o tej wersji znajdziesz w [dokumentacji AstroWarp](https://docs.astrowarp.net/){target="_blank"}.
 
 **Uwaga:**
 
@@ -16,6 +14,8 @@ Starsza wersja AstroWarp, choć nadal widoczna w webowym panelu administracyjnym
 3. Po włączeniu AstroWarp ma najwyższy priorytet routingu i nie może być łączony kaskadowo z klientem VPN.
 
     Na przykład, jeśli router A i router B utworzą sieć AstroWarp, w której router B jest węzłem wyjściowym, ruch przekazywany przez AstroWarp będzie wychodził do Internetu przez publiczny adres IP WAN routera B, nawet gdy na routerze B jest włączony klient VPN. Ten ruch nie będzie przekazywany przez tunel klienta VPN routera B.
+
+4. W firmware v4.11 (v4.10 w przypadku GL-MG1300) nazwa tej funkcji została zmieniona na [GoodPAS](./goodpas.md).
 
 ## Obsługiwane modele {#supported-models}
 

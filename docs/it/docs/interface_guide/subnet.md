@@ -1,6 +1,13 @@
 # Sottorete {#subnet}
 
-**Nota**: Questa pagina è attualmente disponibile su Flint 4 (GL-BE14000) e verrà distribuita ad altri modelli con il firmware v4.10.
+**Nota**: La pagina Subnet è disponibile su Flint 4 (GL-BE14000) con il firmware v4.9 ed è stata estesa ad altri modelli con il firmware v4.10. Se il dispositivo usa una versione diversa, seleziona la guida corrispondente qui sotto.
+
+<div class="gl-link-select" data-label="Versione del firmware" data-placeholder="Firmware v4.10" markdown="1">
+
+- [Firmware v4.9 e versioni precedenti](lan.md)
+- [Firmware v4.11 e versioni successive](lan_4.11.md)
+
+</div>
 
 ---
 

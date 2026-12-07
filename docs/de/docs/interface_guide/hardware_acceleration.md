@@ -1,6 +1,6 @@
 # Hardware-Beschleunigung {#hardware-acceleration}
 
-**Hinweis**: Diese Anleitung gilt für Firmware v4.2 und früher. Für neuere Versionen lesen Sie bitte [Network Acceleration](network_acceleration.md). 
+**Hinweis**: Diese Anleitung gilt für Firmware v4.2 und früher. Informationen zu neueren Firmwareversionen finden Sie unter [Netzwerkbeschleunigung](network_acceleration.md).
 
 ---
 

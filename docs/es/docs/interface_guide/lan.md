@@ -1,9 +1,10 @@
 # LAN {#lan}
 
-**Nota:** Esta página se basa en la versión v4.9 del firmware y anteriores. Si el dispositivo utiliza otra versión, seleccione la guía correspondiente a continuación.
+**Nota**: El contenido de esta página se aplica al firmware v4.9 y anteriores. Si su dispositivo ejecuta otra versión de firmware, use el selector siguiente para abrir la guía correspondiente.
 
 <div class="gl-link-select" data-label="Versión del firmware" data-placeholder="Firmware v4.9 y anteriores" markdown="1">
 
+- [Firmware v4.10](subnet.md)
 - [Firmware v4.11 y posteriores](lan_4.11.md)
 
 </div>

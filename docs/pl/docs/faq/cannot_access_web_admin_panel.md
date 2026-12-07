@@ -110,7 +110,7 @@ Wykonaj poniższe kroki, aby sprawdzić adres IP routera.
 
     Niektóre smartfony rozłączają się z Wi-Fi routera i przełączają na transmisję danych, gdy wykryją, że router nie ma dostępu do Internetu. Po rozłączeniu z routerem dostęp do web Admin Panel nie będzie możliwy.
 
-5. Jeśli powyższe kroki nie pomogły, spróbuj [zresetować](repair_network_or_reset_firmware.md#reset-to-factory) router do ustawień fabrycznych.
+5. Jeśli powyższe kroki nie pomogły, spróbuj [zresetować](repair_network_or_reset_firmware.md#factory-reset) router do ustawień fabrycznych.
 
 6. Jeśli reset nie pomoże, spróbuj opcji [Unbrick via U-Boot](debrick.md).
 

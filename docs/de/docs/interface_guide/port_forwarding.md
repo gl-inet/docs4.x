@@ -1,6 +1,6 @@
 # Port Forwarding {#port-forwarding}
 
-**Hinweis**: Diese Anleitung gilt für Firmware v4.6 und höher. Für frühere Versionen lesen Sie bitte [Firewall](firewall.md).
+**Hinweis**: Diese Anleitung gilt ab Firmware v4.6. Informationen zu früheren Firmwareversionen finden Sie unter [Firewall](firewall.md).
 
 ---
 

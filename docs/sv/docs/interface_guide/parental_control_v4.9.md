@@ -1,6 +1,12 @@
-# Parental Control (Firmware v4.9) {#parental-control-firmware-v49}
+# Föräldrakontroll {#parental-control}
 
-**Obs!** Guiden gäller firmware v4.9 och senare. För tidigare versioner, klicka [här](parental_control.md).
+Den här sidan gäller firmware v4.9 och senare. Om enheten använder en annan firmwareversion väljer du rätt guide i listan nedan.
+
+<div class="gl-link-select" data-label="Firmwareversion" data-placeholder="Firmware v4.9 och senare" markdown="1">
+
+- [Firmware v4.8 och tidigare](parental_control.md)
+
+</div>
 
 ---
 

@@ -1,13 +1,10 @@
 # AstroWarp {#astrowarp}
 
-**Opmerking**: deze handleiding geldt voor de nieuwe versie van AstroWarp. De functie is in firmware v4.11, of v4.10 voor GL-MG1300, hernoemd naar [GoodPAS](./goodpas.md).
-
-
-De nieuwe AstroWarp is geïntegreerd in de GL.iNet-router-SDK. De functie gebruikt het AmneziaWG-protocol met ingebouwde verkeersobfuscatie en biedt stabiele, veilige verbindingen voor betrouwbare externe toegang, altijd en overal.
+Deze handleiding geldt voor de nieuwe versie van AstroWarp, die in de SDK van GL.iNet-routers is geïntegreerd. Deze versie gebruikt het AmneziaWG-protocol met ingebouwde verkeersobfuscatie en biedt stabiele, veilige verbindingen voor betrouwbare externe toegang, altijd en overal.
 
 Deze functie biedt naadloze externe toegang tot je thuisnetwerk. Je kunt apparaten rechtstreeks via een dynamische toegangscode in het webbeheerpaneel instellen en koppelen. Zo breng je binnen enkele seconden een beveiligde verbinding tussen je reisrouter en thuisnetwerk tot stand, zonder registratie of aanmelding.
 
-De oudere AstroWarp, die nog zichtbaar is in het webbeheerpaneel, gebruikte een afzonderlijk AstroWarp-platform om externe netwerkverbindingen tot stand te brengen. Klik [hier](https://docs.astrowarp.net/){target="_blank"} voor de documentatie van de oudere AstroWarp.
+De eerdere versie van AstroWarp was zichtbaar in het webbeheerpaneel, maar gebruikte een zelfstandig AstroWarp-platform om externe netwerkverbindingen tot stand te brengen. Raadpleeg de [AstroWarp-documentatie](https://docs.astrowarp.net/){target="_blank"} voor informatie over die versie.
 
 **Note:**
 
@@ -18,6 +15,8 @@ De oudere AstroWarp, die nog zichtbaar is in het webbeheerpaneel, gebruikte een 
 3. Wanneer AstroWarp is ingeschakeld, heeft het de hoogste routeringsprioriteit en kan het niet met VPN Client worden gecascadeerd.
 
     Als Router A en Router B bijvoorbeeld een AstroWarp-netwerk tot stand brengen met Router B als exit node, verlaat via AstroWarp doorgestuurd verkeer het netwerk via het openbare WAN-IP-adres van Router B, ook wanneer VPN Client op Router B is ingeschakeld. Dit verkeer wordt niet via de VPN Client-tunnel van Router B doorgestuurd.
+
+4. De functie is in firmware v4.11 hernoemd naar [GoodPAS](./goodpas.md), en in v4.10 voor GL-MG1300.
 
 ## Ondersteunde modellen {#supported-models}
 

@@ -467,6 +467,7 @@ nav:
       - Nicht-VPN-Datenverkehr blockieren: faq/block_non_vpn_traffic.md
       - VPN Kill Switch: faq/block_non_vpn_traffic.md
       - TCP oder UDP: faq/openvpn_tcp_udp.md
+      - OpenVPN DCO: faq/openvpn_dco.md
       - AmneziaWG-Verschleierung: faq/amneziawg_obfuscation.md
       - Keine Verbindung zu einem verschleierten WireGuard-Server möglich: faq/cannot_connect_to_obfuscated_wireguard_server.md
       - Muss ich Ethernet WAN bei Verwendung eines VPN konfigurieren?: faq/do_i_have_to_configure_ethernet_wan_when_using_vpn.md

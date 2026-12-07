@@ -697,7 +697,7 @@ Si le fournisseur auquel vous êtes abonné n'est pas listé ci-dessous, veuille
 ??? "VPN Unlimited(KeepSolid)"
     ### VPN Unlimited(KeepSolid) {#vpn-unlimitedkeepsolid}
 
-    [Site officiel](https://keepsolid.g2afse.com/click?pid=270&offer_id=7){target="_blank"}
+    [Site officiel](https://www.vpnunlimited.com/){target="_blank"}
 
     Informations extraites des [instructions officielles de VPN unlimited](https://www.vpnunlimitedapp.com/en/info/manuals/how-to-manually-create-vpn-conf){target="_blank"}
 

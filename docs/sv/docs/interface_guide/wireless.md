@@ -1,8 +1,8 @@
 # Wireless {#wireless}
 
-Innehållet bygger på firmware v4.9 och senare. Om enheten kör en annan version använder du väljaren nedan.
+Den här sidan gäller firmware v4.9 och senare. Om enheten kör en annan version använder du väljaren nedan.
 
-<div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.9 and above" markdown="1">
+<div class="gl-link-select" data-label="Firmwareversion" data-placeholder="Firmware v4.9 och senare" markdown="1">
 
 - [Firmware v4.8 and earlier](wireless_v4.8.md)
 

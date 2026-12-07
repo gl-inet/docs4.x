@@ -70,7 +70,7 @@ The commands below use an RM520N firmware package as an example.
 
 Take the upgrade of the EM060K module as an example.
 
-1. Prepare a USB flash drive. Download the corresponding module firmware from the bottom of this tutorial, extract the ZIP file, and place the extracted firmware folder in the root directory of the USB drive.
+1. Prepare a USB flash drive. Download the corresponding module firmware from the bottom of this tutorial, then extract the ZIP file to the root directory of the USB drive.
 
 2. Plug the USB flash drive into your router. Then refer to [this link](ssh_log_in_to_the_router.md) to SSH log in to your router.
 

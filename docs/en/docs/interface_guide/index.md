@@ -16,6 +16,10 @@ Learn how to use our devices and add-on features with our step-by-step guides.
 * [How to connect to the Internet via USB tethering](internet_tethering.md)
 * [How to connect to the Internet via Cellular](internet_cellular_v4.10.md)
 
+## DNS {#dns}
+
+* [DNS (firmware v4.11 and later)](dns_v4.11.md)
+
 ## Wireless {#wireless}
 
 * [Wireless](wireless.md)
@@ -32,7 +36,7 @@ Learn how to use our devices and add-on features with our step-by-step guides.
 
 * [GL.iNet Account](glinet_account.md)
 * [GoodCloud](cloud.md) - the official cloud service.
-* [GoodPAS](goodpas.md)
+* [GoodPAS](goodpas_4.11.md)
 * [AstroWarp](astrowarp.md)
 
 ## VPN {#vpn}
@@ -51,11 +55,11 @@ Learn how to use our devices and add-on features with our step-by-step guides.
 * [Port Forwarding](port_forwarding.md)
 * [Multi-WAN](multi-wan.md) - enables failover to another Internet connection or simultaneous use of multiple interfaces to increase total bandwidth.
 * [Subnet](subnet.md)
-* [LAN](lan.md)
+* [LAN](lan_4.11.md)
 * [Guest Network](guest_network.md)
 * [IoT Network](iot_network.md)
 * [DNS](dns.md)
-* [Ethernet Port](ethernet_port.md)
+* [Ethernet Port](ethernet_port_v4.10.md)
 * [IPv6](ipv6.md)
 * [MAC Address](mac_address.md)
 * [IGMP Snooping](igmp_snooping.md) - to use the multicast function on the router.

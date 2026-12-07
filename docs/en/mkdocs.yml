@@ -553,6 +553,8 @@ nav:
       - Repeater: interface_guide/internet_repeater.md
       - Tethering: interface_guide/internet_tethering.md
       - Cellular: interface_guide/internet_cellular_v4.10.md
+    - DNS:
+      - DNS: interface_guide/dns_v4.11.md
     - Wireless:
       - Wireless: interface_guide/wireless.md
     - Mesh:
@@ -562,7 +564,7 @@ nav:
     - Cloud Services:
       - GL.iNet Account: interface_guide/glinet_account.md
       - GoodCloud: interface_guide/cloud.md
-      - GoodPAS: interface_guide/goodpas.md
+      - GoodPAS: interface_guide/goodpas_4.11.md
       - AstroWarp: interface_guide/astrowarp.md
     - VPN:
       - VPN Dashboard: interface_guide/vpn_dashboard.md
@@ -577,11 +579,11 @@ nav:
       - Port Forwarding: interface_guide/port_forwarding.md
       - Multi-WAN: interface_guide/multi-wan.md  
       - Subnet: interface_guide/subnet.md
-      - LAN: interface_guide/lan.md
+      - LAN: interface_guide/lan_4.11.md
       - Guest Network: interface_guide/guest_network.md
       - IoT Network: interface_guide/iot_network.md
       - DNS: interface_guide/dns.md
-      - Ethernet Port: interface_guide/ethernet_port.md
+      - Ethernet Port: interface_guide/ethernet_port_v4.10.md
       - IPv6: interface_guide/ipv6.md
       - MAC Address: interface_guide/mac_address.md
       - IGMP Snooping: interface_guide/igmp_snooping.md

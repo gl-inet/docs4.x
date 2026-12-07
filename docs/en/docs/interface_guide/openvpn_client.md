@@ -16,7 +16,7 @@ You can set up an OpenVPN client via the web admin panel or [mobile app](../faq/
 
 ---
 
-In the web Admin Panel, navigate to **VPN** -> **OpenVPN Client**. 
+In the web Admin Panel, navigate to **VPN** -> **VPN Client Profile**, and select the **OpenVPN** tab.
 
 If you have a NordVPN subscription, click **NordVPN** to log in; otherwise, click **Add Manually** to upload the OpenVPN configuration files.
 
@@ -40,13 +40,13 @@ NordVPN quick setup is integrated into the admin panel of GL.iNet routers. You c
 
     ![nordvpn service credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nord_service_credentials.jpg){class="glboxshadow"}
 
-2. Log in to your router's web admin panel, and go to **VPN** -> **OpenVPN Client** -> **NordVPN**. 
+2. Log in to your router's web admin panel, and go to **VPN** -> **VPN Client Profile**. Select the **OpenVPN** tab and choose **NordVPN**.
 
     Input the **service credentials** obtained in step 1 (Note: The service credentials is **NOT** your login account email and password), then click **Save and Continue**.
    
     ![input nordvpn service credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn1.png){class="glboxshadow"}
 
-3. Select protocol, max server count of each location and locations, then click **Apply**.
+3. Select protocol, max server count of each location and locations. You can also select **Show only selected item** to check your selected locations. Then click **Apply**.
 
     ![select nordvpn servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn2.png){class="glboxshadow"}
 
@@ -70,19 +70,37 @@ NordVPN quick setup is integrated into the admin panel of GL.iNet routers. You c
 
     You can click **Update Servers** to obtain the latest available server list, avoiding connection failures caused by server maintenance or shutdown.
 
-    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn7.png){class="glboxshadow"}
+    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn6.png){class="glboxshadow"}
 
 7. Edit credentials.
 
-    Click the gear icon to edit your login credentials.
+    Click the gear icon and select **Modify Authentication Information**.
 
-    ![nordvpn edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8.png){class="glboxshadow"}
+    ![nordvpn edit credentials 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn7-1.png){class="glboxshadow"}
+ 
+    ![nordvpn edit credentials 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn7-2.png){class="glboxshadow"}
+
+    You can edit your NordVPN service credentials here.
+
+    ![nordvpn edit credentials 3](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn7-3.png){class="glboxshadow"}
 
 8. Delete all files.
 
-    You can click **Delete All** to delete all configuration files with one click.
+    Click the gear icon and select **Delete Configurations** to enter selection mode.
 
-    ![nordvpn delete all](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn9.png){class="glboxshadow"}
+    ![nordvpn delete all 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-1.png){class="glboxshadow"}
+
+    ![nordvpn delete all 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-2.png){class="glboxshadow"}
+
+    Select the checkbox in the table header, then click **Delete** at the bottom of the page to delete all configuration files.
+
+    ![nordvpn delete all 3](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-3.png){class="glboxshadow"}
+
+9. Log out.
+
+    Click the gear icon and select **Logout** to log out of your NordVPN account.
+
+    ![logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/logout.png){class="glboxshadow"}
 
 ## Set Up OpenVPN Client Manually (for other providers) {#set-up-openvpn-client-manually-for-other-providers}
 

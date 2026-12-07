@@ -309,6 +309,32 @@ In de lijst Notifications kun je gemaakte waarschuwingsregels bekijken. Individu
 
 ![notifications 6](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/notifications6.png){class="glboxshadow"}
 
+## Firmware bijwerken {#upgrade-firmware}
+
+**Opmerking**:
+
+1. Standaard firmware-updates zijn alleen beschikbaar voor persoonlijke GoodCloud-accounts die geen deel uitmaken van een organisatie. Als de firmware van je apparaat verouderd is maar er geen updates verschijnen, verlaat dan de organisatie en controleer opnieuw. Je account wordt dan uit de organisatie verwijderd. Je hebt een nieuwe uitnodiging nodig om opnieuw lid te worden.
+
+2. Je kunt updatetaken indienen terwijl gekoppelde apparaten offline zijn. Ongeplande updates worden uitgevoerd zodra de apparaten online komen. Geplande updates worden op het opgegeven tijdstip uitgevoerd als de apparaten online zijn. Anders worden ze uitgevoerd zodra de apparaten weer online komen. Je hoeft de taken niet opnieuw in te dienen.
+
+Je kunt de firmware van aan GoodCloud gekoppelde apparaten afzonderlijk of in batches bijwerken.
+
+Ga in [GoodCloud](https://www.goodcloud.xyz){target="_blank"} naar **Devices** -> **Bound Devices**. Naast de firmwareversie van apparaten waarvoor een update beschikbaar is, verschijnt een updatepictogram met een rode stip.
+
+![upgrade firmware 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-1.png){class="glboxshadow"}
+
+Selecteer de apparaten die je wilt bijwerken, klik op **Settings** en selecteer **Upgrade Firmware**.
+
+![upgrade firmware 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-2.png){class="glboxshadow"}
+
+Selecteer in het pop-upvenster voor elke taak een **Target Version**. Schakel **Scheduled Running** in en stel het uitvoeringstijdstip in om de update in te plannen. Klik vervolgens op **Next**.
+
+![upgrade firmware 3](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-3.png){class="glboxshadow" width=700}
+
+Controleer de geselecteerde apparaten en firmwareversies en klik op **Apply**.
+
+![upgrade firmware 4](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-4.png){class="glboxshadow" width=700}
+
 ## Site to Site {#site-to-site}
 
 Raadpleeg [GoodCloud Site to Site](../tutorials/goodcloud_site_to_site.md).
@@ -351,7 +377,7 @@ Als je het apparaat niet meer met het cloudplatform wilt verbinden, kun je de cl
 
     ![disabled cloud 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/disabled_cloud.png){class="glboxshadow"}
 
-??? "Voor firmware v4.7 of hoger"
+??? "Voor firmware v4.7 tot en met v4.9"
 
     Meld je aan bij het webbeheerpaneel en klik rechtsboven op het cloudpictogram. Klik in het pop-upvenster **Cloud Service** op het tandwielpictogram en selecteer **Disable**.
 
@@ -360,6 +386,16 @@ Als je het apparaat niet meer met het cloudplatform wilt verbinden, kun je de cl
     Na uitschakeling wordt de interface als volgt weergegeven.
 
     ![disabled cloud 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/disabled_cloud_2.png){class="glboxshadow"}
+
+??? "Voor firmware v4.10 en hoger"
+
+    Meld je aan bij het webbeheerpaneel van je router en klik rechtsboven op het wolkpictogram. De pagina **GL.iNet Account** wordt geopend.
+
+    ![disable cloud 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/4.10_disable_cloud_1.png){class="glboxshadow"}
+
+    Klik op **Unbind** om de router van je account los te koppelen. De cloudservice wordt automatisch uitgeschakeld.
+
+    ![disable cloud 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/4.10_disable_cloud_2.png){class="glboxshadow"}
 
 ## Account verwijderen {#delete-account}
 

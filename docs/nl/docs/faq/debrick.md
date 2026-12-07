@@ -6,13 +6,17 @@ Als je router door een eigen aanpassing of verkeerde firmware niet meer toeganke
 
 ---
 
-## Preparation {#preparation}
+## Voorbereiding {#preparation}
 
-Gebruik een computer met een Ethernetpoort. Als deze ontbreekt, heb je een USB-Ethernetadapter nodig.
+Je hebt het volgende nodig.
 
-**Note**: GL-E5800 (Mudi 7) currently does not support firmware flashing via U-Boot.
+- Een computer of laptop met een Ethernetpoort. Als je computer geen Ethernetpoort heeft, heb je ook een USB-Ethernetadapter nodig.
+- Een Ethernetkabel.
+- Een pinnetje of paperclip (optioneel). Je hebt dit mogelijk nodig om de verzonken Reset-knop in te drukken.
 
-## Unbrick Steps {#unbrick-steps}
+**Opmerking**: Op de GL-E5800 (Mudi 7) kun je de firmware momenteel niet installeren via U-Boot.
+
+## Router herstellen {#unbrick-steps}
 
 Bekijk de video of volg de onderstaande procedure om de U-Boot Web UI te openen en de firmware opnieuw te installeren.
 
@@ -20,23 +24,21 @@ Bekijk de video of volg de onderstaande procedure om de U-Boot Web UI te openen 
 
 <small>De stappen voor herinstallatie via U-Boot zijn vrijwel gelijk. De video gebruikt Mudi/Mudi V2 als voorbeeld. Volg voor andere modellen de onderstaande procedure.</small>
 
-1. Download U-Boot firmware [here](https://dl.gl-inet.com/){target="_blank"} to your computer.
+1. Download de U-Boot-firmware van het [firmwaredownloadcentrum voor routers](https://dl.gl-inet.com/){target="_blank"} naar je computer.
 
     Sommige modellen hebben twee firmwarevarianten. Download de firmware die compatibel is met U-Boot.
 
-2. Schakel de router uit. Sluit een computer aan op de **Ethernet LAN port** en laat alle andere poorten ongebruikt.
+2. Koppel de voeding van de router los. Sluit een computer aan op de **Ethernet-LAN-poort** van de router en sluit niets aan op de overige poorten.
 
     !!! note
 
         Bij sommige modellen kan één LAN-poort als WAN worden gebruikt. Gebruik die poort niet voor de firmware-installatie. Gebruik op GL-MT6000 (Flint 2) bijvoorbeeld LAN 2, LAN 3 of LAN 4 in plaats van LAN 1.
 
-3. Houd de Reset-knop stevig ingedrukt terwijl je **tegelijk de router inschakelt**. Zonder aan-uitknop wordt de router automatisch ingeschakeld wanneer je de voeding aansluit.
+3. Houd de Reset-knop stevig ingedrukt **terwijl je de router inschakelt**. **Laat de Reset-knop los zodra je het signaal voor jouw model ziet.** Als je router een touchscreen heeft, laat je de knop pas los als op het scherm wordt aangegeven dat dit kan.
 
-    Wacht tot de led enkele keren in een vast patroon knippert. Laat de Reset-knop pas los **nadat** het patroon verandert.
+    !!! note "Signalen voor het loslaten van de Reset-knop per model"
 
-    !!! note "LED Flashing Patterns by Device Model"
-
-        **Opmerking:** hetzelfde routermodel kan per productiebatch andere ledkleuren of knipperpatronen hebben. Dit beïnvloedt U-Boot-herstel niet. Let op de verandering van het knipperpatroon.
+        Exemplaren van hetzelfde routermodel uit verschillende productiebatches kunnen andere ledkleuren of knipperpatronen hebben. Dit heeft geen invloed op het herstel via U-Boot. Let op de verandering van het knipperpatroon.
 
         - Voor **GL-MT6000 (Fortify)**: de blauwe led knippert 6 keer en brandt daarna continu wit.
 
@@ -118,7 +120,7 @@ Bekijk de video of volg de onderstaande procedure om de U-Boot Web UI te openen 
 
         2. Right click **Local Area Connection** -> **Properties**.
 
-        3. Click **Internet Protocol Version 4 (TCP/IPv4)** -> **Properties**.
+        3. Klik op **Internet Protocol Version 4 (TCP/IPv4)** -> **Properties**.
 
         4. Set the **IP address** to `192.168.1.2` manually.
 
@@ -126,7 +128,7 @@ Bekijk de video of volg de onderstaande procedure om de U-Boot Web UI te openen 
 
             ![ipv4 properties](https://static.gl-inet.com/docs/router/en/4/faq/debrick/set_ip.jpg){class="glboxshadow"}
 
-        6. Click the **OK** button.
+        6. Klik op **OK**.
 
     ??? "Windows 11"
 
@@ -154,17 +156,17 @@ Bekijk de video of volg de onderstaande procedure om de U-Boot Web UI te openen 
 
         8. Specify the **Subnet mask** as **255.255.255.0**.
 
-        9. Click the **Save** button.
+        9. Klik op **Save**.
 
     ??? "macOS"
 
-        **Opmerking:** De volgende stappen gebruiken de interface van macOS Big Sur 11 als voorbeeld. Selecteer je macOS-versie op [Apple Support](https://support.apple.com/guide/mac-help/mh11939/mac){target="blank"} om de bijbehorende instructies te bekijken.
+        **Opmerking:** De volgende stappen gebruiken de interface van macOS Big Sur 11 als voorbeeld. Selecteer je macOS-versie op [Apple Support](https://support.apple.com/guide/mac-help/mh11939/mac){target="_blank"} om de bijbehorende instructies te bekijken.
 
         1. Klik linksboven op het **Apple**-pictogram en selecteer **System Preferences**.
 
             ![macos system preferences](https://static.gl-inet.com/docs/router/en/4/faq/debrick/macos_system_preferences.png){class="glboxshadow"}
 
-        2. Click **Network**.
+        2. Klik op **Network**.
 
             ![macos system preferences network](https://static.gl-inet.com/docs/router/en/4/faq/debrick/macos_system_preferences_network.png){class="glboxshadow"}
 
@@ -176,9 +178,23 @@ Bekijk de video of volg de onderstaande procedure om de U-Boot Web UI te openen 
 
             ![macos ip manually](https://static.gl-inet.com/docs/router/en/4/faq/debrick/macos_ip_manually_2.png){class="glboxshadow"}
 
+    ??? "Linux"
+
+        In de volgende stappen wordt Ubuntu 24.04 LTS Desktop als voorbeeld gebruikt.
+
+        1. Open **Settings** -> **Network** en klik op het tandwiel naast de verbinding **Wired**.
+
+            ![linux ip manually 1](https://static.gl-inet.com/docs/router/en/4/faq/debrick/linux_ip_manually_1.png){class="glboxshadow"}
+
+        2. Selecteer het tabblad **IPv4** en stel **IPv4 Method** in op **Manual**. Stel onder **Addresses** het veld **Address** in op `192.168.1.2` en **Netmask** op `255.255.255.0`.
+
+            ![linux ip manually 2](https://static.gl-inet.com/docs/router/en/4/faq/debrick/linux_ip_manually_2.png){class="glboxshadow"}
+
+        3. Klik op **Apply**. Schakel daarna de bekabelde verbinding uit en weer in om de wijzigingen toe te passen.
+
 5. Open **http://192.168.1.1** in je webbrowser. Dit is de U-Boot Web UI.
 
-    ![Uboot web ui](https://static.gl-inet.com/docs/router/en/4/faq/debrick/uboot_ui.png){class="glboxshadow" width="700"}
+    ![Uboot web ui](https://static.gl-inet.com/docs/router/en/4/faq/debrick/uboot_ui.png){class="glboxshadow"}
 
     !!! Note
 
@@ -188,13 +204,15 @@ Bekijk de video of volg de onderstaande procedure om de U-Boot Web UI te openen 
 
 6. Klik op **Choose file**, selecteer het firmwarebestand en klik op **Update firmware**.
 
-7. Wacht ongeveer 3 minuten. Schakel het apparaat tijdens de firmware-update niet uit.
+7. Wacht ongeveer 3 minuten. **Schakel het apparaat niet uit tijdens de firmware-update.** Na een geslaagde firmware-installatie start de router automatisch opnieuw op.
 
-    De router is gereed wanneer de led blauw blijft knipperen. Bij sommige mobiele modellen zijn zowel de Power- als Wi-Fi-led continu aan.
+    ![updating](https://static.gl-inet.com/docs/router/en/4/faq/debrick/updating.png){class="glboxshadow"}
 
-8. Zet de IP-instellingen uit stap 4 terug en verbind je computer met LAN of wifi van de router. Je kunt het webbeheerpaneel weer via **192.168.8.1** openen.
+    Raadpleeg na het opnieuw opstarten de handleiding over de [status van de ledindicatoren](led.md) voor jouw model.
 
-    **Opmerking:** mogelijk moet je de incognitomodus gebruiken of de browsercache en cookies verwijderen om de router te openen.
+8. Zet de IP-instellingen terug die je in stap 4 hebt gewijzigd. Sluit je computer met een Ethernetkabel aan op de LAN-poort van de router of maak verbinding via Wi-Fi. Je kunt het webbeheerpaneel van de router weer openen via **192.168.8.1**.
+
+    **Opmerking:** Mogelijk moet je een incognito- of InPrivate-venster openen of de browsercache en cookies wissen om toegang te krijgen tot de router.
 
 ---
 

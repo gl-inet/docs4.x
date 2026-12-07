@@ -1,6 +1,6 @@
-# Wireless (firmware v4.8 e precedenti) {#wireless-firmware-v48-and-earlier}
+# Wireless {#wireless}
 
-Il contenuto di questa pagina si basa sulla versione firmware v4.8.x e precedenti. Se il dispositivo usa una versione firmware diversa, usa il selettore seguente per passare alla guida corrispondente.
+Questa pagina si applica al firmware v4.8 e alle versioni precedenti. Se il dispositivo usa una versione firmware diversa, usa il selettore seguente per passare alla guida corrispondente.
 
 <div class="gl-link-select" data-label="Versione firmware" data-placeholder="Firmware v4.8 e precedenti" markdown="1">
 

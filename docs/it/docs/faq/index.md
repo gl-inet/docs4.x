@@ -53,6 +53,7 @@ Scopri come utilizzare i nostri dispositivi e come risolvere alcuni problemi com
 * [Come bloccare il traffico non VPN?](block_non_vpn_traffic.md)
 * [VPN Kill Switch](block_non_vpn_traffic.md)
 * [Per OpenVPN, quale protocollo dovrei scegliere: TCP o UDP?](openvpn_tcp_udp.md)
+* [Che cos’è OpenVPN DCO e come funziona sui router GL.iNet?](openvpn_dco.md)
 * [Offuscamento AmneziaWG sui router GL.iNet](amneziawg_obfuscation.md)
 * [Impossibile connettersi a un server WireGuard offuscato](cannot_connect_to_obfuscated_wireguard_server.md)
 * [Devo configurare Ethernet WAN quando uso la VPN?](do_i_have_to_configure_ethernet_wan_when_using_vpn.md)

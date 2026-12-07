@@ -1,6 +1,12 @@
-# Kindersicherung (Firmware v4.9) {#parental-control-firmware-v49}
+# Kindersicherung {#parental-control}
 
-**Hinweis**: Diese Anleitung gilt für Firmware v4.9 und höher. Für frühere Versionen klicken Sie bitte [hier](parental_control.md).
+Diese Seite gilt ab Firmware v4.9. Falls auf Ihrem Gerät eine andere Firmwareversion installiert ist, wählen Sie unten die passende Anleitung aus.
+
+<div class="gl-link-select" data-label="Firmwareversion" data-placeholder="Firmware v4.9 und neuer" markdown="1">
+
+- [Firmware v4.8 und früher](parental_control.md)
+
+</div>
 
 ---
 

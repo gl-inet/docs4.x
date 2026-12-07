@@ -158,7 +158,7 @@ We gebruiken StarVPN als voorbeeld.
 
     Volg vervolgens de onderstaande stappen om de VPN-client in te stellen.
 
-### De VPN-client instellen {#set-up-vpn-client_1}
+### De VPN-client instellen {#using-a-single-glinet-router-set-up-vpn-client}
 
 1. Meld je aan bij het webbeheerpaneel van de Brume 3.
 

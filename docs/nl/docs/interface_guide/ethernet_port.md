@@ -1,6 +1,6 @@
 # Ethernet Port {#ethernet-port}
 
-De inhoud van deze pagina is gebaseerd op firmwareversie v4.7-4.9. Als je apparaat een andere firmwareversie gebruikt, selecteer je hieronder de bijbehorende handleiding.
+Deze pagina geldt voor firmware van v4.7 tot en met v4.9. Als je apparaat een andere firmwareversie gebruikt, selecteer je hieronder de bijbehorende handleiding.
 
 <div class="gl-link-select" data-label="Firmwareversie" data-placeholder="Firmware v4.9 en ouder" markdown="1">
 

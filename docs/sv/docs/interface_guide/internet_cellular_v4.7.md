@@ -1,6 +1,6 @@
 # Anslut till internet via mobilnät (v4.7 och tidigare) {#connect-to-the-internet-via-cellular-v47-and-earlier}
 
-Innehållet bygger på firmware v4.7 och tidigare. Om enheten kör en annan version använder du väljaren nedan för att byta guide.
+Den här sidan gäller firmware v4.7 och tidigare. Om enheten kör en annan version använder du väljaren nedan för att byta guide.
 
 <div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.7 and earlier" markdown="1">
 

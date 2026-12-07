@@ -1,8 +1,6 @@
 # DNS {#dns}
 
-**Obs!** Innehållet på sidan bygger på firmware v4.10 och tidigare.
-
-Om enheten kör en annan firmwareversion använder du väljaren nedan för att byta till motsvarande guide.
+**Obs!** Den här sidan gäller firmware v4.10 och tidigare. Om enheten kör en annan firmwareversion använder du väljaren nedan för att byta till motsvarande guide.
 
 <div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.10 and earlier" markdown="1">
 

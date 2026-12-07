@@ -16,7 +16,7 @@ Po każdym kroku sprawdź, czy problem został rozwiązany. Jeśli tak, pomiń p
 
 5. Użyj innej przeglądarki (np. Chrome, Edge, Safari), aby przejść pod adres `192.168.8.1`. Jeśli proces przywracania zakończył się pomyślnie, zostaniesz przekierowany do przewodnika konfiguracji.
 
-6. Jeśli nadal nie możesz uzyskać dostępu do panelu administracyjnego WWW routera lub router nie działa prawidłowo, spróbuj przywrócić go do ustawień fabrycznych, korzystając z [tego przewodnika](repair_network_or_reset_firmware.md#reset-to-factory).
+6. Jeśli nadal nie możesz uzyskać dostępu do panelu administracyjnego WWW routera lub router nie działa prawidłowo, spróbuj przywrócić go do ustawień fabrycznych, korzystając z [tego przewodnika](repair_network_or_reset_firmware.md#factory-reset).
 
 ---
 

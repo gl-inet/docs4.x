@@ -2,7 +2,7 @@
 
 Diese Anleitung gilt für Firmware v4.5 und früher.
 
-Seit v4.6 wurde die Firewall-Seite aufgeteilt. Die Funktionen Port Forwarding und DMZ wurden auf die Seite [Portweiterleitung](port_forwarding.md) verschoben. Die Funktion Open Ports wurde auf die Seite [Sicherheit](security.md) verschoben.
+Ab Firmware v4.6 sind die Funktionen der Firewall-Seite auf zwei Seiten aufgeteilt. Portweiterleitung und DMZ finden Sie unter [Portweiterleitung](port_forwarding.md), offene Ports unter [Sicherheit](security.md).
 
 ---
 

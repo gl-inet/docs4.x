@@ -1,5 +1,9 @@
 # Przewodnik użytkownika {#user-guide}
 
+**Uwaga**: Aby pobrać pełny podręcznik użytkownika w formacie PDF do czytania offline, przejdź do strony [Do pobrania](../downloads/index.md) na górnym pasku nawigacyjnym i wybierz swój model, jeśli znajduje się na liście.
+
+---
+
 ## Routery podróżne i miniroutery {#travel-mini-router}
 
 <div class="gl-product-row">

@@ -4,6 +4,7 @@
 
 <div class="gl-link-select" data-label="Версія прошивки" data-placeholder="Прошивка v4.9 і попередні версії" markdown="1">
 
+- [Прошивка v4.10](subnet.md)
 - [Прошивка v4.11 і новіші версії](lan_4.11.md)
 
 </div>

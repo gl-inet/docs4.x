@@ -24,10 +24,14 @@ Sélectionnez les étapes correspondant au modèle de votre appareil.
 
     ![U Flash Drive Path](https://static.gl-inet.com/docs/router/en/4/tutorials/get_module_logs/E5800_u_flash_drive_path.png){class="glboxshadow"}
 
-2. Téléchargez le fichier de configuration cfg.
+2. Téléchargez le fichier de configuration cfg et ajustez la taille de la mémoire tampon.
 
     ```
     cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/4G_5G_2.cfg
+    ```
+
+    ```
+    echo 0x2000000> /sys/bus/coresight/devices/coresight-tmc-etr/buffer_size
     ```
 
 3. Exécutez la commande suivante pour démarrer la capture des journaux du modem. Remplacez `/tmp/mountd/disk1_part1` par le chemin de montage réel de votre clé USB.
@@ -185,7 +189,7 @@ Sélectionnez les étapes correspondant au modèle de votre appareil.
 4. Redémarrez le modem.
 
     ```
-    gl_modem -B 0001:01:00.0 SAT sp AT+CFUN=0; sleep 1; gl_modem -B 0001:01:00.0 SAT sp AT+CFUN=1
+    gl_modem -B 0001:01:00.0 AT AT+CFUN=0; sleep 1; gl_modem -B 0001:01:00.0 AT AT+CFUN=1
     ```
 
 5. Patientez 3 minutes, puis exécutez la commande suivante pour arrêter qlog.

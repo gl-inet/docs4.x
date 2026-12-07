@@ -53,6 +53,7 @@ Dowiedz się, jak korzystać z naszych urządzeń i jak rozwiązywać typowe pro
 * [Jak blokować ruch spoza VPN?](block_non_vpn_traffic.md)
 * [VPN Kill Switch](block_non_vpn_traffic.md)
 * [W przypadku OpenVPN, który protokół wybrać: TCP czy UDP?](openvpn_tcp_udp.md)
+* [Co to jest OpenVPN DCO i jak działa na routerach GL.iNet?](openvpn_dco.md)
 * [Maskowanie AmneziaWG na routerach GL.iNet](amneziawg_obfuscation.md)
 * [Nie można połączyć się z maskowanym serwerem WireGuard](cannot_connect_to_obfuscated_wireguard_server.md)
 * [Czy podczas korzystania z VPN muszę konfigurować Ethernet WAN?](do_i_have_to_configure_ethernet_wan_when_using_vpn.md)

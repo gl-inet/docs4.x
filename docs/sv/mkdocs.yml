@@ -468,6 +468,7 @@ nav:
       - Blockera trafik utanför VPN: faq/block_non_vpn_traffic.md
       - VPN Kill Switch: faq/block_non_vpn_traffic.md
       - TCP eller UDP: faq/openvpn_tcp_udp.md
+      - OpenVPN DCO: faq/openvpn_dco.md
       - AmneziaWG-obfuskering: faq/amneziawg_obfuscation.md
       - Det går inte att ansluta till en obfuskerad WireGuard-server: faq/cannot_connect_to_obfuscated_wireguard_server.md
       - Måste Ethernet WAN konfigureras när VPN används: faq/do_i_have_to_configure_ethernet_wan_when_using_vpn.md

@@ -309,6 +309,32 @@ Notifications リストでは、作成したアラートルールを確認でき
 
 ![notifications 6](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/notifications6.png){class="glboxshadow"}
 
+## ファームウェアを更新する {#upgrade-firmware}
+
+**注**:
+
+1. 通常のファームウェア更新は、組織に所属していない個人用 GoodCloud アカウントでのみ利用できます。デバイスのファームウェアが最新でないにもかかわらず更新が表示されない場合は、組織から退出して再度確認してください。退出するとアカウントは組織から削除されるため、再参加には新しい招待が必要です。
+
+2. 紐付けたデバイスがオフラインでも、更新タスクを登録できます。スケジュールを設定していない更新は、デバイスがオンラインになると実行されます。スケジュールを設定した更新は、指定時刻にデバイスがオンラインであればその時刻に実行されます。オフラインの場合は、オンラインに戻ると実行されます。タスクを登録し直す必要はありません。
+
+GoodCloud に紐付けたデバイスのファームウェアは、個別にも一括でも更新できます。
+
+[GoodCloud](https://www.goodcloud.xyz){target="_blank"} で **Devices** -> **Bound Devices** に移動します。更新できるデバイスでは、ファームウェアバージョンの横に赤い点が付いた更新アイコンが表示されます。
+
+![upgrade firmware 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-1.png){class="glboxshadow"}
+
+更新するデバイスを選択し、**Settings** をクリックして **Upgrade Firmware** を選択します。
+
+![upgrade firmware 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-2.png){class="glboxshadow"}
+
+ポップアップウィンドウで、各タスクの **Target Version** を選択します。後で更新する場合は、**Scheduled Running** を有効にし、実行時刻を指定します。続いて **Next** をクリックします。
+
+![upgrade firmware 3](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-3.png){class="glboxshadow" width=700}
+
+選択したデバイスとファームウェアバージョンを確認し、**Apply** をクリックします。
+
+![upgrade firmware 4](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-4.png){class="glboxshadow" width=700}
+
 ## サイトツーサイト {#site-to-site}
 
 [GoodCloud Site to Site](../tutorials/goodcloud_site_to_site.md) を参照してください。
@@ -351,7 +377,7 @@ GoodCloud を VPN 経由でルーティングすると、特に次のような�
 
     ![disabled cloud 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/disabled_cloud.png){class="glboxshadow"}
 
-??? "ファームウェア v4.7 以降の場合"
+??? "ファームウェア v4.7～v4.9 の場合"
 
     ルーターの Web 管理パネルにログインし、右上のクラウドアイコンをクリックします。**Cloud Service** ポップアップで歯車アイコンをクリックし、**Disable** を選択します。
 
@@ -360,6 +386,16 @@ GoodCloud を VPN 経由でルーティングすると、特に次のような�
     無効にすると、画面は次のように表示されます。
 
     ![disabled cloud 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/disabled_cloud_2.png){class="glboxshadow"}
+
+??? "ファームウェア v4.10 以降の場合"
+
+    ルーターの Web 管理パネルにログインし、右上のクラウドアイコンをクリックします。**GL.iNet Account** ページに移動します。
+
+    ![disable cloud 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/4.10_disable_cloud_1.png){class="glboxshadow"}
+
+    **Unbind** をクリックして、アカウントとルーターの紐付けを解除します。クラウドサービスは自動で無効になります。
+
+    ![disable cloud 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/4.10_disable_cloud_2.png){class="glboxshadow"}
 
 ## アカウントの削除 {#delete-account}
 

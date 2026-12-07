@@ -1,8 +1,8 @@
 # Anslut till internet via mobilnät (v4.10) {#connect-to-the-internet-via-cellular-v410}
 
-Innehållet bygger på firmware v4.10 och senare. Om enheten kör en annan version använder du väljaren nedan för att byta guide.
+Den här sidan gäller firmware v4.10 och senare. Om enheten kör en annan version använder du väljaren nedan för att byta guide.
 
-<div class="gl-link-select" data-label="Firmware version" data-placeholder="Firmware v4.10 and above" markdown="1">
+<div class="gl-link-select" data-label="Firmwareversion" data-placeholder="Firmware v4.10 och senare" markdown="1">
 
 - [Firmware v4.8 - v4.9](internet_cellular.md)
 - [Firmware v4.7 and earlier](internet_cellular_v4.7.md)

@@ -1,6 +1,6 @@
 # Tor {#tor}
 
-Tor (abgeleitet von **The Onion Router**) ist eine kostenlose Open-Source-Software, die anonyme Kommunikation ermöglicht. Sie hilft Benutzern, das Internet mit mehr Privatsphäre zu nutzen. [Mehr über Tor erfahren](https://www.torproject.org/){target="_blank"}.
+Tor (abgeleitet von **The Onion Router**) ist eine kostenlose Open-Source-Software, die anonyme Kommunikation ermöglicht. Mit Tor können Sie das Internet nutzen und dabei Ihre Privatsphäre schützen. [Mehr über Tor erfahren](https://www.torproject.org/){target="_blank"}.
 
 Die Tor-Funktion leitet den für das Internet bestimmten TCP-Datenverkehr verbundener Geräte automatisch über das Tor-Netzwerk. Auf den einzelnen Geräten muss kein Proxy eingerichtet werden. Über Tor aufgerufene öffentliche Websites sehen die IP-Adresse des Tor-Ausgangsknotens anstelle Ihrer öffentlichen IP-Adresse.
 
@@ -64,7 +64,7 @@ Klicken Sie auf den Umschalter, um Tor zu aktivieren, aktivieren Sie bei Bedarf 
 
 ![enable tor](https://static.gl-inet.com/docs/router/de/4/interface_guide/tor/enable_tor.png){class="glboxshadow"}
 
-Der Verbindungsaufbau startet anschließend. Wenn Ihr Netzwerk die Anforderungen erfüllt, wird „connected“ angezeigt.
+Tor baut anschließend die Verbindung auf. Wenn Ihr Netzwerk die Anforderungen erfüllt, zeigt das Web-Admin-Panel den Status **Connected** an.
 
 ![tor connected](https://static.gl-inet.com/docs/router/de/4/interface_guide/tor/connected.png){class="glboxshadow" width="672"}
 

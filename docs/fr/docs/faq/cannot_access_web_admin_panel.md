@@ -110,7 +110,7 @@ Suivez les étapes ci-dessous pour vérifier l'adresse IP du routeur.
 
     Certains smartphones se déconnectent du Wi-Fi du routeur et utilisent les données mobiles lorsqu'ils détectent que le routeur n'a pas accès à Internet. Or, cette déconnexion du routeur empêche l'accès au panneau d'administration web.
 
-5. Si les étapes ci-dessus échouent, essayez de [réinitialiser](repair_network_or_reset_firmware.md#reset-to-factory) le routeur à sa configuration d'usine.
+5. Si les étapes ci-dessus échouent, essayez de [réinitialiser](repair_network_or_reset_firmware.md#factory-reset) le routeur à sa configuration d'usine.
 
 6. Si la réinitialisation ne fonctionne pas, essayez la [récupération via U-Boot](debrick.md).
 

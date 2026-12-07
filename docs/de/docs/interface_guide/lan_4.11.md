@@ -1,10 +1,11 @@
 # LAN {#lan}
 
-**Hinweis:** Diese Anleitung gilt ab Firmware v4.11. Wenn auf Ihrem Gerät eine andere Firmware-Version installiert ist, wählen Sie unten die passende Anleitung aus.
+**Hinweis**: Diese Seite gilt ab Firmware v4.11. Falls auf Ihrem Gerät eine andere Firmwareversion installiert ist, wählen Sie unten die passende Anleitung aus.
 
-<div class="gl-link-select" data-label="Firmware-Version" data-placeholder="Ab Firmware v4.11" markdown="1">
+<div class="gl-link-select" data-label="Firmwareversion" data-placeholder="Firmware v4.11 und neuer" markdown="1">
 
-- [Firmware v4.9 und älter](lan.md)
+- [Firmware v4.9 und früher](lan.md)
+- [Firmware v4.10](subnet.md)
 
 </div>
 
@@ -84,7 +85,7 @@ Klicken Sie bei Bedarf auf **Advanced**, um weitere Einstellungen vorzunehmen.
 
 Wenn Sie eine IP-Adresse für einen Client im LAN reservieren, erhält er bei jeder Anfrage an den DHCP-Server des Routers dieselbe IP-Adresse. Sie können IP-Adressen für Computer oder Server reservieren, die dauerhaft feste IP-Einstellungen benötigen.
 
-**Hinweis:** Die Clients müssen die Verbindung zum Router neu herstellen, damit die Reservierung wirksam wird.
+**Hinweis:** Clients mit reservierter Adresse müssen sich erneut mit dem Router verbinden, damit die Reservierung wirksam wird.
 
 Klicken Sie auf **Add**, um eine IP-Adresse zu reservieren.
 

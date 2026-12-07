@@ -60,23 +60,23 @@ Web 管理パネルの左側で、**APPLICATIONS** -> **eSIM Management** に移
 
 ![esim profile list](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/esim_profile_list.png){class="glboxshadow"}
 
-- **Seed Profile**: シードプロファイルには、米国およびヨーロッパ向けの 1GB の無料データと 100MB のグローバルデータがあらかじめ含まれており、アクティベーション日から 1 年間有効です。このデータを利用して、世界中で他のプロファイルをダウンロードできます。残量、総量、有効期限などの利用状況も確認できます。
+- **Seed Profile**: このセクションでは、シードプロファイルのデータ残量、総容量、有効期限を確認できます。
+
+    GL.iNet は、ほかにインターネット接続手段がないときに初期設定や eSIM プロファイルのダウンロードを行えるよう、シードプロファイルをあらかじめ用意しています。付属するデータプランは製品によって異なります。GL.iNet の物理 eSIM カードには、世界各地で使える 100MB と、ヨーロッパおよび米国で使える 1GB のデータ容量が含まれます。どちらも有効化した日から 1 年間有効です。Mudi 7 (GL-E5800) の内蔵 eSIM にはテスト用プランのみが含まれ、これらのデータ容量は付属しません。
 
 - **Normal Profile**: eSIM プロファイルを購入し、QR コードまたはアクティベーションコードでアップロードすると、ここに表示されます。
 
 ### シードプロファイルをチャージする {#top-up-seed-profile}
 
-GL.iNet は、初期設定と eSIM プロファイルの有効化向けに、100MB のグローバルデータと、ヨーロッパおよび米国向け 1GB のデータを含むシードプロファイルを事前に提供しています。このプランは、インターネット接続のない場所に到着した際に新しい eSIM プロファイルをダウンロードするためのものです。
-
 事前読み込みされた無料データを使い切った場合、または有効期限が切れた後もサービスを継続したい場合は、シードプロファイルをチャージできます。
 
-**Seed Profile** セクション右側の **Top-up** ボタンをクリックします。
+**Seed Profile** セクションの右側にある **Top-up** をクリックします。
 
 ![top-up seed profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/top-up_seed1.png){class="glboxshadow"}
 
 ポップアップ画面で QR コードをスキャンし、案内に従ってチャージを完了してください。
 
-![top-up seed profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/top-up_seed2.png){class="glboxshadow" width="400"}
+![top-up seed profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/top-up_seed2.png){class="glboxshadow" width="500"}
 
 ### eSIM プロファイルを購入する {#purchase-esim-profile}
 
@@ -104,7 +104,7 @@ eSIM プロファイルは、推奨ストア、テスト済みストア、また
 
 ??? note "オプション 3: その他のサードパーティ eSIM プロバイダーから購入する"
 
-    他のサードパーティプロバイダーから eSIM プロファイルを購入することもできます。
+    ほかの事業者からも eSIM プロファイルを購入できます。
 
     ただし、他のサードパーティプロバイダーから購入した eSIM プロファイルについて、GL.iNet ルーターとの完全な互換性は保証できません。ご自身の判断で購入してください。GL.iNet は互換性の問題について責任を負いません。
 
@@ -112,7 +112,7 @@ eSIM プロファイルは、推奨ストア、テスト済みストア、また
 
 ### eSIM プロファイルをアップロードする {#upload-esim-profile}
 
-eSIM プロファイルを購入すると、通常は QR コードまたはアクティベーションコードを受け取ります。この QR コードをローカルに保存し、以下の手順で eSIM プロファイルをアップロードしてください。
+eSIM プロファイルを購入すると、通常は QR コードまたはアクティベーションコードを受け取ります。受け取ったコードを保存し、以下の手順で eSIM プロファイルをアップロードしてください。
 
 1. **Normal Profile** セクション下部の **Add eSIM Profile** をクリックします。
 
@@ -140,19 +140,15 @@ eSIM プロファイルを購入すると、通常は QR コードまたはア�
 
 4. インターネットに接続します。
 
-    eSIM プロファイルを有効にしたら、**INTERNET** -> **Cellular** に移動します。**Connect** をクリックして、eSIM プロファイル経由でインターネット接続を確立します。
+    eSIM プロファイルを有効にしたら、**INTERNET** -> **Cellular** に移動します。**Connect** をクリックして、インターネットに接続します。
 
     ![esim connect](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/esim_connect.png){class="glboxshadow"}
 
     **注意**: 一部の eSIM プロファイルでは、APN、PIN、TTL などの追加設定が必要な場合があります。必要に応じて **Manual Setup** または **SIM Card Settings** をクリックして調整してください。場合によっては、インターネット接続を確立するためにデバイスの再起動が必要です。
 
-5. ルーターが eSIM プロファイル経由で正常に接続されると、ページは次のように表示されます。
-
-    ![esim connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/esim_connected.png){class="glboxshadow"}
-
 ### サポート用ログをエクスポートする {#export-log-for-support}
 
-**Export Log for Support** をクリックすると、eSIM 関連のログをすべて確認できます。問題が発生して技術サポートが必要な場合は、eSIM ログをエクスポートし、[support@gl-inet.com](mailto:support@gl-inet.com) 宛てにメールでサポートチームへ共有してください。
+**Export Log for Support** をクリックすると、eSIM 関連のログをすべて確認できます。問題が発生して技術サポートが必要な場合は、eSIM ログをエクスポートし、[support@gl-inet.com](mailto:support@gl-inet.com) 宛てに送信してください。
 
 ![export log](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/export_log.png){class="glboxshadow"}
 

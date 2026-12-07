@@ -4,6 +4,7 @@
 
 <div class="gl-link-select" data-label="ファームウェアバージョン" data-placeholder="ファームウェア v4.9 以前" markdown="1">
 
+- [ファームウェア v4.10](subnet.md)
 - [ファームウェア v4.11 以降](lan_4.11.md)
 
 </div>

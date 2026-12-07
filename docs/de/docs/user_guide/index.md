@@ -1,5 +1,9 @@
 # User Guide {#user-guide}
 
+**Hinweis**: Um das vollständige PDF-Benutzerhandbuch offline zu lesen, öffnen Sie [Downloads](../downloads/index.md) in der oberen Navigationsleiste und wählen Sie Ihr Modell aus, falls es dort aufgeführt ist.
+
+---
+
 ## Reise- und Mini-Router {#travel-mini-router}
 
 <div class="gl-product-row">

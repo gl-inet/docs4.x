@@ -1,6 +1,10 @@
 # Réseau invité {#guest-network}
 
-Les paramètres du réseau invité sont séparés de [LAN](lan.md) depuis le firmware v4.5.
+**Remarque** : cette page concerne les versions v4.5 à v4.9 du firmware.
+
+Avec le firmware v4.10, le réseau invité se trouve sur la page [Sous-réseau](subnet.md). À partir du firmware v4.11, il se trouve sur la page [LAN](lan_4.11.md).
+
+---
 
 Dans le panneau d'administration web, accédez à **NETWORK** -> **Guest Network**. 
 

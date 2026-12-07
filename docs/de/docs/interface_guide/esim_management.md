@@ -60,23 +60,23 @@ Dieser Bereich zeigt Informationen zum Seed-Profil und zu normalen Profilen an.
 
 ![esim profile list](https://static.gl-inet.com/docs/router/de/4/interface_guide/esim_management/esim_profile_list.png){class="glboxshadow"}
 
-- **Seed Profile**: Das Seed-Profil ist mit 1 GB kostenlosen Daten für die USA und Europa sowie 100 MB Global Data vorinstalliert und ab Aktivierungsdatum 1 Jahr gültig. Mit diesen Daten können Sie weltweit weitere Profile herunterladen. Außerdem können Sie die Nutzung des Seed-Profils überwachen, einschließlich verbleibender Daten, Gesamtdatenvolumen und Ablaufdatum.
+- **Seed Profile**: Hier sehen Sie das verbleibende Datenvolumen, das Gesamtdatenvolumen und das Ablaufdatum des Seed-Profils.
+
+    GL.iNet stellt ein vorinstalliertes Seed-Profil für die Ersteinrichtung und den Download von eSIM-Profilen bereit, wenn keine andere Internetverbindung verfügbar ist. Der enthaltene Datentarif hängt vom Produkt ab. Eine physische eSIM-Karte von GL.iNet enthält 100 MB weltweit nutzbares Datenvolumen und 1 GB für Europa und die USA. Beide Kontingente sind ab der Aktivierung 1 Jahr lang gültig. Die integrierte eSIM des Mudi 7 (GL-E5800) enthält nur einen Testtarif ohne diese Datenkontingente.
 
 - **Normal Profile**: Wenn Sie ein eSIM-Profil kaufen und per QR-Code oder Aktivierungscode hochladen, wird das Profil hier angezeigt.
 
 ### Seed-Profil aufladen {#top-up-seed-profile}
 
-GL.iNet stellt ein vorinstalliertes Seed-Profil mit 100 MB Global Data sowie 1 GB Daten für Europa und die USA für die Ersteinrichtung und Aktivierung von eSIM-Profilen bereit. Dieser Tarif ist dafür gedacht, neue eSIM-Profile herunterzuladen, wenn Sie an einem Ort ohne Internetzugang ankommen.
-
 Wenn Sie die vorinstallierten kostenlosen Daten aufgebraucht haben oder diese abgelaufen sind und Sie den Dienst weiter nutzen möchten, können Sie Ihr Seed-Profil aufladen.
 
-Klicken Sie im Bereich **Seed Profile** rechts auf die Schaltfläche **Top-up**.
+Klicken Sie im Bereich **Seed Profile** rechts auf **Top-up**.
 
 ![top-up seed profile](https://static.gl-inet.com/docs/router/de/4/interface_guide/esim_management/top-up_seed1.png){class="glboxshadow"}
 
 Scannen Sie im Pop-up-Fenster den QR-Code und folgen Sie den Anweisungen, um das Aufladen abzuschließen.
 
-![top-up seed profile](https://static.gl-inet.com/docs/router/de/4/interface_guide/esim_management/top-up_seed2.png){class="glboxshadow" width="400"}
+![top-up seed profile](https://static.gl-inet.com/docs/router/de/4/interface_guide/esim_management/top-up_seed2.png){class="glboxshadow" width="500"}
 
 ### eSIM-Profil kaufen {#purchase-esim-profile}
 
@@ -104,7 +104,7 @@ Sie können eSIM-Profile in unseren empfohlenen Stores, in getesteten Stores ode
 
 ??? note "Option 3: Kauf bei anderen Drittanbieter-eSIM-Anbietern"
 
-    Sie können eSIM-Profile auch bei anderen Drittanbietern Ihrer Wahl kaufen.
+    Sie können eSIM-Profile auch bei anderen Anbietern kaufen.
 
     Wir können jedoch keine vollständige Kompatibilität mit GL.iNet-Routern für eSIM-Profile garantieren, die bei anderen Drittanbietern gekauft wurden. Kaufen Sie daher nach eigenem Ermessen. GL.iNet übernimmt keine Verantwortung für Inkompatibilitätsprobleme.
 
@@ -112,7 +112,7 @@ Sie können eSIM-Profile in unseren empfohlenen Stores, in getesteten Stores ode
 
 ### eSIM-Profil hochladen {#upload-esim-profile}
 
-Nach dem Kauf eines eSIM-Profils erhalten Sie in der Regel einen QR-Code oder einen Aktivierungscode. Speichern Sie diesen QR-Code lokal und folgen Sie dann den untenstehenden Schritten, um Ihr eSIM-Profil hochzuladen.
+Nach dem Kauf eines eSIM-Profils erhalten Sie in der Regel einen QR-Code oder einen Aktivierungscode. Speichern Sie den Code und folgen Sie den Schritten unten, um Ihr eSIM-Profil hochzuladen.
 
 1. Klicken Sie im Bereich **Normal Profile** unten auf **Add eSIM Profile**.
 
@@ -140,19 +140,15 @@ Nach dem Kauf eines eSIM-Profils erhalten Sie in der Regel einen QR-Code oder ei
 
 4. Verbinden Sie sich mit dem Internet.
 
-    Gehen Sie nach dem Aktivieren Ihres eSIM-Profils zu **INTERNET** -> **Cellular**. Klicken Sie auf **Connect**, um über Ihr eSIM-Profil eine Internetverbindung herzustellen.
+    Gehen Sie nach dem Aktivieren Ihres eSIM-Profils zu **INTERNET** -> **Cellular**. Klicken Sie auf **Connect**, um eine Internetverbindung herzustellen.
 
     ![esim connect](https://static.gl-inet.com/docs/router/de/4/interface_guide/esim_management/esim_connect.png){class="glboxshadow"}
 
     **Hinweis**: Einige eSIM-Profile erfordern möglicherweise zusätzliche Konfigurationen, z. B. APN-, PIN- oder TTL-Einstellungen. Klicken Sie bei Bedarf auf **Manual Setup** oder **SIM Card Settings**, um diese Parameter anzupassen. In manchen Fällen müssen Sie das Gerät neu starten, um eine Internetverbindung herzustellen.
 
-5. Sobald der Router erfolgreich über das eSIM-Profil verbunden ist, wird die Seite wie folgt angezeigt:
-
-    ![esim connected](https://static.gl-inet.com/docs/router/de/4/interface_guide/esim_management/esim_connected.png){class="glboxshadow"}
-
 ### Log für den Support exportieren {#export-log-for-support}
 
-Klicken Sie auf **Export Log for Support**, um alle eSIM-bezogenen Protokolle anzuzeigen. Wenn Probleme auftreten und Sie technischen Support benötigen, exportieren Sie die eSIM-Logs und senden Sie sie per E-Mail an unser Support-Team unter [support@gl-inet.com](mailto:support@gl-inet.com).
+Klicken Sie auf **Export Log for Support**, um alle eSIM-bezogenen Protokolle anzuzeigen. Wenn Probleme auftreten und Sie technischen Support benötigen, exportieren Sie die eSIM-Protokolle und senden Sie sie an unser Support-Team unter [support@gl-inet.com](mailto:support@gl-inet.com).
 
 ![export log](https://static.gl-inet.com/docs/router/de/4/interface_guide/esim_management/export_log.png){class="glboxshadow"}
 

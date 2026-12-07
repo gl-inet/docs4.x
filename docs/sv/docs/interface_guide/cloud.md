@@ -309,6 +309,32 @@ Listan Notifications visar skapade varningsregler. Enskilda användare kan skapa
 
 ![notifications 6](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/notifications6.png){class="glboxshadow"}
 
+## Uppdatera firmware {#upgrade-firmware}
+
+**Obs!**
+
+1. Standarduppdateringar av firmware är endast tillgängliga för personliga GoodCloud-konton som inte tillhör en organisation. Om enheten har gammal firmware och inga uppdateringar visas kan du lämna organisationen och kontrollera igen. När du lämnar organisationen tas ditt konto bort från den och du behöver en ny inbjudan för att gå med igen.
+
+2. Du kan skicka uppdateringsuppgifter även när de kopplade enheterna är offline. Uppdateringar utan schema körs så snart enheterna är online. Schemalagda uppdateringar körs vid angiven tid om enheterna är online. I annat fall körs de när enheterna är online igen. Uppgifterna behöver inte skickas på nytt.
+
+Du kan uppdatera firmware på enheter som är kopplade till GoodCloud, antingen en i taget eller flera samtidigt.
+
+Gå till **Devices** -> **Bound Devices** i [GoodCloud](https://www.goodcloud.xyz){target="_blank"}. En uppdateringsikon med en röd prick visas bredvid firmwareversionen för enheter som har en tillgänglig uppdatering.
+
+![upgrade firmware 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-1.png){class="glboxshadow"}
+
+Välj de enheter som ska uppdateras, klicka på **Settings** och välj **Upgrade Firmware**.
+
+![upgrade firmware 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-2.png){class="glboxshadow"}
+
+Välj **Target Version** för varje uppgift i popupfönstret. Aktivera **Scheduled Running** och ange en tid om du vill schemalägga uppdateringen. Klicka sedan på **Next**.
+
+![upgrade firmware 3](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-3.png){class="glboxshadow" width=700}
+
+Kontrollera de valda enheterna och firmwareversionerna och klicka på **Apply**.
+
+![upgrade firmware 4](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/upgrade-firmware-4.png){class="glboxshadow" width=700}
+
 ## Site to Site {#site-to-site}
 
 Please refer to [GoodCloud Site to Site](../tutorials/goodcloud_site_to_site.md).
@@ -351,7 +377,7 @@ Om enheten inte längre ska vara ansluten till molnplattformen inaktiverar du mo
 
     ![disabled cloud 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/disabled_cloud.png){class="glboxshadow"}
 
-??? "For firmware v4.7 or later"
+??? "För firmware v4.7 till v4.9"
 
     Logga in på webbadministrationspanelen och klicka på molnikonen uppe till höger. Klicka på kugghjulet i popup-fönstret **Cloud Service** och välj **Disable**.
 
@@ -360,6 +386,16 @@ Om enheten inte längre ska vara ansluten till molnplattformen inaktiverar du mo
     Once disabled, the interface will display as follows.
 
     ![disabled cloud 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/disabled_cloud_2.png){class="glboxshadow"}
+
+??? "För firmware v4.10 och senare"
+
+    Logga in på routerns webbadministrationspanel och klicka på molnikonen uppe till höger. Sidan **GL.iNet Account** öppnas.
+
+    ![disable cloud 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/4.10_disable_cloud_1.png){class="glboxshadow"}
+
+    Klicka på **Unbind** för att koppla bort routern från ditt konto. Molntjänsten inaktiveras automatiskt.
+
+    ![disable cloud 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/cloud/4.10_disable_cloud_2.png){class="glboxshadow"}
 
 ## Delete Account {#delete-account}
 

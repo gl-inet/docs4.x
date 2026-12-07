@@ -698,7 +698,7 @@ OpenVPN サーバーの設定方法は [こちら](openvpn_server.md) を参照�
 ??? "VPN Unlimited(KeepSolid)"
     ### VPN Unlimited(KeepSolid) {#vpn-unlimitedkeepsolid}
 
-    [公式サイト](https://keepsolid.g2afse.com/click?pid=270&offer_id=7){target="_blank"}
+    [公式サイト](https://www.vpnunlimited.com/){target="_blank"}
 
     情報は [VPN unlimited 公式手順](https://www.vpnunlimitedapp.com/en/info/manuals/how-to-manually-create-vpn-conf){target="_blank"} を参照しています。
 

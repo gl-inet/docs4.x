@@ -1,11 +1,11 @@
 # Verbindung mit dem Internet über Mobilfunk (v4.7 und früher) {#connect-to-the-internet-via-cellular-v47-and-earlier}
 
-Der Inhalt dieser Seite basiert auf den Firmwareversionen v4.7 und früher. Wenn auf Ihrem Gerät eine andere Firmwareversion ausgeführt wird, verwenden Sie die folgende Auswahl, um zur entsprechenden Anleitung zu wechseln.
+Diese Seite gilt für Firmware v4.7 und früher. Falls auf Ihrem Gerät eine andere Firmwareversion installiert ist, wählen Sie unten die passende Anleitung aus.
 
 <div class="gl-link-select" data-label="Firmwareversion" data-placeholder="Firmware v4.7 und früher" markdown="1">
 
-- [Firmware v4.10 und höher](internet_cellular_v4.10.md)
-- [Firmware v4.8–v4.9](internet_cellular.md)
+- [Firmware v4.10 und neuer](internet_cellular_v4.10.md)
+- [Firmware v4.8 - v4.9](internet_cellular.md)
 
 </div>
 

@@ -1,6 +1,6 @@
 # Via een mobiel netwerk verbinding maken met internet (v4.8-v4.9) {#connect-to-the-internet-via-cellular-v48-v49}
 
-De inhoud van deze pagina is gebaseerd op firmwareversies v4.8 tot v4.9. Als je apparaat een andere firmwareversie gebruikt, selecteer je hieronder de bijbehorende handleiding.
+Deze pagina geldt voor firmware van v4.8 tot en met v4.9. Als je apparaat een andere firmwareversie gebruikt, selecteer je hieronder de bijbehorende handleiding.
 
 <div class="gl-link-select" data-label="Firmwareversie" data-placeholder="Firmware v4.8 - v4.9" markdown="1">
 

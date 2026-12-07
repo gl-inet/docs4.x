@@ -83,7 +83,11 @@ Configurez votre Mudi 7 à l'aide de l'une des méthodes de connexion Internet p
 
         ![add esim profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/add_esim_profile1.png){class="glboxshadow" width="590"}
 
-        **Remarque** : avant d'importer le fichier, assurez-vous que votre appareil est connecté à Internet. Une erreur réseau entraînera l'échec de l'importation du fichier de configuration eSIM.
+        Avant d’importer le fichier, assurez-vous que votre appareil est connecté à Internet. Une erreur réseau entraîne l’échec de l’importation du fichier de configuration eSIM.
+
+        !!! Note
+
+            Les profils d’amorçage sont un service gratuit fourni par GL.iNet. Vous pouvez utiliser les données du profil d’amorçage pour télécharger d’autres profils ou effectuer des tests initiaux. Vous pouvez consulter le volume de données restant et sa date d’expiration. Si les données gratuites sont épuisées ou ont expiré, vous pouvez aussi télécharger d’autres profils via une connexion Internet Ethernet ou Repeater.
 
         Importez votre profil eSIM via un QR code ou un code d’activation, puis cliquez sur **Install**. Notez que la plupart des profils eSIM ne peuvent être téléchargés et ajoutés qu’une seule fois.
 

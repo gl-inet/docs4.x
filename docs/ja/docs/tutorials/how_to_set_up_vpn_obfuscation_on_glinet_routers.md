@@ -158,7 +158,7 @@ StarVPN を例に説明します。
 
     その後、以下の手順に従ってVPNクライアントを設定します。
 
-### VPNクライアントを設定する {#set-up-vpn-client_1}
+### VPNクライアントを設定する {#using-a-single-glinet-router-set-up-vpn-client}
 
 1. Brume 3 のWeb管理パネルにログインします。
 

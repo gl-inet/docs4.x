@@ -158,7 +158,7 @@ StarVPN används som exempel.
 
     Följ sedan stegen nedan för att konfigurera VPN-klienten.
 
-### Konfigurera VPN-klienten {#set-up-vpn-client_1}
+### Konfigurera VPN-klienten {#using-a-single-glinet-router-set-up-vpn-client}
 
 1. Logga in på webbadministrationspanelen för Brume 3.
 

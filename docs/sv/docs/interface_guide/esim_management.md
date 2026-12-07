@@ -60,25 +60,25 @@ Avsnittet visar information om eSIM-startprofilen och vanliga profiler.
 
 ![esim profile list](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/esim_profile_list.png){class="glboxshadow"}
 
-- **Seed Profile**: Startprofilen innehåller 1GB kostnadsfri data för USA och Europa samt 100MB global data, giltig i 1 år från aktiveringen. Med denna data kan du hämta andra profiler över hela världen. Du kan övervaka återstående data, total datamängd och utgångsdatum.
+- **Seed Profile**: Här kan du se hur mycket data startprofilen har totalt, hur mycket som återstår och när giltighetstiden löper ut.
+
+    GL.iNet tillhandahåller en förinstallerad startprofil för den första konfigurationen och för hämtning av eSIM-profiler när ingen annan internetanslutning är tillgänglig. Datapaketet varierar mellan olika produkter. Ett fysiskt eSIM-kort från GL.iNet innehåller 100MB global data och 1GB data som kan användas i Europa och USA. Båda datamängderna gäller i 1 år från aktiveringen. Det inbyggda eSIM-kortet i Mudi 7 (GL-E5800) innehåller endast ett testabonnemang och omfattar inte dessa datamängder.
 
 - **Normal Profile**: När du köper en eSIM-profil och laddar upp den via QR-kod eller aktiveringskod visas den här.
 
-### Top-up Seed Profile {#top-up-seed-profile}
-
-GL.iNet tillhandahåller en förinstallerad startprofil med 100MB global data och 1GB data för Europa och USA för första konfiguration och aktivering. Abonnemanget är avsett för hämtning av nya eSIM-profiler när internetåtkomst saknas på destinationen.
+### Fylla på startprofilen {#top-up-seed-profile}
 
 Om den kostnadsfria datan är slut eller har gått ut kan du fylla på startprofilen.
 
-Klicka på **Top-up** till höger i avsnittet Seed Profile.
+Klicka på **Top-up** till höger i avsnittet **Seed Profile**.
 
 ![top-up seed profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/top-up_seed1.png){class="glboxshadow"}
 
 Skanna QR-koden i popup-fönstret och följ anvisningarna för att slutföra påfyllningen.
 
-![top-up seed profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/top-up_seed2.png){class="glboxshadow" width="400"}
+![top-up seed profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/top-up_seed2.png){class="glboxshadow" width="500"}
 
-### Purchase eSIM Profile {#purchase-esim-profile}
+### Köpa en eSIM-profil {#purchase-esim-profile}
 
 Du kan köpa eSIM-profiler från rekommenderade eller testade butiker eller andra tredjepartsleverantörer.
 
@@ -86,7 +86,7 @@ Du kan köpa eSIM-profiler från rekommenderade eller testade butiker eller andr
 
     There are two recommended stores: [EIOTCLUB eSIM Store](https://www.eiotclub.com/pages/esim){target="_blank"} and [Tuge eSIM Store](https://esim_store.gl-inet.com){target="_blank"}.
 
-    Klicka på **eSIM Profile Recommended Store** till höger i avsnittet Normal Profile.
+    Klicka på **eSIM Profile Recommended Store** till höger i avsnittet **Normal Profile**.
 
     ![esim recommended store](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/recommended_store1.png){class="glboxshadow"}
 
@@ -98,23 +98,23 @@ Du kan köpa eSIM-profiler från rekommenderade eller testade butiker eller andr
 
 ??? note "Option 2: Purchase from tested stores"
 
-    Refer to [this link](https://forum.gl-inet.com/t/carriers-supported-by-gl-inet-physical-esim/54164){target="_blank"} to view a list of stores tested by GL.iNet.
+    Se [listan](https://forum.gl-inet.com/t/carriers-supported-by-gl-inet-physical-esim/54164){target="_blank"} över butiker som GL.iNet har testat.
 
     **Obs!** Vi kan inte garantera full kompatibilitet för alla profiler eller paket från dessa butiker. GL.iNet samarbetar inte med dem och kan inte ge eftermarknadssupport eller hjälpa till med återbetalningar.
 
-??? note "Option 3: Purchase from other third-party eSIM providers"
+??? note "Alternativ 3: Köp från andra eSIM-leverantörer"
 
-    Du kan även köpa eSIM-profiler från andra tredjepartsleverantörer.
+    Du kan köpa eSIM-profiler från andra tredjepartsleverantörer.
 
     Vi kan dock inte garantera full kompatibilitet för profiler från andra tredjepartsleverantörer. Köp efter eget omdöme. GL.iNet ansvarar inte för kompatibilitetsproblem.
 
     Kontakta eSIM-leverantören för eftermarknadssupport eller återbetalning.
 
-### Upload eSIM Profile {#upload-esim-profile}
+### Ladda upp en eSIM-profil {#upload-esim-profile}
 
-När du köper en eSIM-profil får du vanligtvis en QR-kod eller aktiveringskod. Spara QR-koden lokalt och följ stegen nedan för att ladda upp profilen.
+När du köper en eSIM-profil får du vanligtvis en QR-kod eller aktiveringskod. Spara koden och följ stegen nedan för att ladda upp profilen.
 
-1. Klicka på **Add eSIM Profile** längst ned i avsnittet Normal Profile.
+1. Klicka på **Add eSIM Profile** längst ned i avsnittet **Normal Profile**.
 
     ![add esim profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/add_esim_profile1.png){class="glboxshadow"}
 
@@ -138,19 +138,15 @@ När du köper en eSIM-profil får du vanligtvis en QR-kod eller aktiveringskod.
 
     ![enable profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/enable_profile.jpg){class="glboxshadow"}
 
-4. Connect to the Internet.
+4. Anslut till internet.
 
-    När profilen har aktiverats öppnar du **INTERNET** -> **Cellular**. Klicka på **Connect** för att ansluta via profilen.
+    När profilen har aktiverats öppnar du **INTERNET** -> **Cellular**. Klicka på **Connect** för att ansluta till internet.
 
     ![esim connect](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/esim_connect.png){class="glboxshadow"}
 
     **Obs!** Vissa profiler kräver ytterligare inställningar, till exempel APN, PIN eller TTL. Klicka vid behov på **Manual Setup** eller **SIM Card Settings**. I vissa fall måste enheten startas om.
 
-5. Once the router connects successfully via the eSIM profile, the page will display as follows:
-
-    ![esim connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/esim_management/esim_connected.png){class="glboxshadow"}
-
-### Export Log for Support {#export-log-for-support}
+### Exportera loggar för support {#export-log-for-support}
 
 Klicka på **Export Log for Support** för att visa alla eSIM-loggar. Vid problem exporterar du loggarna och skickar dem till supporten på [support@gl-inet.com](mailto:support@gl-inet.com).
 

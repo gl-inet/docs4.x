@@ -1,6 +1,7 @@
 # Sieć gościnna {#guest-network}
 
-Ustawienia sieci gościnnej są oddzielone od [LAN](lan.md) od wersji firmware v4.5.
+**Uwaga**: ta strona dotyczy firmware w wersjach od v4.5 do v4.9.
+W firmware v4.10 ustawienia sieci gościnnej znajdują się na stronie [Subnet](subnet.md), a od v4.11 na stronie [LAN](lan_4.11.md).
 
 Po lewej stronie webowego panelu administracyjnego przejdź do **NETWORK** -> **Guest Network**.
 

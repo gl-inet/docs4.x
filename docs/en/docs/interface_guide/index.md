@@ -18,7 +18,7 @@ Learn how to use our devices and add-on features with our step-by-step guides.
 
 ## DNS {#dns}
 
-* [DNS](dns_v4.11.md)
+* [DNS (firmware v4.11 and later)](dns_v4.11.md)
 
 ## Wireless {#wireless}
 

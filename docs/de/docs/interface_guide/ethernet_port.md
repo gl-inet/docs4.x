@@ -1,6 +1,6 @@
 # Ethernet-Port {#ethernet-port}
 
-Diese Seite gilt für Firmware v4.7 bis 4.9. Falls auf Ihrem Gerät eine andere Firmwareversion installiert ist, wählen Sie unten die passende Anleitung aus.
+Diese Seite gilt für Firmware v4.7 bis v4.9. Falls auf Ihrem Gerät eine andere Firmwareversion installiert ist, wählen Sie unten die passende Anleitung aus.
 
 <div class="gl-link-select" data-label="Firmwareversion" data-placeholder="Firmware v4.9 und früher" markdown="1">
 

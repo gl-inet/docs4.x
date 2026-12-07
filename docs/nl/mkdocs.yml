@@ -412,6 +412,7 @@ nav:
     - GL-SFT1200 (Opal): user_guide/gl-sft1200/index.md
     - GL-MT300N-V2 (Mango): user_guide/gl-mt300n-v2/index.md
     - GL-AR300M (Shadow): user_guide/gl-ar300m/index.md
+    - GL-PAS100 (PAS100): user_guide/gl-pas100/index.md
     - SIMPoYo 4G uFi: user_guide/simpoyo-4g-ufi/index.md
     - GL-M2: user_guide/gl-m2/index.md
     - GL-S200: user_guide/gl-s200/index.md
@@ -553,6 +554,8 @@ nav:
       - Repeater: interface_guide/internet_repeater.md
       - Tethering: interface_guide/internet_tethering.md
       - Mobiel netwerk: interface_guide/internet_cellular_v4.10.md
+    - DNS:
+      - DNS: interface_guide/dns_v4.11.md
     - Draadloos:
       - Draadloos: interface_guide/wireless.md
     - Mesh:
@@ -562,7 +565,7 @@ nav:
     - Clouddiensten:
       - GL.iNet-account: interface_guide/glinet_account.md
       - GoodCloud: interface_guide/cloud.md
-      - GoodPAS: interface_guide/goodpas.md
+      - GoodPAS: interface_guide/goodpas_4.11.md
       - AstroWarp: interface_guide/astrowarp.md
     - VPN:
       - VPN Dashboard: interface_guide/vpn_dashboard.md
@@ -577,11 +580,11 @@ nav:
       - Port forwarding: interface_guide/port_forwarding.md
       - Multi-WAN: interface_guide/multi-wan.md
       - Subnet: interface_guide/subnet.md
-      - LAN: interface_guide/lan.md
+      - LAN: interface_guide/lan_4.11.md
       - Gastnetwerk: interface_guide/guest_network.md
       - IoT-netwerk: interface_guide/iot_network.md
       - DNS: interface_guide/dns.md
-      - Ethernet-poort: interface_guide/ethernet_port.md
+      - Ethernet-poort: interface_guide/ethernet_port_v4.10.md
       - IPv6: interface_guide/ipv6.md
       - MAC-adres: interface_guide/mac_address.md
       - IGMP Snooping: interface_guide/igmp_snooping.md

@@ -16,6 +16,10 @@ Découvrez comment utiliser nos appareils et leurs fonctionnalités complémenta
 * [Comment se connecter à Internet via le partage de connexion USB](internet_tethering.md)
 * [Comment se connecter à Internet via le réseau cellulaire](internet_cellular_v4.10.md)
 
+## DNS {#dns}
+
+* [DNS (firmware v4.11 et versions ultérieures)](dns_v4.11.md)
+
 ## Sans fil {#wireless}
 
 * [Sans fil](wireless.md)
@@ -32,7 +36,7 @@ Découvrez comment utiliser nos appareils et leurs fonctionnalités complémenta
 
 * [Compte GL.iNet](glinet_account.md)
 * [GoodCloud](cloud.md) - le service cloud officiel.
-* [GoodPAS](goodpas.md)
+* [GoodPAS](goodpas_4.11.md)
 * [AstroWarp](astrowarp.md)
 
 ## VPN {#vpn}
@@ -51,11 +55,11 @@ Découvrez comment utiliser nos appareils et leurs fonctionnalités complémenta
 * [Redirection de port](port_forwarding.md)
 * [Multi-WAN](multi-wan.md) - permet le basculement vers une autre connexion Internet ou l'utilisation simultanée de plusieurs interfaces pour augmenter la bande passante totale.
 * [Sous-réseau](subnet.md)
-* [LAN](lan.md)
+* [LAN](lan_4.11.md)
 * [Réseau invité](guest_network.md)
 * [Réseau IoT](iot_network.md)
 * [DNS](dns.md)
-* [Port Ethernet](ethernet_port.md)
+* [Port Ethernet](ethernet_port_v4.10.md)
 * [IPv6](ipv6.md)
 * [Adresse MAC](mac_address.md)
 * [IGMP Snooping](igmp_snooping.md) - pour utiliser la fonction multicast sur le routeur.

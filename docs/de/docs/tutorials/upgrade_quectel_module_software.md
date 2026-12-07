@@ -70,7 +70,7 @@ Die folgenden Befehle verwenden ein RM520N-Firmwarepaket als Beispiel.
 
 Das Upgrade des EM060K-Moduls wird hier als Beispiel verwendet.
 
-1. Bereiten Sie einen USB-Stick vor. Laden Sie die passende Modul-Firmware am Ende dieses Tutorials auf den USB-Stick herunter, entpacken Sie die .zip-Datei und legen Sie sie im Stammverzeichnis des USB-Sticks ab.
+1. Bereiten Sie einen USB-Stick vor. Laden Sie die passende Modul-Firmware am Ende dieser Anleitung herunter und entpacken Sie die ZIP-Datei in das Stammverzeichnis des USB-Sticks.
 
 2. Stecken Sie den USB-Stick in Ihren Router ein. Melden Sie sich dann gemäß [diesem Link](ssh_log_in_to_the_router.md) per SSH an Ihrem Router an.
 

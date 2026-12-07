@@ -70,7 +70,7 @@ Les commandes ci-dessous utilisent un paquet de firmware RM520N à titre d’exe
 
 Prenons comme exemple la mise à niveau du module EM060K.
 
-1. Préparez une clé USB. Téléchargez le firmware de module correspondant sur la clé USB depuis le bas de ce tutoriel, puis décompressez le fichier .zip et placez-le dans le répertoire racine de la clé USB.
+1. Préparez une clé USB. Téléchargez le firmware du module correspondant au bas de ce tutoriel, puis décompressez le fichier ZIP dans le répertoire racine de la clé USB.
 
 2. Branchez la clé USB sur votre routeur. Consultez ensuite [ce lien](ssh_log_in_to_the_router.md) pour vous connecter à votre routeur en SSH.
 

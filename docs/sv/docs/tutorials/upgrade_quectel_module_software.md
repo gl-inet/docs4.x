@@ -70,7 +70,7 @@ Kommandona nedan använder ett firmwarepaket för RM520N som exempel.
 
 Vi använder uppgradering av EM060K-modulen som exempel.
 
-1. Förbered ett USB-minne. Ladda ned rätt firmware för modulen längst ned i den här guiden till USB-minnet. Packa sedan upp .zip-filen och placera den i USB-minnets rotkatalog.
+1. Förbered ett USB-minne. Ladda ner rätt firmware för modulen längst ner i den här guiden och packa sedan upp ZIP-filen i USB-minnets rotkatalog.
 
 2. Anslut USB-minnet till routern. Följ sedan [den här länken](ssh_log_in_to_the_router.md) för att logga in på routern via SSH.
 

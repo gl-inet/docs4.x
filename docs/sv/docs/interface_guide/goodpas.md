@@ -1,6 +1,12 @@
 # GoodPAS {#goodpas}
 
-**Obs!** Funktionen introducerades i firmware v4.11 (v4.10 för GL-MG1300), då AstroWarp bytte namn till GoodPAS. Om enheten kör äldre firmware, se [AstroWarp](./astrowarp.md).
+**Obs!** Funktionen introducerades i firmware v4.11.0 (v4.10 för GL-MG1300), då AstroWarp bytte namn till GoodPAS. Om enheten kör äldre firmware, se [AstroWarp](./astrowarp.md).
+
+<div class="gl-link-select" data-label="Firmwareversion" data-placeholder="Firmware v4.11.0 och tidigare" markdown="1">
+
+- [Firmware v4.11.1 och senare](goodpas_4.11.md)
+
+</div>
 
 ---
 

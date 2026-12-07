@@ -70,7 +70,7 @@ W poniższych poleceniach jako przykładu użyto pakietu oprogramowania modułu 
 
 Jako przykład posłuży aktualizacja modułu EM060K.
 
-1. Przygotuj pendrive USB. Pobierz odpowiednie oprogramowanie modułu na pendrive z dolnej części tego poradnika, rozpakuj plik .zip i umieść go w katalogu głównym pendrive'a.
+1. Przygotuj pamięć USB. Pobierz odpowiednie oprogramowanie modułu z końca tego poradnika, a następnie rozpakuj plik ZIP do katalogu głównego pamięci USB.
 
 2. Podłącz pendrive do routera. Następnie zapoznaj się z [tym linkiem](ssh_log_in_to_the_router.md), aby zalogować się do routera przez SSH.
 

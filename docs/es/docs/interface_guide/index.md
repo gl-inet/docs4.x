@@ -16,6 +16,10 @@ Aprenda a usar nuestros dispositivos y funciones adicionales con nuestras guías
 * [Cómo conectarse a Internet mediante anclaje USB](internet_tethering.md)
 * [Cómo conectarse a Internet mediante red celular](internet_cellular_v4.10.md)
 
+## DNS {#dns}
+
+* [DNS (firmware v4.11 y posteriores)](dns_v4.11.md)
+
 ## Wireless {#wireless}
 
 * [Wireless](wireless.md)
@@ -32,7 +36,7 @@ Aprenda a usar nuestros dispositivos y funciones adicionales con nuestras guías
 
 * [Cuenta de GL.iNet](glinet_account.md)
 * [GoodCloud](cloud.md) - el servicio oficial en la nube.
-* [GoodPAS](goodpas.md)
+* [GoodPAS](goodpas_4.11.md)
 * [AstroWarp](astrowarp.md)
 
 ## VPN {#vpn}
@@ -51,11 +55,11 @@ Aprenda a usar nuestros dispositivos y funciones adicionales con nuestras guías
 * [Port Forwarding](port_forwarding.md)
 * [Multi-WAN](multi-wan.md) - permite la conmutación por error a otra conexión a Internet o el uso simultáneo de varias interfaces para aumentar el ancho de banda total.
 * [Subred](subnet.md)
-* [LAN](lan.md)
+* [LAN](lan_4.11.md)
 * [Red de invitados](guest_network.md)
 * [IoT Network](iot_network.md)
 * [DNS](dns.md)
-* [Puerto Ethernet](ethernet_port.md)
+* [Puerto Ethernet](ethernet_port_v4.10.md)
 * [IPv6](ipv6.md)
 * [Dirección MAC](mac_address.md)
 * [IGMP Snooping](igmp_snooping.md) - para usar la función de multidifusión en el router.

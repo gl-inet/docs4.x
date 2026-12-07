@@ -1,6 +1,12 @@
 # GoodPAS {#goodpas}
 
-**Nota**: Esta función se introdujo en el firmware v4.11 (v4.10 en el GL-MG1300), versión en la que AstroWarp pasó a llamarse GoodPAS. Si su dispositivo ejecuta una versión de firmware anterior, consulte [AstroWarp](./astrowarp.md).
+**Nota**: Esta función se introdujo en el firmware v4.11.0 (v4.10 en el GL-MG1300), versiones en las que AstroWarp pasó a llamarse GoodPAS. Si su dispositivo ejecuta una versión de firmware anterior, consulte [AstroWarp](./astrowarp.md).
+
+<div class="gl-link-select" data-label="Versión de firmware" data-placeholder="Firmware v4.11.0 y anteriores" markdown="1">
+
+- [Firmware v4.11.1 y posteriores](goodpas_4.11.md)
+
+</div>
 
 ---
 

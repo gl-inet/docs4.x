@@ -16,6 +16,10 @@ Leer met onze stapsgewijze handleidingen hoe je onze apparaten en aanvullende fu
 * [Via USB-tethering verbinding maken met internet](internet_tethering.md)
 * [Via Cellular verbinding maken met internet](internet_cellular_v4.10.md)
 
+## DNS {#dns}
+
+* [DNS (firmware v4.11 en later)](dns_v4.11.md)
+
 ## Wireless {#wireless}
 
 * [Wireless](wireless.md)
@@ -32,7 +36,7 @@ Leer met onze stapsgewijze handleidingen hoe je onze apparaten en aanvullende fu
 
 * [GL.iNet Account](glinet_account.md)
 * [GoodCloud](cloud.md) - de officiële clouddienst.
-* [GoodPAS](goodpas.md)
+* [GoodPAS](goodpas_4.11.md)
 * [AstroWarp](astrowarp.md)
 
 ## VPN {#vpn}
@@ -51,11 +55,11 @@ Leer met onze stapsgewijze handleidingen hoe je onze apparaten en aanvullende fu
 * [Port Forwarding](port_forwarding.md)
 * [Multi-WAN](multi-wan.md) - maakt failover naar een andere internetverbinding of gelijktijdig gebruik van meerdere interfaces mogelijk om de totale bandbreedte te vergroten.
 * [Subnet](subnet.md)
-* [LAN](lan.md)
+* [LAN](lan_4.11.md)
 * [Guest Network](guest_network.md)
 * [IoT Network](iot_network.md)
 * [DNS](dns.md)
-* [Ethernet Port](ethernet_port.md)
+* [Ethernet Port](ethernet_port_v4.10.md)
 * [IPv6](ipv6.md)
 * [MAC Address](mac_address.md)
 * [IGMP Snooping](igmp_snooping.md) - om de multicastfunctie op de router te gebruiken.

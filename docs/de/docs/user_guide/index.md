@@ -228,6 +228,19 @@
   </div>
 </div>
 
+## Dongle für privaten Fernzugriff {#private-access-dongle}
+
+<div class="gl-product-row">
+  <div class="gl-product-row-box">
+    <div class="gl-product-card">
+      <a href="gl-pas100">
+        <img src="https://static.gl-inet.com/www/images/products/general/product-list/product-list_pas100.png" >
+        <div class="gl-product-model">GL-PAS100</div>
+      </a>
+    </div>
+  </div>
+</div>
+
 ## USB-Dongles {#usb-dongle}
 
 <div class="gl-product-row">

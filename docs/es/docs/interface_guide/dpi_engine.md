@@ -1,8 +1,6 @@
 # DPI Engine {#dpi-engine}
 
-**Nota**: Esta función se introdujo en el firmware v4.9.
-
-Algunos modelos, como Mango 2 (GL-MG1300), no admiten DPI Engine por falta de memoria, incluso con firmware v4.9 o posterior. Consulte [Modelos compatibles](#supported-models) para obtener más información.
+**Nota**: Esta página se aplica al firmware de v4.9 a v4.10. A partir del firmware v4.11 se ha eliminado la página **DPI Engine**. Puede consultar la versión de la base de datos de DPI en la página [Upgrade](upgrade.md). Cada función de control del tráfico, como **Data Statistics**, **Content Filter** y **QoS**, sigue teniendo su propia página, donde puede habilitarla y gestionarla.
 
 ---
 
@@ -17,6 +15,8 @@ Integrado con [Netify](https://www.netify.ai/){target="_blank"}, el DPI de GL.iN
 1. Cuando el router está en modo Drop-in Gateway, las funciones DPI (incluyendo Data Statistics, Content Filter y QoS) y SQM no surtirán efecto.
 
 2. Cuando la DPI está habilitada, Network Acceleration se desactiva automáticamente para garantizar un rendimiento estable.
+
+3. Algunos modelos, como Mango 2 (GL-MG1300), no admiten DPI Engine por falta de memoria, incluso con firmware v4.9 o posterior. Consulte [Modelos compatibles](#supported-models) para obtener más información.
 
 ## Modelos compatibles {#supported-models}
 

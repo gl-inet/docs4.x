@@ -16,6 +16,10 @@ Erfahren Sie in unseren Schritt-für-Schritt-Anleitungen, wie Sie unsere Geräte
 * [So verbinden Sie sich über USB-Tethering mit dem Internet](internet_tethering.md)
 * [So verbinden Sie sich über Mobilfunk mit dem Internet](internet_cellular_v4.10.md)
 
+## DNS {#dns}
+
+* [DNS (ab Firmware v4.11)](dns_v4.11.md)
+
 ## WLAN {#wireless}
 
 * [WLAN](wireless.md)
@@ -32,7 +36,7 @@ Erfahren Sie in unseren Schritt-für-Schritt-Anleitungen, wie Sie unsere Geräte
 
 * [GL.iNet-Konto](glinet_account.md)
 * [GoodCloud](cloud.md) - der offizielle Cloud-Dienst.
-* [GoodPAS](goodpas.md)
+* [GoodPAS](goodpas_4.11.md)
 * [AstroWarp](astrowarp.md)
 
 ## VPN {#vpn}
@@ -51,11 +55,11 @@ Erfahren Sie in unseren Schritt-für-Schritt-Anleitungen, wie Sie unsere Geräte
 * [Portweiterleitung](port_forwarding.md)
 * [Multi-WAN](multi-wan.md) - ermöglicht Failover auf eine andere Internetverbindung oder die gleichzeitige Nutzung mehrerer Schnittstellen zur Erhöhung der Gesamtbandbreite.
 * [Subnetz](subnet.md)
-* [LAN](lan.md)
+* [LAN](lan_4.11.md)
 * [Gastnetzwerk](guest_network.md)
 * [IoT-Netzwerk](iot_network.md)
 * [DNS](dns.md)
-* [Ethernet-Port](ethernet_port.md)
+* [Ethernet-Port](ethernet_port_v4.10.md)
 * [IPv6](ipv6.md)
 * [MAC-Adresse](mac_address.md)
 * [IGMP Snooping](igmp_snooping.md) - zur Nutzung der Multicast-Funktion auf dem Router.

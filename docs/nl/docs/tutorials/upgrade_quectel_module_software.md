@@ -70,7 +70,7 @@ De onderstaande opdrachten gebruiken een firmwarepakket voor de RM520N als voorb
 
 We gebruiken het upgraden van de EM060K-module als voorbeeld.
 
-1. Bereid een USB-stick voor. Download onderaan deze handleiding de bijbehorende modulefirmware naar de USB-stick, pak het .zip-bestand uit en plaats de uitgepakte map in de hoofdmap van de USB-stick.
+1. Zorg voor een USB-stick. Download de juiste modulefirmware onderaan deze handleiding en pak het ZIP-bestand uit in de hoofdmap van de USB-stick.
 
 2. Sluit de USB-stick aan op je router. Volg vervolgens [deze handleiding](ssh_log_in_to_the_router.md) om je via SSH bij de router aan te melden.
 

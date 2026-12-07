@@ -70,7 +70,7 @@ Los comandos siguientes toman como ejemplo un paquete de firmware para el módul
 
 Tomemos como ejemplo la actualización del módulo EM060K.
 
-1. Prepare una memoria USB. Descargue en ella el firmware del módulo correspondiente desde la parte inferior de este tutorial, luego descomprima el archivo .zip y colóquelo en el directorio raíz de la unidad USB.
+1. Prepare una memoria USB. Descargue el firmware correspondiente al módulo desde la parte inferior de este tutorial y extraiga el contenido del archivo ZIP en el directorio raíz de la unidad USB.
 
 2. Conecte la memoria USB al router. Después, consulte [este enlace](ssh_log_in_to_the_router.md) para iniciar sesión en el router por SSH.
 

@@ -16,6 +16,10 @@ Dowiedz się, jak korzystać z naszych urządzeń i dodatkowych funkcji, dzięki
 * [Jak połączyć się z Internetem przez tethering USB](internet_tethering.md)
 * [Jak połączyć się z Internetem przez sieć komórkową](internet_cellular_v4.10.md)
 
+## DNS {#dns}
+
+* [DNS (firmware v4.11 i nowsze)](dns_v4.11.md)
+
 ## Sieć bezprzewodowa {#wireless}
 
 * [Sieć bezprzewodowa](wireless.md)
@@ -32,7 +36,7 @@ Dowiedz się, jak korzystać z naszych urządzeń i dodatkowych funkcji, dzięki
 
 * [Konto GL.iNet](glinet_account.md)
 * [GoodCloud](cloud.md) - oficjalna usługa chmurowa.
-* [GoodPAS](goodpas.md)
+* [GoodPAS](goodpas_4.11.md)
 * [AstroWarp](astrowarp.md)
 
 ## VPN {#vpn}
@@ -51,11 +55,11 @@ Dowiedz się, jak korzystać z naszych urządzeń i dodatkowych funkcji, dzięki
 * [Port Forwarding](port_forwarding.md)
 * [Multi-WAN](multi-wan.md) - umożliwia przełączenie awaryjne na inne połączenie internetowe lub jednoczesne użycie wielu interfejsów w celu zwiększenia łącznej przepustowości.
 * [Podsieć](subnet.md)
-* [LAN](lan.md)
+* [LAN](lan_4.11.md)
 * [Sieć gościnna](guest_network.md)
 * [Sieć IoT](iot_network.md)
 * [DNS](dns.md)
-* [Port Ethernet](ethernet_port.md)
+* [Port Ethernet](ethernet_port_v4.10.md)
 * [IPv6](ipv6.md)
 * [Adres MAC](mac_address.md)
 * [IGMP Snooping](igmp_snooping.md) - aby korzystać z funkcji multicast na routerze

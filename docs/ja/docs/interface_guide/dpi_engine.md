@@ -1,8 +1,6 @@
 # DPI Engine {#dpi-engine}
 
-**注**: この機能はファームウェア v4.9 で導入されました。
-
-Mango 2 (GL-MG1300) など一部のモデルは、メモリ不足のため、ファームウェア v4.9 以降でも DPI Engine に対応しません。詳しくは[対応モデル](#supported-models)をご覧ください。
+**注**: このページはファームウェア v4.9 から v4.10 までが対象です。ファームウェア v4.11 以降では DPI Engine ページが廃止され、DPI データベースのバージョンは [Upgrade](upgrade.md) ページで確認できます。Data Statistics、Content Filter、QoS などのトラフィック制御機能は、引き続き個別のページから有効化および管理できます。
 
 ---
 
@@ -17,6 +15,8 @@ GL.iNet の DPI Engine はルーター上でローカルに動作し、プライ
 1. ルーターが Drop-in Gateway モードのときは、DPI 機能（Data Statistics、Content Filter、QoS を含む）および SQM は動作しません。
 
 2. DPI を有効にすると、安定したパフォーマンスを確保するため **Network Acceleration** は自動的に無効になります。
+
+3. Mango 2 (GL-MG1300) など一部のモデルは、メモリ不足のため、ファームウェア v4.9 以降でも DPI Engine に対応しません。詳しくは[対応モデル](#supported-models)をご覧ください。
 
 ## 対応モデル {#supported-models}
 

@@ -59,7 +59,7 @@ PAS100 operates only as a Main Node in a GoodPAS network and establishes secure 
 
 You can use a compatible GL.iNet travel router or a device running the GoodPAS App as a Client Node. Follow either option below to set up remote access.
 
-#### Use the GoodPAS App {#use-the-goodpas-app}
+#### Using the GoodPAS App {#using-the-goodpas-app}
 
 In the following example, we'll use PAS100 and a laptop running the GoodPAS App to set up a GoodPAS network.
 
@@ -91,7 +91,7 @@ In the following example, we'll use PAS100 and a laptop running the GoodPAS App 
 
     ![home page](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-pas100/home-page.png){class="glboxshadow"} 
 
-#### Use a GL.iNet travel router {#use-a-glinet-travel-router}
+#### Using a GL.iNet travel router {#using-a-glinet-travel-router}
 
 In the following example, we'll use **PAS100** and **Beryl AX (GL-MT3000)** to set up a GoodPAS network.
 
@@ -127,7 +127,7 @@ In the following example, we'll use **PAS100** and **Beryl AX (GL-MT3000)** to s
 
 The GoodPAS App is an application developed by GL.iNet for remote access and PAS device management. In this app, you can bind PAS100 to your account to view its information and manage its clients remotely. 
 
-### Sign in and bind a device {#sign-in-and-bind-device}
+### Sign in and bind a device {#sign-in-and-bind-a-device}
 
 1. Go to the **Sign in** page in the GoodPAS App and log in with your GL.iNet account. If you don't have an account, sign up for one first. 
 

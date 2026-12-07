@@ -32,7 +32,7 @@ Vea este vídeo o siga los pasos siguientes.
 
 - **Método 1: Usar el mecanismo físico de restablecimiento (botón u orificio)**
 
-    Mantenga pulsado el botón de reset, o inserte un pin en el pinhole, durante **10 segundos** y luego suéltelo para restablecer el router a los valores de fábrica. Se borrarán todos los datos del usuario.
+    Mantenga pulsado el botón de reset durante **10 segundos** y luego suéltelo. Si el router tiene un orificio para pin, mantenga presionado el mecanismo con un pin durante **10 segundos** y luego retire el pin. El router se restablecerá a los valores de fábrica y se borrarán todos los datos del usuario.
 
     **Nota:** Si el restablecimiento de fábrica no funciona, puede que tenga que seguir el [tutorial de Uboot](debrick.md) para recuperar su router.
 

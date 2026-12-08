@@ -18,9 +18,9 @@ To set up WireGuard client on a GL.iNet router, watch this video or refer to the
 
 ---
 
-GL.iNet routers offer built-in WireGuard support for the following VPN providers. If you have an active subscription, select your VPN provider in the WireGuard section of the **VPN Client Profile** page and enter your service credentials to complete the setup quickly.
+On the left side of the web Admin Panel, go to **VPN** -> **VPN Client Profile** -> **WireGuard** section. For firmware v4.8 and earlier, go to **VPN** -> **WireGuard Client**.
 
-Select the corresponding WireGuard service provider below to quickly locate the step-by-step instructions.
+GL.iNet routers offer built-in WireGuard support for the following VPN providers. If you have an active subscription, select your VPN provider below to quickly locate the step-by-step instructions.
 
 * [Set Up AzireVPN](#set-up-azirevpn)
 * [Set Up Hide.me](#set-up-hideme)
@@ -33,7 +33,7 @@ Select the corresponding WireGuard service provider below to quickly locate the 
 * [Set Up Windscribe](#set-up-windscribe)
 * [Set Up X-VPN](#set-up-x-vpn)
 
-If you subscribe to other WireGuard service provider, download a configuration file from their website, then upload the file to your router for VPN connection.
+If you subscribe to other WireGuard service provider, download a configuration file from their website, then upload the file to your router for VPN connection. See the step-by-step instructions below.
 
 * [Set Up WireGuard Client Manually (for other providers)](#set-up-wireguard-client-manually-for-other-providers)
 
@@ -473,23 +473,23 @@ In the web Admin Panel, go to **VPN** -> **VPN Client Profile**. Select the **Wi
 
 5. Refresh.
 
-    You can click **Refresh** to update the public key when the VPN server cannot be connected.
+    You can click **Refresh** to update the public key if you cannot connect to the VPN server.
 
     ![surfshark refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark5.png){class="glboxshadow"}
 
-6. Delete Configurations.
+7. Delete Configurations.
 
     Click the gear icon on the right and select **Delete Configurations** to enter selection mode. You can select specific configuration files or all configuration files, then click **Delete** to remove them.
 
     ![surfshark delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark6.png){class="glboxshadow"}
 
-7. Modify Authentication Information.
+8. Modify Authentication Information.
 
     Click the gear icon on the right and select **Modify Authentication Information** to edit your login credentials.
 
     ![surfshark edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark7.png){class="glboxshadow"}
 
-8. Log out.
+9. Log out.
 
     Click the gear icon on the right and select **Logout** to log out of your Surfshark account.
 
@@ -535,7 +535,7 @@ In the web Admin Panel, go to **VPN** -> **VPN Client Profile**. Select the **Wi
 
 5. Refresh.
 
-    You can click **Refresh** to update the public key when the VPN server cannot be connected.
+    You can click **Refresh** to update the public key if you cannot connect to the VPN server.
 
     ![windscribe refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe5.png){class="glboxshadow"}
 

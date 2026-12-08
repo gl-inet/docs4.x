@@ -109,7 +109,7 @@ In the following example, we'll use **PAS100** and **Beryl AX (GL-MT3000)** to s
 
     ![travel network](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-pas100/travel-network.png){class="glboxshadow"}
 
-3. On the Beryl AX's web Admin Panel, navigate to **CLOUD SERVICES** -> **GoodPAS**. Click **Get Started**.
+3. In Beryl AX's web Admin Panel, navigate to **CLOUD SERVICES** -> **GoodPAS**. Click **Get Started**.
 
     ![travel router 1](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-pas100/travel-router-1.png){class="glboxshadow"}
 

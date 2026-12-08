@@ -197,13 +197,6 @@
         <div class="gl-product-model">(Flint)</div>
   	  </a>
   	</div>
-    <div class="gl-product-card">
-      <a href="gl-b3000/">
-  	    <img src="https://static.gl-inet.com/www/images/products/general/product-list/product-list_b3000.jpg" >
-        <div class="gl-product-model">GL-B3000</div>
-        <div class="gl-product-model">(Marble)</div>
-  	  </a>
-  	</div>
   </div>
 </div>
 
@@ -300,9 +293,16 @@
 <div class="gl-product-row">
   <div class="gl-product-row-box">
     <div class="gl-product-card">
+      <a href="gl-b3000/">
+  	    <img src="https://static.gl-inet.com/www/images/products/general/product-list/product-list_b3000.jpg" >
+        <div class="gl-product-model">GL-B3000</div>
+        <div class="gl-product-model">(Marble)</div>
+  	  </a>
+  	</div>
+    <div class="gl-product-card">
       <a href="gl-ap1300/">
   	    <img src="https://static.gl-inet.com/www/images/products/general/product-list/product-list_ap1300lte.jpg" >
-        <div class="gl-product-model-ap1300">GL-AP1300/GL-AP1300LTE</div>
+        <div class="gl-product-model">GL-AP1300</div>
         <div class="gl-product-model">(Cirrus)</div>
   	  </a>
   	</div>

@@ -10,7 +10,7 @@
 
 ---
 
-On the left side of the web Admin Panel, go to the **CLOUD SERVICES** -> **GoodPAS**.
+On the left side of the web Admin Panel, go to **CLOUD SERVICES** -> **GoodPAS**.
 
 GoodPAS is an advanced private remote access solution from GL.iNet that combines hardware and software. On GL.iNet routers, GoodPAS uses the AmneziaWG protocol with built-in traffic obfuscation to provide stable, secure connections for remote access anytime, anywhere.
 
@@ -50,7 +50,7 @@ Flint 2 will act as the home router (Main Node), while Beryl AX will act as the 
 
 2. Generate an Access Code.
 
-    On the Flint 2's web Admin Panel, navigate to **CLOUD SERVICES** -> **GoodPAS**. Click **Get Started**.
+    In Flint 2's web Admin Panel, navigate to **CLOUD SERVICES** -> **GoodPAS**. Click **Get Started**.
 
     ![main node](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/main-node.png){class="glboxshadow"}
 
@@ -76,7 +76,7 @@ Flint 2 will act as the home router (Main Node), while Beryl AX will act as the 
 
 4. Enter the Access Code.
 
-    On the Beryl AX's web Admin Panel, navigate to **CLOUD SERVICES** -> **GoodPAS**. Click **Get Started**.
+    In Beryl AX's web Admin Panel, navigate to **CLOUD SERVICES** -> **GoodPAS**. Click **Get Started**.
 
     ![client node](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas_4.11/client-node.png){class="glboxshadow"}
 

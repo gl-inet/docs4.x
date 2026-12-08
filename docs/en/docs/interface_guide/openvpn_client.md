@@ -46,7 +46,7 @@ NordVPN quick setup is integrated into the admin panel of GL.iNet routers. You c
    
     ![input nordvpn service credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn1.png){class="glboxshadow"}
 
-3. Select protocol, max server count of each location and locations. You can also select **Show only selected item** to check your selected locations. Then click **Apply**.
+3. Select the protocol, set the maximum number of servers per location, and choose the locations. You can also select **Show only selected item** to check your selected locations. Then click **Apply**.
 
     ![select nordvpn servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn2.png){class="glboxshadow"}
 

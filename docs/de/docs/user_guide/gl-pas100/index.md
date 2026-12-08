@@ -51,7 +51,7 @@ Sobald PAS100 mit dem Netzwerk verbunden ist, erscheint auf dem Touchscreen die 
 
 ### 3. Code für die Bildschirmsperre festlegen {#3-set-a-screen-lock-passcode}
 
-Folgen Sie aus Sicherheitsgründen den Anweisungen auf dem Bildschirm, um einen Sperrcode für den Touchscreen festzulegen. Unter **Settings** -> **Passcode** können Sie den Sperrcode aktivieren, deaktivieren oder ändern.
+Folgen Sie aus Sicherheitsgründen den Anweisungen auf dem Bildschirm, um einen Sperrcode für den Touchscreen festzulegen. Unter **Settings** -> **Passcode** können Sie die Touchscreen-Sperre aktivieren oder deaktivieren und den Sperrcode ändern.
 
 ### 4. Fernzugriff einrichten {#4-set-up-remote-access}
 

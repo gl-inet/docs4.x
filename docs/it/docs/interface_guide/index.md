@@ -59,7 +59,7 @@ Scopri come usare i nostri dispositivi e le funzioni aggiuntive con le nostre gu
 * [Guest Network](guest_network.md)
 * [Rete IoT](iot_network.md)
 * [DNS](dns.md)
-* [Ethernet Port](ethernet_port_v4.10.md)
+* [Porta Ethernet](ethernet_port_v4.10.md)
 * [IPv6](ipv6.md)
 * [MAC Address](mac_address.md)
 * [IGMP Snooping](igmp_snooping.md) - per usare la funzione multicast sul router

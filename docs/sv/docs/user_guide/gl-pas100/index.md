@@ -201,7 +201,7 @@ Klicka på **Unbind** längst ner på sidan för att koppla bort PAS100 från di
 
 3. **Kan PAS100 vara ansluten till Ethernet och Wi-Fi samtidigt? Kan jag välja anslutning manuellt?**
 
-    PAS100 kan vara ansluten till Ethernet och Wi-Fi samtidigt, men använder bara en anslutning i taget för internetåtkomst. Ethernet har företräde och manuellt val stöds inte. När reservanslutning är aktiverad växlar PAS100 automatiskt till Wi-Fi om Ethernet-länken bryts.
+    PAS100 kan vara ansluten till Ethernet och Wi-Fi samtidigt, men använder bara en anslutning i taget för internetåtkomst. Ethernet har företräde och manuellt val stöds inte. När redundansväxling är aktiverad växlar PAS100 automatiskt till Wi-Fi om Ethernet-länken bryts.
 
 4. **Kan min router ansluta till PAS100 som klientnod?**
 

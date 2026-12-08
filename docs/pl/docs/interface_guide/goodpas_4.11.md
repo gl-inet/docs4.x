@@ -160,7 +160,7 @@ Zaktualizowane ustawienia Wi-Fi można też sprawdzić na stronie **WIRELESS** r
 
     1. Synchronizacja zmienia ustawienia wyłącznie wybranych sieci Wi-Fi na routerze podróżnym. Urządzenia połączone z taką siecią mogą zostać rozłączone i wymagać ponownego połączenia przy użyciu zsynchronizowanych danych.
 
-    2. Po rozłączeniu lub zresetowaniu GoodPAS na routerze podróżnym poprzednie ustawienia Wi-Fi można przywrócić ręcznie na stronie **WIRELESS**.
+    2. Rozłączenie lub zresetowanie GoodPAS na routerze podróżnym nie przywraca automatycznie poprzednich ustawień Wi-Fi. Aby je przywrócić, przejdź do strony **WIRELESS** i zmień je ręcznie.
 
 ## Tryb dostępu {#access-mode}
 

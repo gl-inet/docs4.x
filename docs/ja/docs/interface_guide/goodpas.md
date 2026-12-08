@@ -1,6 +1,12 @@
 # GoodPAS {#goodpas}
 
-**注意**: この機能はファームウェア v4.11（GL-MG1300 では v4.10）で導入され、AstroWarp から GoodPAS に名称変更されました。デバイスで古いファームウェアを使用している場合は、[AstroWarp](./astrowarp.md) を参照してください。
+**注意**: この機能はファームウェア v4.11.0（GL-MG1300 では v4.10）で導入され、AstroWarp から GoodPAS に名称変更されました。デバイスで古いファームウェアを使用している場合は、[AstroWarp](./astrowarp.md) を参照してください。
+
+<div class="gl-link-select" data-label="ファームウェアバージョン" data-placeholder="ファームウェア v4.11.0 以前" markdown="1">
+
+- [ファームウェア v4.11.1 以降](goodpas_4.11.md)
+
+</div>
 
 ---
 

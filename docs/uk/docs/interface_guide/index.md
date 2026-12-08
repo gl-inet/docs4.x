@@ -16,6 +16,10 @@ hide:
 * [Як підключитися до інтернету за допомогою спільного доступу через USB](internet_tethering.md)
 * [Як підключитися до інтернету через стільникову мережу](internet_cellular_v4.10.md)
 
+## DNS {#dns}
+
+* [DNS (прошивка v4.11 і новіші версії)](dns_v4.11.md)
+
 ## Бездротова мережа {#wireless}
 
 * [Бездротова мережа](wireless.md)
@@ -32,7 +36,7 @@ hide:
 
 * [Обліковий запис GL.iNet](glinet_account.md)
 * [GoodCloud](cloud.md) — офіційна хмарна служба.
-* [GoodPAS](goodpas.md)
+* [GoodPAS](goodpas_4.11.md)
 * [AstroWarp](astrowarp.md)
 
 ## VPN {#vpn}
@@ -51,11 +55,11 @@ hide:
 * [Перенаправлення портів](port_forwarding.md)
 * [Multi-WAN](multi-wan.md) — забезпечує аварійне перемикання на інше з’єднання з інтернетом або одночасне використання кількох інтерфейсів для збільшення загальної пропускної здатності.
 * [Підмережа](subnet.md)
-* [LAN](lan.md)
+* [LAN](lan_4.11.md)
 * [Гостьова мережа](guest_network.md)
 * [Мережа IoT](iot_network.md)
 * [DNS](dns.md)
-* [Порти Ethernet](ethernet_port.md)
+* [Порти Ethernet](ethernet_port_v4.10.md)
 * [IPv6](ipv6.md)
 * [MAC-адреса](mac_address.md)
 * [IGMP Snooping](igmp_snooping.md) — дає змогу використовувати групове передавання даних на маршрутизаторі.

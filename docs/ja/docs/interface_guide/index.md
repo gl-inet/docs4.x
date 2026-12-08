@@ -16,6 +16,10 @@ hide:
 * [USBテザリングでインターネットに接続する方法](internet_tethering.md)
 * [セルラーでインターネットに接続する方法](internet_cellular_v4.10.md)
 
+## DNS {#dns}
+
+* [DNS（ファームウェア v4.11 以降）](dns_v4.11.md)
+
 ## ワイヤレス {#wireless}
 
 * [ワイヤレス](wireless.md)
@@ -32,7 +36,7 @@ hide:
 
 * [GL.iNetアカウント](glinet_account.md)
 * [GoodCloud](cloud.md) - 公式クラウドサービスです。
-* [GoodPAS](goodpas.md)
+* [GoodPAS](goodpas_4.11.md)
 * [AstroWarp](astrowarp.md)
 
 ## VPN {#vpn}
@@ -51,11 +55,11 @@ hide:
 * [ポートフォワーディング](port_forwarding.md)
 * [マルチWAN](multi-wan.md) - 別のインターネット接続へのフェイルオーバーや、複数インターフェースの同時利用による総帯域幅の拡張を行います。
 * [サブネット](subnet.md)
-* [LAN](lan.md)
+* [LAN](lan_4.11.md)
 * [ゲストネットワーク](guest_network.md)
 * [IoTネットワーク](iot_network.md)
 * [DNS](dns.md)
-* [イーサネットポート](ethernet_port.md)
+* [イーサネットポート](ethernet_port_v4.10.md)
 * [IPv6](ipv6.md)
 * [MACアドレス](mac_address.md)
 * [IGMPスヌーピング](igmp_snooping.md) - ルーターでマルチキャスト機能を利用します。

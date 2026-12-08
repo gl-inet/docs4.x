@@ -70,7 +70,7 @@ I comandi riportati di seguito usano come esempio un pacchetto firmware per il m
 
 Prendiamo come esempio l'aggiornamento del modulo EM060K.
 
-1. Prepara una chiavetta USB. Scarica il firmware del modulo corrispondente dal fondo di questo tutorial sulla chiavetta USB, poi decomprimi il file `.zip` e posizionalo nella directory principale dell'unita USB.
+1. Prepara una chiavetta USB. Scarica il firmware del modulo corrispondente dal fondo di questa guida, quindi estrai il file ZIP nella directory principale della chiavetta USB.
 
 2. Inserisci la chiavetta USB nel router. Quindi fai riferimento a [questo link](ssh_log_in_to_the_router.md) per accedere al router tramite SSH.
 

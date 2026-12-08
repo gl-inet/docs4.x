@@ -204,7 +204,7 @@ Sur le routeur de voyage, développez **Access Mode** pour activer ou désactive
 
 7. **Q : Pourquoi les appareils qui exécutent l’application GoodPAS ne peuvent-ils pas se connecter à mon routeur domestique ?**
 
-    R : vérifiez que le routeur domestique utilise le firmware v4.11.1 ou une version ultérieure, et que le code d’accès est encore valable et n’a pas déjà été utilisé. Sinon, générez un nouveau code.
+    R : vérifiez que le routeur domestique utilise le firmware v4.11.1 ou une version ultérieure et que le code d’accès est encore valable et n’a pas déjà été utilisé. Si le code a déjà été utilisé ou s’il a expiré, générez-en un nouveau.
 
 ---
 

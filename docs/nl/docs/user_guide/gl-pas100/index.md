@@ -51,7 +51,7 @@ Zodra PAS100 met het netwerk is verbonden, verschijnt ‘IP Obtained’ op het a
 
 ### 3. Schermvergrendelingscode instellen {#3-set-a-screen-lock-passcode}
 
-Volg de aanwijzingen op het scherm om een vergrendelingscode in te stellen voor het aanraakscherm van PAS100. Ga naar **Settings** -> **Passcode** om de vergrendelingscode in of uit te schakelen of te wijzigen.
+Volg de aanwijzingen op het scherm om een vergrendelingscode in te stellen voor het aanraakscherm van PAS100. Ga naar **Settings** -> **Passcode** om de schermvergrendeling in of uit te schakelen of de vergrendelingscode te wijzigen.
 
 ### 4. Externe toegang instellen {#4-set-up-remote-access}
 

@@ -16,7 +16,7 @@ Integrato con [Netify](https://www.netify.ai/){target="_blank"}, il DPI di GL.iN
 
 2. Quando DPI è abilitato, Network Acceleration viene disattivato automaticamente per garantire prestazioni stabili.
 
-3. Alcuni modelli, come Mango 2 (GL-MG1300), non supportano DPI Engine a causa della memoria insufficiente, anche con firmware v4.9 o successivo. Per i dettagli, consultare [Modelli supportati](#supported-models).
+3. Alcuni modelli, come Mango 2 (GL-MG1300), non supportano DPI Engine a causa della memoria insufficiente, anche con firmware v4.9 o successivo. Per i dettagli, consulta [Modelli supportati](#supported-models).
 
 ## Modelli supportati {#supported-models}
 

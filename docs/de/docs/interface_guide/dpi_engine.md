@@ -1,6 +1,6 @@
 # DPI Engine {#dpi-engine}
 
-**Hinweis**: Diese Seite gilt für Firmware v4.9 bis v4.10. Ab Firmware v4.11 entfällt die Seite DPI Engine. Die Version der DPI-Datenbank finden Sie auf der Seite [Upgrade](upgrade.md). Funktionen zur Steuerung des Datenverkehrs wie Datenstatistiken, Inhaltsfilter und QoS lassen sich weiterhin auf ihren jeweiligen Seiten aktivieren und verwalten.
+**Hinweis**: Diese Seite gilt für Firmware v4.9 bis v4.10. Ab Firmware v4.11 entfällt die Seite DPI Engine. Die Version der DPI-Datenbank finden Sie auf der Seite [Upgrade](upgrade.md). Funktionen zur Steuerung des Datenverkehrs wie **Data Statistics**, **Content Filter** und **QoS** lassen sich weiterhin auf ihren jeweiligen Seiten aktivieren und verwalten.
 
 ---
 

@@ -55,7 +55,7 @@ Folgen Sie aus Sicherheitsgründen den Anweisungen auf dem Bildschirm, um einen 
 
 ### 4. Fernzugriff einrichten {#4-set-up-remote-access}
 
-PAS100 arbeitet in einem GoodPAS-Netzwerk ausschließlich als Hauptknoten (Main Node) und stellt sichere Verbindungen zu einem oder mehreren Client-Knoten (Client Nodes) her. Verbundene Client-Knoten können auf Geräte und Dienste im lokalen Netzwerk von PAS100 zugreifen und über dessen öffentliche IP-Adresse ins Internet gelangen.
+PAS100 arbeitet in einem GoodPAS-Netzwerk ausschließlich als Hauptknoten (Main Node) und stellt sichere Verbindungen zu einem oder mehreren Client-Knoten (Client Nodes) her. Verbundene Client-Knoten können auf Geräte und Dienste im lokalen Netzwerk zugreifen, mit dem PAS100 verbunden ist. Für den Internetzugriff verwenden sie die öffentliche IP-Adresse dieses Netzwerks.
 
 Als Client-Knoten können Sie einen kompatiblen GL.iNet-Reiserouter oder ein Gerät mit der GoodPAS-App verwenden. Richten Sie den Fernzugriff nach einer der folgenden Anleitungen ein.
 

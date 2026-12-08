@@ -18,7 +18,7 @@ To set up WireGuard client on a GL.iNet router, watch this video or refer to the
 
 ---
 
-On the left side of the web Admin Panel, go to **VPN** -> **VPN Client Profile** -> **WireGuard** section. For firmware v4.8 and earlier, go to **VPN** -> **WireGuard Client**.
+On the left side of the web Admin Panel, go to **VPN** -> **VPN Client Profile** and select the **WireGuard** tab in the upper right corner. On firmware v4.7 or v4.8, go to **VPN** -> **WireGuard Client**.
 
 GL.iNet routers offer built-in WireGuard support for the following VPN providers. If you have an active subscription, select your VPN provider below to quickly locate the step-by-step instructions.
 
@@ -33,7 +33,7 @@ GL.iNet routers offer built-in WireGuard support for the following VPN providers
 * [Set Up Windscribe](#set-up-windscribe)
 * [Set Up X-VPN](#set-up-x-vpn)
 
-If you subscribe to other WireGuard service provider, download a configuration file from their website, then upload the file to your router for VPN connection. See the step-by-step instructions below.
+If you subscribe to another WireGuard service provider, download a configuration file from its website, then upload it to your router to connect to the VPN. See the step-by-step instructions below.
 
 * [Set Up WireGuard Client Manually (for other providers)](#set-up-wireguard-client-manually-for-other-providers)
 
@@ -477,19 +477,19 @@ In the web Admin Panel, go to **VPN** -> **VPN Client Profile**. Select the **Wi
 
     ![surfshark refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark5.png){class="glboxshadow"}
 
-7. Delete Configurations.
+6. Delete Configurations.
 
     Click the gear icon on the right and select **Delete Configurations** to enter selection mode. You can select specific configuration files or all configuration files, then click **Delete** to remove them.
 
     ![surfshark delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark6.png){class="glboxshadow"}
 
-8. Modify Authentication Information.
+7. Modify Authentication Information.
 
     Click the gear icon on the right and select **Modify Authentication Information** to edit your login credentials.
 
     ![surfshark edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark7.png){class="glboxshadow"}
 
-9. Log out.
+8. Log out.
 
     Click the gear icon on the right and select **Logout** to log out of your Surfshark account.
 
@@ -641,7 +641,7 @@ In the web Admin Panel, go to **VPN** -> **VPN Client Profile**. Select the **Wi
 
 If you subscribe to other WireGuard service provider, download a configuration file from their website, then follow the steps below to set up the WireGuard Client. If you don't know how to download the configuration files, refer to [this guide](../tutorials/how_to_get_configuration_files_from_wireguard_service_providers.md) or contact their support.
 
-In the web Admin Panel, go to **VPN** -> **VPN Client Profile** and select the **WireGuard** tab.
+In the web Admin Panel, go to **VPN** -> **VPN Client Profile** and select the **WireGuard** tab in the upper right corner. On firmware v4.7 or v4.8, go to **VPN** -> **WireGuard Client**.
 
 1. Click **Add Manually**.
 

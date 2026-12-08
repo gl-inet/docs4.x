@@ -78,7 +78,7 @@ Flint 3 will act as the home router, while Mango 2 will act as the travel router
 
     ![connected travel](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas/connected_travel.png){class="glboxshadow"}
 
-    In Flint 3's web Admin Panel, it also displays the connection status, as shown below.
+    Flint 3's web Admin Panel also displays the connection status, as shown below.
 
     ![connected home](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas/connected_home.png){class="glboxshadow"}
 

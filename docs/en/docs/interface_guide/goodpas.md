@@ -10,7 +10,7 @@
 
 ---
 
-On the left side of the web Admin Panel, go to the **CLOUD SERVICES** -> **GoodPAS**.
+On the left side of the web Admin Panel, go to **CLOUD SERVICES** -> **GoodPAS**.
 
 GoodPAS is an advanced remote access solution integrated into the GL.iNet router SDK. It adopts the AmneziaWG protocol with built-in traffic obfuscation, delivering stable and secure connections for reliable remote access anytime, anywhere.
 
@@ -44,7 +44,7 @@ Flint 3 will act as the home router, while Mango 2 will act as the travel router
 
 2. Generate Access Code.
 
-    On the Flint 3's web Admin Panel, navigate to **CLOUD SERVICES** -> **GoodPAS**. Click **Use At Home**.
+    In Flint 3's web Admin Panel, navigate to **CLOUD SERVICES** -> **GoodPAS**. Click **Use At Home**.
 
     ![use at home](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas/use_at_home.png){class="glboxshadow"}
 
@@ -78,7 +78,7 @@ Flint 3 will act as the home router, while Mango 2 will act as the travel router
 
     ![connected travel](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas/connected_travel.png){class="glboxshadow"}
 
-    On the Flint 3's web Admin Panel, it also displays the connection status, as shown below.
+    In Flint 3's web Admin Panel, it also displays the connection status, as shown below.
 
     ![connected home](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas/connected_home.png){class="glboxshadow"}
 

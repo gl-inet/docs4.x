@@ -185,7 +185,7 @@ In the web Admin Panel, go to **VPN** -> **VPN Client Profile**. Select the **Wi
 
     Click the gear icon on the right and select **Modify Authentication Information** to edit your login credentials if necessary.
 
-    ![ipvanish edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish6.png){class="glboxshadow"}
+    ![ipvanish edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish6.png){class="glboxshadow"}
 
 7. Log out.
 
@@ -315,7 +315,7 @@ In the web Admin Panel, go to **VPN** -> **VPN Client Profile**. Select the **Wi
 
 7. Modify Authentication Information.
 
-    Click the gear icon on the right and select **Modify Authentication Information** to edit your login credentials.
+    Click the gear icon on the right and select **Modify Authentication Information** to update your NordVPN token.
 
     ![nordvpn edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn6.png){class="glboxshadow"}
 
@@ -433,7 +433,7 @@ In the web Admin Panel, go to **VPN** -> **VPN Client Profile**. Select the **Wi
 
 7. Log out.
 
-    Click the gear icon on the right and select **Logout** to log out of your purevpn account.
+    Click the gear icon on the right and select **Logout** to log out of your PureVPN account.
 
     ![purevpn logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn7.png){class="glboxshadow"}
 
@@ -553,7 +553,7 @@ In the web Admin Panel, go to **VPN** -> **VPN Client Profile**. Select the **Wi
 
 8. Log out.
 
-    Click the gear icon on the right and select **Logout** to log out of your windscribe account.
+    Click the gear icon on the right and select **Logout** to log out of your Windscribe account.
 
     ![windscribe logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe8.png){class="glboxshadow"}
 

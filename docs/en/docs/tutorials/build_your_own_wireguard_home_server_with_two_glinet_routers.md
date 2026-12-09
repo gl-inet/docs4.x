@@ -182,7 +182,7 @@ Log in to the web Admin Panel of GL-MT3000, go to **NETWORK** -> **LAN** to chan
 
 ### Add the configuration {#add-the-configuration}
 
-On the web Admin Panel of GL-MT3000, go to **VPN** -> **VPN Client Profile**. Select the **WireGuard** tab in the upper right corner and click **Add Manually**. On firmware v4.7 and earlier, go to **VPN** -> **WireGuard Client** and click **Add Manually**.
+On the web Admin Panel of GL-MT3000, go to **VPN** -> **VPN Client Profile**. Select the **WireGuard** tab in the upper right corner and click **Add Manually**. On firmware v4.8 and earlier, go to **VPN** -> **WireGuard Client** and click **Add Manually**.
 
 ![addwgclient1](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-1.png){class="glboxshadow"}
 

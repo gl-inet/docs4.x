@@ -70,7 +70,7 @@ Follow the steps below to enable Dynamic DNS.
 
     2. Click **Options** in the upper right.
 
-    3. Toggle the switch to on for **Allow Remote Access the LAN Subnet**.
+    3. Toggle the switch to on for **Allow Remote Access to the LAN Subnet**.
 
     4. Click **Apply**.
 
@@ -110,7 +110,7 @@ To connect to the OpenVPN server, you will need an OpenVPN client. You can set i
 
     8. Select **Connect** -> **OK** -> **Allow**. 
 
-    You will see the word "Connected" at the top of the VPN profile.
+        You will see the word "Connected" at the top of the VPN profile.
 
         ![connected status](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_openvpn_server/connected-status.png){class="glboxshadow"} 
 

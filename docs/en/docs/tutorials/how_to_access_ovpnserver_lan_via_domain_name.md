@@ -14,7 +14,7 @@ As shown below, you can access devices such as NAS and IP camera on the OpenVPN 
 
 This step applies when your VPN server cannot resolve local domain names properly. Skip this step if you are unsure.
 
-Log in to the web admin panel of your VPN server router, navigate to **NETWORK** -> **DNS** -> **Edit Hosts**.
+Log in to the web admin panel of your VPN server, and navigate to **NETWORK** -> **DNS** -> **Edit Hosts**.
 
 ![edit hosts](https://static.gl-inet.com/docs/router/en/4/tutorials/access_ovpnserver_lan_via_domain_names/edit_hosts.png){class="glboxshadow"}
 
@@ -70,7 +70,7 @@ On the **OpenVPN Server** page, click the **Start** button in the upper right co
 
 ### 5. Upload VPN Configuration {#5-upload-vpn-configuration}
 
-Log in to the web admin panel of your VPN client router, navigate to **VPN** -> **OpenVPN Client**, then click **Add Manually**.
+Log in to your VPN client's web Admin Panel. On firmware v4.9 and later, go to **VPN** -> **VPN Client Profile** and select the **OpenVPN** tab in the upper right corner. On firmware v4.8 and earlier, go to **VPN** -> **OpenVPN Client**. Then click **Add Manually**.
 
 ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/access_ovpnserver_lan_via_domain_names/ovpnclient_upload1.png){class="glboxshadow"}
 

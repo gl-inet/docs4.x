@@ -100,9 +100,9 @@ If your OpenVPN service provider is not integrated into our admin panel, please 
 
 In the following steps, we will use [PIA (Private Internet Access)](https://privateinternetaccess.com/offer/GLiNET_71dx4t8bl){target="_blank"} as an example.
 
-1. Download a configuration file from PIA (Private Internet Access) official website.
+1. Download a configuration file from PIA's official website.
 
-2. Log in to your router's web admin panel, go to **VPN** -> **VPN Client Profile**. Select the **OpenVPN** tab in the upper right corner, then click **Add Manually**.
+2. Log in to your router's web admin panel. On firmware v4.9 and later, go to **VPN** -> **VPN Client Profile** and select the **OpenVPN** tab in the upper right corner. On firmware v4.8 and earlier, go to **VPN** -> **OpenVPN Client**. Then click **Add Manually**.
 
     ![add manually](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/manual1.png){class="glboxshadow"}
 

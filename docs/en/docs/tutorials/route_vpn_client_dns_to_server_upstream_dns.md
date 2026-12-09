@@ -22,7 +22,7 @@ However, if you have deployed a self-hosted DNS Server (IP address `192.168.1.13
 
     ![manual dns](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/manual_dns.png){class="glboxshadow"}
 
-2. Navigate to **VPN** -> **WireGuard Server** and select the **Configuration** tab. Note the IPv4 address, which is usually `10.0.0.1/24` or `10.1.0.1/24`, depending on the router model and firmware version.
+2. Navigate to **VPN** -> **WireGuard Server** and select the **Configuration** tab. The IPv4 Address field usually shows `10.0.0.1/24` or `10.1.0.1/24`, depending on the router model and firmware version. Note the IP address without the prefix length (e.g., `10.0.0.1`) for use in Step 4.
 
     ![server ip](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/server_ip.png){class="glboxshadow"}
 

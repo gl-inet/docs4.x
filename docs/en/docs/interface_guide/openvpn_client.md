@@ -16,7 +16,7 @@ You can set up an OpenVPN client via the web admin panel or [mobile app](../faq/
 
 ---
 
-In the web Admin Panel, navigate to **VPN** -> **VPN Client Profile**, and select the **OpenVPN** tab.
+In the web Admin Panel, navigate to **VPN** -> **VPN Client Profile** and select the **OpenVPN** tab in the upper right corner. On firmware v4.8 and earlier, go to **VPN** -> **OpenVPN Client**.
 
 If you have a NordVPN subscription, click **NordVPN** to log in; otherwise, click **Add Manually** to upload the OpenVPN configuration files.
 
@@ -42,7 +42,7 @@ NordVPN quick setup is integrated into the admin panel of GL.iNet routers. You c
 
 2. Log in to your router's web admin panel, and go to **VPN** -> **VPN Client Profile**. Select the **OpenVPN** tab and choose **NordVPN**.
 
-    Input the **service credentials** obtained in step 1 (Note: The service credentials is **NOT** your login account email and password), then click **Save and Continue**.
+    Input the **service credentials** obtained in step 1 (Note: The service credentials are **NOT** your login account email and password), then click **Save and Continue**.
    
     ![input nordvpn service credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn1.png){class="glboxshadow"}
 
@@ -108,9 +108,9 @@ If your OpenVPN service provider is not integrated into our admin panel, please 
 
 In the following steps, we will use [PIA (Private Internet Access)](https://privateinternetaccess.com/offer/GLiNET_71dx4t8bl){target="_blank"} as an example.
 
-1. Download a configuration file from Private Internet Access official website.
+1. Download a configuration file from PIA (Private Internet Access) official website.
 
-2. Log in to your router's web admin panel, navigate to VPN -> OpenVPN Client, and click **Add Manually**.
+2. Log in to your router's web admin panel, go to **VPN** -> **VPN Client Profile**. Select the **OpenVPN** tab in the upper right corner, then click **Add Manually**.
 
     ![add manually](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/manual1.png){class="glboxshadow"}
 

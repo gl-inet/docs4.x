@@ -40,13 +40,13 @@ NordVPN quick setup is integrated into the admin panel of GL.iNet routers. You c
 
     ![nordvpn service credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nord_service_credentials.jpg){class="glboxshadow"}
 
-2. Log in to your router's web admin panel, and go to **VPN** -> **VPN Client Profile**. Select the **OpenVPN** tab and choose **NordVPN**.
+2. Log in to your router's web admin panel. On firmware v4.9 and later, go to **VPN** -> **VPN Client Profile** and select the **OpenVPN** tab in the upper right corner. On firmware v4.8 and earlier, go to **VPN** -> **OpenVPN Client**. Then click **NordVPN**.
 
     Input the **service credentials** obtained in step 1 (Note: The service credentials are **NOT** your login account email and password), then click **Save and Continue**.
    
     ![input nordvpn service credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn1.png){class="glboxshadow"}
 
-3. Select the protocol, set the maximum number of servers per location, and choose the locations. You can also select **Show only selected item** to check your selected locations. Then click **Apply**.
+4. Select the protocol, set the maximum number of servers per location, and choose the locations. You can also select **Show only selected item** to check your selected locations. Then click **Apply**.
 
     ![select nordvpn servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn2.png){class="glboxshadow"}
 
@@ -54,31 +54,31 @@ NordVPN quick setup is integrated into the admin panel of GL.iNet routers. You c
 
     ![nordvpn configuration files](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn3.png){class="glboxshadow"}
 
-4. Start a connection.
+5. Start a connection.
 
     Select a preferred server, and click the three-dot icon on the right to start a connection.
 
     ![nordvpn start connect](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn4.png){class="glboxshadow"}
 
-5. Once connected, a green dot will appear next to the configuration file.
+6. Once connected, a green dot will appear next to the configuration file.
 
     ![nordvpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn5.png){class="glboxshadow"}
 
     You can also check the VPN connection details on the **VPN Dashboard**.
 
-6. Update servers.
+7. Update servers.
 
     You can click **Update Servers** to obtain the latest available server list, avoiding connection failures caused by server maintenance or shutdown.
 
     ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn6.png){class="glboxshadow"}
 
-7. Delete Configurations.
+8. Delete Configurations.
 
     Click the gear icon on the right and select **Delete Configurations** to enter selection mode. You can select specific configuration files or all configuration files, then click **Delete** to remove them.
 
     ![nordvpn delete all](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn7.png){class="glboxshadow"}
 
-8. Modify Authentication Information.
+9. Modify Authentication Information.
 
     Click the gear icon on the right and select **Modify Authentication Information**.
 
@@ -88,7 +88,7 @@ NordVPN quick setup is integrated into the admin panel of GL.iNet routers. You c
 
     ![nordvpn edit credentials 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-2.png){class="glboxshadow"}
 
-9. Log out.
+10. Log out.
 
     Click the gear icon on the right and select **Logout** to log out of your NordVPN account.
 

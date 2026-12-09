@@ -72,33 +72,25 @@ NordVPN quick setup is integrated into the admin panel of GL.iNet routers. You c
 
     ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn6.png){class="glboxshadow"}
 
-7. Edit credentials.
+7. Delete Configurations.
 
-    Click the gear icon and select **Modify Authentication Information**.
+    Click the gear icon on the right and select **Delete Configurations** to enter selection mode. You can select specific configuration files or all configuration files, then click **Delete** to remove them.
 
-    ![nordvpn edit credentials 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn7-1.png){class="glboxshadow"}
+    ![nordvpn delete all](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn7.png){class="glboxshadow"}
+
+8. Modify Authentication Information.
+
+    Click the gear icon on the right and select **Modify Authentication Information**.
+
+    ![nordvpn edit credentials 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-1.png){class="glboxshadow"}
  
-    ![nordvpn edit credentials 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn7-2.png){class="glboxshadow"}
-
     You can edit your NordVPN service credentials here.
 
-    ![nordvpn edit credentials 3](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn7-3.png){class="glboxshadow"}
-
-8. Delete all files.
-
-    Click the gear icon and select **Delete Configurations** to enter selection mode.
-
-    ![nordvpn delete all 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-1.png){class="glboxshadow"}
-
-    ![nordvpn delete all 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-2.png){class="glboxshadow"}
-
-    Select the checkbox in the table header, then click **Delete** at the bottom of the page to delete all configuration files.
-
-    ![nordvpn delete all 3](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-3.png){class="glboxshadow"}
+    ![nordvpn edit credentials 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-2.png){class="glboxshadow"}
 
 9. Log out.
 
-    Click the gear icon and select **Logout** to log out of your NordVPN account.
+    Click the gear icon on the right and select **Logout** to log out of your NordVPN account.
 
     ![logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/logout.png){class="glboxshadow"}
 

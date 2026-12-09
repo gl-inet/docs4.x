@@ -182,7 +182,7 @@ Log in to the web Admin Panel of GL-MT3000, go to **NETWORK** -> **LAN** to chan
 
 ### Add the configuration {#add-the-configuration}
 
-On the web Admin Panel of GL-MT3000, go to **VPN** -> **WireGuard Client**, and click **Add Manually**.
+On the web Admin Panel of GL-MT3000, go to **VPN** -> **VPN Client Profile**. Select the **WireGuard** tab in the upper right corner and click **Add Manually**. On firmware v4.8 and earlier, go to **VPN** -> **WireGuard Client** and click **Add Manually**.
 
 ![addwgclient1](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-1.png){class="glboxshadow"}
 
@@ -198,9 +198,9 @@ You can also click **Manually Add Configuration** and paste the configuration te
 
 ![addwgclient4](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-4.png){class="glboxshadow"}
 
-![addwgclient5](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-5.jpg){class="glboxshadow"}
+![addwgclient5](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-5.png){class="glboxshadow" width=570}
 
-The configuration file will be displayed on the WireGuard Client page once it is uploaded successfully.
+The configuration file will be displayed on the page once it is uploaded successfully.
 
 ![addwgclient6](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-6.png){class="glboxshadow"}
 
@@ -216,15 +216,15 @@ Wait a few minutes. Once it is connected successfully, a green dot will light up
 
 Turn to **VPN Dashboard**, and you will see that your client is connecting to the server with your home public IP. The page may vary slightly depending on the firmware version.
 
-![clientup](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgclientup.jpg){class="glboxshadow"}
+![clientup](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgclientup.png){class="glboxshadow"}
 
 Log back in to the web Admin Panel of GL-MT6000 (the WireGuard server), go to **VPN** -> **WireGuard Server** (or go to **VPN** -> **VPN Dashboard** if you use firmware v4.7 and earlier), and you will also see the connection status, indicating that the client is connected.
 
 ![servercon](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgservercon-4.8.png){class="glboxshadow"}
-<small>(WireGuard Server page in FW v4.8)</small>
+<small>(WireGuard Server page in firmware v4.8 and above)</small>
 
 ![servercon](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgservercon-4.7.jpg){class="glboxshadow"}
-<small>(VPN Dashboard page in FW v4.7 and earlier)</small>
+<small>(VPN Dashboard page in firmware v4.7 and earlier)</small>
 
 ## Prep for remote VPN fixes ahead {#prep-for-remote-vpn-fixes-ahead}
 

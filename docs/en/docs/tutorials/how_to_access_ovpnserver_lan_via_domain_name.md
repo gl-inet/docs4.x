@@ -70,7 +70,7 @@ On the **OpenVPN Server** page, click the **Start** button in the upper right co
 
 ### 5. Upload VPN Configuration {#5-upload-vpn-configuration}
 
-Log in to the web admin panel of your VPN client router, navigate to **VPN** -> **OpenVPN Client**, then click **Add Manually**.
+Log in to your VPN client router's web Admin Panel. On firmware v4.9 and later, go to **VPN** -> **VPN Client Profile** and select the **OpenVPN** tab in the upper right corner. On firmware v4.8 and earlier, go to **VPN** -> **OpenVPN Client**. Then click **Add Manually**.
 
 ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/access_ovpnserver_lan_via_domain_names/ovpnclient_upload1.png){class="glboxshadow"}
 

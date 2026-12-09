@@ -200,7 +200,7 @@ You can also click **Manually Add Configuration** and paste the configuration te
 
 ![addwgclient5](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-5.png){class="glboxshadow" width=570}
 
-The configuration file will be displayed on the WireGuard Client page once it is uploaded successfully.
+The configuration file will be displayed on the page once it is uploaded successfully.
 
 ![addwgclient6](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-6.png){class="glboxshadow"}
 

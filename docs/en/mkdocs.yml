@@ -390,6 +390,7 @@ nav:
   - User Guide:
     - Overview: user_guide/index.md
     - GL-VB7200BE (Velica 7 Hub): user_guide/gl-vb7200be/index.md
+    - GL-VB3600BE (Velica 7 Node): user_guide/gl-vb3600be/index.md
     - GL-MT6000 (Fortify): user_guide/gl-mt6000ft/index.md
     - GL-MG1300 (Mango 2): user_guide/gl-mg1300/index.md
     - GL-BE14000 (Flint 4): user_guide/gl-be14000/index.md

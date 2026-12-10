@@ -2,15 +2,15 @@
 
 ## Product overview {#product-overview}
 
-Velica 7 Mesh Node (GL-VB3600BE) is a dual-band Wi-Fi 7 add-on for the Velica 7 Mesh Hub (GL-VB7200BE) or any compatible GL.iNet router that supports Mesh feature. Available separately, it lets you expand an existing network when you need Wi-Fi coverage in more rooms or on another floor. Each Node delivers combined Wi-Fi speeds of up to 3.6 Gbps and includes two 2.5GbE Ethernet ports for wired backhaul or client connections. It supports wired or wireless backhaul and sync the main router's Wi-Fi name and password after joining the Mesh network.
+Velica 7 Mesh Node (GL-VB3600BE) is a dual-band Wi-Fi 7 add-on for the Velica 7 Mesh Hub (GL-VB7200BE) or any compatible GL.iNet router that supports the Mesh feature. Available separately, it lets you expand an existing network when you need Wi-Fi coverage in more rooms or on another floor. Each Node delivers combined Wi-Fi speeds of up to 3.6 Gbps and includes two 2.5GbE Ethernet ports for wired backhaul or client connections. It supports wired or wireless backhaul and syncs the main router's Wi-Fi name and password after joining the Mesh network.
 
 ![gl-vb3600be interface](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-vb3600be/vb3600be_overview.jpg){class="glboxshadow"}
 
 ## How to set up Velica 7 Node {#how-to-set-up-velica-7-node}
 
-> **Using the Velica 7 Mesh System kit?** Its Hub and two included Nodes are factory-paired. Follow the [Velica 7 Mesh Hub User Guide](../gl-vb7200be/index.md#) for first-time setup.
+> **Using the Velica 7 Mesh System kit?** Its Hub and two included Nodes are factory-paired. Follow [Set up the Mesh System](../gl-vb7200be/index.md#set-up-the-mesh-system) for first-time setup.
 
-The following steps apply to the case that you need to add a separately purchased Node to your main router's network. The main router can be the Velica 7 Mesh Hub, or any compatible GL.iNet router that supports Mesh feature.
+The following steps apply to the case that you need to add a separately purchased Node to your main router's network. The main router can be the Velica 7 Mesh Hub, or any compatible GL.iNet router that supports the Mesh feature.
 
 ### Before you begin {#before-you-begin}
 
@@ -21,7 +21,7 @@ The following steps apply to the case that you need to add a separately purchase
 
 ### Start pairing {#start-pairing}
 
-Choose either of the following methods to pair your Node with the main router.
+Choose one of the following methods to pair your Node with the main router.
 
 ??? note "Method 1: Using the Mesh buttons"
 
@@ -54,7 +54,7 @@ Choose either of the following methods to pair your Node with the main router.
 
 ??? note "Method 3: Wired Backhaul"
 
-    If you prefer wired backhaul among your main router and Mesh nodes, connect one of your main router's LAN ports to either of the Node's two Ethernet ports using a Cat6/Cat6A or higher-grade cable. Wait for configuration synchronization and check the Mesh topology in the main router's web Admin Panel. 
+    In the main router's web Admin Panel, go to **MESH** and select **Main Router** if that mode is not already active. Connect one of the main router's LAN ports to either of the Node's two Ethernet ports using a Cat6/Cat6A or higher-grade cable. Wait for configuration synchronization and check the Mesh topology in the main router's web Admin Panel.
     
     The remaining port can connect a wired client.
 
@@ -66,13 +66,13 @@ Choose either of the following methods to pair your Node with the main router.
 
 ### Place the Node {#place-the-node}
 
-Once pairing is complete, move the Node to the area where you need more coverage, keeping it within the existing Mesh network's Wi-Fi range. Reconnect it to power and confirm that it comes back online. Move it closer to the main router if the wireless connection is weak.
+Once pairing is complete, move the Node to the area where you need more coverage. For wireless backhaul, keep it within the existing Mesh network's Wi-Fi range and move it closer to the main router if the connection is weak. For wired backhaul, reconnect the Ethernet cable to a LAN connection back to the main router. Reconnect the Node to power and confirm that it comes back online.
 
 After joining, the Node uses the same Wi-Fi name and password as the main router. Connect your devices to the existing network to enjoy the whole-home Mesh network.
 
 ## Manage your Node {#manage-your-node}
 
-On a device connected to the Mesh network, log in to the main router's web Admin Panel. Open the **Mesh** page to view the Node's online status, backhaul method, and connection quality.
+On a device connected to the Mesh network, log in to the main router's web Admin Panel. Open the **MESH** page to view the Node's online status, backhaul method, and connection quality.
 
 ![manage node 1](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-vb3600be/manage_node1.png){class="glboxshadow"}
 
@@ -90,11 +90,11 @@ Click a Mesh Node on the topology to view the Node details and perform available
 
 2. Changes or modifications not expressly approved by the party responsible for compliance could void the user's authority to operate the equipment.
 
-3. **Note**: This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation. This equipment generates uses and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:  
+3. **Note**: This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation. This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:  
     - Reorient or relocate the receiving antenna.  
     - Increase the separation between the equipment and receiver.  
     - Connect the equipment into an outlet on a circuit different from that to which the receiver is connected.  
-    - Consult the dealer or an experienced radio/TV technician for help important announcement.
+    - Consult the dealer or an experienced radio/TV technician for help.
 
 **FCC Radiation Exposure Statement**
 

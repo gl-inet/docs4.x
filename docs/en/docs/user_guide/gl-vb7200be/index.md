@@ -93,7 +93,7 @@ Scroll or swipe horizontally to explore the touchscreen displays.
 
 ![factory reset](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-vb7200be/touchscreen/reset.png){width="200"}
 
-<figcaption>Press and hold the Reset button on the rear panel for 10 seconds, then release it to factory reset the Hub.</figcaption>
+<figcaption>Press and hold the Reset button on the rear panel for 10 seconds, then release it to restore the Hub to factory settings.</figcaption>
 </figure>
 
 </div>
@@ -218,7 +218,7 @@ On the left side of the web Admin Panel, go to **CLOUD SERVICES**.
 
 === "GL.iNet Account"
 
-    The GL.iNet Account allows you to connect and manage your devices and cloud services. You can access both GoodCloud and the glinet App seamlessly, ensuring a secure and improved experience. This provides you a more convenient way to manage your network from anywhere, at any time. See [GL.iNet Account](../../interface_guide/glinet_account.md) for details.
+    The GL.iNet Account allows you to connect and manage your devices and cloud services. You can access both GoodCloud and the glinet App seamlessly, ensuring a secure and improved experience. This provides you with a more convenient way to manage your network from anywhere, at any time. See [GL.iNet Account](../../interface_guide/glinet_account.md) for details.
 
 === "GoodCloud"
 
@@ -268,7 +268,7 @@ On the left side of the web Admin Panel, go to **NETWORK**.
 
 === "IPv6"
 
-    IPv6, or Internet Protocol version 6, is the most recent version of the Internet Protocol designed to replace IPv4. It provides a vastly larger address space, allowing for a virtually unlimited number of unique IP addresses, which is essential for accommodating the growing number of devices connected to the internet. See [IPV6](../../interface_guide/ipv6.md) for details.
+    IPv6, or Internet Protocol version 6, is the most recent version of the Internet Protocol designed to replace IPv4. It provides a vastly larger address space, allowing for a virtually unlimited number of unique IP addresses, which is essential for accommodating the growing number of devices connected to the internet. See [IPv6](../../interface_guide/ipv6.md) for details.
 
 ---
 
@@ -329,7 +329,7 @@ On the left side of the web Admin Panel, go to **SECURITY**.
 
 === "Security Scan"
 
-    The Security Scan performs a security check on your router. It evaluates your router's security settings and produces a security score, alongside risk alerts and optimization suggestions. You can adjust your configurations based on the scan results to enhance router's security. See [Security Scan](../../interface_guide/security_scan.md) for details.
+    The Security Scan performs a security check on your router. It evaluates your router's security settings and produces a security score, alongside risk alerts and optimization suggestions. You can adjust your configurations based on the scan results to enhance your router's security. See [Security Scan](../../interface_guide/security_scan.md) for details.
 
 === "ACL"
 
@@ -369,7 +369,7 @@ On the left side of the web Admin Panel, go to **APPLICATIONS**.
 
 === "Dynamic DNS"
 
-    Dynamic DNS (DDNS) automatically detects and updates the IP address associated with a domain in real-time. It maps a domain name to your router's dynamic public IP address, so you can access your network remotely without a static IP address. See [Dynamic DNS](../../interface_guide/ddns.md) for details. 
+    Dynamic DNS (DDNS) maps a domain name to the router's changing public IP address. Remote access requires a public IP address and an enabled remote access protocol. See [Dynamic DNS](../../interface_guide/ddns.md) for details. 
 
 === "Network Storage"
 
@@ -391,7 +391,7 @@ On the left side of the web Admin Panel, go to **APPLICATIONS**.
 
 === "Tor"
 
-    Tor, short for The Onion Router, is a privacy-focused network that enables anonymous communication over the internet. It routes internet traffic through a series of volunteer-operated servers (nodes) to obscure the user's location and usage, making it difficult to trace online activities. See [Tor](../../interface_guide/tor.md) for details.
+    Tor, short for The Onion Router, allows your router to automatically route connected devices' Internet-bound TCP traffic through the Tor network. No proxy configuration is needed on individual devices. Public websites accessed through Tor see the Tor exit node's IP address instead of your public IP address. See [Tor](../../interface_guide/tor.md) for details.
 
 ## System {#system}
 
@@ -437,7 +437,7 @@ On the left side of the web Admin Panel, go to **SYSTEM**.
     
 === "Display Management"
 
-    The Display Management page offers you a full-range of functions to manage the touchscreen display and related settings.
+    The Display Management page offers you a full range of functions to manage the touchscreen display and related settings.
 
     - Function Management: Manage which functions are shown on the touchscreen, tailoring the display to your needs.
     - Wallpaper: Customize the wallpaper and wake display style.

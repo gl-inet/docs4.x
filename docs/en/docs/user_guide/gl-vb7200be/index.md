@@ -44,7 +44,7 @@ Scroll or swipe horizontally to explore the touchscreen displays.
 
 ![mesh](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-vb7200be/touchscreen/mesh.png){width="200"}
 
-<figcaption>The number of nodes connected to this Hub. Click Scan Nodes to start scanning for nearby Mesh Nodes.</figcaption>
+<figcaption>The number of nodes connected to this Hub. Tap <strong>Scan Nodes</strong> to start scanning for nearby Mesh Nodes.</figcaption>
 </figure>
 
 <figure markdown="1">
@@ -86,14 +86,14 @@ Scroll or swipe horizontally to explore the touchscreen displays.
 
 ![network repair](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-vb7200be/touchscreen/repair.png){width="200"}
 
-<figcaption>Press and hold the Reset button on the rear panel for 4 seconds, then release it to repair your network.</figcaption>
+<figcaption>Hold down the <strong>Reset</strong> button for 4 seconds, then release it to repair your network. Do not power off the Hub during the process.</figcaption>
 </figure>
 
 <figure markdown="1">
 
 ![factory reset](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-vb7200be/touchscreen/reset.png){width="200"}
 
-<figcaption>Press and hold the Reset button on the rear panel for 10 seconds, then release it to restore the Hub to factory settings.</figcaption>
+<figcaption>Hold down the <strong>Reset</strong> button for 10 seconds, then release it to restore the Hub to factory settings. Do not power off the Hub during the reset.</figcaption>
 </figure>
 
 </div>
@@ -174,7 +174,7 @@ The Velica 7 Mesh System includes **one GL-VB7200BE Hub and two GL-VB3600BE Node
 
 Log in to the Velica 7's web Admin Panel to manage more settings.
 
-First, connect a device (e.g., computer, laptop or smartphone) to Velica 7 Mesh network via Wi-Fi or an Ethernet cable.
+First, connect a device (e.g., computer, laptop or smartphone) to the Velica 7 Mesh network via Wi-Fi or an Ethernet cable.
 
 Next, open a web browser and enter `192.168.8.1` in the address bar to access the login page. Enter your admin password and you will be logged into the Velica 7's web Admin Panel.
 
@@ -278,7 +278,7 @@ On the left side of the web Admin Panel, go to **NETWORK**.
 
 === "Network Mode"
 
-    Network mode refers to the various operational roles and functions that a router can assume to meet different network deployment needs. Common network modes for router include router mode, extender mode, and access point mode. See [Network Mode](../../interface_guide/network_mode.md) for details.
+    Network mode refers to the various operational roles and functions that a router can assume to meet different network deployment needs. Common network modes for routers include Router mode, Extender mode, and Access Point mode. See [Network Mode](../../interface_guide/network_mode.md) for details.
 
 === "Drop-in Gateway"
 
@@ -357,7 +357,7 @@ On the left side of the web Admin Panel, go to **SECURITY**.
 
 === "NAT Mode"
 
-    NAT Mode page allows you to enable or disable Full Cone NAT and SIP ALG (Application Layer Gateway) functionality. See [NAT Mode](../../interface_guide/nat_settings.md) for details.
+    The NAT Mode page allows you to enable or disable Full Cone NAT and SIP ALG (Application Layer Gateway) functionality. See [NAT Mode](../../interface_guide/nat_settings.md) for details.
 
 ## Applications {#applications}
 

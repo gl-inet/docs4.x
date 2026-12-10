@@ -77,23 +77,23 @@ Scroll or swipe horizontally to explore the touchscreen displays.
 
 <figure markdown="1">
 
-![lock screen](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-vb7200be/touchscreen/wakeup_screen.png){width="200"}
+![wakeup screen](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-vb7200be/touchscreen/wakeup_screen.png){width="200"}
 
 <figcaption>The default wake-up screen displays the day of the week, the date of the month, and the time. You can customize it in the web Admin Panel.</figcaption>
 </figure>
 
 <figure markdown="1">
 
-![lock screen](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-vb7200be/touchscreen/repair.png){width="200"}
+![network repair](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-vb7200be/touchscreen/repair.png){width="200"}
 
-<figcaption>Press and hold the Reset button at the rear panel for 3 seconds to repair your network.</figcaption>
+<figcaption>Press and hold the Reset button on the rear panel for 4 seconds, then release it to repair your network.</figcaption>
 </figure>
 
 <figure markdown="1">
 
-![reset](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-vb7200be/touchscreen/reset.png){width="200"}
+![factory reset](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-vb7200be/touchscreen/reset.png){width="200"}
 
-<figcaption>Press and hold the Reset button at the rear panel for 10 seconds to factory reset your Hub.</figcaption>
+<figcaption>Press and hold the Reset button on the rear panel for 10 seconds, then release it to factory reset the Hub.</figcaption>
 </figure>
 
 </div>
@@ -107,7 +107,7 @@ Choose the setup instructions for your package:
 
 ### Set up a single Hub {#set-up-a-single-hub}
 
-1. Power on the Velica 7 Mesh Hub.
+1. Connect the Velica 7 Mesh Hub to your internet source, then power it on.
 
     If you use a modem, disconnect its power adapter and wait 1 to 2 minutes. Reconnect it to power, then wait about 2 minutes for it to start up.
 
@@ -198,13 +198,13 @@ This page lets you use the DNS servers assigned automatically by the upstream ne
 
 On the left side of the web Admin Panel, go to **WIRELESS**.
 
-This page lets you configure various Wi-Fi networks, including MLO Wi-Fi, Main Network, Guest Network and IoT Network. For each Wi-Fi network, you can independently configure both 5 GHz and 2.4 GHz bands. You can also configure basic settings for each band, such as the Wi-Fi SSID, security mode, password, and enable randomized BSSID. See [Wireless](../../interface_guide/wireless.md) for details.
+This page lets you configure MLO Wi-Fi, Main Network, Guest Network, and IoT Network. Select both 2.4 GHz and 5 GHz when creating an MLO Wi-Fi network. For the Main, Guest, and IoT networks, you can configure each band separately. See [Wireless](../../interface_guide/wireless.md) for details.
 
 ## Mesh {#mesh}
 
 On the left side of the web Admin Panel, go to **MESH**.
 
-Mesh is a feature based on the Wi-Fi EasyMesh™ standard that extends whole-home Wi‑Fi coverage and enables seamless roaming. For the Velica 7 Mesh system, set the GL-VB7200BE Mesh Hub as the main router and join the two GL-VB3600BE Nodes into the Mesh system for seamless Wi-Fi roaming. See [Mesh](../../interface_guide/mesh.md) for details.
+Mesh is a feature based on the Wi-Fi EasyMesh™ standard that extends whole-home Wi-Fi coverage and enables seamless roaming. The two Nodes included in the Velica 7 Mesh System are factory-paired with the Hub and join automatically during [Mesh System setup](#set-up-the-mesh-system). For general information about managing nodes, see [Mesh](../../interface_guide/mesh.md#manage-nodes).
 
 ## Clients {#clients}
 
@@ -232,7 +232,7 @@ On the left side of the web Admin Panel, go to **CLOUD SERVICES**.
 
 On the left side of the web Admin Panel, go to **VPN**.
 
-A VPN (virtual private network) creates a secure, encrypted traffic between your device and the VPN server. It provides an added layer of privacy and security (VPN client) and allows you to access a remote network (VPN server). Velica 7 Mesh Hub supports OpenVPN and WireGuard protocols. 
+A VPN (virtual private network) creates a secure, encrypted tunnel between your device and the VPN server. It provides an added layer of privacy and security (VPN client) and allows you to access a remote network (VPN server). Velica 7 Mesh Hub supports OpenVPN and WireGuard protocols.
 
 === "OpenVPN" 
     
@@ -254,7 +254,7 @@ On the left side of the web Admin Panel, go to **NETWORK**.
 
 === "Multi-WAN"
 
-    Multi-WAN is a networking feature that allows you to set up your router with multiple internet connections (e.g., cellular, repeater, and ethernet) at the same time. If your current internet connection fails, the router will automatically switch to another internet connection. This ensures smooth and uninterrupted internet access. See [Multi-WAN](../../interface_guide/multi-wan.md) for details. 
+    Multi-WAN lets you configure multiple internet connections, such as Ethernet, Repeater, USB Tethering, and Cellular. In Failover mode, if the active connection fails, the router switches to another available connection. In Load Balance mode, these multiple network links can be used simultaneously to increase bandwidth and improve total throughput. See [Multi-WAN](../../interface_guide/multi-wan.md) for details.
 
 === "LAN"
 
@@ -291,7 +291,7 @@ On the left side of the web Admin Panel, go to **NETWORK**.
 
 === "Network Acceleration"
 
-    Network acceleration can reduce CPU load and speeds up traffic packet forwarding. See [Network Acceleration](../../interface_guide/network_acceleration.md) for details.
+    Network acceleration can reduce CPU load and speed up packet forwarding. See [Network Acceleration](../../interface_guide/network_acceleration.md) for details.
 
 ## Flow Control {#flow-control}
 
@@ -440,11 +440,11 @@ On the left side of the web Admin Panel, go to **SYSTEM**.
     The Display Management page offers you a full-range of functions to manage the touchscreen display and related settings.
 
     - Function Management: Manage which functions are shown on the touchscreen, tailoring the display to your needs.
-    ‒ Wallpaper: Customize the wallpaper and wake display style.
-    ‒ Brightness: Adjust the touchscreen brightness. Use the slider or enter a specific percentage to fit different lighting conditions.
-    ‒ Auto Lock: Set the time delay for the screen to auto-lock when there is no activity. The range is 1 minute to 30 minutes.
-    ‒ Screen Always On: Toggle this option to decide if the touchscreen stays on continuously or turns off after inactivity.
-    ‒ Enable Screen Passcode: Set a passcode for the touchscreen for an extra layer of security.
+    - Wallpaper: Customize the wallpaper and wake display style.
+    - Brightness: Adjust the touchscreen brightness. Use the slider or enter a specific percentage to fit different lighting conditions.
+    - Auto Lock: Set the time delay for the screen to auto-lock when there is no activity. The range is 1 minute to 30 minutes.
+    - Screen Always On: Toggle this option to decide if the touchscreen stays on continuously or turns off after inactivity.
+    - Enable Screen Passcode: Set a passcode for the touchscreen for an extra layer of security.
 
     See [Display Management](../../interface_guide/display_management.md) for details.
 

@@ -40,6 +40,76 @@ div.gl-product-model{
 img.glboxshadow {
   box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
 }
+/* Horizontally scrollable touchscreen images with individual captions. */
+.md-typeset .gl-touchscreen-gallery {
+  display: flex;
+  gap: 16px;
+  max-width: 100%;
+  overflow-x: scroll;
+  padding: 4px 4px 16px;
+  scrollbar-color: var(--md-default-fg-color--light) var(--md-default-fg-color--lightest);
+}
+
+.md-typeset .gl-touchscreen-gallery:focus-visible {
+  outline: 2px solid var(--md-primary-fg-color);
+  outline-offset: 2px;
+}
+
+.md-typeset .gl-touchscreen-gallery::-webkit-scrollbar {
+  height: 12px;
+}
+
+.md-typeset .gl-touchscreen-gallery::-webkit-scrollbar-track {
+  background: var(--md-default-fg-color--lightest);
+  border-radius: 6px;
+}
+
+.md-typeset .gl-touchscreen-gallery::-webkit-scrollbar-thumb {
+  background: var(--md-default-fg-color--light);
+  border-radius: 6px;
+}
+
+.md-typeset .gl-touchscreen-gallery > figure {
+  box-sizing: border-box;
+  flex: 0 0 214px;
+  max-width: 85%;
+  margin: 0;
+  padding: 16px;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+  text-align: left;
+}
+
+.md-typeset .gl-touchscreen-gallery > figure > p {
+  margin: 0 0 16px;
+}
+
+.md-typeset .gl-touchscreen-gallery img {
+  display: block;
+  width: 180px;
+  height: 288px;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+.md-typeset .gl-touchscreen-gallery figcaption {
+  max-width: none;
+  margin: 0;
+  font-size: 0.72rem;
+  font-style: normal;
+  line-height: 1.5;
+}
+
+@media print {
+  .md-typeset .gl-touchscreen-gallery {
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+
+  .md-typeset .gl-touchscreen-gallery > figure {
+    break-inside: avoid;
+  }
+}
 @media only screen and (max-width: 30em) {
 	.gl-product-row-box {
     grid-template-columns: 50% 50%;

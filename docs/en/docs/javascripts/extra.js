@@ -204,6 +204,37 @@ var initPhotoSwipeFromDOM = function(gallerySelector) {
 // execute above function
 initPhotoSwipeFromDOM('.gl-lightbox');
 
+// Translate vertical mouse-wheel movement inside touchscreen galleries.
+(function () {
+    document.querySelectorAll('.gl-touchscreen-gallery').forEach(function (gallery) {
+        gallery.addEventListener('wheel', function (event) {
+            // Preserve browser zoom and native horizontal/Shift-wheel scrolling.
+            if (event.ctrlKey || event.metaKey || event.shiftKey || event.deltaX !== 0 || event.deltaY === 0) {
+                return;
+            }
+
+            var maxScroll = gallery.scrollWidth - gallery.clientWidth;
+            var atStart = gallery.scrollLeft <= 1;
+            var atEnd = gallery.scrollLeft >= maxScroll - 1;
+
+            // Let the page scroll when the gallery cannot move in this direction.
+            if (maxScroll <= 0 || (event.deltaY < 0 && atStart) || (event.deltaY > 0 && atEnd)) {
+                return;
+            }
+
+            var delta = event.deltaY;
+            if (event.deltaMode === 1) {
+                delta *= parseFloat(window.getComputedStyle(gallery).lineHeight) || 16;
+            } else if (event.deltaMode === 2) {
+                delta *= gallery.clientWidth;
+            }
+
+            event.preventDefault();
+            gallery.scrollLeft += delta;
+        }, { passive: false });
+    });
+})();
+
 (function () {
     var selectors = document.querySelectorAll('.gl-link-select');
 

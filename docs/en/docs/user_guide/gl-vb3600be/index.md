@@ -98,7 +98,7 @@ Click a Mesh Node on the topology to view the Node details and perform available
 
 **FCC Radiation Exposure Statement**
 
-This equipment complies with FCC radiation exposure limits set forth for an uncontrolled environment. This equipment should be installed and operated with minimum distance 30cm between the radiator and your body. This transmitter must not be co-located or operating in conjunction with any other antenna or transmitter.
+This equipment complies with FCC radiation exposure limits set forth for an uncontrolled environment. This equipment should be installed and operated with a minimum distance of 30 cm between the radiator and your body. This transmitter must not be co-located or operating in conjunction with any other antenna or transmitter.
 
 Hereby, GL TECHNOLOGIES (HONG KONG) LIMITED declares that the radio equipment type [Velica 7 Mesh Node, GL-VB3600BE] is in compliance with the essential requirements and other relevant provisions of Directive 2014/53/EU. The full text of the EU declaration of conformity is available at [https://www.gl-inet.com/products/certificate](https://www.gl-inet.com/products/certificate){target="_blank"}.
 
@@ -115,7 +115,7 @@ This device contains licence-exempt transmitter(s)/receiver(s) that comply with 
 
 The device for operation in the band 5150–5250 MHz is only for indoor use to reduce the potential for harmful interference to co-channel mobile satellite systems.
 
-RF Exposure Compliance
+RF Exposure Compliance  
 This equipment complies with IC RSS-102 radiation exposure limits set forth for an uncontrolled environment. This equipment should be installed and operated with minimum distance 30 cm between the radiator and your body. This transmitter must not be co-located or operating in conjunction with any other antenna or transmitter.
 
 **CE Statement**

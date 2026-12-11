@@ -210,7 +210,7 @@ Configure your Mudi 7 using one of the following supported internet connections.
 
     3. Once Mudi 7 is successfully connected to the internet, the signal bars and cellular status will appear in the top right corner of the touchscreen. You can also check the connection details on the web Admin Panel.
 
-    Please refer to [Connect to the Internet via cellular](../../interface_guide/internet_cellular.md) for details.
+    Please refer to [Connect to the Internet via cellular](../../interface_guide/internet_cellular_v4.10.md#network-setup) for details.
 
     **Note**:
 

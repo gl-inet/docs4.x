@@ -102,7 +102,7 @@ Configure your Mudi 7 using one of the following supported internet connections.
 
     **Note**:
         
-    - The built-in eSIM and Nano-SIM 2 are mutually exclusive and cannot be activated at the same time. The eSIM is disabled by default. If you enable the eSIM, the Nano-SIM card in SIM 2 slot will not work.
+    - The built-in eSIM and Nano-SIM 2 are mutually exclusive and cannot be activated at the same time. The eSIM is disabled by default. If you enable the eSIM, the Nano-SIM card in the SIM 2 slot will not work.
         
     - A SIMPoYo eSIM physical card will be recognized as a regular SIM card without eSIM functionality on Mudi 7. 
 
@@ -122,7 +122,7 @@ Configure your Mudi 7 using one of the following supported internet connections.
 
     **Note**:
 
-    1. The built-in eSIM and Nano-SIM 2 are mutually exclusive and cannot be activated at the same time. The eSIM is disabled by default. If you enable the eSIM, the Nano-SIM card on SIM 2 slot will not work.
+    1. The built-in eSIM and Nano-SIM 2 are mutually exclusive and cannot be activated at the same time. The eSIM is disabled by default. If you enable the eSIM, the Nano-SIM card in the SIM 2 slot will not work.
     
     2. Since Mudi 7 comes with a built-in eSIM, a SIMPoYo eSIM physical card will be recognized as a regular SIM card without eSIM functionality on Mudi 7. 
 

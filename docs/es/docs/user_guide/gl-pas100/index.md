@@ -206,3 +206,7 @@ Para desvincular PAS100 de su cuenta, haga clic en **Unbind** en la parte inferi
 4. **¿Puede mi router conectarse a PAS100 como nodo cliente?**
 
     Sí. Los routers de viaje GL.iNet compatibles con GoodPAS que ejecuten el firmware v4.11.1 o posterior pueden conectarse a PAS100 como nodos cliente. Los routers domésticos no pueden desempeñar esta función.
+
+## Declaración de Conformidad {#declaration-of-conformity}
+
+Por la presente, GL TECHNOLOGIES (HONG KONG) LIMITED declara que el tipo de equipo radioeléctrico [Dongle de acceso privado, GL-PAS100] cumple los requisitos esenciales y demás disposiciones pertinentes de la Directiva 2014/53/UE. El texto completo de la declaración UE de conformidad está disponible en la siguiente dirección de internet: [https://www.gl-inet.com/products/certificate](https://www.gl-inet.com/products/certificate){target="_blank"}.

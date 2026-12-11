@@ -64,7 +64,7 @@ Scroll or swipe horizontally to explore the touchscreen displays. Follow the on-
 
     1. The default admin password is the last 9 characters of the device's S/N, followed by a # character. You may use the default password or set a custom one.
 
-    2. The Reset button is on the back of the device and can be seen after removing the back cover. Do not remove the battery during network repair or factory reset using the Reset button.
+    2. The Reset button is on the back of the device and can be seen after removing the back cover. Ensure the device is powered on and has fully booted up before performing a network repair or factory reset. Do not remove the battery during either process.
 
 <div class="gl-touchscreen-gallery" role="region" aria-label="Touchscreen displays" tabindex="0" markdown="1">
 

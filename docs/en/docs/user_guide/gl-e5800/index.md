@@ -56,11 +56,103 @@ Press and hold the Power button for **3 seconds**, or plug in a power adapter.
 
 ![power on](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/first_time_setup/power-button.png){class="glboxshadow"}
 
-### 3. Basic settings {#3-basic-settings}
+### 3. Touchscreen {#3-touchscreen}
 
-Follow the on-screen instructions to configure basic settings, including **screen passcode**, **admin password**, **Wi-Fi name**, **Wi-Fi password** and **frequency bands**.
+Scroll or swipe horizontally to explore the touchscreen displays. Follow the on-screen prompts to set your **screen passcode**, **admin password**, and **Wi-Fi details**.
 
-**Tip**: The default admin password is the last 9 characters of the device's S/N, followed by a # character. You may use the default password or set a custom one.
+!!! Tip
+
+    1. The default admin password is the last 9 characters of the device's S/N, followed by a # character. You may use the default password or set a custom one.
+
+    2. The Reset button is on the back of the device and can be seen after removing the back cover. Ensure the device is powered on and has fully booted up before performing a network repair or factory reset. Follow the on-screen prompts while holding the Reset button. Do not remove the battery during either process.
+
+<div class="gl-touchscreen-gallery" role="region" aria-label="Touchscreen displays" tabindex="0" markdown="1">
+
+<figure markdown="1">
+
+![booting](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/booting.png){width="200"}
+
+<figcaption>Starting up</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![language](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/language.png){width="200"}
+
+<figcaption>Select your language</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![set passcode](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_passcode.png){width="200"}
+
+<figcaption>Set a passcode for your Mudi 7's touchscreen for enhanced privacy and security.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![set admin password](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_admin.png){width="200"}
+
+<figcaption>Set your admin password for the Mudi 7's web Admin Panel.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![set wifi](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_wifi.png){width="200"}
+
+<figcaption>Set the Mudi 7's Wi-Fi name and password, and select the Wi-Fi frequency bands.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![home screen 1](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/home1.png){width="200"}
+
+<figcaption>Home screen in the initial state.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![home screen 2](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/home2.png){width="200"}
+
+<figcaption>Home screen in the connected state, showing SIM status and shortcuts for Wi-Fi, Clients, Internet, VPN, and other settings.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![lock screen](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/lock_screen.png){width="200"}
+
+<figcaption>The default lock screen displays the current time, date, day of the week, data usage, and number of clients. You can customize the wallpaper and wake display style in the web Admin Panel.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![brightness](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/brightness.png){width="200"}
+
+<figcaption>Slide down from the top of the screen to adjust screen brightness.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![Power button](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/power_button.png){width="200"}
+
+<figcaption>Hold down the <strong>Power</strong> button to power off or reboot your device.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![Network repair](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/repair.jpg){width="200"}
+
+<figcaption>Hold down the <strong>Reset</strong> button for <strong>4 seconds</strong>, then release it to repair your network. Do not take out the battery during the process.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![Factory reset](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/reset.png){width="200"}
+
+<figcaption>Hold down the <strong>Reset</strong> button for <strong>10 seconds</strong>, then release it to restore your Mudi 7 to factory settings. This clears all your settings. Do not take out the battery during the reset.</figcaption>
+</figure>
+
+</div>
 
 ### 4. Internet setup {#4-internet-setup}
 

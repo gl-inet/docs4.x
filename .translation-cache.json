@@ -16327,25 +16327,25 @@
   "docs/en/docs/user_guide/gl-pas100/index.md": {
     "targets": {
       "de": {
-        "source_hash": "d78a54163c9a5fb3699a1c70ee3d48b84048fe8868d7ee64c1f95ceb319a35ed",
-        "target_hash": "28e996b26bf20e679535605b525e36df9459383b30e87cc777a4554633bcaa86",
-        "model": "codex",
-        "updated_at": 1796686229,
-        "source_blob": "1306c43a81a7bd035fb7d7b06d90a285b87f7e8c"
+        "source_hash": "9d33cee13feef8107e82fac5425018087f32e30f842b42d10a6bedd1c52a4a65",
+        "target_hash": "08acdd53f52794574dda0c21c2f02383901992aa88d7fa937f6d012266c7a614",
+        "model": "manual-sync",
+        "updated_at": 1796955049,
+        "source_blob": "1275153e09434a8b79ffd6a0af11f4d0ccdb8bcb"
       },
       "es": {
-        "source_hash": "d78a54163c9a5fb3699a1c70ee3d48b84048fe8868d7ee64c1f95ceb319a35ed",
-        "target_hash": "78a2707e18ee0f01fb014568524f69a28528c573cc2752230aed200b90f0c5f7",
-        "model": "codex",
-        "updated_at": 1796686237,
-        "source_blob": "1306c43a81a7bd035fb7d7b06d90a285b87f7e8c"
+        "source_hash": "9d33cee13feef8107e82fac5425018087f32e30f842b42d10a6bedd1c52a4a65",
+        "target_hash": "d4f8d3f7ba242b64158bc4ead16dd76a8052a2661611b7944c24a5861d860347",
+        "model": "manual-sync",
+        "updated_at": 1796955049,
+        "source_blob": "1275153e09434a8b79ffd6a0af11f4d0ccdb8bcb"
       },
       "fr": {
-        "source_hash": "d78a54163c9a5fb3699a1c70ee3d48b84048fe8868d7ee64c1f95ceb319a35ed",
-        "target_hash": "836ed9ba0f7558fc947f3e61fca3128c17840becf8c8250ae6b85cf65c4b4c32",
-        "model": "codex",
-        "updated_at": 1796686332,
-        "source_blob": "1306c43a81a7bd035fb7d7b06d90a285b87f7e8c"
+        "source_hash": "9d33cee13feef8107e82fac5425018087f32e30f842b42d10a6bedd1c52a4a65",
+        "target_hash": "905ba674a08b7feae94ec450985cb31b75abfb0a9371b6f9beb7c5320eeb0103",
+        "model": "manual-sync",
+        "updated_at": 1796955049,
+        "source_blob": "1275153e09434a8b79ffd6a0af11f4d0ccdb8bcb"
       },
       "it": {
         "source_hash": "d78a54163c9a5fb3699a1c70ee3d48b84048fe8868d7ee64c1f95ceb319a35ed",
@@ -16383,11 +16383,11 @@
         "source_blob": "1306c43a81a7bd035fb7d7b06d90a285b87f7e8c"
       },
       "pl": {
-        "source_hash": "d78a54163c9a5fb3699a1c70ee3d48b84048fe8868d7ee64c1f95ceb319a35ed",
-        "target_hash": "672a01fc8c40b7f4778738a530c8f3448ff9bf7df1b3edcbe5e4f7d4788ef675",
-        "model": "codex",
-        "updated_at": 1796686743,
-        "source_blob": "1306c43a81a7bd035fb7d7b06d90a285b87f7e8c"
+        "source_hash": "9d33cee13feef8107e82fac5425018087f32e30f842b42d10a6bedd1c52a4a65",
+        "target_hash": "3ad520b0522175c3b7c6defa21067ab68732ace57cc3823923db2e924d114738",
+        "model": "manual-sync",
+        "updated_at": 1796955049,
+        "source_blob": "1275153e09434a8b79ffd6a0af11f4d0ccdb8bcb"
       }
     }
   }

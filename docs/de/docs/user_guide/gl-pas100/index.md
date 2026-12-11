@@ -206,3 +206,10 @@ Um die Verknüpfung zwischen PAS100 und Ihrem Konto aufzuheben, klicken Sie unte
 4. **Kann sich mein Router als Client-Knoten mit PAS100 verbinden?**
 
     GL.iNet-Reiserouter mit GoodPAS und Firmware v4.11.1 oder neuer können sich als Client-Knoten mit PAS100 verbinden. Heimrouter können nicht als Client-Knoten verwendet werden.
+
+## Konformitätserklärung {#declaration-of-conformity}
+
+Hiermit erklärt GL TECHNOLOGIES (HONG KONG) LIMITED, dass der Funkanlagentyp [Privater Zugangs-Dongle, GL-PAS100] den grundlegenden Anforderungen und den übrigen einschlägigen Bestimmungen der Richtlinie 2014/53/EU entspricht. Der vollständige Text der EU-Konformitätserklärung ist unter der folgenden Internetadresse verfügbar: [https://www.gl-inet.com/products/certificate](https://www.gl-inet.com/products/certificate){target="_blank"}.
+
+Maximale Sendeleistung:<br>
+CE: ≤20dBm EIRP (2.4GHz); ≤23dBm EIRP (5.15GHz~5.35GHz); ≤30dBm EIRP (5.47GHz~5.725GHz); ≤13.98dBm (5.725GHz~5.85GHz)

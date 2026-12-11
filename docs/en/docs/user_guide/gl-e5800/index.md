@@ -64,7 +64,7 @@ Scroll or swipe horizontally to explore the touchscreen displays. Follow the on-
 
     1. The default admin password is the last 9 characters of the device's S/N, followed by a # character. You may use the default password or set a custom one.
 
-    2. The Reset button is on the back of the device and can be seen after removing the back cover. Ensure the device is powered on and has fully booted up before performing a network repair or factory reset. Do not remove the battery during either process.
+    2. The Reset button is on the back of the device and can be seen after removing the back cover. Ensure the device is powered on and has fully booted up before performing a network repair or factory reset. Follow the on-screen prompts while holding the Reset button. Do not remove the battery during either process.
 
 <div class="gl-touchscreen-gallery" role="region" aria-label="Touchscreen displays" tabindex="0" markdown="1">
 
@@ -100,7 +100,7 @@ Scroll or swipe horizontally to explore the touchscreen displays. Follow the on-
 
 ![set wifi](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_wifi.png){width="200"}
 
-<figcaption>Set the Mudi 7's Wi-Fi name and password.</figcaption>
+<figcaption>Set the Mudi 7's Wi-Fi name and password, and select the Wi-Fi frequency bands.</figcaption>
 </figure>
 
 <figure markdown="1">

@@ -156,31 +156,27 @@ Scroll or swipe horizontally to explore the touchscreen displays. Follow the on-
 
 ### 4. Internet setup {#4-internet-setup}
 
-Configure your Mudi 7 using one of the supported internet connection methods: Cellular, Ethernet, Repeater, Tethering, and USB Ethernet. If you want to use the [Multi-WAN](../../interface_guide/multi-wan.md) feature, please set up more than one internet connection.
+Configure your Mudi 7 using one of the following supported internet connections. If you want to use the [Multi-WAN](../../interface_guide/multi-wan.md) feature, please set up more than one internet connection.
 
-=== "Cellular"
-
-    ![cellular connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_cellular.jpg){class="glboxshadow"}
+??? note "Cellular (eSIM)"
     
-    Mudi 7 comes with a **built-in eSIM** and **dual Nano‑SIM** slots. You can connect to the Internet by purchasing an eSIM package (no physical SIM card required), or insert your Nano‑SIM cards to access the 5G mobile network.
+    Mudi 7 comes with a built-in eSIM, allowing you to connect to the internet with an eSIM data plan, without a physical SIM card.
+
+    1. Log in to the [web Admin Panel](./index.md#log-in-to-web-admin-panel) and go to **INTERNET** -> **Cellular**. Select **eSIM** as **SIM 2 Type**, then click **eSIM Management** in the upper-right corner.
+
+        ![esim management](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/esim_management.png){class="glboxshadow"}
     
-    **Set up eSIM**:
-
-    1. Log in to the [web Admin Panel](./index.md#log-in-to-web-admin-panel) and go to **INTERNET** -> **Cellular**. Select **eSIM** under **SIM Type**, then click **eSIM Management** in the upper-right corner.
-
-        ![esim management](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/esim_management.png){class="glboxshadow"}   
+    2. In the pop-up window, click **Enable** to activate the seed profile. This ensures the router has an internet connection, so the eSIM profile can be uploaded and installed in the next step.
     
-    2. In the pop-up window, click **Add eSIM Profile** at the bottom.
+        ![enable seed profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/enable_seed.png){class="glboxshadow" width="590"}
 
-        Before performing the upload operation, please ensure that your device is connected to the internet. A network error will cause the eSIM configuration file upload to fail.
+        The seed profile includes free data from GL.iNet, which you can use to download other profiles or run initial tests. You can also view the remaining data allowance and the date it expires. If the free data runs out or expires, connect your Mudi 7 to the internet over Ethernet or a repeater connection before downloading additional profiles. A network error will cause the eSIM configuration file upload to fail.
+    
+    3. Click **Add eSIM Profile** at the bottom.
 
         ![add esim profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/add_esim_profile1.png){class="glboxshadow" width="590"}  
 
-        !!! Note
-
-            Seed profiles are a free service provided by GL.iNet. You can use the seed profile data to download other profiles or to perform initial tests, and you can view the remaining data allowance and its expiration date. If the free data in the seed profile runs out or expires, you can also use an Ethernet or Repeater connection to the Internet to download additional profiles.
-
-        Upload your eSIM profile via a QR code or activation code, and click **Install**. Note that most eSIM profiles can only be downloaded and added once.
+    4. Upload your eSIM profile via a QR code or activation code, and click **Install**. Note that most eSIM profiles can only be downloaded and added once.
 
         ![add esim profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/add_esim_profile2.png){class="glboxshadow"}
         
@@ -188,84 +184,95 @@ Configure your Mudi 7 using one of the supported internet connection methods: Ce
 
         ![recommended store](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/recommended_store.png){class="glboxshadow" width="590"}
 
-    3. Once the eSIM profile has been uploaded, click **Enable** next to it.
+    5. Once the eSIM profile is uploaded, click **Enable** next to it.
 
         ![Enable the eSIM profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/activate-esim-profile.png){class="glboxshadow" width="590"}
 
-    4. The router will start connecting to the Internet using this eSIM profile. Return to the **Cellular** page to check the connection status. The eSIM currently in use is marked **Active**.
+    6. The router will start connecting to the Internet using this eSIM profile. Return to the **Cellular** page to check the connection status. The eSIM currently in use is marked **Active**.
 
         ![eSIM connection status](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/esim-status.png){class="glboxshadow"}
 
-    **Set up Nano‑SIM**: 
+    **Note**:
+        
+    - The built-in eSIM and Nano-SIM 2 are mutually exclusive and cannot be activated at the same time. The eSIM is disabled by default. If you enable the eSIM, the Nano-SIM card in the SIM 2 slot will not work.
+        
+    - A SIMPoYo eSIM physical card will be recognized as a regular SIM card without eSIM functionality on Mudi 7. 
+
+??? note "Cellular (Nano-SIM)"
+
+    Mudi 7 comes with dual Nano-SIM slots. You can insert your Nano-SIM cards into the Mudi 7 to access the 5G mobile network.
+
+    ![cellular connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_cellular.jpg){class="glboxshadow"}
     
     1. Remove the back cover, take out the battery, insert your Nano-SIM card into the slot, then install the battery. 
 
-    2. The router will start connecting automatically via this Nano‑SIM card. Please wait and check if the connection is successful.
+    2. The router will start connecting automatically via this Nano-SIM card. Please wait and check if the connection is successful.
 
-    Once successfully connected to the internet, the signal bars and cellular status will appear in the top right corner of the touchscreen. You can also check the connection details on the web admin panel.
+    3. Once Mudi 7 is successfully connected to the internet, the signal bars and cellular status will appear in the top right corner of the touchscreen. You can also check the connection details on the web Admin Panel.
 
-    Please refer to [Connect to the Internet via cellular](../../interface_guide/internet_cellular.md) for detailed instructions.
+    Please refer to [Connect to the Internet via cellular](../../interface_guide/internet_cellular_v4.10.md#network-setup) for details.
 
-    !!! note
+    **Note**:
 
-        1. The built-in eSIM and SIM 2 are mutually exclusive and cannot be activated at the same time. The eSIM is disabled by default. If you enable the eSIM, SIM 2 will not work even if a SIM card is inserted.
-        2. Since Mudi 7 comes with a built-in eSIM, a SIMPoYo eSIM physical card will be recognized as a regular SIM card without eSIM functionality on Mudi 7. 
+    1. The built-in eSIM and Nano-SIM 2 are mutually exclusive and cannot be activated at the same time. The eSIM is disabled by default. If you enable the eSIM, the Nano-SIM card in the SIM 2 slot will not work.
+    
+    2. Since Mudi 7 comes with a built-in eSIM, a SIMPoYo eSIM physical card will be recognized as a regular SIM card without eSIM functionality on Mudi 7. 
 
-=== "Ethernet"
+??? note "Ethernet"
     
     ![ethernet connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_ethernet.jpg){class="glboxshadow"}
 
     1. Connect your Mudi 7's Ethernet port to an upstream network source (e.g., ISP modem, network switch, or Ethernet jack on the wall) via an Ethernet cable. 
-    2. On the touchscreen or web admin panel, go to **Network** -> **Ethernet Ports**, set the port role to **WAN**, and click **Apply**.
+    2. On the touchscreen or web Admin Panel, go to **Network** -> **Ethernet Ports**, set the port role to **WAN**, and click **Apply**.
 
         ![touchscreen ethernet wan](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/ts-ethernet-wan.png){class="glboxshadow"}
 
-    3. Once successfully connected to the internet, an Ethernet port icon will appear in the top right corner of the touchscreen. You can also check the connection details on the web admin panel.
+    3. Once Mudi 7 is successfully connected to the internet, an Ethernet port icon will appear in the top right corner of the touchscreen. You can also check the connection details on the web Admin Panel.
 
-    Please refer to [Connect to the Internet via an Ethernet cable](../../interface_guide/internet_ethernet.md) for detailed instructions.
+    Please refer to [Connect to the Internet via an Ethernet cable](../../interface_guide/internet_ethernet.md) for details.
 
-=== "Repeater"
+??? note "Repeater"
     
     ![repeater connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_repeater.jpg){class="glboxshadow"}
 
-    1. On the touchscreen or web admin panel, go to **Internet** -> **Repeater** and click **Connect**. Mudi 7 will start scanning for available Wi-Fi networks.
+    1. On the touchscreen or web Admin Panel, go to **Internet** -> **Repeater** and click **Connect**. Mudi 7 will start scanning for available Wi-Fi networks.
     2. Select the Wi-Fi network you want Mudi 7 to extend. 
     3. Enter the password and click **Apply**.
-    4. Once successfully connected to the internet, a Wi-Fi icon will appear in the top right corner of the touchscreen. You can also check the connection details on the web admin panel.
+    4. Once Mudi 7 is successfully connected to the internet, a Wi-Fi icon will appear in the top right corner of the touchscreen. You can also check the connection details on the web Admin Panel.
 
-    Please refer to [Connect to the Internet via an existing Wi-Fi network](../../interface_guide/internet_repeater.md) for detailed instructions.
+    Please refer to [Connect to the Internet via an existing Wi-Fi network](../../interface_guide/internet_repeater.md) for details.
 
-=== "Tethering"
+??? note "Tethering"
 
     ![tethering connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_tethering.jpg){class="glboxshadow"}
 
     1. Connect your mobile device (e.g., smartphone or USB dongle) to Mudi 7's USB-C port via a USB cable. 
     2. On your mobile device, go to Settings and enable **USB Tethering**. If you use iPhone, tap **Trust This Device** if prompted. 
-    3. When prompted for USB mode selection on the touchscreen, select **Host (USB OTG) mode**. Mudi 7 will then automatically connect to your device. If it does not connect, repeat the above steps, or log in to the web admin panel and check the Tethering connection on the INTERNET page.
+    3. When prompted for USB mode selection on the touchscreen, select **Host (USB OTG) mode**. Mudi 7 will then automatically connect to your device. If it does not connect, repeat the above steps, or log in to the web Admin Panel and check the Tethering connection on the INTERNET page.
 
         To learn more about the differences between USB modes, click [here](../../tutorials/what_is_usb-c_otg_and_how_to_share_your_network_via_usb-c_otg.md). 
 
-    4. Once successfully connected to the internet, a chain link icon will appear in the top right corner of the touchscreen. You can also check the connection details on the web admin panel.
+    4. Once Mudi 7 is successfully connected to the internet, a chain link icon will appear in the top right corner of the touchscreen. You can also check the connection details on the web Admin Panel.
 
-    Please refer to [Connect to the Internet via USB tethering](../../interface_guide/internet_tethering.md) for detailed instructions.
+    Please refer to [Connect to the Internet via USB tethering](../../interface_guide/internet_tethering.md) for details.
 
-=== "USB Ethernet"
+??? note "USB Ethernet"
 
-    ![usb ethernet](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_usb_ethernet.png){class="glboxshadow"}
+    USB OTG (On-The-Go) is a USB standard that enables compatible devices like routers to switch between host and peripheral roles, allowing direct data transmission and power interaction without a separate host device.
 
     Mudi 7 is equipped with an **OTG-enabled** USB-C port, allowing you to add a second Ethernet port for Dual-Ethernet WAN. This requires a **separately sold USB‑C‑to‑Ethernet adapter**.
-
-    <small>*USB OTG (On-The-Go) is a USB standard that enables compatible devices like routers to switch between host and peripheral roles, allowing direct data transmission and power interaction without a separate host device.</small>
+    
+    ![usb ethernet](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_usb_ethernet.png){class="glboxshadow"}
 
     1. Connect an upstream network source (e.g., ISP modem, network switch, or Ethernet jack on the wall) to Mudi 7's USB-C port via a USB C-to-Ethernet adapter. 
-    2. On the touchscreen or web admin panel, go to **Network** -> **Ethernet Ports** -> **USB Ethernet Port**, set the port role to **WAN**, and click **Apply**.
+    2. On the touchscreen or web Admin Panel, go to **Network** -> **Ethernet Ports** -> **USB Ethernet Port**, set the port role to **WAN**, and click **Apply**.
 
         ![touchscreen usb eth wan](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/ts-usb-eth-wan.png){class="glboxshadow"}
 
-    3. Mudi 7 will then automatically connect to your device. If it does not connect, repeat the above steps, or log in to the web admin panel and check the USB Ethernet connection on the INTERNET page.
-    4. Once successfully connected to the internet, a USB icon and an Ethernet port icon will appear in the top right corner of the touchscreen. You can also check the connection details on the web admin panel.
+    3. Mudi 7 will then automatically connect to your device. If it does not connect, repeat the above steps, or log in to the web Admin Panel and check the USB Ethernet connection on the INTERNET page.
+    4. Once Mudi 7 is successfully connected to the internet, a USB icon and an Ethernet port icon will appear in the top right corner of the touchscreen. You can also check the connection details on the web Admin Panel.
     
-    For details on the Mudi 7's USB-C OTG, please click [here](../../tutorials/what_is_usb-c_otg_and_how_to_share_your_network_via_usb-c_otg.md).
+    See [What is USB-C OTG and how to share your network via USB-C OTG](../../tutorials/what_is_usb-c_otg_and_how_to_share_your_network_via_usb-c_otg.md) for details.
 
 ## Firmware Upgrade {#firmware-upgrade}
 
@@ -291,9 +298,7 @@ You can upgrade Mudi 7's firmware via the Touchscreen or the web Admin Panel.
 
 ### Upgrade via Web {#upgrade-via-web}
 
-Log in to the web Admin Panel and go to **SYSTEM** -> **Upgrade**. You can upgrade your router's firmware online or locally.
-    
-Please refer to [here](../../interface_guide/upgrade.md) for details.
+Log in to the web Admin Panel and go to **SYSTEM** -> **Upgrade**. You can upgrade your router's firmware online or locally. See [Upgrade](../../interface_guide/upgrade.md) for details.
 
 ## Factory Reset {#factory-reset}
 
@@ -358,11 +363,15 @@ First, connect a device (e.g., computer, laptop or smartphone) to the Mudi 7 via
 
     Connect your device to the USB-C port of Mudi 7 via a USB cable. The OTG-enabled USB-C port allows you to access the Mudi 7's WebGUI in the next step.
 
-Then open a web browser and enter `192.168.8.1` in the address bar to access the login page. Select your language, set your admin password, and click **Apply**.
+Next, open a web browser and enter `192.168.8.1` in the address bar to access the login page. Select your language, set your admin password, and click **Apply**. You will then be logged into the Mudi 7 web Admin Panel.
 
-You will then be logged into the Mudi 7 web Admin Panel.
+The following sections describe each item in the left sidebar of the Mudi 7 web Admin Panel.
 
-Below is an overview of the features in the Mudi 7 web Admin Panel.
+## Internet {#internet}
+
+The Internet page displays your router's internet connection status, Wi-Fi status, and the number of connected devices. On Mudi 7, you can configure Ethernet, Repeater, Tethering, Cellular, and USB Ethernet. You can use the Setup Wizard to guide you through configuring internet access.
+
+To set up Internet, refer to [Internet setup](#4-internet-setup).
 
 ## Wireless {#wireless}
 
@@ -438,7 +447,7 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
 
     The Ethernet Port page allows you to set the Ethernet port role (i.e., using it as WAN/LAN), switch the MAC mode and MAC address for the WAN interface, and display the negotiated port rate.
 
-    Mudi 7 comes with a single Ethernet port, default to LAN. You can switch it to WAN port on the touchscreen or the web admin panel if required.
+    Mudi 7 comes with a single Ethernet port that defaults to LAN. You can switch it to WAN on the touchscreen or in the web Admin Panel.
 
     To set up ethernet Port, refer to [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
 

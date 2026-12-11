@@ -102,9 +102,9 @@ Configure your Mudi 7 using one of the following supported internet connections.
 
     **Note**:
         
-    - The built-in eSIM and Nano-SIM 2 are mutually exclusive and cannot be activated at the same time. The eSIM is disabled by default. If you enable the eSIM, the Nano-SIM card on SIM 2 slot will not work.
+    - The built-in eSIM and Nano-SIM 2 are mutually exclusive and cannot be activated at the same time. The eSIM is disabled by default. If you enable the eSIM, the Nano-SIM card in SIM 2 slot will not work.
         
-    - SIMPoYo eSIM physical card will be recognized as a regular SIM card without eSIM functionality on Mudi 7. 
+    - A SIMPoYo eSIM physical card will be recognized as a regular SIM card without eSIM functionality on Mudi 7. 
 
 ??? note "Cellular (Nano-SIM)"
 
@@ -277,7 +277,7 @@ The following sections describe each item in the left sidebar of the Mudi 7 web 
 
 ## Internet {#internet}
 
-The Internet displays your router's internet connection status, Wi-Fi status, and the number of connected devices. It also allows you to configure up to four internet access methods: Ethernet, Repeater, Tethering, and Cellular, depending on your router model. You can use the Setup Wizard to guide you through configuring internet access.
+The Internet page displays your router's internet connection status, Wi-Fi status, and the number of connected devices. On Mudi 7, you can configure Ethernet, Repeater, Tethering, Cellular, and USB Ethernet. You can use the Setup Wizard to guide you through configuring internet access.
 
 To set up Internet, refer to [Internet setup](#4-internet-setup).
 
@@ -355,7 +355,7 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
 
     The Ethernet Port page allows you to set the Ethernet port role (i.e., using it as WAN/LAN), switch the MAC mode and MAC address for the WAN interface, and display the negotiated port rate.
 
-    Mudi 7 comes with a single Ethernet port, default to LAN. You can switch it to WAN port on the touchscreen or the web Admin Panel if required.
+    Mudi 7 comes with a single Ethernet port that defaults to LAN. You can switch it to WAN on the touchscreen or in the web Admin Panel.
 
     To set up ethernet Port, refer to [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
 

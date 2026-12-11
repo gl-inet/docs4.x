@@ -58,7 +58,7 @@ Press and hold the Power button for **3 seconds**, or plug in a power adapter.
 
 ### 3. Touchscreen {#3-touchscreen}
 
-Scroll or swipe horizontally to explore the touchscreen displays and follow the on-screen prompts to complete initial setup, such as **screen passcode**, **admin password**, and **Wi-Fi details**.
+Scroll or swipe horizontally to explore the touchscreen displays. Follow the on-screen prompts to set your **screen passcode**, **admin password**, and **Wi-Fi details**.
 
 !!! Tip
 
@@ -133,23 +133,23 @@ Scroll or swipe horizontally to explore the touchscreen displays and follow the 
 
 <figure markdown="1">
 
-![brightness](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/power_button.png){width="200"}
+![Power button](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/power_button.png){width="200"}
 
 <figcaption>Hold down the <strong>Power</strong> button to power off or reboot your device.</figcaption>
 </figure>
 
 <figure markdown="1">
 
-![brightness](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/repair.jpg){width="200"}
+![Network repair](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/repair.jpg){width="200"}
 
 <figcaption>Hold down the <strong>Reset</strong> button for <strong>4 seconds</strong>, then release it to repair your network. Do not take out the battery during the process.</figcaption>
 </figure>
 
 <figure markdown="1">
 
-![brightness](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/reset.png){width="200"}
+![Factory reset](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/reset.png){width="200"}
 
-<figcaption>Hold down the <strong>Reset</strong> button for <strong>10 seconds</strong>, then release it to restore your Mudi 7 to factory settings. Do not take out the battery during the reset.</figcaption>
+<figcaption>Hold down the <strong>Reset</strong> button for <strong>10 seconds</strong>, then release it to restore your Mudi 7 to factory settings. This clears all your settings. Do not take out the battery during the reset.</figcaption>
 </figure>
 
 </div>

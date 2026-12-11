@@ -121,7 +121,7 @@ Scroll or swipe horizontally to explore the touchscreen displays. Follow the on-
 
 ![lock screen](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/lock_screen.png){width="200"}
 
-<figcaption>The default lock screen displays the current time, date, day of the week, data usage, and number of clients. You can customize these in the web Admin Panel.</figcaption>
+<figcaption>The default lock screen displays the current time, date, day of the week, data usage, and number of clients. You can customize the wallpaper and wake display style in the web Admin Panel.</figcaption>
 </figure>
 
 <figure markdown="1">

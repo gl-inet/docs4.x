@@ -206,3 +206,8 @@ Pour dissocier le PAS100 de votre compte, cliquez sur **Unbind** au bas de la pa
 4. **Q : Mon routeur peut-il se connecter au PAS100 en tant que nœud client ?**
 
     **R** : oui. Les routeurs de voyage GL.iNet qui prennent en charge GoodPAS et utilisent le firmware v4.11.1 ou une version ultérieure peuvent se connecter au PAS100 comme nœuds clients. Les routeurs domestiques ne peuvent pas servir de nœuds clients.
+
+## Déclaration de conformité {#declaration-of-conformity}
+
+Par la présente, GL TECHNOLOGIES (HONG KONG) LIMITED déclare que l’équipement radioélectrique du type [Dongle d’accès privé, GL-PAS100] est conforme aux exigences essentielles et aux autres dispositions pertinentes de la directive 2014/53/UE. Le texte complet de la déclaration UE de conformité est disponible à l’adresse internet suivante: [https://www.gl-inet.com/products/certificate](https://www.gl-inet.com/products/certificate){target="_blank"}.
+

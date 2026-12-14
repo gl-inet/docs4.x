@@ -1,0 +1,17 @@
+schema: 1
+product: router
+repository: gl-inet/docs4.x
+base_branches: [master]
+config: docs/en/mkdocs.yml
+docs_root: docs/en/docs
+sections: [FAQ, Tutorials, Interface Guide]
+directories: [faq, tutorials, interface_guide]
+site_url: https://docs.gl-inet.com/router/en/4/
+pilot_label: related-articles-write
+check_name: Related Articles
+max_articles: 2500
+max_article_bytes: 300000
+max_corpus_bytes: 20000000
+max_relations: 300
+max_output_bytes: 2000000
+max_state_bytes: 45000

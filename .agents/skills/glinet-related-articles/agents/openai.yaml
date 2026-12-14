@@ -1,0 +1,4 @@
+interface:
+  display_name: "GL.iNet 关联文章维护"
+  short_description: "按当前 PR 增量检索 Router 文章，验证双向关联后提交回原 PR 分支"
+  default_prompt: "使用 $glinet-related-articles，以 mode=pr-update 处理我指定的 Router 当前 PR，在完整英文目标文章库中检索变化文章的强关联，验证双向 Related Articles 后在既有授权范围内提交回原 PR 分支并报告证据，不创建新 PR 或定时任务。"

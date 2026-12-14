@@ -1,0 +1,196 @@
+name: Related Articles maintenance
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review, labeled, unlabeled]
+    branches: [master]
+
+concurrency:
+  group: related-articles-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: read
+  checks: read
+
+env:
+  RELATED_ARTICLES_MODE: ${{ vars.RELATED_ARTICLES_MODE || 'report' }}
+  RELATED_ARTICLES_APP_ID: ${{ vars.RELATED_ARTICLES_APP_ID }}
+  RELATED_ARTICLES_BOT: ${{ vars.RELATED_ARTICLES_BOT }}
+
+jobs:
+  analyze:
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      !github.event.pull_request.draft &&
+      (github.event.action != 'labeled' && github.event.action != 'unlabeled' ||
+       github.event.label.name == 'related-articles-write')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    environment: OpenAI
+    outputs:
+      run: ${{ steps.prepare.outputs.run }}
+      write: ${{ steps.prepare.outputs.write }}
+    steps:
+      # The workflow and all executable policy come from the trusted base.
+      # Never checkout PR scripts/config as an execution working directory.
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: trusted
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr-data
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install trusted input parser
+        run: python -m pip install PyYAML==6.0.1
+      - name: Prepare complete corpus and immutable PR input
+        id: prepare
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          python -I trusted/scripts/related_articles.py prepare \
+            --repo pr-data --base "$BASE_SHA" --head "$HEAD_SHA" \
+            --pr "$PR_NUMBER" --event "$GITHUB_EVENT_PATH" --out trusted/.related-run
+      - name: Read-only relationship analysis
+        if: steps.prepare.outputs.run == 'true'
+        uses: openai/codex-action@v1
+        with:
+          openai-api-key: ${{ secrets.OPENAI_API_KEY }}
+          responses-api-endpoint: ${{ secrets.CODEX_RESPONSES_API_ENDPOINT }}
+          working-directory: ${{ github.workspace }}/trusted
+          prompt-file: ${{ github.workspace }}/trusted/.github/codex/prompts/related-articles.md
+          output-schema-file: ${{ github.workspace }}/trusted/.github/codex/related-articles.schema.json
+          output-file: ${{ github.workspace }}/plan.json
+          permission-profile: ':read-only'
+          codex-args: '["--ephemeral"]'
+          allow-bot-users: ${{ vars.RELATED_ARTICLES_BOT }}
+      - name: Save immutable inputs and model plan
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: related-input
+          path: |
+            trusted/.related-run/
+            plan.json
+          include-hidden-files: true
+          retention-days: 30
+          if-no-files-found: warn
+
+  validate:
+    needs: analyze
+    if: needs.analyze.outputs.run == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    # No OpenAI environment, model keys, App keys or write token in this job.
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: trusted
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr-data
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: related-input
+          path: input
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install trusted documentation dependencies
+        run: python -m pip install -r trusted/requirements.txt codespell==2.4.1
+      - name: Independently generate and validate bilateral changes
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          python -I trusted/scripts/related_articles.py build \
+            --repo pr-data --base "$BASE_SHA" --head "$HEAD_SHA" --pr "$PR_NUMBER" \
+            --input input/trusted/.related-run --plan input/plan.json --out generated --validate
+      - name: Save reviewable changes and validation
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: related-result
+          path: generated/
+          retention-days: 30
+          if-no-files-found: warn
+      - name: Show evidence report
+        if: always()
+        run: |
+          if [ -f generated/report.md ]; then cat generated/report.md >> "$GITHUB_STEP_SUMMARY"; fi
+
+  publish:
+    needs: [analyze, validate]
+    if: needs.validate.result == 'success' && vars.RELATED_ARTICLES_APP_ID != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment: OpenAI
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: trusted
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr-data
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: related-input
+          path: input
+      - uses: actions/download-artifact@v8
+        with:
+          name: related-result
+          path: generated
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install PyYAML==6.0.1
+      - name: Verify publishing identity configuration
+        env:
+          APP_KEY: ${{ secrets.RELATED_ARTICLES_APP_PRIVATE_KEY }}
+        run: |
+          test -n "$RELATED_ARTICLES_APP_ID" || { echo '::error::Set RELATED_ARTICLES_APP_ID. Report and patch are in artifacts.'; exit 1; }
+          test -n "$RELATED_ARTICLES_BOT" || { echo '::error::Set RELATED_ARTICLES_BOT.'; exit 1; }
+          test -n "$APP_KEY" || { echo '::error::Set RELATED_ARTICLES_APP_PRIVATE_KEY in OpenAI. Report and patch are in artifacts.'; exit 1; }
+      - uses: actions/create-github-app-token@v2
+        id: app
+        with:
+          app-id: ${{ vars.RELATED_ARTICLES_APP_ID }}
+          private-key: ${{ secrets.RELATED_ARTICLES_APP_PRIVATE_KEY }}
+          owner: ${{ github.repository_owner }}
+          repositories: docs4.x
+      - name: Recompute patch, verify provenance and update original PR
+        env:
+          GITHUB_TOKEN: ${{ steps.app.outputs.token }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          python -I trusted/scripts/related_articles.py publish \
+            --repo pr-data --base "$BASE_SHA" --head "$HEAD_SHA" --pr "$PR_NUMBER" \
+            --input input/trusted/.related-run --plan input/plan.json --out generated

@@ -64,7 +64,7 @@ jobs:
           output-file: ${{ github.workspace }}/codex-output.json
           output-schema-file: ${{ github.workspace }}/trusted/.github/codex/pr-review.schema.json
           permission-profile: ":read-only"
-          allow-bot-users: github-actions[bot]
+          allow-bot-users: ${{ vars.RELATED_ARTICLES_BOT && format('github-actions[bot],{0}', vars.RELATED_ARTICLES_BOT) || 'github-actions[bot]' }}
           codex-args: '["--ephemeral"]'
 
       - name: Upload review data only

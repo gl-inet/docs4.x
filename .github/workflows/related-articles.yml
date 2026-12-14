@@ -209,6 +209,61 @@ jobs:
             --repo pr-data --base "$BASE_SHA" --head "$HEAD_SHA" --pr "$PR_NUMBER" \
             --input input/trusted/.related-run --plan input/plan.json --out generated \
             --artifact-id "$ARTIFACT_ID"
+      - name: Save publication metadata for advisory report
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: related-publication
+          path: generated/publication.json
+          retention-days: 30
+          if-no-files-found: ignore
+
+  report_comment:
+    needs: [analyze, validate, publish]
+    if: always() && needs.analyze.outputs.run == 'true' && !cancelled()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pull-requests: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          path: trusted
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: related-input
+          path: input
+      - uses: actions/download-artifact@v8
+        continue-on-error: true
+        with:
+          name: related-result
+          path: generated
+      - uses: actions/download-artifact@v8
+        continue-on-error: true
+        with:
+          name: related-publication
+          path: generated
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install PyYAML==6.0.1
+      - name: Create or update one advisory PR conversation report
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          VALIDATION_RESULT: ${{ needs.validate.result }}
+          PUBLISH_RESULT: ${{ needs.publish.result }}
+        run: |
+          python -I trusted/scripts/related_articles.py report_comment \
+            --base "$BASE_SHA" --head "$HEAD_SHA" --pr "$PR_NUMBER" \
+            --input input --out generated --validation-result "$VALIDATION_RESULT" \
+            --publish-result "$PUBLISH_RESULT"
 
   final_checks:
     needs: publish

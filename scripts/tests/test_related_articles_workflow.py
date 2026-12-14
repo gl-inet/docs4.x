@@ -55,6 +55,17 @@ class WorkflowTests(unittest.TestCase):
             for step in job['steps']:
                 self.assertNotIn('pr-data/scripts', step.get('run', ''))
 
+    def test_advisory_comment_is_isolated_and_runs_even_on_validation_failure(self):
+        job = self.workflow['jobs']['report_comment']
+        self.assertIn('always()', job['if'])
+        self.assertIn("needs.analyze.outputs.run == 'true'", job['if'])
+        self.assertEqual(job['permissions']['issues'], 'write')
+        self.assertEqual(job['permissions']['contents'], 'read')
+        self.assertNotIn('environment', job)
+        self.assertEqual(set(job['needs']), {'analyze', 'validate', 'publish'})
+        step = next(s for s in job['steps'] if 'report_comment ' in s.get('run', ''))
+        self.assertEqual(step['env']['HEAD_SHA'], '${{ github.event.pull_request.head.sha }}')
+
 
 if __name__ == '__main__':
     unittest.main()

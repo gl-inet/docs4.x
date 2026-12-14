@@ -415,6 +415,86 @@ class PublisherTests(unittest.TestCase):
         self.assertFalse(any(method == 'PATCH' for method, endpoint, payload in self.calls))
 
 
+class ReportCommentTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        root = Path(self.temp.name)
+        self.args = argparse.Namespace(pr=12, base='2' * 40, head='1' * 40,
+            input=root / 'input', out=root / 'generated', validation_result='success', publish_result='success')
+        self.context = dict(pr=12, repository='gl-inet/docs4.x', base=self.args.base,
+                            head=self.args.head, run=True)
+        ra.write_json(self.args.input / 'trusted/.related-run/context.json', self.context)
+        ra.write_json(self.args.out / 'result.json', {'context': self.context, 'validated': True})
+        (self.args.out / 'report.md').write_text('A and B evidence. @reviewer <script>bad</script>', encoding='utf-8')
+        self.api = MagicMock(repository='gl-inet/docs4.x')
+        self.api.repository = 'gl-inet/docs4.x'
+        self.pr = dict(state='open', draft=False,
+            base=dict(ref='master', sha=self.args.base, repo=dict(full_name=self.api.repository)),
+            head=dict(ref='docs/topic', sha=self.args.head, repo=dict(full_name=self.api.repository)))
+        self.api.request.return_value = self.pr
+        self.api.paged.return_value = []
+
+    def report(self):
+        with patch.object(ra, 'api_client', return_value=self.api), patch.dict('os.environ', {
+                'GITHUB_RUN_ID': '77', 'GITHUB_RUN_ATTEMPT': '1'}):
+            ra.cmd_report_comment(self.args)
+        return [call for call in self.api.request.call_args_list if call.args[0] in {'POST', 'PATCH'}]
+
+    def test_first_report_is_advisory_and_does_not_touch_branch(self):
+        writes = self.report()
+        self.assertEqual(len(writes), 1)
+        self.assertEqual(writes[0].args[:2], ('POST', 'issues/12/comments'))
+        body = writes[0].args[2]['body']
+        self.assertTrue(body.startswith(ra.COMMENT_MARKER))
+        self.assertIn('changes.patch', body)
+        self.assertIn('只合并 PR 不会应用', body)
+        self.assertIn('actions/runs/77/attempts/1', body)
+        self.assertNotIn('@reviewer', body)
+        self.assertNotIn('<script>', body)
+
+    def test_later_report_updates_only_own_marked_bot_comment(self):
+        self.api.paged.return_value = [
+            {'id': 1, 'user': {'login': 'editor', 'type': 'User'}, 'body': ra.COMMENT_MARKER + '\nmanual'},
+            {'id': 2, 'user': {'login': ra.BOT, 'type': 'Bot'}, 'body': 'Other review comment'},
+            {'id': 3, 'user': {'login': ra.BOT, 'type': 'Bot'}, 'body': ra.COMMENT_MARKER + '\nold'}]
+        writes = self.report()
+        self.assertEqual(writes[0].args[:2], ('PATCH', 'issues/comments/3'))
+
+    def test_stale_run_leaves_comment_unchanged(self):
+        self.pr['head']['sha'] = '9' * 40
+        self.assertFalse(self.report())
+
+    def test_concurrent_head_change_before_comment_write_is_rejected(self):
+        changed = copy.deepcopy(self.pr)
+        changed['head']['sha'] = '9' * 40
+        self.api.request.side_effect = [self.pr, changed]
+        self.assertFalse(self.report())
+
+    def test_failed_validation_is_explicitly_incomplete(self):
+        self.args.validation_result = 'failure'
+        body = self.report()[0].args[2]['body']
+        self.assertIn('分析或验证未完成', body)
+
+    def test_successful_write_reports_actual_published_sha(self):
+        ra.write_json(self.args.out / 'publication.json', {'head': '3' * 40, 'write': True})
+        self.pr['head']['sha'] = '3' * 40
+        body = self.report()[0].args[2]['body']
+        self.assertIn('已提交到原 PR', body)
+        self.assertIn('3' * 40, body)
+
+    def test_snapshot_mismatch_cannot_publish_a_report(self):
+        ra.write_json(self.args.out / 'result.json', {'context': {}, 'validated': True})
+        with self.assertRaisesRegex(ValueError, 'different snapshot'):
+            self.report()
+
+    def test_long_report_is_bounded_with_full_artifact_link(self):
+        (self.args.out / 'report.md').write_text('Evidence. ' * 15000, encoding='utf-8')
+        body = self.report()[0].args[2]['body']
+        self.assertLessEqual(len(body), 60000)
+        self.assertIn('完整证据', body)
+
+
 class ProvenanceTests(unittest.TestCase):
     def setUp(self):
         self.api = MagicMock()

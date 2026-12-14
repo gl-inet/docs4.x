@@ -59,6 +59,19 @@ without changing the branch. Repository/organization policy must allow the
 requested job permissions. Environment approval rules, when configured, still
 apply to model jobs. Installing the code does not enable automatic writing.
 
+An isolated `report_comment` job also creates one `github-actions[bot]` report
+in the original PR's Conversation and updates that same comment on later runs.
+It receives `issues: write`, no contents-write permission or model credentials.
+The comment shows both articles, evidence, reading benefits, applicability and
+a link to the run/artifacts. Failed validation is clearly marked incomplete;
+an outdated run cannot replace the report for a newer PR head.
+
+In report mode the comment is advisory, not an inline code suggestion. Reviewers
+must have the maintainer apply the bilateral `related-result/changes.patch` or
+edit both files, commit the changes, and then merge the PR. Merging alone does
+not apply the proposed patch. Human comments and the original PR description
+are never overwritten. A report comment is not provenance or approval.
+
 ## Rollout and verification {#rollout-and-verification}
 
 1. Merge the reviewed implementation PR with `RELATED_ARTICLES_MODE=report`.

@@ -34,6 +34,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SHA = re.compile(r"[0-9a-f]{40}\Z")
 BOT = 'github-actions[bot]'
 PROVENANCE_ID = re.compile(r'related-articles-v2:(\d+):(\d+):(\d+)\Z')
+COMMENT_MARKER = '<!-- router-related-articles-report -->'
 STATE_MARKER = "<!-- related-articles-state:"
 DIRECTIVE = re.compile(r'^related-articles: (reject|allow) `([^`\r\n]+)` `([^`\r\n]+)`[ \t]*$', re.M)
 LABEL = re.compile(r"(?m)^(?:#{1,6} +)?(?:\*\*)?Related Articles:?(?:\*\*)?(?: +\{#[^}]+\})?[ \t]*\r?$")
@@ -1122,9 +1123,95 @@ def cmd_final_checks(args):
         raise ValueError('Final SHA checks failed; see per-check logs')
 
 
+def cmd_report_comment(args):
+    """Upsert one advisory PR conversation comment, never apply its patch."""
+    import html
+    pol, api = policy(), api_client()
+    context_path = Path(args.input) / 'trusted/.related-run/context.json'
+    context = read_json(context_path)
+    if (context.get('repository') != api.repository or context.get('pr') != args.pr
+            or context.get('head') != args.head or context.get('base') != args.base):
+        raise ValueError('Report context does not match this PR run')
+    if not context.get('run'):
+        return
+    publication = Path(args.out) / 'publication.json'
+    final_head = args.head
+    written = False
+    if args.publish_result == 'success' and publication.is_file():
+        value = read_json(publication)
+        final_head = value['head']
+        if not SHA.fullmatch(final_head):
+            raise ValueError('Invalid published report SHA')
+        written = value['write'] and final_head != args.head
+
+    def current():
+        pr = api.request('GET', f'pulls/{args.pr}')
+        return (eligible(pr, api.repository, pol) and pr['head']['sha'] == final_head
+                and pr['base']['sha'] == args.base)
+
+    if not current():
+        print('Report is stale; leaving the current PR comment unchanged.')
+        return
+    run_url = (f'https://github.com/{api.repository}/actions/runs/{int(os.environ["GITHUB_RUN_ID"])}'
+               f'/attempts/{int(os.environ["GITHUB_RUN_ATTEMPT"])}')
+    result_path = Path(args.out) / 'result.json'
+    validated = False
+    if result_path.is_file():
+        result = read_json(result_path)
+        if result.get('context') != context:
+            raise ValueError('Report result belongs to a different snapshot')
+        validated = bool(result.get('validated')) and args.validation_result == 'success'
+    if not validated:
+        status = '分析或验证未完成；以下内容仅供排查，不能视为通过验证的修改建议。'
+    elif written:
+        status = '关联修改已提交到原 PR 分支，仍需审核；最终版本检查和只读审查请查看本次运行。'
+    else:
+        status = ('仅报告：未修改 PR 分支。本评论供审核参考。维护人员需审核并应用 '
+                  '`related-result` 中的 `changes.patch`（包含双方修改）或手动修改，提交后再合并 PR。'
+                  '本评论不是可直接点击接受的代码建议；只合并 PR 不会应用报告中的补丁。')
+    report_path = Path(args.out) / 'report.md'
+    if report_path.is_file():
+        raw = report_path.read_text(encoding='utf-8')
+        if len(raw) > 2_000_000:
+            raise ValueError('Report text exceeds limit')
+        # Report text/quotes are data; do not render embedded HTML or ping users.
+        report = html.escape(raw, quote=False).replace('@', '&#64;')
+    else:
+        report = '未生成关联报告。请查看运行日志，确认模型分析或验证失败原因。'
+    body = (f'{COMMENT_MARKER}\n## Related Articles 报告\n\n{status}\n\n'
+            f'分析提交：`{args.head}`；当前报告提交：`{final_head}`。\n\n'
+            f'[查看工作流摘要、检查结果及下载 artifacts]({run_url})。'
+            ' `related-result` 包含报告、补丁和验证记录；'
+            '无变更时不会创建关联条目。\n\n'
+            '<details><summary>关联证据与双向用途</summary>\n\n')
+    tail = '\n\n</details>\n\n后续运行会更新本条机器人报告，保留原 PR 描述和人工评论。'
+    limit = 60000 - len(body) - len(tail)
+    if len(report) > limit:
+        report = report[:limit - 90] + '\n\n（报告过长，已截断；完整证据见本次运行的 related-result artifact。）'
+    body += report + tail
+    comments = api.paged(f'issues/{args.pr}/comments')
+    existing = next((c for c in comments if c.get('user', {}).get('login') == BOT
+                     and c['user'].get('type') == 'Bot'
+                     and (c.get('body') or '').startswith(COMMENT_MARKER + '\n')), None)
+    if not current():
+        print('PR changed while preparing its report; no comment updated.')
+        return
+    if existing:
+        if existing['body'] != body:
+            api.request('PATCH', f"issues/comments/{int(existing['id'])}", {'body': body})
+    else:
+        api.request('POST', f'issues/{args.pr}/comments', {'body': body})
+    print('PR advisory report comment updated; no document changes applied.')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
+    comment = sub.add_parser('report_comment')
+    for field in ('base', 'head', 'input', 'out', 'validation-result', 'publish-result'):
+        comment.add_argument('--' + field, required=True)
+    comment.add_argument('--pr', required=True, type=int)
+    comment.set_defaults(func=cmd_report_comment)
     for name in ('prepare', 'build', 'publish', 'finalize', 'final_checks'):
         p = sub.add_parser(name)
         for field in ('repo', 'base', 'head', 'out'):

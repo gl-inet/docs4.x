@@ -1,0 +1,393 @@
+name: Related Articles maintenance
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review, labeled, unlabeled]
+    branches: [master]
+
+concurrency:
+  group: related-articles-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: read
+  checks: read
+  actions: read
+
+env:
+  RELATED_ARTICLES_MODE: ${{ vars.RELATED_ARTICLES_MODE || 'report' }}
+
+jobs:
+  analyze:
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      !github.event.pull_request.draft &&
+      (github.event.action != 'labeled' && github.event.action != 'unlabeled' ||
+       github.event.label.name == 'related-articles-write')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    environment: OpenAI
+    outputs:
+      run: ${{ steps.prepare.outputs.run }}
+      write: ${{ steps.prepare.outputs.write }}
+    steps:
+      # The workflow and all executable policy come from the trusted base.
+      # Never checkout PR scripts/config as an execution working directory.
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          path: trusted
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr-data
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install trusted input parser
+        run: python -m pip install PyYAML==6.0.1
+      - name: Prepare complete corpus and immutable PR input
+        id: prepare
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          python -I trusted/scripts/related_articles.py prepare \
+            --repo pr-data --base "$BASE_SHA" --head "$HEAD_SHA" \
+            --pr "$PR_NUMBER" --event "$GITHUB_EVENT_PATH" --out trusted/.related-run
+      - name: Read-only relationship analysis
+        if: steps.prepare.outputs.run == 'true'
+        uses: openai/codex-action@v1
+        with:
+          openai-api-key: ${{ secrets.OPENAI_API_KEY }}
+          responses-api-endpoint: ${{ secrets.CODEX_RESPONSES_API_ENDPOINT }}
+          working-directory: ${{ github.workspace }}/trusted
+          prompt-file: ${{ github.workspace }}/trusted/.github/codex/prompts/related-articles.md
+          output-schema-file: ${{ github.workspace }}/trusted/.github/codex/related-articles.schema.json
+          output-file: ${{ github.workspace }}/plan.json
+          permission-profile: ':read-only'
+          codex-args: '["--ephemeral"]'
+          allow-bot-users: github-actions[bot]
+      - name: Save immutable inputs and model plan
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: related-input
+          path: |
+            trusted/.related-run/
+            plan.json
+          include-hidden-files: true
+          retention-days: 30
+          if-no-files-found: warn
+
+  validate:
+    needs: analyze
+    if: needs.analyze.outputs.run == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    # No OpenAI environment, model keys or write token in this job.
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          path: trusted
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr-data
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: related-input
+          path: input
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install trusted documentation dependencies
+        run: python -m pip install -r trusted/requirements.txt codespell==2.4.1
+      - name: Independently generate and validate bilateral changes
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          python -I trusted/scripts/related_articles.py build \
+            --repo pr-data --base "$BASE_SHA" --head "$HEAD_SHA" --pr "$PR_NUMBER" \
+            --input input/trusted/.related-run --plan input/plan.json --out generated --validate
+      - name: Save reviewable changes and validation
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: related-result
+          path: generated/
+          retention-days: 30
+          if-no-files-found: warn
+      - name: Show evidence report
+        if: always()
+        run: |
+          if [ -f generated/report.md ]; then cat generated/report.md >> "$GITHUB_STEP_SUMMARY"; fi
+
+  publish:
+    needs: [analyze, validate]
+    if: needs.validate.result == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      checks: write
+      actions: read
+      pull-requests: read
+      issues: read
+    outputs:
+      head: ${{ steps.finalize.outputs.head }}
+      changed: ${{ steps.finalize.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          path: trusted
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: pr-data
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: related-input
+          path: input
+      - uses: actions/download-artifact@v8
+        with:
+          name: related-result
+          path: generated
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install PyYAML==6.0.1
+      - name: Recompute verified patch and stage publication
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          python -I trusted/scripts/related_articles.py publish \
+            --repo pr-data --base "$BASE_SHA" --head "$HEAD_SHA" --pr "$PR_NUMBER" \
+            --input input/trusted/.related-run --plan input/plan.json --out generated
+      - name: Store immutable workflow-bound provenance
+        id: provenance
+        uses: actions/upload-artifact@v6
+        with:
+          name: related-provenance-pr-${{ github.event.pull_request.number }}-attempt-${{ github.run_attempt }}
+          path: generated/provenance/provenance.json
+          retention-days: 90
+          if-no-files-found: error
+          overwrite: false
+      - name: Verify uploaded provenance and fast-forward original PR
+        id: finalize
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          ARTIFACT_ID: ${{ steps.provenance.outputs.artifact-id }}
+        run: |
+          python -I trusted/scripts/related_articles.py finalize \
+            --repo pr-data --base "$BASE_SHA" --head "$HEAD_SHA" --pr "$PR_NUMBER" \
+            --input input/trusted/.related-run --plan input/plan.json --out generated \
+            --artifact-id "$ARTIFACT_ID"
+      - name: Save publication metadata for advisory report
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: related-publication
+          path: generated/publication.json
+          retention-days: 30
+          if-no-files-found: ignore
+
+  report_comment:
+    needs: [analyze, validate, publish]
+    if: always() && needs.analyze.outputs.run == 'true' && !cancelled()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pull-requests: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          path: trusted
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        with:
+          name: related-input
+          path: input
+      - uses: actions/download-artifact@v8
+        continue-on-error: true
+        with:
+          name: related-result
+          path: generated
+      - uses: actions/download-artifact@v8
+        continue-on-error: true
+        with:
+          name: related-publication
+          path: generated
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install PyYAML==6.0.1
+      - name: Create or update one advisory PR conversation report
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          VALIDATION_RESULT: ${{ needs.validate.result }}
+          PUBLISH_RESULT: ${{ needs.publish.result }}
+        run: |
+          python -I trusted/scripts/related_articles.py report_comment \
+            --base "$BASE_SHA" --head "$HEAD_SHA" --pr "$PR_NUMBER" \
+            --input input --out generated --validation-result "$VALIDATION_RESULT" \
+            --publish-result "$PUBLISH_RESULT"
+
+  final_checks:
+    needs: publish
+    if: needs.publish.outputs.changed == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      checks: write
+      actions: read
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          path: trusted
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.publish.outputs.head }}
+          path: pr-data
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r trusted/requirements.txt codespell==2.4.1
+      - name: Run trusted structure, build and content checks on published SHA
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          FINAL_SHA: ${{ needs.publish.outputs.head }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          python -I trusted/scripts/related_articles.py final_checks \
+            --repo pr-data --base "$BASE_SHA" --head "$FINAL_SHA" --pr "$PR_NUMBER" --out final-checks
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: related-final-checks
+          path: final-checks/
+          retention-days: 30
+
+  final_review:
+    needs: publish
+    if: needs.publish.outputs.changed == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    environment: OpenAI
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          path: trusted
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.publish.outputs.head }}
+          path: pr-data
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Prepare review of exact published SHA
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          FINAL_SHA: ${{ needs.publish.outputs.head }}
+        run: |
+          python3 -I trusted/scripts/codex_review.py prepare \
+            --repo "$GITHUB_WORKSPACE/pr-data" --base "$BASE_SHA" --head "$FINAL_SHA" \
+            --event "$GITHUB_EVENT_PATH" --out "$GITHUB_WORKSPACE/trusted/.codex-run"
+      - name: Read-only review of published SHA
+        uses: openai/codex-action@v1
+        with:
+          openai-api-key: ${{ secrets.OPENAI_API_KEY }}
+          responses-api-endpoint: ${{ secrets.CODEX_RESPONSES_API_ENDPOINT }}
+          working-directory: ${{ github.workspace }}/trusted
+          prompt-file: ${{ github.workspace }}/trusted/.github/codex/prompts/pr-review.md
+          output-schema-file: ${{ github.workspace }}/trusted/.github/codex/pr-review.schema.json
+          output-file: ${{ github.workspace }}/final-review.json
+          permission-profile: ':read-only'
+          allow-bot-users: github-actions[bot]
+          codex-args: '["--ephemeral"]'
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: related-final-review
+          path: final-review.json
+          retention-days: 30
+          if-no-files-found: ignore
+
+  final_review_report:
+    needs: [publish, final_review]
+    if: always() && needs.publish.outputs.changed == 'true' && needs.final_review.result != 'skipped'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          path: trusted
+          persist-credentials: false
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.publish.outputs.head }}
+          path: pr-data
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        continue-on-error: true
+        with:
+          name: related-final-review
+          path: review
+      - name: Publish validated read-only review findings
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          FINAL_SHA: ${{ needs.publish.outputs.head }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          REVIEW_RESULT: ${{ needs.final_review.result }}
+        run: |
+          python3 -I trusted/scripts/codex_review.py publish \
+            --repo "$GITHUB_WORKSPACE/pr-data" --base "$BASE_SHA" --head "$FINAL_SHA" \
+            --review review/final-review.json --pr "$PR_NUMBER" --result "$REVIEW_RESULT"

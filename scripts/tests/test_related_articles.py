@@ -234,7 +234,20 @@ class GitInputTests(unittest.TestCase):
               'base': {'ref': 'master', 'repo': {'full_name': api.repository}},
               'head': {'ref': 'docs/topic', 'sha': head, 'repo': {'full_name': api.repository}}}
         api.request.side_effect = lambda method, endpoint, payload=None: pr if endpoint == 'pulls/12' else {'id': 17}
-        with patch.object(ra, 'api_client', return_value=api), patch.object(ra, 'validate_build') as build:
+        run = subprocess.run
+        def checked_run(command, **kwargs):
+            if len(command) > 2 and command[2].endswith('pr_check.py'):
+                # The structure CI job intentionally has no codespell install.
+                # Here test trusted source selection/SHA wiring; the separate
+                # full integration exercise runs the real content checker.
+                self.assertIn('related-final-check-', command[2])
+                trusted = Path(command[2]).read_text(encoding='utf-8')
+                self.assertNotIn("raise RuntimeError('PR code executed')", trusted)
+                self.assertEqual(kwargs['env'].get('GITHUB_TOKEN'), None)
+                return subprocess.CompletedProcess(command, 0, 'Content wiring checked.\n', '')
+            return run(command, **kwargs)
+        with patch.object(ra, 'api_client', return_value=api), patch.object(ra, 'validate_build') as build, \
+             patch.object(ra.subprocess, 'run', side_effect=checked_run):
             ra.cmd_final_checks(args)
         self.assertEqual(build.call_args.args[1]['head'], head)
         self.assertEqual(build.call_args.kwargs['lang'], 'en')

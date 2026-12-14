@@ -2,7 +2,7 @@
 """Trusted PR planner/writer. PR blobs are data, never imported or executed.
 
 Model analysis is read-only. Rendering and publishing independently rebuild the
-same patch from immutable git objects and App-owned provenance checks.
+same patch from immutable git objects and authenticated workflow artifacts.
 """
 from __future__ import annotations
 
@@ -11,6 +11,7 @@ import base64
 import copy
 import difflib
 import hashlib
+import io
 from html.parser import HTMLParser
 import json
 import os
@@ -22,13 +23,17 @@ import sys
 import tempfile
 from urllib.parse import quote, unquote, urlsplit
 import urllib.request
+import urllib.error
+import zipfile
 import zlib
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from github_api import GitHub
+from github_api import GitHub, NoRedirect
 
 ROOT = Path(__file__).resolve().parents[1]
 SHA = re.compile(r"[0-9a-f]{40}\Z")
+BOT = 'github-actions[bot]'
+PROVENANCE_ID = re.compile(r'related-articles-v2:(\d+):(\d+):(\d+)\Z')
 STATE_MARKER = "<!-- related-articles-state:"
 DIRECTIVE = re.compile(r'^related-articles: (reject|allow) `([^`\r\n]+)` `([^`\r\n]+)`[ \t]*$', re.M)
 LABEL = re.compile(r"(?m)^(?:#{1,6} +)?(?:\*\*)?Related Articles:?(?:\*\*)?(?: +\{#[^}]+\})?[ \t]*\r?$")
@@ -58,6 +63,12 @@ def read_json(path, limit=2_000_000):
 def write_json(path, data):
     Path(path).parent.mkdir(parents=True, exist_ok=True)
     Path(path).write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def validation_environment():
+    return {key: value for key, value in os.environ.items() if key not in {
+        'GITHUB_TOKEN', 'GH_TOKEN', 'OPENAI_API_KEY', 'CODEX_API_KEY',
+        'ACTIONS_RUNTIME_TOKEN', 'ACTIONS_ID_TOKEN_REQUEST_TOKEN'}}
 
 
 def policy():
@@ -338,10 +349,72 @@ def human_directives(api, pr, state, pol):
     return current
 
 
-def load_state(api, repo, head, pr, pol, app_id):
-    """Only completed checks owned by the configured App, on this ancestry."""
-    if not app_id:
-        return empty_state(api.repository, pr)
+def artifact_name(pol, pr, attempt):
+    return f"{pol['provenance_prefix']}-pr-{pr}-attempt-{attempt}"
+
+
+def download_provenance(api, artifact_id):
+    """GitHub's artifact redirect is followed WITHOUT forwarding credentials."""
+    url = f'https://api.github.com/repos/{api.repository}/actions/artifacts/{artifact_id}/zip'
+    request = urllib.request.Request(url, headers={
+        'Authorization': f'Bearer {api.token}', 'Accept': 'application/vnd.github+json',
+        'User-Agent': 'docs4.x-related-articles'})
+    opener = urllib.request.build_opener(NoRedirect())
+    # NoRedirect intentionally rejects generic redirects. Here the only
+    # authenticated URL is the fixed GitHub endpoint; read its signed redirect.
+    class ArtifactRedirect(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self, req, fp, code, msg, headers, newurl):
+            return None
+    authenticated = urllib.request.build_opener(ArtifactRedirect())
+    try:
+        response = authenticated.open(request, timeout=30)
+    except urllib.error.HTTPError as error:
+        if error.code != 302:
+            raise
+        location = error.headers['Location']
+        parsed = urlsplit(location)
+        if parsed.scheme != 'https' or not parsed.hostname or parsed.username or parsed.password:
+            raise ValueError('Invalid artifact redirect')
+        response = opener.open(urllib.request.Request(location), timeout=30)
+    with response:
+        archive = response.read(4_000_001)
+    if len(archive) > 4_000_000:
+        raise ValueError('Provenance archive too large')
+    with zipfile.ZipFile(io.BytesIO(archive)) as package:
+        if package.namelist() != ['provenance.json'] or package.getinfo('provenance.json').file_size > 2_000_000:
+            raise ValueError('Unexpected provenance artifact contents')
+        return json.loads(package.read('provenance.json'))
+
+
+def verify_provenance(api, repo, pr, run_id, attempt, artifact_id, pol):
+    """A shared bot/check name is not an authority: bind to a real run artifact."""
+    run = api.request('GET', f'actions/runs/{run_id}/attempts/{attempt}')
+    artifact = api.request('GET', f'actions/artifacts/{artifact_id}')
+    if (run['id'] != run_id or run['run_attempt'] != attempt
+            or run['path'].split('@', 1)[0] != pol['workflow_path'] or run['event'] != 'pull_request_target'
+            or run['repository']['full_name'] != api.repository
+            or artifact['name'] != artifact_name(pol, pr, attempt) or artifact['expired']
+            or artifact['workflow_run']['id'] != run_id):
+        raise ValueError('Artifact is not from the trusted maintenance workflow')
+    record = download_provenance(api, artifact_id)
+    if (record.get('schema') != 2 or record.get('repository') != api.repository or record.get('pr') != pr
+            or record.get('workflow') != pol['workflow_path'] or record.get('run_id') != run_id
+            or record.get('run_attempt') != attempt or record.get('trusted') != run['head_sha']
+            or not SHA.fullmatch(record.get('trusted', ''))):
+        raise ValueError('Provenance identity or source SHA mismatch')
+    # The source of that run must be in the currently trusted base history.
+    # A PR-controlled workflow on a feature branch cannot impersonate it.
+    trusted_head = git(ROOT, 'rev-parse', 'HEAD').strip()
+    git(repo, 'merge-base', '--is-ancestor', record['trusted'], trusted_head)
+    state = record['state']
+    if (state.get('schema') != 1 or state.get('repository') != api.repository or state.get('pr') != pr
+            or not SHA.fullmatch(state.get('input_head', '')) or not SHA.fullmatch(state.get('output_head', ''))):
+        raise ValueError('Invalid provenance state')
+    return record
+
+
+def load_state(api, repo, head, pr, pol):
+    """Only artifact-verified records on the current PR ancestry confer ownership."""
     ancestors = git(repo, 'rev-list', '--max-count=10000', head).splitlines()
     # Query checks for PR head commits, newest first, bounded without silently
     # discarding state. On exhaustion require a report/manual state recovery.
@@ -353,11 +426,20 @@ def load_state(api, repo, head, pr, pol, app_id):
         for page in range(1, 11):
             runs = api.request('GET', f'commits/{sha}/check-runs?check_name={quote(pol["check_name"])}&filter=all&per_page=100&page={page}')['check_runs']
             for run in runs:
-                if (str(run['app']['id']) != str(app_id) or run['name'] != pol['check_name']
+                identity = PROVENANCE_ID.fullmatch(run.get('external_id') or '')
+                if (run['app'].get('slug') != 'github-actions' or not identity or run['name'] != pol['check_name']
                         or run['status'] != 'completed' or run['conclusion'] not in ('success', 'neutral')):
                     continue
-                state = decode_state(run.get('output', {}).get('text', ''), api.repository, pr)
-                if state['output_head'] != sha or not SHA.fullmatch(state.get('input_head', '')):
+                try:
+                    record = verify_provenance(api, repo, pr, *map(int, identity.groups()), pol)
+                    state = decode_state(run.get('output', {}).get('text', ''), api.repository, pr)
+                    if state != record['state']:
+                        continue
+                except (ValueError, subprocess.CalledProcessError, urllib.error.HTTPError) as error:
+                    # Missing/expired/unverified records never authorize deletion.
+                    print(f'Unusable provenance record: {type(error).__name__}')
+                    continue
+                if state['output_head'] != sha:
                     continue
                 return state
             if len(runs) < 100:
@@ -599,14 +681,14 @@ def cmd_prepare(args):
         raise ValueError('Invalid RELATED_ARTICLES_MODE')
     context = {'run': False, 'write': False, 'reason': 'PR not eligible'}
     if mode != 'off' and api.repository == pol['repository'] and eligible(pr, api.repository, pol):
-        bot = os.environ.get('RELATED_ARTICLES_BOT', '')
+        bot = BOT
         sender = event.get('sender', {}).get('login', '')
         actor = os.environ.get('GITHUB_TRIGGERING_ACTOR') or os.environ.get('GITHUB_ACTOR', '')
         is_bot = bool(bot and sender == bot and actor == bot)
         if is_bot or permission(api, sender) and permission(api, actor):
             if pr['head']['sha'] != args.head or pr['base']['sha'] != args.base:
                 raise ValueError('Event snapshot is stale')
-            state = load_state(api, args.repo, args.head, args.pr, pol, os.environ.get('RELATED_ARTICLES_APP_ID'))
+            state = load_state(api, args.repo, args.head, args.pr, pol)
             state = human_directives(api, args.pr, state, pol)
             context, articles, redirects, snapshot = prepare(args.repo, args.base, args.head, pol, state)
             context.update(pr=args.pr, repository=api.repository, head_ref=pr['head']['ref'],
@@ -615,6 +697,8 @@ def cmd_prepare(args):
                            reason='PR increment prepared')
             if bot_only(args.repo, args.head, state, sender, bot):
                 context.update(run=False, write=False, reason='Verified automation-only commit; ordinary CI still runs')
+            elif is_bot:
+                context.update(run=False, write=False, reason='Unverified shared-bot event; human rerun required')
             elif not context['seeds'] and not context['affected_pairs']:
                 context.update(run=False, write=False, reason='No in-scope changes')
             save_bundle(args.out, context, articles, snapshot, state)
@@ -699,13 +783,14 @@ class Blocks(HTMLParser):
             self.labels.append(len(self.tags) - 1)
 
 
-def validate_build(repo, context, snapshot, output, out):
+def validate_build(repo, context, snapshot, output, out, lang='en'):
     import yaml
     # No PR scripts, templates, dependencies, plugins or raw configuration run.
     # Build a fresh tree from trusted configuration and PR documentation blobs.
-    trusted_config = ROOT / policy()['config']
+    config_path = f'docs/{lang}/mkdocs.yml'
+    trusted_config = ROOT / config_path
     trusted_data = config_data(trusted_config.read_bytes())
-    proposed_data = config_data(snapshot[policy()['config']])
+    proposed_data = config_data(snapshot[config_path])
     for key in set(trusted_data) | set(proposed_data):
         if key not in {'nav', 'plugins'} and proposed_data.get(key) != trusted_data.get(key):
             raise ValueError('PR changes build configuration; trusted build cannot validate it')
@@ -722,7 +807,7 @@ def validate_build(repo, context, snapshot, output, out):
         subprocess.run(['git', '-c', 'core.hooksPath=/dev/null', 'clone', '--shared', '--no-checkout',
                         str(Path(repo).resolve()), str(temp)], check=True, capture_output=True)
         git(temp, 'reset', '--mixed', context['head'])
-        config_dir = temp / 'docs/en'
+        config_dir = temp / f'docs/{lang}'
         config_dir.mkdir(parents=True)
         # Trusted hooks are copied separately, never from the PR tree.
         for hook in trusted_data.get('hooks', []):
@@ -753,7 +838,7 @@ def validate_build(repo, context, snapshot, output, out):
         trusted_data['site_dir'] = str(temp / 'site')
         (config_dir / 'mkdocs.yml').write_text(yaml.safe_dump(trusted_data, allow_unicode=True), encoding='utf-8')
         subprocess.run([sys.executable, '-I', '-m', 'mkdocs', 'build', '--strict', '-f', str(config_dir / 'mkdocs.yml')],
-                       cwd=temp, check=True)
+                       cwd=temp, env=validation_environment(), check=True)
         for path, raw in output.items():
             relative = path[len(policy()['docs_root']) + 1:]
             rendered_path = temp / 'site' / relative[:-3] / 'index.html'
@@ -772,9 +857,10 @@ def validate_build(repo, context, snapshot, output, out):
         try:
             anchors.REPO_ROOT, anchors.DOCS_ROOT = temp, temp / 'docs'
             report = anchors.Report()
-            pages = anchors.load_lang('en')
-            anchors.check_lang('en', pages, pages, report)
-            if report.errors:
+            pages = anchors.load_lang(lang)
+            english = pages if lang == 'en' else anchors.load_lang('en')
+            anchors.check_lang(lang, pages, english, report)
+            if report.errors and (lang == 'en' or output):
                 raise ValueError('Anchor checks failed: ' + '\n'.join(report.errors[:20]))
             if any(c['status'] in {'A', 'D', 'R'} or c['new'] == policy()['config']
                    for c in context.get('changed', [])):
@@ -833,7 +919,7 @@ def validate_live_links(context, output, snapshot, out):
     write_json(Path(out) / 'online-links.json', results)
 
 
-def cmd_publish(args):
+def publication_inputs(args):
     pol, api = policy(), api_client()
     context, output, state, notes, snapshot, plan = recompute(args)
     manifest = read_json(Path(args.out) / 'result.json')
@@ -841,7 +927,7 @@ def cmd_publish(args):
             or manifest['context'] != context):
         raise ValueError('Missing or mismatched independent validation')
     # Reload provenance from GitHub rather than accepting an artifact's state.
-    actual_state = load_state(api, args.repo, args.head, args.pr, pol, os.environ['RELATED_ARTICLES_APP_ID'])
+    actual_state = load_state(api, args.repo, args.head, args.pr, pol)
     actual_state = human_directives(api, args.pr, actual_state, pol)
     if actual_state != read_json(Path(args.input) / 'state.json'):
         raise ValueError('Provenance changed before publish')
@@ -855,6 +941,12 @@ def cmd_publish(args):
     actor = os.environ.get('GITHUB_TRIGGERING_ACTOR') or os.environ['GITHUB_ACTOR']
     if not permission(api, actor):
         raise ValueError('Publisher trigger no longer has write permission')
+    return pol, api, context, output, state, pr, mode, write
+
+
+def cmd_publish(args):
+    """Stage Git objects; upload immutable provenance BEFORE changing a ref."""
+    pol, api, context, output, state, pr, mode, write = publication_inputs(args)
     new_head = args.head
     if output and write:
         # Git objects API avoids executing hooks/filters, git credentials and
@@ -866,7 +958,8 @@ def cmd_publish(args):
             entries.append({'path': path, 'mode': '100644', 'type': 'blob', 'sha': blob['sha']})
         new_tree = api.request('POST', 'git/trees', {'base_tree': commit['tree']['sha'], 'tree': entries})
         created = api.request('POST', 'git/commits', {'message': 'docs: maintain reciprocal related articles',
-                                                   'tree': new_tree['sha'], 'parents': [args.head]})
+                           'tree': new_tree['sha'], 'parents': [args.head],
+                           'author': {'name': BOT, 'email': '41898282+github-actions[bot]@users.noreply.github.com'}})
         new_head = created['sha']
     if not write:
         # A report is not proof the suggested entries were actually installed.
@@ -875,15 +968,77 @@ def cmd_publish(args):
                             if k not in state['blocked']}
         state['files'] = {}
     state.update(input_head=args.head, output_head=new_head)
-    state_text = encode_state(state, pol['max_state_bytes'])
+    encode_state(state, pol['max_state_bytes'])
+    source = os.environ['GITHUB_SHA']
+    if context['trusted'] != source or os.environ['GITHUB_EVENT_NAME'] != 'pull_request_target':
+        raise ValueError('Publisher must use the trusted target workflow source')
+    record = {'schema': 2, 'repository': api.repository, 'pr': args.pr,
+              'workflow': pol['workflow_path'], 'trusted': source,
+              'run_id': int(os.environ['GITHUB_RUN_ID']),
+              'run_attempt': int(os.environ['GITHUB_RUN_ATTEMPT']), 'state': state}
+    write_json(Path(args.out) / 'provenance' / 'provenance.json', record)
+    write_json(Path(args.out) / 'publication.json', {'head': new_head, 'write': write})
+    print('Publication prepared; no branch updated. Upload provenance before finalize.')
+
+
+def verify_commit(api, before, after, output):
+    """The staged remote commit must contain exactly the recomputed patch."""
+    if before == after:
+        if output:
+            raise ValueError('Expected patch commit')
+        return
+    commit = api.request('GET', 'git/commits/' + after)
+    if [parent['sha'] for parent in commit['parents']] != [before]:
+        raise ValueError('Unexpected staged commit parents')
+    original = api.request('GET', 'git/commits/' + before)
+    def leaves(sha):
+        listing = api.request('GET', f'git/trees/{sha}?recursive=1')
+        if listing.get('truncated'):
+            raise ValueError('Cannot verify truncated commit tree')
+        return {e['path']: (e['mode'], e['type'], e['sha']) for e in listing['tree'] if e['type'] != 'tree'}
+    expected = leaves(original['tree']['sha'])
+    for path, raw in output.items():
+        blob_sha = hashlib.sha1(f'blob {len(raw)}\0'.encode() + raw).hexdigest()
+        expected[path] = ('100644', 'blob', blob_sha)
+    if leaves(commit['tree']['sha']) != expected:
+        raise ValueError('Staged commit contains unexpected file changes')
+
+
+def cmd_finalize(args):
+    pol, api, context, output, state, pr, mode, write = publication_inputs(args)
+    staged = read_json(Path(args.out) / 'publication.json')
+    new_head = staged['head']
+    if not SHA.fullmatch(new_head) or staged['write'] != write:
+        raise ValueError('Publication mode changed')
+    record = verify_provenance(api, args.repo, args.pr, int(os.environ['GITHUB_RUN_ID']),
+                               int(os.environ['GITHUB_RUN_ATTEMPT']), args.artifact_id, pol)
+    local_record = read_json(Path(args.out) / 'provenance/provenance.json')
+    expected_state = copy.deepcopy(state)
+    if not write:
+        original_state = read_json(Path(args.input) / 'state.json')
+        expected_state['managed'] = {k: v for k, v in original_state['managed'].items() if k not in state['blocked']}
+        expected_state['files'] = {}
+    expected_state.update(input_head=args.head, output_head=new_head)
+    if record != local_record or record['state'] != expected_state:
+        raise ValueError('Uploaded provenance does not match independently computed state')
+    if new_head != args.head:
+        if not write or not output:
+            raise ValueError('Unexpected write commit')
+        verify_commit(api, args.head, new_head, output)
+    elif write and output:
+        raise ValueError('Expected changed head')
+    state_text = encode_state(record['state'], pol['max_state_bytes'])
     report = (Path(args.out) / 'report.md').read_text(encoding='utf-8')
     # Complete provenance is required, even when human-readable evidence is long.
+    report = report.replace(STATE_MARKER, '&lt;!-- related-articles-state:')
     report = report[:max(0, 62000 - len(state_text))] + '\n\n' + state_text
     check = api.request('POST', 'check-runs', {
         'name': pol['check_name'], 'head_sha': new_head, 'status': 'completed',
+        'external_id': f"related-articles-v2:{record['run_id']}:{record['run_attempt']}:{args.artifact_id}",
+        'details_url': f"https://github.com/{api.repository}/actions/runs/{record['run_id']}/attempts/{record['run_attempt']}",
         'conclusion': 'success' if write else 'neutral',
         'output': {'title': 'Validated PR update' if write else 'Report only; no branch update',
-                   'summary': f'Input {args.head}; output {new_head}; {len(output)} planned files. Final PR CI runs separately.',
+                   'summary': f'Input {args.head}; output {new_head}; {len(output)} planned files. Explicit final-SHA checks and read-only review follow this publication.',
                    'text': report}})
     if new_head != args.head:
         # Recheck immediately before mutating the branch; force=false is the
@@ -899,23 +1054,91 @@ def cmd_publish(args):
         if verified['head']['sha'] != new_head:
             raise ValueError('Remote head changed after publish; inspect check and do not blindly retry')
     print(f"{pr['html_url']} commit={new_head} check={check['html_url']} write={write}")
+    if os.environ.get('GITHUB_OUTPUT'):
+        with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as stream:
+            stream.write(f'head={new_head}\nchanged={str(new_head != args.head).lower()}\n')
+
+
+def cmd_final_checks(args):
+    """Explicit checks on the exact published SHA, using only trusted scripts."""
+    pol, api = policy(), api_client()
+    pr = api.request('GET', f'pulls/{args.pr}')
+    if not eligible(pr, api.repository, pol) or pr['head']['sha'] != args.head:
+        raise ValueError('Final checks are stale')
+    if git(args.repo, 'rev-parse', 'HEAD').strip() != args.head:
+        raise ValueError('Wrong final-check snapshot')
+    _, changed = changes(args.repo, args.base, args.head)
+    snapshot = blobs(args.repo, tree(args.repo, args.head))
+    out = Path(args.out)
+    out.mkdir(parents=True, exist_ok=True)
+    results = {}
+    # Export docs as blobs; copy scripts/word lists from the trusted checkout.
+    # The PR's Python/configuration code is never executed with this token.
+    with tempfile.TemporaryDirectory(prefix='related-final-check-') as directory:
+        temp = Path(directory).resolve()
+        subprocess.run(['git', '-c', 'core.hooksPath=/dev/null', 'clone', '--shared', '--no-checkout',
+                        str(Path(args.repo).resolve()), str(temp)], check=True, capture_output=True)
+        git(temp, 'reset', '--mixed', args.head)
+        for path, raw in snapshot.items():
+            destination = temp / path
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            destination.write_bytes(raw)
+        import shutil
+        shutil.copytree(ROOT / 'scripts', temp / 'scripts', ignore=shutil.ignore_patterns('__pycache__'))
+        commands = {
+            'structure': [sys.executable, '-I', str(temp / 'scripts/precommit.py'), '--base', args.base],
+            'content': [sys.executable, '-I', str(temp / 'scripts/pr_check.py'), '--base', args.base],
+        }
+        # Children need no credentials; prevent incidental credential access.
+        environment = validation_environment()
+        for name in ('structure', 'build', 'content'):
+            check = api.request('POST', 'check-runs', {'name': name, 'head_sha': args.head,
+                                'status': 'in_progress', 'output': {'title': 'Checking published SHA',
+                                'summary': f'Trusted explicit validation of {args.head}.'}})
+            try:
+                if name == 'build':
+                    languages = {p.split('/')[1] for c in changed for p in (c['old'], c['new'])
+                                 if p and p.startswith('docs/') and len(p.split('/')) > 2}
+                    languages = {lang for lang in languages if f'docs/{lang}/mkdocs.yml' in snapshot} or {'en'}
+                    for lang in sorted(languages):
+                        validate_build(args.repo, {'head': args.head, 'changed': changed}, snapshot, {}, out, lang=lang)
+                    detail, success = 'Strict trusted-config builds passed.', True
+                else:
+                    process = subprocess.run(commands[name], cwd=temp, env=environment,
+                                             capture_output=True, text=True, encoding='utf-8')
+                    detail, success = process.stdout + process.stderr, process.returncode == 0
+                (out / (name + '.txt')).write_text(detail, encoding='utf-8')
+            except Exception as error:
+                detail, success = f'{type(error).__name__}: {error}', False
+                (out / (name + '.txt')).write_text(detail, encoding='utf-8')
+            api.request('PATCH', f"check-runs/{check['id']}", {'status': 'completed',
+                        'conclusion': 'success' if success else 'failure', 'output': {
+                        'title': f'Published SHA {name}: {"passed" if success else "failed"}',
+                        'summary': f'Checked exact commit {args.head}; grammar is report-only and skipped without LanguageTool.',
+                        'text': detail[-60000:]}})
+            results[name] = success
+    write_json(out / 'checks.json', {'head': args.head, 'results': results})
+    if not all(results.values()):
+        raise ValueError('Final SHA checks failed; see per-check logs')
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
-    for name in ('prepare', 'build', 'publish'):
+    for name in ('prepare', 'build', 'publish', 'finalize', 'final_checks'):
         p = sub.add_parser(name)
         for field in ('repo', 'base', 'head', 'out'):
             p.add_argument('--' + field, required=True)
         p.add_argument('--pr', required=True, type=int)
         if name == 'prepare':
             p.add_argument('--event', required=True)
-        else:
+        elif name != 'final_checks':
             p.add_argument('--input', required=True)
             p.add_argument('--plan', required=True)
         if name == 'build':
             p.add_argument('--validate', action='store_true')
+        if name == 'finalize':
+            p.add_argument('--artifact-id', required=True, type=int)
         p.set_defaults(func=globals()['cmd_' + name])
     args = parser.parse_args()
     args.func(args)

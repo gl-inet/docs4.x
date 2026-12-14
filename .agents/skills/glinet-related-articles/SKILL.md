@@ -2,7 +2,7 @@
 name: glinet-related-articles
 description: 在 GL.iNet 文档 PR 新建或更新时，以 pr-update 模式分析变更文章及受影响关系，在当前产品完整英文目标文章库中检索强关联文章，维护双向 Related Articles，验证后提交回原 PR 分支供人工审核。Router 覆盖 FAQ、Tutorials、Interface Guide。
 metadata:
-  version: "1.5.1"
+  version: "1.6.0"
   display-name: "GL.iNet Router PR 关联文章维护"
 ---
 
@@ -76,3 +76,10 @@ Related Articles:
 - 双向、链接、格式、构建/渲染、修改边界及幂等性检查有实际记录，未执行的检查明确标记。
 - 已授权写入且有变化时，取得原 PR URL、新 commit SHA，回读目标分支和本次差异；未发布则报告部分完成及恢复信息。
 - 无变更是有效结果，不制造链接、空提交或新 PR。区分本地补丁、原 PR 已更新、检查进行中、人工已合并和线上已验证。
+
+
+## 来源与最终版本检查 {#provenance-and-final-sha-checks}
+
+本仓库复用 `github-actions[bot]` 和任务内置 `GITHUB_TOKEN`，不要求注册专用 App、保存私钥或配置 App ID。多个工作流共用此身份，不能仅凭机器人名称或 Check 名称认定链接来源。来源状态须与可信维护工作流的不可覆盖 artifact、运行编号、尝试次数、PR、源 commit 和输出 commit 对应；Check 文本必须与已验证产物一致。来源丢失或过期时保守保留未知链接。
+
+发布分两阶段：先独立重算并暂存 Git 对象和来源记录，上传不可覆盖的运行产物，再验证产物归属与提交完整文件树后快进原 PR。上传或校验失败不得更新分支。回写后的结构、构建、内容检查和只读审查由当前工作流显式执行，固定使用发布步骤返回的新 SHA；不依赖 GITHUB_TOKEN 提交再次触发工作流，不递归调用关联维护。准确区分补丁验证通过、分支已更新和最终 SHA 检查/审查的实际结果。

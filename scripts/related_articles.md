@@ -15,57 +15,49 @@ updates the original PR branch. People review and merge the PR.
   `scripts/tests/test_related_articles.py`.
 
 Install these files through a reviewed PR before testing event execution. The
-`pull_request_target` workflow executes tools from the PR base SHA, so its own
+`pull_request_target` workflow executes tools from the trusted workflow SHA, so its own
 installation PR cannot test the new implementation from its unmerged head.
-Existing `pr-review.yml` remains read-only. Normal PR checks run on the final
-App commit independently of this workflow's validation.
+Existing `pr-review.yml` remains read-only. After a branch update, this workflow
+explicitly checks and reviews the exact published SHA.
 
 The workflow handles opened, synchronized, reopened and ready-for-review PRs,
 plus label changes for pilot operation. It skips drafts and fork PRs. Both
 the event sender and a human rerun actor must currently have write, maintain or
-admin permission. The configured App is admitted only for its verified
+admin permission. `github-actions[bot]` is admitted only for verified
 automation events. No changes are pushed to the default branch.
 
-## Administrator setup {#administrator-setup}
+## Built-in identity and permissions {#built-in-identity-and-permissions}
 
-Register an organization-owned GitHub App, for example `GL.iNet Docs Related`,
-and install it for **only** `gl-inet/docs4.x`. Disable webhooks; this integration
-uses Actions, not an external webhook service. No OAuth callback is needed.
-
-Grant these repository permissions:
+Reuse `github-actions[bot]` through the job's `GITHUB_TOKEN`. There is no custom
+App, installation, private key, personal token, App ID or bot-name variable.
+The workflow requests narrowly scoped job permissions:
 
 | Permission | Access | Purpose |
 | --- | --- | --- |
 | Contents | Read and write | Create blobs, trees, commits and fast-forward the PR branch |
-| Checks | Read and write | Store reports and App-owned provenance on exact commits |
+| Checks | Read and write | Store reports and explicit final-SHA results |
+| Actions | Read | Verify source runs and download immutable provenance artifacts |
 | Pull requests | Read | Read PR metadata, commits and reviews |
 | Issues | Read | Read explicit human pair decisions in PR comments |
 | Metadata | Read | Identify repository and collaborator permissions |
 
-Do not grant branch-protection bypass. Create the App private key and save it
-directly as an Actions secret in the existing `OpenAI` environment; do not
-paste private keys into chat, repository files or workflow logs.
+Only the isolated publishing job receives `contents: write`; neither model job
+receives it. Build/structure/content validation uses trusted scripts, hooks,
+templates and dependencies. The publishing and final-check jobs use no OpenAI
+environment or model credentials. Do not grant branch-protection bypass.
 
-Configure repository variables and the environment secret:
+Keep the existing model settings and optionally set the rollout variable:
 
 | Name | Location | Value |
 | --- | --- | --- |
-| `RELATED_ARTICLES_APP_ID` | Repository variable | Numeric App ID, not installation ID |
-| `RELATED_ARTICLES_BOT` | Repository variable | Exact App bot login, such as `app-slug[bot]` |
 | `RELATED_ARTICLES_MODE` | Repository variable | Initially `report` |
-| `RELATED_ARTICLES_APP_PRIVATE_KEY` | `OpenAI` environment secret | Generated PEM private key |
 | `OPENAI_API_KEY` | Existing `OpenAI` secret | Model credential |
 | `CODEX_RESPONSES_API_ENDPOINT` | Existing `OpenAI` secret | Existing configured gateway |
 
-An administrator must approve App installation if organization policy requires
-it. A repository write role alone does not provide organization ownership or
-repository administration. Inspect the environment's approval rules separately;
-an approval requirement intentionally pauses every protected run.
-
-Without App configuration, report-mode analysis and patch artifacts can still
-run; the publish job is skipped. No persistent App-owned provenance is available
-until setup completes. Do not enable automatic writing without all three App
-settings. Installation does not merge the implementation PR or enable writing.
+An absent mode defaults to `report`; it analyzes and publishes a check/report
+without changing the branch. Repository/organization policy must allow the
+requested job permissions. Environment approval rules, when configured, still
+apply to model jobs. Installing the code does not enable automatic writing.
 
 ## Rollout and verification {#rollout-and-verification}
 
@@ -77,11 +69,14 @@ settings. Installation does not merge the implementation PR or enable writing.
 3. Check that model analysis, independent patch validation and report checks
    complete. Confirm that report mode does not modify the PR branch.
 4. Set mode to `labelled`, create the `related-articles-write` label, and apply
-   it to the test PR. Only labeled PRs may receive App commits.
-5. Verify that the App commit has the analyzed head as its sole parent, contains
+   it to the test PR. Only labeled PRs may receive bot commits.
+5. Verify that the bot commit has the analyzed head as its sole parent, contains
    only the planned related-article blocks, and updates the original PR. Verify
-   that subsequent maintenance skips the verified robot-only event while normal
-   documentation checks and read-only review run on the new SHA.
+   that an immutable provenance artifact exists before branch publication.
+   Check `final_checks`, `final_review`, and `final_review_report` in the same
+   run, including `structure`, `build`, and `content` results attached to the
+   published SHA. If a verified robot-only event runs, it must not generate a
+   second maintenance commit.
 6. Test a concurrent author update, an explicit rejection, an author removal of
    a generated entry, and a renamed/deleted target. Check that manual links are
    preserved and obsolete work cannot overwrite the updated branch.
@@ -92,7 +87,7 @@ defaults to `report`. Label removal and mode changes are checked again before
 publishing. On an in-flight run, set `off` and cancel the run to stop publishing.
 Changing a variable alone does not start a new run.
 
-The deployment is complete only after the live model call, App authentication,
+The deployment is complete only after the live model call, built-in token publication,
 original-branch write, robot-event deduplication, and final-SHA CI have all been
 observed. Record PR/run URLs and SHAs. Local tests do not establish these facts.
 
@@ -113,19 +108,48 @@ model jobs. Reviews, comments and article prose are otherwise untrusted data.
 explicitly releases that block but still requires current semantic acceptance.
 It does not force a link or restore ownership of a human-edited entry.
 
-Removing or editing an exact App-created entry is also protected: its pair is
+Removing or editing an exact workflow-created entry is also protected: its pair is
 blocked rather than immediately recreated. Historical/manual entries never
-become App-owned merely because they match a suggested link. Confirmed obsolete
-relations can remove only exact entries owned by the App, preserving any manual
+become workflow-owned merely because they match a suggested link. Confirmed obsolete
+relations can remove only exact entries owned by this workflow, preserving any manual
 counterpart. Verified renames/redirects require acceptance of the new pair;
 deleted/out-of-scope targets allow cleanup of surviving owned references.
 Network failures and uncertain compatibility do not justify removal.
 
-State is stored in completed `Related Articles` Checks owned by the configured
-App, tied to this PR and an ancestor commit. Model artifacts and unsigned PR
-content cannot authorize ownership. After a force-push that disconnects history,
-or when provenance is missing, unknown existing entries are treated as manual.
+Many workflows share `github-actions[bot]`, so the bot name and check name are
+not sufficient authority. State is stored in immutable
+`related-provenance-pr-<PR>-attempt-<attempt>` artifacts retained for 90 days
+(subject to repository retention policy). A `Related Articles` Check references
+the exact run, attempt and artifact ID. Recovery verifies GitHub API metadata:
+repository, workflow path, `pull_request_target` event, source SHA on trusted
+base history, artifact name/run binding, PR identity and output SHA on current
+ancestry. Check text must exactly match that artifact's state. An artifact from
+another workflow or a similarly named bot comment cannot authorize ownership.
+After expiration, deletion or a force-push that disconnects history, unknown
+existing entries are treated as manual and cannot be automatically removed.
 State limits or ambiguous blocks stop/defer changes rather than expanding scope.
+
+Publication is two-phase: stage Git objects and provenance, upload the immutable
+artifact without overwrite, then independently verify the uploaded record and
+remote commit tree before fast-forwarding the original branch. Upload or
+verification failure leaves the branch unchanged.
+
+## Explicit checks after publication {#explicit-checks-after-publication}
+
+`GITHUB_TOKEN` updates do not reliably start unattended follow-up workflows:
+ordinary push events are suppressed and some PR runs can require approval.
+Therefore publication returns its actual output SHA and changed flag to direct
+downstream jobs; it does not dispatch a new run or recursively invoke maintenance.
+
+`final_checks` uses trusted structure/content scripts in an isolated snapshot
+and strict trusted-config builds for changed languages. It publishes separate
+`structure`, `build` and `content` Check Runs on the exact bot commit, with
+per-check logs. Report-only grammar is skipped without a LanguageTool server.
+`final_review` invokes the existing read-only model review and
+`final_review_report` independently validates and publishes findings only while
+that SHA is still the current PR head. Reviews remain report-only. No-change and
+report-mode runs do not duplicate these jobs. Existing standalone checks/review
+workflows continue to handle ordinary human PR events.
 
 ## Failures and recovery {#failures-and-recovery}
 
@@ -136,7 +160,7 @@ State limits or ambiguous blocks stop/defer changes rather than expanding scope.
   validation stops branch publication. Recompute from the new snapshot.
 - An uncertain API update is inspected before retrying. Reruns must not blindly
   duplicate commits. Ref updates always use `force=false`.
-- Revoking the App key or disabling the workflow stops future App actions.
+- Disabling the workflow stops future maintenance actions.
   To undo a prior write, revert its commit in the PR, preserving author changes;
   do not reset the branch or bypass protection.
 - New executable build configuration is not run under this workflow. Review it

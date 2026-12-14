@@ -9,6 +9,8 @@ directories: [faq, tutorials, interface_guide]
 site_url: https://docs.gl-inet.com/router/en/4/
 pilot_label: related-articles-write
 check_name: Related Articles
+workflow_path: .github/workflows/related-articles.yml
+provenance_prefix: related-provenance
 max_articles: 2500
 max_article_bytes: 300000
 max_corpus_bytes: 20000000

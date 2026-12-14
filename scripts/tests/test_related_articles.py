@@ -1,12 +1,15 @@
 """Meaningful patch/provenance/PR race tests; never calls a model or GitHub."""
 import copy
 import argparse
+import io
 import json
 from pathlib import Path
 import subprocess
 import sys
 import tempfile
 import unittest
+import urllib.error
+import zipfile
 from unittest.mock import patch
 from unittest.mock import MagicMock
 
@@ -216,6 +219,41 @@ class GitInputTests(unittest.TestCase):
         state.update(input_head=self.base, output_head=head, files={A: 'wrong-hash'})
         self.assertFalse(ra.bot_only(self.repo, head, state, 'app[bot]', 'app[bot]'))
 
+    def test_final_checks_use_published_sha_and_ignore_pr_scripts(self):
+        (self.repo / A).write_bytes(BODY_A + b'\nCheck configuration.\n')
+        (self.repo / 'scripts').mkdir()
+        (self.repo / 'scripts/precommit.py').write_text("raise RuntimeError('PR code executed')\n")
+        (self.repo / 'scripts/pr_check.py').write_text("raise RuntimeError('PR code executed')\n")
+        self.git('add', '.')
+        self.git('commit', '-m', 'published fixture')
+        head = self.git('rev-parse', 'HEAD').strip()
+        args = argparse.Namespace(repo=self.repo, base=self.base, head=head, pr=12, out=self.repo / 'logs')
+        api = MagicMock(repository='gl-inet/docs4.x')
+        api.repository = 'gl-inet/docs4.x'
+        pr = {'state': 'open', 'draft': False,
+              'base': {'ref': 'master', 'repo': {'full_name': api.repository}},
+              'head': {'ref': 'docs/topic', 'sha': head, 'repo': {'full_name': api.repository}}}
+        api.request.side_effect = lambda method, endpoint, payload=None: pr if endpoint == 'pulls/12' else {'id': 17}
+        with patch.object(ra, 'api_client', return_value=api), patch.object(ra, 'validate_build') as build:
+            ra.cmd_final_checks(args)
+        self.assertEqual(build.call_args.args[1]['head'], head)
+        self.assertEqual(build.call_args.kwargs['lang'], 'en')
+        checks = [call.args[2] for call in api.request.call_args_list if call.args[1] == 'check-runs']
+        self.assertEqual({check['name'] for check in checks}, {'structure', 'build', 'content'})
+        self.assertTrue(all(check['head_sha'] == head for check in checks))
+        self.assertTrue(all(ra.read_json(args.out / 'checks.json')['results'].values()))
+
+    def test_final_checks_reject_stale_snapshot_before_creating_checks(self):
+        api = MagicMock(repository='gl-inet/docs4.x')
+        api.repository = 'gl-inet/docs4.x'
+        api.request.return_value = {'state': 'open', 'draft': False,
+            'base': {'ref': 'master', 'repo': {'full_name': api.repository}},
+            'head': {'ref': 'docs/topic', 'sha': '9' * 40, 'repo': {'full_name': api.repository}}}
+        args = argparse.Namespace(repo=self.repo, head=self.base, pr=12)
+        with patch.object(ra, 'api_client', return_value=api), self.assertRaisesRegex(ValueError, 'stale'):
+            ra.cmd_final_checks(args)
+        self.assertEqual(api.request.call_count, 1)
+
 
 class HumanDecisionTests(unittest.TestCase):
     def api(self, command, authorized=True):
@@ -257,7 +295,8 @@ class PublisherTests(unittest.TestCase):
         self.args = argparse.Namespace(repo=self.directory, input=self.directory, out=self.directory,
                                        plan=self.directory / 'plan.json', pr=12,
                                        head='1' * 40, base='2' * 40)
-        self.context = {'head': self.args.head}
+        self.args.artifact_id = 100
+        self.context = {'head': self.args.head, 'trusted': self.args.base}
         self.state = ra.empty_state('gl-inet/docs4.x', 12)
         self.new_state = copy.deepcopy(self.state)
         self.new_state['managed'][ra.pair_key(A, B)] = {'owned': {A: {'label': 'x', 'href': 'x.md'}}, 'evidence': {}}
@@ -281,13 +320,20 @@ class PublisherTests(unittest.TestCase):
             if endpoint == 'pulls/12':
                 self.reads += 1
                 pr = copy.deepcopy(self.pr)
-                if self.race and self.reads == 2:
+                if self.race and self.reads == 3:
                     pr['head']['sha'] = '4' * 40
-                if self.reads >= 3:
+                if self.reads >= 4:
                     pr['head']['sha'] = self.new_head
                 return pr
             if endpoint.startswith('git/commits/'):
+                if endpoint.endswith(self.new_head):
+                    return {'tree': {'sha': '7' * 40}, 'parents': [{'sha': self.args.head}]}
                 return {'tree': {'sha': '5' * 40}}
+            if endpoint.startswith('git/trees/'):
+                content = self.output[A]
+                oid = ra.hashlib.sha1(f'blob {len(content)}\0'.encode() + content).hexdigest()
+                return {'truncated': False, 'tree': [{'path': A, 'mode': '100644', 'type': 'blob',
+                        'sha': oid if endpoint.startswith('git/trees/' + '7' * 40) else '8' * 40}]}
             if endpoint == 'git/commits':
                 return {'sha': self.new_head}
             if endpoint in {'git/blobs', 'git/trees'}:
@@ -305,8 +351,13 @@ class PublisherTests(unittest.TestCase):
              patch.object(ra, 'load_state', return_value=self.state), \
              patch.object(ra, 'human_directives', side_effect=lambda api, pr, state, pol: state), \
              patch.object(ra, 'permission', return_value=True), \
-             patch.dict('os.environ', {'RELATED_ARTICLES_MODE': mode, 'RELATED_ARTICLES_APP_ID': '99', 'GITHUB_ACTOR': 'editor'}):
+             patch.object(ra, 'verify_provenance', side_effect=lambda *a: ra.read_json(self.directory / 'provenance/provenance.json')), \
+             patch.dict('os.environ', {'RELATED_ARTICLES_MODE': mode, 'GITHUB_ACTOR': 'editor',
+                        'GITHUB_SHA': self.args.base, 'GITHUB_RUN_ID': '77', 'GITHUB_RUN_ATTEMPT': '1',
+                        'GITHUB_EVENT_NAME': 'pull_request_target'}):
             ra.cmd_publish(self.args)
+            self.assertFalse(any(method == 'PATCH' for method, endpoint, payload in self.calls))
+            ra.cmd_finalize(self.args)
 
     def test_report_does_not_write_or_acquire_suggested_links(self):
         self.publish('report')
@@ -315,6 +366,7 @@ class PublisherTests(unittest.TestCase):
         state = ra.decode_state(check['output']['text'], 'gl-inet/docs4.x', 12)
         self.assertFalse(state['managed'])
         self.assertEqual(check['head_sha'], self.args.head)
+        self.assertEqual(check['external_id'], 'related-articles-v2:77:1:100')
 
     def test_write_targets_original_ref_without_force(self):
         self.publish('write')
@@ -336,6 +388,118 @@ class PublisherTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'validation'):
             self.publish('write')
         self.assertFalse(self.calls)
+
+    def test_staged_commit_cannot_include_extra_files(self):
+        original = self.api.request.side_effect
+        def request(method, endpoint, payload=None):
+            result = original(method, endpoint, payload)
+            if endpoint.startswith('git/trees/' + '7' * 40):
+                result['tree'].append({'path': 'scripts/unexpected.py', 'mode': '100644', 'type': 'blob', 'sha': '9' * 40})
+            return result
+        self.api.request.side_effect = request
+        with self.assertRaisesRegex(ValueError, 'unexpected file'):
+            self.publish('write')
+        self.assertFalse(any(method == 'PATCH' for method, endpoint, payload in self.calls))
+
+
+class ProvenanceTests(unittest.TestCase):
+    def setUp(self):
+        self.api = MagicMock()
+        self.api.repository = 'gl-inet/docs4.x'
+        self.pol = ra.policy()
+        self.state = ra.empty_state(self.api.repository, 12)
+        self.state.update(input_head='1' * 40, output_head='3' * 40)
+        self.record = dict(schema=2, repository=self.api.repository, pr=12,
+                           workflow=self.pol['workflow_path'], trusted='2' * 40,
+                           run_id=77, run_attempt=1, state=self.state)
+        self.run = dict(id=77, run_attempt=1, path=self.pol['workflow_path'], event='pull_request_target',
+                        repository={'full_name': self.api.repository}, head_branch='docs/topic', head_sha='2' * 40)
+        self.artifact = dict(name=ra.artifact_name(self.pol, 12, 1), expired=False, workflow_run={'id': 77})
+        self.api.request.side_effect = lambda method, path, *a: self.run if path.startswith('actions/runs/') else self.artifact
+
+    def verify(self):
+        with patch.object(ra, 'download_provenance', return_value=self.record), \
+             patch.object(ra, 'git', side_effect=lambda repo, *args: '2' * 40 if args[0] == 'rev-parse' else ''):
+            return ra.verify_provenance(self.api, 'repo', 12, 77, 1, 100, self.pol)
+
+    def test_exact_trusted_run_and_immutable_artifact_accepted(self):
+        self.assertEqual(self.verify(), self.record)
+
+    def test_same_bot_identity_other_workflow_is_not_trusted(self):
+        self.run['path'] = '.github/workflows/unrelated.yml'
+        with self.assertRaises(ValueError):
+            self.verify()
+
+    def test_forged_run_attempt_or_artifact_binding_rejected(self):
+        for field, value in [('run_attempt', 2), ('event', 'pull_request')]:
+            original = self.run[field]
+            self.run[field] = value
+            with self.assertRaises(ValueError):
+                self.verify()
+            self.run[field] = original
+        self.artifact['workflow_run']['id'] = 78
+        with self.assertRaises(ValueError):
+            self.verify()
+
+    def test_expired_record_does_not_authorize_deletion(self):
+        self.artifact['expired'] = True
+        with self.assertRaises(ValueError):
+            self.verify()
+
+    def test_forged_pr_or_source_sha_rejected(self):
+        for field, value in [('pr', 13), ('trusted', '4' * 40), ('repository', 'other/repo')]:
+            original = self.record[field]
+            self.record[field] = value
+            with self.assertRaises(ValueError):
+                self.verify()
+            self.record[field] = original
+
+    def test_shared_bot_check_without_provenance_reference_ignored(self):
+        self.api.paged.return_value = [{'sha': '3' * 40}]
+        self.api.request.side_effect = lambda *a: {'check_runs': [{
+            'app': {'slug': 'github-actions'}, 'name': self.pol['check_name'],
+            'status': 'completed', 'conclusion': 'success', 'external_id': 'unrelated-workflow'}]}
+        with patch.object(ra, 'git', return_value='3' * 40 + '\n'):
+            state = ra.load_state(self.api, 'repo', '3' * 40, 12, self.pol)
+        self.assertFalse(state['managed'])
+
+    def test_check_text_cannot_replace_artifact_state(self):
+        self.api.paged.return_value = [{'sha': '3' * 40}]
+        forged = copy.deepcopy(self.state)
+        forged['managed']['unexpected'] = {}
+        self.api.request.side_effect = lambda *a: {'check_runs': [{
+            'app': {'slug': 'github-actions'}, 'name': self.pol['check_name'],
+            'status': 'completed', 'conclusion': 'success', 'external_id': 'related-articles-v2:77:1:100',
+            'output': {'text': ra.encode_state(forged, 45000)}}]}
+        with patch.object(ra, 'git', return_value='3' * 40 + '\n'), \
+             patch.object(ra, 'verify_provenance', return_value=self.record):
+            state = ra.load_state(self.api, 'repo', '3' * 40, 12, self.pol)
+        self.assertFalse(state['managed'])
+
+    def test_signed_artifact_download_never_forwards_github_credentials(self):
+        buffer = io.BytesIO()
+        with zipfile.ZipFile(buffer, 'w') as package:
+            package.writestr('provenance.json', json.dumps(self.record))
+        response = MagicMock()
+        response.__enter__.return_value = response
+        response.read.return_value = buffer.getvalue()
+        anonymous, authenticated = MagicMock(), MagicMock()
+        anonymous.open.return_value = response
+        authenticated.open.side_effect = urllib.error.HTTPError('https://api.github.com', 302, 'Found',
+            {'Location': 'https://artifact.example/signed-file'}, None)
+        self.api.token = 'test-credential'
+        with patch.object(ra.urllib.request, 'build_opener', side_effect=[anonymous, authenticated]):
+            record = ra.download_provenance(self.api, 100)
+        self.assertEqual(record, self.record)
+        initial = authenticated.open.call_args.args[0]
+        redirected = anonymous.open.call_args.args[0]
+        self.assertEqual(initial.get_header('Authorization'), 'Bearer test-credential')
+        self.assertIsNone(redirected.get_header('Authorization'))
+
+    def test_validation_children_receive_no_model_or_write_credentials(self):
+        with patch.dict('os.environ', {'GITHUB_TOKEN': 'secret', 'OPENAI_API_KEY': 'secret', 'GH_TOKEN': 'secret'}):
+            environment = ra.validation_environment()
+        self.assertFalse({'GITHUB_TOKEN', 'OPENAI_API_KEY', 'GH_TOKEN'} & environment.keys())
 
 
 if __name__ == '__main__':

@@ -82,7 +82,7 @@ If the connection fails, follow these troubleshooting tips:
     
 - Use the original power supply for your router.  
     If you use a different adapter, make sure its output voltage matches that of the original one exactly and its current rating is at least as high (for example, 5V/3A or 12V/2A). The DC plug must also match in size and polarity. Otherwise the router may not be able to supply enough power over its USB port, and USB tethering may fail or disconnect.
-- Unplug and re-plug the USB cable in, then try again.
+- Unplug the USB cable and plug it back in, then try again.
 - Use another USB cable. Ensure it supports data transfer (not just charging).
 - Turn off and turn on "USB Tethering" for a few times (for Android Phone).
 - Turn off and turn on "Allow Others to Join" for a few times (for iPhone).

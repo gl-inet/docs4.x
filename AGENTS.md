@@ -10,6 +10,12 @@ This repository contains GL.iNet router documentation built with MkDocs. These r
 - Prefer concise, neutral, instructional wording over conversational or marketing-heavy language.
 - Preserve exact product names, model names, firmware versions, IP addresses, URLs, port numbers, file names, protocol names, and option values.
 
+## Branch and Pull Request Workflow
+
+- Never commit directly to `master` or push directly to `origin/master`.
+- Make every code or documentation change on a feature branch and submit it through a pull request to `master`.
+- After pushing a branch, open a pull request and wait for review instead of merging it directly.
+
 ## Markdown and Structure
 
 - Preserve Markdown structure unless the requested change requires otherwise.
@@ -44,6 +50,15 @@ This repository contains GL.iNet router documentation built with MkDocs. These r
 - Keep related localized and English documentation structures compatible when the change naturally affects multiple languages.
 - When editing shared scripts or automation, update hard-coded documentation paths that depend on moved files.
 - Before finishing, scan for broken links, malformed Markdown, missing images, and accidental mixed-language fragments when those risks are relevant.
+
+## Related Articles {#related-articles}
+
+- When adding or substantively editing English articles in FAQ, Tutorials, or Interface Guide, use `.agents/skills/glinet-related-articles/SKILL.md` in `pr-update` mode. User Guide and localized pages are outside this skill's scope.
+- Search the complete allowed Router article catalog, using the changed articles and affected relationships as starting points. Every accepted pair needs evidence from both articles and a useful reading path in both directions.
+- Maintain reciprocal links in both articles, including an otherwise unchanged counterpart. Use the skill's plain-text `Related Articles:` label and unordered list before the shared footer; do not create a Markdown heading for this block.
+- Preserve manual links and human rejections. Update or remove an automated entry only when trusted provenance and the skill's stale-link rules permit it. Do not modify article bodies as part of link maintenance.
+- In CI, use trusted base rules, immutable PR inputs, deterministic patches, and independent validation. Write only to the original PR branch after checking its current SHA. The workflow never merges or deploys.
+- Run the applicable repository checks and the related-article regression tests. Operational setup and rollout instructions are in `scripts/related_articles.md`.
 
 ## Translation Work
 

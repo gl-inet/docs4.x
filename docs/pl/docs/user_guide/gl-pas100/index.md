@@ -206,3 +206,7 @@ Aby usunąć powiązanie PAS100 z kontem, kliknij **Unbind** u dołu strony. Inf
 4. **Czy mój router może połączyć się z PAS100 jako węzeł kliencki?**
 
     Routery podróżne GL.iNet, które obsługują GoodPAS i mają firmware v4.11.1 lub nowsze, mogą łączyć się z PAS100 jako węzły klienckie. Routery domowe nie obsługują tej roli.
+
+## Deklaracja zgodności {#declaration-of-conformity}
+
+Niniejszym GL TECHNOLOGIES (HONG KONG) LIMITED oświadcza, że typ urządzenia radiowego [Klucz sprzętowy prywatnego dostępu, GL-PAS100] jest zgodny z zasadniczymi wymaganiami oraz innymi stosownymi postanowieniami dyrektywy 2014/53/UE. Pełny tekst deklaracji zgodności UE jest dostępny pod następującym adresem internetowym: [https://www.gl-inet.com/products/certificate](https://www.gl-inet.com/products/certificate){target="_blank"}.

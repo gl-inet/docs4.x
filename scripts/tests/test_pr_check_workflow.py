@@ -17,13 +17,16 @@ class WorkflowCoverageTests(unittest.TestCase):
         # Preserve the GitHub Actions `on` key rather than parsing it as boolean.
         cls.workflow = yaml.load(text, Loader=yaml.BaseLoader)
 
-    def test_trigger_paths_match_kvm(self):
+    def test_trigger_paths_cover_documentation_automation(self):
         trigger = self.workflow["on"]["pull_request"]
         self.assertEqual(trigger["branches"], ["master"])
         self.assertEqual(set(trigger["paths"]), {
             "docs/**", "scripts/**", ".translation-cache.json", "requirements*.txt",
             ".githooks/**", "**/AGENTS.md", "CLAUDE.md", ".agents/**", ".claude/**",
             ".github/workflows/pr-check.yml",
+            ".github/workflows/related-articles.yml",
+            ".github/codex/related-articles*",
+            ".github/codex/prompts/related-articles.md",
         })
 
     def test_existing_regression_suite_runs_before_structure_check(self):

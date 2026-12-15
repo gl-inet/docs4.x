@@ -15,6 +15,9 @@ on:
       - ".agents/**"
       - ".claude/**"
       - ".github/workflows/pr-check.yml"
+      - ".github/workflows/related-articles.yml"
+      - ".github/codex/related-articles*"
+      - ".github/codex/prompts/related-articles.md"
 
 concurrency:
   group: pr-check-${{ github.event.pull_request.number }}

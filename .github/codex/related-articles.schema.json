@@ -1,0 +1,20 @@
+{
+  "type": "object", "additionalProperties": false,
+  "required": ["complete", "summary", "unprocessed", "relations"],
+  "properties": {
+    "complete": {"type": "boolean"},
+    "summary": {"type": "string"},
+    "unprocessed": {"type": "array", "items": {"type": "string"}},
+    "relations": {"type": "array", "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["a", "b", "action", "evidence_a", "evidence_b", "benefit_a_to_b", "benefit_b_to_a", "compatibility", "reason"],
+      "properties": {
+        "a": {"type": "string"}, "b": {"type": "string"},
+        "action": {"type": "string", "enum": ["add", "remove", "defer"]},
+        "evidence_a": {"type": "string"}, "evidence_b": {"type": "string"},
+        "benefit_a_to_b": {"type": "string"}, "benefit_b_to_a": {"type": "string"},
+        "compatibility": {"type": "string"}, "reason": {"type": "string"}
+      }
+    }}
+  }
+}

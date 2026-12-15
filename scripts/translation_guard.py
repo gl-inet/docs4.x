@@ -14,6 +14,9 @@ import subprocess
 from pathlib import Path, PurePosixPath
 
 LANGS = ('de', 'es', 'fr', 'it', 'ja', 'nl', 'pl', 'sv', 'uk')
+PARTIAL_DOWNLOADS_LANGS = {'de', 'es', 'fr', 'it', 'ja', 'pl'}
+DOWNLOADS_PATH = ('docs', 'downloads', 'index.md')
+DOWNLOAD_BOUNDARY = re.compile(r'^- \[GL-[^\]]*\]\(')
 PROTECTED_IDS = {'safety-information', 'declaration-of-conformity'}
 HEADING = re.compile(r'^(#{1,6})\s+.*?\{#([^}]+)\}\s*$')
 
@@ -26,15 +29,65 @@ def allowed_path(value: str) -> bool:
     path = PurePosixPath(value)
     if value == '.translation-cache.json':
         return True
-    return (
+    if not (
         not path.is_absolute() and '\\' not in value
         and all(part not in ('.', '..') for part in path.parts)
         and len(path.parts) >= 3 and path.parts[0] == 'docs'
         and path.parts[1] in LANGS
-        and path.parts[2:] != ('docs', 'downloads', 'index.md')
         and not any(ord(char) < 32 for char in value)
         and 'site' not in path.parts
+    ):
+        return False
+    if path.parts[2:] == DOWNLOADS_PATH:
+        return path.parts[1] in PARTIAL_DOWNLOADS_LANGS
+    return True
+
+
+def partial_downloads_path(value: str) -> bool:
+    path = PurePosixPath(value)
+    return (
+        len(path.parts) >= 4 and path.parts[0] == 'docs'
+        and path.parts[1] in PARTIAL_DOWNLOADS_LANGS
+        and path.parts[2:] == DOWNLOADS_PATH
     )
+
+
+def split_downloads_page(path: str, text: str) -> tuple[str, str]:
+    """Split a Downloads page into its front matter and its model download list."""
+    lines = text.splitlines(keepends=True)
+    if not lines or lines[0].rstrip('\r\n') != '---':
+        raise ValueError(f'Downloads page is missing its front matter: {path}')
+    try:
+        front_end = next(i for i in range(1, len(lines)) if lines[i].rstrip('\r\n') == '---')
+    except StopIteration:
+        raise ValueError(f'Downloads page front matter is unterminated: {path}') from None
+    boundary = next(
+        (i for i in range(front_end + 1, len(lines)) if DOWNLOAD_BOUNDARY.match(lines[i])),
+        None,
+    )
+    if boundary is None:
+        raise ValueError(f'Downloads page has no model download list boundary: {path}')
+    prefix = lines[front_end + 1:boundary]
+    if not any(
+        line.startswith('# ') and (match := HEADING.match(line.rstrip('\r\n')))
+        and match[2] == 'user-manual'
+        for line in prefix
+    ):
+        raise ValueError(f'Downloads page must keep the user-manual heading ID: {path}')
+    if any(line.startswith('- ') for line in prefix):
+        raise ValueError(f'Downloads page edits must stop before the model download list: {path}')
+    return ''.join(lines[:front_end + 1]), ''.join(lines[boundary:])
+
+
+def check_downloads_content(path: str, before: str, after: str) -> None:
+    if not before:
+        raise ValueError(f'Downloads page may not be created: {path}')
+    before_front, before_suffix = split_downloads_page(path, before)
+    after_front, after_suffix = split_downloads_page(path, after)
+    if before_front != after_front:
+        raise ValueError(f'Downloads page front matter changed: {path}')
+    if before_suffix != after_suffix:
+        raise ValueError(f'Downloads page model download list changed: {path}')
 
 
 def protected_sections(text: str) -> list[str]:
@@ -104,7 +157,10 @@ def check_patch() -> list[str]:
             old = subprocess.run(['git', 'show', f'HEAD:{path}'], capture_output=True)
             before = old.stdout.decode('utf-8').replace('\r\n', '\n') if old.returncode == 0 else ''
             after = Path(path).read_text(encoding='utf-8-sig') if staged else ''
-            check_content(path, before, after)
+            if partial_downloads_path(path):
+                check_downloads_content(path, before, after)
+            else:
+                check_content(path, before, after)
     if not changed:
         raise ValueError('Translation patch is empty.')
     return changed

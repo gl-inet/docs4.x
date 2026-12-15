@@ -182,7 +182,7 @@ GL-MT3000 の Web 管理パネルにログインし、**NETWORK** -> **LAN** に
 
 ### 設定を追加する {#add-the-configuration}
 
-GL-MT3000 の Web 管理パネルで **VPN** -> **WireGuard Client** に移動し、**Add Manually** をクリックします。
+GL-MT3000：Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**WireGuard**タブを選択します。ファームウェアv4.8以前では、**VPN** -> **WireGuard Client**に移動します。次に**Add Manually**をクリックします。
 
 ![addwgclient1](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-1.png){class="glboxshadow"}
 
@@ -198,9 +198,9 @@ GL-MT3000 の Web 管理パネルで **VPN** -> **WireGuard Client** に移動�
 
 ![addwgclient4](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-4.png){class="glboxshadow"}
 
-![addwgclient5](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-5.jpg){class="glboxshadow"}
+![addwgclient5](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-5.png){class="glboxshadow" width=570}
 
-アップロードが成功すると、設定ファイルが WireGuard Client ページに表示されます。
+アップロードが完了すると、このページに構成ファイルが表示されます。
 
 ![addwgclient6](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-6.png){class="glboxshadow"}
 
@@ -216,12 +216,12 @@ GL-MT3000 の Web 管理パネルで **VPN** -> **WireGuard Client** に移動�
 
 **VPN Dashboard** を開くと、クライアントが自宅のパブリックIPでサーバーに接続していることが分かります。ページ表示はファームウェアのバージョンによって多少異なる場合があります。
 
-![clientup](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgclientup.jpg){class="glboxshadow"}
+![clientup](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgclientup.png){class="glboxshadow"}
 
 GL-MT6000（WireGuard サーバー）の Web 管理パネルに戻り、**VPN** -> **WireGuard Server** に移動します（ファームウェア v4.7 以前を使用している場合は **VPN** -> **VPN Dashboard** に移動します）。クライアントが接続されていることを示す接続状態も確認できます。
 
 ![servercon](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgservercon-4.8.png){class="glboxshadow"}
-<small>（FW v4.8 の WireGuard Server ページ）</small>
+<small>（FW v4.8 以降 の WireGuard Server ページ）</small>
 
 ![servercon](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgservercon-4.7.jpg){class="glboxshadow"}
 <small>（FW v4.7 以前の VPN Dashboard ページ）</small>

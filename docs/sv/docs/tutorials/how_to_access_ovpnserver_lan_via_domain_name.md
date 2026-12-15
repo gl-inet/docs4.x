@@ -70,7 +70,7 @@ Klicka på knappen **Start** i det övre högra hörnet på sidan **OpenVPN Serv
 
 ### 5. Ladda upp VPN-konfigurationen {#5-upload-vpn-configuration}
 
-Logga in på webbadministrationspanelen för VPN-klientroutern, gå till **VPN** -> **OpenVPN Client** och klicka sedan på **Add Manually**.
+Logga in på VPN-klientens webbadministrationspanel. Från och med firmware v4.9: Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **OpenVPN** uppe till höger. För firmware v4.8 och tidigare går du till **VPN** -> **OpenVPN Client**. Klicka sedan på **Add Manually**.
 
 ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/access_ovpnserver_lan_via_domain_names/ovpnclient_upload1.png){class="glboxshadow"}
 

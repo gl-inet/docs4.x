@@ -70,7 +70,7 @@ Sur la page **OpenVPN Server**, cliquez sur le bouton **Start** dans l’angle s
 
 ### 5. Importer la configuration VPN {#5-upload-vpn-configuration}
 
-Connectez-vous au panneau d’administration web de votre routeur client VPN, accédez à **VPN** -> **OpenVPN Client**, puis cliquez sur **Add Manually**.
+Connectez-vous au panneau d’administration web du client VPN. À partir du firmware v4.9 : Dans le panneau d’administration web, accédez à **VPN** -> **VPN Client Profile** et sélectionnez l’onglet **OpenVPN** en haut à droite. Avec le firmware v4.8 ou une version antérieure, accédez à **VPN** -> **OpenVPN Client**. Cliquez ensuite sur **Add Manually**.
 
 ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/access_ovpnserver_lan_via_domain_names/ovpnclient_upload1.png){class="glboxshadow"}
 

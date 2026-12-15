@@ -197,7 +197,11 @@ De volgende stappen gelden voor modellen zonder ingebouwde simkaartsleuf maar me
 
 In dit voorbeeld gebruiken we **GL-MT3000 (Beryl AX)** met de externe USB-modem **SIMPoYo uFi**.
 
-We raden aan de router eerst uit te schakelen, een vooraf geactiveerde simkaart in de USB-modem te plaatsen, de modem op de USB-poort aan te sluiten en de router daarna in te schakelen. Als je de USB-modem aansluit nadat de router is opgestart, wordt het webbeheerpaneel mogelijk niet automatisch bijgewerkt. Vernieuw in dat geval de pagina of start de router opnieuw op.
+**Voordat je begint**:
+
+1. Gebruik de meegeleverde voedingsadapter, indien aanwezig. Gebruik anders een adapter met de opgegeven ingangsspanning van de router die minstens de vereiste stroomsterkte kan leveren. Bij een ronde DC-stekker moeten ook de afmetingen en polariteit overeenkomen. Anders levert de USB-poort mogelijk te weinig stroom. De verbinding met het USB-modem kan dan mislukken of instabiel worden.
+
+2. We raden aan de router eerst uit te schakelen, een vooraf geactiveerde simkaart in de USB-modem te plaatsen, de modem op de USB-poort aan te sluiten en de router daarna in te schakelen. Als je de USB-modem aansluit nadat de router is opgestart, wordt het webbeheerpaneel mogelijk niet automatisch bijgewerkt. Vernieuw in dat geval de pagina of start de router opnieuw op.
 
 ### Snelle installatie {#quick-setup}
 

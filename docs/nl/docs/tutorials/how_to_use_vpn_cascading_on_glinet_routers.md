@@ -36,7 +36,7 @@ VPN Cascading wordt soms "Double VPN" genoemd, maar de werking op GL.iNet-router
 
 5. VPN Cascading is ingeschakeld. Apparaten die via VPN met je router zijn verbonden, krijgen via de VPN-service van derden toegang tot internet in plaats van via het ISP-netwerk van de router.
 
-### Voor firmware v4.8 en nieuwer {#for-firmware-v48-and-higher}
+### Voor firmware v4.8 {#for-firmware-v48}
 
 1. Stel je router eerst in als VPN-server. Voor hogere snelheden wordt het WireGuard-protocol aanbevolen. Raadpleeg [deze handleiding](../interface_guide/wireguard_server.md){target="_blank"}.
 
@@ -89,6 +89,64 @@ VPN Cascading wordt soms "Double VPN" genoemd, maar de werking op GL.iNet-router
     Als wordt aangegeven dat het IP-adres van de laptop zich in de regio van de VPN-server van derden bevindt, in deze handleiding Buenos Aires, is VPN Cascading actief.
 
     ![vpn test](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.8-ipcheck.png){class="glboxshadow"}
+
+### Voor firmware v4.9 en nieuwer {#for-firmware-v49-and-later}
+
+1. Stel je router eerst in als VPN-server. Voor hogere snelheden wordt het WireGuard-protocol aanbevolen. Raadpleeg [deze handleiding](../interface_guide/wireguard_server.md){target="_blank"}.
+
+2. Exporteer een configuratiebestand uit je router en upload het naar een clientapparaat dat via VPN verbinding met de router maakt.
+
+3. Stel je router in als VPN-client die verbinding maakt met een VPN-service van derden. Voor hogere snelheden wordt het WireGuard-protocol aanbevolen. Raadpleeg [deze handleiding](https://docs.gl-inet.com/router/en/4/interface_guide/wireguard_client/).
+
+4. Na verbinding ziet het **VPN Dashboard** er als volgt uit.
+
+    Met de standaardinstellingen **All Clients** en **All Targets** is VPN-cascadering automatisch ingeschakeld. Apparaten die via VPN met je router zijn verbonden, krijgen via de VPN-service van derden toegang tot internet in plaats van via het ISP-netwerk van de router.
+
+    ![4.9 vpn dashboard](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9-vpn-dashboard.png){class="glboxshadow"}
+
+    Je kunt de tunnelregels als volgt aanpassen.
+
+    ??? "VPN-tunnel instellen"
+
+        Klik in het VPN Dashboard op **Add VPN Tunnel**. De wizard verschijnt rechts.
+
+        ![add vpn tunnel](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/add_vpn_tunnel.png){class="glboxshadow"}
+
+        Selecteer een of meer profielen, wijzig zo nodig rechts de prioriteit en klik op **Next**.
+
+        ![select profile](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/select_profile.png){class="glboxshadow" width=650}
+
+        Selecteer de verkeersbron waarop deze regel moet worden toegepast. Selecteer **All Clients** om VPN Cascading in te schakelen, of selecteer **Specified Connection Types** en vervolgens **WireGuard Server**.
+
+        - **All Clients**: omvat alle LAN-apparaten, apparaten van Drop-in Gateway, apparaten van het gastnetwerk en apparaten die via VPN met je router zijn verbonden.
+
+            Als je op het verkeer van alle apparaten dezelfde tunnelregel wilt toepassen, selecteer je **All Clients** en klik je op **Next**.
+
+            ![all clients](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9_all_clients.png){class="glboxshadow" width=650}
+
+        - **Specified Connection Types**: hiermee kun je apparaten selecteren die via een specifieke methode met de router zijn verbonden, bijvoorbeeld via VPN, en de tunnelregel op deze apparaten toepassen.
+
+            Als je op de VPN-clients van je router een andere regel wilt toepassen dan op andere apparaten, selecteer je **WireGuard Server** en klik je op **Next**.
+
+            ![specified connection types](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9_specified_connection_types.png){class="glboxshadow" width=650}
+
+        Selecteer de gewenste bestemming en klik op **Apply**.
+
+        ![select target destination](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9_select_target_destination.png){class="glboxshadow" width=650}
+
+        Voorbeeld van een VPN-tunnelregel
+
+        ![4.9 vpn dashboard](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9-vpn-dashboard.png){class="glboxshadow"}
+
+    Activeer de nieuwe tunnel in het VPN Dashboard. Na verbinding gaat verkeer dat aan de regel voldoet via de externe VPN-dienst.
+
+    **Opmerking**: Geef deze tunnel bij meerdere actieve tunnels een hogere prioriteit dan andere tunnels met overlappende regels.
+
+5. Controleer of de bestemmingsregel van de tunnel `whatismyipaddress.com` omvat. **Verbindingstest**: open een browser op een laptop die via VPN met de router is verbonden en ga naar [What Is My IP](https://whatismyipaddress.com/){target="_blank"} om het openbare IP-adres te controleren.
+
+    Als wordt aangegeven dat het IP-adres van de laptop zich in de regio van de VPN-server van derden bevindt, in deze handleiding Ballerup, is VPN Cascading actief.
+
+    ![vpn test](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9-ipcheck.png){class="glboxshadow"}
 
 ---
 

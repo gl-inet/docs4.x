@@ -156,6 +156,20 @@
 <div class="gl-product-row">
   <div class="gl-product-row-box">
     <div class="gl-product-card">
+      <a href="gl-vb7200be">
+        <img src="https://static.gl-inet.com/www/images/products/general/product-list/product-list_vb7200be.png" >
+        <div class="gl-product-model">GL-VB7200BE</div>
+        <div class="gl-product-model">(Velica 7 Mesh Hub)</div>
+      </a>
+    </div>
+    <div class="gl-product-card">
+      <a href="gl-vb3600be">
+        <img src="https://static.gl-inet.com/www/images/products/general/product-list/product-list_vb3600be.png" >
+        <div class="gl-product-model">GL-VB3600BE</div>
+        <div class="gl-product-model">(Velica 7 Mesh Node)</div>
+      </a>
+    </div>
+    <div class="gl-product-card">
       <a href="gl-mt6000ft">
   	    <img src="https://static.gl-inet.com/www/images/products/general/product-list/product-list_mt6000_fortify.jpg" >
         <div class="gl-product-model">GL-MT6000</div>
@@ -195,13 +209,6 @@
   	    <img src="https://static.gl-inet.com/www/images/products/general/product-list/product-list_ax1800.jpg" >
         <div class="gl-product-model">GL-AX1800</div>
         <div class="gl-product-model">(Flint)</div>
-  	  </a>
-  	</div>
-    <div class="gl-product-card">
-      <a href="gl-b3000/">
-  	    <img src="https://static.gl-inet.com/www/images/products/general/product-list/product-list_b3000.jpg" >
-        <div class="gl-product-model">GL-B3000</div>
-        <div class="gl-product-model">(Marble)</div>
   	  </a>
   	</div>
   </div>
@@ -300,9 +307,16 @@
 <div class="gl-product-row">
   <div class="gl-product-row-box">
     <div class="gl-product-card">
+      <a href="gl-b3000/">
+        <img src="https://static.gl-inet.com/www/images/products/general/product-list/product-list_b3000.jpg" >
+        <div class="gl-product-model">GL-B3000</div>
+        <div class="gl-product-model">(Marble)</div>
+      </a>
+    </div>
+    <div class="gl-product-card">
       <a href="gl-ap1300/">
   	    <img src="https://static.gl-inet.com/www/images/products/general/product-list/product-list_ap1300lte.jpg" >
-        <div class="gl-product-model-ap1300">GL-AP1300/GL-AP1300LTE</div>
+        <div class="gl-product-model">GL-AP1300</div>
         <div class="gl-product-model">(Cirrus)</div>
   	  </a>
   	</div>

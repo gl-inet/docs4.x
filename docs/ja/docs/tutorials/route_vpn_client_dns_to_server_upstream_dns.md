@@ -22,7 +22,7 @@ VPNサーバーとクライアントの間にVPNトンネルが確立される�
 
     ![manual dns](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/manual_dns.png){class="glboxshadow"}
 
-2. **VPN** -> **WireGuard Server** -> **Configuration** タブへ移動し、IPv4 Address を控えます。通常は `10.0.0.1/24` または `10.1.0.1/24` で、モデルやファームウェアバージョンによって異なります。
+2. **VPN** -> **WireGuard Server** -> **Configuration** タブへ移動し、IPv4 Address を控えます。通常は `10.0.0.1/24` または `10.1.0.1/24` で、モデルやファームウェアバージョンによって異なります。 手順4で使用するため、プレフィックス長を除いたIPアドレスを控えます。例： `10.0.0.1`。
 
     ![server ip](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/server_ip.png){class="glboxshadow"}
 
@@ -40,15 +40,19 @@ VPNサーバーとクライアントの間にVPNトンネルが確立される�
 
     ![start server](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/start_server.png){class="glboxshadow"}
 
-6. Slate 7 のWeb管理パネルにログインし、**VPN** -> **WireGuard Client** に移動します。
+6. Slate 7：ファームウェアv4.9以降：Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**WireGuard**タブを選択します。ファームウェアv4.8以前では、**VPN** -> **WireGuard Client**に移動します。
 
     **Add Manually** をクリックし、編集済みプロファイルをアップロードします。
 
     ![upload config](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/upload_config.png){class="glboxshadow"}
 
-7. 三点アイコンをクリックしてVPN接続を開始します。ステータスインジケーターが緑色になれば、VPN接続は成功です。
+7. 三点アイコンをクリックし、**Start**を選択して接続します。
 
     ![start client](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/start_client.png){class="glboxshadow"}
+
+    約1分待ちます。ステータス表示が緑色になれば、VPN接続は成功です。
+
+    ![wireguard client connected](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/wg_client_connected.png){class="glboxshadow"}
 
 ## DNS解決を確認する {#verify-dns-resolution}
 

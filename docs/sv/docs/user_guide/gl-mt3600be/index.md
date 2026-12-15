@@ -87,6 +87,8 @@ Konfigurera Beryl 7 med någon av de internetanslutningsmetoder som stöds: Ethe
 
     Detaljerade anvisningar finns i [Anslut till internet via internetdelning med USB](../../interface_guide/internet_tethering.md).
 
+    **Obs**: Om anslutningen misslyckas kontrollerar du att USB PD-adaptern stöder 9V/3A eller 12V/2.5A. Om effekten är för låg kan USB-porten ha svårt att ge den anslutna enheten tillräckligt med ström. Upprepa sedan stegen ovan eller logga in på webbens administrationspanel för att kontrollera status för internetdelning.
+
 === "Cellular"
 
     ![cellular](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-mt3600be/internet/mt3600be_cellular.png){class="glboxshadow"}

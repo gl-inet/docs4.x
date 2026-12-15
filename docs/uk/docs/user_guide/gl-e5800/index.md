@@ -56,71 +56,170 @@ Mudi 7 — це портативний дорожній маршрутизато
 
 ![Увімкнення](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/first_time_setup/power-button.png){class="glboxshadow"}
 
-### 3. Основні налаштування {#3-basic-settings}
+### 3. Сенсорний екран {#3-touchscreen}
 
-Дотримуйтеся інструкцій на екрані, щоб налаштувати основні параметри: **код доступу до екрана**, **пароль адміністратора**, **ім’я мережі Wi-Fi**, **пароль Wi-Fi** і **частотні діапазони**.
+Прокручуйте зображення або проведіть пальцем по горизонталі, щоб переглянути екрани. Дотримуйтеся інструкцій на екрані, щоб налаштувати основні параметри: **код доступу до екрана**, **пароль адміністратора**, **ім’я мережі Wi-Fi**, **пароль Wi-Fi** і **частотні діапазони**.
 
-**Порада**: Пароль адміністратора за замовчуванням складається з останніх 9 символів S/N пристрою, після яких додається символ #. Можна використати цей пароль або встановити власний.
+!!! Tip
+
+    1. Пароль адміністратора за замовчуванням складається з останніх 9 символів S/N пристрою, після яких додається символ #. Можна використати цей пароль або встановити власний.
+
+    2. Кнопка **Reset** розташована під задньою кришкою. Перед відновленням мережі або скиданням до заводських налаштувань переконайтеся, що пристрій увімкнено й завантаження завершено. Утримуйте **Reset** і дотримуйтеся вказівок на екрані. Не виймайте акумулятор під час жодної з цих операцій.
+
+<div class="gl-touchscreen-gallery" role="region" aria-label="Сенсорний екран" tabindex="0" markdown="1">
+
+<figure markdown="1">
+
+![booting](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/booting.png){width="200"}
+
+<figcaption>Запуск</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![language](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/language.png){width="200"}
+
+<figcaption>Виберіть мову</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![set passcode](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_passcode.png){width="200"}
+
+<figcaption>Для захисту даних установіть код доступу до сенсорного екрана Mudi 7.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![set admin password](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_admin.png){width="200"}
+
+<figcaption>Задайте пароль адміністратора для вебпанелі Mudi 7.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![set wifi](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_wifi.png){width="200"}
+
+<figcaption>Задайте назву й пароль Wi-Fi та виберіть частотні діапазони.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![home screen 1](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/home1.png){width="200"}
+
+<figcaption>Головний екран у початковому стані.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![home screen 2](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/home2.png){width="200"}
+
+<figcaption>Головний екран після підключення зі станом SIM-картки та ярликами налаштувань Wi-Fi, клієнтів, інтернету, VPN тощо.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![lock screen](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/lock_screen.png){width="200"}
+
+<figcaption>Стандартний екран блокування показує час, дату, день тижня, обсяг використаних даних і кількість клієнтів. У вебпанелі можна змінити шпалери й вигляд екрана після пробудження.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![brightness](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/brightness.png){width="200"}
+
+<figcaption>Проведіть пальцем униз від верхнього краю екрана, щоб відрегулювати яскравість.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![Power button](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/power_button.png){width="200"}
+
+<figcaption>Утримуйте <strong>Power</strong>, щоб вимкнути або перезавантажити пристрій.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![Network repair](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/repair.jpg){width="200"}
+
+<figcaption>Утримуйте <strong>Reset</strong> протягом <strong>4 секунд</strong>, потім відпустіть кнопку, щоб відновити мережу. Не виймайте акумулятор під час відновлення.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![Factory reset](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/reset.png){width="200"}
+
+<figcaption>Утримуйте <strong>Reset</strong> протягом <strong>10 секунд</strong>, потім відпустіть кнопку, щоб відновити заводські налаштування Mudi 7. Усі налаштування буде видалено. Не виймайте акумулятор під час скидання.</figcaption>
+</figure>
+
+</div>
 
 ### 4. Налаштування інтернет-з’єднання {#4-internet-setup}
 
 Налаштуйте Mudi 7 за допомогою одного з підтримуваних способів підключення до інтернету: Cellular, Ethernet, Repeater, Tethering або USB Ethernet. Для використання функції [Multi-WAN](../../interface_guide/multi-wan.md) налаштуйте кілька інтернет-з’єднань.
 
-=== "Cellular"
+??? note "Cellular (eSIM)"
 
-    ![Стільникове з’єднання](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_cellular.jpg){class="glboxshadow"}
-    
-    Mudi 7 має **вбудовану eSIM** і **два слоти Nano‑SIM**. Можна придбати пакет eSIM і підключитися до інтернету без фізичної SIM-картки або вставити картки Nano‑SIM для доступу до мобільної мережі 5G.
-    
-    **Налаштування eSIM**:
-    
-    1. Увійдіть до [вебпанелі адміністрування](./index.md#log-in-to-web-admin-panel) і перейдіть до **INTERNET** -> **Cellular**. У розділі **SIM Type** виберіть **eSIM**, а потім натисніть **eSIM Management** у верхньому правому куті.
+    Вбудована eSIM у Mudi 7 дає змогу підключатися до інтернету за тарифним планом eSIM без фізичної SIM-картки.
+
+    1. Увійдіть до [вебпанелі адміністрування](./index.md#log-in-to-web-admin-panel) і перейдіть до **INTERNET** -> **Cellular**. У розділі **SIM 2 Type** виберіть **eSIM**, а потім натисніть **eSIM Management** у верхньому правому куті.
 
         ![esim management](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/esim_management.png){class="glboxshadow"}
 
-    2. У спливному вікні натисніть **Add eSIM Profile** внизу.
+    2. У спливному вікні натисніть **Enable**, щоб активувати початковий профіль. Так маршрутизатор отримає доступ до інтернету для завантаження та встановлення профілю eSIM.
 
-        ![Додавання профілю eSIM](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/add_esim_profile1.png){class="glboxshadow" width="590"}
+        ![enable seed profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/enable_seed.png){class="glboxshadow" width="590"}
 
-        Перш ніж завантажувати файл, переконайтеся, що пристрій підключено до інтернету. У разі помилки мережі файл конфігурації eSIM не завантажиться.
+        Початкові профілі eSIM — безкоштовна послуга GL.iNet. Використовуйте дані початкового профілю для завантаження інших профілів або для початкового тестування. Ви можете перевірити залишок даних і термін їх дії. Якщо безкоштовні дані вичерпано або термін їх дії минув, додаткові профілі можна завантажити через підключення до інтернету за допомогою Ethernet або Repeater. Перш ніж завантажувати файл, переконайтеся, що пристрій підключено до інтернету. У разі помилки мережі файл конфігурації eSIM не завантажиться.
 
-        !!! Note
+    3. У спливному вікні натисніть **Add eSIM Profile** внизу.
 
-            Початкові профілі eSIM — безкоштовна послуга GL.iNet. Використовуйте дані початкового профілю для завантаження інших профілів або для початкового тестування. Ви можете перевірити залишок даних і термін їх дії. Якщо безкоштовні дані вичерпано або термін їх дії минув, додаткові профілі можна завантажити через підключення до інтернету за допомогою Ethernet або Repeater.
+        ![add esim profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/add_esim_profile1.png){class="glboxshadow" width="590"}
 
-        Завантажте профіль eSIM за допомогою QR-коду або коду активації та натисніть **Install**. Зверніть увагу: більшість профілів eSIM можна завантажити й додати лише один раз.
+    4. Завантажте профіль eSIM за допомогою QR-коду або коду активації та натисніть **Install**. Зверніть увагу: більшість профілів eSIM можна завантажити й додати лише один раз.
 
-        ![Додавання профілю eSIM](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/add_esim_profile2.png){class="glboxshadow"}
-        
+        ![add esim profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/add_esim_profile2.png){class="glboxshadow"}
+
         **Порада**: Якщо ви ще не придбали профіль eSIM, це можна зробити в eSIM Profile Recommended Store.
 
-        ![Рекомендований магазин](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/recommended_store.png){class="glboxshadow" width="590"}
+        ![recommended store](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/recommended_store.png){class="glboxshadow" width="590"}
 
-    3. Після завантаження профілю eSIM натисніть **Enable** поруч із ним.
+    5. Після завантаження профілю eSIM натисніть **Enable** поруч із ним.
 
         ![Enable the eSIM profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/activate-esim-profile.png){class="glboxshadow" width="590"}
 
-    4. Маршрутизатор почне підключатися до інтернету за допомогою цього профілю eSIM. Поверніться на сторінку **Cellular**, щоб перевірити стан з’єднання. Поточну eSIM позначено як **Active**.
+    6. Маршрутизатор почне підключатися до інтернету за допомогою цього профілю eSIM. Поверніться на сторінку **Cellular**, щоб перевірити стан з’єднання. Поточну eSIM позначено як **Active**.
 
         ![eSIM connection status](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/esim-status.png){class="glboxshadow"}
 
-    **Налаштування Nano‑SIM**:
-    
+    **Примітка**:
+
+    - Вбудована eSIM і Nano-SIM 2 є взаємовиключними та не можуть бути активними одночасно. За замовчуванням eSIM вимкнено. Якщо ввімкнути eSIM, SIM 2 не працюватиме, навіть якщо в слот вставлено SIM-картку.
+
+    - Оскільки Mudi 7 має вбудовану eSIM, фізична картка SIMPoYo eSIM розпізнається на Mudi 7 як звичайна SIM-картка без функцій eSIM.
+
+??? note "Cellular (Nano-SIM)"
+
+    Mudi 7 має два слоти Nano-SIM. Вставте картки Nano-SIM, щоб підключитися до мобільної мережі 5G.
+
+    ![cellular connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_cellular.jpg){class="glboxshadow"}
+
     1. Зніміть задню кришку, вийміть акумулятор, вставте картку Nano-SIM у слот і знову встановіть акумулятор.
 
     2. Маршрутизатор автоматично почне підключення через цю картку Nano‑SIM. Зачекайте та перевірте, чи встановлено з’єднання.
 
-    Після успішного підключення до інтернету у верхньому правому куті сенсорного екрана з’являться індикатор рівня сигналу та стан стільникового з’єднання. Подробиці з’єднання також можна переглянути у вебпанелі адміністрування.
+    3. Після успішного підключення до інтернету у верхньому правому куті сенсорного екрана з’являться індикатор рівня сигналу та стан стільникового з’єднання. Подробиці з’єднання також можна переглянути у вебпанелі адміністрування.
 
-    Докладні інструкції див. у посібнику [Підключення до інтернету через стільникову мережу](../../interface_guide/internet_cellular.md).
+    Докладні інструкції див. у посібнику [Підключення до інтернету через стільникову мережу](../../interface_guide/internet_cellular_v4.10.md#network-setup).
 
-    !!! note
+    **Примітка**:
 
-        1. Вбудована eSIM і SIM 2 є взаємовиключними та не можуть бути активними одночасно. За замовчуванням eSIM вимкнено. Якщо ввімкнути eSIM, SIM 2 не працюватиме, навіть якщо в слот вставлено SIM-картку.
-        2. Оскільки Mudi 7 має вбудовану eSIM, фізична картка SIMPoYo eSIM розпізнається на Mudi 7 як звичайна SIM-картка без функцій eSIM.
+    1. Вбудована eSIM і Nano-SIM 2 є взаємовиключними та не можуть бути активними одночасно. За замовчуванням eSIM вимкнено. Якщо ввімкнути eSIM, SIM 2 не працюватиме, навіть якщо в слот вставлено SIM-картку.
 
-=== "Ethernet"
-    
+    2. Оскільки Mudi 7 має вбудовану eSIM, фізична картка SIMPoYo eSIM розпізнається на Mudi 7 як звичайна SIM-картка без функцій eSIM.
+
+??? note "Ethernet"
+
     ![З’єднання Ethernet](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_ethernet.jpg){class="glboxshadow"}
 
     1. Підключіть порт Ethernet Mudi 7 кабелем Ethernet до джерела мережевого з’єднання, наприклад модема інтернет-провайдера, мережевого комутатора або настінного роз’єму Ethernet.
@@ -132,8 +231,8 @@ Mudi 7 — це портативний дорожній маршрутизато
 
     Докладні інструкції див. у посібнику [Підключення до інтернету через кабель Ethernet](../../interface_guide/internet_ethernet.md).
 
-=== "Repeater"
-    
+??? note "Repeater"
+
     ![З’єднання Repeater](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_repeater.jpg){class="glboxshadow"}
 
     1. На сенсорному екрані або у вебпанелі адміністрування перейдіть до **Internet** -> **Repeater** і натисніть **Connect**. Mudi 7 почне пошук доступних мереж Wi-Fi.
@@ -143,7 +242,7 @@ Mudi 7 — це портативний дорожній маршрутизато
 
     Докладні інструкції див. у посібнику [Підключення до інтернету через наявну мережу Wi-Fi](../../interface_guide/internet_repeater.md).
 
-=== "Tethering"
+??? note "Tethering"
 
     ![З’єднання Tethering](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_tethering.jpg){class="glboxshadow"}
 
@@ -157,13 +256,13 @@ Mudi 7 — це портативний дорожній маршрутизато
 
     Докладні інструкції див. у посібнику [Підключення до інтернету через USB-модем смартфона](../../interface_guide/internet_tethering.md).
 
-=== "USB Ethernet"
+??? note "USB Ethernet"
 
-    ![USB Ethernet](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_usb_ethernet.png){class="glboxshadow"}
+    USB OTG (On-The-Go) — це стандарт USB, який дає змогу сумісним пристроям, наприклад маршрутизаторам, перемикатися між ролями хоста та периферійного пристрою для прямого передавання даних і взаємодії живлення без окремого хоста.
 
     Mudi 7 має порт USB-C з **підтримкою OTG**, завдяки якому можна додати другий порт Ethernet для двох WAN-з’єднань через Ethernet. Для цього потрібен **перехідник USB‑C–Ethernet, який продається окремо**.
 
-    <small>*USB OTG (On-The-Go) — це стандарт USB, який дає змогу сумісним пристроям, наприклад маршрутизаторам, перемикатися між ролями хоста та периферійного пристрою для прямого передавання даних і взаємодії живлення без окремого хоста.</small>
+    ![usb ethernet](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_usb_ethernet.png){class="glboxshadow"}
 
     1. Підключіть джерело мережевого з’єднання, наприклад модем інтернет-провайдера, мережевий комутатор або настінний роз’єм Ethernet, до порту USB-C Mudi 7 через перехідник USB C–Ethernet.
     2. На сенсорному екрані або у вебпанелі адміністрування перейдіть до **Network** -> **Ethernet Ports** -> **USB Ethernet Port**, установіть роль порту **WAN** і натисніть **Apply**.
@@ -172,7 +271,7 @@ Mudi 7 — це портативний дорожній маршрутизато
 
     3. Mudi 7 автоматично підключиться до пристрою. Якщо підключення не вдається, повторіть наведені вище дії або ввійдіть до вебпанелі адміністрування та перевірте з’єднання USB Ethernet на сторінці INTERNET.
     4. Після успішного підключення до інтернету у верхньому правому куті сенсорного екрана з’являться значок USB і значок порту Ethernet. Подробиці з’єднання також можна переглянути у вебпанелі адміністрування.
-    
+
     Докладніше про USB-C OTG на Mudi 7 див. за [цим посиланням](../../tutorials/what_is_usb-c_otg_and_how_to_share_your_network_via_usb-c_otg.md).
 
 ## Оновлення прошивки {#firmware-upgrade}
@@ -199,9 +298,7 @@ Mudi 7 — це портативний дорожній маршрутизато
 
 ### Оновлення через вебпанель {#upgrade-via-web}
 
-Увійдіть до вебпанелі адміністрування та перейдіть до **SYSTEM** -> **Upgrade**. Прошивку маршрутизатора можна оновити онлайн або локально.
-    
-Докладні інструкції див. у посібнику [here](../../interface_guide/upgrade.md).
+Увійдіть до вебпанелі адміністрування та перейдіть до **SYSTEM** -> **Upgrade**. Прошивку маршрутизатора можна оновити онлайн або локально. Докладні інструкції див. у посібнику [here](../../interface_guide/upgrade.md).
 
 ## Скидання до заводських налаштувань {#factory-reset}
 
@@ -266,11 +363,15 @@ Mudi 7 можна скинути трьома способами: безпосе
 
     Підключіть пристрій кабелем USB до порту USB-C Mudi 7. Порт USB-C із підтримкою OTG дає змогу відкрити вебінтерфейс Mudi 7 на наступному кроці.
 
-Потім відкрийте веббраузер і введіть `192.168.8.1` в адресному рядку, щоб відкрити сторінку входу. Виберіть мову, установіть пароль адміністратора та натисніть **Apply**.
+Потім відкрийте веббраузер і введіть `192.168.8.1` в адресному рядку, щоб відкрити сторінку входу. Виберіть мову, установіть пароль адміністратора та натисніть **Apply**. Після цього ви ввійдете до вебпанелі адміністрування Mudi 7.
 
-Після цього ви ввійдете до вебпанелі адміністрування Mudi 7.
+Далі описано пункти лівої бічної панелі вебпанелі адміністратора Mudi 7.
 
-Нижче наведено огляд функцій вебпанелі адміністрування Mudi 7.
+## Інтернет {#internet}
+
+На сторінці Internet показано стан підключення до інтернету й Wi-Fi та кількість підключених пристроїв. На Mudi 7 можна налаштувати Ethernet, Repeater, Tethering, Cellular та USB Ethernet. Майстер налаштування допоможе налаштувати доступ до інтернету.
+
+Див. [Налаштування інтернет-з’єднання](#4-internet-setup).
 
 ## Бездротова мережа {#wireless}
 

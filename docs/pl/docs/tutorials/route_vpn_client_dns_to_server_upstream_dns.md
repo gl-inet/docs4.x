@@ -22,7 +22,7 @@ Jednak jeśli wdrożono własny serwer DNS (adres IP `192.168.1.13`) na routerze
 
     ![manual dns](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/manual_dns.png){class="glboxshadow"}
 
-2. Przejdź do **VPN** -> **WireGuard Server** -> zakładka **Configuration**, zanotuj adres IPv4, który zwykle wynosi `10.0.0.1/24` lub `10.1.0.1/24`, w zależności od modelu i wersji firmware.
+2. Przejdź do **VPN** -> **WireGuard Server** -> zakładka **Configuration**, zanotuj adres IPv4, który zwykle wynosi `10.0.0.1/24` lub `10.1.0.1/24`, w zależności od modelu i wersji firmware. Zapisz adres IP bez długości prefiksu do kroku 4, np. `10.0.0.1`.
 
     ![server ip](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/server_ip.png){class="glboxshadow"}
 
@@ -40,15 +40,19 @@ Jednak jeśli wdrożono własny serwer DNS (adres IP `192.168.1.13`) na routerze
 
     ![start server](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/start_server.png){class="glboxshadow"}
 
-6. Zaloguj się do panelu administratora Slate 7, przejdź do **VPN** -> **WireGuard Client**. 
+6. Slate 7: Od wersji firmware v4.9: W internetowym panelu administracyjnym przejdź do **VPN** -> **VPN Client Profile** i wybierz kartę **WireGuard** w prawym górnym rogu. W wersji firmware v4.8 i starszych przejdź do **VPN** -> **WireGuard Client**.
 
     Kliknij **Add Manually** i prześlij edytowany profil. 
 
     ![upload config](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/upload_config.png){class="glboxshadow"}
 
-7. Kliknij ikonę trzech kropek, aby uruchomić połączenie VPN. Jeśli wskaźnik statusu zmieni kolor na zielony, oznacza to, że połączenie VPN zostało nawiązane pomyślnie.
+7. Kliknij ikonę trzech kropek i wybierz **Start**, aby nawiązać połączenie.
 
     ![start client](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/start_client.png){class="glboxshadow"}
+
+    Poczekaj około minuty. Zielony wskaźnik stanu oznacza, że nawiązano połączenie VPN.
+
+    ![wireguard client connected](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/wg_client_connected.png){class="glboxshadow"}
 
 ## Weryfikacja rozwiązywania nazw DNS {#verify-dns-resolution}
 

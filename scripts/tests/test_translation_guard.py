@@ -75,6 +75,13 @@ class TranslationGuardTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'placement'):
             guard.check_content('docs/de/docs/page.md', before, after)
 
+    def test_new_section_before_protected_section_is_allowed(self):
+        legal = '## Safety {#safety-information}\nApproved.\n\n'
+        before = '# Page {#page}\n\n## Setup {#setup}\nInstructions.\n\n' + legal
+        after = ('# Page {#page}\n\n## Setup {#setup}\nInstructions.\n\n'
+                 '## Extra {#extra}\nMore.\n\n' + legal)
+        guard.check_content('docs/de/docs/page.md', before, after)
+
     def test_title_driven_neighbor_ids_may_change(self):
         legal = '## Safety {#safety-information}\nApproved.\n\n'
         before = '# Old title {#old-title}\n\n' + legal + '## Setup {#setup}\nInstructions.\n'
@@ -100,8 +107,7 @@ class TranslationGuardTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'placement'):
             guard.check_content('docs/de/docs/page.md', before, after)
         inserted = before.replace(legal, '## Extra {#extra}\nText.\n\n' + legal)
-        with self.assertRaisesRegex(ValueError, 'placement'):
-            guard.check_content('docs/de/docs/page.md', before, inserted)
+        guard.check_content('docs/de/docs/page.md', before, inserted)
 
     def test_report(self):
         with tempfile.TemporaryDirectory() as directory:

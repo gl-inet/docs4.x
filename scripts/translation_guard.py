@@ -113,10 +113,10 @@ def heading_ids(text: str) -> list[str]:
     return [match[2] for line in text.splitlines() if (match := HEADING.match(line))]
 
 
-def protected_placements(text: str, stable_ids: set[str]) -> list[tuple[str, int, str, str]]:
+def protected_placements(text: str, stable_ids: set[str]) -> list[tuple[str, str, str]]:
     headings = heading_ids(text)
     return [
-        (heading, sum(h not in PROTECTED_IDS for h in headings[:index]),
+        (heading,
          next((h for h in reversed(headings[:index]) if h in stable_ids), ''),
          next((h for h in headings[index + 1:] if h in stable_ids), ''))
         for index, heading in enumerate(headings) if heading in PROTECTED_IDS

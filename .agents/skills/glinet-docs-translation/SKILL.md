@@ -1,6 +1,6 @@
 ---
 name: glinet-docs-translation
-description: Translate, sync, or review GL.iNet router documentation between English source files and localized docs. Use when asked to translate English docs into German, Spanish, French, Italian, Japanese, Dutch, Polish, Swedish, or Ukrainian; update localized docs after changes under docs/en/**; improve machine-translated localized pages; or check localized terminology, UI labels, Markdown structure, links, and technical accuracy.
+description: Translate, sync, or review GL.iNet router documentation between English source files and localized docs. Use when asked to translate English docs into German, Spanish, French, Italian, Japanese, Korean, Dutch, Polish, Swedish, or Ukrainian; update localized docs after changes under docs/en/**; improve machine-translated localized pages; or check localized terminology, UI labels, Markdown structure, links, and technical accuracy.
 ---
 
 # GL.iNet Docs Translation
@@ -18,12 +18,17 @@ Read the target-language reference before editing that language:
 - French: `references/french.md`
 - Italian: `references/italian.md`
 - Japanese: `references/japanese.md`
+- Korean (rollout preparation): `references/korean.md`
 - Dutch: `references/dutch.md`
 - Polish: `references/polish.md`
 - Swedish: `references/swedish.md`
 - Ukrainian: `references/ukrainian.md`
 
 If a task touches multiple languages, read `references/common.md` once and then read each relevant language reference.
+
+## Korean Rollout Status {#korean-rollout-status}
+
+Korean (`ko`, `한국어`) is in preparation, not an active translation target. Read `references/korean.md` for its terminology and bootstrap boundaries. Adding that reference does not create `docs/ko/`, enable Korean in the scripts, or change the nine-language scheduled sync and build scope below. Until the site and tooling are ready, do not include Korean in routine syncs, fabricate Korean cache records, or expose a public Korean language link.
 
 ## Incremental Sync Workflow
 

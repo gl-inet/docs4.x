@@ -142,7 +142,7 @@ VPN Cascading is often referred to as "Double VPN" in some contexts, but it may 
     
     **Note**: If multiple tunnels are enabled, make sure this tunnel has a higher priority than other tunnels with overlapping rules.
                     
-5. **Connection Test**: On a laptop connected to the router via VPN, open a browser and visit [What Is My IP](https://whatismyipaddress.com/){target="_blank"} to check its public IP. 
+5. **Connection Test**: Ensure that the cascading tunnel's destination rule includes `whatismyipaddress.com`. On a laptop connected to the router via VPN, open a browser and visit [What Is My IP](https://whatismyipaddress.com/){target="_blank"} to check its public IP.
 
     If it shows the laptop's IP address is in the region of the third-party VPN server (which is Ballerup in this instruction), it indicates that VPN Cascading has taken effect.
 

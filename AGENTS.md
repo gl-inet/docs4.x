@@ -10,6 +10,12 @@ This repository contains GL.iNet router documentation built with MkDocs. These r
 - Prefer concise, neutral, instructional wording over conversational or marketing-heavy language.
 - Preserve exact product names, model names, firmware versions, IP addresses, URLs, port numbers, file names, protocol names, and option values.
 
+## Branch and Pull Request Workflow
+
+- Never commit directly to `master` or push directly to `origin/master`.
+- Make every code or documentation change on a feature branch and submit it through a pull request to `master`.
+- After pushing a branch, open a pull request and wait for review instead of merging it directly.
+
 ## Markdown and Structure
 
 - Preserve Markdown structure unless the requested change requires otherwise.

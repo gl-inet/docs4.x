@@ -29,8 +29,8 @@ Poniżej możesz obejrzeć film z rozpakowania Slate 7 Pro.
 | Ekran | Opis |
 | :---- | :--- |
 | ![booting](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be10000/touchscreen/power_on.png){width="500"} | Uruchamianie |
-| ![set up admin password](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be10000/touchscreen/set_admin.png){width="400"} | Ustawienie hasła administratora |
-| ![set up wifi](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be10000/touchscreen/set_wifi.png){width="400"} | Konfiguracja Wi-Fi |
+| ![set admin password](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be10000/touchscreen/set_admin.png){width="400"} | Ustawienie hasła administratora |
+| ![set Wi-Fi](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be10000/touchscreen/set_wifi.png){width="400"} | Konfiguracja Wi-Fi |
 | ![home](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be10000/touchscreen/home.png){width="400"} | Ekran główny<br>**Lewa strona**: czas systemowy, prędkość sieci oraz skróty do Wi-Fi, Clients, VPN i innych funkcji.<br>**Prawa strona**: cztery tryby połączenia: Ethernet, Repeater, Tethering i Cellular |
 | ![internet](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be10000/touchscreen/internet.png){width="400"} | Stan sieci<br>**Niebieski**: aktywne / połączono z internetem<br>**Żółty**: łączenie / błąd sieci<br>**Biały**: połączenie nieaktywne |
 

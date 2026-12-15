@@ -6,11 +6,11 @@ hide:
 
 # Manuale utente {#user-manual}
 
-Questa pagina contiene attualmente manuali PDF solo per modelli selezionati. Le guide per altri modelli saranno aggiunte regolarmente.
-
 Fare clic su un modello qui sotto per scaricare il manuale utente completo in PDF per la consultazione offline.
 
-**NOTA:** I contenuti di questi documenti sono soggetti a modifiche senza preavviso a causa degli aggiornamenti del firmware del prodotto. Salvo diverso accordo formale scritto, questi documenti sono forniti esclusivamente come riferimento informativo. Nessuna dichiarazione, dato o raccomandazione contenuti nel presente documento costituisce una garanzia di alcun tipo.
+I contenuti di questi documenti sono soggetti a modifiche senza preavviso a causa degli aggiornamenti del firmware del prodotto. I manuali vengono aggiornati periodicamente, ma non a ogni rilascio del firmware. Pertanto, potrebbero non rispecchiare l’ultima versione del firmware. Salvo diverso accordo formale scritto, questi documenti sono forniti esclusivamente come riferimento informativo.
+
+Nessuna dichiarazione, dato o raccomandazione contenuti nel presente documento costituisce una garanzia di alcun tipo.
 
 - [GL-MG1300 (Mango 2)](https://static.gl-inet.com/docs/router/it/4/user_manual/gl-mg1300_user_manual_it.pdf){target="_blank"}
 - [GL-BE14000 (Flint 4)](https://static.gl-inet.com/docs/router/it/4/user_manual/gl-be14000_user_manual_it.pdf){target="_blank"}

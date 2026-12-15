@@ -18,9 +18,9 @@ Aby skonfigurować klienta WireGuard na routerze GL.iNet, obejrzyj poniższy fil
 
 ---
 
-Routery GL.iNet oferują wbudowaną obsługę WireGuard dla następujących dostawców VPN. Jeśli masz aktywną subskrypcję, wystarczy wprowadzić dane logowania do usługi na stronie **WireGuard Client**, aby szybko zakończyć konfigurację.
+W internetowym panelu administracyjnym przejdź do **VPN** -> **VPN Client Profile** i wybierz kartę **WireGuard** w prawym górnym rogu. v4.7 / v4.8: **VPN** -> **WireGuard Client**
 
-Wybierz poniżej odpowiedniego dostawcę usług WireGuard, aby szybko znaleźć instrukcje krok po kroku.
+Routery GL.iNet oferują wbudowaną obsługę WireGuard dla następujących dostawców VPN. Jeśli masz aktywną subskrypcję, wybierz poniżej swojego dostawcę VPN, aby wyświetlić instrukcje.
 
 * [Konfiguracja AzireVPN](#set-up-azirevpn)
 * [Konfiguracja Hide.me](#set-up-hideme)
@@ -47,7 +47,7 @@ Obejrzyj ten film, aby skonfigurować AzireVPN na routerach GL.iNet za pomocą p
 
 Możesz też wykonać poniższe kroki, aby skonfigurować AzireVPN za pomocą panelu administracyjnego.
 
-W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **AzireVPN**.
+W internetowym panelu administracyjnym przejdź do **VPN** -> **VPN Client Profile** i wybierz kartę **WireGuard** w prawym górnym rogu. Następnie kliknij **AzireVPN**.
 
 1. Wprowadź **Username** i **Password**, a następnie kliknij **Save and Continue**. Zostaną wygenerowane pliki konfiguracyjne dla każdego serwera.
 
@@ -55,13 +55,13 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Azire
 
 2. Uruchom połączenie.
 
-    Wybierz preferowany serwer i kliknij ikonę trzech kropek po prawej stronie, aby uruchomić połączenie.
+    Kliknij trzy kropki obok wybranego serwera i wybierz **Start**, aby nawiązać połączenie.
 
-    ![azirevpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn2.png){class="glboxshadow"}
+    ![azirevpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn2-1.png){class="glboxshadow"}
 
     Po nawiązaniu połączenia obok pliku konfiguracyjnego pojawi się zielona kropka.
 
-    ![azirevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn3.png){class="glboxshadow"}
+    ![azirevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn2-2.png){class="glboxshadow"}
 
     Możesz też sprawdzić szczegóły połączenia VPN na stronie **VPN Dashboard**.
 
@@ -69,31 +69,37 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Azire
 
     Możesz kliknąć **Update Servers**, aby pobrać najnowszą listę dostępnych serwerów, unikając błędów połączenia spowodowanych konserwacją lub wyłączeniem serwerów.
 
-    ![azirevpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn5.png){class="glboxshadow"}
+    ![azirevpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn3.png){class="glboxshadow"}
 
-4. Edycja danych logowania lub wylogowanie.
-
-    Kliknij ikonę koła zębatego, aby edytować dane logowania lub się wylogować.
-
-    ![azirevpn edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn6.png){class="glboxshadow"}
-
-5. Odnawianie subskrypcji.
+4. Odnawianie subskrypcji.
 
     Kliknięcie **Go Renew** spowoduje przekierowanie na oficjalną stronę w celu odnowienia subskrypcji.
 
-    ![azirevpn go renew](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn7.png){class="glboxshadow"}
+    ![azirevpn go renew](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn4.png){class="glboxshadow"}
 
-6. Usuń wszystko.
+5. Usuwanie konfiguracji
 
-    Możesz kliknąć **Delete All**, aby usunąć wszystkie pliki konfiguracyjne jednym kliknięciem, i wybrać, czy jednocześnie usunąć klucz prywatny i klucz publiczny.
+    Kliknij koło zębate po prawej stronie i wybierz **Delete Configurations**. Zaznacz wybrane lub wszystkie pliki konfiguracyjne i kliknij **Delete**.
 
-    ![azirevpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn8.png){class="glboxshadow"}
+    ![azirevpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn5.png){class="glboxshadow"}
+
+6. Zmiana danych logowania
+
+    Kliknij koło zębate po prawej stronie i wybierz **Modify Authentication Information**. Tutaj możesz zmienić dane logowania.
+
+    ![azirevpn edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn6.png){class="glboxshadow"}
+
+7. Wylogowanie
+
+    Kliknij koło zębate po prawej stronie i wybierz **Logout**. Spowoduje to wylogowanie z konta AzireVPN.
+
+    ![azirevpn logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn7.png){class="glboxshadow"}
 
 ## Konfiguracja Hide.me {#set-up-hideme}
 
 [Oficjalna strona](https://hide.me/en/){target="_blank"}
 
-W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Hide.me**.
+W internetowym panelu administracyjnym przejdź do **VPN** -> **VPN Client Profile** i wybierz kartę **WireGuard** w prawym górnym rogu. Następnie kliknij **Hide.me**.
 
 1. Wprowadź **Username** i **Password**, a następnie kliknij **Save and Continue**. Zostaną wygenerowane pliki konfiguracyjne dla każdego serwera.
 
@@ -101,13 +107,13 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Hide.
 
 2. Uruchom połączenie.
 
-    Wybierz preferowany serwer i kliknij ikonę trzech kropek po prawej stronie, aby uruchomić połączenie.
+    Kliknij trzy kropki obok wybranego serwera i wybierz **Start**, aby nawiązać połączenie.
 
-    ![hideme start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme2.png){class="glboxshadow"}
+    ![hideme start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme2-1.png){class="glboxshadow"}
 
     Po nawiązaniu połączenia obok pliku konfiguracyjnego pojawi się zielona kropka.
 
-    ![hideme connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme3.png){class="glboxshadow"}
+    ![hideme connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme2-2.png){class="glboxshadow"}
 
     Możesz też sprawdzić szczegóły połączenia VPN na stronie **VPN Dashboard**.
 
@@ -115,25 +121,31 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Hide.
 
     Możesz kliknąć **Update Servers**, aby pobrać najnowszą listę dostępnych serwerów, unikając błędów połączenia spowodowanych konserwacją lub wyłączeniem serwerów.
 
-    ![hideme update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme5.png){class="glboxshadow"}
+    ![hideme update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme3.png){class="glboxshadow"}
 
-4. Edycja danych logowania lub wylogowanie.
+4. Usuwanie konfiguracji
 
-    Kliknij ikonę koła zębatego, aby edytować dane logowania lub się wylogować.
+    Kliknij koło zębate po prawej stronie i wybierz **Delete Configurations**. Zaznacz wybrane lub wszystkie pliki konfiguracyjne i kliknij **Delete**.
 
-    ![hideme edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme6.png){class="glboxshadow"}
+    ![hide.me delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme4.png){class="glboxshadow"}
 
-5. Usuń wszystko.
+5. Zmiana danych logowania
 
-    Możesz kliknąć **Delete All**, aby usunąć wszystkie pliki konfiguracyjne jednym kliknięciem, i wybrać, czy jednocześnie usunąć klucz prywatny i klucz publiczny.
+    Kliknij koło zębate po prawej stronie i wybierz **Modify Authentication Information**. Tutaj możesz zmienić dane logowania.
 
-    ![hide.me delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme7.png){class="glboxshadow"}
+    ![hideme edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme5.png){class="glboxshadow"}
+
+6. Wylogowanie
+
+    Kliknij koło zębate po prawej stronie i wybierz **Logout**. Spowoduje to wylogowanie z konta Hide.me.
+
+    ![hide.me logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme6.png){class="glboxshadow"}
 
 ## Konfiguracja IPVanish {#set-up-ipvanish}
 
 [Oficjalna strona](https://affiliate.ipvanish.com/aff_c?offer_id=1&aff_id=3073){target="_blank"}
 
-W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **IPVanish**.
+W internetowym panelu administracyjnym przejdź do **VPN** -> **VPN Client Profile** i wybierz kartę **WireGuard** w prawym górnym rogu. Następnie kliknij **IPVanish**.
 
 1. Wprowadź **Username** i **Password**, a następnie kliknij **Save and Continue**. Zostaną wygenerowane pliki konfiguracyjne dla każdego serwera.
 
@@ -147,13 +159,13 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **IPVan
 
 3. Uruchom połączenie.
 
-    Wybierz preferowany serwer i kliknij ikonę trzech kropek po prawej stronie, aby uruchomić połączenie.
+    Kliknij trzy kropki obok wybranego serwera i wybierz **Start**, aby nawiązać połączenie.
 
-    ![ipvanish start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish3.png){class="glboxshadow"}
+    ![ipvanish start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish3-1.png){class="glboxshadow"}
 
     Po nawiązaniu połączenia obok pliku konfiguracyjnego pojawi się zielona kropka.
 
-    ![ipvanish connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish4.png){class="glboxshadow"}
+    ![ipvanish connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish3-2.png){class="glboxshadow"}
 
     Możesz też sprawdzić szczegóły połączenia VPN na stronie **VPN Dashboard**.
 
@@ -161,25 +173,31 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **IPVan
 
     Możesz kliknąć **Update Servers**, aby pobrać najnowszą listę dostępnych serwerów, unikając błędów połączenia spowodowanych konserwacją lub wyłączeniem serwerów.
 
-    ![ipvanish update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish6.png){class="glboxshadow"}
+    ![ipvanish update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish4.png){class="glboxshadow"}
 
-5. Edycja danych logowania lub wylogowanie.
+5. Usuwanie konfiguracji
 
-    Kliknij ikonę koła zębatego, aby edytować dane logowania lub się wylogować.
+    Kliknij koło zębate po prawej stronie i wybierz **Delete Configurations**. Zaznacz wybrane lub wszystkie pliki konfiguracyjne i kliknij **Delete**.
 
-    ![ipvanish edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish7.png){class="glboxshadow"}
+    ![ipvanish delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish5.png){class="glboxshadow"}
 
-6. Usuń wszystko.
+6. Zmiana danych logowania
 
-    Możesz kliknąć **Delete All**, aby usunąć wszystkie pliki konfiguracyjne jednym kliknięciem, i wybrać, czy jednocześnie usunąć klucz prywatny i klucz publiczny.
+    Kliknij koło zębate po prawej stronie i wybierz **Modify Authentication Information**. Tutaj możesz zmienić dane logowania.
 
-    ![ipvanish delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish8.png){class="glboxshadow"}
+    ![ipvanish edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish6.png){class="glboxshadow"}
+
+7. Wylogowanie
+
+    Kliknij koło zębate po prawej stronie i wybierz **Logout**. Spowoduje to wylogowanie z konta IPVanish.
+
+    ![ipvanish logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish7.png){class="glboxshadow"}
 
 ## Konfiguracja Mullvad {#set-up-mullvad}
 
 [Mullvad](https://mullvad.net/){target="_blank"} to usługa VPN, która chroni Twoją aktywność online, tożsamość i lokalizację.
 
-W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Mullvad**.
+W internetowym panelu administracyjnym przejdź do **VPN** -> **VPN Client Profile** i wybierz kartę **WireGuard** w prawym górnym rogu. Następnie kliknij **Mullvad**.
 
 1. Wprowadź swój numer konta Mullvad (**Account**, 16-cyfrowy numer), a następnie kliknij **Save and Continue**. Zostaną wygenerowane pliki konfiguracyjne dla każdego serwera.
 
@@ -193,13 +211,13 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Mullv
 
 3. Uruchom połączenie.
 
-    Wybierz preferowany serwer i kliknij ikonę trzech kropek po prawej stronie, aby uruchomić połączenie.
+    Kliknij trzy kropki obok wybranego serwera i wybierz **Start**, aby nawiązać połączenie.
 
-    ![mullvad start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad3.png){class="glboxshadow"}
-    
+    ![mullvad start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad3-1.png){class="glboxshadow"}
+
     Po nawiązaniu połączenia obok pliku konfiguracyjnego pojawi się zielona kropka.
 
-    ![mullvad connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad4.png){class="glboxshadow"}
+    ![mullvad connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad3-2.png){class="glboxshadow"}
 
     Możesz też sprawdzić szczegóły połączenia VPN na stronie **VPN Dashboard**.
 
@@ -207,25 +225,31 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Mullv
 
     Możesz kliknąć **Update Servers**, aby pobrać najnowszą listę dostępnych serwerów, unikając błędów połączenia spowodowanych konserwacją lub wyłączeniem serwerów.
 
-    ![mullvad update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad6.png){class="glboxshadow"}
+    ![mullvad update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad4.png){class="glboxshadow"}
 
-5. Edycja danych logowania lub wylogowanie.
-
-    Kliknij ikonę koła zębatego, aby edytować dane logowania lub się wylogować.
-
-    ![mullvad edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad7.png){class="glboxshadow"}
-
-6. Odnawianie subskrypcji.
+5. Odnawianie subskrypcji.
 
     Kliknięcie **Go Renew** spowoduje przekierowanie na oficjalną stronę w celu odnowienia subskrypcji.
 
-    ![mullvad go renew](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad8.png){class="glboxshadow"}
+    ![mullvad go renew](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad5.png){class="glboxshadow"}
 
-7. Usuń wszystko.
+6. Usuwanie konfiguracji
 
-    Możesz kliknąć **Delete All**, aby usunąć wszystkie pliki konfiguracyjne jednym kliknięciem, i wybrać, czy jednocześnie usunąć klucz prywatny i klucz publiczny.
+    Kliknij koło zębate po prawej stronie i wybierz **Delete Configurations**. Zaznacz wybrane lub wszystkie pliki konfiguracyjne i kliknij **Delete**.
 
-    ![mullvad delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad9.png){class="glboxshadow"}
+    ![mullvad delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad6.png){class="glboxshadow"}
+
+7. Zmiana danych logowania
+
+    Kliknij koło zębate po prawej stronie i wybierz **Modify Authentication Information**. Tutaj możesz zmienić dane logowania.
+
+    ![mullvad edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad7.png){class="glboxshadow"}
+
+8. Wylogowanie
+
+    Kliknij koło zębate po prawej stronie i wybierz **Logout**. Spowoduje to wylogowanie z konta Mullvad.
+
+    ![mullvad logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad8.png){class="glboxshadow"}
 
 ## Konfiguracja NordVPN {#set-up-nordvpn}
 
@@ -234,7 +258,7 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Mullv
 1. Kliknij [tutaj](https://my.nordaccount.com/){target="_blank"}, aby zalogować się na swoje konto NordVPN.
 
     ![nordvpn](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn_login.png){class="glboxshadow"}
-    
+
     Po zalogowaniu do Nord Dashboard kliknij **NordVPN** w menu po lewej stronie, znajdź sekcję **Access Token**, a następnie kliknij **Get Access token**.
 
     ![nordvpn token](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nord_token1.png){class="glboxshadow"}
@@ -253,7 +277,7 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Mullv
 
     ![nordvpn token](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nord_token4.png){class="glboxshadow"}
 
-2. Zaloguj się do panelu administracyjnego routera i przejdź do **VPN** -> **WireGuard Client** -> **NordVPN**.
+2. W internetowym panelu administracyjnym przejdź do **VPN** -> **VPN Client Profile** i wybierz kartę **WireGuard** w prawym górnym rogu. Następnie kliknij **NordVPN**.
 
     Wprowadź **Token**, a następnie kliknij **Save and Continue**. Zostaną wygenerowane pliki konfiguracyjne dla każdego serwera.
 
@@ -267,13 +291,13 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Mullv
 
 4. Uruchom połączenie.
 
-    Wybierz preferowany serwer i kliknij ikonę trzech kropek po prawej stronie, aby uruchomić połączenie.
+    Kliknij trzy kropki obok wybranego serwera i wybierz **Start**, aby nawiązać połączenie.
 
-    ![nordvpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn3.png){class="glboxshadow"}
+    ![nordvpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn3-1.png){class="glboxshadow"}
 
     Po nawiązaniu połączenia obok pliku konfiguracyjnego pojawi się zielona kropka.
 
-    ![nordvpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn4.png){class="glboxshadow"}
+    ![nordvpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn3-2.png){class="glboxshadow"}
 
     Możesz też sprawdzić szczegóły połączenia VPN na stronie **VPN Dashboard**.
 
@@ -281,25 +305,31 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Mullv
 
     Możesz kliknąć **Update Servers**, aby pobrać najnowszą listę dostępnych serwerów, unikając błędów połączenia spowodowanych konserwacją lub wyłączeniem serwerów.
 
-    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn6.png){class="glboxshadow"}
+    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn4.png){class="glboxshadow"}
 
-6. Edycja danych logowania lub wylogowanie.
+6. Usuwanie konfiguracji
 
-    Kliknij ikonę koła zębatego, aby edytować dane logowania lub się wylogować.
+    Kliknij koło zębate po prawej stronie i wybierz **Delete Configurations**. Zaznacz wybrane lub wszystkie pliki konfiguracyjne i kliknij **Delete**.
 
-    ![nordvpn edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn7.png){class="glboxshadow"}
+    ![nordvpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn5.png){class="glboxshadow"}
 
-7. Usuń wszystko.
+7. Zmiana danych logowania
 
-    Możesz kliknąć **Delete All**, aby usunąć wszystkie pliki konfiguracyjne jednym kliknięciem, i wybrać, czy jednocześnie usunąć klucz prywatny i klucz publiczny.
+    Kliknij koło zębate po prawej stronie i wybierz **Modify Authentication Information**. Tutaj możesz zaktualizować token NordVPN.
 
-    ![nordvpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn8.png){class="glboxshadow"}
+    ![nordvpn edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn6.png){class="glboxshadow"}
+
+8. Wylogowanie
+
+    Kliknij koło zębate po prawej stronie i wybierz **Logout**. Spowoduje to wylogowanie z konta NordVPN.
+
+    ![nordvpn logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn7.png){class="glboxshadow"}
 
 ## Konfiguracja PIA (Private Internet Access) {#set-up-pia-private-internet-access}
 
 [Oficjalna strona](https://privateinternetaccess.com/offer/GLiNET_71dx4t8bl){target="_blank"}
 
-W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **PIA**.
+W internetowym panelu administracyjnym przejdź do **VPN** -> **VPN Client Profile** i wybierz kartę **WireGuard** w prawym górnym rogu. Następnie kliknij **PIA**.
 
 1. Wprowadź **Username** i **Password**, a następnie kliknij **Save and Continue**. Zostaną wygenerowane pliki konfiguracyjne dla każdego serwera.
 
@@ -313,13 +343,13 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **PIA**
 
 3. Uruchom połączenie.
 
-    Wybierz preferowany serwer i kliknij ikonę trzech kropek po prawej stronie, aby uruchomić połączenie.
+    Kliknij trzy kropki obok wybranego serwera i wybierz **Start**, aby nawiązać połączenie.
 
-    ![pia start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia3.png){class="glboxshadow"}
+    ![pia start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia3-1.png){class="glboxshadow"}
 
     Po nawiązaniu połączenia obok pliku konfiguracyjnego pojawi się zielona kropka.
 
-    ![pia connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia4.png){class="glboxshadow"}
+    ![pia connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia3-2.png){class="glboxshadow"}
 
     Możesz też sprawdzić szczegóły połączenia VPN na stronie **VPN Dashboard**.
 
@@ -327,19 +357,25 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **PIA**
 
     Możesz kliknąć **Update Servers**, aby pobrać najnowszą listę dostępnych serwerów, unikając błędów połączenia spowodowanych konserwacją lub wyłączeniem serwerów.
 
-    ![pia update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia6.png){class="glboxshadow"}
+    ![pia update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia4.png){class="glboxshadow"}
 
-5. Edycja danych logowania lub wylogowanie.
+5. Usuwanie konfiguracji
 
-    Kliknij ikonę koła zębatego, aby edytować dane logowania lub się wylogować.
+    Kliknij koło zębate po prawej stronie i wybierz **Delete Configurations**. Zaznacz wybrane lub wszystkie pliki konfiguracyjne i kliknij **Delete**.
 
-    ![pia edit credential or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia7.png){class="glboxshadow"}
+    ![pia delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia5.png){class="glboxshadow"}
 
-6. Usuń wszystko.
+6. Zmiana danych logowania
 
-    Możesz kliknąć **Delete All**, aby usunąć wszystkie pliki konfiguracyjne jednym kliknięciem, i wybrać, czy jednocześnie usunąć klucz prywatny i klucz publiczny.
+    Kliknij koło zębate po prawej stronie i wybierz **Modify Authentication Information**. Tutaj możesz zmienić dane logowania.
 
-    ![pia delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia8.png){class="glboxshadow"}
+    ![pia edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia6.png){class="glboxshadow"}
+
+7. Wylogowanie
+
+    Kliknij koło zębate po prawej stronie i wybierz **Logout**. Spowoduje to wylogowanie z konta PIA.
+
+    ![pia logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia7.png){class="glboxshadow"}
 
 ## Konfiguracja PureVPN {#set-up-purevpn}
 
@@ -350,12 +386,12 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **PIA**
 1. Kliknij [tutaj](https://www.purevpn.com/){target="_blank"}, aby zalogować się do panelu PureVPN.
 
     ![purevpn login](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn_login.png){class="glboxshadow"}
-    
+
     Po zalogowaniu kliknij **Subscriptions** w menu po lewej stronie, przewiń na dół, aby znaleźć swoje **dane logowania**. Skopiuj nazwę użytkownika i hasło — będą potrzebne później.
 
     ![purevpn credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn_credentials.png){class="glboxshadow"}
 
-2. Zaloguj się do panelu administracyjnego routera i przejdź do **VPN** -> **WireGuard Client** -> **PureVPN**. 
+2. W internetowym panelu administracyjnym przejdź do **VPN** -> **VPN Client Profile** i wybierz kartę **WireGuard** w prawym górnym rogu. Następnie kliknij **PureVPN**.
 
     Wprowadź skopiowane **Username** i **Password**, a następnie kliknij **Save and Continue**.
 
@@ -367,13 +403,13 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **PIA**
 
 3. Uruchom połączenie.
 
-    Wybierz preferowany serwer i kliknij ikonę trzech kropek po prawej stronie, aby uruchomić połączenie.
+    Kliknij trzy kropki obok wybranego serwera i wybierz **Start**, aby nawiązać połączenie.
 
-    ![purevpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn3.png){class="glboxshadow"}
+    ![purevpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn3-1.png){class="glboxshadow"}
 
     Po nawiązaniu połączenia obok pliku konfiguracyjnego pojawi się zielona kropka.
 
-    ![purevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn4.png){class="glboxshadow"}
+    ![purevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn3-2.png){class="glboxshadow"}
 
     Możesz też sprawdzić szczegóły połączenia VPN na stronie **VPN Dashboard**.
 
@@ -381,25 +417,31 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **PIA**
 
     Możesz kliknąć **Update Servers**, aby pobrać najnowszą listę dostępnych serwerów, unikając błędów połączenia spowodowanych konserwacją lub wyłączeniem serwerów.
 
-    ![purevpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn6.png){class="glboxshadow"}
+    ![purevpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn4.png){class="glboxshadow"}
 
-5. Edycja danych logowania lub wylogowanie.
+5. Usuwanie konfiguracji
 
-    Kliknij ikonę koła zębatego, aby edytować dane logowania lub się wylogować.
+    Kliknij koło zębate po prawej stronie i wybierz **Delete Configurations**. Zaznacz wybrane lub wszystkie pliki konfiguracyjne i kliknij **Delete**.
 
-    ![purevpn edit credential or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn7.png){class="glboxshadow"}
+    ![purevpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn5.png){class="glboxshadow"}
 
-6. Usuń wszystko.
+6. Zmiana danych logowania
 
-    Możesz kliknąć **Delete All**, aby usunąć wszystkie pliki konfiguracyjne jednym kliknięciem, i wybrać, czy jednocześnie usunąć klucz prywatny i klucz publiczny.
+    Kliknij koło zębate po prawej stronie i wybierz **Modify Authentication Information**. Tutaj możesz zmienić dane logowania.
 
-    ![purevpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn8.png){class="glboxshadow"}
+    ![purevpn edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn6.png){class="glboxshadow"}
+
+7. Wylogowanie
+
+    Kliknij koło zębate po prawej stronie i wybierz **Logout**. Spowoduje to wylogowanie z konta PureVPN.
+
+    ![purevpn logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn7.png){class="glboxshadow"}
 
 ## Konfiguracja Surfshark {#set-up-surfshark}
 
 [Oficjalna strona](https://get.surfshark.net/aff_c?offer_id=926&aff_id=1400){target="_blank"}
 
-W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Surfshark**.
+W internetowym panelu administracyjnym przejdź do **VPN** -> **VPN Client Profile** i wybierz kartę **WireGuard** w prawym górnym rogu. Następnie kliknij **Surfshark**.
 
 1. Wprowadź **Username** i **Password**, a następnie kliknij **Save and Continue**. Zostaną wygenerowane pliki konfiguracyjne dla każdego serwera.
 
@@ -413,13 +455,13 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Surfs
 
 3. Uruchom połączenie.
 
-    Wybierz preferowany serwer i kliknij ikonę trzech kropek po prawej stronie, aby uruchomić połączenie.
+    Kliknij trzy kropki obok wybranego serwera i wybierz **Start**, aby nawiązać połączenie.
 
-    ![surfshark start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark3.png){class="glboxshadow"}
+    ![surfshark start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark3-1.png){class="glboxshadow"}
 
     Po nawiązaniu połączenia obok pliku konfiguracyjnego pojawi się zielona kropka.
 
-    ![surfshark connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark4.png){class="glboxshadow"}
+    ![surfshark connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark3-2.png){class="glboxshadow"}
 
     Możesz też sprawdzić szczegóły połączenia VPN na stronie **VPN Dashboard**.
 
@@ -427,31 +469,37 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Surfs
 
     Możesz kliknąć **Update Servers**, aby pobrać najnowszą listę dostępnych serwerów, unikając błędów połączenia spowodowanych konserwacją lub wyłączeniem serwerów.
 
-    ![surfshark update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark6.png){class="glboxshadow"}
+    ![surfshark update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark4.png){class="glboxshadow"}
 
-5. Edycja danych logowania lub wylogowanie.
+5. Odśwież.
 
-    Kliknij ikonę koła zębatego, aby edytować dane logowania lub się wylogować.
+    Jeśli nie możesz połączyć się z serwerem VPN, kliknij **Refresh**, aby zaktualizować klucz publiczny.
 
-    ![surfshark edit credential or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark7.png){class="glboxshadow"}
+    ![surfshark refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark5.png){class="glboxshadow"}
 
-6. Odśwież.
+6. Usuwanie konfiguracji
 
-    Możesz kliknąć **Refresh**, aby zaktualizować klucz publiczny, gdy nie można połączyć się z serwerem VPN.
+    Kliknij koło zębate po prawej stronie i wybierz **Delete Configurations**. Zaznacz wybrane lub wszystkie pliki konfiguracyjne i kliknij **Delete**.
 
-    ![surfshark refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark8.png){class="glboxshadow"}
+    ![surfshark delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark6.png){class="glboxshadow"}
 
-7. Usuń wszystko.
+7. Zmiana danych logowania
 
-    Możesz kliknąć **Delete All**, aby usunąć wszystkie pliki konfiguracyjne jednym kliknięciem, i wybrać, czy jednocześnie usunąć klucz prywatny i klucz publiczny.
+    Kliknij koło zębate po prawej stronie i wybierz **Modify Authentication Information**. Tutaj możesz zmienić dane logowania.
 
-    ![surfshark delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark9.png){class="glboxshadow"}
+    ![surfshark edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark7.png){class="glboxshadow"}
+
+8. Wylogowanie
+
+    Kliknij koło zębate po prawej stronie i wybierz **Logout**. Spowoduje to wylogowanie z konta Surfshark.
+
+    ![surfshark logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark8.png){class="glboxshadow"}
 
 ## Konfiguracja Windscribe {#set-up-windscribe}
 
 [Oficjalna strona](https://windscribe.com/yo/1u2h9ndl){target="_blank"}
 
-W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Windscribe**.
+W internetowym panelu administracyjnym przejdź do **VPN** -> **VPN Client Profile** i wybierz kartę **WireGuard** w prawym górnym rogu. Następnie kliknij **Windscribe**.
 
 1. Wprowadź **Username** i **Password**, a następnie kliknij **Save and Continue**. Zostaną wygenerowane pliki konfiguracyjne dla każdego serwera.
 
@@ -461,21 +509,21 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Winds
 
     Wybierz serwery, z którymi chcesz się połączyć, i kliknij **Apply**.
 
-    ![windscribe select servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe2.png){class="glboxshadow"}
+    ![windscribe select servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe2-1.png){class="glboxshadow"}
 
     Zostanie wyświetlona lista plików konfiguracyjnych odpowiadających wybranym serwerom.
 
-    ![windscribe config files](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe3.png){class="glboxshadow"}
+    ![windscribe config files](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe2-2.png){class="glboxshadow"}
 
 3. Uruchom połączenie.
 
-    Wybierz preferowany serwer i kliknij ikonę trzech kropek po prawej stronie, aby uruchomić połączenie.
+    Kliknij trzy kropki obok wybranego serwera i wybierz **Start**, aby nawiązać połączenie.
 
-    ![windscribe start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe4.png){class="glboxshadow"}
+    ![windscribe start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe3-1.png){class="glboxshadow"}
 
     Po nawiązaniu połączenia obok pliku konfiguracyjnego pojawi się zielona kropka.
 
-    ![windscribe connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe5.png){class="glboxshadow"}
+    ![windscribe connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe3-2.png){class="glboxshadow"}
 
     Możesz też sprawdzić szczegóły połączenia VPN na stronie **VPN Dashboard**.
 
@@ -483,25 +531,31 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Winds
 
     Możesz kliknąć **Update Servers**, aby pobrać najnowszą listę dostępnych serwerów, unikając błędów połączenia spowodowanych konserwacją lub wyłączeniem serwerów.
 
-    ![windscribe update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe7.png){class="glboxshadow"}
+    ![windscribe update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe4.png){class="glboxshadow"}
 
-5. Edycja danych logowania lub wylogowanie.
+5. Odśwież.
 
-    Kliknij ikonę koła zębatego, aby edytować dane logowania lub się wylogować.
+    Jeśli nie możesz połączyć się z serwerem VPN, kliknij **Refresh**, aby zaktualizować klucz publiczny.
 
-    ![windscribe edit credential or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe8.png){class="glboxshadow"}
+    ![windscribe refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe5.png){class="glboxshadow"}
 
-6. Odśwież.
+6. Usuwanie konfiguracji
 
-    Możesz kliknąć **Refresh**, aby zaktualizować klucz publiczny, gdy nie można połączyć się z serwerem VPN.
+    Kliknij koło zębate po prawej stronie i wybierz **Delete Configurations**. Zaznacz wybrane lub wszystkie pliki konfiguracyjne i kliknij **Delete**.
 
-    ![windscribe refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe9.png){class="glboxshadow"}
+    ![windscribe delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe6.png){class="glboxshadow"}
 
-7. Usuń wszystko.
+7. Zmiana danych logowania
 
-    Możesz kliknąć **Delete All**, aby usunąć wszystkie pliki konfiguracyjne jednym kliknięciem, i wybrać, czy jednocześnie usunąć klucz prywatny i klucz publiczny.
+    Kliknij koło zębate po prawej stronie i wybierz **Modify Authentication Information**. Tutaj możesz zmienić dane logowania.
 
-    ![windscribe delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe10.png){class="glboxshadow"}
+    ![windscribe edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe7.png){class="glboxshadow"}
+
+8. Wylogowanie
+
+    Kliknij koło zębate po prawej stronie i wybierz **Logout**. Spowoduje to wylogowanie z konta Windscribe.
+
+    ![windscribe logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe8.png){class="glboxshadow"}
 
 ## Konfiguracja X-VPN {#set-up-x-vpn}
 
@@ -523,7 +577,7 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Winds
 
     ![xvpn generate token](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_xvpn/xvpn3.png){class="glboxshadow"}
 
-2. Zaloguj się do panelu administracyjnego WWW routera GL.iNet i przejdź do **VPN** -> **VPN Client Profile**. Kliknij **X-VPN**.
+2. W internetowym panelu administracyjnym przejdź do **VPN** -> **VPN Client Profile** i wybierz kartę **WireGuard** w prawym górnym rogu. Następnie kliknij **X-VPN**.
 
     ![xvpn enter token](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_xvpn/xvpn4.png){class="glboxshadow"}
 
@@ -541,7 +595,7 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Winds
 
 4. Uruchom połączenie.
 
-    Wybierz preferowany serwer i kliknij ikonę trzech kropek po prawej stronie, aby uruchomić połączenie.
+    Kliknij trzy kropki obok wybranego serwera i wybierz **Start**, aby nawiązać połączenie.
 
     ![xvpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_xvpn/xvpn8.png){class="glboxshadow"}
 
@@ -587,7 +641,7 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client** -> **Winds
 
 Jeśli korzystasz z innego dostawcy usług WireGuard, pobierz plik konfiguracyjny z jego strony internetowej, a następnie wykonaj poniższe kroki, aby skonfigurować klienta WireGuard. Jeśli nie wiesz, jak pobrać pliki konfiguracyjne, zapoznaj się z [tym przewodnikiem](../tutorials/how_to_get_configuration_files_from_wireguard_service_providers.md) lub skontaktuj się z pomocą techniczną dostawcy.
 
-W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client**.
+W internetowym panelu administracyjnym przejdź do **VPN** -> **VPN Client Profile** i wybierz kartę **WireGuard** w prawym górnym rogu. v4.7 / v4.8: **VPN** -> **WireGuard Client**
 
 1. Kliknij **Add Manually**.
 
@@ -610,7 +664,7 @@ W panelu administracyjnym przejdź do **VPN** -> **WireGuard Client**.
         ![after upload profile](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_wireguard_client/upload_configuration_file_apply.png){class="glboxshadow"}
 
     2. **Ręczne dodanie konfiguracji**.
-    
+
         Kliknij **Manually Add Configuration** u dołu obszaru przesyłania.
 
         ![add wireguard by text](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_wireguard_client/manually_add_configuration.png){class="glboxshadow"}

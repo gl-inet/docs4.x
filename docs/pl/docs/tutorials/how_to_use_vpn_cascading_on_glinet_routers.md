@@ -36,7 +36,7 @@ Kaskadowanie VPN jest często określane jako „podwójny VPN" w niektórych ko
 
 5. Kaskadowanie VPN jest włączone. Urządzenia podłączone do routera przez VPN będą uzyskiwać dostęp do Internetu za pośrednictwem usługi VPN innej firmy, zamiast sieci ISP routera.
 
-### Dla firmware v4.8 i nowszych {#for-firmware-v48-and-higher}
+### Dla firmware v4.8 {#for-firmware-v48}
 
 1. Najpierw ustaw router jako serwer VPN. Protokół WireGuard jest zalecany dla większej prędkości. Zapoznaj się z [tym linkiem](../interface_guide/wireguard_server.md){target="_blank"}.
 
@@ -89,6 +89,64 @@ Kaskadowanie VPN jest często określane jako „podwójny VPN" w niektórych ko
     Jeśli pokazuje, że adres IP laptopa znajduje się w regionie serwera VPN innej firmy (którym w tej instrukcji jest Buenos Aires), oznacza to, że kaskadowanie VPN zaczęło działać.
 
     ![vpn test](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.8-ipcheck.png){class="glboxshadow"}
+
+### Dla firmware v4.9 i nowszych {#for-firmware-v49-and-later}
+
+1. Najpierw ustaw router jako serwer VPN. Protokół WireGuard jest zalecany dla większej prędkości. Zapoznaj się z [tym linkiem](../interface_guide/wireguard_server.md){target="_blank"}.
+
+2. Wyeksportuj plik konfiguracyjny z routera i prześlij go na urządzenie klienckie, które będzie łączyć się z routerem przez VPN.
+
+3. Ustaw router jako klient VPN, łącząc się z usługą VPN innej firmy. Protokół WireGuard jest zalecany dla większej prędkości. Zapoznaj się z [tym linkiem](https://docs.gl-inet.com/router/en/4/interface_guide/wireguard_client/).
+
+4. Po nawiązaniu połączenia strona **VPN Dashboard** będzie wyglądać jak poniżej.
+
+    Przy domyślnych ustawieniach **All Clients** i **All Targets** kaskadowanie VPN włącza się automatycznie. Urządzenia podłączone do routera przez VPN będą uzyskiwać dostęp do Internetu za pośrednictwem usługi VPN innej firmy, zamiast sieci ISP routera.
+
+    ![4.9 vpn dashboard](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9-vpn-dashboard.png){class="glboxshadow"}
+
+    Reguły tunelu możesz dostosować w następujący sposób.
+
+    ??? "Konfiguracja tunelu VPN"
+
+        Na stronie VPN Dashboard kliknij **Add VPN Tunnel**. Po prawej stronie otworzy się kreator.
+
+        ![add vpn tunnel](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/add_vpn_tunnel.png){class="glboxshadow"}
+
+        Wybierz jeden lub kilka profili, w razie potrzeby dostosuj ich priorytet po prawej stronie i kliknij **Next**.
+
+        ![select profile](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/select_profile.png){class="glboxshadow" width=650}
+
+        Wybierz źródło ruchu, do którego ma być zastosowana ta reguła. Aby włączyć kaskadowanie VPN, wybierz **All Clients** lub wybierz **Specified Connection Types**, a następnie **WireGuard Server**.
+
+        - **All Clients**: Obejmuje wszystkie urządzenia LAN, urządzenia z Drop-in Gateway, urządzenia z sieci gościnnej oraz urządzenia podłączone do routera przez VPN.
+
+            Jeśli chcesz, aby ruch ze wszystkich urządzeń stosował tę samą regułę tunelu, wybierz **All Clients** i kliknij **Next**.
+
+            ![all clients](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9_all_clients.png){class="glboxshadow" width=650}
+
+        - **Specified Connection Types**: Umożliwia określenie tych urządzeń podłączonych do routera przez określoną metodę (np. urządzenia podłączone przez VPN), aby zastosować tę regułę tunelu.
+
+            Jeśli chcesz określić klientów VPN routera, aby zastosowali inną regułę niż inne urządzenia, wybierz **WireGuard Server** i kliknij **Next**.
+
+            ![specified connection types](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9_specified_connection_types.png){class="glboxshadow" width=650}
+
+        Wybierz miejsce docelowe i kliknij **Apply**.
+
+        ![select target destination](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9_select_target_destination.png){class="glboxshadow" width=650}
+
+        Przykład reguły tunelu VPN
+
+        ![4.9 vpn dashboard](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9-vpn-dashboard.png){class="glboxshadow"}
+
+    Aktywuj nowy tunel na stronie VPN Dashboard. Po nawiązaniu połączenia ruch pasujący do reguły będzie przechodził przez zewnętrzną usługę VPN.
+
+    **Uwaga**: Jeśli działa kilka tuneli, nadaj temu tunelowi wyższy priorytet niż pozostałym tunelom z nakładającymi się regułami.
+
+5. Upewnij się, że reguła celu tunelu obejmuje `whatismyipaddress.com`. **Test połączenia**: Na laptopie podłączonym do routera przez VPN otwórz przeglądarkę i odwiedź [What Is My IP](https://whatismyipaddress.com/){target="_blank"}, aby sprawdzić jego publiczny adres IP.
+
+    Jeśli pokazuje, że adres IP laptopa znajduje się w regionie serwera VPN innej firmy (którym w tej instrukcji jest Ballerup), oznacza to, że kaskadowanie VPN zaczęło działać.
+
+    ![vpn test](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9-ipcheck.png){class="glboxshadow"}
 
 ---
 

@@ -18,9 +18,9 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
 ---
 
-Маршрутизатори GL.iNet мають вбудовану підтримку WireGuard для наведених нижче VPN-провайдерів. За наявності активної підписки введіть службові облікові дані на сторінці **WireGuard Client**, щоб швидко завершити налаштування.
+У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **WireGuard** у верхньому правому куті. v4.7 / v4.8: **VPN** -> **WireGuard Client**
 
-Виберіть провайдера WireGuard нижче, щоб перейти до покрокової інструкції.
+Маршрутизатори GL.iNet мають вбудовану підтримку WireGuard для наведених нижче VPN-провайдерів. Якщо у вас є активна передплата, виберіть свого постачальника VPN нижче, щоб переглянути інструкції.
 
 * [Налаштування AzireVPN](#set-up-azirevpn)
 * [Налаштування Hide.me](#set-up-hideme)
@@ -47,7 +47,7 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
 Або виконайте наведені нижче дії для налаштування AzireVPN через вебпанель адміністрування.
 
-У вебпанелі адміністрування відкрийте **VPN** -> **WireGuard Client** -> **AzireVPN**.
+У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **WireGuard** у верхньому правому куті. Потім натисніть **AzireVPN**.
 
 1. Введіть **Username** і **Password** AzireVPN, які ви використовуєте для входу до AzireVPN, та натисніть **Save and Continue**. Буде створено файли конфігурації для кожного сервера.
 
@@ -55,13 +55,13 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
 2. Встановіть з’єднання.
 
-    Виберіть потрібний сервер і натисніть піктограму з трьома крапками праворуч, щоб розпочати підключення.
+    Натисніть три крапки поруч із потрібним сервером і виберіть **Start**, щоб установити з’єднання.
 
-    ![Підключення до AzireVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn2.png){class="glboxshadow"}
+    ![azirevpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn2-1.png){class="glboxshadow"}
 
     Після встановлення з’єднання біля файлу конфігурації з’явиться зелена крапка.
 
-    ![З’єднання встановлено: AzireVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn3.png){class="glboxshadow"}
+    ![azirevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn2-2.png){class="glboxshadow"}
 
     Відомості про з’єднання VPN також можна переглянути на **VPN Dashboard**.
 
@@ -69,31 +69,37 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
     Натисніть **Update Servers**, щоб отримати актуальний список доступних серверів і уникнути збоїв підключення через технічне обслуговування або вимкнення серверів.
 
-    ![Оновлення серверів AzireVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn5.png){class="glboxshadow"}
+    ![azirevpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn3.png){class="glboxshadow"}
 
-4. Змініть облікові дані або вийдіть з облікового запису.
-
-    Натисніть піктограму шестерні, щоб змінити облікові дані для входу або вийти з облікового запису.
-
-    ![Зміна облікових даних або вихід із AzireVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn6.png){class="glboxshadow"}
-
-5. Поновіть підписку.
+4. Поновіть підписку.
 
     Натисніть **Go Renew**, щоб перейти на офіційний сайт і поновити підписку.
 
-    ![Поновлення підписки AzireVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn7.png){class="glboxshadow"}
+    ![azirevpn go renew](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn4.png){class="glboxshadow"}
 
-6. Видаліть усі файли.
+5. Видалення конфігурацій
 
-    Натисніть **Delete All**, щоб видалити всі файли конфігурації одним натисканням. Також можна вибрати, чи видаляти одночасно приватний і публічний ключі.
+    Натисніть значок шестірні праворуч і виберіть **Delete Configurations**. Виберіть окремі або всі файли конфігурації та натисніть **Delete**.
 
-    ![Видалення конфігурацій AzireVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn8.png){class="glboxshadow"}
+    ![azirevpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn5.png){class="glboxshadow"}
+
+6. Зміна облікових даних
+
+    Натисніть значок шестірні праворуч і виберіть **Modify Authentication Information**. Тут можна змінити дані для входу.
+
+    ![azirevpn edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn6.png){class="glboxshadow"}
+
+7. Вихід з облікового запису
+
+    Натисніть значок шестірні праворуч і виберіть **Logout**. Ви вийдете з облікового запису AzireVPN.
+
+    ![azirevpn logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn7.png){class="glboxshadow"}
 
 ## Налаштування Hide.me {#set-up-hideme}
 
 [Офіційний сайт](https://hide.me/en/){target="_blank"}
 
-У вебпанелі адміністрування відкрийте **VPN** -> **WireGuard Client** -> **Hide.me**.
+У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **WireGuard** у верхньому правому куті. Потім натисніть **Hide.me**.
 
 1. Введіть **Username** і **Password** Hide.me, які ви використовуєте для входу до Hide.me, та натисніть **Save and Continue**. Буде створено файли конфігурації для кожного сервера.
 
@@ -101,13 +107,13 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
 2. Встановіть з’єднання.
 
-    Виберіть потрібний сервер і натисніть піктограму з трьома крапками праворуч, щоб розпочати підключення.
+    Натисніть три крапки поруч із потрібним сервером і виберіть **Start**, щоб установити з’єднання.
 
-    ![Підключення до Hide.me](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme2.png){class="glboxshadow"}
+    ![hideme start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme2-1.png){class="glboxshadow"}
 
     Після встановлення з’єднання біля файлу конфігурації з’явиться зелена крапка.
 
-    ![З’єднання встановлено: Hide.me](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme3.png){class="glboxshadow"}
+    ![hideme connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme2-2.png){class="glboxshadow"}
 
     Відомості про з’єднання VPN також можна переглянути на **VPN Dashboard**.
 
@@ -115,25 +121,31 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
     Натисніть **Update Servers**, щоб отримати актуальний список доступних серверів і уникнути збоїв підключення через технічне обслуговування або вимкнення серверів.
 
-    ![Оновлення серверів Hide.me](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme5.png){class="glboxshadow"}
+    ![hideme update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme3.png){class="glboxshadow"}
 
-4. Змініть облікові дані або вийдіть з облікового запису.
+4. Видалення конфігурацій
 
-    Натисніть піктограму шестерні, щоб змінити облікові дані для входу або вийти з облікового запису.
+    Натисніть значок шестірні праворуч і виберіть **Delete Configurations**. Виберіть окремі або всі файли конфігурації та натисніть **Delete**.
 
-    ![Зміна облікових даних або вихід із Hide.me](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme6.png){class="glboxshadow"}
+    ![hide.me delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme4.png){class="glboxshadow"}
 
-5. Видаліть усі файли.
+5. Зміна облікових даних
 
-    Натисніть **Delete All**, щоб видалити всі файли конфігурації одним натисканням. Також можна вибрати, чи видаляти одночасно приватний і публічний ключі.
+    Натисніть значок шестірні праворуч і виберіть **Modify Authentication Information**. Тут можна змінити дані для входу.
 
-    ![Видалення конфігурацій Hide.me](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme7.png){class="glboxshadow"}
+    ![hideme edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme5.png){class="glboxshadow"}
+
+6. Вихід з облікового запису
+
+    Натисніть значок шестірні праворуч і виберіть **Logout**. Ви вийдете з облікового запису Hide.me.
+
+    ![hide.me logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme6.png){class="glboxshadow"}
 
 ## Налаштування IPVanish {#set-up-ipvanish}
 
 [Офіційний сайт](https://affiliate.ipvanish.com/aff_c?offer_id=1&aff_id=3073){target="_blank"}
 
-У вебпанелі адміністрування відкрийте **VPN** -> **WireGuard Client** -> **IPVanish**.
+У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **WireGuard** у верхньому правому куті. Потім натисніть **IPVanish**.
 
 1. Введіть **Username** і **Password** IPVanish, які ви використовуєте для входу до IPVanish, та натисніть **Save and Continue**. Буде створено файли конфігурації для кожного сервера.
 
@@ -147,13 +159,13 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
 3. Встановіть з’єднання.
 
-    Виберіть потрібний сервер і натисніть піктограму з трьома крапками праворуч, щоб розпочати підключення.
+    Натисніть три крапки поруч із потрібним сервером і виберіть **Start**, щоб установити з’єднання.
 
-    ![Підключення до IPVanish](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish3.png){class="glboxshadow"}
+    ![ipvanish start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish3-1.png){class="glboxshadow"}
 
     Після встановлення з’єднання біля файлу конфігурації з’явиться зелена крапка.
 
-    ![З’єднання встановлено: IPVanish](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish4.png){class="glboxshadow"}
+    ![ipvanish connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish3-2.png){class="glboxshadow"}
 
     Відомості про з’єднання VPN також можна переглянути на **VPN Dashboard**.
 
@@ -161,25 +173,31 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
     Натисніть **Update Servers**, щоб отримати актуальний список доступних серверів і уникнути збоїв підключення через технічне обслуговування або вимкнення серверів.
 
-    ![Оновлення серверів IPVanish](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish6.png){class="glboxshadow"}
+    ![ipvanish update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish4.png){class="glboxshadow"}
 
-5. Змініть облікові дані або вийдіть з облікового запису.
+5. Видалення конфігурацій
 
-    Натисніть піктограму шестерні, щоб змінити облікові дані для входу або вийти з облікового запису.
+    Натисніть значок шестірні праворуч і виберіть **Delete Configurations**. Виберіть окремі або всі файли конфігурації та натисніть **Delete**.
 
-    ![Зміна облікових даних або вихід із IPVanish](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish7.png){class="glboxshadow"}
+    ![ipvanish delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish5.png){class="glboxshadow"}
 
-6. Видаліть усі файли.
+6. Зміна облікових даних
 
-    Натисніть **Delete All**, щоб видалити всі файли конфігурації одним натисканням. Також можна вибрати, чи видаляти одночасно приватний і публічний ключі.
+    Натисніть значок шестірні праворуч і виберіть **Modify Authentication Information**. Тут можна змінити дані для входу.
 
-    ![Видалення конфігурацій IPVanish](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish8.png){class="glboxshadow"}
+    ![ipvanish edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish6.png){class="glboxshadow"}
+
+7. Вихід з облікового запису
+
+    Натисніть значок шестірні праворуч і виберіть **Logout**. Ви вийдете з облікового запису IPVanish.
+
+    ![ipvanish logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish7.png){class="glboxshadow"}
 
 ## Налаштування Mullvad {#set-up-mullvad}
 
 [Mullvad](https://mullvad.net/){target="_blank"} — VPN-сервіс, який допомагає зберігати конфіденційність вашої активності в інтернеті, особи та розташування.
 
-У вебпанелі адміністрування відкрийте **VPN** -> **WireGuard Client** -> **Mullvad**.
+У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **WireGuard** у верхньому правому куті. Потім натисніть **Mullvad**.
 
 1. Введіть **Account** Mullvad (16-значний номер) і натисніть **Save and Continue**. Буде створено файли конфігурації для кожного сервера.
 
@@ -193,13 +211,13 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
 3. Встановіть з’єднання.
 
-    Виберіть потрібний сервер і натисніть піктограму з трьома крапками праворуч, щоб розпочати підключення.
+    Натисніть три крапки поруч із потрібним сервером і виберіть **Start**, щоб установити з’єднання.
 
-    ![Підключення до Mullvad](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad3.png){class="glboxshadow"}
+    ![mullvad start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad3-1.png){class="glboxshadow"}
 
     Після встановлення з’єднання біля файлу конфігурації з’явиться зелена крапка.
 
-    ![З’єднання встановлено: Mullvad](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad4.png){class="glboxshadow"}
+    ![mullvad connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad3-2.png){class="glboxshadow"}
 
     Відомості про з’єднання VPN також можна переглянути на **VPN Dashboard**.
 
@@ -207,25 +225,31 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
     Натисніть **Update Servers**, щоб отримати актуальний список доступних серверів і уникнути збоїв підключення через технічне обслуговування або вимкнення серверів.
 
-    ![Оновлення серверів Mullvad](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad6.png){class="glboxshadow"}
+    ![mullvad update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad4.png){class="glboxshadow"}
 
-5. Змініть облікові дані або вийдіть з облікового запису.
-
-    Натисніть піктограму шестерні, щоб змінити облікові дані для входу або вийти з облікового запису.
-
-    ![Зміна облікових даних або вихід із Mullvad](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad7.png){class="glboxshadow"}
-
-6. Поновіть підписку.
+5. Поновіть підписку.
 
     Натисніть **Go Renew**, щоб перейти на офіційний сайт і поновити підписку.
 
-    ![Поновлення підписки Mullvad](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad8.png){class="glboxshadow"}
+    ![mullvad go renew](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad5.png){class="glboxshadow"}
 
-7. Видаліть усі файли.
+6. Видалення конфігурацій
 
-    Натисніть **Delete All**, щоб видалити всі файли конфігурації одним натисканням. Також можна вибрати, чи видаляти одночасно приватний і публічний ключі.
+    Натисніть значок шестірні праворуч і виберіть **Delete Configurations**. Виберіть окремі або всі файли конфігурації та натисніть **Delete**.
 
-    ![Видалення конфігурацій Mullvad](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad9.png){class="glboxshadow"}
+    ![mullvad delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad6.png){class="glboxshadow"}
+
+7. Зміна облікових даних
+
+    Натисніть значок шестірні праворуч і виберіть **Modify Authentication Information**. Тут можна змінити дані для входу.
+
+    ![mullvad edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad7.png){class="glboxshadow"}
+
+8. Вихід з облікового запису
+
+    Натисніть значок шестірні праворуч і виберіть **Logout**. Ви вийдете з облікового запису Mullvad.
+
+    ![mullvad logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad8.png){class="glboxshadow"}
 
 ## Налаштування NordVPN {#set-up-nordvpn}
 
@@ -253,7 +277,7 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
     ![Токен доступу NordVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nord_token4.png){class="glboxshadow"}
 
-2. Увійдіть у вебпанель адміністрування маршрутизатора та відкрийте **VPN** -> **WireGuard Client** -> **NordVPN**.
+2. У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **WireGuard** у верхньому правому куті. Потім натисніть **NordVPN**.
 
     Введіть **Token** і натисніть **Save and Continue**. Буде створено файли конфігурації для кожного сервера.
 
@@ -267,13 +291,13 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
 4. Встановіть з’єднання.
 
-    Виберіть потрібний сервер і натисніть піктограму з трьома крапками праворуч, щоб розпочати підключення.
+    Натисніть три крапки поруч із потрібним сервером і виберіть **Start**, щоб установити з’єднання.
 
-    ![Підключення до NordVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn3.png){class="glboxshadow"}
+    ![nordvpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn3-1.png){class="glboxshadow"}
 
     Після встановлення з’єднання біля файлу конфігурації з’явиться зелена крапка.
 
-    ![З’єднання встановлено: NordVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn4.png){class="glboxshadow"}
+    ![nordvpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn3-2.png){class="glboxshadow"}
 
     Відомості про з’єднання VPN також можна переглянути на **VPN Dashboard**.
 
@@ -281,25 +305,31 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
     Натисніть **Update Servers**, щоб отримати актуальний список доступних серверів і уникнути збоїв підключення через технічне обслуговування або вимкнення серверів.
 
-    ![Оновлення серверів NordVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn6.png){class="glboxshadow"}
+    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn4.png){class="glboxshadow"}
 
-6. Змініть облікові дані або вийдіть з облікового запису.
+6. Видалення конфігурацій
 
-    Натисніть піктограму шестерні, щоб змінити облікові дані для входу або вийти з облікового запису.
+    Натисніть значок шестірні праворуч і виберіть **Delete Configurations**. Виберіть окремі або всі файли конфігурації та натисніть **Delete**.
 
-    ![Зміна облікових даних або вихід із NordVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn7.png){class="glboxshadow"}
+    ![nordvpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn5.png){class="glboxshadow"}
 
-7. Видаліть усі файли.
+7. Зміна облікових даних
 
-    Натисніть **Delete All**, щоб видалити всі файли конфігурації одним натисканням. Також можна вибрати, чи видаляти одночасно приватний і публічний ключі.
+    Натисніть значок шестірні праворуч і виберіть **Modify Authentication Information**. Тут можна оновити токен NordVPN.
 
-    ![Видалення конфігурацій NordVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn8.png){class="glboxshadow"}
+    ![nordvpn edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn6.png){class="glboxshadow"}
+
+8. Вихід з облікового запису
+
+    Натисніть значок шестірні праворуч і виберіть **Logout**. Ви вийдете з облікового запису NordVPN.
+
+    ![nordvpn logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn7.png){class="glboxshadow"}
 
 ## Налаштування PIA (Private Internet Access) {#set-up-pia-private-internet-access}
 
 [Офіційний сайт](https://privateinternetaccess.com/offer/GLiNET_71dx4t8bl){target="_blank"}
 
-У вебпанелі адміністрування відкрийте **VPN** -> **WireGuard Client** -> **PIA**.
+У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **WireGuard** у верхньому правому куті. Потім натисніть **PIA**.
 
 1. Введіть **Username** і **Password** PIA, які ви використовуєте для входу до PIA, та натисніть **Save and Continue**. Буде створено файли конфігурації для кожного сервера.
 
@@ -313,13 +343,13 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
 3. Встановіть з’єднання.
 
-    Виберіть потрібний сервер і натисніть піктограму з трьома крапками праворуч, щоб розпочати підключення.
+    Натисніть три крапки поруч із потрібним сервером і виберіть **Start**, щоб установити з’єднання.
 
-    ![Підключення до PIA](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia3.png){class="glboxshadow"}
+    ![pia start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia3-1.png){class="glboxshadow"}
 
     Після встановлення з’єднання біля файлу конфігурації з’явиться зелена крапка.
 
-    ![З’єднання встановлено: PIA](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia4.png){class="glboxshadow"}
+    ![pia connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia3-2.png){class="glboxshadow"}
 
     Відомості про з’єднання VPN також можна переглянути на **VPN Dashboard**.
 
@@ -327,19 +357,25 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
     Натисніть **Update Servers**, щоб отримати актуальний список доступних серверів і уникнути збоїв підключення через технічне обслуговування або вимкнення серверів.
 
-    ![Оновлення серверів PIA](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia6.png){class="glboxshadow"}
+    ![pia update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia4.png){class="glboxshadow"}
 
-5. Змініть облікові дані або вийдіть з облікового запису.
+5. Видалення конфігурацій
 
-    Натисніть піктограму шестерні, щоб змінити облікові дані для входу або вийти з облікового запису.
+    Натисніть значок шестірні праворуч і виберіть **Delete Configurations**. Виберіть окремі або всі файли конфігурації та натисніть **Delete**.
 
-    ![Зміна облікових даних або вихід із PIA](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia7.png){class="glboxshadow"}
+    ![pia delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia5.png){class="glboxshadow"}
 
-6. Видаліть усі файли.
+6. Зміна облікових даних
 
-    Натисніть **Delete All**, щоб видалити всі файли конфігурації одним натисканням. Також можна вибрати, чи видаляти одночасно приватний і публічний ключі.
+    Натисніть значок шестірні праворуч і виберіть **Modify Authentication Information**. Тут можна змінити дані для входу.
 
-    ![Видалення конфігурацій PIA](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia8.png){class="glboxshadow"}
+    ![pia edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia6.png){class="glboxshadow"}
+
+7. Вихід з облікового запису
+
+    Натисніть значок шестірні праворуч і виберіть **Logout**. Ви вийдете з облікового запису PIA.
+
+    ![pia logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia7.png){class="glboxshadow"}
 
 ## Налаштування PureVPN {#set-up-purevpn}
 
@@ -355,7 +391,7 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
     ![Облікові дані PureVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn_credentials.png){class="glboxshadow"}
 
-2. Увійдіть у вебпанель адміністрування маршрутизатора та відкрийте **VPN** -> **WireGuard Client** -> **PureVPN**.
+2. У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **WireGuard** у верхньому правому куті. Потім натисніть **PureVPN**.
 
     Введіть скопійовані **Username** і **Password** та натисніть **Save and Continue**.
 
@@ -367,13 +403,13 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
 3. Встановіть з’єднання.
 
-    Виберіть потрібний сервер і натисніть піктограму з трьома крапками праворуч, щоб розпочати підключення.
+    Натисніть три крапки поруч із потрібним сервером і виберіть **Start**, щоб установити з’єднання.
 
-    ![Підключення до PureVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn3.png){class="glboxshadow"}
+    ![purevpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn3-1.png){class="glboxshadow"}
 
     Після встановлення з’єднання біля файлу конфігурації з’явиться зелена крапка.
 
-    ![З’єднання встановлено: PureVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn4.png){class="glboxshadow"}
+    ![purevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn3-2.png){class="glboxshadow"}
 
     Відомості про з’єднання VPN також можна переглянути на **VPN Dashboard**.
 
@@ -381,25 +417,31 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
     Натисніть **Update Servers**, щоб отримати актуальний список доступних серверів і уникнути збоїв підключення через технічне обслуговування або вимкнення серверів.
 
-    ![Оновлення серверів PureVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn6.png){class="glboxshadow"}
+    ![purevpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn4.png){class="glboxshadow"}
 
-5. Змініть облікові дані або вийдіть з облікового запису.
+5. Видалення конфігурацій
 
-    Натисніть піктограму шестерні, щоб змінити облікові дані для входу або вийти з облікового запису.
+    Натисніть значок шестірні праворуч і виберіть **Delete Configurations**. Виберіть окремі або всі файли конфігурації та натисніть **Delete**.
 
-    ![Зміна облікових даних або вихід із PureVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn7.png){class="glboxshadow"}
+    ![purevpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn5.png){class="glboxshadow"}
 
-6. Видаліть усі файли.
+6. Зміна облікових даних
 
-    Натисніть **Delete All**, щоб видалити всі файли конфігурації одним натисканням. Також можна вибрати, чи видаляти одночасно приватний і публічний ключі.
+    Натисніть значок шестірні праворуч і виберіть **Modify Authentication Information**. Тут можна змінити дані для входу.
 
-    ![Видалення конфігурацій PureVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn8.png){class="glboxshadow"}
+    ![purevpn edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn6.png){class="glboxshadow"}
+
+7. Вихід з облікового запису
+
+    Натисніть значок шестірні праворуч і виберіть **Logout**. Ви вийдете з облікового запису PureVPN.
+
+    ![purevpn logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn7.png){class="glboxshadow"}
 
 ## Налаштування Surfshark {#set-up-surfshark}
 
 [Офіційний сайт](https://get.surfshark.net/aff_c?offer_id=926&aff_id=1400){target="_blank"}
 
-У вебпанелі адміністрування відкрийте **VPN** -> **WireGuard Client** -> **Surfshark**.
+У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **WireGuard** у верхньому правому куті. Потім натисніть **Surfshark**.
 
 1. Введіть **Username** і **Password** Surfshark, які ви використовуєте для входу до Surfshark, та натисніть **Save and Continue**. Буде створено файли конфігурації для кожного сервера.
 
@@ -413,13 +455,13 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
 3. Встановіть з’єднання.
 
-    Виберіть потрібний сервер і натисніть піктограму з трьома крапками праворуч, щоб розпочати підключення.
+    Натисніть три крапки поруч із потрібним сервером і виберіть **Start**, щоб установити з’єднання.
 
-    ![Підключення до Surfshark](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark3.png){class="glboxshadow"}
+    ![surfshark start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark3-1.png){class="glboxshadow"}
 
     Після встановлення з’єднання біля файлу конфігурації з’явиться зелена крапка.
 
-    ![З’єднання встановлено: Surfshark](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark4.png){class="glboxshadow"}
+    ![surfshark connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark3-2.png){class="glboxshadow"}
 
     Відомості про з’єднання VPN також можна переглянути на **VPN Dashboard**.
 
@@ -427,31 +469,37 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
     Натисніть **Update Servers**, щоб отримати актуальний список доступних серверів і уникнути збоїв підключення через технічне обслуговування або вимкнення серверів.
 
-    ![Оновлення серверів Surfshark](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark6.png){class="glboxshadow"}
+    ![surfshark update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark4.png){class="glboxshadow"}
 
-5. Змініть облікові дані або вийдіть з облікового запису.
+5. Оновіть публічний ключ.
 
-    Натисніть піктограму шестерні, щоб змінити облікові дані для входу або вийти з облікового запису.
+    Якщо не вдається підключитися до сервера VPN, натисніть **Refresh**, щоб оновити відкритий ключ.
 
-    ![Зміна облікових даних або вихід із Surfshark](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark7.png){class="glboxshadow"}
+    ![surfshark refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark5.png){class="glboxshadow"}
 
-6. Оновіть публічний ключ.
+6. Видалення конфігурацій
 
-    Натисніть **Refresh**, щоб оновити публічний ключ, якщо не вдається підключитися до сервера VPN.
+    Натисніть значок шестірні праворуч і виберіть **Delete Configurations**. Виберіть окремі або всі файли конфігурації та натисніть **Delete**.
 
-    ![Оновлення публічного ключа Surfshark](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark8.png){class="glboxshadow"}
+    ![surfshark delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark6.png){class="glboxshadow"}
 
-7. Видаліть усі файли.
+7. Зміна облікових даних
 
-    Натисніть **Delete All**, щоб видалити всі файли конфігурації одним натисканням. Також можна вибрати, чи видаляти одночасно приватний і публічний ключі.
+    Натисніть значок шестірні праворуч і виберіть **Modify Authentication Information**. Тут можна змінити дані для входу.
 
-    ![Видалення конфігурацій Surfshark](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark9.png){class="glboxshadow"}
+    ![surfshark edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark7.png){class="glboxshadow"}
+
+8. Вихід з облікового запису
+
+    Натисніть значок шестірні праворуч і виберіть **Logout**. Ви вийдете з облікового запису Surfshark.
+
+    ![surfshark logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark8.png){class="glboxshadow"}
 
 ## Налаштування Windscribe {#set-up-windscribe}
 
 [Офіційний сайт](https://windscribe.com/yo/1u2h9ndl){target="_blank"}
 
-У вебпанелі адміністрування відкрийте **VPN** -> **WireGuard Client** -> **Windscribe**.
+У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **WireGuard** у верхньому правому куті. Потім натисніть **Windscribe**.
 
 1. Введіть **Username** і **Password** Windscribe, які ви використовуєте для входу до Windscribe, та натисніть **Save and Continue**. Буде створено файли конфігурації для кожного сервера.
 
@@ -461,21 +509,21 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
     Виберіть сервери, до яких потрібно підключитися, та натисніть **Apply**.
 
-    ![Вибір серверів Windscribe](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe2.png){class="glboxshadow"}
+    ![windscribe select servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe2-1.png){class="glboxshadow"}
 
     Відобразиться список файлів конфігурації для вибраного сервера.
 
-    ![Файли конфігурації Windscribe](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe3.png){class="glboxshadow"}
+    ![windscribe config files](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe2-2.png){class="glboxshadow"}
 
 3. Встановіть з’єднання.
 
-    Виберіть потрібний сервер і натисніть піктограму з трьома крапками праворуч, щоб розпочати підключення.
+    Натисніть три крапки поруч із потрібним сервером і виберіть **Start**, щоб установити з’єднання.
 
-    ![Підключення до Windscribe](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe4.png){class="glboxshadow"}
+    ![windscribe start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe3-1.png){class="glboxshadow"}
 
     Після встановлення з’єднання біля файлу конфігурації з’явиться зелена крапка.
 
-    ![З’єднання встановлено: Windscribe](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe5.png){class="glboxshadow"}
+    ![windscribe connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe3-2.png){class="glboxshadow"}
 
     Відомості про з’єднання VPN також можна переглянути на **VPN Dashboard**.
 
@@ -483,25 +531,31 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
     Натисніть **Update Servers**, щоб отримати актуальний список доступних серверів і уникнути збоїв підключення через технічне обслуговування або вимкнення серверів.
 
-    ![Оновлення серверів Windscribe](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe7.png){class="glboxshadow"}
+    ![windscribe update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe4.png){class="glboxshadow"}
 
-5. Змініть облікові дані або вийдіть з облікового запису.
+5. Оновіть публічний ключ.
 
-    Натисніть піктограму шестерні, щоб змінити облікові дані для входу або вийти з облікового запису.
+    Якщо не вдається підключитися до сервера VPN, натисніть **Refresh**, щоб оновити відкритий ключ.
 
-    ![Зміна облікових даних або вихід із Windscribe](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe8.png){class="glboxshadow"}
+    ![windscribe refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe5.png){class="glboxshadow"}
 
-6. Оновіть публічний ключ.
+6. Видалення конфігурацій
 
-    Натисніть **Refresh**, щоб оновити публічний ключ, якщо не вдається підключитися до сервера VPN.
+    Натисніть значок шестірні праворуч і виберіть **Delete Configurations**. Виберіть окремі або всі файли конфігурації та натисніть **Delete**.
 
-    ![Оновлення публічного ключа Windscribe](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe9.png){class="glboxshadow"}
+    ![windscribe delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe6.png){class="glboxshadow"}
 
-7. Видаліть усі файли.
+7. Зміна облікових даних
 
-    Натисніть **Delete All**, щоб видалити всі файли конфігурації одним натисканням. Також можна вибрати, чи видаляти одночасно приватний і публічний ключі.
+    Натисніть значок шестірні праворуч і виберіть **Modify Authentication Information**. Тут можна змінити дані для входу.
 
-    ![Видалення конфігурацій Windscribe](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe10.png){class="glboxshadow"}
+    ![windscribe edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe7.png){class="glboxshadow"}
+
+8. Вихід з облікового запису
+
+    Натисніть значок шестірні праворуч і виберіть **Logout**. Ви вийдете з облікового запису Windscribe.
+
+    ![windscribe logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe8.png){class="glboxshadow"}
 
 ## Налаштування X-VPN {#set-up-x-vpn}
 
@@ -523,7 +577,7 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
     ![Створення токена X-VPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_xvpn/xvpn3.png){class="glboxshadow"}
 
-2. Увійдіть у вебпанель адміністрування маршрутизатора GL.iNet та відкрийте **VPN** -> **VPN Client Profile**. Натисніть **X-VPN**.
+2. У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **WireGuard** у верхньому правому куті. Потім натисніть **X-VPN**.
 
     ![Введення токена X-VPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_xvpn/xvpn4.png){class="glboxshadow"}
 
@@ -541,7 +595,7 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
 4. Встановіть з’єднання.
 
-    Виберіть потрібний сервер і натисніть піктограму з трьома крапками праворуч, щоб розпочати підключення.
+    Натисніть три крапки поруч із потрібним сервером і виберіть **Start**, щоб установити з’єднання.
 
     ![Підключення до X-VPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_xvpn/xvpn8.png){class="glboxshadow"}
 
@@ -587,7 +641,7 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
 Якщо ви підписані на іншого провайдера WireGuard, завантажте файл конфігурації з його сайту та виконайте наведені нижче дії. Як отримати файл конфігурації, описано в [цій інструкції](../tutorials/how_to_get_configuration_files_from_wireguard_service_providers.md). Також можна звернутися до служби підтримки провайдера.
 
-У вебпанелі адміністрування відкрийте **VPN** -> **WireGuard Client**.
+У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **WireGuard** у верхньому правому куті. v4.7 / v4.8: **VPN** -> **WireGuard Client**
 
 1. Натисніть **Add Manually**.
 

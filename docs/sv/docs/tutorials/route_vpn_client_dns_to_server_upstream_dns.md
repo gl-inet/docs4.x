@@ -22,7 +22,7 @@ Om du däremot har driftsatt en egen DNS-server (IP-adress `192.168.1.13`) på d
 
     ![manual dns](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/manual_dns.png){class="glboxshadow"}
 
-2. Gå till **VPN** -> **WireGuard Server** -> fliken **Configuration** och anteckna IPv4-adressen. Den är vanligtvis `10.0.0.1/24` eller `10.1.0.1/24`, beroende på modell och firmwareversion.
+2. Gå till **VPN** -> **WireGuard Server** -> fliken **Configuration** och anteckna IPv4-adressen. Den är vanligtvis `10.0.0.1/24` eller `10.1.0.1/24`, beroende på modell och firmwareversion. Anteckna IP-adressen utan prefixlängd för steg 4, t.ex. `10.0.0.1`.
 
     ![server ip](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/server_ip.png){class="glboxshadow"}
 
@@ -40,15 +40,19 @@ Om du däremot har driftsatt en egen DNS-server (IP-adress `192.168.1.13`) på d
 
     ![start server](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/start_server.png){class="glboxshadow"}
 
-6. Logga in på webb­administrationspanelen för Slate 7 och gå till **VPN** -> **WireGuard Client**.
+6. Slate 7: Från och med firmware v4.9: Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **WireGuard** uppe till höger. För firmware v4.8 och tidigare går du till **VPN** -> **WireGuard Client**.
 
     Klicka på **Add Manually** och ladda upp den redigerade profilen.
 
     ![upload config](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/upload_config.png){class="glboxshadow"}
 
-7. Klicka på ikonen med tre punkter för att starta VPN-anslutningen. När statusindikatorn blir grön har VPN-anslutningen upprättats.
+7. Klicka på de tre punkterna och välj **Start** för att ansluta.
 
     ![start client](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/start_client.png){class="glboxshadow"}
+
+    Vänta ungefär en minut. När statusindikatorn blir grön är VPN-anslutningen upprättad.
+
+    ![wireguard client connected](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/wg_client_connected.png){class="glboxshadow"}
 
 ## Verifiera DNS-upplösningen {#verify-dns-resolution}
 

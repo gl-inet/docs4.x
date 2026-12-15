@@ -7,6 +7,11 @@ Udostępnianie połączenia sieciowego ze smartfona do routera za pomocą kabla 
 - Niektórzy operatorzy komórkowi ograniczają tethering lub pobierają za niego dodatkowe opłaty. Zalecamy sprawdzić to u swojego operatora.
 
 - Jeśli łączysz router z Internetem za pomocą modemu USB (brak w zestawie), przejdź do **INTERNET** -> **Tethering** w przypadku modemu typu host-less lub do **INTERNET** -> **Cellular** w przypadku urządzenia w trybie standardowego modemu USB. Zobacz [instrukcję konfiguracji modemu USB](./internet_cellular_v4.10.md#non-cellular-routers).
+- Użyj zasilacza dołączonego do routera, jeśli jest w zestawie. W przeciwnym razie użyj zasilacza o napięciu zgodnym z napięciem wejściowym routera i prądzie znamionowym co najmniej równym wymaganemu. W przypadku cylindrycznego wtyku DC muszą się też zgadzać wymiary i polaryzacja. W przeciwnym razie port USB może nie zapewnić wystarczającego zasilania. Udostępnianie internetu przez USB może nie działać lub połączenie może zostać przerwane.
+
+## Konfiguracja {#setup}
+
+Wybierz poniżej instrukcje dla swojego systemu operacyjnego.
 
 === "iPhone"
 
@@ -70,24 +75,14 @@ Udostępnianie połączenia sieciowego ze smartfona do routera za pomocą kabla 
 
     Oficjalną dokumentację Androida znajdziesz tutaj: [Share a mobile connection by hotspot or tethering on Android](https://support.google.com/android/answer/9059108?hl=en#zippy=%2Ctether-by-usb-cable){target="_blank"}
 
-## Ostrzeżenie {#warning}
-
-Gdy dostęp do Internetu nie jest dostępny, zostanie wyświetlone odpowiednie ostrzeżenie:
-
-**"The interface is connected, but the Internet can't be accessed."**
-
-Rozwiązania:
-
-1. Sprawdź, czy smartfon ma dostęp do Internetu.
-
-2. Przejdź na stronę [Multi-WAN](multi-wan.md), aby sprawdzić, czy dostęp do Internetu jest możliwy.
-
 ## Rozwiązywanie problemów {#troubleshooting}
+
+Jeśli pojawi się komunikat "The interface is connected, but the Internet can't be accessed", sprawdź urządzenie i upewnij się, że smartfon ma dostęp do internetu.
 
 Jeśli połączenie się nie powiedzie, wypróbuj poniższe kroki:
 
-- Użyj oryginalnego zasilacza routera.
-- Odłącz kabel USB i podłącz go ponownie.
+- Użyj zasilacza dołączonego do routera, jeśli jest w zestawie. W przeciwnym razie użyj zasilacza o napięciu zgodnym z napięciem wejściowym routera i prądzie znamionowym co najmniej równym wymaganemu. W przypadku cylindrycznego wtyku DC muszą się też zgadzać wymiary i polaryzacja. W przeciwnym razie port USB może nie zapewnić wystarczającego zasilania. Udostępnianie internetu przez USB może nie działać lub połączenie może zostać przerwane.
+- Odłącz i ponownie podłącz kabel USB, a następnie spróbuj ponownie.
 - Użyj innego kabla USB. Upewnij się, że obsługuje przesył danych, a nie tylko ładowanie.
 - Kilka razy wyłącz i włącz opcję "USB Tethering" (na telefonie z Androidem).
 - Kilka razy wyłącz i włącz opcję "Allow Others to Join" (na iPhonie).

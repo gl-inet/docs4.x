@@ -33,9 +33,11 @@ Les étapes suivantes s'appliquent aux modèles dotés d'un modem cellulaire int
 
 Nous prenons ici le **GL-AXT1800 (Slate AX)** avec un modem USB externe comme exemple.
 
-Nous vous recommandons d'éteindre d'abord le routeur. Insérez une carte SIM préactivée dans le modem USB, puis branchez le modem sur le port USB du routeur. Ensuite, rallumez le routeur.
+**Avant de commencer** :
 
-Si vous branchez le modem USB après le démarrage du routeur, le panneau d'administration web peut ne pas se mettre à jour automatiquement. Dans ce cas, actualisez la page ou redémarrez le routeur.
+1. Utilisez l’adaptateur secteur fourni avec le routeur, le cas échéant. Sinon, choisissez un adaptateur dont la tension correspond à la tension d’entrée indiquée et dont l’intensité nominale est au moins égale à celle requise. Pour une fiche cylindrique CC, la taille et la polarité doivent aussi correspondre. Sinon, le port USB risque de ne pas fournir assez de courant. La connexion du modem USB peut alors échouer ou devenir instable.
+
+2. Nous vous recommandons d'éteindre d'abord le routeur, d'insérer une carte SIM préactivée dans le modem USB, de brancher le modem sur le port USB du routeur, puis de rallumer le routeur. Si vous branchez le modem USB après le démarrage du routeur, le panneau d'administration web peut ne pas se mettre à jour automatiquement. Dans ce cas, actualisez la page ou redémarrez le routeur.
 
 ### Configuration automatique {#auto-setup}
 

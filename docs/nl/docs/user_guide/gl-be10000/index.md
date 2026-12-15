@@ -29,8 +29,8 @@ Bekijk hieronder de uitpakvideo van Slate 7 Pro.
 | Schermweergave                    | Beschrijving         |
 | :-------------------------------- | :------------------ |
 | ![booting](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be10000/touchscreen/power_on.png){width="500"} | Opstarten |
-| ![set up admin password](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be10000/touchscreen/set_admin.png){width="400"} | Beheerderswachtwoord instellen |
-| ![set up wifi](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be10000/touchscreen/set_wifi.png){width="400"} | Wi-Fi instellen |
+| ![set admin password](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be10000/touchscreen/set_admin.png){width="400"} | Beheerderswachtwoord instellen |
+| ![set Wi-Fi](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be10000/touchscreen/set_wifi.png){width="400"} | Wi-Fi instellen |
 | ![home](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be10000/touchscreen/home.png){width="400"} | Startscherm<br>**Links**: systeemtijd, netwerksnelheid en snelkoppelingen voor Wi-Fi, Clients, VPN en andere functies.<br>**Rechts**: vier verbindingsmodi: Ethernet, Repeater, Tethering en Cellular |
 | ![internet](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be10000/touchscreen/internet.png){width="400"} | Netwerkstatus<br>**Blauw**: actief/verbonden met internet<br>**Geel**: verbinding maken/netwerkstoring<br>**Wit**: inactieve verbinding
 

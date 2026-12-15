@@ -36,7 +36,7 @@ VPN Cascading wird in manchen Zusammenhängen auch als „Double VPN“ bezeichn
 
 5. VPN Cascading ist nun aktiviert. Geräte, die per VPN mit Ihrem Router verbunden sind, greifen jetzt über den VPN-Dienst des Drittanbieters auf das Internet zu, statt über das ISP-Netzwerk des Routers.
 
-### Für Firmware v4.8 und höher {#for-firmware-v48-and-higher}
+### Für Firmware v4.8 {#for-firmware-v48}
 
 1. Richten Sie Ihren Router zunächst als VPN-Server ein. Für höhere Geschwindigkeiten wird das WireGuard-Protokoll empfohlen. Weitere Informationen finden Sie unter [diesem Link](../interface_guide/wireguard_server.md){target="_blank"}.
 
@@ -89,6 +89,64 @@ VPN Cascading wird in manchen Zusammenhängen auch als „Double VPN“ bezeichn
     Wenn dort angezeigt wird, dass sich die IP-Adresse des Laptops in der Region des VPN-Servers des Drittanbieters befindet (in dieser Anleitung Buenos Aires), zeigt dies, dass VPN Cascading wirksam ist.
 
     ![vpn test](https://static.gl-inet.com/docs/router/de/4/tutorials/vpn_cascading/4.8-ipcheck.png){class="glboxshadow"}
+
+### Für Firmware v4.9 und höher {#for-firmware-v49-and-later}
+
+1. Richten Sie Ihren Router zunächst als VPN-Server ein. Für höhere Geschwindigkeiten wird das WireGuard-Protokoll empfohlen. Weitere Informationen finden Sie unter [diesem Link](../interface_guide/wireguard_server.md){target="_blank"}.
+
+2. Exportieren Sie eine Konfigurationsdatei von Ihrem Router und laden Sie sie auf ein Client-Gerät hoch, das sich per VPN mit dem Router verbinden soll.
+
+3. Richten Sie Ihren Router als VPN-Client ein und verbinden Sie ihn mit einem VPN-Dienst eines Drittanbieters. Für höhere Geschwindigkeiten wird das WireGuard-Protokoll empfohlen. Weitere Informationen finden Sie unter [diesem Link](https://docs.gl-inet.com/router/en/4/interface_guide/wireguard_client/).
+
+4. Nach dem Verbindungsaufbau zeigt das **VPN Dashboard** Folgendes an.
+
+    Mit den Standardeinstellungen **All Clients** und **All Targets** ist VPN Cascading automatisch aktiv. Geräte, die per VPN mit Ihrem Router verbunden sind, greifen dann über den VPN-Dienst des Drittanbieters auf das Internet zu, statt über das ISP-Netzwerk des Routers.
+
+    ![4.9 vpn dashboard](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9-vpn-dashboard.png){class="glboxshadow"}
+
+    So passen Sie die Tunnelregeln für VPN Cascading an.
+
+    ??? "VPN-Tunnel einrichten"
+
+        Klicken Sie im VPN Dashboard auf **Add VPN Tunnel**. Rechts öffnet sich der Assistent.
+
+        ![add vpn tunnel](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/add_vpn_tunnel.png){class="glboxshadow"}
+
+        Wählen Sie ein oder mehrere Profile aus, passen Sie rechts bei Bedarf die Priorität an und klicken Sie auf **Next**.
+
+        ![select profile](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/select_profile.png){class="glboxshadow" width=650}
+
+        Wählen Sie die Datenverkehrsquelle aus, auf die diese Regel angewendet werden soll. Um VPN Cascading zu aktivieren, wählen Sie **All Clients**, oder wählen Sie **Specified Connection Types** und anschließend **WireGuard Server**.
+
+        - **All Clients**: Dazu gehören alle LAN-Geräte, Geräte von Drop-in Gateway, Geräte aus dem Gastnetzwerk und Geräte, die per VPN mit Ihrem Router verbunden sind.
+
+            Wenn der Datenverkehr aller Geräte derselben Tunnelregel folgen soll, wählen Sie **All Clients** und klicken Sie auf **Next**.
+
+            ![all clients](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9_all_clients.png){class="glboxshadow" width=650}
+
+        - **Specified Connection Types**: Damit können Sie festlegen, dass Geräte, die über eine bestimmte Methode mit dem Router verbunden sind (z. B. per VPN), dieser Tunnelregel folgen.
+
+            Wenn die VPN-Clients Ihres Routers einer anderen Regel als andere Geräte folgen sollen, wählen Sie **WireGuard Server** und klicken Sie auf **Next**.
+
+            ![specified connection types](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9_specified_connection_types.png){class="glboxshadow" width=650}
+
+        Wählen Sie das gewünschte Ziel und klicken Sie auf **Apply**.
+
+        ![select target destination](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9_select_target_destination.png){class="glboxshadow" width=650}
+
+        Beispiel für eine Tunnelregel
+
+        ![4.9 vpn dashboard](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9-vpn-dashboard.png){class="glboxshadow"}
+
+    Aktivieren Sie den neuen Tunnel im VPN Dashboard. Nach dem Verbindungsaufbau läuft der passende Datenverkehr über den VPN-Dienst des Drittanbieters.
+
+    **Hinweis**: Bei mehreren aktiven Tunneln muss dieser Tunnel eine höhere Priorität als andere Tunnel mit überlappenden Regeln haben.
+
+5. Stellen Sie sicher, dass die Zielregel des Tunnels `whatismyipaddress.com` einschließt. **Verbindungstest**: Öffnen Sie auf einem Laptop, der per VPN mit dem Router verbunden ist, einen Browser und rufen Sie [What Is My IP](https://whatismyipaddress.com/){target="_blank"} auf, um die öffentliche IP-Adresse zu prüfen.
+
+    Wenn dort angezeigt wird, dass sich die IP-Adresse des Laptops in der Region des VPN-Servers des Drittanbieters befindet (in dieser Anleitung Ballerup), zeigt dies, dass VPN Cascading wirksam ist.
+
+    ![vpn test](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9-ipcheck.png){class="glboxshadow"}
 
 ---
 

@@ -16,7 +16,7 @@ Konfigurera via webbadministrationspanelen eller [mobilappen](../faq/mobile_app.
 
 ---
 
-In the web Admin Panel, navigate to **VPN** -> **OpenVPN Client**.
+Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **OpenVPN** uppe till höger. För firmware v4.8 och tidigare går du till **VPN** -> **OpenVPN Client**.
 
 Med NordVPN klickar du på **NordVPN** och loggar in. Annars klickar du på **Add Manually** och laddar upp filer.
 
@@ -40,13 +40,13 @@ NordVPN-snabbkonfiguration är integrerad i GL.iNet. Ange tjänstuppgifterna fr�
 
     ![nordvpn service credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nord_service_credentials.jpg){class="glboxshadow"}
 
-2. Logga in och öppna **VPN** -> **OpenVPN Client** -> **NordVPN**.
+2. Från och med firmware v4.9: Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **OpenVPN** uppe till höger. För firmware v4.8 och tidigare går du till **VPN** -> **OpenVPN Client**. Klicka sedan på **NordVPN**.
 
     Ange **service credentials** från steg 1, **INTE** kontots e-post och lösenord, och klicka på **Save and Continue**.
 
     ![input nordvpn service credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn1.png){class="glboxshadow"}
 
-3. Välj protokoll, maximalt antal servrar per plats och platser och klicka på **Apply**.
+3. Välj protokoll, högsta antal servrar per plats och platser. Kontrollera valet med **Show only selected item** och klicka på **Apply**.
 
     ![select nordvpn servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn2.png){class="glboxshadow"}
 
@@ -70,19 +70,29 @@ NordVPN-snabbkonfiguration är integrerad i GL.iNet. Ange tjänstuppgifterna fr�
 
     Klicka på **Update Servers** för aktuell serverlista.
 
-    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn7.png){class="glboxshadow"}
+    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn6.png){class="glboxshadow"}
 
-7. Edit credentials.
+7. Ta bort konfigurationer
 
-    Klicka på kugghjulet för att ändra inloggningsuppgifterna.
+    Klicka på kugghjulet till höger och välj **Delete Configurations**. Markera några eller alla konfigurationsfiler och klicka på **Delete**.
 
-    ![nordvpn edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8.png){class="glboxshadow"}
+    ![nordvpn delete all](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn7.png){class="glboxshadow"}
 
-8. Delete all files.
+8. Ändra inloggningsuppgifter
 
-    Klicka på **Delete All** för att radera alla konfigurationsfiler.
+    Klicka på kugghjulet till höger och välj **Modify Authentication Information**.
 
-    ![nordvpn delete all](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn9.png){class="glboxshadow"}
+    ![nordvpn edit credentials 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-1.png){class="glboxshadow"}
+
+    Här kan du ändra dina inloggningsuppgifter.
+
+    ![nordvpn edit credentials 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-2.png){class="glboxshadow"}
+
+9. Logga ut
+
+    Klicka på kugghjulet till höger och välj **Logout**. Du loggas då ut från ditt konto hos NordVPN.
+
+    ![logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/logout.png){class="glboxshadow"}
 
 ## Set Up OpenVPN Client Manually (for other providers) {#set-up-openvpn-client-manually-for-other-providers}
 
@@ -90,9 +100,9 @@ Om leverantören inte är integrerad hämtar du konfigurationsfilen från dess w
 
 In the following steps, we will use [PIA (Private Internet Access)](https://privateinternetaccess.com/offer/GLiNET_71dx4t8bl){target="_blank"} as an example.
 
-1. Download a configuration file from Private Internet Access official website.
+1. Ladda ner en konfigurationsfil från PIA:s officiella webbplats.
 
-2. Logga in, öppna VPN -> OpenVPN Client och klicka på **Add Manually**.
+2. Från och med firmware v4.9: Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **OpenVPN** uppe till höger. För firmware v4.8 och tidigare går du till **VPN** -> **OpenVPN Client**. Klicka sedan på **Add Manually**.
 
     ![add manually](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/manual1.png){class="glboxshadow"}
 

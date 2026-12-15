@@ -89,7 +89,11 @@ In diesem Szenario werden zwei GL.iNet-Router verwendet, um über das AmneziaWG-
 
 3. Konfigurationsdatei hochladen.
 
-    Navigieren Sie in der linken Seitenleiste zu **VPN** > **WireGuard Client**. Fügen Sie eine neue Gruppe hinzu und vergeben Sie einen aussagekräftigen Namen (z. B. Heimrouter).
+    Öffnen Sie im Web-Admin-Panel **VPN** -> **VPN Client Profile** und wählen Sie oben rechts die Registerkarte **WireGuard**. Klicken Sie dann auf **Add Manually**.
+
+    ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/add-manually.png){class="glboxshadow"}
+
+    Links erscheint eine neue Gruppe. Geben Sie ihr einen aussagekräftigen Namen (z. B. Home Router).
 
     ![client add a group](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/client_add_group.png){class="glboxshadow"}
 
@@ -169,7 +173,11 @@ Nehmen Sie StarVPN als Beispiel.
 
 3. Konfigurationsdatei hochladen.
 
-    Navigieren Sie in der linken Seitenleiste zu **VPN** > **WireGuard Client**. Fügen Sie eine neue Gruppe hinzu und vergeben Sie einen aussagekräftigen Namen (z. B. AmneziaVPN).
+    Öffnen Sie im Web-Admin-Panel **VPN** -> **VPN Client Profile** und wählen Sie oben rechts die Registerkarte **WireGuard**. Klicken Sie dann auf **Add Manually**.
+
+    ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/add-manually.png){class="glboxshadow"}
+
+    Links erscheint eine neue Gruppe. Geben Sie ihr einen aussagekräftigen Namen (z. B. AmneziaVPN).
 
     ![client amnezia add a group](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/client_amnezia_add_group.png){class="glboxshadow"}
 

@@ -295,13 +295,19 @@ Klik rechtsboven op het tandwielpictogram en selecteer **AT Command**.
 
 Routers zonder ingebouwde mobiele modem kunnen via een externe, niet-meegeleverde USB-dongle op een USB-poort toch een mobiel netwerk gebruiken.
 
-USB-dongles en modems kunnen in Standard USB modem mode of Host-less mode werken.
+**Voordat je begint**:
 
-- **Standard USB modem mode**: de router werkt als USB-host en de dongle als USB-slavemodem. De dongle biedt opdrachtinterfaces (AT/QMI/MBIM) en een virtuele USB-Ethernet-poort en kan via de native Cellular WAN van de router worden beheerd. De router kan gegevens zoals ICCID, signaalsterkte en band uitlezen; je configureert simkaartinstellingen rechtstreeks via de webinterface van de router.
+1. Gebruik de meegeleverde voedingsadapter, indien aanwezig. Gebruik anders een adapter met de opgegeven ingangsspanning van de router die minstens de vereiste stroomsterkte kan leveren. Bij een ronde DC-stekker moeten ook de afmetingen en polariteit overeenkomen. Anders levert de USB-poort mogelijk te weinig stroom. De verbinding met het USB-modem kan dan mislukken of instabiel worden.
 
-- **Host-less mode**: de dongle brengt intern de mobiele verbinding tot stand en biedt de router een virtuele USB-Ethernet-interface. De router herkent deze als tethered WAN en niet als bestuurbare modem. De verbinding wordt daarom via Tethering in plaats van Cellular tot stand gebracht. Gegevens op laag niveau zijn niet op de router beschikbaar; alle APN- en simkaartconfiguraties moeten via de ingebouwde webinterface van de dongle worden uitgevoerd.
+2. We raden aan de router eerst uit te schakelen, een vooraf geactiveerde simkaart in de USB-modem te plaatsen, de modem op de USB-poort aan te sluiten en de router daarna in te schakelen. Als je de USB-modem aansluit nadat de router is opgestart, wordt het webbeheerpaneel mogelijk niet automatisch bijgewerkt. Vernieuw in dat geval de pagina of start de router opnieuw op.
 
-Raadpleeg het gedeelte dat bij de bedrijfsmodus van je USB-dongle hoort.
+3. USB-dongles en modems kunnen in Standard USB modem mode of Host-less mode werken.
+
+    - **Standard USB modem mode**: de router werkt als USB-host en de dongle als USB-slavemodem. De dongle biedt opdrachtinterfaces (AT/QMI/MBIM) en een virtuele USB-Ethernet-poort en kan via de native Cellular WAN van de router worden beheerd. De router kan gegevens zoals ICCID, signaalsterkte en band uitlezen; je configureert simkaartinstellingen rechtstreeks via de webinterface van de router.
+
+    - **Host-less mode**: de dongle brengt intern de mobiele verbinding tot stand en biedt de router een virtuele USB-Ethernet-interface. De router herkent deze als tethered WAN en niet als bestuurbare modem. De verbinding wordt daarom via Tethering in plaats van Cellular tot stand gebracht. Gegevens op laag niveau zijn niet op de router beschikbaar; alle APN- en simkaartconfiguraties moeten via de ingebouwde webinterface van de dongle worden uitgevoerd.
+
+    Raadpleeg het gedeelte dat bij de bedrijfsmodus van je USB-dongle hoort.
 
 ### Standaard-USB-modem {#standard-usb-modem}
 

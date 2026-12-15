@@ -88,7 +88,11 @@
 
 3. Завантажте файл конфігурації.
 
-    У меню ліворуч перейдіть до **VPN** > **WireGuard Client**. Додайте групу та задайте зрозумілу назву, наприклад Home Router.
+    У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **WireGuard** у верхньому правому куті. Потім натисніть **Add Manually**.
+
+    ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/add-manually.png){class="glboxshadow"}
+
+    На лівій бічній панелі з’явиться нова група. Їй можна дати зрозумілу назву (наприклад, Home Router).
 
     ![Додавання групи клієнта](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/client_add_group.png){class="glboxshadow"}
 
@@ -168,7 +172,11 @@
 
 3. Завантажте файл конфігурації.
 
-    У меню ліворуч перейдіть до **VPN** > **WireGuard Client**. Додайте групу та задайте зрозумілу назву, наприклад AmneziaVPN.
+    У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **WireGuard** у верхньому правому куті. Потім натисніть **Add Manually**.
+
+    ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/add-manually.png){class="glboxshadow"}
+
+    На лівій бічній панелі з’явиться нова група. Їй можна дати зрозумілу назву (наприклад, AmneziaVPN).
 
     ![Створення групи AmneziaVPN](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/client_amnezia_add_group.png){class="glboxshadow"}
 

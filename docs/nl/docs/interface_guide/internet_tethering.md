@@ -7,6 +7,11 @@ Het delen van de netwerkverbinding van je smartphone met de router via een USB-k
 - sommige mobiele providers beperken tethering of brengen extra kosten in rekening. Vraag dit na bij je provider.
 
 - Als je een USB-dongle (niet meegeleverd) gebruikt om de router met internet te verbinden, ga dan naar **INTERNET** -> **Tethering** voor een hostloze dongle of naar **INTERNET** -> **Cellular** voor een dongle in de standaard USB-modemmodus. Zie de [installatiehandleiding voor USB-dongles](./internet_cellular_v4.10.md#non-cellular-routers).
+- Gebruik de meegeleverde voedingsadapter, indien aanwezig. Gebruik anders een adapter met de opgegeven ingangsspanning van de router die minstens de vereiste stroomsterkte kan leveren. Bij een ronde DC-stekker moeten ook de afmetingen en polariteit overeenkomen. Anders levert de USB-poort mogelijk te weinig stroom. USB-tethering kan dan mislukken of wegvallen.
+
+## Instellen {#setup}
+
+Kies hieronder de instructies voor je besturingssysteem.
 
 === "iPhone"
 
@@ -70,24 +75,14 @@ Het delen van de netwerkverbinding van je smartphone met de router via een USB-k
 
     Raadpleeg voor de officiële Android-documentatie [Een mobiele verbinding delen via een hotspot of tethering op Android](https://support.google.com/android/answer/9059108?hl=en#zippy=%2Ctether-by-usb-cable){target="_blank"}.
 
-## Waarschuwing {#warning}
-
-Wanneer internettoegang niet beschikbaar is, verschijnt de bijbehorende waarschuwing:
-
-**"De interface is verbonden, maar internet is niet toegankelijk."**
-
-Oplossingen:
-
-1. Controleer of de smartphone internettoegang heeft.
-
-2. Ga naar de pagina [Multi-WAN](multi-wan.md) om te controleren of internet toegankelijk is.
-
 ## Probleemoplossing {#troubleshooting}
+
+Controleer bij de melding "The interface is connected, but the Internet can't be accessed" je apparaat en kijk of je smartphone internettoegang heeft.
 
 Voer bij een mislukte verbinding de volgende stappen uit:
 
-- Gebruik de oorspronkelijke voeding van de router.
-- Koppel de USB-kabel los en sluit deze opnieuw aan.
+- Gebruik de meegeleverde voedingsadapter, indien aanwezig. Gebruik anders een adapter met de opgegeven ingangsspanning van de router die minstens de vereiste stroomsterkte kan leveren. Bij een ronde DC-stekker moeten ook de afmetingen en polariteit overeenkomen. Anders levert de USB-poort mogelijk te weinig stroom. USB-tethering kan dan mislukken of wegvallen.
+- Koppel de USB-kabel los, sluit hem weer aan en probeer het opnieuw.
 - Gebruik een andere USB-kabel. Controleer of deze gegevensoverdracht ondersteunt en niet alleen opladen.
 - Schakel "USB Tethering" enkele keren uit en weer in op een Android-telefoon.
 - Schakel "Allow Others to Join" enkele keren uit en weer in op een iPhone.

@@ -70,7 +70,7 @@
 
 ### 5. Завантаження конфігурації VPN {#5-upload-vpn-configuration}
 
-Увійдіть у вебпанель адміністрування маршрутизатора-клієнта VPN, відкрийте **VPN** -> **OpenVPN Client** і натисніть **Add Manually**.
+Увійдіть у вебпанель адміністратора VPN-клієнта. Починаючи з прошивки v4.9: У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **OpenVPN** у верхньому правому куті. У прошивці v4.8 і попередніх версіях перейдіть до **VPN** -> **OpenVPN Client**. Потім натисніть **Add Manually**.
 
 ![Ручне додавання конфігурації](https://static.gl-inet.com/docs/router/en/4/tutorials/access_ovpnserver_lan_via_domain_names/ovpnclient_upload1.png){class="glboxshadow"}
 

@@ -108,6 +108,8 @@ Configurez votre Slate 7 à l'aide de l'une des méthodes de connexion Internet 
 
     Pour des instructions détaillées, reportez-vous à [Se connecter à Internet via le partage de connexion USB](../../interface_guide/internet_tethering.md).
 
+    **Remarque** : Si la connexion échoue, vérifiez que l’adaptateur USB PD prend en charge 9V/3A ou 12V/2.5A. Si la puissance est insuffisante, le port USB risque de ne pas alimenter correctement l’appareil connecté. Répétez ensuite les étapes ci-dessus ou connectez-vous au panneau d’administration web pour vérifier l’état de la connexion Tethering.
+
 === "Cellular"
 
     ![cellular](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be3600/internet/be3600_cellular.jpg){class="glboxshadow"}

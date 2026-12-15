@@ -16,7 +16,7 @@ OpenVPN — протокол VPN із відкритим вихідним код
 
 ---
 
-У вебпанелі адміністрування відкрийте **VPN** -> **OpenVPN Client**.
+У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **OpenVPN** у верхньому правому куті. У прошивці v4.8 і попередніх версіях перейдіть до **VPN** -> **OpenVPN Client**.
 
 Якщо у вас є підписка NordVPN, натисніть **NordVPN** для входу. Інакше натисніть **Add Manually**, щоб завантажити файли конфігурації OpenVPN.
 
@@ -40,13 +40,13 @@ OpenVPN — протокол VPN із відкритим вихідним код
 
     ![Службові облікові дані NordVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nord_service_credentials.jpg){class="glboxshadow"}
 
-2. Увійдіть у вебпанель адміністрування маршрутизатора та відкрийте **VPN** -> **OpenVPN Client** -> **NordVPN**.
+2. Починаючи з прошивки v4.9: У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **OpenVPN** у верхньому правому куті. У прошивці v4.8 і попередніх версіях перейдіть до **VPN** -> **OpenVPN Client**. Потім натисніть **NordVPN**.
 
     Введіть **service credentials**, отримані на кроці 1. Ці службові облікові дані **НЕ** є адресою електронної пошти та паролем для входу до облікового запису. Потім натисніть **Save and Continue**.
 
     ![Введення службових облікових даних NordVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn1.png){class="glboxshadow"}
 
-3. Виберіть протокол, максимальну кількість серверів для кожного розташування та потрібні розташування, а потім натисніть **Apply**.
+3. Виберіть протокол, максимальну кількість серверів для кожного розташування та самі розташування. Перевірте вибір за допомогою **Show only selected item** і натисніть **Apply**.
 
     ![Вибір серверів NordVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn2.png){class="glboxshadow"}
 
@@ -70,19 +70,29 @@ OpenVPN — протокол VPN із відкритим вихідним код
 
     Натисніть **Update Servers**, щоб отримати актуальний список доступних серверів і уникнути збоїв підключення через технічне обслуговування або вимкнення серверів.
 
-    ![Оновлення серверів NordVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn7.png){class="glboxshadow"}
+    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn6.png){class="glboxshadow"}
 
-7. Змініть облікові дані.
+7. Видалення конфігурацій
 
-    Натисніть піктограму шестерні, щоб змінити облікові дані для входу.
+    Натисніть значок шестірні праворуч і виберіть **Delete Configurations**. Виберіть окремі або всі файли конфігурації та натисніть **Delete**.
 
-    ![Зміна облікових даних NordVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8.png){class="glboxshadow"}
+    ![nordvpn delete all](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn7.png){class="glboxshadow"}
 
-8. Видаліть усі файли.
+8. Зміна облікових даних
 
-    Натисніть **Delete All**, щоб видалити всі файли конфігурації одним натисканням.
+    Натисніть значок шестірні праворуч і виберіть **Modify Authentication Information**.
 
-    ![Видалення всіх конфігурацій NordVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn9.png){class="glboxshadow"}
+    ![nordvpn edit credentials 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-1.png){class="glboxshadow"}
+
+    Тут можна змінити дані для входу.
+
+    ![nordvpn edit credentials 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-2.png){class="glboxshadow"}
+
+9. Вихід з облікового запису
+
+    Натисніть значок шестірні праворуч і виберіть **Logout**. Ви вийдете з облікового запису NordVPN.
+
+    ![logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/logout.png){class="glboxshadow"}
 
 ## Ручне налаштування клієнта OpenVPN для інших провайдерів {#set-up-openvpn-client-manually-for-other-providers}
 
@@ -90,9 +100,9 @@ OpenVPN — протокол VPN із відкритим вихідним код
 
 У цьому прикладі використано [PIA (Private Internet Access)](https://privateinternetaccess.com/offer/GLiNET_71dx4t8bl){target="_blank"}.
 
-1. Завантажте файл конфігурації з офіційного сайту Private Internet Access.
+1. Завантажте файл конфігурації з офіційного сайту PIA.
 
-2. Увійдіть у вебпанель адміністрування маршрутизатора, відкрийте VPN -> OpenVPN Client і натисніть **Add Manually**.
+2. Починаючи з прошивки v4.9: У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **OpenVPN** у верхньому правому куті. У прошивці v4.8 і попередніх версіях перейдіть до **VPN** -> **OpenVPN Client**. Потім натисніть **Add Manually**.
 
     ![Ручне додавання конфігурації](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/manual1.png){class="glboxshadow"}
 

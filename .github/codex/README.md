@@ -26,7 +26,9 @@ and validate a fresh translation rather than publishing the outdated patch.
 Validation and publication each copy the original `scripts/translation_guard.py`
 outside the checkout before applying the patch, then run that trusted copy.
 The guard limits changes to localized files and `.translation-cache.json`,
-rejects non-regular files and the excluded Downloads page, preserves approved
+rejects non-regular files and the Downloads page for `nl`/`sv`/`uk`, verifies
+that partial Downloads syncs for `de`/`es`/`fr`/`it`/`ja`/`pl` change only the
+introduction and keep the model download list byte-for-byte, preserves approved
 localized legal sections and their placement, and requires a completed report
 with passed validation and no blocking source issues. Existing structure, anchor,
 cache and strict-build checks still run independently. Artifacts stay outside the

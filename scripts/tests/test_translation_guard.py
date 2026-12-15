@@ -25,7 +25,31 @@ class TranslationGuardTests(unittest.TestCase):
                      'requirements.txt', 'scripts/i18n_allowlist.yml'):
             self.assertFalse(guard.allowed_path(path), path)
         for lang in guard.LANGS:
+            allowed = lang in guard.PARTIAL_DOWNLOADS_LANGS
+            self.assertEqual(allowed, guard.allowed_path(f'docs/{lang}/docs/downloads/index.md'))
+        for lang in ('nl', 'sv', 'uk'):
             self.assertFalse(guard.allowed_path(f'docs/{lang}/docs/downloads/index.md'))
+
+    def test_downloads_partial_sync(self):
+        front = '---\nhide:\n  - navigation\n---\n\n'
+        before = (front + '# Manual {#user-manual}\n\nOld intro.\n\n'
+                  '- [GL-MG1300 (Mango 2)](https://example.com/de.pdf){target="_blank"}\n'
+                  '- [GL-BE14000 (Flint 4)](https://example.com/be.pdf){target="_blank"}\n')
+        valid = before.replace('Old intro.', 'New intro.\n\nSecond paragraph.')
+        guard.check_downloads_content('docs/de/docs/downloads/index.md', before, valid)
+        invalid = {
+            'list changed': before.replace('example.com/be.pdf', 'example.com/other.pdf'),
+            'list removed': before.split('- [GL-BE14000')[0],
+            'front matter changed': before.replace('  - navigation', '  - toc'),
+            'heading id removed': before.replace('{#user-manual}', ''),
+            'list inserted before boundary': before.replace(
+                'Old intro.', 'Old intro.\n\n- [GL-NEW](https://example.com/new.pdf)'),
+            'page created': '',
+        }
+        for label, after in invalid.items():
+            with self.subTest(label=label):
+                with self.assertRaises(ValueError):
+                    guard.check_downloads_content('docs/de/docs/downloads/index.md', before, after)
 
     def test_protected_sections(self):
         text = '# Page {#page}\n\n## Safety {#safety-information}\nApproved.\n\n## Setup {#setup}\nNormal.\n'
@@ -154,6 +178,36 @@ class TranslationGuardTests(unittest.TestCase):
                             with self.assertRaisesRegex(ValueError, 'forbidden path'):
                                 guard.check_patch()
                         git('reset', '--hard', 'HEAD')
+            finally:
+                os.chdir(previous)
+
+    def test_staged_downloads_partial_sync_boundary(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            def git(*args):
+                return subprocess.check_output(['git', *args], cwd=root, stderr=subprocess.DEVNULL)
+            git('init')
+            git('config', 'user.email', 'test@example.com')
+            git('config', 'user.name', 'Test')
+            page = root / 'docs/de/docs/downloads/index.md'
+            page.parent.mkdir(parents=True)
+            original = ('---\nhide:\n  - navigation\n---\n\n# Handbuch {#user-manual}\n\n'
+                        'Old intro.\n\n'
+                        '- [GL-MG1300 (Mango 2)](https://example.com/de.pdf){target="_blank"}\n')
+            page.write_text(original, encoding='utf-8')
+            git('add', '.')
+            git('commit', '-m', 'initial')
+            previous = Path.cwd()
+            try:
+                os.chdir(root)
+                page.write_text(original.replace('Old intro.', 'New intro.'), encoding='utf-8')
+                git('add', '.')
+                self.assertEqual(guard.check_patch(), ['docs/de/docs/downloads/index.md'])
+                page.write_text(original.replace('example.com/de.pdf', 'example.com/other.pdf'),
+                                encoding='utf-8')
+                git('add', '.')
+                with self.assertRaisesRegex(ValueError, 'model download list changed'):
+                    guard.check_patch()
             finally:
                 os.chdir(previous)
 

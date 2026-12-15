@@ -6,7 +6,7 @@ Using a USB cable to share network from your smartphone to the router is called 
 
 - Some mobile carriers limit or charge extra for tethering. We recommend checking with your carrier.
 - If you use a USB dongle (not included) to connect your router to the Internet, go to **INTERNET** -> **Tethering** for a host-less dongle or **INTERNET** -> **Cellular** for a dongle in standard USB modem mode. For setup instructions, see the [USB dongle setup guide](./internet_cellular_v4.10.md#non-cellular-routers).
-- Use the power adapter included with your router. If you need to use a different adapter, make sure its output voltage matches that of the original one and its current rating is at least as high (for example, 5V/3A, 9V/3A, or 12V/2A). The DC plug must also match in size and polarity. Otherwise the router may not be able to supply enough power over its USB port, and USB tethering may fail or disconnect.
+- Use the power adapter included with your router, if supplied. Otherwise, use an adapter that matches your router's specified input voltage and meets or exceeds its required current rating. For a DC barrel connector, the plug must also match in size and polarity. Otherwise, the router may not be able to supply enough power over its USB port, and USB tethering may fail or disconnect.
 
 ## Setup {#setup}
 
@@ -80,8 +80,8 @@ If there's a prompt saying "The interface is connected, but the Internet can't b
 
 If the connection fails, follow these troubleshooting tips:
     
-- Use the original power supply for your router.  
-    If you use a different adapter, make sure its output voltage matches that of the original one exactly and its current rating is at least as high (for example, 5V/3A or 12V/2A). The DC plug must also match in size and polarity. Otherwise the router may not be able to supply enough power over its USB port, and USB tethering may fail or disconnect.
+- Use the power adapter included with your router (if supplied). 
+    If you use a different adapter, make sure it matches your router's specified input voltage and meets or exceeds its required current rating. For a DC barrel connector, the plug must also match in size and polarity. Otherwise, the router may not be able to supply enough power over its USB port, and USB tethering may fail or disconnect.
 - Unplug the USB cable and plug it back in, then try again.
 - Use another USB cable. Ensure it supports data transfer (not just charging).
 - Turn off and turn on "USB Tethering" for a few times (for Android Phone).

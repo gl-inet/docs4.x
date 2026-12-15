@@ -199,7 +199,7 @@ Here we use the **GL-MT3000 (Beryl AX)** with an external USB modem **SIMPoYo uF
 
 **Before you begin**:
 
-1. Use the power adapter included with your router. If you need to use a different adapter, make sure its output voltage matches that of the original adapter exactly and its current rating is at least as high (for example, 5V/3A, 9V/3A, or 12V/2A). The DC plug must also match in both size and polarity. Otherwise the router may not be able to supply enough power over its USB port, and the USB modem connection may fail or become unstable.
+1. Use the power adapter included with your router (if supplied). Otherwise, use an adapter that matches your router's specified input voltage and meets or exceeds its required current rating. For a DC barrel connector, the plug must also match in size and polarity. Otherwise, the router may not be able to supply enough power over its USB port, and the USB modem connection may fail or become unstable.
 
 2. We recommend you power off the router first, insert a pre-activated SIM into the USB modem, plug the modem into the router's USB port, then power on the router. If you plug in the USB modem after the router has booted up, the web Admin Panel may not update automatically. In that case, please refresh the page or restart the router.
 

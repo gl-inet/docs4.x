@@ -295,13 +295,19 @@ Click the gear icon in the upper-right corner and select **AT Command**.
 
 Although non-cellular routers do not have a built-in cellular modem, you can connect an external USB dongle (not included) to a USB port for cellular connectivity.
 
-Different USB dongles/modems may work in different modes: Standard USB modem mode or Host-less mode.
+**Before you begin**:
 
-- **Standard USB modem mode**: In this mode, the router acts as the USB host while the dongle functions as a USB-slave modem. Exposing both command interfaces (AT/QMI/MBIM) and a virtual USB Ethernet port, the dongle can be managed via the router's native Cellular WAN. The router can read low-level cellular metrics including ICCID, signal strength, and band, and users configure SIM settings directly from the router web UI.
+1. Use the power adapter included with your router. If you need to use a different adapter, make sure its output voltage matches that of the original adapter exactly and its current rating is at least as high (for example, 5V/3A, 9V/3A, or 12V/2A). The DC plug must also match in both size and polarity. Otherwise the router may not be able to supply enough power over its USB port, and the USB modem connection may fail or become unstable.
 
-- **Host-less mode**: In this mode, the dongle completes cellular dial‑up internally and exposes a virtual USB Ethernet interface to the router. The router recognizes it as a tethered WAN rather than a controllable modem, so the connection will be established through the Tethering interface instead of the Cellular interface. No low-level cellular metrics are available on the router, and all APN and SIM-related configurations must be completed through the dongle's own embedded web UI.
+2. We recommend you power off the router first, insert a pre-activated SIM into the USB modem, plug the modem into the router's USB port, then power on the router. If you plug the USB modem after the router has booted up, the web Admin Panel may not update automatically. In that case, please refresh the page or restart the router.
 
-Please refer to the corresponding section based on the working mode of your USB dongle.
+3. Different USB dongles/modems may work in different modes: Standard USB modem mode or Host-less mode.
+
+    - **Standard USB modem mode**: In this mode, the router acts as the USB host while the dongle functions as a USB-slave modem. Exposing both command interfaces (AT/QMI/MBIM) and a virtual USB Ethernet port, the dongle can be managed via the router's native Cellular WAN. The router can read low-level cellular metrics including ICCID, signal strength, and band, and users configure SIM settings directly from the router web UI.
+
+    - **Host-less mode**: In this mode, the dongle completes cellular dial‑up internally and exposes a virtual USB Ethernet interface to the router. The router recognizes it as a tethered WAN rather than a controllable modem, so the connection will be established through the Tethering interface instead of the Cellular interface. No low-level cellular metrics are available on the router, and all APN and SIM-related configurations must be completed through the dongle's own embedded web UI.
+
+    Please refer to the corresponding section based on the working mode of your USB dongle.
 
 ### Standard USB modem {#standard-usb-modem}
 

@@ -5,8 +5,12 @@ Using a USB cable to share network from your smartphone to the router is called 
 **Note:** 
 
 - Some mobile carriers limit or charge extra for tethering. We recommend checking with your carrier.
-
 - If you use a USB dongle (not included) to connect your router to the Internet, go to **INTERNET** -> **Tethering** for a host-less dongle or **INTERNET** -> **Cellular** for a dongle in standard USB modem mode. For setup instructions, see the [USB dongle setup guide](./internet_cellular_v4.10.md#non-cellular-routers).
+- Use the power adapter included with your router, if supplied. Otherwise, use an adapter that matches your router's specified input voltage and meets or exceeds its required current rating. For a DC barrel connector, the plug must also match in size and polarity. Otherwise, the router may not be able to supply enough power over its USB port, and USB tethering may fail or disconnect.
+
+## Setup {#setup}
+
+Select the instructions for your operating system below.
 
 === "iPhone"
 
@@ -70,24 +74,15 @@ Using a USB cable to share network from your smartphone to the router is called 
 
     For the Android official documentation, refer to [Share a mobile connection by hotspot or tethering on Android](https://support.google.com/android/answer/9059108?hl=en#zippy=%2Ctether-by-usb-cable){target="_blank"}
 
-## Warning {#warning}
-
-When Internet access is not available, the corresponding warning will be displayed: 
-
-**"The interface is connected, but the Internet can't be accessed."**
-
-Solutions: 
-
-1. Check if the smartphone has internet access.
-
-2. Go to [Multi-WAN](multi-wan.md) page to determine whether you can access the Internet or not.
-
 ## Troubleshooting {#troubleshooting}
 
-If the connection fails, try these troubleshooting steps:
+If there's a prompt saying "The interface is connected, but the Internet can't be accessed", check your device and make sure your smartphone has internet access.
+
+If the connection fails, follow these troubleshooting tips:
     
-- Use the original power supply for the router.
-- Unplug and re-plug the USB cable.
+- Use the power adapter included with your router (if supplied). 
+    If you use a different adapter, make sure it matches your router's specified input voltage and meets or exceeds its required current rating. For a DC barrel connector, the plug must also match in size and polarity. Otherwise, the router may not be able to supply enough power over its USB port, and USB tethering may fail or disconnect.
+- Unplug the USB cable and plug it back in, then try again.
 - Use another USB cable. Ensure it supports data transfer (not just charging).
 - Turn off and turn on "USB Tethering" for a few times (for Android Phone).
 - Turn off and turn on "Allow Others to Join" for a few times (for iPhone).

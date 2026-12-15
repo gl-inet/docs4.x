@@ -81,7 +81,7 @@ Configure your Slate 7 using one of the supported internet connection methods: E
     
     Connect the Slate 7's WAN port to an upstream device (e.g., a modem) via an ethernet cable. 
     
-    Once successfully connected to the internet, a green dot will appear in the Ethernet section on the INTERNET page.
+    Once it is successfully connected to the internet, a green dot will appear in the Ethernet section on the INTERNET page.
 
     Please refer to [Connect to the Internet via an Ethernet cable](../../interface_guide/internet_ethernet.md) for detailed instructions.
 
@@ -93,7 +93,7 @@ Configure your Slate 7 using one of the supported internet connection methods: E
     2. Select a Wi-Fi network from the available networks.
     3. Enter the password, then click **Apply**.
     
-    Once successfully connected to the internet, a green dot will appear in the Repeater section on the INTERNET page.
+    Once it is successfully connected to the internet, a green dot will appear in the Repeater section on the INTERNET page.
 
     Please refer to [Connect to the Internet via an existing Wi-Fi network](../../interface_guide/internet_repeater.md) for detailed instructions.
 
@@ -105,9 +105,11 @@ Configure your Slate 7 using one of the supported internet connection methods: E
     2. On your mobile device, go to Settings and enable USB Tethering. 
     3. On the INTERNET screen of the web Admin Panel, click **Connect** in the Tethering section. 
     
-    Once successfully connected to the internet, a green dot will appear in the Tethering section on the INTERNET page.
+    Once it is successfully connected to the internet, a green dot will appear in the Tethering section on the INTERNET page.
 
     Please refer to [Connect to the Internet via USB tethering](../../interface_guide/internet_tethering.md) for detailed instructions.
+
+    **Note**: If the connection fails, make sure you are using a USB PD adapter that supports 9V/3A or 12V/2.5A, as insufficient power may prevent the USB port from properly powering the connected device. Then repeat the steps above, or log in to the web admin panel to check the Tethering connection status.
 
 === "Cellular"
 
@@ -115,7 +117,7 @@ Configure your Slate 7 using one of the supported internet connection methods: E
 
     Plug a cellular USB modem into the Slate 7's USB port. This is useful for sharing internet from a USB modem to all connected devices.
 
-    Once successfully connected to the internet, a green dot will appear in the Cellular section on the INTERNET page.
+    Once it is successfully connected to the internet, a green dot will appear in the Cellular section on the INTERNET page.
 
     Please refer to [Connect to the Internet via cellular](../../interface_guide/internet_cellular.md) for detailed instructions.
 

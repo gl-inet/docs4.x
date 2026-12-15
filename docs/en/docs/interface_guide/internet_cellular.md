@@ -197,7 +197,11 @@ The following steps apply to models without built-in SIM card slot, but has a US
 
 Here we use the **GL-MT3000 (Beryl AX)** with an external USB modem **SIMPoYo uFi** as an example.
 
-We recommend you power off the router first, insert a pre-activated SIM into the USB modem, plug the modem into the router's USB port, then power on the router. If you plug the USB modem after the router has booted up, the web Admin Panel may not update automatically. In that case, please refresh the page or restart the router.
+**Before you begin**:
+
+1. Use the power adapter included with your router (if supplied). Otherwise, use an adapter that matches your router's specified input voltage and meets or exceeds its required current rating. For a DC barrel connector, the plug must also match in size and polarity. Otherwise, the router may not be able to supply enough power over its USB port, and the USB modem connection may fail or become unstable.
+
+2. We recommend you power off the router first, insert a pre-activated SIM into the USB modem, plug the modem into the router's USB port, then power on the router. If you plug in the USB modem after the router has booted up, the web Admin Panel may not update automatically. In that case, please refresh the page or restart the router.
 
 ### Quick Setup {#quick-setup}
 

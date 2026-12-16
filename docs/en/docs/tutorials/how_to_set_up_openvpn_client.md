@@ -34,7 +34,7 @@ Below are steps to set up an OpenVPN client via the router's web Admin Panel.
 
         2. Enter your service credentials, then click **Save and Continue**. 
 
-            Note: It is NOT the login account email/password, but the service credentials obtained from your NordVPN Dashboard in the NordVPN website.
+            Note: Use the service credentials obtained from your NordVPN Dashboard on the NordVPN website. Do not use your account email address and password.
 
             ![nordvpn 2](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/nordvpn2.png){class="glboxshadow"}
 
@@ -42,7 +42,7 @@ Below are steps to set up an OpenVPN client via the router's web Admin Panel.
 
             ![nordvpn 3](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/nordvpn3.png){class="glboxshadow"}
 
-        4. Select a VPN server you want to connect to, and click the three-dot icon on the right to start a connection.
+        4. Select the VPN server you want to connect to, click the three-dot icon on the right, and select **Start**.
 
             ![nordvpn 4](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/nordvpn4.png){class="glboxshadow"}
 

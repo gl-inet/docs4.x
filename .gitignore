@@ -22,3 +22,6 @@ __pycache__/
 !**/docs/images/**
 !**/docs/stylesheets/**
 github-actions-log/
+
+# Local Korean documentation rollout checklist.
+/work/korean-language-plan.md

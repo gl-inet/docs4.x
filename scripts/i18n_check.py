@@ -63,6 +63,7 @@ from anchors import (
     LANGS,
     REPO_ROOT,
     SOURCE_LANG,
+    SUPPORTED_LANGS,
     Page,
     front_matter_end,
     load_lang,
@@ -445,7 +446,8 @@ ITALIAN_ACCENT_WORDS = (
 TEXT_RULES = (
     ("foreign-script", {"de", "es", "fr", "it", "nl", "pl", "sv", "uk"}, re.compile(r"[぀-ヿ㐀-鿿가-힯]+"),
      "Chinese, Japanese or Korean characters"),
-    ("foreign-script", {"de", "es", "fr", "it", "nl", "pl", "sv", "ja"}, re.compile(r"[Ѐ-ӿ]+"), "Cyrillic characters"),
+    ("foreign-script", {"de", "es", "fr", "it", "nl", "pl", "sv", "ja", "ko"}, re.compile(r"[Ѐ-ӿ]+"), "Cyrillic characters"),
+    ("foreign-script", {"ko"}, re.compile(r"[぀-ヿ]+"), "Japanese kana"),
     ("foreign-script", {"ja"}, re.compile(r"[가-힯]+"), "Korean characters"),
     ("spelling", {"uk"}, re.compile(r"\w*[ыэъёЫЭЪЁ]\w*"), "Russian letter; use Ukrainian spelling"),
     ("spelling", {"ja"}, re.compile(r"隧道"), "use トンネル"),
@@ -537,18 +539,21 @@ class _Loader(yaml.SafeLoader):
 _Loader.add_multi_constructor("", lambda loader, suffix, node: None)
 
 
-def check_files(lang: str, pages: dict[str, Page], en_pages: dict[str, Page], issues: list[Issue]) -> None:
+def check_files(lang: str, pages: dict[str, Page], en_pages: dict[str, Page], issues: list[Issue],
+                *, require_complete: bool = True) -> None:
     if lang != SOURCE_LANG:
         for rel in sorted(set(pages) - set(en_pages) - EXCLUDED_PAGES):
             issues.append(Issue(lang, rel, "orphan", "page has no English page; delete it or add a redirect"))
-        for rel in sorted(set(en_pages) - set(pages) - EXCLUDED_PAGES):
-            issues.append(Issue(lang, rel, "missing-page", "English page has no translation"))
+        if require_complete:
+            for rel in sorted(set(en_pages) - set(pages) - EXCLUDED_PAGES):
+                issues.append(Issue(lang, rel, "missing-page", "English page has no translation"))
 
     redirects = redirect_map(lang)
     config = "mkdocs.yml"
     if lang != SOURCE_LANG:
         en_redirects = redirect_map(SOURCE_LANG)
-        for source in sorted(set(en_redirects) | set(redirects)):
+        sources = set(en_redirects) | set(redirects) if require_complete else set(redirects)
+        for source in sorted(sources):
             if en_redirects.get(source) != redirects.get(source):
                 issues.append(
                     Issue(lang, config, "redirect-mismatch",
@@ -710,16 +715,16 @@ def check_page(lang: str, rel: str, base: str | None = None) -> list[Issue]:
     return split_allowed(issues, load_allowlist(ALLOWLIST_PATH))[0]
 
 
-def check_language_files(lang: str) -> list[Issue]:
-    """Return the file and redirect errors of one language (used by translation_delta.py mark)."""
+def check_language_files(lang: str, *, require_complete: bool = True) -> list[Issue]:
+    """Check files/redirects; bootstrap may omit untranslated pages and redirects."""
     issues: list[Issue] = []
-    check_files(lang, load_lang(lang), load_lang(SOURCE_LANG), issues)
+    check_files(lang, load_lang(lang), load_lang(SOURCE_LANG), issues, require_complete=require_complete)
     return split_allowed(issues, load_allowlist(ALLOWLIST_PATH))[0]
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--lang", nargs="+", default=list(LANGS), choices=LANGS)
+    parser.add_argument("--lang", nargs="+", default=list(LANGS), choices=SUPPORTED_LANGS)
     parser.add_argument("--show-allowed", action="store_true", help="also list allowlisted differences")
     parser.add_argument("--base", help="also report legal sections removed or changed since this commit")
     parser.add_argument("pages", nargs="*", help="limit structure checks to these pages (relative to docs/<lang>/docs)")
@@ -738,6 +743,12 @@ def main(argv: list[str] | None = None) -> int:
         pages = en_pages if lang == SOURCE_LANG else load_lang(lang)
         if not only:
             check_files(lang, pages, en_pages, issues)
+        else:
+            for rel in sorted(only - EXCLUDED_PAGES):
+                if rel not in en_pages:
+                    issues.append(Issue(lang, rel, "orphan", "requested page has no English page"))
+                elif rel not in pages:
+                    issues.append(Issue(lang, rel, "missing-page", "requested page has no translation"))
         if lang == SOURCE_LANG:
             continue
         for rel, page in pages.items():

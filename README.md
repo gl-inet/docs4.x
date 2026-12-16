@@ -111,6 +111,17 @@ mkdocs serve -f docs/uk/mkdocs.yml
 
 If you are reviewing or translating localized content, open the English source page and the matching localized page side by side in VS Code.
 
+### Korean Local Pilot {#korean-local-pilot}
+
+A local-only Korean preview is available under `docs/ko/`. It contains the homepage and four initial articles: first-time setup, OpenVPN TCP/UDP comparison, admin password, and time zone. Other article links explicitly open English documentation; no Korean manuals are implied.
+
+```bash
+mkdocs serve -f docs/ko/mkdocs.fast.yml
+mkdocs build -f docs/ko/mkdocs.yml --strict
+```
+
+The fast configuration is only for editing; use the normal configuration for final validation. Run Korean checks explicitly (`python scripts/anchors.py check --lang ko` and scoped `python scripts/i18n_check.py <page> --lang ko`). The full `python scripts/i18n_check.py --lang ko` and Korean delta report still show the untranslated catalog and deferred redirects; a passing pilot check is not launch approval. Korean remains outside scheduled translation, deployment, and the public language selectors. See the [Korean translation reference](.agents/skills/glinet-docs-translation/references/korean.md) before extending the pilot. Korean-reader and full browser review remain required before launch.
+
 ## Checks Before Committing
 
 Enable the repository's pre-commit hook once per clone:

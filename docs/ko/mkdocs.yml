@@ -53,6 +53,8 @@ plugins:
         'interface_guide/firmware_upgrade.md': 'interface_guide/upgrade.md'
         'tutorials/firmware_upgrade.md': 'interface_guide/upgrade.md'
         'tutorials/log.md': 'interface_guide/log.md'
+        'tutorials/scheduled_tasks.md': 'interface_guide/scheduled_tasks.md'
+        'tutorials/toggle_button_settings.md': 'interface_guide/toggle_button_settings.md'
 
 hooks:
   - ../../scripts/alternate_links.py
@@ -179,6 +181,10 @@ nav:
       - 플러그인: interface_guide/plugins.md
       - 보안: interface_guide/security.md
       - 업그레이드: interface_guide/upgrade.md
+      - 예약 작업: interface_guide/scheduled_tasks.md
+      - 디스플레이 관리: interface_guide/display_management.md
+      - USB 및 전원: interface_guide/usb_power.md
+      - 토글 버튼 설정: interface_guide/toggle_button_settings.md
       - 로그: interface_guide/log.md
       - 펌웨어 초기화: interface_guide/reset_firmware.md
       - 고급 설정: interface_guide/advanced_settings.md

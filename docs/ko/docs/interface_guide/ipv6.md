@@ -10,7 +10,7 @@ IPv6(Internet Protocol version 6)는 IPv4를 대체하도록 설계된 최신 �
 
 IPv6를 활성화하면 이더넷 등의 WAN 인터페이스가 DHCPv6를 통해 IPv6 주소를 받습니다. 이더넷 설정 페이지에서 IPv6 주소를 수동으로 변경할 수도 있습니다.
 
-**참고**: 일부 기능(예: Port Forwarding, GoodCloud, GoodPAS)은 아직 IPv6를 지원하지 않습니다. 이러한 기능을 IPv6와 함께 사용하면 연결 문제가 발생할 수 있습니다.
+**참고**: 일부 기능(예: Port Forwarding, GoodCloud, GoodPAS)은 아직 IPv6를 지원하지 않습니다. 이러한 기능을 IPv6와 함께 사용하면 연결 문제가 발생할 가능성이 높습니다.
 
 **Enable IPv6**를 켜고 기본 네트워크의 모드와 DNS 획득 방식을 선택한 다음 **Apply**를 클릭하세요.
 

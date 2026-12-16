@@ -22,7 +22,7 @@ Sin embargo, si ha desplegado un servidor DNS autoalojado con dirección IP `192
 
    ![manual dns](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/manual_dns.png){class="glboxshadow"}
 
-2. Ve a **VPN** -> **WireGuard Server** -> pestaña **Configuration** y anota la dirección IPv4, que normalmente es `10.0.0.1/24` o `10.1.0.1/24`, según el modelo y la versión del firmware. Anote para el paso 4 la dirección IP sin la longitud del prefijo, por ejemplo `10.0.0.1`.
+2. Vaya a **VPN** -> **WireGuard Server** -> pestaña **Configuration** y anote la dirección IPv4, que normalmente es `10.0.0.1/24` o `10.1.0.1/24`, según el modelo y la versión del firmware. Anote para el paso 4 la dirección IP sin la longitud del prefijo, por ejemplo `10.0.0.1`.
 
    ![server ip](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/server_ip.png){class="glboxshadow"}
 

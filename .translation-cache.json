@@ -4456,6 +4456,13 @@
         "target_hash": "e9daf13fb785c33772a623ddf7169769b283a59305fdde0e4db161b8e3862c3d",
         "model": "gpt-5.6-sol",
         "updated_at": 1792583645
+      },
+      "ko": {
+        "source_hash": "f6cd32a046bcf37ba0d1f4df7e7518fa3d3e44e317db5bf721d4ff164f531429",
+        "target_hash": "1d5c4ec2ba7960a2e728f32ea500db4e3a4d5851ad7e2dcbbbb77c8c464bdd0d",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797428510,
+        "source_blob": "3649c2a35241444b2113131145edbc00fa5b2f55"
       }
     }
   },
@@ -6898,6 +6905,13 @@
         "target_hash": "c66a45fca0f826cd46cb8bfd1146967b5deb5ce1fdc14821a9d3f0c6faa49754",
         "model": "codex",
         "updated_at": 1793158754
+      },
+      "ko": {
+        "source_hash": "1380e3f3bc8a2d041f191999abd5a721c0c2426cc2a57e780921f2a36e03ff23",
+        "target_hash": "4172b43dec49084e1d5a0736d03b04f77036cf0379e399c077596a99b2d58ffe",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797428510,
+        "source_blob": "23ab681eda0f8060c7d2b91b10828bd046862763"
       }
     }
   },
@@ -13544,9 +13558,9 @@
       },
       "ko": {
         "source_hash": "739d59830c0efbfddff7aeee3b87d6a739319f96de19f0411857e3d461912706",
-        "target_hash": "48fbaffdad76528abd67bfce75e54489fb1bd618db0816659785c700358faa0d",
+        "target_hash": "aceca360642395e24079c4babbe5d594613216eaf0755a1c077780ebfe5b87ef",
         "model": "gpt-6.1-sol",
-        "updated_at": 1797424824,
+        "updated_at": 1797428510,
         "source_blob": "b41bbfcd4c5ac61d243c6dcbe8dc411cc93b23b4"
       }
     }
@@ -13971,6 +13985,13 @@
         "target_hash": "92803d6d134effe97ef7e20eb4bd6de41b385154d9e679a49843abdc3319f9a2",
         "model": "gpt-5.6-sol",
         "updated_at": 1792583645
+      },
+      "ko": {
+        "source_hash": "dfa19166665f2972e58cea1e89ffa6dedb9514076bf48cf83375d5e2180c6fd1",
+        "target_hash": "c89ca8f4422baa1005a1e0b9a957d74a7088f1af245c514645506be5f49be890",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797428555,
+        "source_blob": "27e5b4de63b1a1e9d47f6a2aef5e22ebde3c1b58"
       }
     }
   },

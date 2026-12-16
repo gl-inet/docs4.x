@@ -182,6 +182,7 @@ nav:
       - 플러그인: interface_guide/plugins.md
       - 보안: interface_guide/security.md
       - ACL: interface_guide/acl.md
+      - 관리자 액세스: interface_guide/admin_access.md
       - 보안 검사: interface_guide/security_scan.md
       - AdGuard Home: interface_guide/adguardhome.md
       - 업그레이드: interface_guide/upgrade.md
@@ -192,6 +193,8 @@ nav:
       - 로그: interface_guide/log.md
       - 펌웨어 초기화: interface_guide/reset_firmware.md
       - 고급 설정: interface_guide/advanced_settings.md
+      - UI 언어: interface_guide/ui_languages.md
+      - 도움말: interface_guide/help.md
   - 튜토리얼:
       - 서버에서 WireGuard 클라이언트 LAN에 액세스: tutorials/wireguard_server_access_to_client_lan_side.md
       - 공인 IP 주소 확인: tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address.md

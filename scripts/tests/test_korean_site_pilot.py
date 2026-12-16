@@ -37,6 +37,8 @@ PAGES = ("index.md", "faq/first_time_setup.md", "faq/openvpn_tcp_udp.md",
          "interface_guide/adguardhome.md", "tutorials/how_to_block_client_devices.md",
          "interface_guide/scheduled_tasks.md", "interface_guide/display_management.md",
          "interface_guide/usb_power.md", "interface_guide/toggle_button_settings.md",
+         "interface_guide/admin_access.md", "interface_guide/ui_languages.md",
+         "interface_guide/help.md",
          "tutorials/how_to_upgrade_downgrade_router.md",
          "tutorials/how_to_retrieve_the_mobile_app_log.md",
          "tutorials/understanding_wifi_coverage_access_points_and_transmit_power.md",
@@ -144,6 +146,7 @@ class KoreanSitePilotTests(unittest.TestCase):
                     "interface_guide/adguardhome.md",
                     "interface_guide/display_management.md", "interface_guide/usb_power.md",
                     "interface_guide/toggle_button_settings.md",
+                    "interface_guide/admin_access.md", "interface_guide/ui_languages.md",
                     "tutorials/how_to_retrieve_the_mobile_app_log.md",
                     "tutorials/how_to_enable_openvpn_tap_s2s_mode_on_glinet_routers.md",
                     "tutorials/how_to_configure_domain_and_ip_filtering_rules_for_glinet_routers_via_an_online_text_file.md"):
@@ -266,6 +269,28 @@ class KoreanSitePilotTests(unittest.TestCase):
         self.assertIn("](time_zone.md)", schedule)
         self.assertEqual(3, schedule.count("22:00"))
         self.assertEqual(3, schedule.count("07:00"))
+
+    def test_admin_help_preserve_source_tokens_ports_and_home_link(self):
+        for rel in ("interface_guide/admin_access.md", "interface_guide/ui_languages.md",
+                    "interface_guide/help.md"):
+            def tokens(root):
+                text = (root / rel).read_text(encoding="utf-8")
+                return (sorted(match.group(1) for pattern in i18n_check.LINK_RES
+                               for match in pattern.finditer(text)),
+                        re.findall(r"\{#([^}]+)\}", text),
+                        re.findall(r"`([^`]+)`", text),
+                        re.findall(r"v\d+(?:\.\d+)*", text))
+            self.assertEqual(tokens(ROOT / "docs/en/docs"), tokens(KOREAN / "docs"), rel)
+        def port_rows(root):
+            text = (root / "interface_guide/admin_access.md").read_text(encoding="utf-8")
+            return [re.split(r"\s*\|\s*", line.strip())[1]
+                    for line in text.splitlines() if re.match(r"\s*\|\s*\d+\s*\|", line)]
+        self.assertTrue(port_rows(ROOT / "docs/en/docs"))
+        self.assertEqual(port_rows(ROOT / "docs/en/docs"), port_rows(KOREAN / "docs"))
+        help_text = (KOREAN / "docs/interface_guide/help.md").read_text(encoding="utf-8")
+        self.assertIn("](../index.md)", help_text)
+        for label in ("Upload System Log", "Upload Debug Info"):
+            self.assertIn(label, help_text)
 
     def test_client_management_prerequisites_keep_source_invariants(self):
         for rel in ("interface_guide/clients.md", "interface_guide/network_acceleration.md",

@@ -29,6 +29,8 @@ PAGES = ("index.md", "faq/first_time_setup.md", "faq/openvpn_tcp_udp.md",
          "interface_guide/firewall.md", "interface_guide/port_forwarding.md",
          "interface_guide/ipv6.md", "interface_guide/clients.md",
          "interface_guide/network_acceleration.md", "interface_guide/plugins.md",
+         "interface_guide/network_mode.md", "interface_guide/mesh.md",
+         "tutorials/understanding_wifi_coverage_access_points_and_transmit_power.md",
          "tutorials/wireguard_server_access_to_client_lan_side.md",
          "faq/led.md", "faq/upgrade_uboot_version.md",
          "faq/debrick.md", "faq/repair_network_or_reset_firmware.md",
@@ -148,6 +150,23 @@ class KoreanSitePilotTests(unittest.TestCase):
             source = relative_links(ROOT / "docs/en/docs")
             self.assertTrue(source, rel)
             self.assertEqual(source, relative_links(KOREAN / "docs"), rel)
+
+    def test_network_mode_chain_keeps_source_links_and_mesh_model_lists(self):
+        for rel in ("interface_guide/network_mode.md", "interface_guide/mesh.md",
+                    "tutorials/understanding_wifi_coverage_access_points_and_transmit_power.md"):
+            def links(root):
+                text = (root / rel).read_text(encoding="utf-8")
+                return sorted(match.group(1) for pattern in i18n_check.LINK_RES
+                              for match in pattern.finditer(text))
+            self.assertEqual(links(ROOT / "docs/en/docs"), links(KOREAN / "docs"), rel)
+        def models(root):
+            text = (root / "interface_guide/mesh.md").read_text(encoding="utf-8")
+            return [line.strip() for line in text.splitlines()
+                    if line.strip().startswith(("- GL-", "- ※GL-"))]
+        self.assertEqual(models(ROOT / "docs/en/docs"), models(KOREAN / "docs"))
+        mode = (KOREAN / "docs/interface_guide/network_mode.md").read_text(encoding="utf-8")
+        self.assertEqual(2, mode.count("](mesh.md#mesh-vs-extender-vs-access-point-mode)"))
+        self.assertIn("](../tutorials/understanding_wifi_coverage_access_points_and_transmit_power.md)", mode)
 
     def test_client_management_prerequisites_keep_source_invariants(self):
         for rel in ("interface_guide/clients.md", "interface_guide/network_acceleration.md",

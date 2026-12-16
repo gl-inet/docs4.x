@@ -48,6 +48,7 @@ plugins:
         'tutorials/clients.md': 'interface_guide/clients.md'
         'tutorials/network_acceleration.md': 'interface_guide/network_acceleration.md'
         'tutorials/plugins.md': 'interface_guide/plugins.md'
+        'tutorials/network_mode.md': 'interface_guide/network_mode.md'
 
 hooks:
   - ../../scripts/alternate_links.py
@@ -165,6 +166,8 @@ nav:
       - IPv6: interface_guide/ipv6.md
       - 클라이언트: interface_guide/clients.md
       - 네트워크 가속: interface_guide/network_acceleration.md
+      - 네트워크 모드: interface_guide/network_mode.md
+      - Mesh: interface_guide/mesh.md
       - 플러그인: interface_guide/plugins.md
       - 보안: interface_guide/security.md
       - 펌웨어 초기화: interface_guide/reset_firmware.md
@@ -175,3 +178,4 @@ nav:
       - 기본 라우터의 포트 포워딩 설정: tutorials/how_to_set_up_port_forwarding.md
       - OpenVPN TAP-S2S 활성화: tutorials/how_to_enable_openvpn_tap_s2s_mode_on_glinet_routers.md
       - 도메인 및 IP 필터링 규칙 구성: tutorials/how_to_configure_domain_and_ip_filtering_rules_for_glinet_routers_via_an_online_text_file.md
+      - Wi-Fi 커버리지와 액세스 포인트 및 송신 출력 이해하기: tutorials/understanding_wifi_coverage_access_points_and_transmit_power.md

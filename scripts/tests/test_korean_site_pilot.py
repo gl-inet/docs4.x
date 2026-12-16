@@ -25,7 +25,11 @@ PAGES = ("index.md", "faq/first_time_setup.md", "faq/openvpn_tcp_udp.md",
          "tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address.md",
          "tutorials/how_to_set_up_port_forwarding.md", "faq/mobile_app.md",
          "interface_guide/security.md", "interface_guide/advanced_settings.md",
-         "tutorials/wireguard_server_access_to_client_lan_side.md")
+         "tutorials/wireguard_server_access_to_client_lan_side.md",
+         "faq/led.md", "faq/upgrade_uboot_version.md",
+         "interface_guide/reset_firmware.md",
+         "tutorials/how_to_enable_openvpn_tap_s2s_mode_on_glinet_routers.md",
+         "tutorials/how_to_configure_domain_and_ip_filtering_rules_for_glinet_routers_via_an_online_text_file.md")
 
 
 def config(path):
@@ -112,7 +116,11 @@ class KoreanSitePilotTests(unittest.TestCase):
     def test_leaf_batch_has_no_cross_article_dependencies(self):
         for rel in ("faq/mobile_app.md", "interface_guide/security.md",
                     "interface_guide/advanced_settings.md",
-                    "tutorials/wireguard_server_access_to_client_lan_side.md"):
+                    "tutorials/wireguard_server_access_to_client_lan_side.md",
+                    "faq/led.md", "faq/upgrade_uboot_version.md",
+                    "interface_guide/reset_firmware.md",
+                    "tutorials/how_to_enable_openvpn_tap_s2s_mode_on_glinet_routers.md",
+                    "tutorials/how_to_configure_domain_and_ip_filtering_rules_for_glinet_routers_via_an_online_text_file.md"):
             for root in (ROOT / "docs/en/docs", KOREAN / "docs"):
                 text = (root / rel).read_text(encoding="utf-8")
                 urls = [match.group(1) for pattern in i18n_check.LINK_RES
@@ -120,6 +128,28 @@ class KoreanSitePilotTests(unittest.TestCase):
                 for url in urls:
                     self.assertIsNone(anchors.resolve_target(rel, url.partition("#")[0]),
                                       (str(root), rel, url))
+
+    def test_reset_video_attributes_match_source_and_titles_are_localized(self):
+        class Frames(HTMLParser):
+            def __init__(self):
+                super().__init__()
+                self.frames = []
+
+            def handle_starttag(self, tag, attrs):
+                if tag == "iframe":
+                    self.frames.append(dict(attrs))
+
+        parsed = []
+        for root in (ROOT / "docs/en/docs", KOREAN / "docs"):
+            parser = Frames()
+            parser.feed((root / "interface_guide/reset_firmware.md").read_text(encoding="utf-8"))
+            parsed.append(parser.frames)
+        self.assertEqual(2, len(parsed[0]))
+        self.assertEqual(len(parsed[0]), len(parsed[1]))
+        for source, target in zip(*parsed):
+            self.assertEqual("YouTube 동영상 플레이어", target.pop("title"))
+            source.pop("title")
+            self.assertEqual(source, target)
 
     def test_language_selector_uses_published_page_urls_in_standalone_preview(self):
         env = Environment(loader=ChoiceLoader([

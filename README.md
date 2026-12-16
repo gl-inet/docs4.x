@@ -113,7 +113,7 @@ If you are reviewing or translating localized content, open the English source p
 
 ### Korean Local Pilot {#korean-local-pilot}
 
-A local-only Korean preview is available under `docs/ko/`. It contains the homepage and eight articles: first-time setup, OpenVPN TCP/UDP comparison, admin password, time zone, WireGuard server setup, public IP checking, port forwarding on a primary router, and network storage. The WireGuard workflow links locally to its translated public-IP and port-forwarding prerequisites; untranslated destinations explicitly open English documentation. No Korean manuals are implied.
+A local-only Korean preview is available under `docs/ko/`. It contains the homepage and twelve articles: first-time setup, OpenVPN TCP/UDP comparison, admin password, time zone, WireGuard server setup, public IP checking, port forwarding on a primary router, network storage, GL.iNet app, Security, Advanced Settings, and access to the WireGuard client LAN from the server. The four latest articles have no cross-article dependencies, so they can be reviewed independently while linked-page translations are prepared in separate PRs. The WireGuard workflow links locally to its translated public-IP and port-forwarding prerequisites; untranslated destinations explicitly open English documentation. No Korean manuals are implied.
 
 ```bash
 mkdocs serve -f docs/ko/mkdocs.fast.yml

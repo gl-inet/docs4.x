@@ -23,7 +23,9 @@ PAGES = ("index.md", "faq/first_time_setup.md", "faq/openvpn_tcp_udp.md",
          "interface_guide/admin_password.md", "interface_guide/time_zone.md",
          "interface_guide/wireguard_server.md", "interface_guide/network_storage.md",
          "tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address.md",
-         "tutorials/how_to_set_up_port_forwarding.md")
+         "tutorials/how_to_set_up_port_forwarding.md", "faq/mobile_app.md",
+         "interface_guide/security.md", "interface_guide/advanced_settings.md",
+         "tutorials/wireguard_server_access_to_client_lan_side.md")
 
 
 def config(path):
@@ -67,6 +69,8 @@ class KoreanSitePilotTests(unittest.TestCase):
         self.assertEqual("ko", data["theme"]["language"])
         self.assertEqual("https://docs.gl-inet.com/router/ko/4/", data["site_url"])
         self.assertEqual(set(PAGES), set(leaves(data["nav"])))
+        labels = [label for group in data["nav"] for label in group]
+        self.assertEqual(len(labels), len(set(labels)), "Top-level navigation groups must be unique")
         search = next(p["search"] for p in data["plugins"] if isinstance(p, dict) and "search" in p)
         self.assertEqual("ko", search["lang"])
         self.assertEqual([], i18n_check.check_language_files("ko", require_complete=False))
@@ -104,6 +108,18 @@ class KoreanSitePilotTests(unittest.TestCase):
         rows = lambda text: [line.strip() for line in text.splitlines() if line.startswith("| GL-")]
         self.assertTrue(rows(en))
         self.assertEqual(rows(en), rows(ko))
+
+    def test_leaf_batch_has_no_cross_article_dependencies(self):
+        for rel in ("faq/mobile_app.md", "interface_guide/security.md",
+                    "interface_guide/advanced_settings.md",
+                    "tutorials/wireguard_server_access_to_client_lan_side.md"):
+            for root in (ROOT / "docs/en/docs", KOREAN / "docs"):
+                text = (root / rel).read_text(encoding="utf-8")
+                urls = [match.group(1) for pattern in i18n_check.LINK_RES
+                        for match in pattern.finditer(text)]
+                for url in urls:
+                    self.assertIsNone(anchors.resolve_target(rel, url.partition("#")[0]),
+                                      (str(root), rel, url))
 
     def test_language_selector_uses_published_page_urls_in_standalone_preview(self):
         env = Environment(loader=ChoiceLoader([

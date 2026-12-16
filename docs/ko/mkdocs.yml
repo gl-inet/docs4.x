@@ -35,6 +35,8 @@ plugins:
         'tutorials/time_zone.md': 'interface_guide/time_zone.md'
         'tutorials/wireguard_server.md': 'interface_guide/wireguard_server.md'
         'tutorials/network_storage.md': 'interface_guide/network_storage.md'
+        'tutorials/mobile_app.md': 'faq/mobile_app.md'
+        'tutorials/advanced_settings.md': 'interface_guide/advanced_settings.md'
 
 hooks:
   - ../../scripts/alternate_links.py
@@ -136,11 +138,15 @@ nav:
   - FAQ:
       - 최초 설정: faq/first_time_setup.md
       - 'OpenVPN: TCP와 UDP 비교': faq/openvpn_tcp_udp.md
+      - GL.iNet 모바일 앱: faq/mobile_app.md
   - 인터페이스 가이드:
       - 관리자 비밀번호: interface_guide/admin_password.md
       - 시간대: interface_guide/time_zone.md
       - WireGuard 서버: interface_guide/wireguard_server.md
       - 네트워크 스토리지: interface_guide/network_storage.md
+      - 보안: interface_guide/security.md
+      - 고급 설정: interface_guide/advanced_settings.md
   - 튜토리얼:
+      - 서버에서 WireGuard 클라이언트 LAN에 액세스: tutorials/wireguard_server_access_to_client_lan_side.md
       - 공인 IP 주소 확인: tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address.md
       - 기본 라우터의 포트 포워딩 설정: tutorials/how_to_set_up_port_forwarding.md

@@ -45,6 +45,9 @@ plugins:
         'tutorials/repair_network_or_reset_firmware.md': 'faq/repair_network_or_reset_firmware.md'
         'tutorials/firewall.md': 'interface_guide/firewall.md'
         'tutorials/ipv6.md': 'interface_guide/ipv6.md'
+        'tutorials/clients.md': 'interface_guide/clients.md'
+        'tutorials/network_acceleration.md': 'interface_guide/network_acceleration.md'
+        'tutorials/plugins.md': 'interface_guide/plugins.md'
 
 hooks:
   - ../../scripts/alternate_links.py
@@ -160,6 +163,9 @@ nav:
       - 방화벽: interface_guide/firewall.md
       - 포트 포워딩: interface_guide/port_forwarding.md
       - IPv6: interface_guide/ipv6.md
+      - 클라이언트: interface_guide/clients.md
+      - 네트워크 가속: interface_guide/network_acceleration.md
+      - 플러그인: interface_guide/plugins.md
       - 보안: interface_guide/security.md
       - 펌웨어 초기화: interface_guide/reset_firmware.md
       - 고급 설정: interface_guide/advanced_settings.md

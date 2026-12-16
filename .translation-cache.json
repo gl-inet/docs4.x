@@ -3490,6 +3490,13 @@
         "model": "codex",
         "updated_at": 1795581314,
         "source_blob": "59d9cc1da93fd1febd48aeafbb3d8ce64ea0cac0"
+      },
+      "ko": {
+        "source_hash": "3289fa1074c2de4c9fe143d4f86dadad05ea41d63bf95e2a4b253534465b9eb0",
+        "target_hash": "8d2e61d17c2ca835e372ac2074d8e68e6c0e4b44f705417f0daccc9fdd1ea6e5",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797409649,
+        "source_blob": "59d9cc1da93fd1febd48aeafbb3d8ce64ea0cac0"
       }
     }
   },
@@ -5581,6 +5588,13 @@
         "target_hash": "99c852f81a910ab150246d3fe4a590c3a1d1ca38a6e2db3120f23049f1a59754",
         "model": "gpt-5.6-sol",
         "updated_at": 1792584238
+      },
+      "ko": {
+        "source_hash": "277581d0da93d8a46db6557616a710c847df7ee0839031d562e2bbcdc4dc0add",
+        "target_hash": "50e71632912416ad3c8aab3b5dd332c5443a1fc45a46edc0d5e7b860359e9254",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797409649,
+        "source_blob": "d03d809793450683d5ac3735c1f0a26f57c7a3bc"
       }
     }
   },
@@ -5989,6 +6003,13 @@
         "target_hash": "eb1669fe5080c7e7ef38d3a4732676751cf0a3279a9ff6a1fa9aa317bcdd52c8",
         "model": "gpt-5.6-sol",
         "updated_at": 1792583645
+      },
+      "ko": {
+        "source_hash": "a990e308afc2bcbe81726f2b53b13085cd2e8767b677d0ad2b0f1eb714bce108",
+        "target_hash": "8495e21e558736afc82d4de4a3dcc6a47a8ed46f1ec260a449efa33de20a1d93",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797409649,
+        "source_blob": "6c8cd3db578dea9e6010eb8c34e3f7d152c5f9a7"
       }
     }
   },
@@ -13432,9 +13453,9 @@
       },
       "ko": {
         "source_hash": "739d59830c0efbfddff7aeee3b87d6a739319f96de19f0411857e3d461912706",
-        "target_hash": "704d6cf65072ee52dbc1dc5481dd030b320d9b280b8c9cf59cd3762522b245d6",
+        "target_hash": "fdfb6767a7321c2854bb489874f98c28970bdbfa6e4ff74c1e7b9bcd4fe88709",
         "model": "gpt-6.1-sol",
-        "updated_at": 1797407772,
+        "updated_at": 1797409649,
         "source_blob": "b41bbfcd4c5ac61d243c6dcbe8dc411cc93b23b4"
       }
     }

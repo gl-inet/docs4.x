@@ -11,7 +11,7 @@
 1. 라우터의 웹 관리 패널에 로그인하세요.
     * GL.iNet 라우터의 경우 웹 브라우저에 `192.168.8.1`을 입력한 다음 로그인하세요.
     * 여러 라우터를 사용하는 경우 기본 라우터의 웹 관리 패널에 로그인하세요.
-2. 라우터 웹 관리 패널에서 WAN IP 주소(예: 42.XXX.XX.)를 찾으세요.
+2. 라우터 웹 관리 패널에서 WAN IP 주소(예: 42.XXX.XX.XXX)를 찾으세요.
 ![IP 주소 위치 확인](https://static.gl-inet.com/docs/router/en/4/tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address/locate-ip-address.png){class="glboxshadow"}
 3. 웹 브라우저에서 `what is my ip`를 검색하세요.
 ![what is my ip 검색](https://static.gl-inet.com/docs/router/en/4/tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address/search-what-is-my-ip.png){class="glboxshadow"}

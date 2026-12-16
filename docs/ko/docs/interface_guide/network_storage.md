@@ -20,7 +20,7 @@
 
 플래시 저장 공간이 32MB 이하인 기기에서는 아직 네트워크 스토리지를 지원하지 않습니다.
 
-| 라우터 모델                           | Samba | Webdav | DLNA | USB 포트 | MicroSD 카드 |
+| 라우터 모델                           | Samba | WebDAV | DLNA | USB 포트 | MicroSD 카드 |
 | :------------------------------------- | :---: | :---: | :---: | :------: | :----------: |
 | GL-MT6000 (Fortify)                    | √     | √     | √     | √        | -            |
 | GL-MG1300 (Mango 2)                    | √     | -     | -     | √        | -            |
@@ -114,7 +114,7 @@ USB 드라이브는 USB 포트에 바로 연결할 수 있습니다. 휴대용 �
 
 2. **Quick Setup Share**를 클릭하여 공유 링크를 설정하세요.
 
-    ![WebDAV 활성화](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav2.png){class="glboxshadow"}
+    ![WebDAV 빠른 공유 설정](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav2.png){class="glboxshadow"}
 
 3. 사용자를 추가하고 **Next**를 클릭하세요. 이미 계정이 있으면 이 단계는 건너뜁니다.
 
@@ -216,15 +216,15 @@ USB 드라이브는 USB 포트에 바로 연결할 수 있습니다. 휴대용 �
 
     **New Location**을 클릭하세요.
 
-    ![Cx File Explorer 홈 화면](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Cx File Explorer 새 위치](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
 
     **SMB**를 클릭하세요.
 
-    ![Cx File Explorer 홈 화면](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Cx File Explorer SMB 서비스 선택](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
     **Host**, **Username**, **Password**를 입력하세요. **Anonymous Access**를 사용하는 경우 **Anonymous**를 선택하세요.
 
-    ![Cx File Explorer 홈 화면](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
+    ![Cx File Explorer SMB 연결 설정](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
 
 === "iOS"
 
@@ -332,15 +332,15 @@ USB 드라이브는 USB 포트에 바로 연결할 수 있습니다. 휴대용 �
 
     **New Location**을 클릭하세요.
 
-    ![Cx File Explorer 홈 화면](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Cx File Explorer 새 위치](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
 
     **WebDAV**를 클릭하세요.
 
-    ![Cx File Explorer 홈 화면](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Cx File Explorer WebDAV 서비스 선택](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
     **Host**, **Port**, **Username**, **Password**를 입력하세요.
 
-    ![Cx File Explorer 홈 화면](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
+    ![Cx File Explorer WebDAV 연결 설정](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
 
 === "iOS"
 

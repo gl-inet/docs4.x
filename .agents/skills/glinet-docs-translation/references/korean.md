@@ -4,7 +4,7 @@ Use language code `ko` and display name `한국어`. The planned language root i
 
 ## Rollout Boundaries {#rollout-boundaries}
 
-Korean is not yet an active site or scheduled translation target. Explicit validation and cache commands support Korean, and staged/PR checks recognize changed Korean files. Default reports/checks, `mark --lang all`, the automated patch guard, scheduled translation builds, deployment, and the public selector still cover only the active sites. A partial Korean directory does not activate it.
+A local-only Korean pilot exists under `docs/ko/`; Korean is not yet a published site or scheduled translation target. Explicit validation and cache commands support Korean, and staged/PR checks recognize changed Korean files. Default reports/checks, `mark --lang all`, the automated patch guard, scheduled translation builds, deployment, and the public selector still cover only the active sites. A partial Korean directory does not activate it.
 
 - Use current English sources only, including navigation, redirects, templates, and visible JavaScript strings. Record the English baseline for each translation batch; do not use another translation as the source.
 - Plan to cover all eligible English articles in reviewed batches. Confirm the launch scope before creating content, and do not expose a partial public site implicitly.
@@ -12,6 +12,18 @@ Korean is not yet an active site or scheduled translation target. Explicit valid
 - Keep the English-only trailing Regulatory Statements exclusion. Do not copy localized-only legal declarations from other languages or generate new Korean declarations.
 - Record only reviewed Korean translations that pass the explicit checks below. Do not manually edit `.translation-cache.json` or enable scheduled Korean translation while the site is incomplete.
 - Review a small pilot before scaling up. Use the normal strict build and test actual Korean search, phone layout, navigation, and deep links before enabling deployment or public language switching.
+
+## Local Pilot {#local-pilot}
+
+The pilot contains the homepage, first-time setup, OpenVPN TCP/UDP comparison, admin password, and time zone pages. Its navigation and redirect map include only translated targets. Untranslated article and homepage links explicitly use the matching English documentation URLs; the homepage identifies this as a local preview. When translating a linked target later, replace its English fallback with the corresponding local link and record the changed source baseline again. Do not copy the full English navigation or redirect map until their Korean targets exist.
+
+Preview from the repository root with the parent virtual environment:
+
+```powershell
+..\Scripts\mkdocs.exe serve -f docs/ko/mkdocs.fast.yml
+```
+
+Use `docs/ko/mkdocs.yml --strict` for final builds, not the fast preview configuration. Korean search and revision-date locale are explicitly configured as `ko`. The pilot does not add a Korean public language-selector entry or change scheduled translation/deployment. It is an automated draft awaiting Korean-reader and full browser review, not an approved release.
 
 ## Explicit Bootstrap Checks {#explicit-bootstrap-checks}
 

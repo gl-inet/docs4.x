@@ -46,7 +46,11 @@ from dataclasses import dataclass, field
 from typing import Iterable
 
 
-DEFAULT_LANGS = ("de", "es", "fr", "it", "ja", "nl", "pl", "sv", "uk")
+from doc_languages import ACTIVE_TRANSLATION_LANGS, SUPPORTED_TRANSLATION_LANGS
+
+# Korean bootstrap is opt-in; scheduled reports and `mark --lang all` stay active-only.
+DEFAULT_LANGS = ACTIVE_TRANSLATION_LANGS
+SUPPORTED_LANGS = SUPPORTED_TRANSLATION_LANGS
 DEFAULT_EXTENSIONS = (".md", ".yml", ".yaml", ".html", ".js", ".css")
 TEXT_EXTENSIONS = (*DEFAULT_EXTENSIONS, ".svg", ".txt", ".json")
 DEFAULT_EXCLUDE_DIRS = {"site", ".git", "__pycache__"}
@@ -334,6 +338,9 @@ def cmd_report(argv: list[str]) -> int:
     args = parser.parse_args(argv)
 
     langs = parse_csv(args.langs)
+    unknown = [lang for lang in langs if lang not in SUPPORTED_LANGS]
+    if unknown:
+        parser.error(f"unknown language(s): {', '.join(unknown)}")
     extensions = {ext if ext.startswith(".") else f".{ext}" for ext in parse_csv(args.extensions)}
     exclude_dirs = set(parse_csv(args.exclude_dirs))
     cache = read_json(pathlib.Path(args.cache_file))
@@ -416,7 +423,7 @@ def check_target(source: str, lang: str, file_checks: dict[str, list]) -> list[s
         issues = i18n_check.check_page(lang, source[len("docs/en/docs/"):], base="HEAD")
     elif source == "docs/en/mkdocs.yml":
         if lang not in file_checks:
-            file_checks[lang] = i18n_check.check_language_files(lang)
+            file_checks[lang] = i18n_check.check_language_files(lang, require_complete=lang in DEFAULT_LANGS)
         issues = file_checks[lang]
     else:
         issues = []
@@ -444,7 +451,7 @@ def cmd_mark(argv: list[str]) -> int:
             raise SystemExit("--no-target-change needs the languages listed explicitly, not 'all'")
         langs = list(DEFAULT_LANGS)
     else:
-        unknown = [lang for lang in args.lang if lang not in DEFAULT_LANGS]
+        unknown = [lang for lang in args.lang if lang not in SUPPORTED_LANGS]
         if unknown:
             raise SystemExit(f"unknown language(s): {', '.join(unknown)}")
         langs = args.lang
@@ -523,7 +530,7 @@ def cmd_diff(argv: list[str]) -> int:
         description="Show the English changes since a language was last synced.",
     )
     parser.add_argument("source", help="English file")
-    parser.add_argument("--lang", required=True, choices=DEFAULT_LANGS)
+    parser.add_argument("--lang", required=True, choices=SUPPORTED_LANGS)
     parser.add_argument("--cache-file", default=CACHE_FILE)
     args = parser.parse_args(argv)
 

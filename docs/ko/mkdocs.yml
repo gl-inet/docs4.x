@@ -1,0 +1,139 @@
+repo_name: gl-inet/docs4.x
+repo_url: https://github.com/gl-inet/docs4.x
+edit_uri: ""
+
+site_name: GL.iNet 라우터 문서 4
+site_description: GL.iNet 라우터 제품 문서
+site_author: GL.iNet
+site_url: https://docs.gl-inet.com/router/ko/4/
+site_dir: site
+copyright: Copyright &copy; 2026 GL Technologies & Microuter Technologies
+
+theme:
+  name: material
+  language: ko
+  logo: https://static.gl-inet.com/docs/router/common/logo_white.svg
+  custom_dir: overrides
+  features:
+    - navigation.indexes
+    - navigation.tabs
+    - navigation.top
+  favicon: https://static.gl-inet.com/docs/router/common/favicon.png
+
+# Local-only pilot: keep Korean out of scheduled translation and deployment.
+# Add source redirects only when their Korean targets exist.
+plugins:
+  - search:
+      lang: ko
+  - git-revision-date-localized:
+      locale: ko
+  - redirects:
+      redirect_maps:
+        'tutorials/first_time_setup.md': 'faq/first_time_setup.md'
+        'tutorials/openvpn_tcp_udp.md': 'faq/openvpn_tcp_udp.md'
+        'tutorials/admin_password.md': 'interface_guide/admin_password.md'
+        'tutorials/time_zone.md': 'interface_guide/time_zone.md'
+
+hooks:
+  - ../../scripts/alternate_links.py
+
+extra:
+  analytics:
+    feedback:
+      title: 이 페이지가 도움이 되었나요?
+      ratings:
+        - icon: material/emoticon-happy-outline
+          name: 이 페이지가 도움이 되었습니다
+          data: 1
+          note: 의견을 보내 주셔서 감사합니다!
+        - icon: material/emoticon-sad-outline
+          name: 이 페이지는 개선이 필요합니다
+          data: 0
+          note: >-
+            의견을 보내 주셔서 감사합니다! 이 페이지를 개선할 수 있도록
+            <a href="https://glinet.feishu.cn/share/base/form/shrcnbojSI6bg5XpcptdEzhQjpc"
+            data-prefill="Which page needs improvement?" target="_blank" rel="noopener">부족한 내용을 알려 주세요</a>.
+  social:
+    - icon: fontawesome/solid/globe
+      link: https://www.gl-inet.com
+    - icon: fontawesome/brands/github
+      link: https://github.com/gl-inet/
+    - icon: fontawesome/brands/facebook
+      link: https://www.facebook.com/gl.inet.wifi/
+    - icon: fontawesome/brands/twitter
+      link: https://twitter.com/GLiNetWiFi
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/company/gl-inet.com/
+    - icon: fontawesome/brands/youtube
+      link: https://www.youtube.com/channel/UCBfNEzurltlIeFFCbUgHQyg
+    - icon: fontawesome/brands/pinterest
+      link: https://www.pinterest.com/glinetWiFi/
+  version:
+    provider: mike
+  alternate:
+    - name: English
+      link: /router/en/4/
+      lang: en
+    - name: Deutsch
+      link: /router/de/4/
+      lang: de
+    - name: Español
+      link: /router/es/4/
+      lang: es
+    - name: Français
+      link: /router/fr/4/
+      lang: fr
+    - name: Italiano
+      link: /router/it/4/
+      lang: it
+    - name: 日本語
+      link: /router/ja/4/
+      lang: ja
+    - name: Nederlands
+      link: /router/nl/4/
+      lang: nl
+    - name: Polski
+      link: /router/pl/4/
+      lang: pl
+    - name: Svenska
+      link: /router/sv/4/
+      lang: sv
+    - name: Українська
+      link: /router/uk/4/
+      lang: uk
+
+extra_css:
+  - https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.1/photoswipe.min.css
+  - https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.1/default-skin/default-skin.min.css
+  - https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.0.1/dist/cookieconsent.css
+
+  - stylesheets/extra.css
+extra_javascript:
+  - https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.1/photoswipe.min.js
+  - https://cdnjs.cloudflare.com/ajax/libs/photoswipe/4.1.1/photoswipe-ui-default.min.js
+  - https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.0.1/dist/cookieconsent.umd.js
+  - javascripts/analytics.js
+  - javascripts/extra.js
+  - javascripts/cookieconsent.js
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.details
+  - toc:
+      permalink: true
+  - admonition
+
+# Only translated pilot pages belong in the local navigation.
+# Do not add a public Korean alternate or enable deployment during bootstrap.
+nav:
+  - 홈: index.md
+  - FAQ:
+      - 최초 설정: faq/first_time_setup.md
+      - 'OpenVPN: TCP와 UDP 비교': faq/openvpn_tcp_udp.md
+  - 인터페이스 가이드:
+      - 관리자 비밀번호: interface_guide/admin_password.md
+      - 시간대: interface_guide/time_zone.md

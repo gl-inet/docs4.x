@@ -36,10 +36,12 @@ from urllib.parse import unquote
 import markdown
 from markdown.extensions.toc import slugify
 
+from doc_languages import ACTIVE_LANGS, SOURCE_LANG, SUPPORTED_LANGS
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DOCS_ROOT = REPO_ROOT / "docs"
-SOURCE_LANG = "en"
-LANGS = ("en", "de", "es", "fr", "it", "ja", "nl", "pl", "sv", "uk")
+# Preserve the active-language default for existing callers.
+LANGS = ACTIVE_LANGS
 
 # Keep in sync with markdown_extensions in docs/<lang>/mkdocs.yml.
 MD_EXTENSIONS = [
@@ -71,7 +73,7 @@ SECTION_TOKEN_RES = (
     re.compile(r"\*\*([^*\n]+)\*\*"),
 )
 # Image URLs contain the language, e.g. /docs/router/de/4/.
-LANG_SEGMENT_RE = re.compile(r"/(?:" + "|".join(LANGS) + r")/")
+LANG_SEGMENT_RE = re.compile(r"/(?:" + "|".join(SUPPORTED_LANGS) + r")/")
 # English-only trailing sections, see EXCLUDED_TRAILING_MARKDOWN_SECTIONS in translation_delta.py.
 UNTRANSLATED_TRAILING_IDS = {"regulatory-statements"}
 
@@ -632,12 +634,12 @@ def main(argv: list[str] | None = None) -> int:
     sub = parser.add_subparsers(dest="command", required=True)
 
     check = sub.add_parser("check", help="report heading ID and anchor link problems")
-    check.add_argument("--lang", nargs="+", default=list(LANGS), choices=LANGS)
+    check.add_argument("--lang", nargs="+", default=list(LANGS), choices=SUPPORTED_LANGS)
     check.add_argument("--verbose", action="store_true", help="also list IDs that exist only in a localized page")
     check.set_defaults(func=cmd_check)
 
     add = sub.add_parser("add", help="add explicit heading IDs")
-    add.add_argument("--lang", required=True, choices=LANGS)
+    add.add_argument("--lang", required=True, choices=SUPPORTED_LANGS)
     add.add_argument("--dry-run", action="store_true")
     add.add_argument("pages", nargs="*", help="pages relative to docs/<lang>/docs")
     add.set_defaults(func=cmd_add)

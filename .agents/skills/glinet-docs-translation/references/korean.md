@@ -4,14 +4,28 @@ Use language code `ko` and display name `한국어`. The planned language root i
 
 ## Rollout Boundaries {#rollout-boundaries}
 
-Korean is not yet an active site or scheduled translation target. These rules prepare later bootstrap work; they do not add Korean to the current language allowlists, cache, build matrix, or public selector.
+Korean is not yet an active site or scheduled translation target. Explicit validation and cache commands support Korean, and staged/PR checks recognize changed Korean files. Default reports/checks, `mark --lang all`, the automated patch guard, scheduled translation builds, deployment, and the public selector still cover only the active sites. A partial Korean directory does not activate it.
 
 - Use current English sources only, including navigation, redirects, templates, and visible JavaScript strings. Record the English baseline for each translation batch; do not use another translation as the source.
 - Plan to cover all eligible English articles in reviewed batches. Confirm the launch scope before creating content, and do not expose a partial public site implicitly.
 - For the initial rollout, keep Downloads outside the Korean translation scope and point the homepage Manuals card and other relevant entry points explicitly to `/router/en/4/downloads/`. Do not create a Korean download list or infer Korean PDF URLs. Revisit this policy separately if Korean manuals become available.
 - Keep the English-only trailing Regulatory Statements exclusion. Do not copy localized-only legal declarations from other languages or generate new Korean declarations.
-- Before recording translations, add and test Korean support in the validation, cache, and translation safeguards. Do not manually edit `.translation-cache.json` or enable scheduled Korean translation while the site is incomplete.
+- Record only reviewed Korean translations that pass the explicit checks below. Do not manually edit `.translation-cache.json` or enable scheduled Korean translation while the site is incomplete.
 - Review a small pilot before scaling up. Use the normal strict build and test actual Korean search, phone layout, navigation, and deep links before enabling deployment or public language switching.
+
+## Explicit Bootstrap Checks {#explicit-bootstrap-checks}
+
+Once the relevant Korean files exist, run from the repository root:
+
+```bash
+python scripts/anchors.py check --lang ko
+python scripts/i18n_check.py interface_guide/example.md --lang ko
+python scripts/translation_delta.py --langs ko
+python scripts/translation_delta.py mark docs/en/docs/interface_guide/example.md --lang ko --model <actual-model>
+python scripts/translation_delta.py diff docs/en/docs/interface_guide/example.md --lang ko
+```
+
+Replace `interface_guide/example.md` with a real reviewed page. Scoped i18n checks fail when a requested page or translation is missing. Changed-file checks and configuration marking permit not-yet-translated pages and not-yet-added English redirects during bootstrap, but still reject orphan pages and invalid or mismatched redirects already present in Korean. Before launch, run `python scripts/i18n_check.py --lang ko` to enforce whole-site coverage and complete redirect parity. `mark` refuses missing or invalid targets. Stage each changed Korean file together with its valid cache record; changed-file checks enforce this even while Korean is inactive. Downloads remains excluded from marking and bootstrap translation. The scheduled patch guard deliberately rejects Korean until a later, reviewed activation change.
 
 ## Style and Spacing {#style-and-spacing}
 
@@ -77,4 +91,4 @@ Keep brands, model names, protocols, and standards unchanged, including `GL.iNet
 - Verify that Korean reads naturally and that remaining English is intentional UI text, a proper name, a technical identifier, or a quotation.
 - Verify heading IDs, Markdown structure, images, links, code, warnings, limits, and technical values against English.
 - Verify Korean fonts and wrapping on desktop and phone, real Korean search results, homepage and consent dialogs, and image-viewer accessibility labels.
-- Run the repository checks and strict builds after Korean tooling is implemented. Report unavailable checks or unresolved issues; do not bypass errors with fabricated cache records or unexplained allowlist entries.
+- Run explicit Korean repository checks and normal strict builds when the site exists, in addition to the active-language checks. Report unavailable checks or unresolved issues; do not bypass errors with fabricated cache records or unexplained allowlist entries.

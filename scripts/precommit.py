@@ -31,7 +31,7 @@ CI runs the same checks on the files a pull request changes:
 from __future__ import annotations
 
 import argparse
-from contextlib import contextmanager
+from contextlib import contextmanager, nullcontext
 import io
 import json
 import pathlib
@@ -46,7 +46,7 @@ import anchors  # noqa: E402
 import i18n_check  # noqa: E402
 import translation_delta  # noqa: E402
 
-LANGS = anchors.LANGS
+LANGS = anchors.SUPPORTED_LANGS
 PATH_RE = re.compile(r"^docs/(?P<lang>[a-z]{2})/(?P<rest>.+)$")
 
 
@@ -199,7 +199,7 @@ def cache_errors(files: list[tuple[str, str]], base: str | None = None) -> list[
     candidates = []
     for status, path in files:
         match = PATH_RE.match(path)
-        if status == "D" or not match or match.group("lang") not in translation_delta.DEFAULT_LANGS:
+        if status == "D" or not match or match.group("lang") not in translation_delta.SUPPORTED_LANGS:
             continue
         lang, rest = match.group("lang"), match.group("rest")
         source = f"docs/en/{rest}"
@@ -281,8 +281,14 @@ def check_changes(base: str | None = None) -> int:
             if rel in pages[lang] or "broken anchor link" in error:
                 errors.append(f"[anchors] {error}")
 
-    for lang in sorted(file_check_langs):
-        errors.extend(str(issue) for issue in i18n_check.check_language_files(lang))
+    if file_check_langs:
+        # File existence and redirect config must come from the submitted index,
+        # not untracked pages or unstaged repairs. PR mode already materializes HEAD.
+        snapshot = nullcontext() if base else committed_docs(git("write-tree").strip())
+        with snapshot:
+            for lang in sorted(file_check_langs):
+                errors.extend(str(issue) for issue in i18n_check.check_language_files(
+                    lang, require_complete=lang in anchors.LANGS))
 
     for lang, path in localized_files:
         source = translation_delta.repo_path(path).replace(f"docs/{lang}/", "docs/en/", 1)

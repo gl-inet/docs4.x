@@ -16,7 +16,7 @@ GL.iNet 라우터에서 서버(예: [OpenVPN 서버](https://docs.gl-inet.com/ro
 
 ## GL.iNet 라우터를 기본 라우터로 사용하는 경우 {#using-a-glinet-router-as-your-primary-router}
 
-[이 링크](https://docs.gl-inet.com/router/en/4/interface_guide/port_forwarding/){target="_blank"}를 참조하세요.
+[이 링크](../interface_guide/port_forwarding.md){target="_blank"}를 참조하세요.
 
 ## 다른 브랜드의 라우터를 기본 라우터로 사용하는 경우 {#using-another-router-brand-as-your-primary-router}
 

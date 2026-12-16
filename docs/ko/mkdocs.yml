@@ -35,6 +35,8 @@ plugins:
         'tutorials/time_zone.md': 'interface_guide/time_zone.md'
         'tutorials/wireguard_server.md': 'interface_guide/wireguard_server.md'
         'tutorials/network_storage.md': 'interface_guide/network_storage.md'
+        'tutorials/ipv6.md': 'interface_guide/ipv6.md'
+        'tutorials/ddns.md': 'interface_guide/ddns.md'
 
 hooks:
   - ../../scripts/alternate_links.py
@@ -141,6 +143,9 @@ nav:
       - 시간대: interface_guide/time_zone.md
       - WireGuard 서버: interface_guide/wireguard_server.md
       - 네트워크 스토리지: interface_guide/network_storage.md
+      - IPv6: interface_guide/ipv6.md
+      - 동적 DNS: interface_guide/ddns.md
+      - 포트 포워딩: interface_guide/port_forwarding.md
   - 튜토리얼:
       - 공인 IP 주소 확인: tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address.md
       - 기본 라우터의 포트 포워딩 설정: tutorials/how_to_set_up_port_forwarding.md

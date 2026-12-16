@@ -56,7 +56,7 @@ GL.iNet 라우터에서 WireGuard 서버를 설정하려면 다음 동영상을 
 
         ![Xfinity 게이트웨이](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_server/xfinitygateway.jpg){class="glboxshadow"}
 
-    - **IPv6 Address**: GL.iNet 라우터에서는 기본적으로 IPv6가 비활성화되어 있습니다. IPv6 주소를 사용하려면 라우터에서 [IPv6](https://docs.gl-inet.com/router/en/4/interface_guide/ipv6/)를 활성화하세요.
+    - **IPv6 Address**: GL.iNet 라우터에서는 기본적으로 IPv6가 비활성화되어 있습니다. IPv6 주소를 사용하려면 라우터에서 [IPv6](ipv6.md)를 활성화하세요.
 
     - **Listen Port**: WireGuard 서버가 수신 대기하는 UDP 포트입니다. 기본값은 일반적으로 사용되는 WireGuard 포트인 `51820`입니다. 네트워크에서 해당 포트를 이미 사용 중인 경우가 아니면 기본값을 유지하세요. 포트를 변경하면 각 클라이언트의 `Endpoint`와 상위 라우터의 포트 포워딩 규칙도 설정에 맞게 업데이트하세요.
 
@@ -107,7 +107,7 @@ GL.iNet 라우터에서 WireGuard 서버를 설정하려면 다음 동영상을 
 
     필요한 경우 공인 IP, DDNS 도메인, 현재 WAN IP 중에서 서버 주소를 지정할 수 있습니다. 이 기능은 펌웨어 v4.8부터 사용할 수 있습니다. 변경하면 구성 파일의 서버 주소도 동시에 업데이트됩니다.
 
-    예를 들어 네트워크의 공인 IP가 자주 변경된다면 [DDNS](https://docs.gl-inet.com/router/en/4/interface_guide/ddns/)를 활성화하고 DDNS 도메인을 서버 주소로 사용하는 것이 좋습니다.
+    예를 들어 네트워크의 공인 IP가 자주 변경된다면 [DDNS](ddns.md)를 활성화하고 DDNS 도메인을 서버 주소로 사용하는 것이 좋습니다.
 
     ![서버 주소 변경](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_server/change_server_address.png){class="glboxshadow"}
 

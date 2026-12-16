@@ -22,6 +22,7 @@ KOREAN = ROOT / "docs/ko"
 PAGES = ("index.md", "faq/first_time_setup.md", "faq/openvpn_tcp_udp.md",
          "interface_guide/admin_password.md", "interface_guide/time_zone.md",
          "interface_guide/wireguard_server.md", "interface_guide/network_storage.md",
+         "interface_guide/ipv6.md", "interface_guide/ddns.md", "interface_guide/port_forwarding.md",
          "tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address.md",
          "tutorials/how_to_set_up_port_forwarding.md")
 
@@ -104,6 +105,23 @@ class KoreanSitePilotTests(unittest.TestCase):
         rows = lambda text: [line.strip() for line in text.splitlines() if line.startswith("| GL-")]
         self.assertTrue(rows(en))
         self.assertEqual(rows(en), rows(ko))
+
+    def test_translated_vpn_dependencies_replace_english_fallbacks(self):
+        links = {
+            "interface_guide/wireguard_server.md": ("ipv6.md", "ddns.md"),
+            "interface_guide/ddns.md": ("../tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address.md",),
+            "tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address.md": ("../interface_guide/port_forwarding.md",),
+            "tutorials/how_to_set_up_port_forwarding.md": ("../interface_guide/port_forwarding.md",),
+        }
+        for rel, targets in links.items():
+            text = (KOREAN / "docs" / rel).read_text(encoding="utf-8")
+            for target in targets:
+                with self.subTest(rel=rel, target=target):
+                    self.assertIn("](" + target + ")", text)
+        for rel in PAGES:
+            text = (KOREAN / "docs" / rel).read_text(encoding="utf-8")
+            for target in ("ipv6", "ddns", "port_forwarding"):
+                self.assertNotIn("https://docs.gl-inet.com/router/en/4/interface_guide/" + target + "/", text, rel)
 
     def test_language_selector_uses_published_page_urls_in_standalone_preview(self):
         env = Environment(loader=ChoiceLoader([

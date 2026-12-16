@@ -27,7 +27,7 @@
 
 - [GL.iNet 라우터에서 WireGuard 서버 설정하기](../interface_guide/wireguard_server.md)
 - [GL.iNet 라우터에서 OpenVPN 서버 설정하기](https://docs.gl-inet.com/router/en/4/interface_guide/openvpn_server/)
-- [포트 포워딩](https://docs.gl-inet.com/router/en/4/interface_guide/port_forwarding/)
+- [포트 포워딩](../interface_guide/port_forwarding.md)
 
 ---
 

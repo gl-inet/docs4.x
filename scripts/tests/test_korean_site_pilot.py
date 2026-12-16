@@ -27,6 +27,8 @@ PAGES = ("index.md", "faq/first_time_setup.md", "faq/openvpn_tcp_udp.md",
          "interface_guide/security.md", "interface_guide/advanced_settings.md",
          "tutorials/wireguard_server_access_to_client_lan_side.md",
          "faq/led.md", "faq/upgrade_uboot_version.md",
+         "faq/debrick.md", "faq/repair_network_or_reset_firmware.md",
+         "faq/cannot_access_web_admin_panel.md",
          "interface_guide/reset_firmware.md",
          "tutorials/how_to_enable_openvpn_tap_s2s_mode_on_glinet_routers.md",
          "tutorials/how_to_configure_domain_and_ip_filtering_rules_for_glinet_routers_via_an_online_text_file.md")
@@ -129,6 +131,33 @@ class KoreanSitePilotTests(unittest.TestCase):
                     self.assertIsNone(anchors.resolve_target(rel, url.partition("#")[0]),
                                       (str(root), rel, url))
 
+    def test_recovery_chain_retains_exact_source_relative_links(self):
+        for rel in ("faq/debrick.md", "faq/repair_network_or_reset_firmware.md",
+                    "faq/cannot_access_web_admin_panel.md"):
+            def relative_links(root):
+                text = (root / rel).read_text(encoding="utf-8")
+                urls = [match.group(1) for pattern in i18n_check.LINK_RES
+                        for match in pattern.finditer(text)]
+                return sorted(url for url in urls if not urlsplit(url).scheme
+                              and not url.startswith("/"))
+            source = relative_links(ROOT / "docs/en/docs")
+            self.assertTrue(source, rel)
+            self.assertEqual(source, relative_links(KOREAN / "docs"), rel)
+
+    def test_recovery_entry_points_stay_local(self):
+        setup = (KOREAN / "docs/faq/first_time_setup.md").read_text(encoding="utf-8")
+        self.assertEqual(2, setup.count("](cannot_access_web_admin_panel.md)"))
+        self.assertNotIn("https://docs.gl-inet.com/router/en/4/faq/cannot_access_web_admin_panel/", setup)
+        home = Links()
+        home.feed((KOREAN / "overrides/home.html").read_text(encoding="utf-8"))
+        self.assertIn("faq/debrick/", home.hrefs)
+        self.assertNotIn("https://docs.gl-inet.com/router/en/4/faq/debrick/", home.hrefs)
+        reset = (KOREAN / "docs/faq/repair_network_or_reset_firmware.md").read_text(encoding="utf-8")
+        recovery = (KOREAN / "docs/faq/debrick.md").read_text(encoding="utf-8")
+        self.assertIn("U-Boot 복구 모드", reset)
+        self.assertIn("U-Boot 복구 모드", recovery)
+        self.assertNotIn("U-Boot 안전 모드", reset)
+
     def test_reset_video_attributes_match_source_and_titles_are_localized(self):
         class Frames(HTMLParser):
             def __init__(self):
@@ -139,17 +168,21 @@ class KoreanSitePilotTests(unittest.TestCase):
                 if tag == "iframe":
                     self.frames.append(dict(attrs))
 
-        parsed = []
-        for root in (ROOT / "docs/en/docs", KOREAN / "docs"):
-            parser = Frames()
-            parser.feed((root / "interface_guide/reset_firmware.md").read_text(encoding="utf-8"))
-            parsed.append(parser.frames)
-        self.assertEqual(2, len(parsed[0]))
-        self.assertEqual(len(parsed[0]), len(parsed[1]))
-        for source, target in zip(*parsed):
-            self.assertEqual("YouTube 동영상 플레이어", target.pop("title"))
-            source.pop("title")
-            self.assertEqual(source, target)
+        for rel, expected_count in (("interface_guide/reset_firmware.md", 2),
+                                    ("faq/debrick.md", 1),
+                                    ("faq/repair_network_or_reset_firmware.md", 2)):
+            with self.subTest(rel=rel):
+                parsed = []
+                for root in (ROOT / "docs/en/docs", KOREAN / "docs"):
+                    parser = Frames()
+                    parser.feed((root / rel).read_text(encoding="utf-8"))
+                    parsed.append(parser.frames)
+                self.assertEqual(expected_count, len(parsed[0]))
+                self.assertEqual(len(parsed[0]), len(parsed[1]))
+                for source, target in zip(*parsed):
+                    self.assertEqual("YouTube 동영상 플레이어", target.pop("title"))
+                    source.pop("title")
+                    self.assertEqual(source, target)
 
     def test_language_selector_uses_published_page_urls_in_standalone_preview(self):
         env = Environment(loader=ChoiceLoader([

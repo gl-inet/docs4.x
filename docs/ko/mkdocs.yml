@@ -40,6 +40,9 @@ plugins:
         'tutorials/led.md': 'faq/led.md'
         'tutorials/reset_firmware.md': 'interface_guide/reset_firmware.md'
         'tutorials/tap_s2s_vs_tun.md': 'tutorials/how_to_enable_openvpn_tap_s2s_mode_on_glinet_routers.md'
+        'tutorials/cannot_access_web_admin_panel.md': 'faq/cannot_access_web_admin_panel.md'
+        'tutorials/debrick.md': 'faq/debrick.md'
+        'tutorials/repair_network_or_reset_firmware.md': 'faq/repair_network_or_reset_firmware.md'
 
 hooks:
   - ../../scripts/alternate_links.py
@@ -144,6 +147,9 @@ nav:
       - GL.iNet 모바일 앱: faq/mobile_app.md
       - LED 표시등 상태: faq/led.md
       - U-Boot 버전 업그레이드: faq/upgrade_uboot_version.md
+      - 웹 관리 패널에 액세스할 수 없음: faq/cannot_access_web_admin_panel.md
+      - 네트워크 복구 및 공장 초기화: faq/repair_network_or_reset_firmware.md
+      - U-Boot로 라우터 복구: faq/debrick.md
   - 인터페이스 가이드:
       - 관리자 비밀번호: interface_guide/admin_password.md
       - 시간대: interface_guide/time_zone.md

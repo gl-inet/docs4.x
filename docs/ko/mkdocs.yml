@@ -167,7 +167,7 @@ nav:
       - 클라이언트: interface_guide/clients.md
       - 네트워크 가속: interface_guide/network_acceleration.md
       - 네트워크 모드: interface_guide/network_mode.md
-      - Mesh: interface_guide/mesh.md
+      - 메시: interface_guide/mesh.md
       - 플러그인: interface_guide/plugins.md
       - 보안: interface_guide/security.md
       - 펌웨어 초기화: interface_guide/reset_firmware.md

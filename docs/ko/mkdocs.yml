@@ -50,6 +50,9 @@ plugins:
         'tutorials/network_acceleration.md': 'interface_guide/network_acceleration.md'
         'tutorials/plugins.md': 'interface_guide/plugins.md'
         'tutorials/network_mode.md': 'interface_guide/network_mode.md'
+        'interface_guide/firmware_upgrade.md': 'interface_guide/upgrade.md'
+        'tutorials/firmware_upgrade.md': 'interface_guide/upgrade.md'
+        'tutorials/log.md': 'interface_guide/log.md'
 
 hooks:
   - ../../scripts/alternate_links.py
@@ -175,6 +178,8 @@ nav:
       - 네트워크 품질: interface_guide/network_quality.md
       - 플러그인: interface_guide/plugins.md
       - 보안: interface_guide/security.md
+      - 업그레이드: interface_guide/upgrade.md
+      - 로그: interface_guide/log.md
       - 펌웨어 초기화: interface_guide/reset_firmware.md
       - 고급 설정: interface_guide/advanced_settings.md
   - 튜토리얼:
@@ -184,3 +189,5 @@ nav:
       - OpenVPN TAP-S2S 활성화: tutorials/how_to_enable_openvpn_tap_s2s_mode_on_glinet_routers.md
       - 도메인 및 IP 필터링 규칙 구성: tutorials/how_to_configure_domain_and_ip_filtering_rules_for_glinet_routers_via_an_online_text_file.md
       - Wi-Fi 커버리지와 액세스 포인트 및 송신 출력 이해하기: tutorials/understanding_wifi_coverage_access_points_and_transmit_power.md
+      - 라우터 펌웨어 수동 업그레이드 또는 다운그레이드: tutorials/how_to_upgrade_downgrade_router.md
+      - 모바일 앱 로그 확인: tutorials/how_to_retrieve_the_mobile_app_log.md

@@ -18,7 +18,7 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
 ---
 
-У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **WireGuard** у верхньому правому куті. v4.7 / v4.8: **VPN** -> **WireGuard Client**
+У вебпанелі адміністрування перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **WireGuard** у верхньому правому куті. v4.7 / v4.8: **VPN** -> **WireGuard Client**
 
 Маршрутизатори GL.iNet мають вбудовану підтримку WireGuard для наведених нижче VPN-провайдерів. Якщо у вас є активна передплата, виберіть свого постачальника VPN нижче, щоб переглянути інструкції.
 
@@ -61,7 +61,7 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
     Після встановлення з’єднання біля файлу конфігурації з’явиться зелена крапка.
 
-    ![azirevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn2-2.png){class="glboxshadow"}
+    ![З’єднання встановлено: AzireVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn2-2.png){class="glboxshadow"}
 
     Відомості про з’єднання VPN також можна переглянути на **VPN Dashboard**.
 

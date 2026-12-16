@@ -18,7 +18,7 @@ Titta på videon eller följ stegen för att konfigurera WireGuard Client.
 
 ---
 
-Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **WireGuard** uppe till höger. v4.7 / v4.8: **VPN** -> **WireGuard Client**
+Gå till **VPN** -> **VPN Client Profile** i webbadministrationspanelen och välj fliken **WireGuard** uppe till höger. v4.7 / v4.8: **VPN** -> **WireGuard Client**
 
 GL.iNet-routrar har inbyggt WireGuard-stöd för följande leverantörer. Om du har ett aktivt abonnemang väljer du din VPN-leverantör nedan för att visa instruktionerna.
 

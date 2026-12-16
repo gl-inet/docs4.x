@@ -70,7 +70,7 @@ OpenVPN — протокол VPN із відкритим вихідним код
 
     Натисніть **Update Servers**, щоб отримати актуальний список доступних серверів і уникнути збоїв підключення через технічне обслуговування або вимкнення серверів.
 
-    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn6.png){class="glboxshadow"}
+    ![Оновлення серверів NordVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn6.png){class="glboxshadow"}
 
 7. Видалення конфігурацій
 

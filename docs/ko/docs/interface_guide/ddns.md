@@ -16,7 +16,7 @@
 
 ![Dynamic DNS 페이지의 Security Settings 버튼](https://static.gl-inet.com/docs/router/en/4/interface_guide/ddns/security_settings-1.png){class="glboxshadow"}
 
-팝업 창에서 사용하려는 원격 액세스 프로토콜이 활성화되어 있는지 확인하세요. 활성화되어 있지 않으면 SYSTEM -> Security -> Remote Access Control로 이동하여 활성화하세요.
+팝업 창에서 사용하려는 원격 액세스 프로토콜이 활성화되어 있는지 확인하세요. 활성화되어 있지 않으면 **SYSTEM** -> **Security** -> **Remote Access Control**로 이동하여 활성화하세요.
 
 ![원격 액세스 프로토콜의 활성화 상태를 보여 주는 팝업 창](https://static.gl-inet.com/docs/router/en/4/interface_guide/ddns/security_settings-2.png){class="glboxshadow"}
 
@@ -80,7 +80,7 @@ DDNS 테스트 도구를 사용하거나 명령어로 직접 확인하여 DDNS�
 
     ![DDNS 활성화 및 약관 동의](https://static.gl-inet.com/docs/router/en/4/interface_guide/ddns/enable_ddns.png){class="glboxshadow"}
 
-2. 웹 관리 패널에서 SYSTEM -> Security -> Remote Access Control로 이동하세요.
+2. 웹 관리 패널에서 **SYSTEM** -> **Security** -> **Remote Access Control**로 이동하세요.
 
     ![원격 액세스가 비활성화된 Remote Access Control 설정](https://static.gl-inet.com/docs/router/en/4/interface_guide/ddns/remote_access_disabled.png){class="glboxshadow"}
 
@@ -124,7 +124,7 @@ HTTPS 원격 액세스를 계속하려면 하단의 **Advanced**를 클릭하세
 
     ![DDNS 활성화 및 약관 동의](https://static.gl-inet.com/docs/router/en/4/interface_guide/ddns/enable_ddns.png){class="glboxshadow"}
 
-2. 웹 관리 패널에서 SYSTEM -> Security -> Remote Access Control로 이동하세요.
+2. 웹 관리 패널에서 **SYSTEM** -> **Security** -> **Remote Access Control**로 이동하세요.
 
     ![원격 액세스가 비활성화된 Remote Access Control 설정](https://static.gl-inet.com/docs/router/en/4/interface_guide/ddns/remote_access_disabled.png){class="glboxshadow"}
 

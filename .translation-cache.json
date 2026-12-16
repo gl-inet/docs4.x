@@ -3712,9 +3712,9 @@
       },
       "ko": {
         "source_hash": "5cbd4cfdb1dccb07874898795283c97892f4820d33322acc116a021943c8157e",
-        "target_hash": "ea2a4facfcbd7554dbf4e90b785307815d8b99fc2dcdf3539a06ec1e8eac0b05",
+        "target_hash": "7c9dab869f6e179a02cfb516b16bd921555bf3b6c643fd58d5225f2530c0c54d",
         "model": "gpt-6.1-sol",
-        "updated_at": 1797392644,
+        "updated_at": 1797393720,
         "source_blob": "29f44d977adbbe85eb211f1b65c8416a4afb2cd6"
       }
     }

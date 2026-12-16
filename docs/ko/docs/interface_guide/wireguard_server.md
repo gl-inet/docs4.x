@@ -4,7 +4,7 @@ WireGuard®는 최첨단 암호화 기술을 사용하는 매우 간단하면서
 
 GL.iNet 라우터에서 WireGuard 서버를 설정하려면 다음 동영상을 보거나 아래 단계를 따르세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/jvc-CNmXfuM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jvc-CNmXfuM" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## 공인 IP 주소가 있는지 확인하기 {#make-sure-you-have-a-public-ip-address}
 

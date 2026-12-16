@@ -1,6 +1,6 @@
 # 포트 포워딩 {#port-forwarding}
 
-**참고**: 이 가이드는 펌웨어 v4.6 이상에 적용됩니다. 이전 펌웨어 버전은 [방화벽](https://docs.gl-inet.com/router/en/4/interface_guide/firewall/)을 참고하세요.
+**참고**: 이 가이드는 펌웨어 v4.6 이상에 적용됩니다. 이전 펌웨어 버전은 [방화벽](firewall.md)을 참고하세요.
 
 ---
 

@@ -22,6 +22,7 @@ This repository contains GL.iNet router documentation built with MkDocs. These r
 - Keep headings, callouts, numbered steps, bullet lists, tables, image references, links, and separators coherent with nearby pages.
 - Preserve admonition blocks such as `!!! Note` and keep their content complete.
 - Keep image URLs and relative links unchanged unless the target file or path intentionally changes.
+- In translations, preserve source-relative article paths and fragments. Do not replace them with absolute published-language URLs to work around missing localized pages. Translate missing destinations or report the unresolved dependency. Genuine external source links, shared image URLs, language-selector destinations, and approved English Downloads resources are separate cases.
 
 ## Heading IDs and Anchor Links
 

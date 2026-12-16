@@ -18,6 +18,8 @@ block an unrelated change. Errors fail the check; warnings are only reported.
                         image file name, e.g. ![vpnsafe4](.../vpnsafe3.jpg)
   copied-link (warning) an "Official Website" link of an English page that is
                         also used under another heading of the page
+  relative-link (error) a source-relative article link converted to an absolute
+                        documentation-site URL in a translation
 
 Structure checks (heading IDs, anchors, localized pages) are run by
 ``python scripts/precommit.py --base origin/master``.
@@ -38,6 +40,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from bisect import bisect_right
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from pathlib import Path
@@ -347,6 +350,51 @@ def check_copied_links(pages: dict[str, set[int]]) -> list[Finding]:
     return findings
 
 
+def check_relative_links(pages: dict[str, set[int]]) -> list[Finding]:
+    """Keep source-relative links relative, independently of URL equivalence checks."""
+    findings = []
+    for path, numbers in pages.items():
+        match = PAGE_RE.match(path)
+        if not match or match['lang'] == 'en':
+            continue
+        rel = path.split('/docs/', 1)[1]
+        source = f'docs/en/docs/{rel}'
+        try:
+            source_lines = page_lines(source)
+        except subprocess.CalledProcessError:
+            continue
+        relative_targets = set()
+        absolute_budget = Counter()
+        for _, raw in prose_lines(source_lines):
+            for pattern in i18n_check.LINK_RES:
+                for link in pattern.findall(raw):
+                    parsed = urllib.parse.urlsplit(link)
+                    if not parsed.scheme and not parsed.netloc and not link.startswith('/'):
+                        relative_targets.add(i18n_check.normalize_link(rel, link))
+                    elif parsed.scheme in ('http', 'https') and parsed.netloc == 'docs.gl-inet.com':
+                        absolute_budget[i18n_check.normalize_link(rel, link)] += 1
+        for number, raw in prose_lines(page_lines(path)):
+            for pattern in i18n_check.LINK_RES:
+                for link in pattern.findall(raw):
+                    parsed = urllib.parse.urlsplit(link)
+                    target = i18n_check.normalize_link(rel, link)
+                    if parsed.scheme in ('http', 'https') and parsed.netloc == 'docs.gl-inet.com':
+                        # Preserve intentional source-absolute occurrences, including when
+                        # the same article also has relative links elsewhere in the page.
+                        if absolute_budget[target]:
+                            absolute_budget[target] -= 1
+                            continue
+                        if number not in numbers or target not in relative_targets:
+                            continue
+                        findings.append(Finding(
+                            'error', 'relative-link', path, number,
+                            f'English uses a relative article link for {link}; preserve its relative '
+                            'path and fragment instead of linking to a published language site. '
+                            'Translate missing destinations rather than hiding them with absolute URLs.',
+                        ))
+    return findings
+
+
 def explicit_ids(lines: list[str]) -> set[str]:
     return {h.explicit_id for h in anchors.parse_headings(lines) if h.explicit_id}
 
@@ -413,7 +461,8 @@ def main(argv: list[str] | None = None) -> int:
         findings += check_grammar(pages, args.languagetool)
     else:
         print("grammar: skipped, no --languagetool server given")
-    findings += check_heading_ids(args.base) + check_alt_text(pages) + check_copied_links(pages)
+    findings += (check_heading_ids(args.base) + check_alt_text(pages)
+                 + check_copied_links(pages) + check_relative_links(pages))
     findings.sort(key=lambda f: (f.path, f.line, f.check))
 
     report(findings)

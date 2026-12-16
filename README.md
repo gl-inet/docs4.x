@@ -113,14 +113,14 @@ If you are reviewing or translating localized content, open the English source p
 
 ### Korean Local Pilot {#korean-local-pilot}
 
-A local-only Korean preview is available under `docs/ko/`. It contains the homepage and eleven articles: first-time setup, OpenVPN TCP/UDP comparison, admin password, time zone, WireGuard server setup, public IP checking, port forwarding on a primary router, network storage, IPv6, Dynamic DNS, and Port Forwarding. The WireGuard workflow links locally to its translated public-IP, IPv6, DDNS, and port-forwarding dependencies; untranslated destinations explicitly open English documentation. No Korean manuals are implied.
+A local-only Korean preview is available under `docs/ko/`. It contains the homepage and eleven articles: first-time setup, OpenVPN TCP/UDP comparison, admin password, time zone, WireGuard server setup, public IP checking, port forwarding on a primary router, network storage, IPv6, Dynamic DNS, and Port Forwarding. The WireGuard workflow links locally to its translated public-IP, IPv6, DDNS, and port-forwarding dependencies; article links preserve the English source-relative paths and fragments. Some linked Korean pages are not yet translated and will remain unavailable in this unpublished pilot until later batches. No Korean manuals are implied.
 
 ```bash
 mkdocs serve -f docs/ko/mkdocs.fast.yml
 mkdocs build -f docs/ko/mkdocs.yml --strict
 ```
 
-The fast configuration is only for editing; use the normal configuration for final validation. Run Korean checks explicitly (`python scripts/anchors.py check --lang ko` and scoped `python scripts/i18n_check.py <page> --lang ko`). The full `python scripts/i18n_check.py --lang ko` and Korean delta report still show the untranslated catalog and deferred redirects; a passing pilot check is not launch approval. Korean remains outside scheduled translation, deployment, and the public language selectors. See the [Korean translation reference](.agents/skills/glinet-docs-translation/references/korean.md) before extending the pilot. Korean-reader and full browser review remain required before launch.
+The fast configuration is only for editing; use the normal configuration for final validation. Run Korean checks explicitly (`python scripts/anchors.py check --lang ko` and scoped `python scripts/i18n_check.py <page> --lang ko`). The full `python scripts/i18n_check.py --lang ko` and Korean delta report still show the untranslated catalog and deferred redirects; a passing pilot check is not launch approval. Restored source-relative links currently include untranslated Korean destinations, so the normal strict build reports missing-link warnings and fails until those pages are supplied; do not suppress these warnings or treat the partial preview as merge-ready. Korean remains outside scheduled translation, deployment, and the public language selectors. See the [Korean translation reference](.agents/skills/glinet-docs-translation/references/korean.md) before extending the pilot. Korean-reader and full browser review remain required before launch.
 
 ## Checks Before Committing
 

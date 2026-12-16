@@ -26,7 +26,7 @@
 
 DNS 서버 간 레코드 동기화에는 최대 10분의 지연이 발생할 수 있습니다. 따라서 DDNS를 활성화한 직후나 공인 IP가 변경되었을 때는 DDNS 도메인 이름으로 즉시 액세스하지 못할 수 있습니다.
 
-**참고**: DDNS와 VPN 클라이언트를 동시에 활성화하는 경우 **Services From GL.iNet Use VPN**이 비활성화되어 있는지 확인하세요. 이 기능은 VPN Dashboard의 [VPN 클라이언트 옵션](https://docs.gl-inet.com/router/en/4/interface_guide/vpn_dashboard_v4.8/#tunnel-options)에서 찾을 수 있습니다.
+**참고**: DDNS와 VPN 클라이언트를 동시에 활성화하는 경우 **Services From GL.iNet Use VPN**이 비활성화되어 있는지 확인하세요. 이 기능은 VPN Dashboard의 [VPN 클라이언트 옵션](vpn_dashboard_v4.8.md#tunnel-options)에서 찾을 수 있습니다.
 
 ## DDNS 작동 여부 확인하기 {#check-if-ddns-works}
 

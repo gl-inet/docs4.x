@@ -17,7 +17,7 @@ Review the changed lines and, where needed, the surrounding page and related pag
 
 - **accuracy**: product behavior, steps, values, versions, or warnings that contradict the rest of the page, nearby pages, or the PR description
 - **copy-paste**: text, links, image URLs, names, or values copied from another section or provider and not updated, for example an "Official Website" link that belongs to a different provider
-- **link**: links or anchors that point to the wrong page, section, or site
+- **link**: links or anchors that point to the wrong page, section, or site. For translations, preserve English source-relative article paths and fragments; flag conversion to absolute published-language URLs even when both URLs normalize to the same article. A missing localized destination is not a reason to hide the dependency with an absolute English URL. Preserve genuine external links already present in English, shared image URLs, and explicitly approved English Downloads resources.
 - **image**: alt text that does not match the image file name or the step it illustrates, or an image placed under the wrong step
 - **grammar** and **spelling**: errors in English prose, including product and protocol names written inconsistently with the rest of the docs
 - **terminology** and **ui-label**: UI labels and navigation paths that do not follow the format in `AGENTS.md` or nearby pages

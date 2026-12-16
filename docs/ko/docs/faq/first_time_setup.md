@@ -44,7 +44,7 @@ GL.iNet 라우터의 최초 설정 방법은 대부분 비슷합니다. 대부�
 
 3. **웹 관리 패널에 로그인하기**
 
-    웹 브라우저를 열고(호환성을 위해 Chrome, Edge, Safari를 권장합니다) [http://192.168.8.1](http://192.168.8.1)에 접속하세요. GL.iNet 로그인 페이지로 이동합니다. 웹 관리 패널에 접속할 수 없으면 [여기](https://docs.gl-inet.com/router/en/4/faq/cannot_access_web_admin_panel/)에서 문제 해결 방법을 확인하세요.
+    웹 브라우저를 열고(호환성을 위해 Chrome, Edge, Safari를 권장합니다) [http://192.168.8.1](http://192.168.8.1)에 접속하세요. GL.iNet 로그인 페이지로 이동합니다. 웹 관리 패널에 접속할 수 없으면 [여기](cannot_access_web_admin_panel.md)에서 문제 해결 방법을 확인하세요.
 
     관리자 비밀번호를 설정한 다음 **Next**를 클릭하세요.
 
@@ -64,10 +64,10 @@ GL.iNet 라우터의 최초 설정 방법은 대부분 비슷합니다. 대부�
 
 4. **인터넷에 연결하기**
 
-    * [이더넷 케이블로 인터넷에 연결](https://docs.gl-inet.com/router/en/4/interface_guide/internet_ethernet/)
-    * [기존 Wi-Fi로 인터넷에 연결](https://docs.gl-inet.com/router/en/4/interface_guide/internet_repeater/)
-    * [USB 테더링으로 인터넷에 연결](https://docs.gl-inet.com/router/en/4/interface_guide/internet_tethering/)
-    * [USB 모뎀으로 인터넷에 연결](https://docs.gl-inet.com/router/en/4/interface_guide/internet_cellular/)
+    * [이더넷 케이블로 인터넷에 연결](../interface_guide/internet_ethernet.md)
+    * [기존 Wi-Fi로 인터넷에 연결](../interface_guide/internet_repeater.md)
+    * [USB 테더링으로 인터넷에 연결](../interface_guide/internet_tethering.md)
+    * [USB 모뎀으로 인터넷에 연결](../interface_guide/internet_cellular.md)
 
 ## Wi-Fi가 없는 모델 {#for-models-that-dont-have-wi-fi}
 
@@ -83,7 +83,7 @@ GL.iNet 라우터의 최초 설정 방법은 대부분 비슷합니다. 대부�
 
 3. **웹 관리 패널에 로그인하기**
 
-    웹 브라우저를 열고(호환성을 위해 Chrome, Edge, Safari를 권장합니다) [http://192.168.8.1](http://192.168.8.1)에 접속하세요. GL.iNet 로그인 페이지로 이동합니다. 웹 관리 패널에 접속할 수 없으면 [여기](https://docs.gl-inet.com/router/en/4/faq/cannot_access_web_admin_panel/)에서 문제 해결 방법을 확인하세요.
+    웹 브라우저를 열고(호환성을 위해 Chrome, Edge, Safari를 권장합니다) [http://192.168.8.1](http://192.168.8.1)에 접속하세요. GL.iNet 로그인 페이지로 이동합니다. 웹 관리 패널에 접속할 수 없으면 [여기](cannot_access_web_admin_panel.md)에서 문제 해결 방법을 확인하세요.
 
     관리자 비밀번호를 설정한 다음 **Next**를 클릭하세요.
 
@@ -99,9 +99,9 @@ GL.iNet 라우터의 최초 설정 방법은 대부분 비슷합니다. 대부�
 
 4. **인터넷에 연결하기**
 
-    * [이더넷 케이블로 인터넷에 연결](https://docs.gl-inet.com/router/en/4/interface_guide/internet_ethernet/)
-    * [USB 테더링으로 인터넷에 연결](https://docs.gl-inet.com/router/en/4/interface_guide/internet_tethering/)
-    * [USB 모뎀으로 인터넷에 연결](https://docs.gl-inet.com/router/en/4/interface_guide/internet_cellular/)
+    * [이더넷 케이블로 인터넷에 연결](../interface_guide/internet_ethernet.md)
+    * [USB 테더링으로 인터넷에 연결](../interface_guide/internet_tethering.md)
+    * [USB 모뎀으로 인터넷에 연결](../interface_guide/internet_cellular.md)
 
 ---
 

@@ -73,15 +73,18 @@ class KoreanSitePilotTests(unittest.TestCase):
         self.assertEqual([], i18n_check.check_language_files("ko", require_complete=False))
         self.assertFalse((KOREAN / "docs/downloads").exists())
 
-    def test_relative_article_and_home_links_have_local_targets(self):
+    def test_article_links_preserve_source_relative_paths_and_home_targets_exist(self):
+        # The unpublished pilot deliberately defers untranslated destinations.
+        # Assert source fidelity, not a false claim of complete Korean coverage.
+        def relative_links(text):
+            return [match.group(1) for pattern in i18n_check.LINK_RES
+                    for match in pattern.finditer(text)
+                    if not urlsplit(match.group(1)).scheme
+                    and not match.group(1).startswith(("/", "#"))]
         for rel in PAGES:
             text = (KOREAN / "docs" / rel).read_text(encoding="utf-8")
-            urls = [match.group(1) for pattern in i18n_check.LINK_RES for match in pattern.finditer(text)]
-            for url in urls:
-                target, _, _ = url.partition("#")
-                local = anchors.resolve_target(rel, target)
-                if local is not None:
-                    self.assertTrue((KOREAN / "docs" / local).is_file(), (rel, url))
+            source = (ROOT / "docs/en/docs" / rel).read_text(encoding="utf-8")
+            self.assertEqual(relative_links(source), relative_links(text), rel)
         html = Links()
         html.feed((KOREAN / "overrides/home.html").read_text(encoding="utf-8"))
         self.assertIn("https://docs.gl-inet.com/router/en/4/downloads/", html.hrefs)

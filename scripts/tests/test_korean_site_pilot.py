@@ -20,7 +20,10 @@ import translation_guard as guard
 ROOT = Path(__file__).resolve().parents[2]
 KOREAN = ROOT / "docs/ko"
 PAGES = ("index.md", "faq/first_time_setup.md", "faq/openvpn_tcp_udp.md",
-         "interface_guide/admin_password.md", "interface_guide/time_zone.md")
+         "interface_guide/admin_password.md", "interface_guide/time_zone.md",
+         "interface_guide/wireguard_server.md", "interface_guide/network_storage.md",
+         "tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address.md",
+         "tutorials/how_to_set_up_port_forwarding.md")
 
 
 def config(path):
@@ -87,6 +90,20 @@ class KoreanSitePilotTests(unittest.TestCase):
                 continue
             self.assertTrue((KOREAN / "docs" / parsed.path / "index.md").is_file()
                             or (KOREAN / "docs" / (parsed.path.rstrip("/") + ".md")).is_file(), url)
+
+    def test_vpn_prerequisites_stay_local_and_table_data_stays_exact(self):
+        server = (KOREAN / "docs/interface_guide/wireguard_server.md").read_text(encoding="utf-8")
+        for rel in ("how_to_check_if_isp_assigns_you_a_public_ip_address.md",
+                    "how_to_set_up_port_forwarding.md"):
+            self.assertIn("](../tutorials/" + rel + ")", server)
+        check = (KOREAN / "docs/tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address.md").read_text(encoding="utf-8")
+        self.assertIn("](../interface_guide/wireguard_server.md)", check)
+        en = (ROOT / "docs/en/docs/interface_guide/network_storage.md").read_text(encoding="utf-8")
+        ko = (KOREAN / "docs/interface_guide/network_storage.md").read_text(encoding="utf-8")
+        # Translate the header, never model names, capabilities, firmware gates or order.
+        rows = lambda text: [line.strip() for line in text.splitlines() if line.startswith("| GL-")]
+        self.assertTrue(rows(en))
+        self.assertEqual(rows(en), rows(ko))
 
     def test_language_selector_uses_published_page_urls_in_standalone_preview(self):
         env = Environment(loader=ChoiceLoader([

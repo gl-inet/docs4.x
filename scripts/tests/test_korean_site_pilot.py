@@ -33,6 +33,8 @@ PAGES = ("index.md", "faq/first_time_setup.md", "faq/openvpn_tcp_udp.md",
          "interface_guide/nat_settings.md", "interface_guide/upnp.md",
          "interface_guide/igmp_snooping.md", "interface_guide/network_quality.md",
          "interface_guide/upgrade.md", "interface_guide/log.md",
+         "interface_guide/acl.md", "interface_guide/security_scan.md",
+         "interface_guide/adguardhome.md", "tutorials/how_to_block_client_devices.md",
          "tutorials/how_to_upgrade_downgrade_router.md",
          "tutorials/how_to_retrieve_the_mobile_app_log.md",
          "tutorials/understanding_wifi_coverage_access_points_and_transmit_power.md",
@@ -136,6 +138,8 @@ class KoreanSitePilotTests(unittest.TestCase):
                     "interface_guide/nat_settings.md", "interface_guide/network_quality.md",
                     "interface_guide/igmp_snooping.md",
                     "interface_guide/upgrade.md", "interface_guide/log.md",
+                    "interface_guide/acl.md", "interface_guide/security_scan.md",
+                    "interface_guide/adguardhome.md",
                     "tutorials/how_to_retrieve_the_mobile_app_log.md",
                     "tutorials/how_to_enable_openvpn_tap_s2s_mode_on_glinet_routers.md",
                     "tutorials/how_to_configure_domain_and_ip_filtering_rules_for_glinet_routers_via_an_online_text_file.md"):
@@ -219,6 +223,27 @@ class KoreanSitePilotTests(unittest.TestCase):
         app = (KOREAN / "docs/tutorials/how_to_retrieve_the_mobile_app_log.md").read_text(encoding="utf-8")
         for label in ("APP LOG(BETA)", "**Enable**", "**Show Log-Window**", "**L**"):
             self.assertIn(label, app)
+
+    def test_access_and_protection_preserve_source_tokens_and_models(self):
+        for rel in ("interface_guide/acl.md", "interface_guide/security_scan.md",
+                    "interface_guide/adguardhome.md", "tutorials/how_to_block_client_devices.md"):
+            def tokens(root):
+                text = (root / rel).read_text(encoding="utf-8")
+                return (sorted(match.group(1) for pattern in i18n_check.LINK_RES
+                               for match in pattern.finditer(text)),
+                        re.findall(r"\{#([^}]+)\}", text),
+                        re.findall(r"`([^`]+)`", text),
+                        re.findall(r"v\d+(?:\.\d+)*", text),
+                        [line.strip() for line in text.splitlines()
+                         if line.strip().startswith("- GL-")])
+            self.assertEqual(tokens(ROOT / "docs/en/docs"), tokens(KOREAN / "docs"), rel)
+        adguard = (KOREAN / "docs/interface_guide/adguardhome.md").read_text(encoding="utf-8")
+        self.assertIn("**AdGuard Home Handle Client Requests**", adguard)
+        self.assertIn("dnsmasq", adguard)
+        self.assertNotIn("https://forum.gl-inet.com", adguard)
+        block = (KOREAN / "docs/tutorials/how_to_block_client_devices.md").read_text(encoding="utf-8")
+        for anchor in ("#mobile-1", "#mobile-2"):
+            self.assertIn("](" + anchor + ")", block)
 
     def test_client_management_prerequisites_keep_source_invariants(self):
         for rel in ("interface_guide/clients.md", "interface_guide/network_acceleration.md",

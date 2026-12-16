@@ -29,7 +29,10 @@ Większość routerów GL.iNet obsługuje łączność komórkową. Ten przewodn
 
 ## Konfiguracja modeli z jedną kartą SIM {#setup-for-single-sim-models}
 
-Poniższe kroki dotyczą modeli z wbudowanym modemem komórkowym i jednym gniazdem karty SIM (np. GL-XE300 Puli) lub z portem USB do podłączenia zewnętrznego modemu USB (np. GL-AXT1800 Slate AX).
+Poniższe kroki dotyczą dwóch typów modeli:
+
+- modeli z wbudowanym modemem komórkowym i jednym gniazdem karty SIM, np. GL-XE300 Puli
+- modeli bez wbudowanego gniazda karty SIM, do których można podłączyć zewnętrzny modem USB przez port USB, np. GL-AXT1800 Slate AX
 
 Jako przykład użyjemy **GL-AXT1800 (Slate AX)** z zewnętrznym modemem USB.
 

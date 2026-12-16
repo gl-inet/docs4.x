@@ -11,7 +11,7 @@ Se non sei sicuro di avere un indirizzo IP pubblico, segui uno di questi metodi 
 1. Accedi al pannello di amministrazione del router.
     * Per i router GL.iNet, inserisci `192.168.8.1` in un browser web ed effettua l'accesso.
     * Se nella tua configurazione hai più di un router, accedi al pannello di amministrazione del router principale.
-2. Nel pannello di amministrazione del router, individua il tuo indirizzo WAN IP, ad esempio `42.XXX.XX.`.
+2. Nel pannello di amministrazione del router, individua il tuo indirizzo WAN IP, ad esempio `42.XXX.XX.XXX`.
 ![locate ip address](https://static.gl-inet.com/docs/router/en/4/tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address/locate-ip-address.png){class="glboxshadow"}
 3. In un browser web, cerca `what is my ip`.
 ![what is my ip](https://static.gl-inet.com/docs/router/en/4/tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address/search-what-is-my-ip.png){class="glboxshadow"}

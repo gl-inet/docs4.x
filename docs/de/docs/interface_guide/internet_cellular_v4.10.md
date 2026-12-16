@@ -293,7 +293,7 @@ Klicken Sie oben rechts auf das Zahnradsymbol und wählen Sie **AT Command**.
 
 ## Router ohne Mobilfunkmodul {#non-cellular-routers}
 
-Auch Router ohne integriertes Mobilfunkmodem können eine Mobilfunkverbindung herstellen, wenn Sie einen externen USB-Dongle (nicht im Lieferumfang enthalten) an den USB-Port anschließen.
+Die folgenden Schritte gelten für Modelle ohne integrierten SIM-Kartensteckplatz, an deren USB-Port Sie ein externes USB-Modem (nicht im Lieferumfang enthalten) für Mobilfunkverbindungen anschließen können.
 
 **Vorbereitung**:
 

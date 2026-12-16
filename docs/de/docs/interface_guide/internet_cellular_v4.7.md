@@ -29,7 +29,10 @@ Die meisten GL.iNet-Router unterstützen Mobilfunkverbindungen. Diese Anleitung 
 
 ## Einrichtung für Single-SIM-Modelle {#setup-for-single-sim-models}
 
-Die folgenden Schritte gelten für Modelle mit integriertem Mobilfunkmodem und einem SIM-Kartensteckplatz (z. B. GL-XE300 Puli) oder mit USB-Port zum Anschluss eines externen USB-Modems (z. B. GL-AXT1800 Slate AX).
+Die folgenden Schritte gelten für diese Modelle:
+
+- Modelle mit integriertem Mobilfunkmodem und einem einzelnen SIM-Kartensteckplatz, z. B. GL-XE300 Puli
+- Modelle ohne integrierten SIM-Kartensteckplatz, an deren USB-Port Sie ein externes USB-Modem anschließen können, z. B. GL-AXT1800 Slate AX
 
 Hier verwenden wir den **GL-AXT1800 (Slate AX)** mit einem externen USB-Modem als Beispiel.
 

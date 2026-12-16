@@ -1,34 +1,44 @@
 # GL.iNetルーターでNordVPNのDedicated IPに接続する方法 {#how-to-connect-to-nordvpn-with-a-dedicated-ip-on-glinet-routers}
 
-この記事では、GL.iNet ルーターで NordVPN の Dedicated IP 接続を設定する手順を紹介します。
+この記事では、GL.iNet ルーターで NordVPN の Dedicated IP を使った接続を設定する方法を説明します。
 
-ここでは GL-AXT1800 を例に説明します。
+以下では Slate AX (GL-AXT1800) を例に説明します。ファームウェアのバージョンによって、メニューが若干異なる場合があります。
 
-1. Nord Account にログインし、Dedicated IP の詳細を確認します。以下の例では、割り当てられた IP アドレスは **193.32.211.142**、サーバーは **United Kingdom #1625** です。
+1. Nord アカウントにログインし、Dedicated IP の詳細を確認します。
+
+    以下の例では、割り当てられた IP アドレスは **193.32.211.142**、サーバーは **United Kingdom 1625** です。
 
     ![nordvpn dedicated ip info](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/dedicated_ip_info.png){class="glboxshadow"}
 
-2. [https://nordvpn.com/ovpn/](https://nordvpn.com/ovpn/) にアクセスし、**United Kingdom #1625** の設定ファイルを探します。UDP または TCP の設定ファイルをダウンロードしてください。
+2. [https://nordvpn.com/ovpn/](https://nordvpn.com/ovpn/){target="_blank"} にアクセスし、**United Kingdom 1625** の設定ファイルを探します。UDP または TCP の設定ファイルをダウンロードします。
 
     ![download nordvpn dedicated ip info](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/download_dedicated_ip_config.png){class="glboxshadow"}
 
-3. Nord Account ページに戻り、**Manual Setup** に進んで **Set up NordVPN Manually** をクリックし、**service credentials** を取得します。
+3. Nord アカウントのページに戻り、**Manual Setup** に移動して **Set up NordVPN Manually** をクリックし、**サービス認証情報**を取得します。
 
     ![nordvpn manual setup](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/nordvpn_manual_setup.png){class="glboxshadow"}
 
+    サービス認証情報は次のように表示されます。
+
     ![nordvpn manual setup service credential](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/nordvpn_manual_setup_service_credential.png){class="glboxshadow"}
 
-4. ルーターの Web 管理パネルにログインし、**VPN** > **OpenVPN Client** に移動します。新しいグループを作成し、手順 2 でダウンロードした設定ファイルをアップロードしてから、手順 3 で取得した service credentials を入力します。
+4. ルーターの Web 管理パネルにログインします。**VPN** -> **VPN Client Profile** に移動し、右上の **OpenVPN** タブを選択します。ファームウェア v4.8 以前の場合は、**VPN** -> **OpenVPN Client** に移動します。次に、**Add Manually** をクリックします。
 
-    ![set up nordvpn on glinet router](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/set_up_nordvpn_on_glinet_router.png){class="glboxshadow"}
+    ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/add_manually.png){class="glboxshadow"}
 
-    上図のように、有効な設定ファイルが検出されます。NordVPN の service credentials を入力してください。
+5. 左側のサイドバーにグループが自動的に作成されます。必要に応じて、グループにわかりやすい名前を付けてから、チェックマークをクリックします。
 
-5. 右側の三点アイコンをクリックして接続します。あるいは **VPN Dashboard** に移動し、設定ファイルを選択して **Apply** をクリックして接続することもできます。
+    手順 2 でダウンロードした設定ファイルをアップロードし、手順 3 で取得したサービス認証情報を入力して、**Apply** をクリックします。
 
-6. 接続後、[こちら](https://whatismyipaddress.com/) でパブリック IP アドレスを確認し、NordVPN の Dedicated IP と一致しているか確認します。
+    ![upload config](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/upload_config_to_router.png){class="glboxshadow"}
 
-    ![check ip after connected](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/check_ip_after_connected.png){class="glboxshadow"}
+6. 右側の三点アイコンをクリックして接続します。**VPN Dashboard** に移動し、設定ファイルを選択して VPN ポリシーを設定してから接続することもできます。
+
+7. ルーターが NordVPN に接続したら、ブラウザを開き、[https://whatismyipaddress.com/](https://whatismyipaddress.com/){target="_blank"} などの IP アドレス確認サイトにアクセスします。
+
+    表示された IP アドレスが NordVPN から割り当てられた Dedicated IP と一致すれば、VPN 接続は成功です。
+
+    ![check ip address](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/check_ip_after_connected.png){class="glboxshadow"}
 
 ---
 

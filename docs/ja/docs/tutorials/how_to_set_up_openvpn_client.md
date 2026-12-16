@@ -8,68 +8,67 @@
 
 ---
 
-開始前に、OpenVPNの手動設定に対応したVPNサービスプロバイダーの有効な契約があることを確認してください。GL.iNetと互換性のあるOpenVPNプロバイダーは[こちら](https://www.gl-inet.com/solutions/vpn/){target="_blank"}で確認できます。
+開始前に、OpenVPNの手動設定に対応したVPNサービスプロバイダーとの契約が有効であることを確認してください。設定ファイルの入手方法がわからない場合は、[こちらの手順](../interface_guide/openvpn_client.md#get-configuration-files-from-openvpn-service-providers)を参照するか、プロバイダーのサポート窓口にお問い合わせください。
 
 以下は、ルーターのWeb管理パネルからOpenVPNクライアントを設定する手順です。
 
-## 1. ルーターにログインする {#1-log-in-to-your-router}
+1. ルーターにログインします。
 
-Webブラウザを開き、ルーターのWeb管理パネル（デフォルトIP: 192.168.8.1）にアクセスします。管理者パスワードでログインしてください。
+    Webブラウザを開き、ルーターのWeb管理パネル（デフォルトIP: 192.168.8.1）にアクセスします。管理者パスワードでログインしてください。
 
-![log in](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/router-login.jpeg){class="glboxshadow"}
+    ![log in](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/router-login.jpeg){class="glboxshadow"}
 
-## 2. VPNクライアントを設定する {#2-set-up-vpn-client}
+2. **VPN** -> **VPN Client Profile** に移動し、右上の **OpenVPN** タブを選択します。ファームウェア v4.8 以前の場合は、**VPN** -> **OpenVPN Client** に移動します。
 
-利用しているVPNサービスプロバイダーに対応するセクションを参照してください。
+    NordVPNを契約している場合は、**NordVPN** をクリックしてログインします。それ以外の場合は、**Add Manually** をクリックしてOpenVPNの設定ファイルをアップロードします。
 
-??? "NordVPN"
+    ![openvpn client initial](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/openvpn_client_initial.png){class="glboxshadow"}
 
-    1. ルーターのWeb管理パネルで、**VPN** > **OpenVPN Client** に移動します。
+    契約しているVPNサービスプロバイダーに応じて、以下の手順に従ってください。
 
-    2. **NordVPN** をクリックします。
+    ??? "NordVPN"
 
-        ![nordvpn](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/click-nordvpn.png){class="glboxshadow"}
+        1. **NordVPN** をクリックします。
 
-    3. サービス認証情報を入力し、**Save and Continue** をクリックします。
+            ![nordvpn 1](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/nordvpn1.png){class="glboxshadow"}
 
-        注: ここで入力するのはログイン用のメールアドレスやパスワードではなく、NordVPNのWebサイト -> Nord Dashboard で取得したサービス認証情報です。
+        2. サービス認証情報を入力し、**Save and Continue** をクリックします。
 
-        ![save and continue](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/click-save-and-continue.png){class="glboxshadow"}
+            注：NordVPNのWebサイトの NordVPN Dashboard で取得したサービス認証情報を使用してください。アカウントのメールアドレスとパスワードは使用しないでください。
 
-    4. 表示された画面で接続したいVPNロケーションを選択し、**Apply** をクリックします。
+            ![nordvpn 2](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/nordvpn2.png){class="glboxshadow"}
 
-        ![apply](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/nordvpn-servers-click-apply.png){class="glboxshadow"}
+        3. 接続先のVPNサーバーの所在地を選択し、**Apply** をクリックします。設定ファイルの一覧が表示されます。
 
-    5. 接続したいVPNサーバーを選択し、三点アイコンから **Start** をクリックします。
+            ![nordvpn 3](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/nordvpn3.png){class="glboxshadow"}
 
-        ![start](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/openvpn-click-start.png){class="glboxshadow"}
+        4. 接続先のVPNサーバーを選択し、右側の三点アイコンをクリックして **Start** を選択します。
 
-??? "その他のVPNサービスプロバイダー（例: Surfshark）"
+            ![nordvpn 4](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/nordvpn4.png){class="glboxshadow"}
 
-    1. ルーターのWeb管理パネルで、**VPN** > **OpenVPN Client** に移動します。
+    ??? "その他のOpenVPNサービスプロバイダー"
 
-    2. **Add Manually** をクリックします。
+        1. **Add Manually** をクリックします。
 
-        ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/openvpn-click-add-manually.png){class="glboxshadow"}
+            ![add manually 1](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/manual1.png){class="glboxshadow"}
 
-    3. 名前を設定します。VPNサービスプロバイダー名を入力し、チェックアイコンをクリックします。
+        2. 左側のサイドバーにグループが自動的に作成されます。グループにわかりやすい名前を付け、チェックマークをクリックします。
 
-        ![click-check-icon](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/click-check-icon.png){class="glboxshadow"}
+            ![add manually 2](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/manual2.png){class="glboxshadow"}
 
-    4. VPNサービスプロバイダーから提供された設定ファイルと、必要に応じてサービス認証情報をダウンロードしてあることを確認します。
-    5. ダウンロードした設定ファイルをアップロードします。
+        3. VPNサービスプロバイダーから提供された設定ファイルをダウンロードし、必要な場合は認証情報も取得していることを確認します。設定ファイルの入手方法がわからない場合は、[こちらの手順](../interface_guide/openvpn_client.md#get-configuration-files-from-openvpn-service-providers)を参照するか、プロバイダーのサポート窓口にお問い合わせください。
 
-        必要に応じてサービス認証情報を入力し、**Apply** をクリックします。
+        4. ダウンロードした設定ファイルをアップロードします。必要に応じて認証情報を入力し、**Apply** をクリックします。
 
-        ![apply](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/openvpn-click-apply.png){class="glboxshadow"}
+            ![add manually 3](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/manual3.png){class="glboxshadow"}
 
-    6. VPNサーバーアドレスの横にある三点アイコンをクリックし、**Start** を選択します。
+        5. 右側の三点アイコンをクリックし、**Start** をクリックして接続を開始します。
 
-        ![start](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/openvpn-manual-click-start.png){class="glboxshadow"}
+            ![add manually 4](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/manual4.png){class="glboxshadow"}
 
-## 3. VPN接続を確認する {#3-verify-vpn-connection}
+3. VPN接続を確認します。
 
-Webブラウザを開き、自分のIPアドレスと所在地を検索します。表示された情報がインターネットサービスプロバイダーのIPと所在地ではなく、VPNサーバーのIPと所在地に一致していれば、VPN接続は成功しています。
+    Webブラウザを開き、自分のIPアドレスと所在地を検索します。表示された情報がインターネットサービスプロバイダーのIPアドレスと所在地ではなく、VPNサーバーのIPアドレスと所在地に一致していれば、VPN接続は成功です。
 
 ---
 

@@ -293,7 +293,7 @@ Klik rechtsboven op het tandwielpictogram en selecteer **AT Command**.
 
 ## Routers zonder ingebouwde mobiele modem {#non-cellular-routers}
 
-Routers zonder ingebouwde mobiele modem kunnen via een externe, niet-meegeleverde USB-dongle op een USB-poort toch een mobiel netwerk gebruiken.
+De volgende stappen gelden voor modellen zonder ingebouwde simkaartsleuf waarop je via de USB-poort een externe USB-modem (niet meegeleverd) kunt aansluiten voor mobiel internet.
 
 **Voordat je begint**:
 

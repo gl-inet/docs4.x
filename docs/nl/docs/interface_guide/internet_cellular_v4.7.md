@@ -29,7 +29,10 @@ De meeste GL.iNet-routers ondersteunen verbindingen met mobiele netwerken. Deze 
 
 ## Modellen met één simkaart instellen {#setup-for-single-sim-models}
 
-De volgende stappen gelden voor modellen met een ingebouwde mobiele modem en één simkaartsleuf, zoals GL-XE300 Puli, of een USB-poort voor een externe USB-modem, zoals GL-AXT1800 Slate AX.
+De volgende stappen gelden voor:
+
+- modellen met een ingebouwde mobiele modem en één simkaartsleuf, zoals GL-XE300 Puli
+- modellen zonder ingebouwde simkaartsleuf waarop je via de USB-poort een externe USB-modem kunt aansluiten, zoals GL-AXT1800 Slate AX
 
 In dit voorbeeld gebruiken we **GL-AXT1800 (Slate AX)** met een externe USB-modem.
 

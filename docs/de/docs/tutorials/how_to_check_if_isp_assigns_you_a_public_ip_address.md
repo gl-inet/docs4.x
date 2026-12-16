@@ -11,7 +11,7 @@ Wenn Sie nicht sicher sind, ob Sie eine öffentliche IP-Adresse haben, können S
 1. Melden Sie sich im Admin-Panel Ihres Routers an.
     * Geben Sie bei GL.iNet-Routern `192.168.8.1` in einen Webbrowser ein und melden Sie sich an.
     * Wenn Sie in Ihrer Einrichtung mehr als einen Router verwenden, melden Sie sich im Admin-Panel des primären Routers an.
-2. Suchen Sie im Admin-Panel des Routers nach Ihrer WAN-IP-Adresse (z. B. 42.XXX.XX.)
+2. Suchen Sie im Admin-Panel des Routers nach Ihrer WAN-IP-Adresse (z. B. 42.XXX.XX.XXX)
 ![locate ip address](https://static.gl-inet.com/docs/router/de/4/tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address/locate-ip-address.png){class="glboxshadow"}
 3. Suchen Sie in einem Webbrowser nach `what is my ip`.
 ![what is my ip](https://static.gl-inet.com/docs/router/de/4/tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address/search-what-is-my-ip.png){class="glboxshadow"}

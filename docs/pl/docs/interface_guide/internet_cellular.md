@@ -193,7 +193,7 @@ Jeśli włożone są dwie karty SIM, możesz włączyć **Auto Switch**.
 
 ## Konfiguracja modemu USB {#setup-for-usb-modem}
 
-Poniższe kroki dotyczą modeli bez wbudowanego gniazda karty SIM, ale wyposażonych w port USB do podłączenia zewnętrznego modemu USB.
+Poniższe kroki dotyczą modeli bez wbudowanego gniazda karty SIM, do których można podłączyć zewnętrzny modem USB przez port USB.
 
 Jako przykład użyjemy **GL-MT3000 (Beryl AX)** z zewnętrznym modemem USB **SIMPoYo uFi**.
 

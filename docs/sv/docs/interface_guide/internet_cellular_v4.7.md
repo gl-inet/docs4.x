@@ -29,7 +29,10 @@ De flesta GL.iNet-routrar stöder mobilnätsanslutning. Guiden omfattar tre mode
 
 ## Setup for Single-SIM models {#setup-for-single-sim-models}
 
-Följande steg gäller modeller med inbyggt mobilmodem och en SIM-kortplats, till exempel GL-XE300 Puli, eller USB-port för externt modem, till exempel GL-AXT1800 Slate AX.
+Följande steg gäller för:
+
+- modeller med inbyggt mobilmodem och en enda SIM-kortplats, till exempel GL-XE300 Puli
+- modeller utan inbyggd SIM-kortplats där du kan ansluta ett externt USB-modem till USB-porten, till exempel GL-AXT1800 Slate AX
 
 **GL-AXT1800 (Slate AX)** med externt USB-modem används som exempel.
 

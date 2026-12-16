@@ -11,7 +11,7 @@
 1. ルーターの管理パネルにログインします。
     * GL.iNet ルーターの場合は、Web ブラウザで `192.168.8.1` を開いてサインインします。
     * 構成内に複数のルーターがある場合は、メインルーターの管理パネルにログインします。
-2. ルーターの管理パネルで WAN IP アドレスを確認します（例: `42.XXX.XX.`）。
+2. ルーターの管理パネルで WAN IP アドレスを確認します（例: `42.XXX.XX.XXX`）。
 ![locate ip address](https://static.gl-inet.com/docs/router/en/4/tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address/locate-ip-address.png){class="glboxshadow"}
 3. Web ブラウザで `what is my ip` を検索します。
 ![what is my ip](https://static.gl-inet.com/docs/router/en/4/tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address/search-what-is-my-ip.png){class="glboxshadow"}

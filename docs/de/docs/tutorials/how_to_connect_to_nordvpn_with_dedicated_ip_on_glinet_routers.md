@@ -2,13 +2,15 @@
 
 Dieser Artikel beschreibt die Schritte zum Einrichten einer NordVPN-Verbindung mit dedizierter IP auf GL.iNet-Routern.
 
-Als Beispiel verwenden wir den GL-AXT1800.
+Als Beispiel verwenden wir den Slate AX (GL-AXT1800). Je nach Firmware-Version können die Menüs leicht abweichen.
 
-1. Melden Sie sich in Ihrem Nord-Konto an und prüfen Sie die Details der dedizierten IP. Wie unten gezeigt, lautet die zugewiesene IP **193.32.211.142** und der Server ist **United Kingdom #1625**.
+1. Melden Sie sich in Ihrem Nord-Konto an und prüfen Sie die Details der dedizierten IP.
+
+    Wie unten gezeigt, lautet die zugewiesene IP **193.32.211.142** und der Server ist **United Kingdom 1625**.
 
     ![nordvpn dedicated ip info](https://static.gl-inet.com/docs/router/de/4/tutorials/connect_to_nordvpn_dedicated_ip/dedicated_ip_info.png){class="glboxshadow"}
 
-2. Gehen Sie zu [https://nordvpn.com/ovpn/](https://nordvpn.com/ovpn/) und suchen Sie die Konfigurationsdatei für **United Kingdom #1625**. Laden Sie die UDP- oder TCP-Konfigurationsdatei herunter.
+2. Gehen Sie zu [https://nordvpn.com/ovpn/](https://nordvpn.com/ovpn/){target="_blank"} und suchen Sie die Konfigurationsdatei für **United Kingdom 1625**. Laden Sie die UDP- oder TCP-Konfigurationsdatei herunter.
 
     ![download nordvpn dedicated ip info](https://static.gl-inet.com/docs/router/de/4/tutorials/connect_to_nordvpn_dedicated_ip/download_dedicated_ip_config.png){class="glboxshadow"}
 
@@ -16,19 +18,27 @@ Als Beispiel verwenden wir den GL-AXT1800.
 
     ![nordvpn manual setup](https://static.gl-inet.com/docs/router/de/4/tutorials/connect_to_nordvpn_dedicated_ip/nordvpn_manual_setup.png){class="glboxshadow"}
 
+    Die Service-Zugangsdaten sehen wie folgt aus.
+
     ![nordvpn manual setup service credential](https://static.gl-inet.com/docs/router/de/4/tutorials/connect_to_nordvpn_dedicated_ip/nordvpn_manual_setup_service_credential.png){class="glboxshadow"}
 
-4. Melden Sie sich am webbasierten Admin Panel Ihres Routers an und gehen Sie zu **VPN** > **OpenVPN Client**. Erstellen Sie eine neue Gruppe und laden Sie die in Schritt 2 heruntergeladene Konfigurationsdatei hoch. Geben Sie anschließend die in Schritt 3 erhaltenen Service-Zugangsdaten ein.
+4. Melden Sie sich am Web-Admin-Panel Ihres Routers an. Gehen Sie zu **VPN** -> **VPN Client Profile** und wählen Sie oben rechts die Registerkarte **OpenVPN** aus. Bei Firmware v4.8 und früheren Versionen gehen Sie zu **VPN** -> **OpenVPN Client**. Klicken Sie dann auf **Add Manually**.
 
-    ![set up nordvpn on glinet router](https://static.gl-inet.com/docs/router/de/4/tutorials/connect_to_nordvpn_dedicated_ip/set_up_nordvpn_on_glinet_router.png){class="glboxshadow"}
+    ![Manuell hinzufügen](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/add_manually.png){class="glboxshadow"}
 
-    Wie oben gezeigt, wurde eine gültige Konfigurationsdatei erkannt. Geben Sie Ihre NordVPN-Service-Zugangsdaten ein.
+5. In der linken Seitenleiste wird automatisch eine Gruppe erstellt. Sie können der Gruppe einen aussagekräftigen Namen geben. Klicken Sie anschließend auf das Häkchen.
 
-5. Klicken Sie rechts auf das Symbol mit den drei Punkten, um die Verbindung herzustellen. Alternativ können Sie auch zum **VPN Dashboard** gehen, die Konfigurationsdatei auswählen und auf **Apply** klicken, um die Verbindung aufzubauen.
+    Laden Sie die in Schritt 2 heruntergeladene Konfigurationsdatei hoch, geben Sie die Service-Zugangsdaten aus Schritt 3 ein und klicken Sie auf **Apply**.
 
-6. Prüfen Sie nach dem Verbindungsaufbau Ihre öffentliche IP [hier](https://whatismyipaddress.com/) und bestätigen Sie, dass sie mit Ihrer dedizierten IP von NordVPN übereinstimmt.
+    ![Konfigurationsdatei hochladen](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/upload_config_to_router.png){class="glboxshadow"}
 
-    ![check ip after connected](https://static.gl-inet.com/docs/router/de/4/tutorials/connect_to_nordvpn_dedicated_ip/check_ip_after_connected.png){class="glboxshadow"}
+6. Klicken Sie rechts auf das Symbol mit den drei Punkten, um die Verbindung herzustellen. Alternativ können Sie im **VPN Dashboard** die Konfigurationsdatei auswählen und Ihre VPN-Richtlinie festlegen, bevor Sie die Verbindung herstellen.
+
+7. Sobald Ihr Router mit NordVPN verbunden ist, öffnen Sie einen Browser und rufen Sie [https://whatismyipaddress.com/](https://whatismyipaddress.com/){target="_blank"} oder eine andere Website zur Abfrage Ihrer IP-Adresse auf.
+
+    Wenn die angezeigte IP-Adresse mit Ihrer dedizierten IP-Adresse von NordVPN übereinstimmt, wurde die VPN-Verbindung erfolgreich hergestellt.
+
+    ![IP-Adresse prüfen](https://static.gl-inet.com/docs/router/de/4/tutorials/connect_to_nordvpn_dedicated_ip/check_ip_after_connected.png){class="glboxshadow"}
 
 ---
 

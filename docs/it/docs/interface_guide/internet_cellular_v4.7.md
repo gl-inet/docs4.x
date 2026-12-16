@@ -29,7 +29,10 @@ La maggior parte dei router GL.iNet supporta la connettività cellulare. Questa 
 
 ## Configurazione per modelli single-SIM {#setup-for-single-sim-models}
 
-I passaggi seguenti si applicano ai modelli con modem cellulare integrato e uno slot SIM singolo, ad esempio GL-XE300 Puli, oppure con una porta USB per collegare un modem USB esterno, ad esempio GL-AXT1800 Slate AX.
+Questa procedura si applica a due tipi di modelli:
+
+- modelli con modem cellulare integrato e un solo slot SIM, ad esempio GL-XE300 Puli
+- modelli senza slot SIM integrato a cui è possibile collegare un modem USB esterno tramite la porta USB, ad esempio GL-AXT1800 Slate AX
 
 Qui usiamo **GL-AXT1800 (Slate AX)** con un modem USB esterno come esempio.
 

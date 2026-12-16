@@ -29,7 +29,10 @@ La plupart des routeurs GL.iNet prennent en charge la connectivité cellulaire. 
 
 ## Configuration des modèles Single-SIM {#setup-for-single-sim-models}
 
-Les étapes suivantes s'appliquent aux modèles dotés d'un modem cellulaire intégré et d'un seul emplacement pour carte SIM (par exemple GL-XE300 Puli), ou d'un port USB pour connecter un modem USB externe (par exemple GL-AXT1800 Slate AX).
+Les étapes suivantes concernent deux types de modèles :
+
+- Les modèles dotés d’un modem cellulaire intégré et d’un seul emplacement pour carte SIM, comme le GL-XE300 Puli.
+- Les modèles sans emplacement intégré pour carte SIM dont le port USB permet de brancher un modem USB externe, comme le GL-AXT1800 Slate AX.
 
 Nous prenons ici le **GL-AXT1800 (Slate AX)** avec un modem USB externe comme exemple.
 

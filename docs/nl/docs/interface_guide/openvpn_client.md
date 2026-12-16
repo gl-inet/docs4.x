@@ -84,7 +84,7 @@ De snelle installatie van NordVPN is geïntegreerd in het beheerpaneel van GL.iN
 
     ![nordvpn edit credentials 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-1.png){class="glboxshadow"}
 
-    Hier kun je je aanmeldgegevens wijzigen.
+    Hier kun je je NordVPN-servicegegevens (service credentials) wijzigen.
 
     ![nordvpn edit credentials 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-2.png){class="glboxshadow"}
 

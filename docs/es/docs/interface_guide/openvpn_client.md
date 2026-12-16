@@ -84,7 +84,7 @@ La configuración rápida de NordVPN está integrada en el panel de administraci
 
     ![nordvpn edit credentials 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-1.png){class="glboxshadow"}
 
-    Aquí puede modificar sus credenciales de acceso.
+    Aquí puede modificar sus credenciales de servicio de NordVPN.
 
     ![nordvpn edit credentials 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-2.png){class="glboxshadow"}
 

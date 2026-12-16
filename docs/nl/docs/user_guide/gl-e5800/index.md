@@ -166,7 +166,7 @@ Configureer je Mudi 7 met een van de ondersteunde methoden voor internetverbindi
 
         ![esim management](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/esim_management.png){class="glboxshadow"}
 
-    2. Klik in het pop-upvenster op **Enable** om het startprofiel te activeren. Hiermee krijgt de router de internetverbinding die nodig is om het eSIM-profiel te uploaden en te installeren.
+    2. Klik in het pop-upvenster op **Enable** om het seed-profiel te activeren. Hiermee krijgt de router de internetverbinding die nodig is om het eSIM-profiel te uploaden en te installeren.
 
         ![enable seed profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/enable_seed.png){class="glboxshadow" width="590"}
 

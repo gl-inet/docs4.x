@@ -84,7 +84,7 @@ OpenVPN — протокол VPN із відкритим вихідним код
 
     ![nordvpn edit credentials 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-1.png){class="glboxshadow"}
 
-    Тут можна змінити дані для входу.
+    Тут можна змінити службові облікові дані NordVPN.
 
     ![nordvpn edit credentials 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-2.png){class="glboxshadow"}
 

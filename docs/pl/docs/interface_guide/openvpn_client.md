@@ -84,7 +84,7 @@ Szybka konfiguracja NordVPN jest zintegrowana z panelem administracyjnym router�
 
     ![nordvpn edit credentials 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-1.png){class="glboxshadow"}
 
-    Tutaj możesz zmienić dane logowania.
+    Tutaj możesz zmienić dane logowania do usługi NordVPN.
 
     ![nordvpn edit credentials 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-2.png){class="glboxshadow"}
 

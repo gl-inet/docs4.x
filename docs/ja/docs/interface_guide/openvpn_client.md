@@ -84,7 +84,7 @@ GL.iNet ルーターの管理パネルには NordVPN のクイック設定が統
 
     ![nordvpn edit credentials 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-1.png){class="glboxshadow"}
 
-    ここでログイン情報を変更できます。
+    ここでNordVPNのサービス認証情報を変更できます。
 
     ![nordvpn edit credentials 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-2.png){class="glboxshadow"}
 

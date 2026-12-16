@@ -84,7 +84,7 @@ NordVPN-snabbkonfiguration är integrerad i GL.iNet. Ange tjänstuppgifterna fr�
 
     ![nordvpn edit credentials 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-1.png){class="glboxshadow"}
 
-    Här kan du ändra dina inloggningsuppgifter.
+    Här kan du ändra dina tjänsteuppgifter för NordVPN (service credentials).
 
     ![nordvpn edit credentials 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-2.png){class="glboxshadow"}
 

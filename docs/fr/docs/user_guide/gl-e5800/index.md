@@ -166,7 +166,7 @@ Configurez votre Mudi 7 à l'aide de l'une des méthodes de connexion Internet p
 
         ![esim management](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/esim_management.png){class="glboxshadow"}
 
-    2. Dans la fenêtre qui s’ouvre, cliquez sur **Enable** pour activer le profil initial. Le routeur dispose ainsi de la connexion Internet nécessaire pour importer et installer le profil eSIM.
+    2. Dans la fenêtre qui s’ouvre, cliquez sur **Enable** pour activer le profil d’amorçage. Le routeur dispose ainsi de la connexion Internet nécessaire pour importer et installer le profil eSIM.
 
         ![enable seed profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/enable_seed.png){class="glboxshadow" width="590"}
 

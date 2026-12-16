@@ -28,7 +28,7 @@ If a task touches multiple languages, read `references/common.md` once and then 
 
 ## Korean Rollout Status {#korean-rollout-status}
 
-Korean (`ko`, `한국어`) is in preparation, not an active translation target. Read `references/korean.md` for its terminology and bootstrap boundaries. Adding that reference does not create `docs/ko/`, enable Korean in the scripts, or change the nine-language scheduled sync and build scope below. Until the site and tooling are ready, do not include Korean in routine syncs, fabricate Korean cache records, or expose a public Korean language link.
+Korean (`ko`, `한국어`) is in preparation, not an active scheduled translation target. Read `references/korean.md` for its terminology and bootstrap commands. Validation and cache tools accept Korean when explicitly requested, and changed-file checks enforce Korean structure and cache records. Implicit reports/checks and `mark --lang all` still cover only the existing active languages, even if a partial `docs/ko/` directory exists. Do not include Korean in routine syncs or expose a public Korean language link before the site is ready; the automated patch guard and deployment scope remain unchanged.
 
 ## Incremental Sync Workflow
 

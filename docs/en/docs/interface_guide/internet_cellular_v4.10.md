@@ -19,7 +19,7 @@ Most GL.iNet routers support cellular connectivity. This guide introduces cellul
     
 2. **Non-cellular routers**
 
-    Non-cellular routers refer to other types of routers, such as home/travel/mini routers and security gateway. They usually have a USB port, which can accept a USB dongle (not included) for cellular connectivity. To set up cellular connection for these models, please refer to [Non-cellular routers](#non-cellular-routers).
+    Non-cellular routers refer to routers such as home/travel/mini routers and security gateways. They usually have a USB port, which can accept a USB dongle (not included) for cellular connectivity. To set up a cellular connection for these models, please refer to [Non-cellular routers](#non-cellular-routers).
 
 **Note:** Some SIM cards require activation before first use. To ensure compatibility, activate your SIM card in a smartphone before inserting it into the router.
 
@@ -293,7 +293,7 @@ Click the gear icon in the upper-right corner and select **AT Command**.
 
 ## Non-cellular Routers {#non-cellular-routers}
 
-Although non-cellular routers do not have a built-in cellular modem, you can connect an external USB dongle (not included) to a USB port for cellular connectivity.
+The following steps apply to models that have no built-in SIM card slot but can accept an external USB modem (not included) through the USB port for cellular connectivity.
 
 **Before you begin**:
 

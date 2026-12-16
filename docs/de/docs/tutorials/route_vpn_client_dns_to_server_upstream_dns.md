@@ -22,7 +22,7 @@ Wenn Sie jedoch auf dem primären Router einen selbst gehosteten DNS-Server (IP-
 
     ![manual dns](https://static.gl-inet.com/docs/router/de/4/tutorials/route_vpn_dns_to_server_upstream_dns/manual_dns.png){class="glboxshadow"}
 
-2. Navigieren Sie zu **VPN** -> **WireGuard Server** -> Registerkarte **Configuration** und notieren Sie sich die IPv4-Adresse. Diese ist je nach Modell und Firmware-Version in der Regel `10.0.0.1/24` oder `10.1.0.1/24`.
+2. Navigieren Sie zu **VPN** -> **WireGuard Server** -> Registerkarte **Configuration** und notieren Sie sich die IPv4-Adresse. Diese ist je nach Modell und Firmware-Version in der Regel `10.0.0.1/24` oder `10.1.0.1/24`. Notieren Sie für Schritt 4 die IP-Adresse ohne Präfixlänge, z. B. `10.0.0.1`.
 
     ![server ip](https://static.gl-inet.com/docs/router/de/4/tutorials/route_vpn_dns_to_server_upstream_dns/server_ip.png){class="glboxshadow"}
 
@@ -40,15 +40,19 @@ Wenn Sie jedoch auf dem primären Router einen selbst gehosteten DNS-Server (IP-
 
     ![start server](https://static.gl-inet.com/docs/router/de/4/tutorials/route_vpn_dns_to_server_upstream_dns/start_server.png){class="glboxshadow"}
 
-6. Melden Sie sich am webbasierten Admin Panel von Slate 7 an und navigieren Sie zu **VPN** -> **WireGuard Client**.
+6. Slate 7: Ab Firmware v4.9: Öffnen Sie im Web-Admin-Panel **VPN** -> **VPN Client Profile** und wählen Sie oben rechts die Registerkarte **WireGuard**. Bei Firmware v4.8 und älter öffnen Sie **VPN** -> **WireGuard Client**.
 
     Klicken Sie auf **Add Manually** und laden Sie das bearbeitete Profil hoch.
 
     ![upload config](https://static.gl-inet.com/docs/router/de/4/tutorials/route_vpn_dns_to_server_upstream_dns/upload_config.png){class="glboxshadow"}
 
-7. Klicken Sie auf das Drei-Punkte-Symbol, um die VPN-Verbindung zu starten. Wenn die Statusanzeige grün wird, wurde die VPN-Verbindung erfolgreich aufgebaut.
+7. Klicken Sie auf die drei Punkte und wählen Sie **Start**, um die Verbindung herzustellen.
 
     ![start client](https://static.gl-inet.com/docs/router/de/4/tutorials/route_vpn_dns_to_server_upstream_dns/start_client.png){class="glboxshadow"}
+
+    Warten Sie etwa eine Minute. Wenn die Statusanzeige grün wird, besteht die VPN-Verbindung.
+
+    ![wireguard client connected](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/wg_client_connected.png){class="glboxshadow"}
 
 ## DNS-Auflösung überprüfen {#verify-dns-resolution}
 

@@ -22,7 +22,7 @@ Als je echter een zelfgehoste DNS-server (IP-adres `192.168.1.13`) op de primair
 
     ![manual dns](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/manual_dns.png){class="glboxshadow"}
 
-2. Ga naar **VPN** -> **WireGuard Server** -> het tabblad **Configuration**. Noteer het IPv4 Address. Dit is doorgaans `10.0.0.1/24` of `10.1.0.1/24`, afhankelijk van het model en de firmwareversie.
+2. Ga naar **VPN** -> **WireGuard Server** -> het tabblad **Configuration**. Noteer het IPv4 Address. Dit is doorgaans `10.0.0.1/24` of `10.1.0.1/24`, afhankelijk van het model en de firmwareversie. Noteer voor stap 4 het IP-adres zonder prefixlengte, bijvoorbeeld `10.0.0.1`.
 
     ![server ip](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/server_ip.png){class="glboxshadow"}
 
@@ -40,15 +40,19 @@ Als je echter een zelfgehoste DNS-server (IP-adres `192.168.1.13`) op de primair
 
     ![start server](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/start_server.png){class="glboxshadow"}
 
-6. Meld je aan bij het webbeheerpaneel van Slate 7 en ga naar **VPN** -> **WireGuard Client**.
+6. Slate 7: Vanaf firmware v4.9: Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **WireGuard**. Ga bij firmware v4.8 en eerder naar **VPN** -> **WireGuard Client**.
 
     Klik op **Add Manually** en upload het bewerkte profiel.
 
     ![upload config](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/upload_config.png){class="glboxshadow"}
 
-7. Klik op het pictogram met drie stippen om de VPN-verbinding te starten. Als de statusindicator groen wordt, is de VPN-verbinding tot stand gebracht.
+7. Klik op de drie puntjes en selecteer **Start** om verbinding te maken.
 
     ![start client](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/start_client.png){class="glboxshadow"}
+
+    Wacht ongeveer een minuut. Als de statusindicator groen wordt, is de VPN-verbinding tot stand gebracht.
+
+    ![wireguard client connected](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/wg_client_connected.png){class="glboxshadow"}
 
 ## DNS-resolutie controleren {#verify-dns-resolution}
 

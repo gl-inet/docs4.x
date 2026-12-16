@@ -16,7 +16,7 @@ Je kunt een OpenVPN-client instellen via het webbeheerpaneel of de [mobiele app]
 
 ---
 
-In the web Admin Panel, navigate to **VPN** -> **OpenVPN Client**.
+Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **OpenVPN**. Ga bij firmware v4.8 en eerder naar **VPN** -> **OpenVPN Client**.
 
 Als je een NordVPN-abonnement hebt, klik je op **NordVPN** om je aan te melden. Klik anders op **Add Manually** om de OpenVPN-configuratiebestanden te uploaden.
 
@@ -40,13 +40,13 @@ De snelle installatie van NordVPN is geïntegreerd in het beheerpaneel van GL.iN
 
     ![nordvpn service credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nord_service_credentials.jpg){class="glboxshadow"}
 
-2. Meld je aan bij het webbeheerpaneel van je router en ga naar **VPN** -> **OpenVPN Client** -> **NordVPN**.
+2. Vanaf firmware v4.9: Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **OpenVPN**. Ga bij firmware v4.8 en eerder naar **VPN** -> **OpenVPN Client**. Klik vervolgens op **NordVPN**.
 
     Voer de **service credentials** uit stap 1 in. Dit zijn **NIET** het e-mailadres en wachtwoord van je account. Klik daarna op **Save and Continue**.
 
     ![input nordvpn service credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn1.png){class="glboxshadow"}
 
-3. Selecteer het protocol, het maximale aantal servers per locatie en de locaties en klik op **Apply**.
+3. Kies het protocol, het maximumaantal servers per locatie en de locaties. Controleer je selectie met **Show only selected item** en klik op **Apply**.
 
     ![select nordvpn servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn2.png){class="glboxshadow"}
 
@@ -70,19 +70,29 @@ De snelle installatie van NordVPN is geïntegreerd in het beheerpaneel van GL.iN
 
     Klik op **Update Servers** om de nieuwste lijst met beschikbare servers op te halen en verbindingsproblemen door onderhoud of uitschakeling van servers te voorkomen.
 
-    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn7.png){class="glboxshadow"}
+    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn6.png){class="glboxshadow"}
 
-7. Edit credentials.
+7. Configuraties verwijderen
 
-    Klik op het tandwielpictogram om je aanmeldgegevens te bewerken.
+    Klik rechts op het tandwiel en selecteer **Delete Configurations**. Selecteer enkele of alle configuratiebestanden en klik op **Delete**.
 
-    ![nordvpn edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8.png){class="glboxshadow"}
+    ![nordvpn delete all](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn7.png){class="glboxshadow"}
 
-8. Delete all files.
+8. Aanmeldgegevens wijzigen
 
-    Klik op **Delete All** om alle configuratiebestanden in één keer te verwijderen.
+    Klik rechts op het tandwiel en selecteer **Modify Authentication Information**.
 
-    ![nordvpn delete all](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn9.png){class="glboxshadow"}
+    ![nordvpn edit credentials 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-1.png){class="glboxshadow"}
+
+    Hier kun je je NordVPN-servicegegevens (service credentials) wijzigen.
+
+    ![nordvpn edit credentials 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-2.png){class="glboxshadow"}
+
+9. Afmelden
+
+    Klik rechts op het tandwiel en selecteer **Logout**. Hiermee meld je je af bij NordVPN.
+
+    ![logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/logout.png){class="glboxshadow"}
 
 ## Set Up OpenVPN Client Manually (for other providers) {#set-up-openvpn-client-manually-for-other-providers}
 
@@ -90,9 +100,9 @@ Als je OpenVPN-serviceprovider niet in het beheerpaneel is geïntegreerd, haal j
 
 In the following steps, we will use [PIA (Private Internet Access)](https://privateinternetaccess.com/offer/GLiNET_71dx4t8bl){target="_blank"} as an example.
 
-1. Download a configuration file from Private Internet Access official website.
+1. Download een configuratiebestand van de officiële website van PIA.
 
-2. Meld je aan bij het webbeheerpaneel van je router, ga naar VPN -> OpenVPN Client en klik op **Add Manually**.
+2. Vanaf firmware v4.9: Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **OpenVPN**. Ga bij firmware v4.8 en eerder naar **VPN** -> **OpenVPN Client**. Klik vervolgens op **Add Manually**.
 
     ![add manually](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/manual1.png){class="glboxshadow"}
 

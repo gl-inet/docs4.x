@@ -87,6 +87,8 @@ Configurez votre Beryl 7 en utilisant l'une des méthodes de connexion Internet 
 
     Veuillez consulter [Connexion à Internet via le partage de connexion USB](../../interface_guide/internet_tethering.md) pour des instructions détaillées.
 
+    **Remarque** : Si la connexion échoue, vérifiez que l’adaptateur USB PD prend en charge 9V/3A ou 12V/2.5A. Si la puissance est insuffisante, le port USB risque de ne pas alimenter correctement l’appareil connecté. Répétez ensuite les étapes ci-dessus ou connectez-vous au panneau d’administration web pour vérifier l’état de la connexion Tethering.
+
 === "Cellular"
 
     ![cellular](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-mt3600be/internet/mt3600be_cellular.png){class="glboxshadow"}

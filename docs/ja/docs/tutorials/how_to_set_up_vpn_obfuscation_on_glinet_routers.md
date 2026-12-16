@@ -88,7 +88,11 @@
 
 3. 設定ファイルをアップロードします。
 
-    左側のサイドバーで **VPN** > **WireGuard Client** に移動します。新しいグループを追加し、分かりやすい名前（例: Home Router）を設定します。
+    Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**WireGuard**タブを選択します。次に**Add Manually**をクリックします。
+
+    ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/add-manually.png){class="glboxshadow"}
+
+    左側のサイドバーに新しいグループが表示されます。わかりやすい名前（例：Home Router）を設定できます。
 
     ![client add a group](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/client_add_group.png){class="glboxshadow"}
 
@@ -168,7 +172,11 @@ StarVPN を例に説明します。
 
 3. 設定ファイルをアップロードします。
 
-    左側のサイドバーで **VPN** > **WireGuard Client** に移動します。新しいグループを追加し、分かりやすい名前（例: AmneziaVPN）を設定します。
+    Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**WireGuard**タブを選択します。次に**Add Manually**をクリックします。
+
+    ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/add-manually.png){class="glboxshadow"}
+
+    左側のサイドバーに新しいグループが表示されます。わかりやすい名前（例：AmneziaVPN）を設定できます。
 
     ![client amnezia add a group](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/client_amnezia_add_group.png){class="glboxshadow"}
 

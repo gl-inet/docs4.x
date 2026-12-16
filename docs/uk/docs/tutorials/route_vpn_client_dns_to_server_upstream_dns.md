@@ -22,7 +22,7 @@ Flint 3 працює як VPN-сервер, у мережі вище якого 
 
     ![Ручне налаштування DNS](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/manual_dns.png){class="glboxshadow"}
 
-2. Перейдіть до **VPN** -> **WireGuard Server** -> вкладка **Configuration** і запишіть IPv4-адресу. Зазвичай це `10.0.0.1/24` або `10.1.0.1/24`, залежно від моделі та версії прошивки.
+2. Перейдіть до **VPN** -> **WireGuard Server** -> вкладка **Configuration** і запишіть IPv4-адресу. Зазвичай це `10.0.0.1/24` або `10.1.0.1/24`, залежно від моделі та версії прошивки. Для кроку 4 запишіть IP-адресу без довжини префікса, наприклад `10.0.0.1`.
 
     ![IP-адреса сервера](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/server_ip.png){class="glboxshadow"}
 
@@ -40,15 +40,19 @@ Flint 3 працює як VPN-сервер, у мережі вище якого 
 
     ![Запуск сервера](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/start_server.png){class="glboxshadow"}
 
-6. Увійдіть до вебпанелі адміністрування Slate 7 і перейдіть до **VPN** -> **WireGuard Client**.
+6. Slate 7: Починаючи з прошивки v4.9: У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **WireGuard** у верхньому правому куті. У прошивці v4.8 і попередніх версіях перейдіть до **VPN** -> **WireGuard Client**.
 
     Натисніть **Add Manually** і завантажте відредагований профіль.
 
     ![Завантаження конфігурації](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/upload_config.png){class="glboxshadow"}
 
-7. Натисніть значок із трьома крапками, щоб запустити VPN-з’єднання. Зелений індикатор стану означає, що VPN-з’єднання встановлено успішно.
+7. Натисніть значок із трьома крапками й виберіть **Start**, щоб установити з’єднання.
 
     ![Запуск клієнта](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/start_client.png){class="glboxshadow"}
+
+    Зачекайте приблизно хвилину. Якщо індикатор стану став зеленим, VPN-з’єднання встановлено.
+
+    ![wireguard client connected](https://static.gl-inet.com/docs/router/en/4/tutorials/route_vpn_dns_to_server_upstream_dns/wg_client_connected.png){class="glboxshadow"}
 
 ## Перевірка розпізнавання DNS {#verify-dns-resolution}
 

@@ -295,13 +295,19 @@ Klicken Sie oben rechts auf das Zahnradsymbol und wählen Sie **AT Command**.
 
 Auch Router ohne integriertes Mobilfunkmodem können eine Mobilfunkverbindung herstellen, wenn Sie einen externen USB-Dongle (nicht im Lieferumfang enthalten) an den USB-Port anschließen.
 
-USB-Dongles und -Modems können in unterschiedlichen Modi arbeiten: als Standard-USB-Modem oder im Host-less-Modus.
+**Vorbereitung**:
 
-- **Standard-USB-Modemmodus**: In diesem Modus dient der Router als USB-Host und der Dongle als USB-Slave-Modem. Da der Dongle sowohl Befehlsschnittstellen (AT/QMI/MBIM) als auch einen virtuellen USB-Ethernet-Port bereitstellt, kann er über das native Cellular WAN des Routers verwaltet werden. Der Router kann Mobilfunkdaten der unteren Ebene wie ICCID, Signalstärke und Frequenzband auslesen. Die SIM-Einstellungen werden direkt im WebUI des Routers konfiguriert.
+1. Verwenden Sie das mitgelieferte Netzteil, sofern vorhanden. Andernfalls muss die Spannung der angegebenen Eingangsspannung des Routers entsprechen und die Stromstärke mindestens den geforderten Wert erreichen. Bei einem DC-Hohlstecker müssen auch Größe und Polarität stimmen. Sonst liefert der USB-Port möglicherweise zu wenig Strom. Die USB-Modemverbindung kann dann fehlschlagen oder instabil werden.
 
-- **Host-less-Modus**: In diesem Modus stellt der Dongle die Mobilfunkverbindung intern her und stellt dem Router eine virtuelle USB-Ethernet-Schnittstelle bereit. Der Router erkennt ihn als Tethering-WAN und nicht als steuerbares Modem. Die Verbindung wird deshalb über die Tethering-Schnittstelle statt über die Cellular-Schnittstelle hergestellt. Auf dem Router sind keine Mobilfunkdaten der unteren Ebene verfügbar. Alle APN- und SIM-bezogenen Einstellungen müssen über das integrierte WebUI des Dongles vorgenommen werden.
+2. Wir empfehlen, den Router zunächst auszuschalten, eine bereits aktivierte SIM-Karte in das USB-Modem einzusetzen, das Modem in den USB-Port des Routers zu stecken und den Router anschließend einzuschalten. Wenn Sie das USB-Modem erst nach dem Start des Routers anschließen, wird das webbasierte Admin Panel möglicherweise nicht automatisch aktualisiert. Aktualisieren Sie in diesem Fall die Seite oder starten Sie den Router neu.
 
-Wählen Sie je nach Betriebsmodus Ihres USB-Dongles den entsprechenden Abschnitt aus.
+3. USB-Dongles und -Modems können in unterschiedlichen Modi arbeiten: als Standard-USB-Modem oder im Host-less-Modus.
+
+    - **Standard-USB-Modemmodus**: In diesem Modus dient der Router als USB-Host und der Dongle als USB-Slave-Modem. Da der Dongle sowohl Befehlsschnittstellen (AT/QMI/MBIM) als auch einen virtuellen USB-Ethernet-Port bereitstellt, kann er über das native Cellular WAN des Routers verwaltet werden. Der Router kann Mobilfunkdaten der unteren Ebene wie ICCID, Signalstärke und Frequenzband auslesen. Die SIM-Einstellungen werden direkt im WebUI des Routers konfiguriert.
+
+    - **Host-less-Modus**: In diesem Modus stellt der Dongle die Mobilfunkverbindung intern her und stellt dem Router eine virtuelle USB-Ethernet-Schnittstelle bereit. Der Router erkennt ihn als Tethering-WAN und nicht als steuerbares Modem. Die Verbindung wird deshalb über die Tethering-Schnittstelle statt über die Cellular-Schnittstelle hergestellt. Auf dem Router sind keine Mobilfunkdaten der unteren Ebene verfügbar. Alle APN- und SIM-bezogenen Einstellungen müssen über das integrierte WebUI des Dongles vorgenommen werden.
+
+    Wählen Sie je nach Betriebsmodus Ihres USB-Dongles den entsprechenden Abschnitt aus.
 
 ### Standard-USB-Modem {#standard-usb-modem}
 

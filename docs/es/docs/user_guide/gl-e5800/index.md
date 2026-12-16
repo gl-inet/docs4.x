@@ -56,39 +56,127 @@ Mantenga pulsado el botón de encendido durante **3 segundos** o conecte un adap
 
 ![power on](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/first_time_setup/power-button.png){class="glboxshadow"}
 
-### 3. Ajustes básicos {#3-basic-settings}
+### 3. Pantalla táctil {#3-touchscreen}
 
-Siga las instrucciones que aparecen en pantalla para configurar los ajustes básicos, incluidos **screen passcode**, **admin password**, **Wi-Fi name**, **Wi-Fi password** y **frequency bands**.
+Desplácese o deslice el dedo horizontalmente para ver las pantallas. Siga las instrucciones que aparecen en pantalla para configurar los ajustes básicos, incluidos **screen passcode**, **admin password**, **Wi-Fi name**, **Wi-Fi password** y **frequency bands**.
 
-**Consejo**: la contraseña de administrador predeterminada son los últimos 9 caracteres del S/N del dispositivo, seguidos del carácter `#`. Puede usar la contraseña predeterminada o establecer una personalizada.
+!!! Tip
+
+    1. La contraseña de administrador predeterminada son los últimos 9 caracteres del S/N del dispositivo, seguidos del carácter `#`. Puede usar la contraseña predeterminada o establecer una personalizada.
+
+    2. El botón **Reset** se encuentra debajo de la tapa trasera. Antes de reparar la red o restablecer los ajustes de fábrica, asegúrese de que el dispositivo esté encendido y haya terminado de arrancar. Mantenga pulsado **Reset** y siga las instrucciones en pantalla. No retire la batería durante ninguno de los dos procesos.
+
+<div class="gl-touchscreen-gallery" role="region" aria-label="Pantalla táctil" tabindex="0" markdown="1">
+
+<figure markdown="1">
+
+![booting](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/booting.png){width="200"}
+
+<figcaption>Inicio</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![language](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/language.png){width="200"}
+
+<figcaption>Seleccione el idioma</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![set passcode](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_passcode.png){width="200"}
+
+<figcaption>Configure un código para proteger la privacidad y la seguridad de la pantalla táctil de Mudi 7.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![set admin password](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_admin.png){width="200"}
+
+<figcaption>Configure la contraseña de administrador del panel web de Mudi 7.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![set wifi](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_wifi.png){width="200"}
+
+<figcaption>Configure el nombre y la contraseña de la red Wi-Fi y seleccione las bandas de frecuencia.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![home screen 1](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/home1.png){width="200"}
+
+<figcaption>Pantalla de inicio en el estado inicial.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![home screen 2](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/home2.png){width="200"}
+
+<figcaption>Pantalla de inicio con conexión, estado de la SIM y accesos directos a Wi-Fi, clientes, Internet, VPN y otros ajustes.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![lock screen](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/lock_screen.png){width="200"}
+
+<figcaption>La pantalla de bloqueo muestra de forma predeterminada la hora, la fecha, el día de la semana, el consumo de datos y el número de clientes. Puede personalizar el fondo y la vista al activar la pantalla en el panel web.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![brightness](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/brightness.png){width="200"}
+
+<figcaption>Deslice el dedo hacia abajo desde el borde superior para ajustar el brillo.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![Power button](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/power_button.png){width="200"}
+
+<figcaption>Mantenga pulsado <strong>Power</strong> para apagar o reiniciar el dispositivo.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![Network repair](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/repair.jpg){width="200"}
+
+<figcaption>Mantenga pulsado <strong>Reset</strong> durante <strong>4 segundos</strong> y suéltelo para reparar la red. No retire la batería durante el proceso.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![Factory reset](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/reset.png){width="200"}
+
+<figcaption>Mantenga pulsado <strong>Reset</strong> durante <strong>10 segundos</strong> y suéltelo para restablecer Mudi 7 a los valores de fábrica. Se borrarán todos los ajustes. No retire la batería durante el proceso.</figcaption>
+</figure>
+
+</div>
 
 ### 4. Configuración de Internet {#4-internet-setup}
 
 Configure su Mudi 7 con uno de los métodos de conexión a Internet compatibles: Cellular, Ethernet, Repeater, Tethering y USB Ethernet. Si desea utilizar la función [Multi-WAN](../../interface_guide/multi-wan.md), configure más de una conexión a Internet.
 
-=== "Cellular"
+??? note "Cellular (eSIM)"
 
-    ![cellular connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_cellular.jpg){class="glboxshadow"}
+    La eSIM integrada de Mudi 7 permite conectarse a Internet con un plan de datos eSIM sin tarjeta SIM física.
 
-    Mudi 7 incorpora una **eSIM integrada** y **doble ranura Nano-SIM**. Puede conectarse a Internet comprando un paquete eSIM, sin necesidad de una tarjeta SIM física, o insertando sus tarjetas Nano-SIM para acceder a la red móvil 5G.
-
-    **Configurar la eSIM**:
-
-    1. Inicie sesión en el [panel de administración web](./index.md#log-in-to-web-admin-panel) y vaya a **INTERNET** -> **Cellular**. Seleccione **eSIM** en **SIM Type** y haga clic en **eSIM Management** en la esquina superior derecha.
+    1. Inicie sesión en el [panel de administración web](./index.md#log-in-to-web-admin-panel) y vaya a **INTERNET** -> **Cellular**. Seleccione **eSIM** en **SIM 2 Type** y haga clic en **eSIM Management** en la esquina superior derecha.
 
         ![esim management](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/esim_management.png){class="glboxshadow"}
 
-    2. En la ventana emergente, haga clic en **Add eSIM Profile** en la parte inferior.
+    2. En la ventana emergente, haga clic en **Enable** para activar el perfil inicial. Así el router tendrá conexión a Internet para cargar e instalar el perfil eSIM.
 
-        Antes de cargar el archivo, asegúrese de que el dispositivo esté conectado a Internet. Un error de red hará que falle la carga del archivo de configuración eSIM.
+        ![enable seed profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/enable_seed.png){class="glboxshadow" width="590"}
+
+        Los perfiles iniciales son un servicio gratuito de GL.iNet. Puede usar sus datos para descargar otros perfiles o realizar las primeras pruebas. También puede consultar la cuota de datos restante y la fecha de caducidad. Si los datos gratuitos del perfil inicial se agotan o caducan, puede conectarse a Internet mediante Ethernet o Repeater para descargar más perfiles. Antes de cargar el archivo, asegúrese de que el dispositivo esté conectado a Internet. Un error de red hará que falle la carga del archivo de configuración eSIM.
+
+    3. En la ventana emergente, haga clic en **Add eSIM Profile** en la parte inferior.
 
         ![add esim profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/add_esim_profile1.png){class="glboxshadow" width="590"}
 
-        !!! Note
-
-            Los perfiles iniciales son un servicio gratuito de GL.iNet. Puede usar sus datos para descargar otros perfiles o realizar las primeras pruebas. También puede consultar la cuota de datos restante y la fecha de caducidad. Si los datos gratuitos del perfil inicial se agotan o caducan, puede conectarse a Internet mediante Ethernet o Repeater para descargar más perfiles.
-
-        Cargue su perfil eSIM mediante un código QR o un código de activación y haga clic en **Install**. Tenga en cuenta que la mayoría de los perfiles eSIM solo pueden descargarse y añadirse una vez.
+    4. Cargue su perfil eSIM mediante un código QR o un código de activación y haga clic en **Install**. Tenga en cuenta que la mayoría de los perfiles eSIM solo pueden descargarse y añadirse una vez.
 
         ![add esim profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/add_esim_profile2.png){class="glboxshadow"}
 
@@ -96,30 +184,41 @@ Configure su Mudi 7 con uno de los métodos de conexión a Internet compatibles:
 
         ![recommended store](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/recommended_store.png){class="glboxshadow" width="590"}
 
-    3. Una vez cargado el perfil eSIM, haga clic en **Enable** junto al perfil.
+    5. Una vez cargado el perfil eSIM, haga clic en **Enable** junto al perfil.
 
         ![Enable the eSIM profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/activate-esim-profile.png){class="glboxshadow" width="590"}
 
-    4. El router comenzará a conectarse a Internet con este perfil eSIM. Vuelva a la página **Cellular** para comprobar el estado de la conexión. La eSIM en uso aparece marcada como **Active**.
+    6. El router comenzará a conectarse a Internet con este perfil eSIM. Vuelva a la página **Cellular** para comprobar el estado de la conexión. La eSIM en uso aparece marcada como **Active**.
 
         ![eSIM connection status](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/esim-status.png){class="glboxshadow"}
 
-    **Configurar Nano-SIM**:
+    **Nota**:
+
+    - La eSIM integrada y Nano-SIM 2 son mutuamente excluyentes y no pueden activarse al mismo tiempo. La eSIM está desactivada por defecto. Si activa la eSIM, SIM 2 no funcionará aunque haya una tarjeta SIM insertada.
+
+    - Como Mudi 7 incorpora una eSIM integrada, una tarjeta física eSIM SIMPoYo se reconocerá como una tarjeta SIM normal sin funcionalidad eSIM en Mudi 7.
+
+??? note "Cellular (Nano-SIM)"
+
+    Mudi 7 tiene dos ranuras Nano-SIM. Inserte las tarjetas Nano-SIM para acceder a la red móvil 5G.
+
+    ![cellular connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_cellular.jpg){class="glboxshadow"}
 
     1. Retire la tapa trasera, saque la batería, inserte su tarjeta Nano-SIM en la ranura y vuelva a colocar la batería.
 
     2. El router empezará a conectarse automáticamente a través de esta tarjeta Nano-SIM. Espere y compruebe si la conexión se realiza correctamente.
 
-    Cuando la conexión a Internet se establezca correctamente, las barras de señal y el estado de la conexión celular aparecerán en la esquina superior derecha de la pantalla táctil. También puede comprobar los detalles de la conexión en el panel de administración web.
+    3. Cuando la conexión a Internet se establezca correctamente, las barras de señal y el estado de la conexión celular aparecerán en la esquina superior derecha de la pantalla táctil. También puede comprobar los detalles de la conexión en el panel de administración web.
 
-    Consulte [Conectarse a Internet mediante conexión celular](../../interface_guide/internet_cellular.md) para ver instrucciones detalladas.
+    Consulte [Conectarse a Internet mediante conexión celular](../../interface_guide/internet_cellular_v4.10.md#network-setup) para ver instrucciones detalladas.
 
-    !!! note
+    **Nota**:
 
-        1. La eSIM integrada y SIM 2 son mutuamente excluyentes y no pueden activarse al mismo tiempo. La eSIM está desactivada por defecto. Si activa la eSIM, SIM 2 no funcionará aunque haya una tarjeta SIM insertada.
-        2. Como Mudi 7 incorpora una eSIM integrada, una tarjeta física eSIM SIMPoYo se reconocerá como una tarjeta SIM normal sin funcionalidad eSIM en Mudi 7.
+    1. La eSIM integrada y Nano-SIM 2 son mutuamente excluyentes y no pueden activarse al mismo tiempo. La eSIM está desactivada por defecto. Si activa la eSIM, SIM 2 no funcionará aunque haya una tarjeta SIM insertada.
 
-=== "Ethernet"
+    2. Como Mudi 7 incorpora una eSIM integrada, una tarjeta física eSIM SIMPoYo se reconocerá como una tarjeta SIM normal sin funcionalidad eSIM en Mudi 7.
+
+??? note "Ethernet"
 
     ![ethernet connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_ethernet.jpg){class="glboxshadow"}
 
@@ -132,7 +231,7 @@ Configure su Mudi 7 con uno de los métodos de conexión a Internet compatibles:
 
     Consulte [Conectarse a Internet mediante un cable Ethernet](../../interface_guide/internet_ethernet.md) para ver instrucciones detalladas.
 
-=== "Repeater"
+??? note "Repeater"
 
     ![repeater connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_repeater.jpg){class="glboxshadow"}
 
@@ -143,7 +242,7 @@ Configure su Mudi 7 con uno de los métodos de conexión a Internet compatibles:
 
     Consulte [Conectarse a Internet mediante una red Wi-Fi existente](../../interface_guide/internet_repeater.md) para ver instrucciones detalladas.
 
-=== "Tethering"
+??? note "Tethering"
 
     ![tethering connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_tethering.jpg){class="glboxshadow"}
 
@@ -157,13 +256,13 @@ Configure su Mudi 7 con uno de los métodos de conexión a Internet compatibles:
 
     Consulte [Conectarse a Internet mediante USB tethering](../../interface_guide/internet_tethering.md) para ver instrucciones detalladas.
 
-=== "USB Ethernet"
+??? note "USB Ethernet"
 
-    ![usb ethernet](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_usb_ethernet.png){class="glboxshadow"}
+    USB OTG (On-The-Go) es un estándar USB que permite que dispositivos compatibles, como los routers, alternen entre los roles de host y periférico, permitiendo transmisión directa de datos e interacción de alimentación sin un dispositivo host independiente.
 
     Mudi 7 está equipado con un puerto USB-C **compatible con OTG**, que le permite añadir un segundo puerto Ethernet para Dual-Ethernet WAN. Para ello se necesita un **adaptador USB-C a Ethernet vendido por separado**.
 
-    <small>*USB OTG (On-The-Go) es un estándar USB que permite que dispositivos compatibles, como los routers, alternen entre los roles de host y periférico, permitiendo transmisión directa de datos e interacción de alimentación sin un dispositivo host independiente.</small>
+    ![usb ethernet](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_usb_ethernet.png){class="glboxshadow"}
 
     1. Conecte una fuente de red aguas arriba (por ejemplo, un módem del ISP, un switch de red o una toma Ethernet de pared) al puerto USB-C de Mudi 7 mediante un adaptador USB-C a Ethernet.
     2. En la pantalla táctil o en el panel de administración web, vaya a **Network** -> **Ethernet Ports** -> **USB Ethernet Port**, establezca la función del puerto en **WAN** y haga clic en **Apply**.
@@ -171,7 +270,6 @@ Configure su Mudi 7 con uno de los métodos de conexión a Internet compatibles:
         ![touchscreen usb eth wan](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/ts-usb-eth-wan.png){class="glboxshadow"}
 
     3. Mudi 7 se conectará automáticamente a su dispositivo. Si no se conecta, repita los pasos anteriores o inicie sesión en el panel de administración web y compruebe la conexión USB Ethernet en la página INTERNET.
-
     4. Cuando la conexión a Internet se establezca correctamente, aparecerán un icono USB y un icono de puerto Ethernet en la esquina superior derecha de la pantalla táctil. También puede comprobar los detalles de la conexión en el panel de administración web.
 
     Para obtener detalles sobre USB-C OTG en Mudi 7, haga clic [aquí](../../tutorials/what_is_usb-c_otg_and_how_to_share_your_network_via_usb-c_otg.md).
@@ -200,9 +298,7 @@ Puede actualizar el firmware de Mudi 7 mediante la pantalla táctil o el panel d
 
 ### Actualizar mediante la Web {#upgrade-via-web}
 
-Inicie sesión en el panel de administración web y vaya a **SYSTEM** -> **Upgrade**. Puede actualizar el firmware del router en línea o de forma local.
-
-Consulte [aquí](../../interface_guide/upgrade.md) para obtener más información.
+Inicie sesión en el panel de administración web y vaya a **SYSTEM** -> **Upgrade**. Puede actualizar el firmware del router en línea o de forma local. Consulte [aquí](../../interface_guide/upgrade.md) para obtener más información.
 
 ## Restablecimiento de fábrica {#factory-reset}
 
@@ -266,11 +362,15 @@ Primero, conecte un dispositivo, por ejemplo un ordenador, un portátil o un sma
 
   Conecte su dispositivo al puerto USB-C de Mudi 7 mediante un cable USB. El puerto USB-C compatible con OTG le permite acceder a la WebGUI de Mudi 7 en el siguiente paso.
 
-Después, abra un navegador web e introduzca `192.168.8.1` en la barra de direcciones para acceder a la página de inicio de sesión. Seleccione su idioma, establezca la contraseña de administrador y haga clic en **Apply**.
+Después, abra un navegador web e introduzca `192.168.8.1` en la barra de direcciones para acceder a la página de inicio de sesión. Seleccione su idioma, establezca la contraseña de administrador y haga clic en **Apply**. Después iniciará sesión en el panel de administración web de Mudi 7.
 
-Después iniciará sesión en el panel de administración web de Mudi 7.
+Las siguientes secciones describen las opciones de la barra lateral izquierda del panel de administración web de Mudi 7.
 
-A continuación se ofrece una visión general de las funciones del panel de administración web de Mudi 7.
+## Internet {#internet}
+
+La página Internet muestra el estado de la conexión a Internet y de la red Wi-Fi, así como el número de dispositivos conectados. En Mudi 7 puede configurar Ethernet, Repeater, Tethering, Cellular y USB Ethernet. El asistente de configuración le guía para configurar el acceso a Internet.
+
+Consulte [Configuración de Internet](#4-internet-setup).
 
 ## Wireless {#wireless}
 

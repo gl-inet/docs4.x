@@ -6,11 +6,11 @@ hide:
 
 # Benutzerhandbuch {#user-manual}
 
-Diese Seite enthält derzeit PDF-Handbücher nur für ausgewählte Modelle. Weitere Modellanleitungen werden regelmäßig hinzugefügt.
-
 Klicken Sie unten auf ein Modell, um das vollständige PDF-Benutzerhandbuch zur Offline-Nutzung herunterzuladen.
 
-**HINWEIS:** Der Inhalt dieser Dokumente kann sich aufgrund von Produkt-Firmware-Upgrades ohne vorherige Ankündigung ändern. Sofern nicht anderweitig schriftlich vereinbart, dienen diese Dokumente ausschließlich als Informationsreferenz. Keine hierin enthaltene Aussage, Angabe oder Empfehlung stellt eine Garantie irgendeiner Art dar.
+Der Inhalt dieser Dokumente kann sich aufgrund von Produkt-Firmware-Upgrades ohne vorherige Ankündigung ändern. Die Handbücher werden in regelmäßigen Abständen aktualisiert, jedoch nicht bei jeder Firmware-Version. Daher entsprechen sie möglicherweise nicht dem neuesten Firmware-Stand. Sofern nicht anderweitig schriftlich vereinbart, dienen diese Dokumente ausschließlich als Informationsreferenz.
+
+Keine hierin enthaltene Aussage, Angabe oder Empfehlung stellt eine Garantie irgendeiner Art dar.
 
 - [GL-MG1300 (Mango 2)](https://static.gl-inet.com/docs/router/de/4/user_manual/gl-mg1300_user_manual_de.pdf){target="_blank"}
 - [GL-BE14000 (Flint 4)](https://static.gl-inet.com/docs/router/de/4/user_manual/gl-be14000_user_manual_de.pdf){target="_blank"}

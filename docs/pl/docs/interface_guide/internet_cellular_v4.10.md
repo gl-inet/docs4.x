@@ -295,13 +295,19 @@ Kliknij ikonę koła zębatego w prawym górnym rogu i wybierz **AT Command**.
 
 Routery bez modemu komórkowego nie mają wbudowanego modemu, ale można podłączyć zewnętrzny modem USB (sprzedawany oddzielnie) do portu USB, aby uzyskać łączność komórkową.
 
-Modemy USB mogą działać w różnych trybach: standardowego modemu USB lub host-less.
+**Zanim zaczniesz**:
 
-- **Tryb standardowego modemu USB**: router działa jako host USB, a podłączony modem jako urządzenie podrzędne USB. Modem udostępnia zarówno interfejsy poleceń (AT/QMI/MBIM), jak i wirtualny port USB Ethernet, dzięki czemu można nim zarządzać przez natywny interfejs Cellular WAN routera. Router może odczytywać niskopoziomowe dane sieci komórkowej, takie jak ICCID, siła sygnału i pasmo, a ustawienia SIM można konfigurować bezpośrednio w interfejsie webowym routera.
+1. Użyj zasilacza dołączonego do routera, jeśli jest w zestawie. W przeciwnym razie użyj zasilacza o napięciu zgodnym z napięciem wejściowym routera i prądzie znamionowym co najmniej równym wymaganemu. W przypadku cylindrycznego wtyku DC muszą się też zgadzać wymiary i polaryzacja. W przeciwnym razie port USB może nie zapewnić wystarczającego zasilania. Połączenie przez modem USB może się nie powieść lub być niestabilne.
 
-- **Tryb host-less**: modem sam ustanawia połączenie komórkowe i udostępnia routerowi wirtualny interfejs USB Ethernet. Router rozpoznaje go jako tethering WAN, a nie jako sterowalny modem, dlatego połączenie jest nawiązywane przez interfejs Tethering zamiast Cellular. Router nie udostępnia niskopoziomowych danych sieci komórkowej, a wszystkie ustawienia APN i SIM należy skonfigurować w interfejsie webowym wbudowanym w modem.
+2. Zalecamy najpierw wyłączyć router, włożyć wcześniej aktywowaną kartę SIM do modemu USB, podłączyć modem do portu USB routera, a następnie włączyć router. Jeśli podłączysz modem USB po uruchomieniu routera, panel administracyjny WWW może nie odświeżyć się automatycznie. W takim przypadku odśwież stronę lub uruchom router ponownie.
 
-Przejdź do sekcji odpowiadającej trybowi pracy modemu USB.
+3. Modemy USB mogą działać w różnych trybach: standardowego modemu USB lub host-less.
+
+    - **Tryb standardowego modemu USB**: router działa jako host USB, a podłączony modem jako urządzenie podrzędne USB. Modem udostępnia zarówno interfejsy poleceń (AT/QMI/MBIM), jak i wirtualny port USB Ethernet, dzięki czemu można nim zarządzać przez natywny interfejs Cellular WAN routera. Router może odczytywać niskopoziomowe dane sieci komórkowej, takie jak ICCID, siła sygnału i pasmo, a ustawienia SIM można konfigurować bezpośrednio w interfejsie webowym routera.
+
+    - **Tryb host-less**: modem sam ustanawia połączenie komórkowe i udostępnia routerowi wirtualny interfejs USB Ethernet. Router rozpoznaje go jako tethering WAN, a nie jako sterowalny modem, dlatego połączenie jest nawiązywane przez interfejs Tethering zamiast Cellular. Router nie udostępnia niskopoziomowych danych sieci komórkowej, a wszystkie ustawienia APN i SIM należy skonfigurować w interfejsie webowym wbudowanym w modem.
+
+    Przejdź do sekcji odpowiadającej trybowi pracy modemu USB.
 
 ### Standardowy modem USB {#standard-usb-modem}
 

@@ -295,13 +295,19 @@ Klicka på kugghjulet uppe till höger och välj **AT Command**.
 
 Routrar utan inbyggt mobilmodem kan anslutas till mobilnät med en extern USB-dongel (medföljer inte).
 
-Different USB dongles/modems may work in different modes: Standard USB modem mode or Host-less mode.
+**Innan du börjar**:
 
-- **Standard USB modem mode**: Routern fungerar som USB-värd och dongeln som USB-slavmodem. Dongeln exponerar kommandogränssnitt (AT/QMI/MBIM) och en virtuell USB Ethernet-port och hanteras via routerns Cellular WAN. Routern kan läsa ICCID, signalstyrka och band, och SIM-inställningar konfigureras i webbgränssnittet.
+1. Använd nätadaptern som medföljer routern om en sådan ingår. Använd annars en adapter med samma spänning som routerns angivna ingångsspänning och minst den strömstyrka som krävs. För en rund DC-kontakt måste även storlek och polaritet stämma. Annars kanske USB-porten inte kan leverera tillräckligt med ström. Anslutningen via USB-modemet kan då misslyckas eller bli instabil.
 
-- **Host-less mode**: Dongeln utför mobilanslutningen internt och exponerar ett virtuellt USB Ethernet-gränssnitt. Routern identifierar den som Tethering WAN, så anslutningen upprättas via Tethering i stället för Cellular. Mobilmätvärden visas inte på routern, och APN- och SIM-inställningar görs i dongelns webbgränssnitt.
+2. Stäng av routern, sätt ett föraktiverat SIM-kort i USB-modemet, anslut modemet till USB-porten och slå på routern. Om modemet ansluts efter start kanske webbadministrationspanelen inte uppdateras automatiskt. Uppdatera sidan eller starta om routern.
 
-Se avsnittet som motsvarar USB-dongelns driftläge.
+3. USB-donglar och USB-modem kan fungera som vanliga USB-modem eller i läget Host-less.
+
+    - **Standard USB modem mode**: Routern fungerar som USB-värd och dongeln som USB-slavmodem. Dongeln exponerar kommandogränssnitt (AT/QMI/MBIM) och en virtuell USB Ethernet-port och hanteras via routerns Cellular WAN. Routern kan läsa ICCID, signalstyrka och band, och SIM-inställningar konfigureras i webbgränssnittet.
+
+    - **Host-less mode**: Dongeln utför mobilanslutningen internt och exponerar ett virtuellt USB Ethernet-gränssnitt. Routern identifierar den som Tethering WAN, så anslutningen upprättas via Tethering i stället för Cellular. Mobilmätvärden visas inte på routern, och APN- och SIM-inställningar görs i dongelns webbgränssnitt.
+
+    Se avsnittet som motsvarar USB-dongelns driftläge.
 
 ### Standard USB modem {#standard-usb-modem}
 

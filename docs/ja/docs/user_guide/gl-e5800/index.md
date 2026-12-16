@@ -56,39 +56,127 @@ Mudi 7 に Nano-SIM カードを挿入します。eSIM を使用する場合は�
 
 ![power on](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/first_time_setup/power-button.png){class="glboxshadow"}
 
-### 3. 基本設定 {#3-basic-settings}
+### 3. タッチスクリーン {#3-touchscreen}
 
-画面の指示に従い、**画面のパスコード**、**管理者パスワード**、**Wi-Fi名**、**Wi-Fiパスワード**、**周波数帯**などの基本設定を行います。
+横方向にスクロールまたはスワイプして、タッチスクリーンの各画面を確認できます。画面の指示に従い、**画面のパスコード**、**管理者パスワード**、**Wi-Fi名**、**Wi-Fiパスワード**、**周波数帯**などの基本設定を行います。
 
-**ヒント**: デフォルトの管理者パスワードは、デバイスのS/Nの末尾9文字に「#」を追加したものです。デフォルトのパスワードを使うか、独自のパスワードを設定できます。
+!!! Tip
+
+    1. デフォルトの管理者パスワードは、デバイスのS/Nの末尾9文字に「#」を追加したものです。デフォルトのパスワードを使うか、独自のパスワードを設定できます。
+
+    2. 背面カバーを外すと**Reset**ボタンがあります。ネットワークの修復や工場出荷時の設定へのリセットを行う前に、電源が入り、起動が完了していることを確認してください。**Reset**ボタンを押したまま画面の指示に従います。どちらの操作中もバッテリーを取り外さないでください。
+
+<div class="gl-touchscreen-gallery" role="region" aria-label="タッチスクリーン" tabindex="0" markdown="1">
+
+<figure markdown="1">
+
+![booting](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/booting.png){width="200"}
+
+<figcaption>起動中</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![language](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/language.png){width="200"}
+
+<figcaption>言語を選択します。</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![set passcode](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_passcode.png){width="200"}
+
+<figcaption>プライバシーとセキュリティを強化するため、Mudi 7のタッチスクリーンにパスコードを設定します。</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![set admin password](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_admin.png){width="200"}
+
+<figcaption>Mudi 7のWeb管理パネルの管理者パスワードを設定します。</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![set wifi](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_wifi.png){width="200"}
+
+<figcaption>Wi-Fi名とパスワードを設定し、周波数帯を選択します。</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![home screen 1](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/home1.png){width="200"}
+
+<figcaption>初期状態のホーム画面。</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![home screen 2](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/home2.png){width="200"}
+
+<figcaption>接続後のホーム画面。SIMの状態と、Wi-Fi、クライアント、インターネット、VPNなどの設定へのショートカットが表示されます。</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![lock screen](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/lock_screen.png){width="200"}
+
+<figcaption>既定のロック画面には時刻、日付、曜日、データ使用量、クライアント数が表示されます。壁紙やスリープ解除時の表示形式はWeb管理パネルで変更できます。</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![brightness](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/brightness.png){width="200"}
+
+<figcaption>画面の上端から下にスワイプして明るさを調整します。</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![Power button](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/power_button.png){width="200"}
+
+<figcaption><strong>Power</strong>ボタンを長押しして電源を切るか再起動します。</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![Network repair](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/repair.jpg){width="200"}
+
+<figcaption><strong>Reset</strong>ボタンを<strong>4秒間</strong>押してから離すとネットワークが修復されます。処理中はバッテリーを取り外さないでください。</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![Factory reset](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/reset.png){width="200"}
+
+<figcaption><strong>Reset</strong>ボタンを<strong>10秒間</strong>押してから離すとMudi 7が工場出荷時の設定に戻り、すべての設定が消去されます。処理中はバッテリーを取り外さないでください。</figcaption>
+</figure>
+
+</div>
 
 ### 4. インターネットの設定 {#4-internet-setup}
 
 サポートされているインターネット接続方法（Cellular、Ethernet、Repeater、Tethering、USB Ethernet）のいずれかを使用してMudi 7を設定します。[Multi-WAN](../../interface_guide/multi-wan.md)機能を使用する場合は、複数のインターネット接続を設定してください。
 
-=== "Cellular"
+??? note "Cellular (eSIM)"
 
-    ![cellular connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_cellular.jpg){class="glboxshadow"}
-    
-    Mudi 7 には**内蔵 eSIM**と**デュアル Nano‑SIM**スロットが備わっています。eSIM パッケージを購入して（物理 SIM カード不要）インターネットへ接続することも、Nano‑SIM カードを挿入して 5G モバイルネットワークへアクセスすることもできます。
+    Mudi 7はeSIMを内蔵しているため、物理SIMカードがなくてもeSIMデータプランでインターネットに接続できます。
 
-    **eSIM を設定する**:
-
-    1. [Web 管理パネル](./index.md#log-in-to-web-admin-panel)にログインし、**INTERNET** -> **Cellular** に移動します。**SIM Type** で **eSIM** を選択し、右上の **eSIM Management** をクリックします。
+    1. [Web 管理パネル](./index.md#log-in-to-web-admin-panel)にログインし、**INTERNET** -> **Cellular** に移動します。**SIM 2 Type** で **eSIM** を選択し、右上の **eSIM Management** をクリックします。
 
         ![esim management](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/esim_management.png){class="glboxshadow"}
 
-    2. ポップアップウィンドウの下部にある **Add eSIM Profile** をクリックします。
+    2. ポップアップウィンドウで**Enable**をクリックしてシードプロファイルを有効にします。これでルーターがインターネットに接続され、eSIMプロファイルをアップロードしてインストールできます。
+
+        ![enable seed profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/enable_seed.png){class="glboxshadow" width="590"}
+
+        シードプロファイルは GL.iNet が無料で提供するサービスです。シードプロファイルのデータ通信を使って、ほかのプロファイルをダウンロードしたり、初期動作を確認したりできます。データ残量と有効期限も確認できます。無料のデータ容量を使い切った場合や有効期限が切れた場合は、Ethernet または Repeater でインターネットに接続して、追加のプロファイルをダウンロードできます。アップロードする前に、デバイスがインターネットに接続されていることを確認してください。ネットワークエラーが発生すると、eSIM 設定ファイルのアップロードに失敗します。
+
+    3. ポップアップウィンドウの下部にある **Add eSIM Profile** をクリックします。
 
         ![add esim profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/add_esim_profile1.png){class="glboxshadow" width="590"}
 
-        アップロードする前に、デバイスがインターネットに接続されていることを確認してください。ネットワークエラーが発生すると、eSIM 設定ファイルのアップロードに失敗します。
-
-        !!! Note
-
-            シードプロファイルは GL.iNet が無料で提供するサービスです。シードプロファイルのデータ通信を使って、ほかのプロファイルをダウンロードしたり、初期動作を確認したりできます。データ残量と有効期限も確認できます。無料のデータ容量を使い切った場合や有効期限が切れた場合は、Ethernet または Repeater でインターネットに接続して、追加のプロファイルをダウンロードできます。
-
-        QR コードまたはアクティベーションコードで eSIM プロファイルをアップロードし、**Install** をクリックします。多くの eSIM プロファイルは一度しかダウンロードして追加できない点に注意してください。
+    4. QR コードまたはアクティベーションコードで eSIM プロファイルをアップロードし、**Install** をクリックします。多くの eSIM プロファイルは一度しかダウンロードして追加できない点に注意してください。
 
         ![add esim profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/add_esim_profile2.png){class="glboxshadow"}
 
@@ -96,31 +184,42 @@ Mudi 7 に Nano-SIM カードを挿入します。eSIM を使用する場合は�
 
         ![recommended store](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/recommended_store.png){class="glboxshadow" width="590"}
 
-    3. eSIM プロファイルのアップロードが完了したら、プロファイルの横にある **Enable** をクリックします。
+    5. eSIM プロファイルのアップロードが完了したら、プロファイルの横にある **Enable** をクリックします。
 
         ![Enable the eSIM profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/activate-esim-profile.png){class="glboxshadow" width="590"}
 
-    4. ルーターがこの eSIM プロファイルを使用してインターネットへの接続を開始します。**Cellular** ページに戻り、接続状態を確認してください。使用中の eSIM には **Active** と表示されます。
+    6. ルーターがこの eSIM プロファイルを使用してインターネットへの接続を開始します。**Cellular** ページに戻り、接続状態を確認してください。使用中の eSIM には **Active** と表示されます。
 
         ![eSIM connection status](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/esim-status.png){class="glboxshadow"}
 
-    **Nano‑SIM を設定する**:
+    **注意**:
+
+    - 内蔵eSIMとNano-SIM 2は相互に排他的であり、同時にアクティブにできません。eSIMはデフォルトで無効です。eSIMを有効にすると、SIMカードが挿入されていてもSIM 2は機能しません。
+
+    - Mudi 7にはeSIMが内蔵されているため、SIMPoYo eSIM物理カードはMudi 7ではeSIM機能なしで通常のSIMカードとして認識されます。
+
+??? note "Cellular (Nano-SIM)"
+
+    Mudi 7にはNano-SIMスロットが2つあります。Nano-SIMカードを挿入して5Gモバイルネットワークに接続できます。
+
+    ![cellular connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_cellular.jpg){class="glboxshadow"}
 
     1. 背面カバーを外し、バッテリーを取り出して、Nano‑SIM カードをスロットに挿入してからバッテリーを戻します。
 
     2. ルーターはこの Nano‑SIM カードで自動的に接続を開始します。しばらく待って、接続に成功したか確認してください。
 
-    インターネットに正常に接続されると、タッチスクリーンの右上にシグナルバーとセルラーステータスが表示されます。Web管理パネルで接続の詳細を確認することもできます。
+    3. インターネットに正常に接続されると、タッチスクリーンの右上にシグナルバーとセルラーステータスが表示されます。Web管理パネルで接続の詳細を確認することもできます。
 
-    詳細な手順については、[Cellularでインターネットに接続する](../../interface_guide/internet_cellular.md)を参照してください。
+    詳細な手順については、[Cellularでインターネットに接続する](../../interface_guide/internet_cellular_v4.10.md#network-setup)を参照してください。
 
-    !!! note
+    **注意**:
 
-        1. 内蔵eSIMとSIM 2は相互に排他的であり、同時にアクティブにできません。eSIMはデフォルトで無効です。eSIMを有効にすると、SIMカードが挿入されていてもSIM 2は機能しません。
-        2. Mudi 7にはeSIMが内蔵されているため、SIMPoYo eSIM物理カードはMudi 7ではeSIM機能なしで通常のSIMカードとして認識されます。
+    1. 内蔵eSIMとNano-SIM 2は相互に排他的であり、同時にアクティブにできません。eSIMはデフォルトで無効です。eSIMを有効にすると、SIMカードが挿入されていてもSIM 2は機能しません。
 
-=== "Ethernet"
-    
+    2. Mudi 7にはeSIMが内蔵されているため、SIMPoYo eSIM物理カードはMudi 7ではeSIM機能なしで通常のSIMカードとして認識されます。
+
+??? note "Ethernet"
+
     ![ethernet connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_ethernet.jpg){class="glboxshadow"}
 
     1. お使いの Mudi 7 のEthernetポートをEthernetケーブルで上流のネットワークソース（ISPモデム、ネットワークスイッチ、壁のEthernetジャックなど）に接続します。
@@ -132,8 +231,8 @@ Mudi 7 に Nano-SIM カードを挿入します。eSIM を使用する場合は�
 
     詳細な手順については、[Ethernetケーブルでインターネットに接続する](../../interface_guide/internet_ethernet.md)を参照してください。
 
-=== "Repeater"
-    
+??? note "Repeater"
+
     ![repeater connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_repeater.jpg){class="glboxshadow"}
 
     1. タッチスクリーンまたはWeb管理パネルで、**Internet** -> **Repeater**に移動し、**Connect**をクリックします。Mudi 7は利用可能なWi-Fiネットワークのスキャンを開始します。
@@ -143,7 +242,7 @@ Mudi 7 に Nano-SIM カードを挿入します。eSIM を使用する場合は�
 
     詳細な手順については、[既存のWi-Fiネットワークでインターネットに接続する](../../interface_guide/internet_repeater.md)を参照してください。
 
-=== "Tethering"
+??? note "Tethering"
 
     ![tethering connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_tethering.jpg){class="glboxshadow"}
 
@@ -157,13 +256,13 @@ Mudi 7 に Nano-SIM カードを挿入します。eSIM を使用する場合は�
 
     詳細な手順については、[USBテザリングでインターネットに接続する](../../interface_guide/internet_tethering.md)を参照してください。
 
-=== "USB Ethernet"
+??? note "USB Ethernet"
 
-    ![usb ethernet](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_usb_ethernet.png){class="glboxshadow"}
+    USB OTG（On-The-Go）は、ルーターなどの互換性のあるデバイスがホストと周辺機器の役割を切り替えて、別途ホストデバイスを介さずに直接データ転送や電力のやり取りを行えるようにするUSB規格です。
 
     Mudi 7は**OTG対応**のUSB-Cポートを備えており、2つ目のEthernetポートを追加してデュアルEthernet WANを構成できます。これには**別売りのUSB‑C‑to‑Ethernetアダプター**が必要です。
 
-    <small>*USB OTG（On-The-Go）は、ルーターなどの互換性のあるデバイスがホストと周辺機器の役割を切り替えて、別途ホストデバイスを介さずに直接データ転送や電力のやり取りを行えるようにするUSB規格です。</small>
+    ![usb ethernet](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_usb_ethernet.png){class="glboxshadow"}
 
     1. 上流のネットワークソース（ISPモデム、ネットワークスイッチ、壁のEthernetジャックなど）をUSB C-to-Ethernetアダプター経由でMudi 7のUSB-Cポートに接続します。
     2. タッチスクリーンまたはWeb管理パネルで、**Network** -> **Ethernet Ports** -> **USB Ethernet Port**に移動し、ポートの役割を**WAN**に設定し、**Apply**をクリックします。
@@ -171,11 +270,9 @@ Mudi 7 に Nano-SIM カードを挿入します。eSIM を使用する場合は�
         ![touchscreen usb eth wan](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/ts-usb-eth-wan.png){class="glboxshadow"}
 
     3. Mudi 7は自動的にデバイスに接続します。接続しない場合は、上記の手順を繰り返すか、Web管理パネルにログインしてINTERNETページでUSB Ethernet接続を確認します。
-
     4. インターネットに正常に接続されると、タッチスクリーンの右上にUSBアイコンとEthernetポートアイコンが表示されます。Web管理パネルで接続の詳細を確認することもできます。
 
     Mudi 7 の USB-C OTG の詳細については、[こちら](../../tutorials/what_is_usb-c_otg_and_how_to_share_your_network_via_usb-c_otg.md)をクリックしてください。
-
 
 ## ファームウェアのアップグレード {#firmware-upgrade}
 
@@ -201,9 +298,7 @@ Mudi 7 のファームウェアは、タッチスクリーンまたは Web 管�
 
 ### Web からアップグレードする {#upgrade-via-web}
 
-Web管理パネルにログインし、**SYSTEM** -> **Upgrade** に移動します。ルーターのファームウェアは、オンラインまたはローカルでアップグレードできます。
-
-詳細は[こちら](../../interface_guide/upgrade.md)を参照してください。
+Web管理パネルにログインし、**SYSTEM** -> **Upgrade** に移動します。ルーターのファームウェアは、オンラインまたはローカルでアップグレードできます。 詳細は[こちら](../../interface_guide/upgrade.md)を参照してください。
 
 ## 工場出荷時設定へのリセット {#factory-reset}
 
@@ -268,12 +363,15 @@ Mudi 7のWeb管理パネルにログインすると、より多くの設定を�
 
     USBケーブルで、デバイスをMudi 7のUSB-Cポートに接続します。OTG対応のUSB-Cポートを使うと、次の手順でMudi 7のWebGUIにアクセスできます。
 
-次に、Webブラウザーを開き、アドレスバーに `192.168.8.1` を入力してログインページにアクセスします。言語を選択し、管理者パスワードを設定して **Apply** をクリックします。
+次に、Webブラウザーを開き、アドレスバーに `192.168.8.1` を入力してログインページにアクセスします。言語を選択し、管理者パスワードを設定して **Apply** をクリックします。これでMudi 7のWeb管理パネルにログインできます。
 
-これでMudi 7のWeb管理パネルにログインできます。
+以下では、Mudi 7のWeb管理パネルの左側のサイドバーにある各項目について説明します。
 
-以下は、Mudi 7のWeb管理パネルの機能概要です。
+## インターネット {#internet}
 
+インターネットページには、インターネットとWi-Fiの接続状態、接続中の端末数が表示されます。Mudi 7ではEthernet, Repeater, Tethering, Cellular、USB Ethernetを設定できます。セットアップウィザードに従ってインターネット接続を設定することもできます。
+
+設定方法は[インターネットの設定](#4-internet-setup)を参照してください。
 
 ## Wireless {#wireless}
 

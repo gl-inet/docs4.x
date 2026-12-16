@@ -33,9 +33,11 @@ De volgende stappen gelden voor modellen met een ingebouwde mobiele modem en Ã©Ã
 
 In dit voorbeeld gebruiken we **GL-AXT1800 (Slate AX)** met een externe USB-modem.
 
-We raden aan de router eerst uit te schakelen. Plaats een vooraf geactiveerde simkaart in de USB-modem, sluit de modem op de USB-poort aan en schakel de router daarna in.
+**Voordat je begint**:
 
-Als je de USB-modem aansluit nadat de router is opgestart, wordt het webbeheerpaneel mogelijk niet automatisch bijgewerkt. Vernieuw in dat geval de pagina of start de router opnieuw op.
+1. Gebruik de meegeleverde voedingsadapter, indien aanwezig. Gebruik anders een adapter met de opgegeven ingangsspanning van de router die minstens de vereiste stroomsterkte kan leveren. Bij een ronde DC-stekker moeten ook de afmetingen en polariteit overeenkomen. Anders levert de USB-poort mogelijk te weinig stroom. De verbinding met het USB-modem kan dan mislukken of instabiel worden.
+
+2. We raden aan de router eerst uit te schakelen, een vooraf geactiveerde simkaart in de USB-modem te plaatsen, de modem op de USB-poort aan te sluiten en de router daarna in te schakelen. Als je de USB-modem aansluit nadat de router is opgestart, wordt het webbeheerpaneel mogelijk niet automatisch bijgewerkt. Vernieuw in dat geval de pagina of start de router opnieuw op.
 
 ### Auto Setup {#auto-setup}
 

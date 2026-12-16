@@ -197,7 +197,11 @@ Die folgenden Schritte gelten für Modelle ohne integrierten SIM-Kartensteckplat
 
 Hier verwenden wir den **GL-MT3000 (Beryl AX)** mit dem externen USB-Modem **SIMPoYo uFi** als Beispiel.
 
-Wir empfehlen, den Router zunächst auszuschalten, eine bereits aktivierte SIM-Karte in das USB-Modem einzusetzen, das Modem in den USB-Port des Routers zu stecken und den Router anschließend einzuschalten. Wenn Sie das USB-Modem erst nach dem Start des Routers anschließen, wird das webbasierte Admin Panel möglicherweise nicht automatisch aktualisiert. Aktualisieren Sie in diesem Fall die Seite oder starten Sie den Router neu.
+**Vorbereitung**:
+
+1. Verwenden Sie das mitgelieferte Netzteil, sofern vorhanden. Andernfalls muss die Spannung der angegebenen Eingangsspannung des Routers entsprechen und die Stromstärke mindestens den geforderten Wert erreichen. Bei einem DC-Hohlstecker müssen auch Größe und Polarität stimmen. Sonst liefert der USB-Port möglicherweise zu wenig Strom. Die USB-Modemverbindung kann dann fehlschlagen oder instabil werden.
+
+2. Wir empfehlen, den Router zunächst auszuschalten, eine bereits aktivierte SIM-Karte in das USB-Modem einzusetzen, das Modem in den USB-Port des Routers zu stecken und den Router anschließend einzuschalten. Wenn Sie das USB-Modem erst nach dem Start des Routers anschließen, wird das webbasierte Admin Panel möglicherweise nicht automatisch aktualisiert. Aktualisieren Sie in diesem Fall die Seite oder starten Sie den Router neu.
 
 ### Schnelleinrichtung {#quick-setup}
 

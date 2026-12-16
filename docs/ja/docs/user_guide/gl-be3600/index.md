@@ -108,6 +108,8 @@ Webブラウザーを開き、アドレスバーに`192.168.8.1`を入力して�
 
     詳細な手順については、[USBテザリングでインターネットに接続する](../../interface_guide/internet_tethering.md)を参照してください。
 
+    **注意**: 接続できない場合は、9V/3Aまたは12V/2.5Aに対応したUSB PDアダプターを使用していることを確認してください。電力が不足すると、USBポートから接続機器に十分な電力を供給できない場合があります。その後、上記の手順を繰り返すか、Web管理パネルにログインしてテザリングの接続状態を確認してください。
+
 === "Cellular"
 
     ![cellular](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be3600/internet/be3600_cellular.jpg){class="glboxshadow"}

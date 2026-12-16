@@ -29,7 +29,10 @@ Most GL.iNet routers support cellular connectivity. This guide covers three type
 
 ## Setup for Single-SIM models {#setup-for-single-sim-models}
 
-The following steps apply to models with a built-in cellular modem and a single SIM card slot (e.g., GL-XE300 Puli), or a USB port for connecting an external USB modem (e.g., GL-AXT1800 Slate AX).
+The following steps apply to:
+
+- models that have a built-in cellular modem and a single SIM card slot, e.g. GL-XE300 Puli
+- models that have no built-in SIM card slot but can connect to an external USB modem through the USB port, e.g. GL-AXT1800 Slate AX
 
 Here we use the **GL-AXT1800 (Slate AX)** with an external USB modem as an example.
 

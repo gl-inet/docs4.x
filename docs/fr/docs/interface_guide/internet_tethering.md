@@ -7,6 +7,11 @@ L'utilisation d'un câble USB pour partager le réseau de votre smartphone avec 
 - certains opérateurs mobiles limitent le Tethering ou facturent des frais supplémentaires. Nous vous recommandons de vérifier ce point auprès de votre opérateur.
 
 - Si vous utilisez un modem USB (non fourni) pour connecter le routeur à Internet, ouvrez **INTERNET** -> **Tethering** pour un modem autonome ou **INTERNET** -> **Cellular** pour un modem en mode modem USB standard. Consultez le [guide de configuration des modems USB](./internet_cellular_v4.10.md#non-cellular-routers).
+- Utilisez l’adaptateur secteur fourni avec le routeur, le cas échéant. Sinon, choisissez un adaptateur dont la tension correspond à la tension d’entrée indiquée et dont l’intensité nominale est au moins égale à celle requise. Pour une fiche cylindrique CC, la taille et la polarité doivent aussi correspondre. Sinon, le port USB risque de ne pas fournir assez de courant. Le partage de connexion USB peut alors échouer ou s’interrompre.
+
+## Configuration {#setup}
+
+Sélectionnez les instructions correspondant à votre système d’exploitation.
 
 === "iPhone"
 
@@ -70,24 +75,14 @@ L'utilisation d'un câble USB pour partager le réseau de votre smartphone avec 
 
     Pour la documentation officielle Android, consultez [Share a mobile connection by hotspot or tethering on Android](https://support.google.com/android/answer/9059108?hl=en#zippy=%2Ctether-by-usb-cable){target="_blank"}
 
-## Avertissement {#warning}
-
-Lorsque l'accès à Internet n'est pas disponible, l'avertissement correspondant s'affiche : 
-
-**"The interface is connected, but the Internet can't be accessed."**
-
-Solutions : 
-
-1. Vérifiez si le smartphone dispose d'un accès à Internet.
-
-2. Accédez à la page [Multi-WAN](multi-wan.md) pour déterminer si vous pouvez accéder à Internet ou non.
-
 ## Dépannage {#troubleshooting}
 
+Si le message "The interface is connected, but the Internet can't be accessed" s’affiche, vérifiez votre appareil et assurez-vous que votre smartphone a accès à Internet.
+
 Si la connexion échoue, essayez les étapes de dépannage suivantes :
-    
-- Utilisez l'alimentation d'origine du routeur.
-- Débranchez puis rebranchez le câble USB.
+
+- Utilisez l’adaptateur secteur fourni avec le routeur, le cas échéant. Sinon, choisissez un adaptateur dont la tension correspond à la tension d’entrée indiquée et dont l’intensité nominale est au moins égale à celle requise. Pour une fiche cylindrique CC, la taille et la polarité doivent aussi correspondre. Sinon, le port USB risque de ne pas fournir assez de courant. Le partage de connexion USB peut alors échouer ou s’interrompre.
+- Débranchez et rebranchez le câble USB, puis réessayez.
 - Utilisez un autre câble USB. Assurez-vous qu'il prend en charge le transfert de données (pas seulement la charge).
 - Désactivez puis réactivez **USB Tethering** plusieurs fois (pour les téléphones Android).
 - Désactivez puis réactivez **Allow Others to Join** plusieurs fois (pour l'iPhone).

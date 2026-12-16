@@ -44,7 +44,7 @@ Flint 3 fungerar som hemrouter, medan Mango 2 fungerar som reserouter och dirige
 
 2. Generate Access Code.
 
-    On the Flint 3's web admin panel, navigate to **CLOUD SERVICES** -> **GoodPAS**. Click **Use At Home**.
+    Öppna **CLOUD SERVICES** -> **GoodPAS** i webbadministrationspanelen på Flint 3. Klicka på **Use At Home**.
 
     ![use at home](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas/use_at_home.png){class="glboxshadow"}
 
@@ -78,7 +78,7 @@ Flint 3 fungerar som hemrouter, medan Mango 2 fungerar som reserouter och dirige
 
     ![connected travel](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas/connected_travel.png){class="glboxshadow"}
 
-    On the Flint 3's web Admin Panel, it also displays the connection status, as shown below.
+    Anslutningsstatus visas även i webbadministrationspanelen på Flint 3, som du ser nedan.
 
     ![connected home](https://static.gl-inet.com/docs/router/en/4/interface_guide/goodpas/connected_home.png){class="glboxshadow"}
 

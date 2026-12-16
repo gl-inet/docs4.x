@@ -16,7 +16,7 @@ Sie können einen OpenVPN-Client über das webbasierte Admin Panel oder die [mob
 
 ---
 
-Navigieren Sie im webbasierten Admin Panel zu **VPN** -> **OpenVPN Client**.
+Öffnen Sie im Web-Admin-Panel **VPN** -> **VPN Client Profile** und wählen Sie oben rechts die Registerkarte **OpenVPN**. Bei Firmware v4.8 und älter öffnen Sie **VPN** -> **OpenVPN Client**.
 
 Wenn Sie ein NordVPN-Abonnement haben, klicken Sie auf **NordVPN**, um sich anzumelden. Andernfalls klicken Sie auf **Add Manually**, um die OpenVPN-Konfigurationsdateien hochzuladen.
 
@@ -40,13 +40,13 @@ Die NordVPN-Schnelleinrichtung ist in das Admin Panel der GL.iNet-Router integri
 
     ![nordvpn service credential](https://static.gl-inet.com/docs/router/de/4/interface_guide/openvpn_client/nord_service_credentials.jpg){class="glboxshadow"}
 
-2. Melden Sie sich am webbasierten Admin Panel Ihres Routers an und gehen Sie zu **VPN** -> **OpenVPN Client** -> **NordVPN**.
+2. Ab Firmware v4.9: Öffnen Sie im Web-Admin-Panel **VPN** -> **VPN Client Profile** und wählen Sie oben rechts die Registerkarte **OpenVPN**. Bei Firmware v4.8 und älter öffnen Sie **VPN** -> **OpenVPN Client**. Klicken Sie dann auf **NordVPN**.
 
     Geben Sie die in Schritt 1 erhaltenen **Service-Zugangsdaten** ein (Hinweis: Dies ist **NICHT** die E-Mail-Adresse und das Passwort Ihres Nord-Kontos) und klicken Sie dann auf **Save and Continue**.
 
     ![input nordvpn service credentials](https://static.gl-inet.com/docs/router/de/4/interface_guide/openvpn_client/nordvpn1.png){class="glboxshadow"}
 
-3. Wählen Sie Protokoll, maximale Serveranzahl pro Standort und die gewünschten Standorte aus und klicken Sie dann auf **Apply**.
+3. Wählen Sie das Protokoll, die maximale Serveranzahl pro Standort und die Standorte aus. Mit **Show only selected item** können Sie Ihre Auswahl überprüfen. Klicken Sie dann auf **Apply**.
 
     ![select nordvpn servers](https://static.gl-inet.com/docs/router/de/4/interface_guide/openvpn_client/nordvpn2.png){class="glboxshadow"}
 
@@ -70,19 +70,29 @@ Die NordVPN-Schnelleinrichtung ist in das Admin Panel der GL.iNet-Router integri
 
     Sie können auf **Update Servers** klicken, um die neueste verfügbare Serverliste abzurufen. Dadurch lassen sich Verbindungsfehler vermeiden, die durch Serverwartung oder Abschaltungen verursacht werden.
 
-    ![nordvpn update servers](https://static.gl-inet.com/docs/router/de/4/interface_guide/openvpn_client/nordvpn7.png){class="glboxshadow"}
+    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn6.png){class="glboxshadow"}
 
-7. Zugangsdaten bearbeiten.
+7. Konfigurationen löschen
 
-    Klicken Sie auf das Zahnradsymbol, um Ihre Zugangsdaten zu ändern.
+    Klicken Sie rechts auf das Zahnrad und wählen Sie **Delete Configurations**. Wählen Sie einzelne oder alle Konfigurationsdateien aus und klicken Sie auf **Delete**.
 
-    ![nordvpn edit credentials](https://static.gl-inet.com/docs/router/de/4/interface_guide/openvpn_client/nordvpn8.png){class="glboxshadow"}
+    ![nordvpn delete all](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn7.png){class="glboxshadow"}
 
-8. Alle Dateien löschen.
+8. Anmeldedaten ändern
 
-    Sie können auf **Delete All** klicken, um alle Konfigurationsdateien mit einem Klick zu löschen.
+    Klicken Sie rechts auf das Zahnrad und wählen Sie **Modify Authentication Information**.
 
-    ![nordvpn delete all](https://static.gl-inet.com/docs/router/de/4/interface_guide/openvpn_client/nordvpn9.png){class="glboxshadow"}
+    ![nordvpn edit credentials 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-1.png){class="glboxshadow"}
+
+    Hier können Sie Ihre NordVPN-Service-Zugangsdaten bearbeiten.
+
+    ![nordvpn edit credentials 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-2.png){class="glboxshadow"}
+
+9. Abmelden
+
+    Klicken Sie rechts auf das Zahnrad und wählen Sie **Logout**. Damit melden Sie sich bei NordVPN ab.
+
+    ![logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/logout.png){class="glboxshadow"}
 
 ## OpenVPN-Client manuell einrichten (für andere Anbieter) {#set-up-openvpn-client-manually-for-other-providers}
 
@@ -90,9 +100,9 @@ Wenn Ihr OpenVPN-Anbieter nicht in unser Admin Panel integriert ist, besuchen Si
 
 In den folgenden Schritten verwenden wir [PIA (Private Internet Access)](https://privateinternetaccess.com/offer/GLiNET_71dx4t8bl){target="_blank"} als Beispiel.
 
-1. Laden Sie eine Konfigurationsdatei von der offiziellen Website von Private Internet Access herunter.
+1. Laden Sie eine Konfigurationsdatei von der offiziellen Website von PIA herunter.
 
-2. Melden Sie sich am webbasierten Admin Panel Ihres Routers an, navigieren Sie zu VPN -> OpenVPN Client und klicken Sie auf **Add Manually**.
+2. Ab Firmware v4.9: Öffnen Sie im Web-Admin-Panel **VPN** -> **VPN Client Profile** und wählen Sie oben rechts die Registerkarte **OpenVPN**. Bei Firmware v4.8 und älter öffnen Sie **VPN** -> **OpenVPN Client**. Klicken Sie dann auf **Add Manually**.
 
     ![add manually](https://static.gl-inet.com/docs/router/de/4/interface_guide/openvpn_client/manual1.png){class="glboxshadow"}
 

@@ -18,9 +18,9 @@ GL.iNet ルーターで WireGuard クライアントを設定するには、以�
 
 ---
 
-GL.iNet ルーターでは、以下の VPN プロバイダー向けに WireGuard の組み込みサポートを提供しています。契約が有効であれば、**WireGuard Client** ページでサービス認証情報を入力するだけで素早く設定できます。
+Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**WireGuard**タブを選択します。v4.7 / v4.8：**VPN** -> **WireGuard Client**
 
-以下の WireGuard サービスプロバイダーから該当するものを選び、手順を確認してください。
+GL.iNet ルーターでは、以下の VPN プロバイダー向けに WireGuard の組み込みサポートを提供しています。有効な契約がある場合は、以下からVPNプロバイダーを選択すると手順を確認できます。
 
 * [AzireVPN を設定する](#set-up-azirevpn)
 * [Hide.me を設定する](#set-up-hideme)
@@ -47,7 +47,7 @@ Web 管理パネルまたはモバイルアプリを使って、GL.iNet ルー�
 
 または、以下の手順で Web 管理パネルから AzireVPN を設定できます。
 
-Web 管理パネルで **VPN** -> **WireGuard Client** -> **AzireVPN** を開きます。
+Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**WireGuard**タブを選択します。次に**AzireVPN**をクリックします。
 
 1. AzireVPN にログインする際の **Username** と **Password** を入力し、**Save and Continue** をクリックします。各サーバー用の設定ファイルが生成されます。
 
@@ -55,13 +55,13 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **AzireVPN** を開き
 
 2. 接続を開始します。
 
-    使用したいサーバーを選択し、右側の三点アイコンをクリックして接続を開始します。
+    接続先サーバーの横の三点アイコンをクリックし、**Start**を選択して接続します。
 
-    ![azirevpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn2.png){class="glboxshadow"}
+    ![azirevpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn2-1.png){class="glboxshadow"}
 
     接続されると、設定ファイルの横に緑色の点が表示されます。
 
-    ![azirevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn3.png){class="glboxshadow"}
+    ![azirevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn2-2.png){class="glboxshadow"}
 
     接続の詳細は **VPN Dashboard** でも確認できます。
 
@@ -69,31 +69,37 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **AzireVPN** を開き
 
     **Update Servers** をクリックすると、最新の利用可能サーバー一覧を取得でき、サーバーメンテナンスや停止による接続失敗を避けやすくなります。
 
-    ![azirevpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn5.png){class="glboxshadow"}
+    ![azirevpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn3.png){class="glboxshadow"}
 
-4. 認証情報を編集、またはログアウトします。
-
-    歯車アイコンをクリックすると、ログイン認証情報の編集やログアウトができます。
-
-    ![azirevpn edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn6.png){class="glboxshadow"}
-
-5. 契約を更新します。
+4. 契約を更新します。
 
     **Go Renew** をクリックすると、契約更新のために公式サイトへリダイレクトされます。
 
-    ![azirevpn go renew](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn7.png){class="glboxshadow"}
+    ![azirevpn go renew](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn4.png){class="glboxshadow"}
 
-6. すべて削除します。
+5. 構成の削除
 
-    **Delete All** をクリックすると、すべての設定ファイルをワンクリックで削除でき、秘密鍵と公開鍵も同時に削除するか選択できます。
+    右側の歯車アイコンをクリックし、**Delete Configurations**を選択します。削除する構成ファイルを個別に、またはすべて選択し、**Delete**をクリックします。
 
-    ![azirevpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn8.png){class="glboxshadow"}
+    ![azirevpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn5.png){class="glboxshadow"}
+
+6. 認証情報の変更
+
+    右側の歯車アイコンをクリックし、**Modify Authentication Information**を選択します。ここでログイン情報を変更できます。
+
+    ![azirevpn edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn6.png){class="glboxshadow"}
+
+7. ログアウト
+
+    右側の歯車アイコンをクリックし、**Logout**を選択します。これでAzireVPNアカウントからログアウトします。
+
+    ![azirevpn logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn7.png){class="glboxshadow"}
 
 ## Hide.me を設定する {#set-up-hideme}
 
 [公式サイト](https://hide.me/en/){target="_blank"}
 
-Web 管理パネルで **VPN** -> **WireGuard Client** -> **Hide.me** を開きます。
+Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**WireGuard**タブを選択します。次に**Hide.me**をクリックします。
 
 1. Hide.me にログインする際の **Username** と **Password** を入力し、**Save and Continue** をクリックします。各サーバー用の設定ファイルが生成されます。
 
@@ -101,13 +107,13 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **Hide.me** を開き�
 
 2. 接続を開始します。
 
-    使用したいサーバーを選択し、右側の三点アイコンをクリックして接続を開始します。
+    接続先サーバーの横の三点アイコンをクリックし、**Start**を選択して接続します。
 
-    ![hideme start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme2.png){class="glboxshadow"}
+    ![hideme start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme2-1.png){class="glboxshadow"}
 
     接続されると、設定ファイルの横に緑色の点が表示されます。
 
-    ![hideme connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme3.png){class="glboxshadow"}
+    ![hideme connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme2-2.png){class="glboxshadow"}
 
     接続の詳細は **VPN Dashboard** でも確認できます。
 
@@ -115,25 +121,31 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **Hide.me** を開き�
 
     **Update Servers** をクリックすると、最新の利用可能サーバー一覧を取得でき、サーバーメンテナンスや停止による接続失敗を避けやすくなります。
 
-    ![hideme update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme5.png){class="glboxshadow"}
+    ![hideme update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme3.png){class="glboxshadow"}
 
-4. 認証情報を編集、またはログアウトします。
+4. 構成の削除
 
-    歯車アイコンをクリックすると、ログイン認証情報の編集やログアウトができます。
+    右側の歯車アイコンをクリックし、**Delete Configurations**を選択します。削除する構成ファイルを個別に、またはすべて選択し、**Delete**をクリックします。
 
-    ![hideme edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme6.png){class="glboxshadow"}
+    ![hide.me delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme4.png){class="glboxshadow"}
 
-5. すべて削除します。
+5. 認証情報の変更
 
-    **Delete All** をクリックすると、すべての設定ファイルをワンクリックで削除でき、秘密鍵と公開鍵も同時に削除するか選択できます。
+    右側の歯車アイコンをクリックし、**Modify Authentication Information**を選択します。ここでログイン情報を変更できます。
 
-    ![hide.me delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme7.png){class="glboxshadow"}
+    ![hideme edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme5.png){class="glboxshadow"}
+
+6. ログアウト
+
+    右側の歯車アイコンをクリックし、**Logout**を選択します。これでHide.meアカウントからログアウトします。
+
+    ![hide.me logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme6.png){class="glboxshadow"}
 
 ## IPVanish を設定する {#set-up-ipvanish}
 
 [公式サイト](https://affiliate.ipvanish.com/aff_c?offer_id=1&aff_id=3073){target="_blank"}
 
-Web 管理パネルで **VPN** -> **WireGuard Client** -> **IPVanish** を開きます。
+Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**WireGuard**タブを選択します。次に**IPVanish**をクリックします。
 
 1. IPVanish にログインする際の **Username** と **Password** を入力し、**Save and Continue** をクリックします。各サーバー用の設定ファイルが生成されます。
 
@@ -147,13 +159,13 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **IPVanish** を開き
 
 3. 接続を開始します。
 
-    使用したいサーバーを選択し、右側の三点アイコンをクリックして接続を開始します。
+    接続先サーバーの横の三点アイコンをクリックし、**Start**を選択して接続します。
 
-    ![ipvanish start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish3.png){class="glboxshadow"}
+    ![ipvanish start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish3-1.png){class="glboxshadow"}
 
     接続されると、設定ファイルの横に緑色の点が表示されます。
 
-    ![ipvanish connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish4.png){class="glboxshadow"}
+    ![ipvanish connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish3-2.png){class="glboxshadow"}
 
     接続の詳細は **VPN Dashboard** でも確認できます。
 
@@ -161,25 +173,31 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **IPVanish** を開き
 
     **Update Servers** をクリックすると、最新の利用可能サーバー一覧を取得でき、サーバーメンテナンスや停止による接続失敗を避けやすくなります。
 
-    ![ipvanish update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish6.png){class="glboxshadow"}
+    ![ipvanish update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish4.png){class="glboxshadow"}
 
-5. 認証情報を編集、またはログアウトします。
+5. 構成の削除
 
-    歯車アイコンをクリックすると、ログイン認証情報の編集やログアウトができます。
+    右側の歯車アイコンをクリックし、**Delete Configurations**を選択します。削除する構成ファイルを個別に、またはすべて選択し、**Delete**をクリックします。
 
-    ![ipvanish edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish7.png){class="glboxshadow"}
+    ![ipvanish delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish5.png){class="glboxshadow"}
 
-6. すべて削除します。
+6. 認証情報の変更
 
-    **Delete All** をクリックすると、すべての設定ファイルをワンクリックで削除でき、秘密鍵と公開鍵も同時に削除するか選択できます。
+    右側の歯車アイコンをクリックし、**Modify Authentication Information**を選択します。ここでログイン情報を変更できます。
 
-    ![ipvanish delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish8.png){class="glboxshadow"}
+    ![ipvanish edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish6.png){class="glboxshadow"}
+
+7. ログアウト
+
+    右側の歯車アイコンをクリックし、**Logout**を選択します。これでIPVanishアカウントからログアウトします。
+
+    ![ipvanish logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish7.png){class="glboxshadow"}
 
 ## Mullvad を設定する {#set-up-mullvad}
 
 [Mullvad](https://mullvad.net/){target="_blank"} は、オンラインでの行動、個人情報、位置情報のプライバシー保護を支援する VPN サービスです。
 
-Web 管理パネルで **VPN** -> **WireGuard Client** -> **Mullvad** を開きます。
+Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**WireGuard**タブを選択します。次に**Mullvad**をクリックします。
 
 1. Mullvad の **Account**（16 桁の数字）を入力し、**Save and Continue** をクリックします。各サーバー用の設定ファイルが生成されます。
 
@@ -193,13 +211,13 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **Mullvad** を開き�
 
 3. 接続を開始します。
 
-    使用したいサーバーを選択し、右側の三点アイコンをクリックして接続を開始します。
+    接続先サーバーの横の三点アイコンをクリックし、**Start**を選択して接続します。
 
-    ![mullvad start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad3.png){class="glboxshadow"}
+    ![mullvad start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad3-1.png){class="glboxshadow"}
 
     接続されると、設定ファイルの横に緑色の点が表示されます。
 
-    ![mullvad connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad4.png){class="glboxshadow"}
+    ![mullvad connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad3-2.png){class="glboxshadow"}
 
     接続の詳細は **VPN Dashboard** でも確認できます。
 
@@ -207,25 +225,31 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **Mullvad** を開き�
 
     **Update Servers** をクリックすると、最新の利用可能サーバー一覧を取得でき、サーバーメンテナンスや停止による接続失敗を避けやすくなります。
 
-    ![mullvad update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad6.png){class="glboxshadow"}
+    ![mullvad update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad4.png){class="glboxshadow"}
 
-5. 認証情報を編集、またはログアウトします。
-
-    歯車アイコンをクリックすると、ログイン認証情報の編集やログアウトができます。
-
-    ![mullvad edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad7.png){class="glboxshadow"}
-
-6. 契約を更新します。
+5. 契約を更新します。
 
     **Go Renew** をクリックすると、契約更新のために公式サイトへリダイレクトされます。
 
-    ![mullvad go renew](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad8.png){class="glboxshadow"}
+    ![mullvad go renew](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad5.png){class="glboxshadow"}
 
-7. すべて削除します。
+6. 構成の削除
 
-    **Delete All** をクリックすると、すべての設定ファイルをワンクリックで削除でき、秘密鍵と公開鍵も同時に削除するか選択できます。
+    右側の歯車アイコンをクリックし、**Delete Configurations**を選択します。削除する構成ファイルを個別に、またはすべて選択し、**Delete**をクリックします。
 
-    ![mullvad delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad9.png){class="glboxshadow"}
+    ![mullvad delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad6.png){class="glboxshadow"}
+
+7. 認証情報の変更
+
+    右側の歯車アイコンをクリックし、**Modify Authentication Information**を選択します。ここでログイン情報を変更できます。
+
+    ![mullvad edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad7.png){class="glboxshadow"}
+
+8. ログアウト
+
+    右側の歯車アイコンをクリックし、**Logout**を選択します。これでMullvadアカウントからログアウトします。
+
+    ![mullvad logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad8.png){class="glboxshadow"}
 
 ## NordVPN を設定する {#set-up-nordvpn}
 
@@ -253,7 +277,7 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **Mullvad** を開き�
 
     ![nordvpn token](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nord_token4.png){class="glboxshadow"}
 
-2. ルーターの Web 管理パネルにログインし、**VPN** -> **WireGuard Client** -> **NordVPN** を開きます。
+2. Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**WireGuard**タブを選択します。次に**NordVPN**をクリックします。
 
     **Token** を入力して **Save and Continue** をクリックします。各サーバー用の設定ファイルが生成されます。
 
@@ -267,13 +291,13 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **Mullvad** を開き�
 
 4. 接続を開始します。
 
-    使用したいサーバーを選択し、右側の三点アイコンをクリックして接続を開始します。
+    接続先サーバーの横の三点アイコンをクリックし、**Start**を選択して接続します。
 
-    ![nordvpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn3.png){class="glboxshadow"}
+    ![nordvpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn3-1.png){class="glboxshadow"}
 
     接続されると、設定ファイルの横に緑色の点が表示されます。
 
-    ![nordvpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn4.png){class="glboxshadow"}
+    ![nordvpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn3-2.png){class="glboxshadow"}
 
     接続の詳細は **VPN Dashboard** でも確認できます。
 
@@ -281,25 +305,31 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **Mullvad** を開き�
 
     **Update Servers** をクリックすると、最新の利用可能サーバー一覧を取得でき、サーバーメンテナンスや停止による接続失敗を避けやすくなります。
 
-    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn6.png){class="glboxshadow"}
+    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn4.png){class="glboxshadow"}
 
-6. 認証情報を編集、またはログアウトします。
+6. 構成の削除
 
-    歯車アイコンをクリックすると、ログイン認証情報の編集やログアウトができます。
+    右側の歯車アイコンをクリックし、**Delete Configurations**を選択します。削除する構成ファイルを個別に、またはすべて選択し、**Delete**をクリックします。
 
-    ![nordvpn edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn7.png){class="glboxshadow"}
+    ![nordvpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn5.png){class="glboxshadow"}
 
-7. すべて削除します。
+7. 認証情報の変更
 
-    **Delete All** をクリックすると、すべての設定ファイルをワンクリックで削除でき、秘密鍵と公開鍵も同時に削除するか選択できます。
+    右側の歯車アイコンをクリックし、**Modify Authentication Information**を選択します。ここでNordVPNトークンを更新できます。
 
-    ![nordvpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn8.png){class="glboxshadow"}
+    ![nordvpn edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn6.png){class="glboxshadow"}
+
+8. ログアウト
+
+    右側の歯車アイコンをクリックし、**Logout**を選択します。これでNordVPNアカウントからログアウトします。
+
+    ![nordvpn logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn7.png){class="glboxshadow"}
 
 ## PIA (Private Internet Access) を設定する {#set-up-pia-private-internet-access}
 
 [公式サイト](https://privateinternetaccess.com/offer/GLiNET_71dx4t8bl){target="_blank"}
 
-Web 管理パネルで **VPN** -> **WireGuard Client** -> **PIA** を開きます。
+Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**WireGuard**タブを選択します。次に**PIA**をクリックします。
 
 1. PIA にログインする際の **Username** と **Password** を入力し、**Save and Continue** をクリックします。各サーバー用の設定ファイルが生成されます。
 
@@ -313,13 +343,13 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **PIA** を開きま�
 
 3. 接続を開始します。
 
-    使用したいサーバーを選択し、右側の三点アイコンをクリックして接続を開始します。
+    接続先サーバーの横の三点アイコンをクリックし、**Start**を選択して接続します。
 
-    ![pia start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia3.png){class="glboxshadow"}
+    ![pia start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia3-1.png){class="glboxshadow"}
 
     接続されると、設定ファイルの横に緑色の点が表示されます。
 
-    ![pia connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia4.png){class="glboxshadow"}
+    ![pia connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia3-2.png){class="glboxshadow"}
 
     接続の詳細は **VPN Dashboard** でも確認できます。
 
@@ -327,19 +357,25 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **PIA** を開きま�
 
     **Update Servers** をクリックすると、最新の利用可能サーバー一覧を取得でき、サーバーメンテナンスや停止による接続失敗を避けやすくなります。
 
-    ![pia update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia6.png){class="glboxshadow"}
+    ![pia update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia4.png){class="glboxshadow"}
 
-5. 認証情報を編集、またはログアウトします。
+5. 構成の削除
 
-    歯車アイコンをクリックすると、ログイン認証情報の編集やログアウトができます。
+    右側の歯車アイコンをクリックし、**Delete Configurations**を選択します。削除する構成ファイルを個別に、またはすべて選択し、**Delete**をクリックします。
 
-    ![pia edit credential or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia7.png){class="glboxshadow"}
+    ![pia delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia5.png){class="glboxshadow"}
 
-6. すべて削除します。
+6. 認証情報の変更
 
-    **Delete All** をクリックすると、すべての設定ファイルをワンクリックで削除でき、秘密鍵と公開鍵も同時に削除するか選択できます。
+    右側の歯車アイコンをクリックし、**Modify Authentication Information**を選択します。ここでログイン情報を変更できます。
 
-    ![pia delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia8.png){class="glboxshadow"}
+    ![pia edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia6.png){class="glboxshadow"}
+
+7. ログアウト
+
+    右側の歯車アイコンをクリックし、**Logout**を選択します。これでPIAアカウントからログアウトします。
+
+    ![pia logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia7.png){class="glboxshadow"}
 
 ## PureVPN を設定する {#set-up-purevpn}
 
@@ -355,7 +391,7 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **PIA** を開きま�
 
     ![purevpn credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn_credentials.png){class="glboxshadow"}
 
-2. ルーターの Web 管理パネルにログインし、**VPN** -> **WireGuard Client** -> **PureVPN** を開きます。
+2. Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**WireGuard**タブを選択します。次に**PureVPN**をクリックします。
 
     コピーした **Username** と **Password** を入力し、**Save and Continue** をクリックします。
 
@@ -367,13 +403,13 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **PIA** を開きま�
 
 3. 接続を開始します。
 
-    使用したいサーバーを選択し、右側の三点アイコンをクリックして接続を開始します。
+    接続先サーバーの横の三点アイコンをクリックし、**Start**を選択して接続します。
 
-    ![purevpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn3.png){class="glboxshadow"}
+    ![purevpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn3-1.png){class="glboxshadow"}
 
     接続されると、設定ファイルの横に緑色の点が表示されます。
 
-    ![purevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn4.png){class="glboxshadow"}
+    ![purevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn3-2.png){class="glboxshadow"}
 
     接続の詳細は **VPN Dashboard** でも確認できます。
 
@@ -381,25 +417,31 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **PIA** を開きま�
 
     **Update Servers** をクリックすると、最新の利用可能サーバー一覧を取得でき、サーバーメンテナンスや停止による接続失敗を避けやすくなります。
 
-    ![purevpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn6.png){class="glboxshadow"}
+    ![purevpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn4.png){class="glboxshadow"}
 
-5. 認証情報を編集、またはログアウトします。
+5. 構成の削除
 
-    歯車アイコンをクリックすると、ログイン認証情報の編集やログアウトができます。
+    右側の歯車アイコンをクリックし、**Delete Configurations**を選択します。削除する構成ファイルを個別に、またはすべて選択し、**Delete**をクリックします。
 
-    ![purevpn edit credential or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn7.png){class="glboxshadow"}
+    ![purevpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn5.png){class="glboxshadow"}
 
-6. すべて削除します。
+6. 認証情報の変更
 
-    **Delete All** をクリックすると、すべての設定ファイルをワンクリックで削除でき、秘密鍵と公開鍵も同時に削除するか選択できます。
+    右側の歯車アイコンをクリックし、**Modify Authentication Information**を選択します。ここでログイン情報を変更できます。
 
-    ![purevpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn8.png){class="glboxshadow"}
+    ![purevpn edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn6.png){class="glboxshadow"}
+
+7. ログアウト
+
+    右側の歯車アイコンをクリックし、**Logout**を選択します。これでPureVPNアカウントからログアウトします。
+
+    ![purevpn logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn7.png){class="glboxshadow"}
 
 ## Surfshark を設定する {#set-up-surfshark}
 
 [公式サイト](https://get.surfshark.net/aff_c?offer_id=926&aff_id=1400){target="_blank"}
 
-Web 管理パネルで **VPN** -> **WireGuard Client** -> **Surfshark** を開きます。
+Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**WireGuard**タブを選択します。次に**Surfshark**をクリックします。
 
 1. Surfshark にログインする際の **Username** と **Password** を入力し、**Save and Continue** をクリックします。各サーバー用の設定ファイルが生成されます。
 
@@ -413,13 +455,13 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **Surfshark** を開�
 
 3. 接続を開始します。
 
-    使用したいサーバーを選択し、右側の三点アイコンをクリックして接続を開始します。
+    接続先サーバーの横の三点アイコンをクリックし、**Start**を選択して接続します。
 
-    ![surfshark start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark3.png){class="glboxshadow"}
+    ![surfshark start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark3-1.png){class="glboxshadow"}
 
     接続されると、設定ファイルの横に緑色の点が表示されます。
 
-    ![surfshark connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark4.png){class="glboxshadow"}
+    ![surfshark connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark3-2.png){class="glboxshadow"}
 
     接続の詳細は **VPN Dashboard** でも確認できます。
 
@@ -427,31 +469,37 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **Surfshark** を開�
 
     **Update Servers** をクリックすると、最新の利用可能サーバー一覧を取得でき、サーバーメンテナンスや停止による接続失敗を避けやすくなります。
 
-    ![surfshark update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark6.png){class="glboxshadow"}
+    ![surfshark update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark4.png){class="glboxshadow"}
 
-5. 認証情報を編集、またはログアウトします。
+5. 公開鍵を更新します。
 
-    歯車アイコンをクリックすると、ログイン認証情報の編集やログアウトができます。
+    VPNサーバーに接続できない場合は、**Refresh**をクリックして公開鍵を更新してください。
 
-    ![surfshark edit credential or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark7.png){class="glboxshadow"}
+    ![surfshark refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark5.png){class="glboxshadow"}
 
-6. 公開鍵を更新します。
+6. 構成の削除
 
-    VPN サーバーへ接続できない場合は、**Refresh** をクリックして公開鍵を更新できます。
+    右側の歯車アイコンをクリックし、**Delete Configurations**を選択します。削除する構成ファイルを個別に、またはすべて選択し、**Delete**をクリックします。
 
-    ![surfshark refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark8.png){class="glboxshadow"}
+    ![surfshark delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark6.png){class="glboxshadow"}
 
-7. すべて削除します。
+7. 認証情報の変更
 
-    **Delete All** をクリックすると、すべての設定ファイルをワンクリックで削除でき、秘密鍵と公開鍵も同時に削除するか選択できます。
+    右側の歯車アイコンをクリックし、**Modify Authentication Information**を選択します。ここでログイン情報を変更できます。
 
-    ![surfshark delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark9.png){class="glboxshadow"}
+    ![surfshark edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark7.png){class="glboxshadow"}
+
+8. ログアウト
+
+    右側の歯車アイコンをクリックし、**Logout**を選択します。これでSurfsharkアカウントからログアウトします。
+
+    ![surfshark logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark8.png){class="glboxshadow"}
 
 ## Windscribe を設定する {#set-up-windscribe}
 
 [公式サイト](https://windscribe.com/yo/1u2h9ndl){target="_blank"}
 
-Web 管理パネルで **VPN** -> **WireGuard Client** -> **Windscribe** を開きます。
+Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**WireGuard**タブを選択します。次に**Windscribe**をクリックします。
 
 1. Windscribe にログインする際の **Username** と **Password** を入力し、**Save and Continue** をクリックします。各サーバー用の設定ファイルが生成されます。
 
@@ -461,21 +509,21 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **Windscribe** を開�
 
     接続したいサーバーを選び、**Apply** をクリックします。
 
-    ![windscribe select servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe2.png){class="glboxshadow"}
+    ![windscribe select servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe2-1.png){class="glboxshadow"}
 
     すると、選択したサーバーに対応する設定ファイル一覧が表示されます。
 
-    ![windscribe config files](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe3.png){class="glboxshadow"}
+    ![windscribe config files](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe2-2.png){class="glboxshadow"}
 
 3. 接続を開始します。
 
-    使用したいサーバーを選択し、右側の三点アイコンをクリックして接続を開始します。
+    接続先サーバーの横の三点アイコンをクリックし、**Start**を選択して接続します。
 
-    ![windscribe start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe4.png){class="glboxshadow"}
+    ![windscribe start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe3-1.png){class="glboxshadow"}
 
     接続されると、設定ファイルの横に緑色の点が表示されます。
 
-    ![windscribe connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe5.png){class="glboxshadow"}
+    ![windscribe connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe3-2.png){class="glboxshadow"}
 
     接続の詳細は **VPN Dashboard** でも確認できます。
 
@@ -483,25 +531,31 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **Windscribe** を開�
 
     **Update Servers** をクリックすると、最新の利用可能サーバー一覧を取得でき、サーバーメンテナンスや停止による接続失敗を避けやすくなります。
 
-    ![windscribe update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe7.png){class="glboxshadow"}
+    ![windscribe update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe4.png){class="glboxshadow"}
 
-5. 認証情報を編集、またはログアウトします。
+5. 公開鍵を更新します。
 
-    歯車アイコンをクリックすると、ログイン認証情報の編集やログアウトができます。
+    VPNサーバーに接続できない場合は、**Refresh**をクリックして公開鍵を更新してください。
 
-    ![windscribe edit credential or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe8.png){class="glboxshadow"}
+    ![windscribe refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe5.png){class="glboxshadow"}
 
-6. 公開鍵を更新します。
+6. 構成の削除
 
-    VPN サーバーへ接続できない場合は、**Refresh** をクリックして公開鍵を更新できます。
+    右側の歯車アイコンをクリックし、**Delete Configurations**を選択します。削除する構成ファイルを個別に、またはすべて選択し、**Delete**をクリックします。
 
-    ![windscribe refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe9.png){class="glboxshadow"}
+    ![windscribe delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe6.png){class="glboxshadow"}
 
-7. すべて削除します。
+7. 認証情報の変更
 
-    **Delete All** をクリックすると、すべての設定ファイルをワンクリックで削除でき、秘密鍵と公開鍵も同時に削除するか選択できます。
+    右側の歯車アイコンをクリックし、**Modify Authentication Information**を選択します。ここでログイン情報を変更できます。
 
-    ![windscribe delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe10.png){class="glboxshadow"}
+    ![windscribe edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe7.png){class="glboxshadow"}
+
+8. ログアウト
+
+    右側の歯車アイコンをクリックし、**Logout**を選択します。これでWindscribeアカウントからログアウトします。
+
+    ![windscribe logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe8.png){class="glboxshadow"}
 
 ## X-VPN を設定する {#set-up-x-vpn}
 
@@ -523,7 +577,7 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **Windscribe** を開�
 
     ![xvpn generate token](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_xvpn/xvpn3.png){class="glboxshadow"}
 
-2. GL.iNet ルーターの Web 管理パネルにログインし、**VPN** -> **VPN Client Profile** に移動します。**X-VPN** をクリックします。
+2. Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**WireGuard**タブを選択します。次に**X-VPN**をクリックします。
 
     ![xvpn enter token](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_xvpn/xvpn4.png){class="glboxshadow"}
 
@@ -541,7 +595,7 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **Windscribe** を開�
 
 4. 接続を開始します。
 
-    使用するサーバーを選択し、右側の三点アイコンをクリックして接続を開始します。
+    接続先サーバーの横の三点アイコンをクリックし、**Start**を選択して接続します。
 
     ![xvpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_xvpn/xvpn8.png){class="glboxshadow"}
 
@@ -587,7 +641,7 @@ Web 管理パネルで **VPN** -> **WireGuard Client** -> **Windscribe** を開�
 
 他の WireGuard サービスプロバイダーを契約している場合は、プロバイダーの Web サイトから設定ファイルをダウンロードし、以下の手順で WireGuard Client を設定してください。設定ファイルのダウンロード方法が分からない場合は、[このガイド](../tutorials/how_to_get_configuration_files_from_wireguard_service_providers.md) を参照するか、プロバイダーのサポートへお問い合わせください。
 
-Web 管理パネルで **VPN** -> **WireGuard Client** を開きます。
+Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**WireGuard**タブを選択します。v4.7 / v4.8：**VPN** -> **WireGuard Client**
 
 1. **Add Manually** をクリックします。
 

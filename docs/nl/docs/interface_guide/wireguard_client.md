@@ -18,9 +18,9 @@ Bekijk deze video of volg de onderstaande stappen om een WireGuard-client op een
 
 ---
 
-GL.iNet-routers bieden ingebouwde WireGuard-ondersteuning voor de volgende VPN-providers. Als je een actief abonnement hebt, voer je op de pagina **WireGuard Client** jouw servicegegevens in om de installatie snel te voltooien.
+Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **WireGuard**. v4.7 / v4.8: **VPN** -> **WireGuard Client**
 
-Selecteer hieronder de juiste WireGuard-serviceprovider om snel naar de stapsgewijze instructies te gaan.
+GL.iNet-routers bieden ingebouwde WireGuard-ondersteuning voor de volgende VPN-providers. Selecteer hieronder je VPN-provider voor instructies als je een actief abonnement hebt.
 
 * [AzireVPN instellen](#set-up-azirevpn)
 * [Hide.me instellen](#set-up-hideme)
@@ -47,7 +47,7 @@ Bekijk deze video om AzireVPN via het webbeheerpaneel of de mobiele app op GL.iN
 
 Of volg de onderstaande stappen om AzireVPN via het webbeheerpaneel in te stellen.
 
-Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **AzireVPN**.
+Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **WireGuard**. Klik vervolgens op **AzireVPN**.
 
 1. Voer je AzireVPN-**Username** en -**Password** in, dus de gegevens waarmee je je bij AzireVPN aanmeldt, en klik op **Save and Continue**. Voor elke server wordt een configuratiebestand gegenereerd.
 
@@ -55,13 +55,13 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **AzireVPN**.
 
 2. Een verbinding starten.
 
-    Selecteer de gewenste server en klik rechts op het pictogram met drie puntjes om een verbinding te starten.
+    Klik op de drie puntjes naast de gewenste server en selecteer **Start** om verbinding te maken.
 
-    ![azirevpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn2.png){class="glboxshadow"}
+    ![azirevpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn2-1.png){class="glboxshadow"}
 
     Zodra de verbinding tot stand is gebracht, verschijnt een groene stip naast het configuratiebestand.
 
-    ![azirevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn3.png){class="glboxshadow"}
+    ![azirevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn2-2.png){class="glboxshadow"}
 
     Je kunt de details van de VPN-verbinding ook controleren op het **VPN Dashboard**.
 
@@ -69,31 +69,37 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **AzireVPN**.
 
     Klik op **Update Servers** om de nieuwste lijst met beschikbare servers op te halen en verbindingsproblemen door onderhoud of uitschakeling van servers te voorkomen.
 
-    ![azirevpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn5.png){class="glboxshadow"}
+    ![azirevpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn3.png){class="glboxshadow"}
 
-4. Aanmeldgegevens bewerken of afmelden.
-
-    Klik op het tandwielpictogram om je aanmeldgegevens te bewerken of je af te melden.
-
-    ![azirevpn edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn6.png){class="glboxshadow"}
-
-5. Abonnement verlengen.
+4. Abonnement verlengen.
 
     Als je op **Go Renew** klikt, word je naar de officiële website geleid om je abonnement te verlengen.
 
-    ![azirevpn go renew](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn7.png){class="glboxshadow"}
+    ![azirevpn go renew](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn4.png){class="glboxshadow"}
 
-6. Alles verwijderen.
+5. Configuraties verwijderen
 
-    Klik op **Delete All** om alle configuratiebestanden in één keer te verwijderen. Je kunt daarbij kiezen of je ook de privé- en openbare sleutels verwijdert.
+    Klik rechts op het tandwiel en selecteer **Delete Configurations**. Selecteer enkele of alle configuratiebestanden en klik op **Delete**.
 
-    ![azirevpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn8.png){class="glboxshadow"}
+    ![azirevpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn5.png){class="glboxshadow"}
+
+6. Aanmeldgegevens wijzigen
+
+    Klik rechts op het tandwiel en selecteer **Modify Authentication Information**. Hier kun je je aanmeldgegevens wijzigen.
+
+    ![azirevpn edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn6.png){class="glboxshadow"}
+
+7. Afmelden
+
+    Klik rechts op het tandwiel en selecteer **Logout**. Hiermee meld je je af bij AzireVPN.
+
+    ![azirevpn logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn7.png){class="glboxshadow"}
 
 ## Hide.me instellen {#set-up-hideme}
 
 [Officiële website](https://hide.me/en/){target="_blank"}
 
-Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **Hide.me**.
+Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **WireGuard**. Klik vervolgens op **Hide.me**.
 
 1. Voer je Hide.me-**Username** en -**Password** in, dus de gegevens waarmee je je bij Hide.me aanmeldt, en klik op **Save and Continue**. Voor elke server wordt een configuratiebestand gegenereerd.
 
@@ -101,13 +107,13 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **Hide.me**.
 
 2. Een verbinding starten.
 
-    Selecteer de gewenste server en klik rechts op het pictogram met drie puntjes om een verbinding te starten.
+    Klik op de drie puntjes naast de gewenste server en selecteer **Start** om verbinding te maken.
 
-    ![hideme start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme2.png){class="glboxshadow"}
+    ![hideme start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme2-1.png){class="glboxshadow"}
 
     Zodra de verbinding tot stand is gebracht, verschijnt een groene stip naast het configuratiebestand.
 
-    ![hideme connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme3.png){class="glboxshadow"}
+    ![hideme connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme2-2.png){class="glboxshadow"}
 
     Je kunt de details van de VPN-verbinding ook controleren op het **VPN Dashboard**.
 
@@ -115,25 +121,31 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **Hide.me**.
 
     Klik op **Update Servers** om de nieuwste lijst met beschikbare servers op te halen en verbindingsproblemen door onderhoud of uitschakeling van servers te voorkomen.
 
-    ![hideme update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme5.png){class="glboxshadow"}
+    ![hideme update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme3.png){class="glboxshadow"}
 
-4. Aanmeldgegevens bewerken of afmelden.
+4. Configuraties verwijderen
 
-    Klik op het tandwielpictogram om je aanmeldgegevens te bewerken of je af te melden.
+    Klik rechts op het tandwiel en selecteer **Delete Configurations**. Selecteer enkele of alle configuratiebestanden en klik op **Delete**.
 
-    ![hideme edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme6.png){class="glboxshadow"}
+    ![hide.me delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme4.png){class="glboxshadow"}
 
-5. Alles verwijderen.
+5. Aanmeldgegevens wijzigen
 
-    Klik op **Delete All** om alle configuratiebestanden in één keer te verwijderen. Je kunt daarbij kiezen of je ook de privé- en openbare sleutels verwijdert.
+    Klik rechts op het tandwiel en selecteer **Modify Authentication Information**. Hier kun je je aanmeldgegevens wijzigen.
 
-    ![hide.me delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme7.png){class="glboxshadow"}
+    ![hideme edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme5.png){class="glboxshadow"}
+
+6. Afmelden
+
+    Klik rechts op het tandwiel en selecteer **Logout**. Hiermee meld je je af bij Hide.me.
+
+    ![hide.me logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme6.png){class="glboxshadow"}
 
 ## IPVanish instellen {#set-up-ipvanish}
 
 [Officiële website](https://affiliate.ipvanish.com/aff_c?offer_id=1&aff_id=3073){target="_blank"}
 
-Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **IPVanish**.
+Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **WireGuard**. Klik vervolgens op **IPVanish**.
 
 1. Voer je IPVanish-**Username** en -**Password** in, dus de gegevens waarmee je je bij IPVanish aanmeldt, en klik op **Save and Continue**. Voor elke server wordt een configuratiebestand gegenereerd.
 
@@ -147,13 +159,13 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **IPVanish**.
 
 3. Een verbinding starten.
 
-    Selecteer de gewenste server en klik rechts op het pictogram met drie puntjes om een verbinding te starten.
+    Klik op de drie puntjes naast de gewenste server en selecteer **Start** om verbinding te maken.
 
-    ![ipvanish start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish3.png){class="glboxshadow"}
+    ![ipvanish start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish3-1.png){class="glboxshadow"}
 
     Zodra de verbinding tot stand is gebracht, verschijnt een groene stip naast het configuratiebestand.
 
-    ![ipvanish connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish4.png){class="glboxshadow"}
+    ![ipvanish connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish3-2.png){class="glboxshadow"}
 
     Je kunt de details van de VPN-verbinding ook controleren op het **VPN Dashboard**.
 
@@ -161,25 +173,31 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **IPVanish**.
 
     Klik op **Update Servers** om de nieuwste lijst met beschikbare servers op te halen en verbindingsproblemen door onderhoud of uitschakeling van servers te voorkomen.
 
-    ![ipvanish update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish6.png){class="glboxshadow"}
+    ![ipvanish update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish4.png){class="glboxshadow"}
 
-5. Aanmeldgegevens bewerken of afmelden.
+5. Configuraties verwijderen
 
-    Klik op het tandwielpictogram om je aanmeldgegevens te bewerken of je af te melden.
+    Klik rechts op het tandwiel en selecteer **Delete Configurations**. Selecteer enkele of alle configuratiebestanden en klik op **Delete**.
 
-    ![ipvanish edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish7.png){class="glboxshadow"}
+    ![ipvanish delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish5.png){class="glboxshadow"}
 
-6. Alles verwijderen.
+6. Aanmeldgegevens wijzigen
 
-    Klik op **Delete All** om alle configuratiebestanden in één keer te verwijderen. Je kunt daarbij kiezen of je ook de privé- en openbare sleutels verwijdert.
+    Klik rechts op het tandwiel en selecteer **Modify Authentication Information**. Hier kun je je aanmeldgegevens wijzigen.
 
-    ![ipvanish delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish8.png){class="glboxshadow"}
+    ![ipvanish edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish6.png){class="glboxshadow"}
+
+7. Afmelden
+
+    Klik rechts op het tandwiel en selecteer **Logout**. Hiermee meld je je af bij IPVanish.
+
+    ![ipvanish logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish7.png){class="glboxshadow"}
 
 ## Mullvad instellen {#set-up-mullvad}
 
 [Mullvad](https://mullvad.net/){target="_blank"} is een VPN-dienst die je onlineactiviteiten, identiteit en locatie privé helpt te houden.
 
-Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **Mullvad**.
+Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **WireGuard**. Klik vervolgens op **Mullvad**.
 
 1. Voer je Mullvad-**Account** in, een nummer van 16 cijfers, en klik op **Save and Continue**. Voor elke server wordt een configuratiebestand gegenereerd.
 
@@ -193,13 +211,13 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **Mullvad**.
 
 3. Een verbinding starten.
 
-    Selecteer de gewenste server en klik rechts op het pictogram met drie puntjes om een verbinding te starten.
+    Klik op de drie puntjes naast de gewenste server en selecteer **Start** om verbinding te maken.
 
-    ![mullvad start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad3.png){class="glboxshadow"}
+    ![mullvad start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad3-1.png){class="glboxshadow"}
 
     Zodra de verbinding tot stand is gebracht, verschijnt een groene stip naast het configuratiebestand.
 
-    ![mullvad connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad4.png){class="glboxshadow"}
+    ![mullvad connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad3-2.png){class="glboxshadow"}
 
     Je kunt de details van de VPN-verbinding ook controleren op het **VPN Dashboard**.
 
@@ -207,25 +225,31 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **Mullvad**.
 
     Klik op **Update Servers** om de nieuwste lijst met beschikbare servers op te halen en verbindingsproblemen door onderhoud of uitschakeling van servers te voorkomen.
 
-    ![mullvad update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad6.png){class="glboxshadow"}
+    ![mullvad update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad4.png){class="glboxshadow"}
 
-5. Aanmeldgegevens bewerken of afmelden.
-
-    Klik op het tandwielpictogram om je aanmeldgegevens te bewerken of je af te melden.
-
-    ![mullvad edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad7.png){class="glboxshadow"}
-
-6. Abonnement verlengen.
+5. Abonnement verlengen.
 
     Als je op **Go Renew** klikt, word je naar de officiële website geleid om je abonnement te verlengen.
 
-    ![mullvad go renew](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad8.png){class="glboxshadow"}
+    ![mullvad go renew](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad5.png){class="glboxshadow"}
 
-7. Alles verwijderen.
+6. Configuraties verwijderen
 
-    Klik op **Delete All** om alle configuratiebestanden in één keer te verwijderen. Je kunt daarbij kiezen of je ook de privé- en openbare sleutels verwijdert.
+    Klik rechts op het tandwiel en selecteer **Delete Configurations**. Selecteer enkele of alle configuratiebestanden en klik op **Delete**.
 
-    ![mullvad delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad9.png){class="glboxshadow"}
+    ![mullvad delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad6.png){class="glboxshadow"}
+
+7. Aanmeldgegevens wijzigen
+
+    Klik rechts op het tandwiel en selecteer **Modify Authentication Information**. Hier kun je je aanmeldgegevens wijzigen.
+
+    ![mullvad edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad7.png){class="glboxshadow"}
+
+8. Afmelden
+
+    Klik rechts op het tandwiel en selecteer **Logout**. Hiermee meld je je af bij Mullvad.
+
+    ![mullvad logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad8.png){class="glboxshadow"}
 
 ## NordVPN instellen {#set-up-nordvpn}
 
@@ -253,7 +277,7 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **Mullvad**.
 
     ![nordvpn token](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nord_token4.png){class="glboxshadow"}
 
-2. Meld je aan bij het webbeheerpaneel van de router en ga naar **VPN** -> **WireGuard Client** -> **NordVPN**.
+2. Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **WireGuard**. Klik vervolgens op **NordVPN**.
 
     Voer **Token** in en klik op **Save and Continue**. Voor elke server wordt een configuratiebestand gegenereerd.
 
@@ -267,13 +291,13 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **Mullvad**.
 
 4. Een verbinding starten.
 
-    Selecteer de gewenste server en klik rechts op het pictogram met drie puntjes om een verbinding te starten.
+    Klik op de drie puntjes naast de gewenste server en selecteer **Start** om verbinding te maken.
 
-    ![nordvpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn3.png){class="glboxshadow"}
+    ![nordvpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn3-1.png){class="glboxshadow"}
 
     Zodra de verbinding tot stand is gebracht, verschijnt een groene stip naast het configuratiebestand.
 
-    ![nordvpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn4.png){class="glboxshadow"}
+    ![nordvpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn3-2.png){class="glboxshadow"}
 
     Je kunt de details van de VPN-verbinding ook controleren op het **VPN Dashboard**.
 
@@ -281,25 +305,31 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **Mullvad**.
 
     Klik op **Update Servers** om de nieuwste lijst met beschikbare servers op te halen en verbindingsproblemen door onderhoud of uitschakeling van servers te voorkomen.
 
-    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn6.png){class="glboxshadow"}
+    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn4.png){class="glboxshadow"}
 
-6. Aanmeldgegevens bewerken of afmelden.
+6. Configuraties verwijderen
 
-    Klik op het tandwielpictogram om je aanmeldgegevens te bewerken of je af te melden.
+    Klik rechts op het tandwiel en selecteer **Delete Configurations**. Selecteer enkele of alle configuratiebestanden en klik op **Delete**.
 
-    ![nordvpn edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn7.png){class="glboxshadow"}
+    ![nordvpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn5.png){class="glboxshadow"}
 
-7. Alles verwijderen.
+7. Aanmeldgegevens wijzigen
 
-    Klik op **Delete All** om alle configuratiebestanden in één keer te verwijderen. Je kunt daarbij kiezen of je ook de privé- en openbare sleutels verwijdert.
+    Klik rechts op het tandwiel en selecteer **Modify Authentication Information**. Hier kun je je NordVPN-token bijwerken.
 
-    ![nordvpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn8.png){class="glboxshadow"}
+    ![nordvpn edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn6.png){class="glboxshadow"}
+
+8. Afmelden
+
+    Klik rechts op het tandwiel en selecteer **Logout**. Hiermee meld je je af bij NordVPN.
+
+    ![nordvpn logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn7.png){class="glboxshadow"}
 
 ## PIA (Private Internet Access) instellen {#set-up-pia-private-internet-access}
 
 [Officiële website](https://privateinternetaccess.com/offer/GLiNET_71dx4t8bl){target="_blank"}
 
-Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **PIA**.
+Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **WireGuard**. Klik vervolgens op **PIA**.
 
 1. Voer je PIA-**Username** en -**Password** in, dus de gegevens waarmee je je bij PIA aanmeldt, en klik op **Save and Continue**. Voor elke server wordt een configuratiebestand gegenereerd.
 
@@ -313,13 +343,13 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **PIA**.
 
 3. Een verbinding starten.
 
-    Selecteer de gewenste server en klik rechts op het pictogram met drie puntjes om een verbinding te starten.
+    Klik op de drie puntjes naast de gewenste server en selecteer **Start** om verbinding te maken.
 
-    ![pia start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia3.png){class="glboxshadow"}
+    ![pia start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia3-1.png){class="glboxshadow"}
 
     Zodra de verbinding tot stand is gebracht, verschijnt een groene stip naast het configuratiebestand.
 
-    ![pia connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia4.png){class="glboxshadow"}
+    ![pia connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia3-2.png){class="glboxshadow"}
 
     Je kunt de details van de VPN-verbinding ook controleren op het **VPN Dashboard**.
 
@@ -327,19 +357,25 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **PIA**.
 
     Klik op **Update Servers** om de nieuwste lijst met beschikbare servers op te halen en verbindingsproblemen door onderhoud of uitschakeling van servers te voorkomen.
 
-    ![pia update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia6.png){class="glboxshadow"}
+    ![pia update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia4.png){class="glboxshadow"}
 
-5. Aanmeldgegevens bewerken of afmelden.
+5. Configuraties verwijderen
 
-    Klik op het tandwielpictogram om je aanmeldgegevens te bewerken of je af te melden.
+    Klik rechts op het tandwiel en selecteer **Delete Configurations**. Selecteer enkele of alle configuratiebestanden en klik op **Delete**.
 
-    ![pia edit credential or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia7.png){class="glboxshadow"}
+    ![pia delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia5.png){class="glboxshadow"}
 
-6. Alles verwijderen.
+6. Aanmeldgegevens wijzigen
 
-    Klik op **Delete All** om alle configuratiebestanden in één keer te verwijderen. Je kunt daarbij kiezen of je ook de privé- en openbare sleutels verwijdert.
+    Klik rechts op het tandwiel en selecteer **Modify Authentication Information**. Hier kun je je aanmeldgegevens wijzigen.
 
-    ![pia delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia8.png){class="glboxshadow"}
+    ![pia edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia6.png){class="glboxshadow"}
+
+7. Afmelden
+
+    Klik rechts op het tandwiel en selecteer **Logout**. Hiermee meld je je af bij PIA.
+
+    ![pia logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia7.png){class="glboxshadow"}
 
 ## PureVPN instellen {#set-up-purevpn}
 
@@ -355,7 +391,7 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **PIA**.
 
     ![purevpn credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn_credentials.png){class="glboxshadow"}
 
-2. Meld je aan bij het webbeheerpaneel van de router en ga naar **VPN** -> **WireGuard Client** -> **PureVPN**.
+2. Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **WireGuard**. Klik vervolgens op **PureVPN**.
 
     Voer de gekopieerde **Username** en **Password** in en klik op **Save and Continue**.
 
@@ -367,13 +403,13 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **PIA**.
 
 3. Een verbinding starten.
 
-    Selecteer de gewenste server en klik rechts op het pictogram met drie puntjes om een verbinding te starten.
+    Klik op de drie puntjes naast de gewenste server en selecteer **Start** om verbinding te maken.
 
-    ![purevpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn3.png){class="glboxshadow"}
+    ![purevpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn3-1.png){class="glboxshadow"}
 
     Zodra de verbinding tot stand is gebracht, verschijnt een groene stip naast het configuratiebestand.
 
-    ![purevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn4.png){class="glboxshadow"}
+    ![purevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn3-2.png){class="glboxshadow"}
 
     Je kunt de details van de VPN-verbinding ook controleren op het **VPN Dashboard**.
 
@@ -381,25 +417,31 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **PIA**.
 
     Klik op **Update Servers** om de nieuwste lijst met beschikbare servers op te halen en verbindingsproblemen door onderhoud of uitschakeling van servers te voorkomen.
 
-    ![purevpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn6.png){class="glboxshadow"}
+    ![purevpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn4.png){class="glboxshadow"}
 
-5. Aanmeldgegevens bewerken of afmelden.
+5. Configuraties verwijderen
 
-    Klik op het tandwielpictogram om je aanmeldgegevens te bewerken of je af te melden.
+    Klik rechts op het tandwiel en selecteer **Delete Configurations**. Selecteer enkele of alle configuratiebestanden en klik op **Delete**.
 
-    ![purevpn edit credential or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn7.png){class="glboxshadow"}
+    ![purevpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn5.png){class="glboxshadow"}
 
-6. Alles verwijderen.
+6. Aanmeldgegevens wijzigen
 
-    Klik op **Delete All** om alle configuratiebestanden in één keer te verwijderen. Je kunt daarbij kiezen of je ook de privé- en openbare sleutels verwijdert.
+    Klik rechts op het tandwiel en selecteer **Modify Authentication Information**. Hier kun je je aanmeldgegevens wijzigen.
 
-    ![purevpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn8.png){class="glboxshadow"}
+    ![purevpn edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn6.png){class="glboxshadow"}
+
+7. Afmelden
+
+    Klik rechts op het tandwiel en selecteer **Logout**. Hiermee meld je je af bij PureVPN.
+
+    ![purevpn logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn7.png){class="glboxshadow"}
 
 ## Surfshark instellen {#set-up-surfshark}
 
 [Officiële website](https://get.surfshark.net/aff_c?offer_id=926&aff_id=1400){target="_blank"}
 
-Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **Surfshark**.
+Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **WireGuard**. Klik vervolgens op **Surfshark**.
 
 1. Voer je Surfshark-**Username** en -**Password** in, dus de gegevens waarmee je je bij Surfshark aanmeldt, en klik op **Save and Continue**. Voor elke server wordt een configuratiebestand gegenereerd.
 
@@ -413,13 +455,13 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **Surfshark**.
 
 3. Een verbinding starten.
 
-    Selecteer de gewenste server en klik rechts op het pictogram met drie puntjes om een verbinding te starten.
+    Klik op de drie puntjes naast de gewenste server en selecteer **Start** om verbinding te maken.
 
-    ![surfshark start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark3.png){class="glboxshadow"}
+    ![surfshark start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark3-1.png){class="glboxshadow"}
 
     Zodra de verbinding tot stand is gebracht, verschijnt een groene stip naast het configuratiebestand.
 
-    ![surfshark connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark4.png){class="glboxshadow"}
+    ![surfshark connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark3-2.png){class="glboxshadow"}
 
     Je kunt de details van de VPN-verbinding ook controleren op het **VPN Dashboard**.
 
@@ -427,31 +469,37 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **Surfshark**.
 
     Klik op **Update Servers** om de nieuwste lijst met beschikbare servers op te halen en verbindingsproblemen door onderhoud of uitschakeling van servers te voorkomen.
 
-    ![surfshark update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark6.png){class="glboxshadow"}
+    ![surfshark update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark4.png){class="glboxshadow"}
 
-5. Aanmeldgegevens bewerken of afmelden.
+5. Vernieuwen.
 
-    Klik op het tandwielpictogram om je aanmeldgegevens te bewerken of je af te melden.
+    Klik op **Refresh** om de openbare sleutel bij te werken als je geen verbinding kunt maken met de VPN-server.
 
-    ![surfshark edit credential or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark7.png){class="glboxshadow"}
+    ![surfshark refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark5.png){class="glboxshadow"}
 
-6. Vernieuwen.
+6. Configuraties verwijderen
 
-    Klik op **Refresh** om de openbare sleutel bij te werken als er geen verbinding met de VPN-server kan worden gemaakt.
+    Klik rechts op het tandwiel en selecteer **Delete Configurations**. Selecteer enkele of alle configuratiebestanden en klik op **Delete**.
 
-    ![surfshark refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark8.png){class="glboxshadow"}
+    ![surfshark delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark6.png){class="glboxshadow"}
 
-7. Alles verwijderen.
+7. Aanmeldgegevens wijzigen
 
-    Klik op **Delete All** om alle configuratiebestanden in één keer te verwijderen. Je kunt daarbij kiezen of je ook de privé- en openbare sleutels verwijdert.
+    Klik rechts op het tandwiel en selecteer **Modify Authentication Information**. Hier kun je je aanmeldgegevens wijzigen.
 
-    ![surfshark delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark9.png){class="glboxshadow"}
+    ![surfshark edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark7.png){class="glboxshadow"}
+
+8. Afmelden
+
+    Klik rechts op het tandwiel en selecteer **Logout**. Hiermee meld je je af bij Surfshark.
+
+    ![surfshark logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark8.png){class="glboxshadow"}
 
 ## Windscribe instellen {#set-up-windscribe}
 
 [Officiële website](https://windscribe.com/yo/1u2h9ndl){target="_blank"}
 
-Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **Windscribe**.
+Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **WireGuard**. Klik vervolgens op **Windscribe**.
 
 1. Voer je Windscribe-**Username** en -**Password** in, dus de gegevens waarmee je je bij Windscribe aanmeldt, en klik op **Save and Continue**. Voor elke server wordt een configuratiebestand gegenereerd.
 
@@ -461,21 +509,21 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **Windscribe**
 
     Selecteer de server(s) waarmee je verbinding wilt maken en klik op **Apply**.
 
-    ![windscribe select servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe2.png){class="glboxshadow"}
+    ![windscribe select servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe2-1.png){class="glboxshadow"}
 
     Vervolgens krijg je een lijst met configuratiebestanden voor de geselecteerde server.
 
-    ![windscribe config files](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe3.png){class="glboxshadow"}
+    ![windscribe config files](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe2-2.png){class="glboxshadow"}
 
 3. Een verbinding starten.
 
-    Selecteer de gewenste server en klik rechts op het pictogram met drie puntjes om een verbinding te starten.
+    Klik op de drie puntjes naast de gewenste server en selecteer **Start** om verbinding te maken.
 
-    ![windscribe start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe4.png){class="glboxshadow"}
+    ![windscribe start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe3-1.png){class="glboxshadow"}
 
     Zodra de verbinding tot stand is gebracht, verschijnt een groene stip naast het configuratiebestand.
 
-    ![windscribe connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe5.png){class="glboxshadow"}
+    ![windscribe connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe3-2.png){class="glboxshadow"}
 
     Je kunt de details van de VPN-verbinding ook controleren op het **VPN Dashboard**.
 
@@ -483,25 +531,31 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **Windscribe**
 
     Klik op **Update Servers** om de nieuwste lijst met beschikbare servers op te halen en verbindingsproblemen door onderhoud of uitschakeling van servers te voorkomen.
 
-    ![windscribe update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe7.png){class="glboxshadow"}
+    ![windscribe update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe4.png){class="glboxshadow"}
 
-5. Aanmeldgegevens bewerken of afmelden.
+5. Vernieuwen.
 
-    Klik op het tandwielpictogram om je aanmeldgegevens te bewerken of je af te melden.
+    Klik op **Refresh** om de openbare sleutel bij te werken als je geen verbinding kunt maken met de VPN-server.
 
-    ![windscribe edit credential or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe8.png){class="glboxshadow"}
+    ![windscribe refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe5.png){class="glboxshadow"}
 
-6. Vernieuwen.
+6. Configuraties verwijderen
 
-    Klik op **Refresh** om de openbare sleutel bij te werken als er geen verbinding met de VPN-server kan worden gemaakt.
+    Klik rechts op het tandwiel en selecteer **Delete Configurations**. Selecteer enkele of alle configuratiebestanden en klik op **Delete**.
 
-    ![windscribe refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe9.png){class="glboxshadow"}
+    ![windscribe delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe6.png){class="glboxshadow"}
 
-7. Alles verwijderen.
+7. Aanmeldgegevens wijzigen
 
-    Klik op **Delete All** om alle configuratiebestanden in één keer te verwijderen. Je kunt daarbij kiezen of je ook de privé- en openbare sleutels verwijdert.
+    Klik rechts op het tandwiel en selecteer **Modify Authentication Information**. Hier kun je je aanmeldgegevens wijzigen.
 
-    ![windscribe delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe10.png){class="glboxshadow"}
+    ![windscribe edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe7.png){class="glboxshadow"}
+
+8. Afmelden
+
+    Klik rechts op het tandwiel en selecteer **Logout**. Hiermee meld je je af bij Windscribe.
+
+    ![windscribe logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe8.png){class="glboxshadow"}
 
 ## Set Up X-VPN {#set-up-x-vpn}
 
@@ -523,7 +577,7 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **Windscribe**
 
     ![xvpn generate token](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_xvpn/xvpn3.png){class="glboxshadow"}
 
-2. Meld je aan bij het webbeheerpaneel van je GL.iNet-router, ga naar **VPN** -> **VPN Client Profile** en klik op **X-VPN**.
+2. Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **WireGuard**. Klik vervolgens op **X-VPN**.
 
     ![xvpn enter token](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_xvpn/xvpn4.png){class="glboxshadow"}
 
@@ -541,7 +595,7 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **Windscribe**
 
 4. Een verbinding starten.
 
-    Selecteer de gewenste server en klik rechts op het pictogram met drie puntjes om een verbinding te starten.
+    Klik op de drie puntjes naast de gewenste server en selecteer **Start** om verbinding te maken.
 
     ![xvpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_xvpn/xvpn8.png){class="glboxshadow"}
 
@@ -587,7 +641,7 @@ Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client** -> **Windscribe**
 
 Als je een abonnement bij een andere WireGuard-serviceprovider hebt, download je een configuratiebestand van de website van die provider. Volg daarna de onderstaande stappen om WireGuard Client in te stellen. Raadpleeg [deze handleiding](../tutorials/how_to_get_configuration_files_from_wireguard_service_providers.md) of neem contact op met de ondersteuning van de provider als je niet weet hoe je de configuratiebestanden downloadt.
 
-Ga in het webbeheerpaneel naar **VPN** -> **WireGuard Client**.
+Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **WireGuard**. v4.7 / v4.8: **VPN** -> **WireGuard Client**
 
 1. Klik op **Add Manually**.
 

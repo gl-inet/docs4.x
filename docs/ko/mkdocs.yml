@@ -33,6 +33,8 @@ plugins:
         'tutorials/openvpn_tcp_udp.md': 'faq/openvpn_tcp_udp.md'
         'tutorials/admin_password.md': 'interface_guide/admin_password.md'
         'tutorials/time_zone.md': 'interface_guide/time_zone.md'
+        'tutorials/wireguard_server.md': 'interface_guide/wireguard_server.md'
+        'tutorials/network_storage.md': 'interface_guide/network_storage.md'
 
 hooks:
   - ../../scripts/alternate_links.py
@@ -137,3 +139,8 @@ nav:
   - 인터페이스 가이드:
       - 관리자 비밀번호: interface_guide/admin_password.md
       - 시간대: interface_guide/time_zone.md
+      - WireGuard 서버: interface_guide/wireguard_server.md
+      - 네트워크 스토리지: interface_guide/network_storage.md
+  - 튜토리얼:
+      - 공인 IP 주소 확인: tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address.md
+      - 기본 라우터의 포트 포워딩 설정: tutorials/how_to_set_up_port_forwarding.md

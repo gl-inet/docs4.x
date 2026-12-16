@@ -18,9 +18,9 @@ Titta på videon eller följ stegen för att konfigurera WireGuard Client.
 
 ---
 
-GL.iNet-routrar har inbyggt WireGuard-stöd för följande leverantörer. Ange tjänstuppgifterna på **WireGuard Client**.
+Gå till **VPN** -> **VPN Client Profile** i webbadministrationspanelen och välj fliken **WireGuard** uppe till höger. v4.7 / v4.8: **VPN** -> **WireGuard Client**
 
-Select the corresponding WireGuard service provider below to quickly locate the step-by-step instructions.
+GL.iNet-routrar har inbyggt WireGuard-stöd för följande leverantörer. Om du har ett aktivt abonnemang väljer du din VPN-leverantör nedan för att visa instruktionerna.
 
 * [Set Up AzireVPN](#set-up-azirevpn)
 * [Set Up Hide.me](#set-up-hideme)
@@ -47,185 +47,209 @@ Videon visar AzireVPN-konfiguration via webbadministrationspanelen eller mobilap
 
 Or follow the steps below to set up AzireVPN via web Admin Panel.
 
-In the web Admin Panel, go to **VPN** -> **WireGuard Client** -> **AzireVPN**.
+Gå till **VPN** -> **VPN Client Profile** i webbadministrationspanelen och välj fliken **WireGuard** uppe till höger. Klicka sedan på **AzireVPN**.
 
 1. Ange AzireVPN **Username** och **Password** och klicka på **Save and Continue**. Konfigurationsfiler skapas för varje server.
 
     ![azirevpn login](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn1.png){class="glboxshadow"}
 
-2. Start a connection.
+2. Starta anslutningen.
 
-    Välj server och klicka på ikonen med tre punkter för att ansluta.
+    Klicka på de tre punkterna bredvid önskad server och välj **Start** för att ansluta.
 
-    ![azirevpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn2.png){class="glboxshadow"}
+    ![azirevpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn2-1.png){class="glboxshadow"}
 
-    Once connected, a green dot will appear next to the configuration file.
+    När anslutningen har upprättats visas en grön punkt bredvid konfigurationsfilen.
 
-    ![azirevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn3.png){class="glboxshadow"}
+    ![azirevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn2-2.png){class="glboxshadow"}
 
     Kontrollera även anslutningsinformationen på **VPN Dashboard**.
 
-3. Update servers.
+3. Uppdatera serverlistan.
 
     Klicka på **Update Servers** för aktuell serverlista.
 
-    ![azirevpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn5.png){class="glboxshadow"}
+    ![azirevpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn3.png){class="glboxshadow"}
 
-4. Edit credentials or logout.
-
-    Klicka på kugghjulet för att ändra inloggningsuppgifter eller logga ut.
-
-    ![azirevpn edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn6.png){class="glboxshadow"}
-
-5. Go renew.
+4. Förnya abonnemanget.
 
     Klicka på **Go Renew** för att förnya prenumerationen på den officiella webbplatsen.
 
-    ![azirevpn go renew](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn7.png){class="glboxshadow"}
+    ![azirevpn go renew](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn4.png){class="glboxshadow"}
 
-6. Delete All.
+5. Ta bort konfigurationer
 
-    Klicka på **Delete All** för att radera alla konfigurationsfiler och välj om privata och offentliga nycklar också ska raderas.
+    Klicka på kugghjulet till höger och välj **Delete Configurations**. Markera några eller alla konfigurationsfiler och klicka på **Delete**.
 
-    ![azirevpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn8.png){class="glboxshadow"}
+    ![azirevpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn5.png){class="glboxshadow"}
+
+6. Ändra inloggningsuppgifter
+
+    Klicka på kugghjulet till höger och välj **Modify Authentication Information**. Här kan du ändra dina inloggningsuppgifter.
+
+    ![azirevpn edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn6.png){class="glboxshadow"}
+
+7. Logga ut
+
+    Klicka på kugghjulet till höger och välj **Logout**. Du loggas då ut från ditt konto hos AzireVPN.
+
+    ![azirevpn logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn7.png){class="glboxshadow"}
 
 ## Set Up Hide.me {#set-up-hideme}
 
 [Official Website](https://hide.me/en/){target="_blank"}
 
-In the web Admin Panel, go to **VPN** -> **WireGuard Client** -> **Hide.me**.
+Gå till **VPN** -> **VPN Client Profile** i webbadministrationspanelen och välj fliken **WireGuard** uppe till höger. Klicka sedan på **Hide.me**.
 
 1. Ange Hide.me **Username** och **Password** och klicka på **Save and Continue**. Konfigurationsfiler skapas för varje server.
 
     ![hideme login](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme1.png){class="glboxshadow"}
 
-2. Start a connection.
+2. Starta anslutningen.
 
-    Välj server och klicka på ikonen med tre punkter för att ansluta.
+    Klicka på de tre punkterna bredvid önskad server och välj **Start** för att ansluta.
 
-    ![hideme start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme2.png){class="glboxshadow"}
+    ![hideme start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme2-1.png){class="glboxshadow"}
 
-    Once connected, a green dot will appear next to the configuration file.
+    När anslutningen har upprättats visas en grön punkt bredvid konfigurationsfilen.
 
-    ![hideme connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme3.png){class="glboxshadow"}
+    ![hideme connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme2-2.png){class="glboxshadow"}
 
     Kontrollera även anslutningsinformationen på **VPN Dashboard**.
 
-3. Update servers.
+3. Uppdatera serverlistan.
 
     Klicka på **Update Servers** för aktuell serverlista.
 
-    ![hideme update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme5.png){class="glboxshadow"}
+    ![hideme update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme3.png){class="glboxshadow"}
 
-4. Edit credentials or logout.
+4. Ta bort konfigurationer
 
-    Klicka på kugghjulet för att ändra inloggningsuppgifter eller logga ut.
+    Klicka på kugghjulet till höger och välj **Delete Configurations**. Markera några eller alla konfigurationsfiler och klicka på **Delete**.
 
-    ![hideme edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme6.png){class="glboxshadow"}
+    ![hide.me delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme4.png){class="glboxshadow"}
 
-5. Delete All.
+5. Ändra inloggningsuppgifter
 
-    Klicka på **Delete All** för att radera alla konfigurationsfiler och välj om privata och offentliga nycklar också ska raderas.
+    Klicka på kugghjulet till höger och välj **Modify Authentication Information**. Här kan du ändra dina inloggningsuppgifter.
 
-    ![hide.me delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme7.png){class="glboxshadow"}
+    ![hideme edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme5.png){class="glboxshadow"}
+
+6. Logga ut
+
+    Klicka på kugghjulet till höger och välj **Logout**. Du loggas då ut från ditt konto hos Hide.me.
+
+    ![hide.me logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_hidemevpn/hideme6.png){class="glboxshadow"}
 
 ## Set Up IPVanish {#set-up-ipvanish}
 
 [Official Website](https://affiliate.ipvanish.com/aff_c?offer_id=1&aff_id=3073){target="_blank"}
 
-In the web Admin Panel, go to **VPN** -> **WireGuard Client** -> **IPVanish**.
+Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **WireGuard** uppe till höger. Klicka sedan på **IPVanish**.
 
 1. Ange IPVanish **Username** och **Password** och klicka på **Save and Continue**. Konfigurationsfiler skapas för varje server.
 
     ![ipvanish login](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish1.png){class="glboxshadow"}
 
-2. Select servers.
+2. Välj servrar.
 
     Välj servrar och klicka på **Apply**.
 
     ![ipvanish select servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish2.png){class="glboxshadow"}
 
-3. Start a connection.
+3. Starta anslutningen.
 
-    Välj server och klicka på ikonen med tre punkter för att ansluta.
+    Klicka på de tre punkterna bredvid önskad server och välj **Start** för att ansluta.
 
-    ![ipvanish start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish3.png){class="glboxshadow"}
+    ![ipvanish start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish3-1.png){class="glboxshadow"}
 
-    Once connected, a green dot will appear next to the configuration file.
+    När anslutningen har upprättats visas en grön punkt bredvid konfigurationsfilen.
 
-    ![ipvanish connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish4.png){class="glboxshadow"}
+    ![ipvanish connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish3-2.png){class="glboxshadow"}
 
     Kontrollera även anslutningsinformationen på **VPN Dashboard**.
 
-4. Update servers.
+4. Uppdatera serverlistan.
 
     Klicka på **Update Servers** för aktuell serverlista.
 
-    ![ipvanish update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish6.png){class="glboxshadow"}
+    ![ipvanish update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish4.png){class="glboxshadow"}
 
-5. Edit credentials or logout.
+5. Ta bort konfigurationer
 
-    Klicka på kugghjulet för att ändra inloggningsuppgifter eller logga ut.
+    Klicka på kugghjulet till höger och välj **Delete Configurations**. Markera några eller alla konfigurationsfiler och klicka på **Delete**.
 
-    ![ipvanish edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish7.png){class="glboxshadow"}
+    ![ipvanish delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish5.png){class="glboxshadow"}
 
-6. Delete All.
+6. Ändra inloggningsuppgifter
 
-    Klicka på **Delete All** för att radera alla konfigurationsfiler och välj om privata och offentliga nycklar också ska raderas.
+    Klicka på kugghjulet till höger och välj **Modify Authentication Information**. Här kan du ändra dina inloggningsuppgifter.
 
-    ![ipvanish delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish8.png){class="glboxshadow"}
+    ![ipvanish edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish6.png){class="glboxshadow"}
+
+7. Logga ut
+
+    Klicka på kugghjulet till höger och välj **Logout**. Du loggas då ut från ditt konto hos IPVanish.
+
+    ![ipvanish logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_ipvanish/ipvanish7.png){class="glboxshadow"}
 
 ## Set Up Mullvad {#set-up-mullvad}
 
 [Mullvad](https://mullvad.net/){target="_blank"} är en VPN-tjänst som skyddar aktivitet, identitet och plats.
 
-In the web Admin Panel, go to **VPN** -> **WireGuard Client** -> **Mullvad**.
+Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **WireGuard** uppe till höger. Klicka sedan på **Mullvad**.
 
 1. Ange Mullvad **Account** (16 siffror) och klicka på **Save and Continue**. Serverfiler skapas.
 
     ![mullvad login](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad1.png){class="glboxshadow"}
 
-2. Select servers.
+2. Välj servrar.
 
     Välj servrar och klicka på **Apply**.
 
     ![mullvad select server](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad2.png){class="glboxshadow"}
 
-3. Start a connection.
+3. Starta anslutningen.
 
-    Välj server och klicka på ikonen med tre punkter för att ansluta.
+    Klicka på de tre punkterna bredvid önskad server och välj **Start** för att ansluta.
 
-    ![mullvad start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad3.png){class="glboxshadow"}
+    ![mullvad start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad3-1.png){class="glboxshadow"}
 
-    Once connected, a green dot will appear next to the configuration file.
+    När anslutningen har upprättats visas en grön punkt bredvid konfigurationsfilen.
 
-    ![mullvad connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad4.png){class="glboxshadow"}
+    ![mullvad connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad3-2.png){class="glboxshadow"}
 
     Kontrollera även anslutningsinformationen på **VPN Dashboard**.
 
-4. Update servers.
+4. Uppdatera serverlistan.
 
     Klicka på **Update Servers** för aktuell serverlista.
 
-    ![mullvad update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad6.png){class="glboxshadow"}
+    ![mullvad update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad4.png){class="glboxshadow"}
 
-5. Edit credentials or logout.
-
-    Klicka på kugghjulet för att ändra inloggningsuppgifter eller logga ut.
-
-    ![mullvad edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad7.png){class="glboxshadow"}
-
-6. Go renew.
+5. Förnya abonnemanget.
 
     Klicka på **Go Renew** för att förnya prenumerationen på den officiella webbplatsen.
 
-    ![mullvad go renew](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad8.png){class="glboxshadow"}
+    ![mullvad go renew](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad5.png){class="glboxshadow"}
 
-7. Delete All.
+6. Ta bort konfigurationer
 
-    Klicka på **Delete All** för att radera alla konfigurationsfiler och välj om privata och offentliga nycklar också ska raderas.
+    Klicka på kugghjulet till höger och välj **Delete Configurations**. Markera några eller alla konfigurationsfiler och klicka på **Delete**.
 
-    ![mullvad delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad9.png){class="glboxshadow"}
+    ![mullvad delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad6.png){class="glboxshadow"}
+
+7. Ändra inloggningsuppgifter
+
+    Klicka på kugghjulet till höger och välj **Modify Authentication Information**. Här kan du ändra dina inloggningsuppgifter.
+
+    ![mullvad edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad7.png){class="glboxshadow"}
+
+8. Logga ut
+
+    Klicka på kugghjulet till höger och välj **Logout**. Du loggas då ut från ditt konto hos Mullvad.
+
+    ![mullvad logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_mullvad/mullvad8.png){class="glboxshadow"}
 
 ## Set Up NordVPN {#set-up-nordvpn}
 
@@ -253,93 +277,105 @@ In the web Admin Panel, go to **VPN** -> **WireGuard Client** -> **Mullvad**.
 
     ![nordvpn token](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nord_token4.png){class="glboxshadow"}
 
-2. Logga in och öppna **VPN** -> **WireGuard Client** -> **NordVPN**.
+2. Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **WireGuard** uppe till höger. Klicka sedan på **NordVPN**.
 
     Ange **Token** och klicka på **Save and Continue**. Serverfiler skapas.
 
     ![nordvpn login](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn1.png){class="glboxshadow"}
 
-3. Select servers.
+3. Välj servrar.
 
     Välj servrar och klicka på **Apply**.
 
     ![nordvpn select servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn2.png){class="glboxshadow"}
 
-4. Start a connection.
+4. Starta anslutningen.
 
-    Välj server och klicka på ikonen med tre punkter för att ansluta.
+    Klicka på de tre punkterna bredvid önskad server och välj **Start** för att ansluta.
 
-    ![nordvpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn3.png){class="glboxshadow"}
+    ![nordvpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn3-1.png){class="glboxshadow"}
 
-    Once connected, a green dot will appear next to the configuration file.
+    När anslutningen har upprättats visas en grön punkt bredvid konfigurationsfilen.
 
-    ![nordvpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn4.png){class="glboxshadow"}
+    ![nordvpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn3-2.png){class="glboxshadow"}
 
     Kontrollera även anslutningsinformationen på **VPN Dashboard**.
 
-5. Update servers.
+5. Uppdatera serverlistan.
 
     Klicka på **Update Servers** för aktuell serverlista.
 
-    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn6.png){class="glboxshadow"}
+    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn4.png){class="glboxshadow"}
 
-6. Edit credentials or logout.
+6. Ta bort konfigurationer
 
-    Klicka på kugghjulet för att ändra inloggningsuppgifter eller logga ut.
+    Klicka på kugghjulet till höger och välj **Delete Configurations**. Markera några eller alla konfigurationsfiler och klicka på **Delete**.
 
-    ![nordvpn edit credentials or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn7.png){class="glboxshadow"}
+    ![nordvpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn5.png){class="glboxshadow"}
 
-7. Delete All.
+7. Ändra inloggningsuppgifter
 
-    Klicka på **Delete All** för att radera alla konfigurationsfiler och välj om privata och offentliga nycklar också ska raderas.
+    Klicka på kugghjulet till höger och välj **Modify Authentication Information**. Här kan du uppdatera din NordVPN-token.
 
-    ![nordvpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn8.png){class="glboxshadow"}
+    ![nordvpn edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn6.png){class="glboxshadow"}
+
+8. Logga ut
+
+    Klicka på kugghjulet till höger och välj **Logout**. Du loggas då ut från ditt konto hos NordVPN.
+
+    ![nordvpn logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_nordvpn/nordvpn7.png){class="glboxshadow"}
 
 ## Set Up PIA (Private Internet Access) {#set-up-pia-private-internet-access}
 
 [Official Website](https://privateinternetaccess.com/offer/GLiNET_71dx4t8bl){target="_blank"}
 
-In the web Admin Panel, go to **VPN** -> **WireGuard Client** -> **PIA**.
+Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **WireGuard** uppe till höger. Klicka sedan på **PIA**.
 
 1. Ange PIA **Username** och **Password** och klicka på **Save and Continue**. Konfigurationsfiler skapas för varje server.
 
     ![pia login](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia1.png){class="glboxshadow"}
 
-2. Select servers.
+2. Välj servrar.
 
     Välj servrar och klicka på **Apply**.
 
     ![pia select servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia2.png){class="glboxshadow"}
 
-3. Start a connection.
+3. Starta anslutningen.
 
-    Välj server och klicka på ikonen med tre punkter för att ansluta.
+    Klicka på de tre punkterna bredvid önskad server och välj **Start** för att ansluta.
 
-    ![pia start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia3.png){class="glboxshadow"}
+    ![pia start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia3-1.png){class="glboxshadow"}
 
-    Once connected, a green dot will appear next to the configuration file.
+    När anslutningen har upprättats visas en grön punkt bredvid konfigurationsfilen.
 
-    ![pia connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia4.png){class="glboxshadow"}
+    ![pia connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia3-2.png){class="glboxshadow"}
 
     Kontrollera även anslutningsinformationen på **VPN Dashboard**.
 
-4. Update servers.
+4. Uppdatera serverlistan.
 
     Klicka på **Update Servers** för aktuell serverlista.
 
-    ![pia update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia6.png){class="glboxshadow"}
+    ![pia update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia4.png){class="glboxshadow"}
 
-5. Edit credentials or logout.
+5. Ta bort konfigurationer
 
-    Klicka på kugghjulet för att ändra inloggningsuppgifter eller logga ut.
+    Klicka på kugghjulet till höger och välj **Delete Configurations**. Markera några eller alla konfigurationsfiler och klicka på **Delete**.
 
-    ![pia edit credential or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia7.png){class="glboxshadow"}
+    ![pia delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia5.png){class="glboxshadow"}
 
-6. Delete All.
+6. Ändra inloggningsuppgifter
 
-    Klicka på **Delete All** för att radera alla konfigurationsfiler och välj om privata och offentliga nycklar också ska raderas.
+    Klicka på kugghjulet till höger och välj **Modify Authentication Information**. Här kan du ändra dina inloggningsuppgifter.
 
-    ![pia delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia8.png){class="glboxshadow"}
+    ![pia edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia6.png){class="glboxshadow"}
+
+7. Logga ut
+
+    Klicka på kugghjulet till höger och välj **Logout**. Du loggas då ut från ditt konto hos PIA.
+
+    ![pia logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_pia/pia7.png){class="glboxshadow"}
 
 ## Set Up PureVPN {#set-up-purevpn}
 
@@ -355,7 +391,7 @@ In the web Admin Panel, go to **VPN** -> **WireGuard Client** -> **PIA**.
 
     ![purevpn credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn_credentials.png){class="glboxshadow"}
 
-2. Logga in och öppna **VPN** -> **WireGuard Client** -> **PureVPN**.
+2. Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **WireGuard** uppe till höger. Klicka sedan på **PureVPN**.
 
     Ange **Username** och **Password** och klicka på **Save and Continue**.
 
@@ -365,143 +401,161 @@ In the web Admin Panel, go to **VPN** -> **WireGuard Client** -> **PIA**.
 
     ![purevpn config files](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn2.png){class="glboxshadow"}
 
-3. Start a connection.
+3. Starta anslutningen.
 
-    Välj server och klicka på ikonen med tre punkter för att ansluta.
+    Klicka på de tre punkterna bredvid önskad server och välj **Start** för att ansluta.
 
-    ![purevpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn3.png){class="glboxshadow"}
+    ![purevpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn3-1.png){class="glboxshadow"}
 
-    Once connected, a green dot will appear next to the configuration file.
+    När anslutningen har upprättats visas en grön punkt bredvid konfigurationsfilen.
 
-    ![purevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn4.png){class="glboxshadow"}
+    ![purevpn connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn3-2.png){class="glboxshadow"}
 
     Kontrollera även anslutningsinformationen på **VPN Dashboard**.
 
-4. Update servers.
+4. Uppdatera serverlistan.
 
     Klicka på **Update Servers** för aktuell serverlista.
 
-    ![purevpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn6.png){class="glboxshadow"}
+    ![purevpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn4.png){class="glboxshadow"}
 
-5. Edit credentials or logout.
+5. Ta bort konfigurationer
 
-    Klicka på kugghjulet för att ändra inloggningsuppgifter eller logga ut.
+    Klicka på kugghjulet till höger och välj **Delete Configurations**. Markera några eller alla konfigurationsfiler och klicka på **Delete**.
 
-    ![purevpn edit credential or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn7.png){class="glboxshadow"}
+    ![purevpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn5.png){class="glboxshadow"}
 
-6. Delete All.
+6. Ändra inloggningsuppgifter
 
-    Klicka på **Delete All** för att radera alla konfigurationsfiler och välj om privata och offentliga nycklar också ska raderas.
+    Klicka på kugghjulet till höger och välj **Modify Authentication Information**. Här kan du ändra dina inloggningsuppgifter.
 
-    ![purevpn delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn8.png){class="glboxshadow"}
+    ![purevpn edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn6.png){class="glboxshadow"}
+
+7. Logga ut
+
+    Klicka på kugghjulet till höger och välj **Logout**. Du loggas då ut från ditt konto hos PureVPN.
+
+    ![purevpn logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_purevpn/purevpn7.png){class="glboxshadow"}
 
 ## Set Up Surfshark {#set-up-surfshark}
 
 [Official Website](https://get.surfshark.net/aff_c?offer_id=926&aff_id=1400){target="_blank"}
 
-In the web Admin Panel, go to **VPN** -> **WireGuard Client** -> **Surfshark**.
+Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **WireGuard** uppe till höger. Klicka sedan på **Surfshark**.
 
 1. Ange Surfshark **Username** och **Password** och klicka på **Save and Continue**. Konfigurationsfiler skapas för varje server.
 
     ![surfshark login](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark1.png){class="glboxshadow"}
 
-2. Select servers.
+2. Välj servrar.
 
     Välj servrar och klicka på **Apply**.
 
     ![surfshark select servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark2.png){class="glboxshadow"}
 
-3. Start a connection.
+3. Starta anslutningen.
 
-    Välj server och klicka på ikonen med tre punkter för att ansluta.
+    Klicka på de tre punkterna bredvid önskad server och välj **Start** för att ansluta.
 
-    ![surfshark start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark3.png){class="glboxshadow"}
+    ![surfshark start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark3-1.png){class="glboxshadow"}
 
-    Once connected, a green dot will appear next to the configuration file.
+    När anslutningen har upprättats visas en grön punkt bredvid konfigurationsfilen.
 
-    ![surfshark connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark4.png){class="glboxshadow"}
+    ![surfshark connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark3-2.png){class="glboxshadow"}
 
     Kontrollera även anslutningsinformationen på **VPN Dashboard**.
 
-4. Update servers.
+4. Uppdatera serverlistan.
 
     Klicka på **Update Servers** för aktuell serverlista.
 
-    ![surfshark update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark6.png){class="glboxshadow"}
+    ![surfshark update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark4.png){class="glboxshadow"}
 
-5. Edit credentials or logout.
+5. Uppdatera den offentliga nyckeln.
 
-    Klicka på kugghjulet för att ändra inloggningsuppgifter eller logga ut.
+    Om du inte kan ansluta till VPN-servern klickar du på **Refresh** för att uppdatera den offentliga nyckeln.
 
-    ![surfshark edit credential or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark7.png){class="glboxshadow"}
+    ![surfshark refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark5.png){class="glboxshadow"}
 
-6. Refresh.
+6. Ta bort konfigurationer
 
-    Klicka på **Refresh** för att uppdatera den offentliga nyckeln om servern inte kan anslutas.
+    Klicka på kugghjulet till höger och välj **Delete Configurations**. Markera några eller alla konfigurationsfiler och klicka på **Delete**.
 
-    ![surfshark refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark8.png){class="glboxshadow"}
+    ![surfshark delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark6.png){class="glboxshadow"}
 
-7. Delete All.
+7. Ändra inloggningsuppgifter
 
-    Klicka på **Delete All** för att radera alla konfigurationsfiler och välj om privata och offentliga nycklar också ska raderas.
+    Klicka på kugghjulet till höger och välj **Modify Authentication Information**. Här kan du ändra dina inloggningsuppgifter.
 
-    ![surfshark delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark9.png){class="glboxshadow"}
+    ![surfshark edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark7.png){class="glboxshadow"}
+
+8. Logga ut
+
+    Klicka på kugghjulet till höger och välj **Logout**. Du loggas då ut från ditt konto hos Surfshark.
+
+    ![surfshark logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_surfshark/surfshark8.png){class="glboxshadow"}
 
 ## Set Up Windscribe {#set-up-windscribe}
 
 [Official Website](https://windscribe.com/yo/1u2h9ndl){target="_blank"}
 
-In the web Admin Panel, go to **VPN** -> **WireGuard Client** -> **Windscribe**.
+Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **WireGuard** uppe till höger. Klicka sedan på **Windscribe**.
 
 1. Ange Windscribe **Username** och **Password** och klicka på **Save and Continue**. Konfigurationsfiler skapas för varje server.
 
     ![windscribe login](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe1.png){class="glboxshadow"}
 
-2. Select servers.
+2. Välj servrar.
 
     Välj servrar och klicka på **Apply**.
 
-    ![windscribe select servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe2.png){class="glboxshadow"}
+    ![windscribe select servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe2-1.png){class="glboxshadow"}
 
     En lista över konfigurationsfiler för vald server visas.
 
-    ![windscribe config files](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe3.png){class="glboxshadow"}
+    ![windscribe config files](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe2-2.png){class="glboxshadow"}
 
-3. Start a connection.
+3. Starta anslutningen.
 
-    Välj server och klicka på ikonen med tre punkter för att ansluta.
+    Klicka på de tre punkterna bredvid önskad server och välj **Start** för att ansluta.
 
-    ![windscribe start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe4.png){class="glboxshadow"}
+    ![windscribe start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe3-1.png){class="glboxshadow"}
 
-    Once connected, a green dot will appear next to the configuration file.
+    När anslutningen har upprättats visas en grön punkt bredvid konfigurationsfilen.
 
-    ![windscribe connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe5.png){class="glboxshadow"}
+    ![windscribe connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe3-2.png){class="glboxshadow"}
 
     Kontrollera även anslutningsinformationen på **VPN Dashboard**.
 
-4. Update servers.
+4. Uppdatera serverlistan.
 
     Klicka på **Update Servers** för aktuell serverlista.
 
-    ![windscribe update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe7.png){class="glboxshadow"}
+    ![windscribe update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe4.png){class="glboxshadow"}
 
-5. Edit credentials or logout.
+5. Uppdatera den offentliga nyckeln.
 
-    Klicka på kugghjulet för att ändra inloggningsuppgifter eller logga ut.
+    Om du inte kan ansluta till VPN-servern klickar du på **Refresh** för att uppdatera den offentliga nyckeln.
 
-    ![windscribe edit credential or logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe8.png){class="glboxshadow"}
+    ![windscribe refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe5.png){class="glboxshadow"}
 
-6. Refresh.
+6. Ta bort konfigurationer
 
-    Klicka på **Refresh** för att uppdatera den offentliga nyckeln om servern inte kan anslutas.
+    Klicka på kugghjulet till höger och välj **Delete Configurations**. Markera några eller alla konfigurationsfiler och klicka på **Delete**.
 
-    ![windscribe refresh](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe9.png){class="glboxshadow"}
+    ![windscribe delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe6.png){class="glboxshadow"}
 
-7. Delete All.
+7. Ändra inloggningsuppgifter
 
-    Klicka på **Delete All** för att radera alla konfigurationsfiler och välj om privata och offentliga nycklar också ska raderas.
+    Klicka på kugghjulet till höger och välj **Modify Authentication Information**. Här kan du ändra dina inloggningsuppgifter.
 
-    ![windscribe delete](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe10.png){class="glboxshadow"}
+    ![windscribe edit credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe7.png){class="glboxshadow"}
+
+8. Logga ut
+
+    Klicka på kugghjulet till höger och välj **Logout**. Du loggas då ut från ditt konto hos Windscribe.
+
+    ![windscribe logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_windscribe/windscribe8.png){class="glboxshadow"}
 
 ## Set Up X-VPN {#set-up-x-vpn}
 
@@ -523,7 +577,7 @@ In the web Admin Panel, go to **VPN** -> **WireGuard Client** -> **Windscribe**.
 
     ![xvpn generate token](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_xvpn/xvpn3.png){class="glboxshadow"}
 
-2. Logga in, öppna **VPN** -> **VPN Client Profile** och klicka på **X-VPN**.
+2. Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **WireGuard** uppe till höger. Klicka sedan på **X-VPN**.
 
     ![xvpn enter token](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_xvpn/xvpn4.png){class="glboxshadow"}
 
@@ -541,7 +595,7 @@ In the web Admin Panel, go to **VPN** -> **WireGuard Client** -> **Windscribe**.
 
 4. Start a connection.
 
-    Välj server och klicka på ikonen med tre punkter för att ansluta.
+    Klicka på de tre punkterna bredvid önskad server och välj **Start** för att ansluta.
 
     ![xvpn start](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_xvpn/xvpn8.png){class="glboxshadow"}
 
@@ -587,7 +641,7 @@ In the web Admin Panel, go to **VPN** -> **WireGuard Client** -> **Windscribe**.
 
 För andra leverantörer hämtar du en fil och följer stegen. Se [denna guide](../tutorials/how_to_get_configuration_files_from_wireguard_service_providers.md) eller kontakta supporten.
 
-In the web Admin Panel, go to **VPN** -> **WireGuard Client**.
+Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **WireGuard** uppe till höger. v4.7 / v4.8: **VPN** -> **WireGuard Client**
 
 1. Click **Add Manually**.
 

@@ -88,7 +88,11 @@ In dit scenario worden twee GL.iNet-routers gebruikt om via het AmneziaWG-protoc
 
 3. Upload het configuratiebestand.
 
-    Ga in de linkerzijbalk naar **VPN** > **WireGuard Client**. Voeg een nieuwe groep toe en geef deze een herkenbare naam, bijvoorbeeld Home Router.
+    Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **WireGuard**. Klik vervolgens op **Add Manually**.
+
+    ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/add-manually.png){class="glboxshadow"}
+
+    Links in de zijbalk verschijnt een nieuwe groep. Je kunt die een herkenbare naam geven (bijvoorbeeld Home Router).
 
     ![client add a group](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/client_add_group.png){class="glboxshadow"}
 
@@ -168,7 +172,11 @@ We gebruiken StarVPN als voorbeeld.
 
 3. Upload het configuratiebestand.
 
-    Ga in de linkerzijbalk naar **VPN** > **WireGuard Client**. Voeg een nieuwe groep toe en geef deze een herkenbare naam, bijvoorbeeld AmneziaVPN.
+    Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **WireGuard**. Klik vervolgens op **Add Manually**.
+
+    ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/add-manually.png){class="glboxshadow"}
+
+    Links in de zijbalk verschijnt een nieuwe groep. Je kunt die een herkenbare naam geven (bijvoorbeeld AmneziaVPN).
 
     ![client amnezia add a group](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/client_amnezia_add_group.png){class="glboxshadow"}
 

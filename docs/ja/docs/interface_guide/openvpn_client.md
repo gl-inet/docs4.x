@@ -16,7 +16,7 @@ OpenVPN クライアントは、Web 管理パネルまたは [モバイルアプ
 
 ---
 
-Web 管理パネルで **VPN** -> **OpenVPN Client** を開きます。
+Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**OpenVPN**タブを選択します。ファームウェアv4.8以前では、**VPN** -> **OpenVPN Client**に移動します。
 
 NordVPN を契約している場合は **NordVPN** をクリックしてログインします。それ以外の場合は **Add Manually** をクリックして OpenVPN 設定ファイルをアップロードします。
 
@@ -40,13 +40,13 @@ GL.iNet ルーターの管理パネルには NordVPN のクイック設定が統
 
     ![nordvpn service credential](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nord_service_credentials.jpg){class="glboxshadow"}
 
-2. ルーターの Web 管理パネルにログインし、**VPN** -> **OpenVPN Client** -> **NordVPN** を開きます。
+2. ファームウェアv4.9以降：Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**OpenVPN**タブを選択します。ファームウェアv4.8以前では、**VPN** -> **OpenVPN Client**に移動します。次に**NordVPN**をクリックします。
 
     手順 1 で取得した **service credentials** を入力し（Nord アカウントのメールアドレス/パスワードでは **ありません**）、**Save and Continue** をクリックします。
 
     ![input nordvpn service credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn1.png){class="glboxshadow"}
 
-3. プロトコル、各ロケーションの最大サーバー数、ロケーションを選択し、**Apply** をクリックします。
+3. プロトコル、場所ごとの最大サーバー数、場所を選択します。**Show only selected item**で選択内容を確認できます。次に**Apply**をクリックします。
 
     ![select nordvpn servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn2.png){class="glboxshadow"}
 
@@ -70,19 +70,29 @@ GL.iNet ルーターの管理パネルには NordVPN のクイック設定が統
 
     **Update Servers** をクリックすると、最新の利用可能サーバー一覧を取得でき、サーバーメンテナンスや停止による接続失敗を避けやすくなります。
 
-    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn7.png){class="glboxshadow"}
+    ![nordvpn update servers](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn6.png){class="glboxshadow"}
 
-7. 認証情報を編集します。
+7. 構成の削除
 
-    歯車アイコンをクリックしてログイン認証情報を編集します。
+    右側の歯車アイコンをクリックし、**Delete Configurations**を選択します。削除する構成ファイルを個別に、またはすべて選択し、**Delete**をクリックします。
 
-    ![nordvpn edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8.png){class="glboxshadow"}
+    ![nordvpn delete all](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn7.png){class="glboxshadow"}
 
-8. すべてのファイルを削除します。
+8. 認証情報の変更
 
-    **Delete All** をクリックすると、すべての設定ファイルをワンクリックで削除できます。
+    右側の歯車アイコンをクリックし、**Modify Authentication Information**を選択します。
 
-    ![nordvpn delete all](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn9.png){class="glboxshadow"}
+    ![nordvpn edit credentials 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-1.png){class="glboxshadow"}
+
+    ここでNordVPNのサービス認証情報を変更できます。
+
+    ![nordvpn edit credentials 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/nordvpn8-2.png){class="glboxshadow"}
+
+9. ログアウト
+
+    右側の歯車アイコンをクリックし、**Logout**を選択します。これでNordVPNアカウントからログアウトします。
+
+    ![logout](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/logout.png){class="glboxshadow"}
 
 ## OpenVPN クライアントを手動で設定する（その他のプロバイダー向け） {#set-up-openvpn-client-manually-for-other-providers}
 
@@ -90,9 +100,9 @@ GL.iNet ルーターの管理パネルには NordVPN のクイック設定が統
 
 以下では [PIA (Private Internet Access)](https://privateinternetaccess.com/offer/GLiNET_71dx4t8bl){target="_blank"} を例に説明します。
 
-1. Private Internet Access の公式サイトから設定ファイルをダウンロードします。
+1. PIA の公式サイトから設定ファイルをダウンロードします。
 
-2. ルーターの Web 管理パネルにログインし、**VPN** -> **OpenVPN Client** を開いて **Add Manually** をクリックします。
+2. ファームウェアv4.9以降：Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**OpenVPN**タブを選択します。ファームウェアv4.8以前では、**VPN** -> **OpenVPN Client**に移動します。次に**Add Manually**をクリックします。
 
     ![add manually](https://static.gl-inet.com/docs/router/en/4/interface_guide/openvpn_client/manual1.png){class="glboxshadow"}
 

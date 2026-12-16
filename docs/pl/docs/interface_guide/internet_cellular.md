@@ -197,7 +197,11 @@ Poniższe kroki dotyczą modeli bez wbudowanego gniazda karty SIM, ale wyposażo
 
 Jako przykład użyjemy **GL-MT3000 (Beryl AX)** z zewnętrznym modemem USB **SIMPoYo uFi**.
 
-Zalecamy najpierw wyłączyć router, włożyć wcześniej aktywowaną kartę SIM do modemu USB, podłączyć modem do portu USB routera, a następnie włączyć router. Jeśli podłączysz modem USB po uruchomieniu routera, panel administracyjny WWW może nie odświeżyć się automatycznie. W takim przypadku odśwież stronę lub uruchom router ponownie.
+**Zanim zaczniesz**:
+
+1. Użyj zasilacza dołączonego do routera, jeśli jest w zestawie. W przeciwnym razie użyj zasilacza o napięciu zgodnym z napięciem wejściowym routera i prądzie znamionowym co najmniej równym wymaganemu. W przypadku cylindrycznego wtyku DC muszą się też zgadzać wymiary i polaryzacja. W przeciwnym razie port USB może nie zapewnić wystarczającego zasilania. Połączenie przez modem USB może się nie powieść lub być niestabilne.
+
+2. Zalecamy najpierw wyłączyć router, włożyć wcześniej aktywowaną kartę SIM do modemu USB, podłączyć modem do portu USB routera, a następnie włączyć router. Jeśli podłączysz modem USB po uruchomieniu routera, panel administracyjny WWW może nie odświeżyć się automatycznie. W takim przypadku odśwież stronę lub uruchom router ponownie.
 
 ### Szybka konfiguracja {#quick-setup}
 

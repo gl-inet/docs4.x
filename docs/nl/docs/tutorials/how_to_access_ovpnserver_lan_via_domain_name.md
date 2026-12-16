@@ -70,7 +70,7 @@ Klik op de pagina **OpenVPN Server** rechtsboven op **Start** om de server te st
 
 ### 5. De VPN-configuratie uploaden {#5-upload-vpn-configuration}
 
-Meld je aan bij het webbeheerpaneel van je VPN-clientrouter, ga naar **VPN** -> **OpenVPN Client** en klik op **Add Manually**.
+Meld je aan bij het webbeheerpaneel van je VPN-client. Vanaf firmware v4.9: Ga in het webbeheerpaneel naar **VPN** -> **VPN Client Profile** en selecteer rechtsboven het tabblad **OpenVPN**. Ga bij firmware v4.8 en eerder naar **VPN** -> **OpenVPN Client**. Klik vervolgens op **Add Manually**.
 
 ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/access_ovpnserver_lan_via_domain_names/ovpnclient_upload1.png){class="glboxshadow"}
 

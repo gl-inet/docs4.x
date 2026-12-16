@@ -182,7 +182,7 @@
 
 ### Додавання конфігурації {#add-the-configuration}
 
-У вебпанелі адміністрування GL-MT3000 відкрийте **VPN** -> **WireGuard Client** і натисніть **Add Manually**.
+GL-MT3000: У вебпанелі адміністратора перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **WireGuard** у верхньому правому куті. У прошивці v4.8 і попередніх версіях перейдіть до **VPN** -> **WireGuard Client**. Потім натисніть **Add Manually**.
 
 ![Додавання клієнта WireGuard](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-1.png){class="glboxshadow"}
 
@@ -198,9 +198,9 @@
 
 ![Ручне додавання конфігурації](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-4.png){class="glboxshadow"}
 
-![Текст конфігурації WireGuard](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-5.jpg){class="glboxshadow"}
+![addwgclient5](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-5.png){class="glboxshadow" width=570}
 
-Після успішного завантаження файл з’явиться на сторінці WireGuard Client.
+Після завантаження файл конфігурації з’явиться на сторінці.
 
 ![Завантажений профіль WireGuard](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-6.png){class="glboxshadow"}
 
@@ -216,12 +216,12 @@
 
 Відкрийте **VPN Dashboard**. Відобразиться підключення клієнта до сервера з домашньою публічною IP-адресою. Вигляд сторінки може відрізнятися залежно від прошивки.
 
-![Стан клієнта VPN](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgclientup.jpg){class="glboxshadow"}
+![clientup](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgclientup.png){class="glboxshadow"}
 
 Поверніться у вебпанель адміністрування GL-MT6000 (сервера WireGuard) та відкрийте **VPN** -> **WireGuard Server**. У прошивці v4.7 і попередніх версіях відкрийте **VPN** -> **VPN Dashboard**. Відобразиться стан з’єднання, який підтверджує підключення клієнта.
 
 ![Стан сервера VPN](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgservercon-4.8.png){class="glboxshadow"}
-<small>(Сторінка WireGuard Server у FW v4.8)</small>
+<small>(Сторінка WireGuard Server у FW v4.8 і новіших версій)</small>
 
 ![Стан сервера VPN](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgservercon-4.7.jpg){class="glboxshadow"}
 <small>(VPN Dashboard у FW v4.7 і попередніх версіях)</small>

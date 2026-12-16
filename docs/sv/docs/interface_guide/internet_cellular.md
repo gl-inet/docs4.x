@@ -197,7 +197,11 @@ Följande steg gäller modeller utan inbyggd SIM-kortplats men med USB-port för
 
 **GL-MT3000 (Beryl AX)** med det externa USB-modemet **SIMPoYo uFi** används som exempel.
 
-Stäng av routern, sätt ett föraktiverat SIM-kort i USB-modemet, anslut modemet till USB-porten och slå på routern. Om modemet ansluts efter start kanske webbadministrationspanelen inte uppdateras automatiskt. Uppdatera sidan eller starta om routern.
+**Innan du börjar**:
+
+1. Använd nätadaptern som medföljer routern om en sådan ingår. Använd annars en adapter med samma spänning som routerns angivna ingångsspänning och minst den strömstyrka som krävs. För en rund DC-kontakt måste även storlek och polaritet stämma. Annars kanske USB-porten inte kan leverera tillräckligt med ström. Anslutningen via USB-modemet kan då misslyckas eller bli instabil.
+
+2. Stäng av routern, sätt ett föraktiverat SIM-kort i USB-modemet, anslut modemet till USB-porten och slå på routern. Om modemet ansluts efter start kanske webbadministrationspanelen inte uppdateras automatiskt. Uppdatera sidan eller starta om routern.
 
 ### Quick Setup {#quick-setup}
 

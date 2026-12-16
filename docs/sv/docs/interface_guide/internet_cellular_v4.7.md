@@ -33,9 +33,11 @@ Följande steg gäller modeller med inbyggt mobilmodem och en SIM-kortplats, til
 
 **GL-AXT1800 (Slate AX)** med externt USB-modem används som exempel.
 
-Stäng först av routern. Sätt ett föraktiverat SIM-kort i USB-modemet, anslut modemet till routerns USB-port och slå på routern.
+**Innan du börjar**:
 
-Om USB-modemet ansluts efter start kanske webbadministrationspanelen inte uppdateras automatiskt. Uppdatera sidan eller starta om routern.
+1. Använd nätadaptern som medföljer routern om en sådan ingår. Använd annars en adapter med samma spänning som routerns angivna ingångsspänning och minst den strömstyrka som krävs. För en rund DC-kontakt måste även storlek och polaritet stämma. Annars kanske USB-porten inte kan leverera tillräckligt med ström. Anslutningen via USB-modemet kan då misslyckas eller bli instabil.
+
+2. Stäng av routern, sätt ett föraktiverat SIM-kort i USB-modemet, anslut modemet till USB-porten och slå på routern. Om modemet ansluts efter start kanske webbadministrationspanelen inte uppdateras automatiskt. Uppdatera sidan eller starta om routern.
 
 ### Auto Setup {#auto-setup}
 

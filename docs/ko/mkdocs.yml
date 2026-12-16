@@ -53,6 +53,7 @@ plugins:
         'interface_guide/firmware_upgrade.md': 'interface_guide/upgrade.md'
         'tutorials/firmware_upgrade.md': 'interface_guide/upgrade.md'
         'tutorials/log.md': 'interface_guide/log.md'
+        'tutorials/adguardhome.md': 'interface_guide/adguardhome.md'
         'tutorials/scheduled_tasks.md': 'interface_guide/scheduled_tasks.md'
         'tutorials/toggle_button_settings.md': 'interface_guide/toggle_button_settings.md'
 
@@ -180,6 +181,9 @@ nav:
       - 네트워크 품질: interface_guide/network_quality.md
       - 플러그인: interface_guide/plugins.md
       - 보안: interface_guide/security.md
+      - ACL: interface_guide/acl.md
+      - 보안 검사: interface_guide/security_scan.md
+      - AdGuard Home: interface_guide/adguardhome.md
       - 업그레이드: interface_guide/upgrade.md
       - 예약 작업: interface_guide/scheduled_tasks.md
       - 디스플레이 관리: interface_guide/display_management.md
@@ -197,3 +201,4 @@ nav:
       - Wi-Fi 커버리지와 액세스 포인트 및 송신 출력 이해하기: tutorials/understanding_wifi_coverage_access_points_and_transmit_power.md
       - 라우터 펌웨어 수동 업그레이드 또는 다운그레이드: tutorials/how_to_upgrade_downgrade_router.md
       - 모바일 앱 로그 확인: tutorials/how_to_retrieve_the_mobile_app_log.md
+      - 클라이언트 기기 차단: tutorials/how_to_block_client_devices.md

@@ -99,7 +99,7 @@ Gå till **VPN** -> **VPN Client Profile** i webbadministrationspanelen och väl
 
 [Official Website](https://hide.me/en/){target="_blank"}
 
-Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **WireGuard** uppe till höger. Klicka sedan på **Hide.me**.
+Gå till **VPN** -> **VPN Client Profile** i webbadministrationspanelen och välj fliken **WireGuard** uppe till höger. Klicka sedan på **Hide.me**.
 
 1. Ange Hide.me **Username** och **Password** och klicka på **Save and Continue**. Konfigurationsfiler skapas för varje server.
 

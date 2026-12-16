@@ -138,7 +138,7 @@ Kaskadowanie VPN jest często określane jako „podwójny VPN" w niektórych ko
 
         ![4.9 vpn dashboard](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9-vpn-dashboard.png){class="glboxshadow"}
 
-    Aktywuj nowy tunel na stronie VPN Dashboard. Po nawiązaniu połączenia ruch pasujący do reguły będzie przechodził przez zewnętrzną usługę VPN.
+    Jeśli utworzono nowy tunel VPN, aktywuj go na stronie VPN Dashboard. Po nawiązaniu połączenia ruch pasujący do reguły będzie przechodził przez zewnętrzną usługę VPN.
 
     **Uwaga**: Jeśli działa kilka tuneli, nadaj temu tunelowi wyższy priorytet niż pozostałym tunelom z nakładającymi się regułami.
 

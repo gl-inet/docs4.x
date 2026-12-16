@@ -138,7 +138,7 @@ VPN Cascading wordt soms "Double VPN" genoemd, maar de werking op GL.iNet-router
 
         ![4.9 vpn dashboard](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9-vpn-dashboard.png){class="glboxshadow"}
 
-    Activeer de nieuwe tunnel in het VPN Dashboard. Na verbinding gaat verkeer dat aan de regel voldoet via de externe VPN-dienst.
+    Als je een nieuwe VPN-tunnel hebt gemaakt, activeer je deze in het VPN Dashboard. Na verbinding gaat verkeer dat aan de regel voldoet via de externe VPN-dienst.
 
     **Opmerking**: Geef deze tunnel bij meerdere actieve tunnels een hogere prioriteit dan andere tunnels met overlappende regels.
 

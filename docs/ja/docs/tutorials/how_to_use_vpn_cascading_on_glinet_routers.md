@@ -138,7 +138,7 @@ VPN Cascading は、一部の文脈では「Double VPN」とも呼ばれます�
 
         ![4.9 vpn dashboard](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9-vpn-dashboard.png){class="glboxshadow"}
 
-    新しいトンネルをVPN Dashboardで有効にします。接続後、ルールに一致するトラフィックはサードパーティのVPNサービスを経由します。
+    新しいVPNトンネルを作成した場合は、VPN Dashboardでそのトンネルを有効にします。接続後、ルールに一致するトラフィックはサードパーティのVPNサービスを経由します。
 
     **注意**: 複数のトンネルが有効な場合は、ルールが重複する他のトンネルよりもこのトンネルの優先順位を高くしてください。
 

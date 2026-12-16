@@ -16,7 +16,7 @@ Konfigurera via webbadministrationspanelen eller [mobilappen](../faq/mobile_app.
 
 ---
 
-Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **OpenVPN** uppe till höger. För firmware v4.8 och tidigare går du till **VPN** -> **OpenVPN Client**.
+Gå till **VPN** -> **VPN Client Profile** i webbadministrationspanelen och välj fliken **OpenVPN** uppe till höger. För firmware v4.8 och tidigare går du till **VPN** -> **OpenVPN Client**.
 
 Med NordVPN klickar du på **NordVPN** och loggar in. Annars klickar du på **Add Manually** och laddar upp filer.
 

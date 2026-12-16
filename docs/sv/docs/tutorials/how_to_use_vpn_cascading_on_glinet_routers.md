@@ -132,7 +132,7 @@ VPN Cascading kallas ofta "Double VPN", men funktionen kan skilja sig något på
 
         ![4.9 vpn dashboard](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9-vpn-dashboard.png){class="glboxshadow"}
 
-    Aktivera den nya tunneln på VPN Dashboard. När anslutningen är klar går trafik som matchar regeln via VPN-tjänsten från tredje part.
+    Om du har skapat en ny VPN-tunnel aktiverar du den på VPN Dashboard. När anslutningen är klar går trafik som matchar regeln via VPN-tjänsten från tredje part.
 
     **Obs**: Om flera tunnlar är aktiva måste den här tunneln ha högre prioritet än andra tunnlar med överlappande regler.
 

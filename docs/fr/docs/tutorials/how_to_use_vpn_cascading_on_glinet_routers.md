@@ -138,7 +138,7 @@ Le VPN Cascading est parfois appelé « Double VPN » dans certains contextes, m
 
         ![4.9 vpn dashboard](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9-vpn-dashboard.png){class="glboxshadow"}
 
-    Activez le nouveau tunnel dans VPN Dashboard. Une fois la connexion établie, le trafic correspondant à sa règle passe par le service VPN tiers.
+    Si vous avez créé un nouveau tunnel VPN, activez-le dans VPN Dashboard. Une fois la connexion établie, le trafic correspondant à sa règle passe par le service VPN tiers.
 
     **Remarque** : Si plusieurs tunnels sont actifs, ce tunnel doit être prioritaire sur les autres tunnels dont les règles se chevauchent avec la sienne.
 

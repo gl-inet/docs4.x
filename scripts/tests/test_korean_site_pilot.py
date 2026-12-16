@@ -32,6 +32,9 @@ PAGES = ("index.md", "faq/first_time_setup.md", "faq/openvpn_tcp_udp.md",
          "interface_guide/network_mode.md", "interface_guide/mesh.md",
          "interface_guide/nat_settings.md", "interface_guide/upnp.md",
          "interface_guide/igmp_snooping.md", "interface_guide/network_quality.md",
+         "interface_guide/upgrade.md", "interface_guide/log.md",
+         "tutorials/how_to_upgrade_downgrade_router.md",
+         "tutorials/how_to_retrieve_the_mobile_app_log.md",
          "tutorials/understanding_wifi_coverage_access_points_and_transmit_power.md",
          "tutorials/wireguard_server_access_to_client_lan_side.md",
          "faq/led.md", "faq/upgrade_uboot_version.md",
@@ -132,6 +135,8 @@ class KoreanSitePilotTests(unittest.TestCase):
                     "interface_guide/network_acceleration.md", "interface_guide/plugins.md",
                     "interface_guide/nat_settings.md", "interface_guide/network_quality.md",
                     "interface_guide/igmp_snooping.md",
+                    "interface_guide/upgrade.md", "interface_guide/log.md",
+                    "tutorials/how_to_retrieve_the_mobile_app_log.md",
                     "tutorials/how_to_enable_openvpn_tap_s2s_mode_on_glinet_routers.md",
                     "tutorials/how_to_configure_domain_and_ip_filtering_rules_for_glinet_routers_via_an_online_text_file.md"):
             for root in (ROOT / "docs/en/docs", KOREAN / "docs"):
@@ -192,6 +197,28 @@ class KoreanSitePilotTests(unittest.TestCase):
         upnp = (KOREAN / "docs/interface_guide/upnp.md").read_text(encoding="utf-8")
         self.assertIn("](./port_forwarding.md)", upnp)
         self.assertIn("](./port_forwarding.md#dmz)", upnp)
+
+    def test_upgrade_and_logs_keep_source_structure_and_recovery_link(self):
+        for rel in ("interface_guide/upgrade.md", "interface_guide/log.md",
+                    "tutorials/how_to_upgrade_downgrade_router.md",
+                    "tutorials/how_to_retrieve_the_mobile_app_log.md"):
+            def tokens(root):
+                text = (root / rel).read_text(encoding="utf-8")
+                return (sorted(match.group(1) for pattern in i18n_check.LINK_RES
+                               for match in pattern.finditer(text)),
+                        re.findall(r"\{#([^}]+)\}", text),
+                        re.findall(r"`([^`]+)`", text),
+                        re.findall(r"v\d+(?:\.[\dx]+)*", text),
+                        re.findall(r"(?m)^\s*!!!\s+(\w+)", text))
+            self.assertEqual(tokens(ROOT / "docs/en/docs"), tokens(KOREAN / "docs"), rel)
+        upgrade = (KOREAN / "docs/interface_guide/upgrade.md").read_text(encoding="utf-8")
+        self.assertIn('{class="glboxshadow" width="360"}', upgrade)
+        self.assertIn('{class="glboxshadow" width=700}', upgrade)
+        tutorial = (KOREAN / "docs/tutorials/how_to_upgrade_downgrade_router.md").read_text(encoding="utf-8")
+        self.assertIn("](../faq/debrick.md)", tutorial)
+        app = (KOREAN / "docs/tutorials/how_to_retrieve_the_mobile_app_log.md").read_text(encoding="utf-8")
+        for label in ("APP LOG(BETA)", "**Enable**", "**Show Log-Window**", "**L**"):
+            self.assertIn(label, app)
 
     def test_client_management_prerequisites_keep_source_invariants(self):
         for rel in ("interface_guide/clients.md", "interface_guide/network_acceleration.md",

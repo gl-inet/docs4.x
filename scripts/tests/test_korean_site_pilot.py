@@ -144,6 +144,20 @@ class KoreanSitePilotTests(unittest.TestCase):
             self.assertTrue(source, rel)
             self.assertEqual(source, relative_links(KOREAN / "docs"), rel)
 
+    def test_recovery_entry_points_stay_local(self):
+        setup = (KOREAN / "docs/faq/first_time_setup.md").read_text(encoding="utf-8")
+        self.assertEqual(2, setup.count("](cannot_access_web_admin_panel.md)"))
+        self.assertNotIn("https://docs.gl-inet.com/router/en/4/faq/cannot_access_web_admin_panel/", setup)
+        home = Links()
+        home.feed((KOREAN / "overrides/home.html").read_text(encoding="utf-8"))
+        self.assertIn("faq/debrick/", home.hrefs)
+        self.assertNotIn("https://docs.gl-inet.com/router/en/4/faq/debrick/", home.hrefs)
+        reset = (KOREAN / "docs/faq/repair_network_or_reset_firmware.md").read_text(encoding="utf-8")
+        recovery = (KOREAN / "docs/faq/debrick.md").read_text(encoding="utf-8")
+        self.assertIn("U-Boot 복구 모드", reset)
+        self.assertIn("U-Boot 복구 모드", recovery)
+        self.assertNotIn("U-Boot 안전 모드", reset)
+
     def test_reset_video_attributes_match_source_and_titles_are_localized(self):
         class Frames(HTMLParser):
             def __init__(self):

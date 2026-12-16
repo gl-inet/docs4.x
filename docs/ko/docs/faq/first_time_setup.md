@@ -44,7 +44,7 @@ GL.iNet 라우터의 최초 설정 방법은 대부분 비슷합니다. 대부�
 
 3. **웹 관리 패널에 로그인하기**
 
-    웹 브라우저를 열고(호환성을 위해 Chrome, Edge, Safari를 권장합니다) [http://192.168.8.1](http://192.168.8.1)에 접속하세요. GL.iNet 로그인 페이지로 이동합니다. 웹 관리 패널에 접속할 수 없으면 [여기](https://docs.gl-inet.com/router/en/4/faq/cannot_access_web_admin_panel/)에서 문제 해결 방법을 확인하세요.
+    웹 브라우저를 열고(호환성을 위해 Chrome, Edge, Safari를 권장합니다) [http://192.168.8.1](http://192.168.8.1)에 접속하세요. GL.iNet 로그인 페이지로 이동합니다. 웹 관리 패널에 접속할 수 없으면 [여기](cannot_access_web_admin_panel.md)에서 문제 해결 방법을 확인하세요.
 
     관리자 비밀번호를 설정한 다음 **Next**를 클릭하세요.
 
@@ -83,7 +83,7 @@ GL.iNet 라우터의 최초 설정 방법은 대부분 비슷합니다. 대부�
 
 3. **웹 관리 패널에 로그인하기**
 
-    웹 브라우저를 열고(호환성을 위해 Chrome, Edge, Safari를 권장합니다) [http://192.168.8.1](http://192.168.8.1)에 접속하세요. GL.iNet 로그인 페이지로 이동합니다. 웹 관리 패널에 접속할 수 없으면 [여기](https://docs.gl-inet.com/router/en/4/faq/cannot_access_web_admin_panel/)에서 문제 해결 방법을 확인하세요.
+    웹 브라우저를 열고(호환성을 위해 Chrome, Edge, Safari를 권장합니다) [http://192.168.8.1](http://192.168.8.1)에 접속하세요. GL.iNet 로그인 페이지로 이동합니다. 웹 관리 패널에 접속할 수 없으면 [여기](cannot_access_web_admin_panel.md)에서 문제 해결 방법을 확인하세요.
 
     관리자 비밀번호를 설정한 다음 **Next**를 클릭하세요.
 

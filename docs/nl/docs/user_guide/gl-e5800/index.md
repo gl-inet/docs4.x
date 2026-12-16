@@ -84,7 +84,7 @@ Scrol of veeg horizontaal om de schermen te bekijken. Volg de instructies op het
 
 <figure markdown="1">
 
-![set passcode](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_passcode.png){width="200"}
+![Toegangscode instellen](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_passcode.png){width="200"}
 
 <figcaption>Stel voor extra privacy en beveiliging een toegangscode in voor het aanraakscherm van de Mudi 7.</figcaption>
 </figure>

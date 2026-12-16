@@ -84,7 +84,7 @@ Rulla eller svep i sidled för att se pekskärmens olika vyer. Följ anvisningar
 
 <figure markdown="1">
 
-![set passcode](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_passcode.png){width="200"}
+![Ange lösenkod](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_passcode.png){width="200"}
 
 <figcaption>Ställ in en kod för pekskärmen på Mudi 7 för ökad integritet och säkerhet.</figcaption>
 </figure>

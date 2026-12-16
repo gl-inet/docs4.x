@@ -84,7 +84,7 @@ Mudi 7 — це портативний дорожній маршрутизато
 
 <figure markdown="1">
 
-![set passcode](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_passcode.png){width="200"}
+![Налаштування коду доступу](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_passcode.png){width="200"}
 
 <figcaption>Для захисту даних установіть код доступу до сенсорного екрана Mudi 7.</figcaption>
 </figure>

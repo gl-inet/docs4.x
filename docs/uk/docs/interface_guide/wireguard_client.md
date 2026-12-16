@@ -87,7 +87,7 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
     Натисніть значок шестірні праворуч і виберіть **Modify Authentication Information**. Тут можна змінити дані для входу.
 
-    ![azirevpn edit credentials](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn6.png){class="glboxshadow"}
+    ![Зміна облікових даних AzireVPN](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_client/set_up_azirevpn/azirevpn6.png){class="glboxshadow"}
 
 7. Вихід з облікового запису
 

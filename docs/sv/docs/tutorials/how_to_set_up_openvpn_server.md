@@ -124,7 +124,7 @@ Du behöver en OpenVPN-klient för att ansluta till OpenVPN-servern. Konfigurera
 
     2. Ange IP-adressen för Beryl AX (t.ex. 192.168.8.1) i webbläsarens adressfält på datorn och logga in med administratörslösenordet.
 
-    3. Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **OpenVPN** uppe till höger. För firmware v4.8 och tidigare går du till **VPN** -> **OpenVPN Client**. Klicka sedan på **Add Manually**.
+    3. Gå till **VPN** -> **VPN Client Profile** i webbadministrationspanelen och välj fliken **OpenVPN** uppe till höger. För firmware v4.8 och tidigare går du till **VPN** -> **OpenVPN Client**. Klicka sedan på **Add Manually**.
 
         ![click add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_openvpn_server/ovpnclient_upload1.png){class="glboxshadow"}
 

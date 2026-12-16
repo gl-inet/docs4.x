@@ -47,7 +47,7 @@ Videon visar AzireVPN-konfiguration via webbadministrationspanelen eller mobilap
 
 Or follow the steps below to set up AzireVPN via web Admin Panel.
 
-Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **WireGuard** uppe till höger. Klicka sedan på **AzireVPN**.
+Gå till **VPN** -> **VPN Client Profile** i webbadministrationspanelen och välj fliken **WireGuard** uppe till höger. Klicka sedan på **AzireVPN**.
 
 1. Ange AzireVPN **Username** och **Password** och klicka på **Save and Continue**. Konfigurationsfiler skapas för varje server.
 

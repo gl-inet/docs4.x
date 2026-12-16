@@ -43,6 +43,8 @@ plugins:
         'tutorials/cannot_access_web_admin_panel.md': 'faq/cannot_access_web_admin_panel.md'
         'tutorials/debrick.md': 'faq/debrick.md'
         'tutorials/repair_network_or_reset_firmware.md': 'faq/repair_network_or_reset_firmware.md'
+        'tutorials/firewall.md': 'interface_guide/firewall.md'
+        'tutorials/ipv6.md': 'interface_guide/ipv6.md'
 
 hooks:
   - ../../scripts/alternate_links.py
@@ -155,6 +157,9 @@ nav:
       - 시간대: interface_guide/time_zone.md
       - WireGuard 서버: interface_guide/wireguard_server.md
       - 네트워크 스토리지: interface_guide/network_storage.md
+      - 방화벽: interface_guide/firewall.md
+      - 포트 포워딩: interface_guide/port_forwarding.md
+      - IPv6: interface_guide/ipv6.md
       - 보안: interface_guide/security.md
       - 펌웨어 초기화: interface_guide/reset_firmware.md
       - 고급 설정: interface_guide/advanced_settings.md

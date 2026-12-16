@@ -25,6 +25,8 @@ PAGES = ("index.md", "faq/first_time_setup.md", "faq/openvpn_tcp_udp.md",
          "tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address.md",
          "tutorials/how_to_set_up_port_forwarding.md", "faq/mobile_app.md",
          "interface_guide/security.md", "interface_guide/advanced_settings.md",
+         "interface_guide/firewall.md", "interface_guide/port_forwarding.md",
+         "interface_guide/ipv6.md",
          "tutorials/wireguard_server_access_to_client_lan_side.md",
          "faq/led.md", "faq/upgrade_uboot_version.md",
          "faq/debrick.md", "faq/repair_network_or_reset_firmware.md",
@@ -143,6 +145,28 @@ class KoreanSitePilotTests(unittest.TestCase):
             source = relative_links(ROOT / "docs/en/docs")
             self.assertTrue(source, rel)
             self.assertEqual(source, relative_links(KOREAN / "docs"), rel)
+
+    def test_network_batch_links_match_source_and_use_existing_targets(self):
+        for rel in ("interface_guide/firewall.md", "interface_guide/port_forwarding.md",
+                    "interface_guide/ipv6.md"):
+            def urls(root):
+                text = (root / rel).read_text(encoding="utf-8")
+                return sorted(match.group(1) for pattern in i18n_check.LINK_RES
+                              for match in pattern.finditer(text))
+            self.assertEqual(urls(ROOT / "docs/en/docs"), urls(KOREAN / "docs"), rel)
+        entries = (
+            ("interface_guide/wireguard_server.md", "ipv6.md", "ipv6"),
+            ("tutorials/how_to_set_up_port_forwarding.md",
+             "../interface_guide/port_forwarding.md", "port_forwarding"),
+            ("tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address.md",
+             "../interface_guide/port_forwarding.md", "port_forwarding"),
+        )
+        for rel, target, slug in entries:
+            text = (KOREAN / "docs" / rel).read_text(encoding="utf-8")
+            self.assertIn("](" + target + ")", text)
+            self.assertNotIn("https://docs.gl-inet.com/router/en/4/interface_guide/" + slug + "/", text)
+        port = (KOREAN / "docs/interface_guide/port_forwarding.md").read_text(encoding="utf-8")
+        self.assertIn("{#port-forwarding_1}", port)
 
     def test_recovery_entry_points_stay_local(self):
         setup = (KOREAN / "docs/faq/first_time_setup.md").read_text(encoding="utf-8")

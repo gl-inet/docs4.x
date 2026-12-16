@@ -295,13 +295,19 @@ Haga clic en el icono de engranaje de la esquina superior derecha y seleccione *
 
 Aunque los routers no celulares no disponen de un módem celular integrado, puede conectar un dongle USB externo (no incluido) a su puerto USB para obtener conectividad celular.
 
-Los distintos dongles o módems USB pueden funcionar en modos diferentes: modo de módem USB estándar o modo host-less.
+**Antes de empezar**:
 
-- **Modo de módem USB estándar**: En este modo, el router actúa como host USB y el dongle funciona como módem USB esclavo. Al exponer interfaces de comandos (AT/QMI/MBIM) y un puerto Ethernet USB virtual, el dongle puede gestionarse mediante la WAN Cellular nativa del router. El router puede leer métricas celulares de bajo nivel, como ICCID, intensidad de la señal y banda, y el usuario configura los ajustes de la SIM directamente desde la interfaz web del router.
+1. Use el adaptador de corriente incluido con el router, si se suministra. De lo contrario, utilice uno con la tensión de entrada especificada para el router y una corriente nominal igual o superior a la requerida. Si el conector de CC es cilíndrico, también deben coincidir el tamaño y la polaridad. De lo contrario, el puerto USB podría no suministrar suficiente energía. La conexión del módem USB podría fallar o volverse inestable.
 
-- **Modo host-less**: En este modo, el dongle establece internamente la conexión celular y expone una interfaz Ethernet USB virtual al router. El router lo reconoce como una WAN mediante tethering, no como un módem controlable, por lo que la conexión se establece a través de la interfaz Tethering en lugar de Cellular. El router no dispone de métricas celulares de bajo nivel y toda la configuración relacionada con el APN y la SIM debe realizarse mediante la interfaz web integrada del dongle.
+2. Recomendamos apagar primero el router, insertar una SIM previamente activada en el módem USB, conectar el módem al puerto USB del router y, a continuación, encender el router. Si conecta el módem USB después de que el router haya arrancado, es posible que el panel web de administración no se actualice automáticamente. En ese caso, actualice la página o reinicie el router.
 
-Consulte el apartado correspondiente según el modo de funcionamiento del dongle USB.
+3. Los distintos dongles o módems USB pueden funcionar en modos diferentes: modo de módem USB estándar o modo host-less.
+
+    - **Modo de módem USB estándar**: En este modo, el router actúa como host USB y el dongle funciona como módem USB esclavo. Al exponer interfaces de comandos (AT/QMI/MBIM) y un puerto Ethernet USB virtual, el dongle puede gestionarse mediante la WAN Cellular nativa del router. El router puede leer métricas celulares de bajo nivel, como ICCID, intensidad de la señal y banda, y el usuario configura los ajustes de la SIM directamente desde la interfaz web del router.
+
+    - **Modo host-less**: En este modo, el dongle establece internamente la conexión celular y expone una interfaz Ethernet USB virtual al router. El router lo reconoce como una WAN mediante tethering, no como un módem controlable, por lo que la conexión se establece a través de la interfaz Tethering en lugar de Cellular. El router no dispone de métricas celulares de bajo nivel y toda la configuración relacionada con el APN y la SIM debe realizarse mediante la interfaz web integrada del dongle.
+
+    Consulte el apartado correspondiente según el modo de funcionamiento del dongle USB.
 
 ### Módem USB estándar {#standard-usb-modem}
 

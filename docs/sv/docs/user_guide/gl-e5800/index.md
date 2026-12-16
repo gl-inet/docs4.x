@@ -56,39 +56,127 @@ Håll Power-knappen intryckt i **3 sekunder** eller anslut en nätadapter.
 
 ![power on](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/first_time_setup/power-button.png){class="glboxshadow"}
 
-### 3. Grundläggande inställningar {#3-basic-settings}
+### 3. Pekskärm {#3-touchscreen}
 
-Följ anvisningarna på skärmen för att konfigurera grundläggande inställningar, däribland **screen passcode**, **admin password**, **Wi-Fi name**, **Wi-Fi password** och **frequency bands**.
+Rulla eller svep i sidled för att se pekskärmens olika vyer. Följ anvisningarna på skärmen för att konfigurera grundläggande inställningar, däribland **screen passcode**, **admin password**, **Wi-Fi name**, **Wi-Fi password** och **frequency bands**.
 
-**Tips!** Standardlösenordet för administratören är de sista 9 tecknen i enhetens S/N följt av tecknet #. Du kan använda standardlösenordet eller ange ett eget.
+!!! Tip
+
+    1. Standardlösenordet för administratören är de sista 9 tecknen i enhetens S/N följt av tecknet #. Du kan använda standardlösenordet eller ange ett eget.
+
+    2. Knappen **Reset** sitter under bakstycket. Kontrollera att enheten är påslagen och har startat helt innan du reparerar nätverket eller återställer fabriksinställningarna. Håll **Reset** intryckt och följ anvisningarna på skärmen. Ta inte ur batteriet under någon av åtgärderna.
+
+<div class="gl-touchscreen-gallery" role="region" aria-label="Pekskärm" tabindex="0" markdown="1">
+
+<figure markdown="1">
+
+![booting](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/booting.png){width="200"}
+
+<figcaption>Startar</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![language](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/language.png){width="200"}
+
+<figcaption>Välj språk</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![Ange lösenkod](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_passcode.png){width="200"}
+
+<figcaption>Ställ in en kod för pekskärmen på Mudi 7 för ökad integritet och säkerhet.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![set admin password](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_admin.png){width="200"}
+
+<figcaption>Ange administratörslösenordet för webbadministrationspanelen på Mudi 7.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![set wifi](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/set_wifi.png){width="200"}
+
+<figcaption>Ange Wi-Fi-namn och lösenord och välj frekvensband.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![home screen 1](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/home1.png){width="200"}
+
+<figcaption>Startskärm i ursprungsläget.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![home screen 2](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/home2.png){width="200"}
+
+<figcaption>Startskärm efter anslutning med SIM-status och genvägar till Wi-Fi, klienter, internet, VPN och andra inställningar.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![lock screen](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/lock_screen.png){width="200"}
+
+<figcaption>Låsskärmen visar som standard tid, datum, veckodag, dataanvändning och antal klienter. Du kan anpassa bakgrundsbilden och visningen när skärmen väcks i webbadministrationspanelen.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![brightness](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/brightness.png){width="200"}
+
+<figcaption>Svep nedåt från skärmens överkant för att justera ljusstyrkan.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![Power button](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/power_button.png){width="200"}
+
+<figcaption>Håll <strong>Power</strong> intryckt för att stänga av eller starta om enheten.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![Network repair](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/repair.jpg){width="200"}
+
+<figcaption>Håll <strong>Reset</strong> intryckt i <strong>4 sekunder</strong> och släpp sedan knappen för att reparera nätverket. Ta inte ur batteriet under tiden.</figcaption>
+</figure>
+
+<figure markdown="1">
+
+![Factory reset](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/reset.png){width="200"}
+
+<figcaption>Håll <strong>Reset</strong> intryckt i <strong>10 sekunder</strong> och släpp sedan knappen för att återställa Mudi 7 till fabriksinställningarna. Alla inställningar raderas. Ta inte ur batteriet under återställningen.</figcaption>
+</figure>
+
+</div>
 
 ### 4. Konfigurera internet {#4-internet-setup}
 
 Konfigurera Mudi 7 med någon av de internetanslutningsmetoder som stöds: Cellular, Ethernet, Repeater, Tethering eller USB Ethernet. Om du vill använda funktionen [Multi-WAN](../../interface_guide/multi-wan.md) konfigurerar du fler än en internetanslutning.
 
-=== "Cellular"
+??? note "Cellular (eSIM)"
 
-    ![cellular connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_cellular.jpg){class="glboxshadow"}
+    Med inbyggt eSIM i Mudi 7 kan du ansluta till internet med ett eSIM-abonnemang utan fysiskt SIM-kort.
 
-    Mudi 7 har ett **inbyggt eSIM** och **dubbla Nano‑SIM-kortplatser**. Du kan ansluta till internet genom att köpa ett eSIM-paket utan ett fysiskt SIM-kort eller sätta in Nano-SIM-kort för åtkomst till 5G-mobilnätet.
-
-    **Konfigurera eSIM**:
-
-    1. Logga in på [webbadministrationspanelen](./index.md#log-in-to-web-admin-panel) och gå till **INTERNET** -> **Cellular**. Välj **eSIM** under **SIM Type** och klicka sedan på **eSIM Management** uppe till höger.
+    1. Logga in på [webbadministrationspanelen](./index.md#log-in-to-web-admin-panel) och gå till **INTERNET** -> **Cellular**. Välj **eSIM** under **SIM 2 Type** och klicka sedan på **eSIM Management** uppe till höger.
 
         ![esim management](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/esim_management.png){class="glboxshadow"}
 
-    2. Klicka på **Add eSIM Profile** längst ned i popup-fönstret.
+    2. Klicka på **Enable** i popupfönstret för att aktivera startprofilen. Då får routern den internetanslutning som behövs för att ladda upp och installera eSIM-profilen.
 
-        Kontrollera att enheten är ansluten till internet innan du laddar upp. Ett nätverksfel gör att eSIM-konfigurationsfilen inte kan laddas upp.
+        ![enable seed profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/enable_seed.png){class="glboxshadow" width="590"}
+
+        Startprofiler är en kostnadsfri tjänst från GL.iNet. Du kan använda startprofilens data för att hämta andra profiler eller testa anslutningen. Du kan också se hur mycket data som återstår och när giltighetstiden löper ut. Om startprofilens kostnadsfria data tar slut eller går ut kan du ansluta till internet via Ethernet eller Repeater och hämta fler profiler. Kontrollera att enheten är ansluten till internet innan du laddar upp. Ett nätverksfel gör att eSIM-konfigurationsfilen inte kan laddas upp.
+
+    3. Klicka på **Add eSIM Profile** längst ned i popup-fönstret.
 
         ![add esim profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/add_esim_profile1.png){class="glboxshadow" width="590"}
 
-        !!! Note
-
-            Startprofiler är en kostnadsfri tjänst från GL.iNet. Du kan använda startprofilens data för att hämta andra profiler eller testa anslutningen. Du kan också se hur mycket data som återstår och när giltighetstiden löper ut. Om startprofilens kostnadsfria data tar slut eller går ut kan du ansluta till internet via Ethernet eller Repeater och hämta fler profiler.
-
-        Ladda upp eSIM-profilen via en QR-kod eller aktiveringskod och klicka på **Install**. Observera att de flesta eSIM-profiler bara kan hämtas och läggas till en gång.
+    4. Ladda upp eSIM-profilen via en QR-kod eller aktiveringskod och klicka på **Install**. Observera att de flesta eSIM-profiler bara kan hämtas och läggas till en gång.
 
         ![add esim profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/add_esim_profile2.png){class="glboxshadow"}
 
@@ -96,30 +184,41 @@ Konfigurera Mudi 7 med någon av de internetanslutningsmetoder som stöds: Cellu
 
         ![recommended store](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/recommended_store.png){class="glboxshadow" width="590"}
 
-    3. När eSIM-profilen har laddats upp klickar du på **Enable** bredvid profilen.
+    5. När eSIM-profilen har laddats upp klickar du på **Enable** bredvid profilen.
 
         ![Enable the eSIM profile](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/activate-esim-profile.png){class="glboxshadow" width="590"}
 
-    4. Routern börjar ansluta till internet via den här eSIM-profilen. Gå tillbaka till sidan **Cellular** för att kontrollera anslutningsstatusen. Det eSIM som används är märkt **Active**.
+    6. Routern börjar ansluta till internet via den här eSIM-profilen. Gå tillbaka till sidan **Cellular** för att kontrollera anslutningsstatusen. Det eSIM som används är märkt **Active**.
 
         ![eSIM connection status](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/esim/esim-status.png){class="glboxshadow"}
 
-    **Konfigurera Nano‑SIM**:
+    **Obs**:
+
+    - Det inbyggda eSIM-kortet och Nano-SIM 2 utesluter varandra och kan inte aktiveras samtidigt. eSIM är inaktiverat som standard. Om du aktiverar eSIM fungerar SIM 2 inte, även om ett SIM-kort är isatt.
+
+    - Eftersom Mudi 7 har ett inbyggt eSIM identifieras ett fysiskt SIMPoYo eSIM-kort som ett vanligt SIM-kort utan eSIM-funktioner på Mudi 7.
+
+??? note "Cellular (Nano-SIM)"
+
+    Mudi 7 har två platser för nano-SIM-kort. Sätt i dina nano-SIM-kort för att ansluta till 5G-nätet.
+
+    ![cellular connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_cellular.jpg){class="glboxshadow"}
 
     1. Ta bort bakstycket, ta ut batteriet, sätt in Nano-SIM-kortet i kortplatsen och sätt sedan tillbaka batteriet.
 
     2. Routern börjar automatiskt ansluta via Nano‑SIM-kortet. Vänta och kontrollera att anslutningen upprättas.
 
-    När internetanslutningen har upprättats visas signalstaplarna och mobilnätsstatusen i pekskärmens övre högra hörn. Du kan också kontrollera anslutningsinformationen i webbadministrationspanelen.
+    3. När internetanslutningen har upprättats visas signalstaplarna och mobilnätsstatusen i pekskärmens övre högra hörn. Du kan också kontrollera anslutningsinformationen i webbadministrationspanelen.
 
-    Detaljerade anvisningar finns i [Connect to the Internet via cellular](../../interface_guide/internet_cellular.md).
+    Detaljerade anvisningar finns i [Anslut till internet via mobilnätet](../../interface_guide/internet_cellular_v4.10.md#network-setup).
 
-    !!! Note
+    **Obs**:
 
-        1. Det inbyggda eSIM-kortet och SIM 2 utesluter varandra och kan inte aktiveras samtidigt. eSIM är inaktiverat som standard. Om du aktiverar eSIM fungerar SIM 2 inte, även om ett SIM-kort är isatt.
-        2. Eftersom Mudi 7 har ett inbyggt eSIM identifieras ett fysiskt SIMPoYo eSIM-kort som ett vanligt SIM-kort utan eSIM-funktioner på Mudi 7.
+    1. Det inbyggda eSIM-kortet och Nano-SIM 2 utesluter varandra och kan inte aktiveras samtidigt. eSIM är inaktiverat som standard. Om du aktiverar eSIM fungerar SIM 2 inte, även om ett SIM-kort är isatt.
 
-=== "Ethernet"
+    2. Eftersom Mudi 7 har ett inbyggt eSIM identifieras ett fysiskt SIMPoYo eSIM-kort som ett vanligt SIM-kort utan eSIM-funktioner på Mudi 7.
+
+??? note "Ethernet"
 
     ![ethernet connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_ethernet.jpg){class="glboxshadow"}
 
@@ -132,7 +231,7 @@ Konfigurera Mudi 7 med någon av de internetanslutningsmetoder som stöds: Cellu
 
     Detaljerade anvisningar finns i [Anslut till internet via en Ethernet-kabel](../../interface_guide/internet_ethernet.md).
 
-=== "Repeater"
+??? note "Repeater"
 
     ![repeater connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_repeater.jpg){class="glboxshadow"}
 
@@ -143,7 +242,7 @@ Konfigurera Mudi 7 med någon av de internetanslutningsmetoder som stöds: Cellu
 
     Detaljerade anvisningar finns i [Anslut till internet via ett befintligt Wi-Fi-nätverk](../../interface_guide/internet_repeater.md).
 
-=== "Tethering"
+??? note "Tethering"
 
     ![tethering connection](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_tethering.jpg){class="glboxshadow"}
 
@@ -157,13 +256,13 @@ Konfigurera Mudi 7 med någon av de internetanslutningsmetoder som stöds: Cellu
 
     Detaljerade anvisningar finns i [Anslut till internet via internetdelning med USB](../../interface_guide/internet_tethering.md).
 
-=== "USB Ethernet"
+??? note "USB Ethernet"
 
-    ![usb ethernet](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_usb_ethernet.png){class="glboxshadow"}
+    USB OTG (On-The-Go) är en USB-standard som gör att kompatibla enheter, till exempel routrar, kan växla mellan värd- och periferienhetsroller. Det möjliggör direkt dataöverföring och ströminteraktion utan en separat värdenhet.
 
     Mudi 7 har en **OTG-aktiverad** USB-C-port som gör att du kan lägga till en andra Ethernet-port för Dual-Ethernet WAN. Detta kräver en **USB‑C-till-Ethernet-adapter som säljs separat**.
 
-    <small>*USB OTG (On-The-Go) är en USB-standard som gör att kompatibla enheter, till exempel routrar, kan växla mellan värd- och periferienhetsroller. Det möjliggör direkt dataöverföring och ströminteraktion utan en separat värdenhet.</small>
+    ![usb ethernet](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/internet/e5800_usb_ethernet.png){class="glboxshadow"}
 
     1. Anslut en uppströms nätverkskälla (t.ex. ett modem från internetleverantören, en nätverksswitch eller ett Ethernet-uttag i väggen) till USB-C-porten på Mudi 7 via en USB C-till-Ethernet-adapter.
     2. Öppna **Network** -> **Ethernet Ports** -> **USB Ethernet Port** på pekskärmen eller i webbadministrationspanelen, ange portrollen **WAN** och klicka på **Apply**.
@@ -199,9 +298,7 @@ Du kan uppgradera firmware för Mudi 7 via pekskärmen eller webbadministrations
 
 ### Uppgradera via webben {#upgrade-via-web}
 
-Logga in på webbadministrationspanelen och öppna **SYSTEM** -> **Upgrade**. Du kan uppgradera routerns firmware online eller lokalt.
-
-Mer information finns i [here](../../interface_guide/upgrade.md).
+Logga in på webbadministrationspanelen och öppna **SYSTEM** -> **Upgrade**. Du kan uppgradera routerns firmware online eller lokalt. Mer information finns i [guiden för uppgradering av firmware](../../interface_guide/upgrade.md).
 
 ## Fabriksåterställning {#factory-reset}
 
@@ -266,11 +363,15 @@ Anslut först en enhet (t.ex. en stationär eller bärbar dator eller en smartph
 
     Anslut enheten till USB-C-porten på Mudi 7 med en USB-kabel. Den OTG-aktiverade USB-C-porten gör att du kan öppna WebGUI för Mudi 7 i nästa steg.
 
-Öppna sedan en webbläsare och ange `192.168.8.1` i adressfältet för att öppna inloggningssidan. Välj språk, ange administratörslösenordet och klicka på **Apply**.
+Öppna sedan en webbläsare och ange `192.168.8.1` i adressfältet för att öppna inloggningssidan. Välj språk, ange administratörslösenordet och klicka på **Apply**. Du loggas sedan in på webbadministrationspanelen för Mudi 7.
 
-Du loggas sedan in på webbadministrationspanelen för Mudi 7.
+Följande avsnitt beskriver alternativen i det vänstra sidofältet i webbadministrationspanelen på Mudi 7.
 
-Nedan finns en översikt över funktionerna i webbadministrationspanelen för Mudi 7.
+## Internet {#internet}
+
+Sidan Internet visar status för internetanslutningen och Wi-Fi samt antalet anslutna enheter. På Mudi 7 kan du konfigurera Ethernet, Repeater, Tethering, Cellular och USB Ethernet. Installationsguiden hjälper dig att konfigurera internetåtkomsten.
+
+Se [Konfigurera internet](#4-internet-setup).
 
 ## Wireless {#wireless}
 

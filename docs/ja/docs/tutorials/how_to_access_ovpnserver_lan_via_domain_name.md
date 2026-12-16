@@ -70,7 +70,7 @@ VPN サーバールーターの Web 管理パネルにログインし、**NETWOR
 
 ### 5. VPN設定をアップロードする {#5-upload-vpn-configuration}
 
-VPN クライアントルーターの Web 管理パネルにログインし、**VPN** -> **OpenVPN Client** に移動して **Add Manually** をクリックします。
+VPNクライアントのWeb管理パネルにログインします。ファームウェアv4.9以降：Web管理パネルで**VPN** -> **VPN Client Profile**に移動し、右上の**OpenVPN**タブを選択します。ファームウェアv4.8以前では、**VPN** -> **OpenVPN Client**に移動します。次に**Add Manually**をクリックします。
 
 ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/access_ovpnserver_lan_via_domain_names/ovpnclient_upload1.png){class="glboxshadow"}
 

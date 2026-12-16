@@ -19,6 +19,16 @@ Bekijk hieronder de uitpakvideo van Flint 4.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/x48iKZaLaN0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+## Touchscreen {#touchscreen}
+
+| Schermweergave                    | Beschrijving         |
+| :-------------------------------- | :------------------ |
+| ![booting](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/touchscreen/power_on.png){width="500"} | Opstarten |
+| ![set admin password](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/touchscreen/set_admin.png){width="400"} | Beheerderswachtwoord instellen |
+| ![set Wi-Fi](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/touchscreen/set-wifi.png){width="400"} | Wi-Fi instellen |
+| ![home](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/touchscreen/home.png){width="400"} | Startscherm<br>**Links**: systeemtijd, netwerksnelheid en snelkoppelingen voor Wi-Fi, Clients, DPI, VPN en andere functies.<br>**Rechts**: vier verbindingsmodi: Ethernet, Repeater, Tethering en Cellular |
+| ![internet](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/touchscreen/internet.png){width="400"} | Netwerkstatus<br>**Blauw**: actief/verbonden met internet<br>**Geel**: verbinding maken/netwerkstoring<br>**Wit**: inactieve verbinding
+
 ## Flint 4 instellen {#how-to-set-up-flint-4}
 
 Bekijk deze installatievideo of volg de onderstaande stappen.

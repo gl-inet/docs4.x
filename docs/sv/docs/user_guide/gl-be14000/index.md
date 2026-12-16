@@ -19,6 +19,16 @@ Titta på uppackningsvideon för Flint 4 nedan.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/x48iKZaLaN0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+## Pekskärm {#touchscreen}
+
+| Skärmbild                    | Beskrivning         |
+| :-------------------------------- | :------------------ |
+| ![booting](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/touchscreen/power_on.png){width="500"} | Startar |
+| ![set admin password](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/touchscreen/set_admin.png){width="400"} | Ange administratörslösenord |
+| ![set Wi-Fi](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/touchscreen/set-wifi.png){width="400"} | Konfigurera Wi-Fi |
+| ![home](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/touchscreen/home.png){width="400"} | Startskärm<br>**Vänster**: Systemtid, nätverkshastighet och genvägar till Wi-Fi, Clients, DPI, VPN och andra funktioner.<br>**Höger**: Fyra anslutningslägen: Ethernet, Repeater, Tethering och Cellular |
+| ![internet](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/touchscreen/internet.png){width="400"} | Nätverksstatus<br>**Blå**: Aktiv / ansluten till internet<br>**Gul**: Ansluter / nätverksfel<br>**Vit**: Inaktiv anslutning |
+
 ## Konfigurera Flint 4 {#how-to-set-up-flint-4}
 
 Titta på konfigurationsvideon eller följ stegen nedan.

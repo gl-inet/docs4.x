@@ -182,7 +182,7 @@ Logga in på webbadministrationspanelen för GL-MT3000 och gå till **NETWORK** 
 
 ### Lägg till konfigurationen {#add-the-configuration}
 
-Gå till **VPN** -> **WireGuard Client** på webbadministrationspanelen för GL-MT3000 och klicka på **Add Manually**.
+GL-MT3000: Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **WireGuard** uppe till höger. För firmware v4.8 och tidigare går du till **VPN** -> **WireGuard Client**. Klicka sedan på **Add Manually**.
 
 ![addwgclient1](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-1.png){class="glboxshadow"}
 
@@ -198,9 +198,9 @@ Du kan även klicka på **Manually Add Configuration**, klistra in konfiguration
 
 ![addwgclient4](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-4.png){class="glboxshadow"}
 
-![addwgclient5](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-5.jpg){class="glboxshadow"}
+![addwgclient5](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-5.png){class="glboxshadow" width=570}
 
-När konfigurationsfilen har laddats upp visas den på sidan WireGuard Client.
+När konfigurationsfilen har laddats upp visas den på sidan.
 
 ![addwgclient6](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/addwgclient-6.png){class="glboxshadow"}
 
@@ -216,12 +216,12 @@ Vänta några minuter. När anslutningen har upprättats blir indikatorn grön.
 
 Gå till **VPN Dashboard**. Där visas att klienten är ansluten till servern med hemmets offentliga IP-adress. Sidan kan se något annorlunda ut beroende på firmwareversion.
 
-![clientup](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgclientup.jpg){class="glboxshadow"}
+![clientup](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgclientup.png){class="glboxshadow"}
 
 Logga in igen på webbadministrationspanelen för GL-MT6000 (WireGuard-servern) och gå till **VPN** -> **WireGuard Server** (eller **VPN** -> **VPN Dashboard** om du använder firmware v4.7 eller tidigare). Där visas även anslutningsstatusen, som anger att klienten är ansluten.
 
 ![servercon](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgservercon-4.8.png){class="glboxshadow"}
-<small>(Sidan WireGuard Server i FW v4.8)</small>
+<small>(Sidan WireGuard Server i FW v4.8 och senare)</small>
 
 ![servercon](https://static.gl-inet.com/docs/router/en/4/tutorials/build_your_own_wireguard_server/wgservercon-4.7.jpg){class="glboxshadow"}
 <small>(Sidan VPN Dashboard i FW v4.7 och tidigare)</small>

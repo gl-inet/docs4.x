@@ -7,6 +7,11 @@ Att dela nätverket från en smartphone till routern med en USB-kabel kallas Tet
 - Vissa mobiloperatörer begränsar eller tar extra betalt för internetdelning. Kontrollera villkoren med operatören.
 
 - Om du använder en USB-dongel (medföljer ej) för att ansluta routern till internet går du till **INTERNET** -> **Tethering** för en värdlös dongel eller till **INTERNET** -> **Cellular** för en dongel i standardläget för USB-modem. Se [guiden för att konfigurera en USB-dongel](./internet_cellular_v4.10.md#non-cellular-routers).
+- Använd nätadaptern som medföljer routern om en sådan ingår. Använd annars en adapter med samma spänning som routerns angivna ingångsspänning och minst den strömstyrka som krävs. För en rund DC-kontakt måste även storlek och polaritet stämma. Annars kanske USB-porten inte kan leverera tillräckligt med ström. Internetdelning via USB kan då misslyckas eller avbrytas.
+
+## Konfiguration {#setup}
+
+Välj instruktionerna för ditt operativsystem nedan.
 
 === "iPhone"
 
@@ -70,27 +75,17 @@ Att dela nätverket från en smartphone till routern med en USB-kabel kallas Tet
 
     For the Android official documentation, refer to [Share a mobile connection by hotspot or tethering on Android](https://support.google.com/android/answer/9059108?hl=en#zippy=%2Ctether-by-usb-cable){target="_blank"}
 
-## Warning {#warning}
+## Felsökning {#troubleshooting}
 
-När internetåtkomst saknas visas följande varning:
-
-**"The interface is connected, but the Internet can't be accessed."**
-
-Solutions:
-
-1. Kontrollera att smarttelefonen har internetåtkomst.
-
-2. Öppna sidan [Multi-WAN](multi-wan.md) och kontrollera om internet är åtkomligt.
-
-## Troubleshooting {#troubleshooting}
+Om meddelandet "The interface is connected, but the Internet can't be accessed" visas kontrollerar du enheten och ser till att telefonen har internetåtkomst.
 
 Om anslutningen misslyckas provar du följande felsökningssteg:
 
-- Use the original power supply for the router.
-- Koppla från och anslut USB-kabeln igen.
-- Use another USB cable. Ensure it supports data transfer (not just charging).
-- Turn off and turn on "USB Tethering" for a few times (for Android Phone).
-- Turn off and turn on "Allow Others to Join" for a few times (for iPhone).
+- Använd nätadaptern som medföljer routern om en sådan ingår. Använd annars en adapter med samma spänning som routerns angivna ingångsspänning och minst den strömstyrka som krävs. För en rund DC-kontakt måste även storlek och polaritet stämma. Annars kanske USB-porten inte kan leverera tillräckligt med ström. Internetdelning via USB kan då misslyckas eller avbrytas.
+- Koppla ur USB-kabeln, anslut den igen och försök på nytt.
+- Använd en annan USB-kabel som stöder dataöverföring och inte bara laddning.
+- Stäng av och slå på "USB Tethering" några gånger (Android).
+- Stäng av och slå på "Allow Others to Join" några gånger (iPhone).
 - Starta om smarttelefonen och försök igen.
 
 ---

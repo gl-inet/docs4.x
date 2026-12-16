@@ -74,7 +74,7 @@ Klicka på **Start** i det övre högra hörnet på sidan **WireGuard Server**.
 
 ### 5. Ladda upp VPN-konfigurationen {#5-upload-vpn-configuration}
 
-Logga in på VPN-klientrouterns webbadministrationspanel, gå till **VPN** -> **WireGuard Client** och klicka på **Add Manually**.
+Logga in på VPN-klientens webbadministrationspanel. Från och med firmware v4.9: Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **WireGuard** uppe till höger. För firmware v4.8 och tidigare går du till **VPN** -> **WireGuard Client**. Klicka sedan på **Add Manually**.
 
 ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/access_server_lan_via_domain_names/wgclient_add_manually.png){class="glboxshadow"}
 

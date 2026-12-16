@@ -193,7 +193,7 @@ If two SIM cards are inserted, you can enable **Auto Switch**.
 
 ## Setup for USB modem {#setup-for-usb-modem}
 
-The following steps apply to models without built-in SIM card slot, but has a USB port for connecting an external USB modem.
+The following steps apply to models that have no built-in SIM card slot but can connect to an external USB modem through the USB port.
 
 Here we use the **GL-MT3000 (Beryl AX)** with an external USB modem **SIMPoYo uFi** as an example.
 

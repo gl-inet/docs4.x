@@ -295,13 +295,19 @@ Cliquez sur l’icône d’engrenage en haut à droite, puis sélectionnez **AT 
 
 Bien que les routeurs non cellulaires n’intègrent pas de modem cellulaire, vous pouvez brancher un dongle USB externe (non fourni) sur leur port USB pour obtenir une connectivité cellulaire.
 
-Les dongles et modems USB peuvent fonctionner dans différents modes : mode modem USB standard ou mode host-less.
+**Avant de commencer** :
 
-- **Mode modem USB standard** : le routeur agit comme hôte USB et le dongle comme modem USB esclave. Le dongle expose à la fois des interfaces de commande (AT/QMI/MBIM) et un port Ethernet USB virtuel ; il peut donc être géré via l’interface WAN Cellular native du routeur. Le routeur peut lire des mesures cellulaires de bas niveau, notamment ICCID, la puissance du signal et la bande, tandis que les paramètres SIM sont configurés directement depuis l’interface web du routeur.
+1. Utilisez l’adaptateur secteur fourni avec le routeur, le cas échéant. Sinon, choisissez un adaptateur dont la tension correspond à la tension d’entrée indiquée et dont l’intensité nominale est au moins égale à celle requise. Pour une fiche cylindrique CC, la taille et la polarité doivent aussi correspondre. Sinon, le port USB risque de ne pas fournir assez de courant. La connexion du modem USB peut alors échouer ou devenir instable.
 
-- **Mode host-less** : le dongle établit lui-même la connexion cellulaire et expose une interface Ethernet USB virtuelle au routeur. Le routeur le reconnaît comme une connexion WAN par partage de connexion plutôt que comme un modem contrôlable. La connexion est donc établie via l’interface Tethering et non l’interface Cellular. Le routeur ne dispose d’aucune mesure cellulaire de bas niveau, et tous les paramètres APN et SIM doivent être configurés dans l’interface web intégrée du dongle.
+2. Nous vous recommandons d'éteindre d'abord le routeur, d'insérer une carte SIM préactivée dans le modem USB, de brancher le modem sur le port USB du routeur, puis de rallumer le routeur. Si vous branchez le modem USB après le démarrage du routeur, le panneau d'administration web peut ne pas se mettre à jour automatiquement. Dans ce cas, actualisez la page ou redémarrez le routeur.
 
-Consultez la section correspondant au mode de fonctionnement de votre dongle USB.
+3. Les dongles et modems USB peuvent fonctionner dans différents modes : mode modem USB standard ou mode host-less.
+
+    - **Mode modem USB standard** : le routeur agit comme hôte USB et le dongle comme modem USB esclave. Le dongle expose à la fois des interfaces de commande (AT/QMI/MBIM) et un port Ethernet USB virtuel ; il peut donc être géré via l’interface WAN Cellular native du routeur. Le routeur peut lire des mesures cellulaires de bas niveau, notamment ICCID, la puissance du signal et la bande, tandis que les paramètres SIM sont configurés directement depuis l’interface web du routeur.
+
+    - **Mode host-less** : le dongle établit lui-même la connexion cellulaire et expose une interface Ethernet USB virtuelle au routeur. Le routeur le reconnaît comme une connexion WAN par partage de connexion plutôt que comme un modem contrôlable. La connexion est donc établie via l’interface Tethering et non l’interface Cellular. Le routeur ne dispose d’aucune mesure cellulaire de bas niveau, et tous les paramètres APN et SIM doivent être configurés dans l’interface web intégrée du dongle.
+
+    Consultez la section correspondant au mode de fonctionnement de votre dongle USB.
 
 ### Modem USB standard {#standard-usb-modem}
 

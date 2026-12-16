@@ -56,7 +56,7 @@ En la página **WireGuard Server**, haga clic en el botón **Start** de la esqui
 
 ### 5. Subir la configuración VPN {#5-upload-vpn-configuration}
 
-Inicie sesión en el panel de administración web del router cliente VPN, vaya a **VPN** -> **WireGuard Client** y haga clic en **Add Manually**.
+Inicie sesión en el panel de administración web de su cliente VPN. Desde el firmware v4.9: En el panel de administración web, vaya a **VPN** -> **VPN Client Profile** y seleccione la pestaña **WireGuard** en la esquina superior derecha. En el firmware v4.8 y versiones anteriores, vaya a **VPN** -> **WireGuard Client**. A continuación, haga clic en **Add Manually**.
 ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/access_server_lan_via_domain_names/wgclient_add_manually.png){class="glboxshadow"}
 Cree un nombre para este grupo y suba el archivo de configuración.
 

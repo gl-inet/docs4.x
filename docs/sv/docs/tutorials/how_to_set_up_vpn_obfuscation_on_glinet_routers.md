@@ -88,7 +88,11 @@ I det här scenariot används två GL.iNet-routrar för att upprätta en obfuske
 
 3. Ladda upp konfigurationsfilen.
 
-    Gå till **VPN** > **WireGuard Client** i det vänstra sidofältet. Lägg till en ny grupp och ange ett beskrivande namn, till exempel Home Router.
+    Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **WireGuard** uppe till höger. Klicka sedan på **Add Manually**.
+
+    ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/add-manually.png){class="glboxshadow"}
+
+    En ny grupp visas i det vänstra sidofältet. Du kan ge den ett beskrivande namn (t.ex. Home Router).
 
     ![client add a group](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/client_add_group.png){class="glboxshadow"}
 
@@ -168,7 +172,11 @@ StarVPN används som exempel.
 
 3. Ladda upp konfigurationsfilen.
 
-    Gå till **VPN** > **WireGuard Client** i det vänstra sidofältet. Lägg till en ny grupp och ange ett beskrivande namn, till exempel AmneziaVPN.
+    Gå till **VPN** -> **VPN Client Profile** i webbens administrationspanel och välj fliken **WireGuard** uppe till höger. Klicka sedan på **Add Manually**.
+
+    ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/add-manually.png){class="glboxshadow"}
+
+    En ny grupp visas i det vänstra sidofältet. Du kan ge den ett beskrivande namn (t.ex. AmneziaVPN).
 
     ![client amnezia add a group](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_obfuscation/client_amnezia_add_group.png){class="glboxshadow"}
 

@@ -19,6 +19,16 @@ Flint 4 (GL-BE14000) розширює можливості домашнього 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/x48iKZaLaN0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
+## Сенсорний екран {#touchscreen}
+
+| Вигляд екрана | Опис |
+| :-------------------------------- | :------------------ |
+| ![Завантаження](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/touchscreen/power_on.png){width="500"} | Запуск |
+| ![Установлення пароля адміністратора](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/touchscreen/set_admin.png){width="400"} | Установлення пароля адміністратора |
+| ![Налаштування Wi-Fi](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/touchscreen/set-wifi.png){width="400"} | Налаштування Wi-Fi |
+| ![Головний екран](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/touchscreen/home.png){width="400"} | Головний екран<br>**Ліворуч**: системний час, швидкість мережі та ярлики Wi-Fi, Clients, DPI, VPN й інших функцій.<br>**Праворуч**: чотири режими підключення: Ethernet, Repeater, Tethering і Cellular |
+| ![Інтернет](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be14000/touchscreen/internet.png){width="400"} | Стан мережі<br>**Синій**: активне з’єднання / підключено до інтернету<br>**Жовтий**: підключення / збій мережі<br>**Білий**: неактивне з’єднання
+
 ## Налаштування Flint 4 {#how-to-set-up-flint-4}
 
 Перегляньте відео з налаштування або виконайте наведені нижче дії.

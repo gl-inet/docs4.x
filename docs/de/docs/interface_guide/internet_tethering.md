@@ -7,6 +7,11 @@ Wenn Sie die Netzwerkverbindung Ihres Smartphones per USB-Kabel mit dem Router t
 - Einige Mobilfunkanbieter begrenzen Tethering oder berechnen dafür zusätzliche Gebühren. Wir empfehlen, dies bei Ihrem Anbieter zu prüfen.
 
 - Wenn Sie den Router über einen USB-Dongle (nicht im Lieferumfang enthalten) mit dem Internet verbinden, wählen Sie bei einem hostlosen Dongle **INTERNET** -> **Tethering** oder bei einem Dongle im Standard-USB-Modemmodus **INTERNET** -> **Cellular**. Die Einrichtung ist in der [Anleitung für USB-Dongles](./internet_cellular_v4.10.md#non-cellular-routers) beschrieben.
+- Verwenden Sie das mitgelieferte Netzteil, sofern vorhanden. Andernfalls muss die Spannung der angegebenen Eingangsspannung des Routers entsprechen und die Stromstärke mindestens den geforderten Wert erreichen. Bei einem DC-Hohlstecker müssen auch Größe und Polarität stimmen. Sonst liefert der USB-Port möglicherweise zu wenig Strom. USB-Tethering kann dann fehlschlagen oder abbrechen.
+
+## Einrichtung {#setup}
+
+Wählen Sie unten die Anleitung für Ihr Betriebssystem aus.
 
 === "iPhone"
 
@@ -70,24 +75,14 @@ Wenn Sie die Netzwerkverbindung Ihres Smartphones per USB-Kabel mit dem Router t
 
     Die offizielle Android-Dokumentation finden Sie unter [Share a mobile connection by hotspot or tethering on Android](https://support.google.com/android/answer/9059108?hl=en#zippy=%2Ctether-by-usb-cable){target="_blank"}
 
-## Warnung {#warning}
-
-Wenn kein Internetzugang verfügbar ist, wird der entsprechende Warnhinweis angezeigt:
-
-**"The interface is connected, but the Internet can't be accessed."**
-
-Lösungen:
-
-1. Prüfen Sie, ob das Smartphone Internetzugang hat.
-
-2. Gehen Sie zur Seite [Multi-WAN](multi-wan.md), um zu prüfen, ob der Internetzugang verfügbar ist.
-
 ## Fehlerbehebung {#troubleshooting}
 
+Prüfen Sie bei der Meldung "The interface is connected, but the Internet can't be accessed" Ihr Gerät und stellen Sie sicher, dass Ihr Smartphone Internetzugang hat.
+
 Wenn die Verbindung fehlschlägt, versuchen Sie die folgenden Schritte zur Fehlerbehebung:
-    
-- Verwenden Sie das originale Netzteil des Routers.
-- Ziehen Sie das USB-Kabel ab und stecken Sie es erneut ein.
+
+- Verwenden Sie das mitgelieferte Netzteil, sofern vorhanden. Andernfalls muss die Spannung der angegebenen Eingangsspannung des Routers entsprechen und die Stromstärke mindestens den geforderten Wert erreichen. Bei einem DC-Hohlstecker müssen auch Größe und Polarität stimmen. Sonst liefert der USB-Port möglicherweise zu wenig Strom. USB-Tethering kann dann fehlschlagen oder abbrechen.
+- Ziehen Sie das USB-Kabel ab, schließen Sie es wieder an und versuchen Sie es erneut.
 - Verwenden Sie ein anderes USB-Kabel. Achten Sie darauf, dass es Datenübertragung unterstützt (nicht nur Laden).
 - Schalten Sie „USB Tethering“ mehrmals aus und wieder ein (bei Android-Telefonen).
 - Schalten Sie „Allow Others to Join“ mehrmals aus und wieder ein (beim iPhone).

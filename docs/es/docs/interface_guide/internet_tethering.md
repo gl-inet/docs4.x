@@ -7,6 +7,11 @@ Compartir la red desde su smartphone al router mediante un cable USB se denomina
 - Algunos operadores móviles limitan el tethering o cobran un cargo adicional por él. Le recomendamos consultarlo con su operador.
 
 - Si utiliza un adaptador USB (no incluido) para conectar el router a Internet, vaya a **INTERNET** -> **Tethering** si es un adaptador sin host o a **INTERNET** -> **Cellular** si funciona en el modo de módem USB estándar. Consulte la [guía de configuración del adaptador USB](./internet_cellular_v4.10.md#non-cellular-routers).
+- Use el adaptador de corriente incluido con el router, si se suministra. De lo contrario, utilice uno con la tensión de entrada especificada para el router y una corriente nominal igual o superior a la requerida. Si el conector de CC es cilíndrico, también deben coincidir el tamaño y la polaridad. De lo contrario, el puerto USB podría no suministrar suficiente energía. La conexión compartida por USB podría fallar o interrumpirse.
+
+## Configuración {#setup}
+
+Seleccione las instrucciones correspondientes a su sistema operativo.
 
 === "iPhone"
 
@@ -70,24 +75,14 @@ Compartir la red desde su smartphone al router mediante un cable USB se denomina
 
     Para la documentación oficial de Android, consulte [Share a mobile connection by hotspot or tethering on Android](https://support.google.com/android/answer/9059108?hl=en#zippy=%2Ctether-by-usb-cable){target="_blank"}
 
-## Advertencia {#warning}
-
-Cuando no haya acceso a Internet, se mostrará la advertencia correspondiente:
-
-**"The interface is connected, but the Internet can't be accessed."**
-
-Soluciones:
-
-1. Compruebe si el smartphone tiene acceso a Internet.
-
-2. Vaya a la página [Multi-WAN](multi-wan.md) para determinar si puede acceder a Internet o no.
-
 ## Solución de problemas {#troubleshooting}
+
+Si aparece el mensaje "The interface is connected, but the Internet can't be accessed", compruebe el dispositivo y asegúrese de que el teléfono tenga acceso a Internet.
 
 Si la conexión falla, pruebe estos pasos de solución de problemas:
 
-- Utilice la fuente de alimentación original del router.
-- Desconecte y vuelva a conectar el cable USB.
+- Use el adaptador de corriente incluido con el router, si se suministra. De lo contrario, utilice uno con la tensión de entrada especificada para el router y una corriente nominal igual o superior a la requerida. Si el conector de CC es cilíndrico, también deben coincidir el tamaño y la polaridad. De lo contrario, el puerto USB podría no suministrar suficiente energía. La conexión compartida por USB podría fallar o interrumpirse.
+- Desconecte y vuelva a conectar el cable USB e inténtelo de nuevo.
 - Use otro cable USB. Asegúrese de que admite transferencia de datos y no solo carga.
 - Desactive y vuelva a activar "USB Tethering" varias veces en teléfonos Android.
 - Desactive y vuelva a activar "Allow Others to Join" varias veces en iPhone.

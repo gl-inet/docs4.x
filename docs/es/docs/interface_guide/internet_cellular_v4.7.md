@@ -33,9 +33,11 @@ Los siguientes pasos se aplican a modelos con un módem celular integrado y una 
 
 Aquí usaremos como ejemplo el **GL-AXT1800 (Slate AX)** con un módem USB externo.
 
-Recomendamos apagar primero el router. Inserte una tarjeta SIM previamente activada en el módem USB y, a continuación, conecte el módem al puerto USB del router. Después, encienda el router.
+**Antes de empezar**:
 
-Si conecta el módem USB después de que el router haya arrancado, es posible que el panel web de administración no se actualice automáticamente. En ese caso, actualice la página o reinicie el router.
+1. Use el adaptador de corriente incluido con el router, si se suministra. De lo contrario, utilice uno con la tensión de entrada especificada para el router y una corriente nominal igual o superior a la requerida. Si el conector de CC es cilíndrico, también deben coincidir el tamaño y la polaridad. De lo contrario, el puerto USB podría no suministrar suficiente energía. La conexión del módem USB podría fallar o volverse inestable.
+
+2. Recomendamos apagar primero el router, insertar una SIM previamente activada en el módem USB, conectar el módem al puerto USB del router y, a continuación, encender el router. Si conecta el módem USB después de que el router haya arrancado, es posible que el panel web de administración no se actualice automáticamente. En ese caso, actualice la página o reinicie el router.
 
 ### Configuración automática {#auto-setup}
 

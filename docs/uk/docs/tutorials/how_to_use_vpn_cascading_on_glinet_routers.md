@@ -36,7 +36,7 @@
 
 5. Каскадне підключення VPN увімкнено. Пристрої, підключені до маршрутизатора через VPN, отримуватимуть доступ до інтернету через сторонню службу VPN замість мережі інтернет-провайдера маршрутизатора.
 
-### Для прошивки v4.8 і новіших версій {#for-firmware-v48-and-higher}
+### Для прошивки v4.8 {#for-firmware-v48}
 
 1. Спочатку налаштуйте маршрутизатор як сервер VPN. Для вищої швидкості рекомендуємо протокол WireGuard. Див. [цю інструкцію](../interface_guide/wireguard_server.md){target="_blank"}.
 
@@ -89,6 +89,64 @@
     Якщо IP-адреса ноутбука відповідає регіону стороннього сервера VPN (у цій інструкції — Буенос-Айрес), каскадне підключення VPN працює.
 
     ![Перевірка VPN](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.8-ipcheck.png){class="glboxshadow"}
+
+### Для прошивки v4.9 і новіших версій {#for-firmware-v49-and-later}
+
+1. Спочатку налаштуйте маршрутизатор як сервер VPN. Для вищої швидкості рекомендуємо протокол WireGuard. Див. [цю інструкцію](../interface_guide/wireguard_server.md){target="_blank"}.
+
+2. Експортуйте файл конфігурації з маршрутизатора та завантажте його на клієнтський пристрій, який підключатиметься до маршрутизатора через VPN.
+
+3. Налаштуйте маршрутизатор як клієнт VPN, підключений до сторонньої служби VPN. Для вищої швидкості рекомендуємо протокол WireGuard. Див. [цю інструкцію](https://docs.gl-inet.com/router/en/4/interface_guide/wireguard_client/).
+
+4. Після підключення сторінка **VPN Dashboard** матиме такий вигляд.
+
+    За стандартних налаштувань **All Clients** і **All Targets** каскадне підключення VPN вмикається автоматично. Пристрої, підключені до маршрутизатора через VPN, отримуватимуть доступ до інтернету через сторонню службу VPN замість мережі інтернет-провайдера маршрутизатора.
+
+    ![4.9 vpn dashboard](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9-vpn-dashboard.png){class="glboxshadow"}
+
+    Правила тунелю можна змінити за наведеними нижче інструкціями.
+
+    ??? "Налаштування VPN-тунелю"
+
+        На сторінці VPN Dashboard натисніть **Add VPN Tunnel**. Праворуч відкриється майстер налаштування.
+
+        ![add vpn tunnel](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/add_vpn_tunnel.png){class="glboxshadow"}
+
+        Виберіть один або кілька профілів, за потреби змініть їхній пріоритет праворуч і натисніть **Next**.
+
+        ![select profile](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/select_profile.png){class="glboxshadow" width=650}
+
+        Виберіть джерело трафіку, до якого застосовуватиметься це правило. Щоб увімкнути каскадне підключення VPN, виберіть **All Clients** або виберіть **Specified Connection Types**, а потім **WireGuard Server**.
+
+        - **All Clients**: охоплює всі пристрої локальної мережі, пристрої Drop-in Gateway, пристрої гостьової мережі та пристрої, підключені до маршрутизатора через VPN.
+
+            Якщо потрібно застосувати однакове правило тунелю до трафіку всіх пристроїв, виберіть **All Clients** і натисніть **Next**.
+
+            ![all clients](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9_all_clients.png){class="glboxshadow" width=650}
+
+        - **Specified Connection Types**: дає змогу застосувати правило тунелю до пристроїв, підключених до маршрутизатора певним способом (наприклад, через VPN).
+
+            Якщо для клієнтів VPN вашого маршрутизатора потрібно застосувати інше правило, ніж для решти пристроїв, виберіть **WireGuard Server** і натисніть **Next**.
+
+            ![specified connection types](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9_specified_connection_types.png){class="glboxshadow" width=650}
+
+        Виберіть потрібне призначення й натисніть **Apply**.
+
+        ![select target destination](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9_select_target_destination.png){class="glboxshadow" width=650}
+
+        Приклад правила VPN-тунелю
+
+        ![4.9 vpn dashboard](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9-vpn-dashboard.png){class="glboxshadow"}
+
+    Якщо ви створили новий тунель VPN, активуйте його на сторінці VPN Dashboard. Після підключення трафік, що відповідає правилу, проходитиме через сторонній сервіс VPN.
+
+    **Примітка**: Якщо активні кілька тунелів, надайте цьому тунелю вищий пріоритет, ніж іншим тунелям із правилами, що перетинаються.
+
+5. Переконайтеся, що правило призначення тунелю охоплює `whatismyipaddress.com`. **Перевірка підключення**: на ноутбуці, підключеному до маршрутизатора через VPN, відкрийте браузер і перейдіть на [What Is My IP](https://whatismyipaddress.com/){target="_blank"}, щоб перевірити публічну IP-адресу.
+
+    Якщо IP-адреса ноутбука відповідає регіону стороннього сервера VPN (у цій інструкції — Баллеруп), каскадне підключення VPN працює.
+
+    ![vpn test](https://static.gl-inet.com/docs/router/en/4/tutorials/vpn_cascading/4.9-ipcheck.png){class="glboxshadow"}
 
 ---
 

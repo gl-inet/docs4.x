@@ -35,6 +35,7 @@ plugins:
         'tutorials/time_zone.md': 'interface_guide/time_zone.md'
         'tutorials/wireguard_server.md': 'interface_guide/wireguard_server.md'
         'tutorials/network_storage.md': 'interface_guide/network_storage.md'
+        'tutorials/igmp_snooping.md': 'interface_guide/igmp_snooping.md'
         'tutorials/mobile_app.md': 'faq/mobile_app.md'
         'tutorials/advanced_settings.md': 'interface_guide/advanced_settings.md'
         'tutorials/led.md': 'faq/led.md'
@@ -168,6 +169,10 @@ nav:
       - 네트워크 가속: interface_guide/network_acceleration.md
       - 네트워크 모드: interface_guide/network_mode.md
       - 메시: interface_guide/mesh.md
+      - NAT 설정: interface_guide/nat_settings.md
+      - UPnP: interface_guide/upnp.md
+      - IGMP 스누핑: interface_guide/igmp_snooping.md
+      - 네트워크 품질: interface_guide/network_quality.md
       - 플러그인: interface_guide/plugins.md
       - 보안: interface_guide/security.md
       - 펌웨어 초기화: interface_guide/reset_firmware.md

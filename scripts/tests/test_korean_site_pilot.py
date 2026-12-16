@@ -30,6 +30,8 @@ PAGES = ("index.md", "faq/first_time_setup.md", "faq/openvpn_tcp_udp.md",
          "interface_guide/ipv6.md", "interface_guide/clients.md",
          "interface_guide/network_acceleration.md", "interface_guide/plugins.md",
          "interface_guide/network_mode.md", "interface_guide/mesh.md",
+         "interface_guide/nat_settings.md", "interface_guide/upnp.md",
+         "interface_guide/igmp_snooping.md", "interface_guide/network_quality.md",
          "tutorials/understanding_wifi_coverage_access_points_and_transmit_power.md",
          "tutorials/wireguard_server_access_to_client_lan_side.md",
          "faq/led.md", "faq/upgrade_uboot_version.md",
@@ -128,6 +130,8 @@ class KoreanSitePilotTests(unittest.TestCase):
                     "faq/led.md", "faq/upgrade_uboot_version.md",
                     "interface_guide/reset_firmware.md", "interface_guide/clients.md",
                     "interface_guide/network_acceleration.md", "interface_guide/plugins.md",
+                    "interface_guide/nat_settings.md", "interface_guide/network_quality.md",
+                    "interface_guide/igmp_snooping.md",
                     "tutorials/how_to_enable_openvpn_tap_s2s_mode_on_glinet_routers.md",
                     "tutorials/how_to_configure_domain_and_ip_filtering_rules_for_glinet_routers_via_an_online_text_file.md"):
             for root in (ROOT / "docs/en/docs", KOREAN / "docs"):
@@ -167,6 +171,27 @@ class KoreanSitePilotTests(unittest.TestCase):
         mode = (KOREAN / "docs/interface_guide/network_mode.md").read_text(encoding="utf-8")
         self.assertEqual(2, mode.count("](mesh.md#mesh-vs-extender-vs-access-point-mode)"))
         self.assertIn("](../tutorials/understanding_wifi_coverage_access_points_and_transmit_power.md)", mode)
+
+    def test_network_settings_preserve_source_tokens_and_model_gates(self):
+        for rel in ("interface_guide/nat_settings.md", "interface_guide/upnp.md",
+                    "interface_guide/igmp_snooping.md", "interface_guide/network_quality.md"):
+            def tokens(root):
+                text = (root / rel).read_text(encoding="utf-8")
+                return (sorted(match.group(1) for pattern in i18n_check.LINK_RES
+                               for match in pattern.finditer(text)),
+                        re.findall(r"\{#([^}]+)\}", text),
+                        re.findall(r"`([^`]+)`", text),
+                        re.findall(r"v\d+(?:\.\d+)*", text))
+            self.assertEqual(tokens(ROOT / "docs/en/docs"), tokens(KOREAN / "docs"), rel)
+        def models(root):
+            text = (root / "interface_guide/nat_settings.md").read_text(encoding="utf-8")
+            return [line.strip() for line in text.splitlines()
+                    if line.strip().startswith(("- GL-", "- ※GL-"))]
+        self.assertTrue(models(ROOT / "docs/en/docs"))
+        self.assertEqual(models(ROOT / "docs/en/docs"), models(KOREAN / "docs"))
+        upnp = (KOREAN / "docs/interface_guide/upnp.md").read_text(encoding="utf-8")
+        self.assertIn("](./port_forwarding.md)", upnp)
+        self.assertIn("](./port_forwarding.md#dmz)", upnp)
 
     def test_client_management_prerequisites_keep_source_invariants(self):
         for rel in ("interface_guide/clients.md", "interface_guide/network_acceleration.md",

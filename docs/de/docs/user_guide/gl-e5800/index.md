@@ -240,7 +240,7 @@ Richten Sie Mudi 7 mit einer der unterstützten Internetverbindungsmethoden ein:
 
     3. Sobald die Internetverbindung erfolgreich hergestellt wurde, werden die Signalbalken und der Mobilfunkstatus oben rechts auf dem Touchscreen angezeigt. Sie können die Verbindungsdetails auch im Web-Admin-Panel prüfen.
 
-    Weitere Informationen finden Sie unter [Anslut till internet via mobilnätet](../../interface_guide/internet_cellular_v4.10.md#network-setup).
+    Weitere Informationen finden Sie unter [Verbindung mit dem Internet über Mobilfunk](../../interface_guide/internet_cellular_v4.10.md#network-setup).
 
     **Hinweis**:
 

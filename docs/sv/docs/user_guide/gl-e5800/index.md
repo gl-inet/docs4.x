@@ -298,7 +298,7 @@ Du kan uppgradera firmware för Mudi 7 via pekskärmen eller webbadministrations
 
 ### Uppgradera via webben {#upgrade-via-web}
 
-Logga in på webbadministrationspanelen och öppna **SYSTEM** -> **Upgrade**. Du kan uppgradera routerns firmware online eller lokalt. Mer information finns i [here](../../interface_guide/upgrade.md).
+Logga in på webbadministrationspanelen och öppna **SYSTEM** -> **Upgrade**. Du kan uppgradera routerns firmware online eller lokalt. Mer information finns i [guiden för uppgradering av firmware](../../interface_guide/upgrade.md).
 
 ## Fabriksåterställning {#factory-reset}
 

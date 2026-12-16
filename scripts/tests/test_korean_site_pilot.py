@@ -3,12 +3,16 @@ from html.parser import HTMLParser
 from pathlib import Path
 import sys
 import unittest
+from types import SimpleNamespace
+
+from jinja2 import DictLoader, Environment, FileSystemLoader, ChoiceLoader
 from urllib.parse import urlsplit
 
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import anchors
+import alternate_links
 import i18n_check
 import translation_delta as delta
 import translation_guard as guard
@@ -84,8 +88,37 @@ class KoreanSitePilotTests(unittest.TestCase):
             self.assertTrue((KOREAN / "docs" / parsed.path / "index.md").is_file()
                             or (KOREAN / "docs" / (parsed.path.rstrip("/") + ".md")).is_file(), url)
 
+    def test_language_selector_uses_published_page_urls_in_standalone_preview(self):
+        env = Environment(loader=ChoiceLoader([
+            FileSystemLoader(str(KOREAN / "overrides")),
+            DictLoader({".icons/material/translate.svg": "<svg></svg>"}),
+        ]))
+        env.filters["url"] = lambda value: value
+        data = config(KOREAN / "mkdocs.yml")
+        data["theme"]["icon"] = {}
+        context = {"config": data, "lang": SimpleNamespace(t=lambda value: value)}
+        # The real hook must retain the sibling's page path, not just the home URL.
+        for rel, page_url in (("index.md", ""), ("faq/first_time_setup.md", "faq/first_time_setup/")):
+            with self.subTest(rel=rel):
+                page = SimpleNamespace(file=SimpleNamespace(src_path=rel), url=page_url)
+                hooked = alternate_links.on_page_context(dict(context), page,
+                    {**data, "docs_dir": str(KOREAN / "docs")}, None)
+                html = Links()
+                html.feed(env.get_template("partials/alternate.html").render(**hooked))
+                self.assertIn("https://docs.gl-inet.com/router/en/4/" + page_url, html.hrefs)
+                self.assertTrue(all(url.startswith("https://docs.gl-inet.com/router/") for url in html.hrefs))
+        # 404 templates lack the page-aware context; their home fallback also works.
+        html = Links()
+        html.feed(env.get_template("partials/alternate.html").render(**context))
+        self.assertIn("https://docs.gl-inet.com/router/en/4/", html.hrefs)
+        # Already absolute links must not acquire a duplicate origin.
+        html = Links()
+        html.feed(env.get_template("partials/alternate.html").render(**context,
+            alternate_links=[{"name": "English", "lang": "en", "link": "https://docs.gl-inet.com/router/en/4/"}]))
+        self.assertEqual(["https://docs.gl-inet.com/router/en/4/"], html.hrefs)
+
     def test_shared_assets_and_consent_categories_remain_source_equivalent(self):
-        for rel in ("docs/stylesheets/extra.css", "docs/javascripts/analytics.js", "overrides/partials/alternate.html"):
+        for rel in ("docs/stylesheets/extra.css", "docs/javascripts/analytics.js"):
             self.assertEqual((ROOT / "docs/en" / rel).read_bytes(), (KOREAN / rel).read_bytes(), rel)
         en = (ROOT / "docs/en/docs/javascripts/cookieconsent.js").read_text(encoding="utf-8")
         ko = (KOREAN / "docs/javascripts/cookieconsent.js").read_text(encoding="utf-8")

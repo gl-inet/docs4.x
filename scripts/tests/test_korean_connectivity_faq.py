@@ -18,6 +18,7 @@ class KoreanConnectivityFaqTests(unittest.TestCase):
             en = (ROOT / "docs/en/docs/faq" / name).read_text(encoding="utf-8")
             ko = (ROOT / "docs/ko/docs/faq" / name).read_text(encoding="utf-8")
             with self.subTest(page=name):
+                # Preserve the English UI wording, including MAC binding.
                 # Korean may place a parent UI label before its child in prose.
                 self.assertEqual(sorted(re.findall(r"\*\*([^*]+)\*\*", en)),
                                  sorted(re.findall(r"\*\*([^*]+)\*\*", ko)))
@@ -38,7 +39,9 @@ class KoreanConnectivityFaqTests(unittest.TestCase):
         for source, target in zip(en, ko):
             with self.subTest(isp=source[1]):
                 self.assertEqual(6, len(target))
-                self.assertEqual(source[1], target[1])
+                # NBN is the name; its parenthetical scope is explanatory prose.
+                expected_provider = source[1].replace("(various ISPs)", "(여러 ISP)")
+                self.assertEqual(expected_provider, target[1])
                 self.assertEqual(re.findall(r"N/A|\d+", source[3]),
                                  re.findall(r"N/A|\d+", target[3]))
                 for pattern in (r"\d+", r"DHCP|PPPoE|IPoE|IPTV|VoIP|VLAN|EAP|MAP-E|DS-Lite|ONT|BBIX|IP Passthrough"):

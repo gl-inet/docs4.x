@@ -122,4 +122,4 @@
 | 인도 | JioFiber | DHCP | N/A | 아니요 | 많은 경우 ONT가 잠겨 있음 |
 | 싱가포르 | Singtel | PPPoE | 10 | 아니요 | VLAN 10 필수; IPTV는 별도 VLAN 사용 |
 | 싱가포르 | StarHub | DHCP | N/A | 아니요 | DHCP 기반 연결 |
-| 호주 | NBN (various ISPs) | PPPoE / DHCP | 2(일반적) | 예 | VLAN 2가 일반적이지만 ISP에 따라 다름 |
+| 호주 | NBN (여러 ISP) | PPPoE / DHCP | 2(일반적) | 예 | VLAN 2가 일반적이지만 ISP에 따라 다름 |

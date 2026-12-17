@@ -32,13 +32,15 @@
 
     ![upload config](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/upload_config_to_router.png){class="glboxshadow"}
 
-6. 右側の三点アイコンをクリックして接続します。**VPN Dashboard** に移動し、設定ファイルを選択して VPN ポリシーを設定してから接続することもできます。
+6. 右側の三点アイコンをクリックし、**Start** をクリックして接続を開始します。
 
-7. ルーターが NordVPN に接続したら、ブラウザを開き、[https://whatismyipaddress.com/](https://whatismyipaddress.com/){target="_blank"} などの IP アドレス確認サイトにアクセスします。
+    ![接続の開始](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/start_connection.png){class="glboxshadow"}
 
-    表示された IP アドレスが NordVPN から割り当てられた Dedicated IP と一致すれば、VPN 接続は成功です。
+    **VPN Dashboard** に移動し、設定ファイルを選択して VPN ポリシーを設定してから接続することもできます。
 
-    ![check ip address](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/check_ip_after_connected.png){class="glboxshadow"}
+7. ルーターが NordVPN に接続したら、ブラウザを開き、[whatismyipaddress.com](https://whatismyipaddress.com/){target="_blank"} などの IP アドレス確認サイトにアクセスします。現在の IP アドレスが NordVPN の Dedicated IP と一致すれば、VPN 接続は成功です。
+
+    ![IP アドレスの確認](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/verify_ip_address.png){class="glboxshadow"}
 
 ---
 

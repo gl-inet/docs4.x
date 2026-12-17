@@ -32,13 +32,17 @@ We gebruiken de Slate AX (GL-AXT1800) als voorbeeld. De menu’s kunnen per firm
 
     ![upload config](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/upload_config_to_router.png){class="glboxshadow"}
 
-6. Klik rechts op het pictogram met drie stippen om verbinding te maken. Je kunt ook naar **VPN Dashboard** gaan, het configuratiebestand selecteren en je VPN-beleid instellen voordat je verbinding maakt.
+6. Klik rechts op het pictogram met drie stippen en klik op **Start** om verbinding te maken.
 
-7. Zodra de router verbinding heeft met NordVPN, open je een browser en ga je naar [https://whatismyipaddress.com/](https://whatismyipaddress.com/){target="_blank"} of een andere website waar je je IP-adres kunt opzoeken.
+    ![Verbinding starten](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/start_connection.png){class="glboxshadow"}
+
+    Je kunt ook naar **VPN Dashboard** gaan, het configuratiebestand selecteren en je VPN-beleid instellen voordat je verbinding maakt.
+
+7. Zodra de router verbinding heeft met NordVPN, open je een browser en ga je naar [whatismyipaddress.com](https://whatismyipaddress.com/){target="_blank"} of een andere website waar je je IP-adres kunt opzoeken.
 
     Als het getoonde IP-adres overeenkomt met je vaste IP-adres van NordVPN, is de VPN-verbinding geslaagd.
 
-    ![check ip address](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/check_ip_after_connected.png){class="glboxshadow"}
+    ![IP-adres controleren](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/verify_ip_address.png){class="glboxshadow"}
 
 ---
 

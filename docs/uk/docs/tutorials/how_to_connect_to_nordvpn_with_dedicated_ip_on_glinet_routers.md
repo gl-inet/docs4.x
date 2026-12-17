@@ -32,13 +32,17 @@
 
     ![Завантаження конфігурації](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/upload_config_to_router.png){class="glboxshadow"}
 
-6. Щоб підключитися, натисніть значок із трьома крапками праворуч. Перед підключенням можна також перейти до **VPN Dashboard**, вибрати файл конфігурації та налаштувати політику VPN.
+6. Щоб підключитися, натисніть значок із трьома крапками праворуч і виберіть **Start**.
 
-7. Коли маршрутизатор підключиться до NordVPN, відкрийте в браузері [https://whatismyipaddress.com/](https://whatismyipaddress.com/){target="_blank"} або інший сайт для перевірки IP-адреси.
+    ![Початок підключення](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/start_connection.png){class="glboxshadow"}
+
+    Перед підключенням можна також перейти до **VPN Dashboard**, вибрати файл конфігурації та налаштувати політику VPN.
+
+7. Коли маршрутизатор підключиться до NordVPN, відкрийте в браузері [whatismyipaddress.com](https://whatismyipaddress.com/){target="_blank"} або інший сайт для перевірки IP-адреси.
 
     Якщо показана IP-адреса збігається з виділеною IP-адресою від NordVPN, VPN-з’єднання встановлено успішно.
 
-    ![Перевірка IP-адреси](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/check_ip_after_connected.png){class="glboxshadow"}
+    ![Перевірка IP-адреси](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/verify_ip_address.png){class="glboxshadow"}
 
 ---
 

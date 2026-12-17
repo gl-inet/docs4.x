@@ -32,13 +32,17 @@ Vi använder Slate AX (GL-AXT1800) som exempel. Menyerna kan variera något bero
 
     ![upload config](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/upload_config_to_router.png){class="glboxshadow"}
 
-6. Klicka på ikonen med tre punkter till höger för att ansluta. Du kan också gå till **VPN Dashboard**, välja konfigurationsfilen och ange din VPN-policy innan du ansluter.
+6. Klicka på ikonen med tre punkter till höger och klicka på **Start** för att ansluta.
 
-7. När routern har anslutit till NordVPN öppnar du en webbläsare och går till [https://whatismyipaddress.com/](https://whatismyipaddress.com/){target="_blank"} eller en annan webbplats där du kan kontrollera din IP-adress.
+    ![Starta anslutningen](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/start_connection.png){class="glboxshadow"}
+
+    Du kan också gå till **VPN Dashboard**, välja konfigurationsfilen och ange din VPN-policy innan du ansluter.
+
+7. När routern har anslutit till NordVPN öppnar du en webbläsare och går till [whatismyipaddress.com](https://whatismyipaddress.com/){target="_blank"} eller en annan webbplats där du kan kontrollera din IP-adress.
 
     Om IP-adressen som visas stämmer överens med din dedikerade IP-adress från NordVPN har VPN-anslutningen upprättats.
 
-    ![check ip address](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/check_ip_after_connected.png){class="glboxshadow"}
+    ![Kontrollera IP-adressen](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/verify_ip_address.png){class="glboxshadow"}
 
 ---
 

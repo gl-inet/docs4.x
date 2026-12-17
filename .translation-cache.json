@@ -990,6 +990,13 @@
         "target_hash": "0aff5e86cc4bedbc6e722f648bbb47275fa50c5458121579f4d218c07986c70d",
         "model": "gpt-5.6-sol",
         "updated_at": 1792584245
+      },
+      "ko": {
+        "source_hash": "c3e04825ca3bfa173f9ce9668f4b40812f71a1272255e23676421366228dda11",
+        "target_hash": "3f009fbc9030246860b7e9d5a4f78463af33026469c22fd2ea790ca3a968fe49",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797502975,
+        "source_blob": "56a0e3cd843c43d6067a3d671789c31d27bf988f"
       }
     }
   },
@@ -2756,6 +2763,13 @@
         "target_hash": "22c342f4886a09b21739b5e93cc3ccc3102f4f895dd4719f33b2cde9fdd2c103",
         "model": "gpt-5.6-sol",
         "updated_at": 1792583652
+      },
+      "ko": {
+        "source_hash": "e0287ca76fdb7f1dc8791b231e300264839716949f98c0b4b3df33bb8d84b477",
+        "target_hash": "398fc96817cb3ca510c0ab413831752dc14fa22f379a5e9b0ff8d37f1bf25684",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797502975,
+        "source_blob": "64356098f803f4e14b0d60500ffc2246dddb4d9f"
       }
     }
   },
@@ -2957,6 +2971,13 @@
         "target_hash": "482d07a4e43e1bda683b27911d2a1d5fadfb2a8644687e9a617c0094754dce82",
         "model": "reviewed-no-target-change",
         "updated_at": 1792657037
+      },
+      "ko": {
+        "source_hash": "628deb65ed7ea2d85bdfb53a4eff0a0d33b2be46e9bac9d8747b8a7fe37017fe",
+        "target_hash": "0bc74cbba92692bd9f7f5f183b69eb01f839efe3313aebee1994d325565aef45",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797502975,
+        "source_blob": "e168ba0bed93872a5d7bd9a908ec756ef165dbf9"
       }
     }
   },

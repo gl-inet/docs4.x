@@ -2456,6 +2456,13 @@
         "target_hash": "a10bfee9c19c3b5362de351978a362d8dbb1f5d3b7efb4368b9244460c6677af",
         "model": "reviewed-no-target-change",
         "updated_at": 1792657036
+      },
+      "ko": {
+        "source_hash": "c2df050c3a92f63bed0648971c03bda15ab1b0e0c207efdd2ebd8d0272a4e238",
+        "target_hash": "7d66134cdf28804c885b6c4dfbecb0657e44adec3fc22897b70009cef62fbdec",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797508480,
+        "source_blob": "afe2b355ee5cc949b6b9278409dd6168db233ffa"
       }
     }
   },

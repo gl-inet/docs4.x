@@ -139,7 +139,7 @@ TAP-S2S supports only **Global Proxy** mode. VPN policies configured on the clie
 
 When the OpenVPN tunnel is established in TAP-S2S mode, the following features are unavailable on the client router:
 
-- OpenVPN Server
+- VPN server
 - AdGuard Home
 - Parental Control
 - ZeroTier

@@ -57,7 +57,7 @@ Overview 페이지에는 일부 하드웨어의 상태가 표시되며, 다음�
 
 톱니바퀴 아이콘을 클릭하면 LED의 [Scheduled Tasks](scheduled_tasks.md)로 이동합니다.
 
-![시스템 개요, 메모리 사용량](https://static.gl-inet.com/docs/router/en/4/interface_guide/system_overview/led.png){class="glboxshadow gl-70-desktop"}
+![시스템 개요, LED](https://static.gl-inet.com/docs/router/en/4/interface_guide/system_overview/led.png){class="glboxshadow gl-70-desktop"}
 
 ## 플래시 {#flash}
 

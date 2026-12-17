@@ -331,6 +331,9 @@ class KoreanSitePilotTests(unittest.TestCase):
             self.assertEqual(tokens(ROOT / "docs/en/docs"), tokens(KOREAN / "docs"), rel)
         overview = (KOREAN / "docs/interface_guide/system_overview.md").read_text(encoding="utf-8")
         self.assertIn("](scheduled_tasks.md)", overview)
+        self.assertIn('![시스템 개요, LED](https://static.gl-inet.com/docs/router/en/4/'
+                      'interface_guide/system_overview/led.png){class="glboxshadow gl-70-desktop"}',
+                      overview)
         accel = (KOREAN / "docs/interface_guide/hardware_acceleration.md").read_text(encoding="utf-8")
         self.assertIn("](network_acceleration.md)", accel)
         for term in ("netfilter/iptables/nftables", "qdisc", "cake/fq_codel", "SoC/NIC"):

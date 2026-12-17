@@ -149,7 +149,7 @@ LuCI를 통해 라우터를 리피터로 EAP-TLS, EAP-TTLS, EAP-PEAP 또는 EAP-
 
     LuCI 인터페이스에서 Network -> Wireless로 이동하세요.
 
-    ![Xfinity Wi-Fi 구성 정보](https://static.gl-inet.com/docs/router/en/4/tutorials/eap/wireless.png){class="glboxshadow"}
+    ![LuCI의 Network 메뉴에서 Wireless 선택](https://static.gl-inet.com/docs/router/en/4/tutorials/eap/wireless.png){class="glboxshadow"}
 
     5G 또는 2.4G 섹션에서 **Scan** 버튼을 클릭하여 사용 가능한 Wi-Fi 네트워크를 검색하세요.
 

@@ -65,7 +65,7 @@ Tor 기능을 사용하면 라우터에 연결된 기기에서 인터넷으로 �
 
 ![Tor 활성화](https://static.gl-inet.com/docs/router/en/4/interface_guide/tor/enable_tor.png){class="glboxshadow"}
 
-연결이 시작됩니다. 네트워크가 요구 사항을 충족하면 연결됨 상태가 표시됩니다.
+연결이 시작됩니다. 네트워크가 요구 사항을 충족하면 연결 완료 상태가 표시됩니다.
 
 ![Tor 연결됨](https://static.gl-inet.com/docs/router/en/4/interface_guide/tor/connected.png){class="glboxshadow" width="672"}
 

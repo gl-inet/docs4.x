@@ -179,6 +179,7 @@ nav:
       - UPnP: interface_guide/upnp.md
       - IGMP 스누핑: interface_guide/igmp_snooping.md
       - 네트워크 품질: interface_guide/network_quality.md
+      - 데이터 통계: interface_guide/data_statistics.md
       - QoS: interface_guide/qos.md
       - SQM: interface_guide/sqm.md
       - 플러그인: interface_guide/plugins.md

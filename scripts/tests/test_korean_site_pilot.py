@@ -39,6 +39,7 @@ PAGES = ("index.md", "faq/first_time_setup.md", "faq/openvpn_tcp_udp.md",
          "interface_guide/usb_power.md", "interface_guide/toggle_button_settings.md",
          "interface_guide/admin_access.md", "interface_guide/ui_languages.md",
          "interface_guide/help.md", "interface_guide/qos.md", "interface_guide/sqm.md",
+         "interface_guide/data_statistics.md",
          "tutorials/how_to_upgrade_downgrade_router.md",
          "tutorials/how_to_retrieve_the_mobile_app_log.md",
          "tutorials/understanding_wifi_coverage_access_points_and_transmit_power.md",
@@ -313,6 +314,25 @@ class KoreanSitePilotTests(unittest.TestCase):
         sqm = (KOREAN / "docs/interface_guide/sqm.md").read_text(encoding="utf-8")
         for value in ("25%", "**Cake Autorate**", "**Concurrent Probes**", "**Reset to Default**"):
             self.assertIn(value, sqm)
+
+    def test_data_statistics_keeps_source_structure_and_storage_intervals(self):
+        rel = "interface_guide/data_statistics.md"
+        def tokens(root):
+            text = (root / rel).read_text(encoding="utf-8")
+            return (sorted(match.group(1) for pattern in i18n_check.LINK_RES
+                           for match in pattern.finditer(text)),
+                    re.findall(r"\{#([^}]+)\}", text),
+                    re.findall(r"v\d+(?:\.\d+)*", text),
+                    [line.strip() for line in text.splitlines()
+                     if line.strip().startswith("- GL-")])
+        self.assertEqual(tokens(ROOT / "docs/en/docs"), tokens(KOREAN / "docs"))
+        text = (KOREAN / "docs" / rel).read_text(encoding="utf-8")
+        self.assertEqual(2, text.count("15초마다 RAM"))
+        self.assertEqual(2, text.count("1시간마다 플래시"))
+        for anchor in ("data-storage-rules_1", "switch-time-range_1", "clear-statistics_1"):
+            self.assertIn("{#" + anchor + "}", text)
+        for url in tokens(KOREAN / "docs")[0]:
+            self.assertIn(anchors.resolve_target(rel, url.partition("#")[0]), (None, rel))
 
     def test_client_management_prerequisites_keep_source_invariants(self):
         for rel in ("interface_guide/clients.md", "interface_guide/network_acceleration.md",

@@ -57,7 +57,6 @@ jobs:
       - name: Run read-only Codex review
         uses: openai/codex-action@v1
         with:
-          model: gpt-6.1-sol
           openai-api-key: ${{ secrets.OPENAI_API_KEY }}
           responses-api-endpoint: ${{ secrets.CODEX_RESPONSES_API_ENDPOINT }}
           model: gpt-6.1-sol

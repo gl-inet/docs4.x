@@ -8,6 +8,26 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 class ReviewWorkflowTests(unittest.TestCase):
+    def test_review_yaml_has_no_duplicate_mapping_keys(self):
+        node = yaml.compose(
+            (ROOT / '.github/workflows/pr-review.yml').read_text(encoding='utf-8'),
+            Loader=yaml.BaseLoader,
+        )
+
+        def check(current):
+            if isinstance(current, yaml.MappingNode):
+                keys = set()
+                for key, value in current.value:
+                    self.assertNotIn(key.value, keys,
+                                     f'Duplicate YAML key {key.value!r} at line {key.start_mark.line + 1}')
+                    keys.add(key.value)
+                    check(value)
+            elif isinstance(current, yaml.SequenceNode):
+                for item in current.value:
+                    check(item)
+
+        check(node)
+
     def test_trusted_executables_and_policy(self):
         workflow = yaml.load(
             (ROOT / '.github/workflows/pr-review.yml').read_text(encoding='utf-8'),

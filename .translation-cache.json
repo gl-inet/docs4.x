@@ -8965,11 +8965,11 @@
         "updated_at": 1793158921
       },
       "ko": {
-        "source_hash": "6f6c5dbfa3a9297c60d91eae5a096747344631d74bc0d28a39abfce69481a013",
-        "target_hash": "2bd2c3d58b31d1680d5248b7e52cd941f8906e6cf209977b7f4eca8375a0cf78",
-        "model": "gpt-6.1-sol",
-        "updated_at": 1797402173,
-        "source_blob": "d550d1f2190eaf0f62c7471b3afa0d12f7687233"
+        "source_hash": "b393f9373caa44e5c4d7f447e6cbe85b5b45ff86ff81ff8d738e7fcfa8c37b4d",
+        "target_hash": "e6b37ed796dee036535fb6718e24a3cc46514d001b27990f89fc199cebef2ec7",
+        "model": "manual-sync",
+        "updated_at": 1797501762,
+        "source_blob": "2e567641890c4bfe73031b3290730957fbe8a558"
       }
     }
   },

@@ -41,6 +41,7 @@ PAGES = ("index.md", "faq/first_time_setup.md", "faq/openvpn_tcp_udp.md",
          "interface_guide/help.md", "interface_guide/qos.md", "interface_guide/sqm.md",
          "interface_guide/data_statistics.md", "interface_guide/dpi_engine.md",
          "interface_guide/content_filter.md", "interface_guide/tor.md",
+         "interface_guide/tailscale.md", "interface_guide/zerotier.md",
          "tutorials/how_to_upgrade_downgrade_router.md",
          "tutorials/how_to_retrieve_the_mobile_app_log.md",
          "tutorials/understanding_wifi_coverage_access_points_and_transmit_power.md",
@@ -340,6 +341,39 @@ class KoreanSitePilotTests(unittest.TestCase):
         redirects = next(p["redirects"] for p in config(KOREAN / "mkdocs.yml")["plugins"]
                          if isinstance(p, dict) and "redirects" in p)["redirect_maps"]
         self.assertEqual("interface_guide/dpi_engine.md", redirects["interface_guide/dpi_license.md"])
+
+    def test_overlay_networks_keep_models_routes_images_ui_and_redirects(self):
+        for rel in ("interface_guide/tailscale.md", "interface_guide/zerotier.md"):
+            def tokens(root):
+                text = (root / rel).read_text(encoding="utf-8")
+                return (sorted(match.group(1) for pattern in i18n_check.LINK_RES
+                               for match in pattern.finditer(text)),
+                        re.findall(r"\{#([^}]+)\}", text),
+                        sorted(re.findall(r"`([^`]+)`", text)),
+                        re.findall(r"v\d+(?:\.\d+)*", text),
+                        re.findall(r"\{class=[^}]+\}", text),
+                        re.findall(r"\*\*([^*]+)\*\*", text),
+                        [line.strip() for line in text.splitlines()
+                         if line.strip().startswith("- GL-")])
+            # Ignore translated bold prose (Note/Tips) while preserving actual UI labels.
+            en = tokens(ROOT / "docs/en/docs")
+            ko = tokens(KOREAN / "docs")
+            self.assertEqual(en[:5] + en[6:], ko[:5] + ko[6:], rel)
+            for label in en[5]:
+                if label not in ("Note", "Tips", "Tip", "Step 1", "Leo-Desktop", "GL-MT2500", "Troubleshooting", "custom exit node"):
+                    self.assertIn("**" + label + "**", (KOREAN / "docs" / rel).read_text(encoding="utf-8"), rel)
+        tail = (KOREAN / "docs/interface_guide/tailscale.md").read_text(encoding="utf-8")
+        for literal in ("0.0.0.0/0", "::/0", "8.8.8.8", "100.115.61.35", "100.113.50.89",
+                        "192.168.29.0/24", "192.168.8.0/24", "](#ip-masquerading)"):
+            self.assertIn(literal, tail)
+        zero = (KOREAN / "docs/interface_guide/zerotier.md").read_text(encoding="utf-8")
+        for literal in ("Personal", "Essential", "Scale", "2025", "10", "16",
+                        "192.168.29.0/24", "192.168.8.0/24"):
+            self.assertIn(literal, zero)
+        redirects = next(p["redirects"] for p in config(KOREAN / "mkdocs.yml")["plugins"]
+                         if isinstance(p, dict) and "redirects" in p)["redirect_maps"]
+        self.assertEqual("interface_guide/tailscale.md", redirects["tutorials/tailscale.md"])
+        self.assertEqual("interface_guide/zerotier.md", redirects["tutorials/zerotier.md"])
 
     def test_tor_keeps_source_tokens_model_markers_and_legacy_redirect(self):
         rel = "interface_guide/tor.md"

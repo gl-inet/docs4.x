@@ -8,68 +8,67 @@ Titta på videon eller följ stegen nedan.
 
 ---
 
-Kontrollera innan du börjar att du har en aktiv prenumeration hos en VPN-tjänsteleverantör som stöder manuell OpenVPN-konfiguration. Klicka [här](https://www.gl-inet.com/solutions/vpn/){target="_blank"} för att se vilka OpenVPN-leverantörer som är kompatibla med GL.iNet.
+Kontrollera innan du börjar att du har en aktiv prenumeration hos en VPN-tjänsteleverantör som stöder manuell OpenVPN-konfiguration. Om du är osäker på hur du får tag på konfigurationsfilen kan du följa [de här anvisningarna](../interface_guide/openvpn_client.md#get-configuration-files-from-openvpn-service-providers) eller kontakta leverantörens support.
 
 Följ stegen nedan för att konfigurera en OpenVPN-klient via routerns webbadministrationspanel.
 
-## 1. Logga in på routern {#1-log-in-to-your-router}
+1. Logga in på routern.
 
-Öppna en webbläsare och gå till routerns webbadministrationspanel (standard-IP: 192.168.8.1). Logga in med administratörslösenordet.
+    Öppna en webbläsare och gå till routerns webbadministrationspanel (standard-IP: 192.168.8.1). Logga in med administratörslösenordet.
 
-![log in](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/router-login.jpeg){class="glboxshadow"}
+    ![log in](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/router-login.jpeg){class="glboxshadow"}
 
-## 2. Konfigurera VPN-klienten {#2-set-up-vpn-client}
+2. Gå till **VPN** -> **VPN Client Profile** och välj fliken **OpenVPN** uppe till höger. Om du använder firmware v4.8 eller tidigare går du till **VPN** -> **OpenVPN Client**.
 
-Följ avsnittet för den VPN-tjänsteleverantör som du använder.
+    Om du har en NordVPN-prenumeration klickar du på **NordVPN** för att logga in. Annars klickar du på **Add Manually** för att ladda upp konfigurationsfilerna för OpenVPN.
 
-??? "NordVPN"
+    ![openvpn client initial](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/openvpn_client_initial.png){class="glboxshadow"}
 
-    1. Gå till **VPN** > **OpenVPN Client** i routerns webbadministrationspanel.
+    Följ avsnittet för den VPN-tjänsteleverantör som du använder.
 
-    2. Klicka på **NordVPN**.
+    ??? "NordVPN"
 
-        ![nordvpn](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/click-nordvpn.png){class="glboxshadow"}
+        1. Klicka på **NordVPN**.
 
-    3. Ange tjänstens inloggningsuppgifter och klicka sedan på **Save and Continue**.
+            ![nordvpn 1](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/nordvpn1.png){class="glboxshadow"}
 
-        Obs! Det är inte kontots e-postadress och lösenord, utan de tjänsteuppgifter som hämtas från NordVPN website -> Nord Dashboard.
+        2. Ange tjänstens inloggningsuppgifter och klicka sedan på **Save and Continue**.
 
-        ![save and continue](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/click-save-and-continue.png){class="glboxshadow"}
+            Obs! Använd tjänstens inloggningsuppgifter från NordVPN Dashboard på NordVPN:s webbplats. Använd inte kontots e-postadress och lösenord.
 
-    4. Välj VPN-platserna som du vill ansluta till i dialogrutan och klicka sedan på **Apply**.
+            ![nordvpn 2](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/nordvpn2.png){class="glboxshadow"}
 
-        ![apply](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/nordvpn-servers-click-apply.png){class="glboxshadow"}
+        3. Välj platserna för de VPN-servrar du vill ansluta till och klicka på **Apply**. Då visas en lista med konfigurationsfiler.
 
-    5. Välj VPN-servern som du vill ansluta till, klicka på ikonen med tre punkter och välj **Start**.
+            ![nordvpn 3](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/nordvpn3.png){class="glboxshadow"}
 
-        ![start](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/openvpn-click-start.png){class="glboxshadow"}
+        4. Välj den VPN-server du vill ansluta till, klicka på ikonen med tre punkter till höger och välj **Start**.
 
-??? "Andra VPN-tjänsteleverantörer (t.ex. Surfshark)"
+            ![nordvpn 4](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/nordvpn4.png){class="glboxshadow"}
 
-    1. Gå till **VPN** > **OpenVPN Client** i routerns webbadministrationspanel.
+    ??? "Andra OpenVPN-leverantörer"
 
-    2. Klicka på **Add Manually**.
+        1. Klicka på **Add Manually**.
 
-        ![add manually](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/openvpn-click-add-manually.png){class="glboxshadow"}
+            ![add manually 1](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/manual1.png){class="glboxshadow"}
 
-    3. Ange ett namn. Du kan ange VPN-tjänsteleverantörens namn och sedan klicka på bockikonen.
+        2. En grupp skapas automatiskt i vänster sidofält. Ge gruppen ett beskrivande namn och klicka på bockikonen.
 
-        ![click-check-icon](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/click-check-icon.png){class="glboxshadow"}
+            ![add manually 2](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/manual2.png){class="glboxshadow"}
 
-    4. Kontrollera att du har laddat ned konfigurationsfilen från VPN-tjänsteleverantören och eventuella tjänsteuppgifter.
-    5. Ladda upp konfigurationsfilen som du hämtade.
+        3. Kontrollera att du har laddat ned konfigurationsfilen från VPN-tjänsteleverantören och eventuella tjänsteuppgifter. Om du är osäker på hur du får tag på konfigurationsfilen kan du följa [de här anvisningarna](../interface_guide/openvpn_client.md#get-configuration-files-from-openvpn-service-providers) eller kontakta leverantörens support.
 
-        Ange tjänstens inloggningsuppgifter om de krävs och klicka sedan på **Apply**.
+        4. Ladda upp konfigurationsfilen som du hämtade. Ange tjänstens inloggningsuppgifter om de krävs och klicka sedan på **Apply**.
 
-        ![apply](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/openvpn-click-apply.png){class="glboxshadow"}
+            ![add manually 3](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/manual3.png){class="glboxshadow"}
 
-    6. Klicka på ikonen med tre punkter bredvid VPN-serveradressen och välj **Start**.
+        5. Klicka på ikonen med tre punkter till höger och sedan på **Start** för att ansluta.
 
-        ![start](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/openvpn-manual-click-start.png){class="glboxshadow"}
+            ![add manually 4](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/manual4.png){class="glboxshadow"}
 
-## 3. Verifiera VPN-anslutningen {#3-verify-vpn-connection}
+3. Verifiera VPN-anslutningen.
 
-Öppna en webbläsare och sök efter din IP-adress och plats. Om de stämmer överens med VPN-serverns IP-adress och plats i stället för internetleverantörens har VPN-anslutningen upprättats.
+    Öppna en webbläsare och sök efter din IP-adress och plats. Om de stämmer överens med VPN-serverns IP-adress och plats i stället för internetleverantörens har VPN-anslutningen upprättats.
 
 ---
 

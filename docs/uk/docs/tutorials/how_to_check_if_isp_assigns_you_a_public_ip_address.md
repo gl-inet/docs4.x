@@ -11,7 +11,7 @@
 1. Увійдіть у панель адміністрування маршрутизатора.
     * Для маршрутизаторів GL.iNet відкрийте `192.168.8.1` у веббраузері та ввійдіть.
     * Якщо в мережі кілька маршрутизаторів, увійдіть у панель адміністрування основного.
-2. Знайдіть IP-адресу WAN у панелі адміністрування, наприклад 42.XXX.XX.
+2. Знайдіть IP-адресу WAN у панелі адміністрування, наприклад 42.XXX.XX.XXX.
 ![Пошук IP-адреси WAN](https://static.gl-inet.com/docs/router/en/4/tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address/locate-ip-address.png){class="glboxshadow"}
 3. У веббраузері виконайте пошук `what is my ip`.
 ![Пошук what is my ip](https://static.gl-inet.com/docs/router/en/4/tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address/search-what-is-my-ip.png){class="glboxshadow"}

@@ -8,68 +8,67 @@ Sehen Sie sich dieses Video an oder folgen Sie den untenstehenden Schritten.
 
 ---
 
-Bevor Sie beginnen, stellen Sie sicher, dass Sie ein aktives Abonnement bei einem VPN-Dienstanbieter haben, der die manuelle OpenVPN-Konfiguration unterstützt. Klicken Sie [hier](https://www.gl-inet.com/solutions/vpn/){target="_blank"}, um die mit GL.iNet kompatiblen OpenVPN-Anbieter anzuzeigen.
+Bevor Sie beginnen, stellen Sie sicher, dass Sie ein aktives Abonnement bei einem VPN-Dienstanbieter haben, der die manuelle OpenVPN-Konfiguration unterstützt. Falls Sie nicht wissen, wie Sie die Konfigurationsdatei erhalten, lesen Sie [diese Anleitung](../interface_guide/openvpn_client.md#get-configuration-files-from-openvpn-service-providers) oder wenden Sie sich an den Support Ihres VPN-Anbieters.
 
 Im Folgenden finden Sie die Schritte zum Einrichten eines OpenVPN-Clients über das Web-Admin-Panel des Routers.
 
-## 1. Am Router anmelden {#1-log-in-to-your-router}
+1. Melden Sie sich am Router an.
 
-Öffnen Sie einen Webbrowser und rufen Sie das Web-Admin-Panel des Routers auf (Standard-IP: 192.168.8.1). Melden Sie sich mit Ihrem Admin-Passwort an.
+    Öffnen Sie einen Webbrowser und rufen Sie das Web-Admin-Panel des Routers auf (Standard-IP: 192.168.8.1). Melden Sie sich mit Ihrem Admin-Passwort an.
 
-![log in](https://static.gl-inet.com/docs/router/de/4/tutorials/set_up_openvpn_client/router-login.jpeg){class="glboxshadow"}
+    ![log in](https://static.gl-inet.com/docs/router/de/4/tutorials/set_up_openvpn_client/router-login.jpeg){class="glboxshadow"}
 
-## 2. VPN-Client einrichten {#2-set-up-vpn-client}
+2. Gehen Sie zu **VPN** -> **VPN Client Profile** und wählen Sie oben rechts die Registerkarte **OpenVPN** aus. Bei Firmware v4.8 und früheren Versionen gehen Sie zu **VPN** -> **OpenVPN Client**.
 
-Wählen Sie den Abschnitt aus, der zu dem von Ihnen verwendeten VPN-Dienstanbieter passt.
+    Wenn Sie ein NordVPN-Abonnement haben, klicken Sie zur Anmeldung auf **NordVPN**. Andernfalls klicken Sie auf **Add Manually**, um die OpenVPN-Konfigurationsdateien hochzuladen.
 
-??? "NordVPN"
+    ![Startansicht des OpenVPN-Clients](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/openvpn_client_initial.png){class="glboxshadow"}
 
-    1. Gehen Sie im Web-Admin-Panel des Routers zu **VPN** > **OpenVPN Client**.
+    Wählen Sie den Abschnitt aus, der zu dem von Ihnen verwendeten VPN-Dienstanbieter passt.
 
-    2. Klicken Sie auf **NordVPN**.
+    ??? "NordVPN"
 
-        ![nordvpn](https://static.gl-inet.com/docs/router/de/4/tutorials/set_up_openvpn_client/click-nordvpn.png){class="glboxshadow"}
+        1. Klicken Sie auf **NordVPN**.
 
-    3. Geben Sie Ihre Service-Anmeldedaten ein und klicken Sie dann auf **Save and Continue**.
+            ![NordVPN 1](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/nordvpn1.png){class="glboxshadow"}
 
-        Hinweis: Dies ist **NICHT** die E-Mail-Adresse bzw. das Passwort Ihres Login-Kontos, sondern die Service-Anmeldedaten, die Sie auf der NordVPN-Website unter Nord Dashboard erhalten.
+        2. Geben Sie Ihre Service-Zugangsdaten ein und klicken Sie auf **Save and Continue**.
 
-        ![save and continue](https://static.gl-inet.com/docs/router/de/4/tutorials/set_up_openvpn_client/click-save-and-continue.png){class="glboxshadow"}
+            Hinweis: Verwenden Sie die Service-Zugangsdaten aus Ihrem NordVPN Dashboard auf der NordVPN-Website. Verwenden Sie dafür weder die E-Mail-Adresse noch das Passwort Ihres Kontos.
 
-    4. Wählen Sie im Dialogfeld die VPN-Standorte aus, mit denen Sie sich verbinden möchten, und klicken Sie dann auf **Apply**.
+            ![NordVPN 2](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/nordvpn2.png){class="glboxshadow"}
 
-        ![apply](https://static.gl-inet.com/docs/router/de/4/tutorials/set_up_openvpn_client/nordvpn-servers-click-apply.png){class="glboxshadow"}
+        3. Wählen Sie die Standorte der VPN-Server aus, mit denen Sie sich verbinden möchten, und klicken Sie auf **Apply**. Anschließend wird eine Liste der Konfigurationsdateien angezeigt.
 
-    5. Wählen Sie den VPN-Server aus, mit dem Sie sich verbinden möchten, klicken Sie auf das Symbol mit den drei Punkten und anschließend auf **Start**.
+            ![NordVPN 3](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/nordvpn3.png){class="glboxshadow"}
 
-        ![start](https://static.gl-inet.com/docs/router/de/4/tutorials/set_up_openvpn_client/openvpn-click-start.png){class="glboxshadow"}
+        4. Wählen Sie den gewünschten VPN-Server aus, klicken Sie rechts auf das Symbol mit den drei Punkten und wählen Sie **Start** aus.
 
-??? "Andere VPN-Dienstanbieter (z. B. Surfshark)"
+            ![NordVPN 4](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/nordvpn4.png){class="glboxshadow"}
 
-    1. Gehen Sie im Web-Admin-Panel des Routers zu **VPN** > **OpenVPN Client**.
+    ??? "Andere OpenVPN-Anbieter"
 
-    2. Klicken Sie auf **Add Manually**.
+        1. Klicken Sie auf **Add Manually**.
 
-        ![add manually](https://static.gl-inet.com/docs/router/de/4/tutorials/set_up_openvpn_client/openvpn-click-add-manually.png){class="glboxshadow"}
+            ![Manuell hinzufügen 1](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/manual1.png){class="glboxshadow"}
 
-    3. Legen Sie einen Namen fest. Sie können den Namen Ihres VPN-Dienstanbieters eingeben und dann auf das Häkchensymbol klicken.
+        2. In der linken Seitenleiste wird automatisch eine Gruppe erstellt. Geben Sie der Gruppe einen aussagekräftigen Namen und klicken Sie auf das Häkchen.
 
-        ![click-check-icon](https://static.gl-inet.com/docs/router/de/4/tutorials/set_up_openvpn_client/click-check-icon.png){class="glboxshadow"}
+            ![Manuell hinzufügen 2](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/manual2.png){class="glboxshadow"}
 
-    4. Stellen Sie sicher, dass Sie die von Ihrem VPN-Dienstanbieter bereitgestellte Konfigurationsdatei sowie gegebenenfalls die Service-Anmeldedaten heruntergeladen haben.
-    5. Laden Sie die zuvor heruntergeladene Konfigurationsdatei hoch.
+        3. Stellen Sie sicher, dass Sie die Konfigurationsdatei Ihres VPN-Anbieters und gegebenenfalls die Zugangsdaten heruntergeladen haben. Falls Sie nicht wissen, wie Sie die Konfigurationsdatei erhalten, lesen Sie [diese Anleitung](../interface_guide/openvpn_client.md#get-configuration-files-from-openvpn-service-providers) oder wenden Sie sich an den Support Ihres VPN-Anbieters.
 
-        Geben Sie bei Bedarf die Service-Anmeldedaten ein und klicken Sie dann auf **Apply**.
+        4. Laden Sie die heruntergeladene Konfigurationsdatei hoch. Geben Sie bei Bedarf die Zugangsdaten ein und klicken Sie auf **Apply**.
 
-        ![apply](https://static.gl-inet.com/docs/router/de/4/tutorials/set_up_openvpn_client/openvpn-click-apply.png){class="glboxshadow"}
+            ![Manuell hinzufügen 3](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/manual3.png){class="glboxshadow"}
 
-    6. Klicken Sie neben der Adresse des VPN-Servers auf das Symbol mit den drei Punkten und anschließend auf **Start**.
+        5. Klicken Sie rechts auf das Symbol mit den drei Punkten und dann auf **Start**, um die Verbindung herzustellen.
 
-        ![start](https://static.gl-inet.com/docs/router/de/4/tutorials/set_up_openvpn_client/openvpn-manual-click-start.png){class="glboxshadow"}
+            ![Manuell hinzufügen 4](https://static.gl-inet.com/docs/router/en/4/tutorials/set_up_openvpn_client/manual4.png){class="glboxshadow"}
 
-## 3. VPN-Verbindung überprüfen {#3-verify-vpn-connection}
+3. Überprüfen Sie die VPN-Verbindung.
 
-Öffnen Sie einen Webbrowser und suchen Sie nach Ihrer IP-Adresse und Ihrem Standort. Wenn beide mit der IP des VPN-Servers (und nicht mit der IP Ihres Internetdienstanbieters) sowie dessen Standort übereinstimmen, wurde die VPN-Verbindung erfolgreich hergestellt.
+    Öffnen Sie einen Webbrowser und suchen Sie nach Ihrer IP-Adresse und Ihrem Standort. Wenn beide mit der IP des VPN-Servers (und nicht mit der IP Ihres Internetdienstanbieters) sowie dessen Standort übereinstimmen, wurde die VPN-Verbindung erfolgreich hergestellt.
 
 ---
 

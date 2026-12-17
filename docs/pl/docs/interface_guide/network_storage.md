@@ -20,7 +20,7 @@ Zazwyczaj modele z portami USB lub gniazdami MicroSD(TF) obsługują magazyn sie
 
 W przypadku urządzeń z pamięcią flash o pojemności 32 MB lub mniejszej funkcja magazynu sieciowego nie jest jeszcze obsługiwana.
 
-| Model routera                          | Samba | Webdav | DLNA | Port USB | Karta MicroSD |
+| Model routera                          | Samba | WebDAV | DLNA | Port USB | Karta MicroSD |
 | :------------------------------------- | :---: | :---: | :---: | :------: | :----------: |
 | GL-MT6000 (Fortify) | √ | √ | √ | √ | - |
 | GL-MG1300 (Mango 2) | √ | - | - | √ | - |
@@ -116,7 +116,7 @@ Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się 
 
 2. Kliknij **Quick Setup Share**, aby ustawić łącze udostępniania.
 
-    ![enable webdav](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav2.png){class="glboxshadow"}
+    ![Szybka konfiguracja udostępniania przez WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav2.png){class="glboxshadow"}
 
 3. Dodaj użytkownika i kliknij **Next**. Ten krok zostanie pominięty, jeśli masz już konto.
 
@@ -218,15 +218,15 @@ Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się 
 
     Kliknij **New Location**.
     
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Nowa lokalizacja w Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
 
     Kliknij **SMB**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Wybór usługi SMB w Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
     Wprowadź **Host**, **Username**, **Password**. W przypadku **Anonymous Access** zaznacz opcję **Anonymous**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
+    ![Ustawienia połączenia SMB w Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
 
 === "iOS"
 
@@ -334,15 +334,15 @@ Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się 
 
     Kliknij **New Location**.
     
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Nowa lokalizacja w Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
 
     Kliknij **WebDAV**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Wybór usługi WebDAV w Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
     Wprowadź **Host**, **Port**, **Username**, **Password**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
+    ![Ustawienia połączenia WebDAV w Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
 
 === "iOS"
 

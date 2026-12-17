@@ -20,7 +20,7 @@ In der Regel unterstützen Modelle mit USB-Port oder MicroSD(TF)-Slot Network St
 
 Bei Geräten mit 32 MB Flash-Speicher oder weniger wird die Network-Storage-Funktion derzeit nicht unterstützt.
 
-| Routermodell                           | Samba | Webdav | DLNA | USB-Port | MicroSD-Karte |
+| Routermodell                           | Samba | WebDAV | DLNA | USB-Port | MicroSD-Karte |
 | :------------------------------------- | :---: | :---: | :---: | :------: | :-----------: |
 | GL-MT6000 (Fortify)                    | √     | √     | √     | √        | -            |
 | GL-MG1300 (Mango 2)                    | √     | -     | -     | √        | -            |
@@ -116,7 +116,7 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
 2. Klicken Sie auf **Quick Setup Share**, um den Freigabelink einzurichten.
 
-    ![webdav 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav2.png){class="glboxshadow"}
+    ![Schnelleinrichtung einer WebDAV-Freigabe](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav2.png){class="glboxshadow"}
 
 3. Fügen Sie einen Benutzer hinzu und klicken Sie auf **Next**. Wenn bereits ein Konto vorhanden ist, wird dieser Schritt übersprungen.
 
@@ -218,15 +218,15 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
     Tippen Sie auf **New Location**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Neuer Speicherort in Cx File Explorer](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
 
     Tippen Sie auf **SMB**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Auswahl des SMB-Dienstes in Cx File Explorer](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
     Geben Sie **Host**, **Username** und **Password** ein. Bei **Anonymous Access** aktivieren Sie bitte **Anonymous**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
+    ![SMB-Verbindungseinstellungen in Cx File Explorer](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
 
 === "iOS"
 
@@ -334,15 +334,15 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
     Tippen Sie auf **New Location**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Neuer Speicherort in Cx File Explorer](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
 
     Tippen Sie auf **WebDAV**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Auswahl des WebDAV-Dienstes in Cx File Explorer](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
     Geben Sie **Host**, **Port**, **Username** und **Password** ein.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
+    ![WebDAV-Verbindungseinstellungen in Cx File Explorer](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
 
 === "iOS"
 

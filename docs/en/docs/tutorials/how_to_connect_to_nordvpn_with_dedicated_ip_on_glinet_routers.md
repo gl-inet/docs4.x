@@ -32,13 +32,15 @@ The following steps use the Slate AX (GL-AXT1800) as an example. The menus may v
 
     ![upload config](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/upload_config_to_router.png){class="glboxshadow"}
 
-6. Click the three-dot icon on the right to connect. You may also go to **VPN Dashboard**, select the configuration file and set your VPN policy before establishing a connection.
+6. Click the three-dot icon on the right and click **Start** to start a connection. 
 
-7. Once your router connects to NordVPN, open a browser and visit [https://whatismyipaddress.com/](https://whatismyipaddress.com/){target="_blank"} or any other IP address lookup website.
+    ![start connection](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/start_connection.png){class="glboxshadow"}
 
-    If it matches your dedicated IP from NordVPN, the VPN connection is successful.
+    You may also go to **VPN Dashboard**, select the configuration file and set your VPN policy before establishing a connection.
 
-    ![check ip address](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/check_ip_after_connected.png){class="glboxshadow"}
+7. Once your router connects to NordVPN, open a browser and visit [whatismyipaddress.com](https://whatismyipaddress.com/){target="_blank"} or any other IP address lookup website. If your current IP matches the dedicated IP from NordVPN, the VPN connection is successful.
+
+    ![verify ip address](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/verify_ip_address.png){class="glboxshadow"}
 
 ---
 

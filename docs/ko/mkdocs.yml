@@ -173,6 +173,7 @@ nav:
       - 관리자 비밀번호: interface_guide/admin_password.md
       - 시간대: interface_guide/time_zone.md
       - WireGuard 서버: interface_guide/wireguard_server.md
+      - Urban Shield VPN 설정: interface_guide/how_to_set_up_urban_shield_vpn_on_glinet_router.md
       - 네트워크 스토리지: interface_guide/network_storage.md
       - 방화벽: interface_guide/firewall.md
       - 포트 포워딩: interface_guide/port_forwarding.md

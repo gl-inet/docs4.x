@@ -48,6 +48,8 @@ plugins:
         'tutorials/ipv6.md': 'interface_guide/ipv6.md'
         'tutorials/clients.md': 'interface_guide/clients.md'
         'tutorials/network_acceleration.md': 'interface_guide/network_acceleration.md'
+        'tutorials/hardware_acceleration.md': 'interface_guide/hardware_acceleration.md'
+        'tutorials/system_overview.md': 'interface_guide/system_overview.md'
         'tutorials/plugins.md': 'interface_guide/plugins.md'
         'tutorials/network_mode.md': 'interface_guide/network_mode.md'
         'interface_guide/firmware_upgrade.md': 'interface_guide/upgrade.md'
@@ -172,6 +174,7 @@ nav:
       - 포트 포워딩: interface_guide/port_forwarding.md
       - IPv6: interface_guide/ipv6.md
       - 클라이언트: interface_guide/clients.md
+      - 하드웨어 가속: interface_guide/hardware_acceleration.md
       - 네트워크 가속: interface_guide/network_acceleration.md
       - 네트워크 모드: interface_guide/network_mode.md
       - 메시: interface_guide/mesh.md
@@ -188,6 +191,7 @@ nav:
       - 관리자 액세스: interface_guide/admin_access.md
       - 보안 검사: interface_guide/security_scan.md
       - AdGuard Home: interface_guide/adguardhome.md
+      - 시스템 개요: interface_guide/system_overview.md
       - 업그레이드: interface_guide/upgrade.md
       - 예약 작업: interface_guide/scheduled_tasks.md
       - 디스플레이 관리: interface_guide/display_management.md

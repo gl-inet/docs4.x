@@ -8,19 +8,19 @@ Als Beispiel verwenden wir den Slate AX (GL-AXT1800). Je nach Firmware-Version k
 
     Wie unten gezeigt, lautet die zugewiesene IP **193.32.211.142** und der Server ist **United Kingdom 1625**.
 
-    ![nordvpn dedicated ip info](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/dedicated_ip_info.png){class="glboxshadow"}
+    ![nordvpn dedicated ip info](https://static.gl-inet.com/docs/router/de/4/tutorials/connect_to_nordvpn_dedicated_ip/dedicated_ip_info.png){class="glboxshadow"}
 
 2. Gehen Sie zu [https://nordvpn.com/ovpn/](https://nordvpn.com/ovpn/){target="_blank"} und suchen Sie die Konfigurationsdatei für **United Kingdom 1625**. Laden Sie die UDP- oder TCP-Konfigurationsdatei herunter.
 
-    ![download nordvpn dedicated ip info](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/download_dedicated_ip_config.png){class="glboxshadow"}
+    ![download nordvpn dedicated ip info](https://static.gl-inet.com/docs/router/de/4/tutorials/connect_to_nordvpn_dedicated_ip/download_dedicated_ip_config.png){class="glboxshadow"}
 
 3. Kehren Sie zur Seite Ihres Nord-Kontos zurück, gehen Sie zu **Manual Setup** und klicken Sie auf **Set up NordVPN Manually**, um Ihre **Service-Zugangsdaten** zu erhalten.
 
-    ![nordvpn manual setup](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/nordvpn_manual_setup.png){class="glboxshadow"}
+    ![nordvpn manual setup](https://static.gl-inet.com/docs/router/de/4/tutorials/connect_to_nordvpn_dedicated_ip/nordvpn_manual_setup.png){class="glboxshadow"}
 
     Die Service-Zugangsdaten sehen wie folgt aus.
 
-    ![nordvpn manual setup service credential](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/nordvpn_manual_setup_service_credential.png){class="glboxshadow"}
+    ![nordvpn manual setup service credential](https://static.gl-inet.com/docs/router/de/4/tutorials/connect_to_nordvpn_dedicated_ip/nordvpn_manual_setup_service_credential.png){class="glboxshadow"}
 
 4. Melden Sie sich am Web-Admin-Panel Ihres Routers an. Gehen Sie zu **VPN** -> **VPN Client Profile** und wählen Sie oben rechts die Registerkarte **OpenVPN** aus. Bei Firmware v4.8 und früheren Versionen gehen Sie zu **VPN** -> **OpenVPN Client**. Klicken Sie dann auf **Add Manually**.
 

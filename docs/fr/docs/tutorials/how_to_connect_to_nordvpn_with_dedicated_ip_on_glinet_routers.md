@@ -26,7 +26,7 @@ Les étapes suivantes prennent le Slate AX (GL-AXT1800) comme exemple. Les menus
 
     ![Ajout manuel](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/add_manually.png){class="glboxshadow"}
 
-5. Un groupe est automatiquement créé dans la barre latérale gauche. Vous pouvez lui donner un nom descriptif. Cliquez ensuite sur l’icône de validation.
+5. Un groupe est automatiquement créé dans la barre latérale gauche. Vous pouvez lui donner un nom descriptif. Cliquez ensuite sur la coche.
 
     Importez le fichier de configuration téléchargé à l’étape 2, saisissez les identifiants de service obtenus à l’étape 3, puis cliquez sur **Apply**.
 

@@ -222,7 +222,7 @@ Connect the storage device. When it is detected, the page is displayed as below.
 
     ![Cx File Explorer SMB service selection](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
-    Input the **Host**, **Username**, **Password**. If you are using anonymous access, check the **Anonymous**.
+    Enter the **Host**, **Username**, and **Password**. If you are using anonymous access, select the **Anonymous** checkbox.
 
     ![Cx File Explorer SMB connection settings](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
 
@@ -302,7 +302,7 @@ Connect the storage device. When it is detected, the page is displayed as below.
 
 === "macOS"
 
-    Many apps on macOS support WebDAV, for example, [FE File Explorer](https://apps.apple.com/hk/app/fe-file-explorer/id1444382558?l=en&mt=12){target="_blank"}, and [Cyberduck](https://cyberduck.io/download/){target="_blank"}.
+    Many apps on macOS support WebDAV, for example, [FE File Explorer](https://apps.apple.com/hk/app/fe-file-explorer/id1444382558?l=en&mt=12){target="_blank"} and [Cyberduck](https://cyberduck.io/download/){target="_blank"}.
 
     Here is an example of FE File Explorer.
 
@@ -318,7 +318,7 @@ Connect the storage device. When it is detected, the page is displayed as below.
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_webdav_connection_setting.png){class="glboxshadow"}
 
-    A warning may appear, saying "The following secure server (null) uses an untrusted certificate. Trust this server?". This is because it uses self-signed certificate. Please trust it.
+    A warning may appear, saying "The following secure server (null) uses an untrusted certificate. Trust this server?" This is because the router uses a self-signed certificate. Please trust it.
 
 === "Android"
 

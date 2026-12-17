@@ -41,6 +41,7 @@ PAGES = ("index.md", "faq/first_time_setup.md", "faq/openvpn_tcp_udp.md",
          "interface_guide/help.md", "interface_guide/qos.md", "interface_guide/sqm.md",
          "interface_guide/data_statistics.md", "interface_guide/system_overview.md",
          "interface_guide/hardware_acceleration.md", "interface_guide/dpi_engine.md",
+         "interface_guide/how_to_set_up_urban_shield_vpn_on_glinet_router.md",
          "interface_guide/content_filter.md", "interface_guide/tor.md",
          "tutorials/how_to_upgrade_downgrade_router.md",
          "tutorials/how_to_retrieve_the_mobile_app_log.md",
@@ -316,6 +317,24 @@ class KoreanSitePilotTests(unittest.TestCase):
         sqm = (KOREAN / "docs/interface_guide/sqm.md").read_text(encoding="utf-8")
         for value in ("25%", "**Cake Autorate**", "**Concurrent Probes**", "**Reset to Default**"):
             self.assertIn(value, sqm)
+
+    def test_urban_shield_keeps_source_structure_ui_and_self_link(self):
+        rel = "interface_guide/how_to_set_up_urban_shield_vpn_on_glinet_router.md"
+        def tokens(root):
+            text = (root / rel).read_text(encoding="utf-8")
+            return (sorted(match.group(1) for pattern in i18n_check.LINK_RES
+                           for match in pattern.finditer(text)),
+                    re.findall(r"\{#([^}]+)\}", text),
+                    re.findall(r"v\d+(?:\.\d+)*", text),
+                    re.findall(r"\{class=[^}]+\}", text),
+                    re.findall(r"\*\*([^*]+)\*\*", text))
+        self.assertEqual(tokens(ROOT / "docs/en/docs"), tokens(KOREAN / "docs"))
+        text = (KOREAN / "docs" / rel).read_text(encoding="utf-8")
+        for literal in ("GL-B3000", "192.168.8.1", "v4.7", "](#4-network-setup)",
+                        "**Save And Continue**", "**Go Renew**"):
+            self.assertIn(literal, text)
+        self.assertEqual(15, text.count("!["))
+        self.assertTrue(text.rstrip().endswith("---"))
 
     def test_overview_and_legacy_acceleration_keep_source_invariants(self):
         for rel in ("interface_guide/system_overview.md", "interface_guide/hardware_acceleration.md"):

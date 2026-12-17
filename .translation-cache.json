@@ -1036,6 +1036,13 @@
         "target_hash": "d50848f3bb6283adfba4dd43f54991e184f1814f8c1293a53eb163935f0b46dd",
         "model": "gpt-5.6-sol",
         "updated_at": 1792583652
+      },
+      "ko": {
+        "source_hash": "a5ed4e2c46d28ff81f2044eeba7c5141189d59a4a645bff9efa719c8d4f593f9",
+        "target_hash": "0c747c19bc1f37e8dbcd5f7e01ad2795bf444b3cd39101cc66282017a8d3c092",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797493248,
+        "source_blob": "19120d5fb7e9d0b22f0d251a5812d933bb3b571f"
       }
     }
   },
@@ -2150,6 +2157,13 @@
         "model": "codex",
         "updated_at": 1795581778,
         "source_blob": "07d9e66315db0ea52aa8af13ec0f0d78f6dd7f3f"
+      },
+      "ko": {
+        "source_hash": "75992886f01a26a75b4330b6a4c7c6adb8d332cddc6507ecac2cc05f7976c4bb",
+        "target_hash": "eeb37088cb7d185d5318e8e3e61a61ebbe80660bc64e87f6fa7492c15f71fed1",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797493248,
+        "source_blob": "07d9e66315db0ea52aa8af13ec0f0d78f6dd7f3f"
       }
     }
   },
@@ -2217,6 +2231,13 @@
         "model": "codex",
         "updated_at": 1796341983,
         "source_blob": "037436be86f80ab84b93dec777f92582afbd4925"
+      },
+      "ko": {
+        "source_hash": "b819c108fb6d47486d38fffb294cbfd37780e3035214a5381bfe9bc555d0a97c",
+        "target_hash": "e70da49dc9ad6405a7d4425378ac5b38936988090c267fb04bc7c11f226882b4",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797493248,
+        "source_blob": "037436be86f80ab84b93dec777f92582afbd4925"
       }
     }
   },
@@ -2283,6 +2304,13 @@
         "target_hash": "c4be777740418cc828200a33c97582570da7f3ce387b9d262267c5a8395a1bd6",
         "model": "codex",
         "updated_at": 1796341983,
+        "source_blob": "f9bc476020aa1ba2855b34573f6788f24dc7dddb"
+      },
+      "ko": {
+        "source_hash": "dc666b830e36c3a9958c805e13229abd58c7680ef1ffc37eb2c3de373732b9cb",
+        "target_hash": "4af081308015973602f8ac78261980a8a3260689020a821607aa145af8e371ec",
+        "model": "gpt-6.1-sol",
+        "updated_at": 1797493248,
         "source_blob": "f9bc476020aa1ba2855b34573f6788f24dc7dddb"
       }
     }

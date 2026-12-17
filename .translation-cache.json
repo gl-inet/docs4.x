@@ -8677,67 +8677,67 @@
   "docs/en/docs/tutorials/how_to_connect_to_nordvpn_with_dedicated_ip_on_glinet_routers.md": {
     "targets": {
       "de": {
-        "source_hash": "801559323ef1131f07030fa2f749bc0811428a6038f3880808810968784e19e4",
-        "target_hash": "eb449c59113b9c8a0c59306bdff27bf14721fab5aafcb99b75fcb2403ff2c9c8",
-        "model": "codex",
-        "updated_at": 1797463845,
-        "source_blob": "7b17602314897a659be6ddd3e1ec750f212448b4"
+        "source_hash": "3341e7c782f84c4489e8be37dcba842f2ebffc836b822d8303dfa5107d9326a5",
+        "target_hash": "d4a586dd7faf9c7c32cb6258bfc0b1db3ea833a66cbf000203224d3919ebb032",
+        "model": "GPT-6.1 Sol",
+        "updated_at": 1797477079,
+        "source_blob": "f0545e7ee39fb8dd61adc4f936272dfa6e1ead7a"
       },
       "es": {
-        "source_hash": "801559323ef1131f07030fa2f749bc0811428a6038f3880808810968784e19e4",
-        "target_hash": "20da2f52c26d79bf729d89937a747d5332cd96a2bf018e21f7f52b1ec7397544",
-        "model": "codex",
-        "updated_at": 1797463946,
-        "source_blob": "7b17602314897a659be6ddd3e1ec750f212448b4"
+        "source_hash": "3341e7c782f84c4489e8be37dcba842f2ebffc836b822d8303dfa5107d9326a5",
+        "target_hash": "2a1ee039a8b1a996ae48de1ae3237a8952cd8ab73cab67989eac7d6f5af6ed75",
+        "model": "GPT-6.1 Sol",
+        "updated_at": 1797476272,
+        "source_blob": "f0545e7ee39fb8dd61adc4f936272dfa6e1ead7a"
       },
       "fr": {
-        "source_hash": "801559323ef1131f07030fa2f749bc0811428a6038f3880808810968784e19e4",
-        "target_hash": "2127f4861713b465fa146e829654628602f6f758c6510357c154f09744f7190f",
-        "model": "codex",
-        "updated_at": 1797464040,
-        "source_blob": "7b17602314897a659be6ddd3e1ec750f212448b4"
+        "source_hash": "3341e7c782f84c4489e8be37dcba842f2ebffc836b822d8303dfa5107d9326a5",
+        "target_hash": "47c3dcb1fe8f2fa5bbee1b9bc79b037a5ae65c0a41c9dc7451fcee4419097eb4",
+        "model": "GPT-6.1 Sol",
+        "updated_at": 1797477079,
+        "source_blob": "f0545e7ee39fb8dd61adc4f936272dfa6e1ead7a"
       },
       "it": {
-        "source_hash": "801559323ef1131f07030fa2f749bc0811428a6038f3880808810968784e19e4",
-        "target_hash": "3c27ab1eb02bc83b443913e215b397fe632dc7ec0afad5246c8b6e92008db2a9",
-        "model": "codex",
-        "updated_at": 1797463869,
-        "source_blob": "7b17602314897a659be6ddd3e1ec750f212448b4"
+        "source_hash": "3341e7c782f84c4489e8be37dcba842f2ebffc836b822d8303dfa5107d9326a5",
+        "target_hash": "290bbb3f9b2c6ee55eaca0815e94b9c59e691d9c170f3f72e10064e27b8dfe23",
+        "model": "GPT-6.1 Sol",
+        "updated_at": 1797476272,
+        "source_blob": "f0545e7ee39fb8dd61adc4f936272dfa6e1ead7a"
       },
       "ja": {
-        "source_hash": "801559323ef1131f07030fa2f749bc0811428a6038f3880808810968784e19e4",
-        "target_hash": "598eb6b843b3cc54325ff69cc2628a47ebadf63502b1ac39e89c5ca8215da7a2",
-        "model": "codex",
-        "updated_at": 1797463972,
-        "source_blob": "7b17602314897a659be6ddd3e1ec750f212448b4"
+        "source_hash": "3341e7c782f84c4489e8be37dcba842f2ebffc836b822d8303dfa5107d9326a5",
+        "target_hash": "0094e3e112431c5a70d0d7dec8ee49adf93c1999daf17330788d532ba5ffba71",
+        "model": "GPT-6.1 Sol",
+        "updated_at": 1797476272,
+        "source_blob": "f0545e7ee39fb8dd61adc4f936272dfa6e1ead7a"
       },
       "pl": {
-        "source_hash": "801559323ef1131f07030fa2f749bc0811428a6038f3880808810968784e19e4",
-        "target_hash": "19ae13a6d018de6e7754c66b506feb70c86419767d46443b7cd4224956d4bbcf",
-        "model": "codex",
-        "updated_at": 1797464099,
-        "source_blob": "7b17602314897a659be6ddd3e1ec750f212448b4"
+        "source_hash": "3341e7c782f84c4489e8be37dcba842f2ebffc836b822d8303dfa5107d9326a5",
+        "target_hash": "28e0a029ad2e89672cfe0577f90eecf9c41160fe4cd9784abfc68fe0351dc6ae",
+        "model": "GPT-6.1 Sol",
+        "updated_at": 1797476272,
+        "source_blob": "f0545e7ee39fb8dd61adc4f936272dfa6e1ead7a"
       },
       "uk": {
-        "source_hash": "801559323ef1131f07030fa2f749bc0811428a6038f3880808810968784e19e4",
-        "target_hash": "c0149eed8f98aa2873c39c2bf2a3bdfe73c97bed7b2797841df80adc6454b943",
-        "model": "codex",
-        "updated_at": 1797464034,
-        "source_blob": "7b17602314897a659be6ddd3e1ec750f212448b4"
+        "source_hash": "3341e7c782f84c4489e8be37dcba842f2ebffc836b822d8303dfa5107d9326a5",
+        "target_hash": "9d7f334e2200ed9d75ecc8c1078dfedb81fece1d14449e5dd32ccc34faf958c9",
+        "model": "GPT-6.1 Sol",
+        "updated_at": 1797476272,
+        "source_blob": "f0545e7ee39fb8dd61adc4f936272dfa6e1ead7a"
       },
       "nl": {
-        "source_hash": "801559323ef1131f07030fa2f749bc0811428a6038f3880808810968784e19e4",
-        "target_hash": "4cb71ac7aa8a61c90b3f31046469ad78d390c40c7c5702170e9ca76b4e512822",
-        "model": "codex",
-        "updated_at": 1797463910,
-        "source_blob": "7b17602314897a659be6ddd3e1ec750f212448b4"
+        "source_hash": "3341e7c782f84c4489e8be37dcba842f2ebffc836b822d8303dfa5107d9326a5",
+        "target_hash": "e90ebedd93f50ae751cea6b6570895669e8bbcef523c3ac7b66ec54d454fdd6f",
+        "model": "GPT-6.1 Sol",
+        "updated_at": 1797476272,
+        "source_blob": "f0545e7ee39fb8dd61adc4f936272dfa6e1ead7a"
       },
       "sv": {
-        "source_hash": "801559323ef1131f07030fa2f749bc0811428a6038f3880808810968784e19e4",
-        "target_hash": "b3407463dc6cd2d20cc7bc4a97f3dae4a5b5de2ddf719b711d85c47f83917311",
-        "model": "codex",
-        "updated_at": 1797463954,
-        "source_blob": "7b17602314897a659be6ddd3e1ec750f212448b4"
+        "source_hash": "3341e7c782f84c4489e8be37dcba842f2ebffc836b822d8303dfa5107d9326a5",
+        "target_hash": "77a28e6949ef9e39e0c1b43938eac44dbe4c5e2ecb3256de1cb61f2e10bb6e1d",
+        "model": "GPT-6.1 Sol",
+        "updated_at": 1797476272,
+        "source_blob": "f0545e7ee39fb8dd61adc4f936272dfa6e1ead7a"
       }
     }
   },

@@ -32,13 +32,15 @@ Poniższe kroki przedstawiono na przykładzie routera Slate AX (GL-AXT1800). Men
 
     ![upload config](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/upload_config_to_router.png){class="glboxshadow"}
 
-6. Kliknij ikonę trzech kropek po prawej stronie, aby się połączyć. Możesz też przejść do **VPN Dashboard**, wybrać plik konfiguracyjny i ustawić politykę VPN przed nawiązaniem połączenia.
+6. Kliknij ikonę trzech kropek po prawej stronie, a następnie kliknij **Start**, aby nawiązać połączenie.
 
-7. Gdy router połączy się z NordVPN, otwórz przeglądarkę i przejdź na stronę [https://whatismyipaddress.com/](https://whatismyipaddress.com/){target="_blank"} lub inną stronę umożliwiającą sprawdzenie adresu IP.
+    ![Uruchomienie połączenia](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/start_connection.png){class="glboxshadow"}
 
-    Jeśli wyświetlony adres IP jest zgodny z dedykowanym adresem IP przydzielonym przez NordVPN, połączenie VPN zostało nawiązane pomyślnie.
+    Możesz też przejść do **VPN Dashboard**, wybrać plik konfiguracyjny i ustawić politykę VPN przed nawiązaniem połączenia.
 
-    ![check ip address](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/check_ip_after_connected.png){class="glboxshadow"}
+7. Gdy router połączy się z NordVPN, otwórz przeglądarkę i przejdź na stronę [whatismyipaddress.com](https://whatismyipaddress.com/){target="_blank"} lub inną stronę umożliwiającą sprawdzenie adresu IP. Jeśli bieżący adres IP jest zgodny z dedykowanym adresem IP od NordVPN, połączenie VPN zostało nawiązane pomyślnie.
+
+    ![Weryfikacja adresu IP](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/verify_ip_address.png){class="glboxshadow"}
 
 ---
 

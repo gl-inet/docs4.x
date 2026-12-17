@@ -56,6 +56,7 @@ plugins:
         'tutorials/adguardhome.md': 'interface_guide/adguardhome.md'
         'tutorials/scheduled_tasks.md': 'interface_guide/scheduled_tasks.md'
         'tutorials/toggle_button_settings.md': 'interface_guide/toggle_button_settings.md'
+        'tutorials/tor.md': 'interface_guide/tor.md'
         'interface_guide/dpi_license.md': 'interface_guide/dpi_engine.md'
 
 hooks:
@@ -186,6 +187,7 @@ nav:
       - QoS: interface_guide/qos.md
       - SQM: interface_guide/sqm.md
       - 플러그인: interface_guide/plugins.md
+      - Tor: interface_guide/tor.md
       - 보안: interface_guide/security.md
       - ACL: interface_guide/acl.md
       - 관리자 액세스: interface_guide/admin_access.md

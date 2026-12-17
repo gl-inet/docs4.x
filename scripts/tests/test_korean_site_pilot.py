@@ -40,7 +40,7 @@ PAGES = ("index.md", "faq/first_time_setup.md", "faq/openvpn_tcp_udp.md",
          "interface_guide/admin_access.md", "interface_guide/ui_languages.md",
          "interface_guide/help.md", "interface_guide/qos.md", "interface_guide/sqm.md",
          "interface_guide/data_statistics.md", "interface_guide/dpi_engine.md",
-         "interface_guide/content_filter.md",
+         "interface_guide/content_filter.md", "interface_guide/tor.md",
          "tutorials/how_to_upgrade_downgrade_router.md",
          "tutorials/how_to_retrieve_the_mobile_app_log.md",
          "tutorials/understanding_wifi_coverage_access_points_and_transmit_power.md",
@@ -340,6 +340,26 @@ class KoreanSitePilotTests(unittest.TestCase):
         redirects = next(p["redirects"] for p in config(KOREAN / "mkdocs.yml")["plugins"]
                          if isinstance(p, dict) and "redirects" in p)["redirect_maps"]
         self.assertEqual("interface_guide/dpi_engine.md", redirects["interface_guide/dpi_license.md"])
+
+    def test_tor_keeps_source_tokens_model_markers_and_legacy_redirect(self):
+        rel = "interface_guide/tor.md"
+        def tokens(root):
+            text = (root / rel).read_text(encoding="utf-8")
+            return (sorted(match.group(1) for pattern in i18n_check.LINK_RES
+                           for match in pattern.finditer(text)),
+                    re.findall(r"\{#([^}]+)\}", text),
+                    re.findall(r"v\d+(?:\.\d+)*", text),
+                    re.findall(r"\{class=[^}]+\}", text),
+                    [line.strip() for line in text.splitlines()
+                     if line.strip().startswith(("- GL-", "- *GL-"))])
+        self.assertEqual(tokens(ROOT / "docs/en/docs"), tokens(KOREAN / "docs"))
+        text = (KOREAN / "docs" / rel).read_text(encoding="utf-8")
+        for literal in ("**gl-sdk4-ui-torview**", "**Custom Exit Nodes**", "TCP", "UDP",
+                        "IPv6", "AdGuard Home", "](#manual-install)"):
+            self.assertIn(literal, text)
+        redirects = next(p["redirects"] for p in config(KOREAN / "mkdocs.yml")["plugins"]
+                         if isinstance(p, dict) and "redirects" in p)["redirect_maps"]
+        self.assertEqual(rel, redirects["tutorials/tor.md"])
 
     def test_data_statistics_keeps_source_structure_and_storage_intervals(self):
         rel = "interface_guide/data_statistics.md"

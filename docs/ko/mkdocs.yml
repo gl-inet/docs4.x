@@ -56,6 +56,7 @@ plugins:
         'tutorials/adguardhome.md': 'interface_guide/adguardhome.md'
         'tutorials/scheduled_tasks.md': 'interface_guide/scheduled_tasks.md'
         'tutorials/toggle_button_settings.md': 'interface_guide/toggle_button_settings.md'
+        'interface_guide/dpi_license.md': 'interface_guide/dpi_engine.md'
 
 hooks:
   - ../../scripts/alternate_links.py
@@ -179,7 +180,9 @@ nav:
       - UPnP: interface_guide/upnp.md
       - IGMP 스누핑: interface_guide/igmp_snooping.md
       - 네트워크 품질: interface_guide/network_quality.md
+      - DPI 엔진: interface_guide/dpi_engine.md
       - 데이터 통계: interface_guide/data_statistics.md
+      - 콘텐츠 필터: interface_guide/content_filter.md
       - QoS: interface_guide/qos.md
       - SQM: interface_guide/sqm.md
       - 플러그인: interface_guide/plugins.md

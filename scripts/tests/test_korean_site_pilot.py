@@ -40,7 +40,8 @@ PAGES = ("index.md", "faq/first_time_setup.md", "faq/openvpn_tcp_udp.md",
          "interface_guide/admin_access.md", "interface_guide/ui_languages.md",
          "interface_guide/help.md", "interface_guide/qos.md", "interface_guide/sqm.md",
          "interface_guide/data_statistics.md", "interface_guide/system_overview.md",
-         "interface_guide/hardware_acceleration.md",
+         "interface_guide/hardware_acceleration.md", "interface_guide/dpi_engine.md",
+         "interface_guide/content_filter.md",
          "tutorials/how_to_upgrade_downgrade_router.md",
          "tutorials/how_to_retrieve_the_mobile_app_log.md",
          "tutorials/understanding_wifi_coverage_access_points_and_transmit_power.md",
@@ -342,6 +343,31 @@ class KoreanSitePilotTests(unittest.TestCase):
                          if isinstance(p, dict) and "redirects" in p)["redirect_maps"]
         for name in ("system_overview", "hardware_acceleration"):
             self.assertEqual(f"interface_guide/{name}.md", redirects[f"tutorials/{name}.md"])
+
+    def test_dpi_and_content_filter_keep_source_models_links_and_ui(self):
+        for rel in ("interface_guide/dpi_engine.md", "interface_guide/content_filter.md"):
+            def tokens(root):
+                text = (root / rel).read_text(encoding="utf-8")
+                return (sorted(match.group(1) for pattern in i18n_check.LINK_RES
+                               for match in pattern.finditer(text)),
+                        re.findall(r"\{#([^}]+)\}", text),
+                        re.findall(r"`([^`]+)`", text),
+                        re.findall(r"v\d+(?:\.\d+)*", text),
+                        re.findall(r"\{class=[^}]+\}", text),
+                        [line.strip() for line in text.splitlines()
+                         if line.strip().startswith("- GL-")])
+            self.assertEqual(tokens(ROOT / "docs/en/docs"), tokens(KOREAN / "docs"), rel)
+        dpi = (KOREAN / "docs/interface_guide/dpi_engine.md").read_text(encoding="utf-8")
+        self.assertIn("](upgrade.md)", dpi)
+        self.assertIn("**Enable DPI Engine**", dpi)
+        self.assertIn("**DPI Engine Version Center**", dpi)
+        filtering = (KOREAN / "docs/interface_guide/content_filter.md").read_text(encoding="utf-8")
+        for literal in ("10000", "192.168.8.0/24", "192.168.10.10", "google.com",
+                        "**Select All**", "**Confirm**", "**Game**"):
+            self.assertIn(literal, filtering)
+        redirects = next(p["redirects"] for p in config(KOREAN / "mkdocs.yml")["plugins"]
+                         if isinstance(p, dict) and "redirects" in p)["redirect_maps"]
+        self.assertEqual("interface_guide/dpi_engine.md", redirects["interface_guide/dpi_license.md"])
 
     def test_data_statistics_keeps_source_structure_and_storage_intervals(self):
         rel = "interface_guide/data_statistics.md"

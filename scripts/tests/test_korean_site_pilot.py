@@ -394,6 +394,8 @@ class KoreanSitePilotTests(unittest.TestCase):
         for literal in ("0.0.0.0/0", "::/0", "8.8.8.8", "100.115.61.35", "100.113.50.89",
                         "192.168.29.0/24", "192.168.8.0/24", "](#ip-masquerading)"):
             self.assertIn(literal, tail)
+        self.assertIn("\n**팁**: 노드 인증 키가 만료되어 연결이 끊기는 것을 방지하려면 "
+                      "출구 노드의 키 만료를 비활성화하는 것이 좋습니다.\n", tail)
         zero = (KOREAN / "docs/interface_guide/zerotier.md").read_text(encoding="utf-8")
         for literal in ("Personal", "Essential", "Scale", "2025", "10", "16",
                         "192.168.29.0/24", "192.168.8.0/24"):

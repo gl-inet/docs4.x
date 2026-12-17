@@ -236,7 +236,7 @@ Leo-Desktop을 출구 노드로 설정하는 단계는 다음과 같습니다. �
 
 ![출구 노드 실행 네트워크 구성도](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/topology.png){class="glboxshadow"}
 
-***팁**: 노드 인증 키가 만료되어 연결이 끊기는 것을 방지하려면 출구 노드의 키 만료를 비활성화하는 것이 좋습니다.*
+**팁**: 노드 인증 키가 만료되어 연결이 끊기는 것을 방지하려면 출구 노드의 키 만료를 비활성화하는 것이 좋습니다.
 
 GL-BE9300을 출구 노드로 설정하는 단계는 다음과 같습니다.
 

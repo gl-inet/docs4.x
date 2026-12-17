@@ -48,6 +48,8 @@ plugins:
         'tutorials/ipv6.md': 'interface_guide/ipv6.md'
         'tutorials/clients.md': 'interface_guide/clients.md'
         'tutorials/network_acceleration.md': 'interface_guide/network_acceleration.md'
+        'tutorials/hardware_acceleration.md': 'interface_guide/hardware_acceleration.md'
+        'tutorials/system_overview.md': 'interface_guide/system_overview.md'
         'tutorials/plugins.md': 'interface_guide/plugins.md'
         'tutorials/network_mode.md': 'interface_guide/network_mode.md'
         'interface_guide/firmware_upgrade.md': 'interface_guide/upgrade.md'
@@ -56,6 +58,8 @@ plugins:
         'tutorials/adguardhome.md': 'interface_guide/adguardhome.md'
         'tutorials/scheduled_tasks.md': 'interface_guide/scheduled_tasks.md'
         'tutorials/toggle_button_settings.md': 'interface_guide/toggle_button_settings.md'
+        'tutorials/tailscale.md': 'interface_guide/tailscale.md'
+        'tutorials/zerotier.md': 'interface_guide/zerotier.md'
         'tutorials/tor.md': 'interface_guide/tor.md'
         'interface_guide/dpi_license.md': 'interface_guide/dpi_engine.md'
 
@@ -169,11 +173,13 @@ nav:
       - 관리자 비밀번호: interface_guide/admin_password.md
       - 시간대: interface_guide/time_zone.md
       - WireGuard 서버: interface_guide/wireguard_server.md
+      - Urban Shield VPN 설정: interface_guide/how_to_set_up_urban_shield_vpn_on_glinet_router.md
       - 네트워크 스토리지: interface_guide/network_storage.md
       - 방화벽: interface_guide/firewall.md
       - 포트 포워딩: interface_guide/port_forwarding.md
       - IPv6: interface_guide/ipv6.md
       - 클라이언트: interface_guide/clients.md
+      - 하드웨어 가속: interface_guide/hardware_acceleration.md
       - 네트워크 가속: interface_guide/network_acceleration.md
       - 네트워크 모드: interface_guide/network_mode.md
       - 메시: interface_guide/mesh.md
@@ -187,12 +193,15 @@ nav:
       - QoS: interface_guide/qos.md
       - SQM: interface_guide/sqm.md
       - 플러그인: interface_guide/plugins.md
+      - Tailscale: interface_guide/tailscale.md
+      - ZeroTier: interface_guide/zerotier.md
       - Tor: interface_guide/tor.md
       - 보안: interface_guide/security.md
       - ACL: interface_guide/acl.md
       - 관리자 액세스: interface_guide/admin_access.md
       - 보안 검사: interface_guide/security_scan.md
       - AdGuard Home: interface_guide/adguardhome.md
+      - 시스템 개요: interface_guide/system_overview.md
       - 업그레이드: interface_guide/upgrade.md
       - 예약 작업: interface_guide/scheduled_tasks.md
       - 디스플레이 관리: interface_guide/display_management.md

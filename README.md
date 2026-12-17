@@ -111,17 +111,6 @@ mkdocs serve -f docs/uk/mkdocs.yml
 
 If you are reviewing or translating localized content, open the English source page and the matching localized page side by side in VS Code.
 
-### Korean Local Pilot {#korean-local-pilot}
-
-A local-only Korean preview is available under `docs/ko/`. It contains the homepage and fifty-four articles: first-time setup, OpenVPN TCP/UDP comparison, admin password, time zone, WireGuard server setup, public IP checking, port forwarding on a primary router, network storage, GL.iNet app, Security, Advanced Settings, access to the WireGuard client LAN from the server, LED indicator status, U-Boot version upgrade, Reset Firmware, OpenVPN TAP-S2S, online domain/IP filtering rules, U-Boot recovery, network repair/factory reset, web Admin Panel troubleshooting, Firewall, Port Forwarding, IPv6, Clients, Network Acceleration, Plug-ins, Network Mode, Mesh, Wi-Fi coverage/access points/transmit power, NAT Settings, UPnP, IGMP Snooping, Network Quality, Upgrade, manual firmware upgrade/downgrade, Log, mobile app log retrieval, Scheduled Tasks, Display Management, USB & Power, Toggle Button Settings, ACL, Security Scan, AdGuard Home, client blocking, Admin Access, UI Languages, Help, QoS, SQM, Data Statistics, DPI Engine, Content Filter, and Tor. The latest batch covers Tor's TCP routing, compatibility warnings, firmware navigation and model-specific plug-in installation; it adds no cross-article dependency. Help preserves its source-relative homepage link. This documentation does not imply that a Korean firmware UI language pack is available. The manual upgrade/downgrade tutorial preserves its source-relative link to the existing Korean U-Boot recovery page. UPnP's source-relative Port Forwarding and DMZ links also resolve to the existing Korean article. The Network Mode reading chain includes its Mesh comparison and Wi-Fi deployment prerequisites. Dependency-first batches now include the complete recovery/troubleshooting chain and the mutually linked legacy Firewall/current Port Forwarding pair. The WireGuard IPv6 and prerequisite port-forwarding entries now use source-relative links to their Korean targets. The WireGuard workflow links locally to its translated public-IP and port-forwarding prerequisites; untranslated destinations explicitly open English documentation. No Korean manuals are implied.
-
-```bash
-mkdocs serve -f docs/ko/mkdocs.fast.yml
-mkdocs build -f docs/ko/mkdocs.yml --strict
-```
-
-The fast configuration is only for editing; use the normal configuration for final validation. Run Korean checks explicitly (`python scripts/anchors.py check --lang ko` and scoped `python scripts/i18n_check.py <page> --lang ko`). The full `python scripts/i18n_check.py --lang ko` and Korean delta report still show the untranslated catalog and deferred redirects; a passing pilot check is not launch approval. Korean remains outside scheduled translation, deployment, and the public language selectors. See the [Korean translation reference](.agents/skills/glinet-docs-translation/references/korean.md) before extending the pilot. Korean-reader and full browser review remain required before launch.
-
 ## Checks Before Committing
 
 Enable the repository's pre-commit hook once per clone:

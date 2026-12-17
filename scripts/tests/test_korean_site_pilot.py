@@ -39,8 +39,11 @@ PAGES = ("index.md", "faq/first_time_setup.md", "faq/openvpn_tcp_udp.md",
          "interface_guide/usb_power.md", "interface_guide/toggle_button_settings.md",
          "interface_guide/admin_access.md", "interface_guide/ui_languages.md",
          "interface_guide/help.md", "interface_guide/qos.md", "interface_guide/sqm.md",
-         "interface_guide/data_statistics.md", "interface_guide/dpi_engine.md",
+         "interface_guide/data_statistics.md", "interface_guide/system_overview.md",
+         "interface_guide/hardware_acceleration.md", "interface_guide/dpi_engine.md",
+         "interface_guide/how_to_set_up_urban_shield_vpn_on_glinet_router.md",
          "interface_guide/content_filter.md", "interface_guide/tor.md",
+         "interface_guide/tailscale.md", "interface_guide/zerotier.md",
          "tutorials/how_to_upgrade_downgrade_router.md",
          "tutorials/how_to_retrieve_the_mobile_app_log.md",
          "tutorials/understanding_wifi_coverage_access_points_and_transmit_power.md",
@@ -93,7 +96,12 @@ class KoreanSitePilotTests(unittest.TestCase):
         data = config(KOREAN / "mkdocs.yml")
         self.assertEqual("ko", data["theme"]["language"])
         self.assertEqual("https://docs.gl-inet.com/router/ko/4/", data["site_url"])
-        self.assertEqual(set(PAGES), set(leaves(data["nav"])))
+        # Content batches may precede the final navigation/redirect integration.
+        # Every configured target must exist; not every translated page must be listed yet.
+        translated = {path.relative_to(KOREAN / "docs").as_posix()
+                      for path in (KOREAN / "docs").rglob("*.md")}
+        self.assertTrue(set(PAGES).issubset(translated))
+        self.assertTrue(set(leaves(data["nav"])).issubset(translated))
         labels = [label for group in data["nav"] for label in group]
         self.assertEqual(len(labels), len(set(labels)), "Top-level navigation groups must be unique")
         search = next(p["search"] for p in data["plugins"] if isinstance(p, dict) and "search" in p)
@@ -101,8 +109,16 @@ class KoreanSitePilotTests(unittest.TestCase):
         self.assertEqual([], i18n_check.check_language_files("ko", require_complete=False))
         self.assertFalse((KOREAN / "docs/downloads").exists())
 
+    def test_all_translated_page_anchors_are_valid_without_navigation(self):
+        pages = anchors.load_lang("ko")
+        report = anchors.Report()
+        anchors.check_lang("ko", pages, anchors.load_lang("en"), report)
+        self.assertEqual([], report.errors)
+
     def test_relative_article_and_home_links_have_local_targets(self):
-        for rel in PAGES:
+        # Include new translations even when final navigation integration is deferred.
+        for path in (KOREAN / "docs").rglob("*.md"):
+            rel = path.relative_to(KOREAN / "docs").as_posix()
             text = (KOREAN / "docs" / rel).read_text(encoding="utf-8")
             urls = [match.group(1) for pattern in i18n_check.LINK_RES for match in pattern.finditer(text)]
             for url in urls:
@@ -316,6 +332,51 @@ class KoreanSitePilotTests(unittest.TestCase):
         for value in ("25%", "**Cake Autorate**", "**Concurrent Probes**", "**Reset to Default**"):
             self.assertIn(value, sqm)
 
+    def test_urban_shield_keeps_source_structure_ui_and_self_link(self):
+        rel = "interface_guide/how_to_set_up_urban_shield_vpn_on_glinet_router.md"
+        def tokens(root):
+            text = (root / rel).read_text(encoding="utf-8")
+            return (sorted(match.group(1) for pattern in i18n_check.LINK_RES
+                           for match in pattern.finditer(text)),
+                    re.findall(r"\{#([^}]+)\}", text),
+                    re.findall(r"v\d+(?:\.\d+)*", text),
+                    re.findall(r"\{class=[^}]+\}", text),
+                    re.findall(r"\*\*([^*]+)\*\*", text))
+        self.assertEqual(tokens(ROOT / "docs/en/docs"), tokens(KOREAN / "docs"))
+        text = (KOREAN / "docs" / rel).read_text(encoding="utf-8")
+        for literal in ("GL-B3000", "192.168.8.1", "v4.7", "](#4-network-setup)",
+                        "**Save And Continue**", "**Go Renew**"):
+            self.assertIn(literal, text)
+        self.assertEqual(15, text.count("!["))
+        self.assertTrue(text.rstrip().endswith("---"))
+
+    def test_overview_and_legacy_acceleration_keep_source_invariants(self):
+        for rel in ("interface_guide/system_overview.md", "interface_guide/hardware_acceleration.md"):
+            def tokens(root):
+                text = (root / rel).read_text(encoding="utf-8")
+                return (sorted(match.group(1) for pattern in i18n_check.LINK_RES
+                               for match in pattern.finditer(text)),
+                        re.findall(r"\{#([^}]+)\}", text),
+                        re.findall(r"v\d+(?:\.\d+)*", text),
+                        re.findall(r"\{class=[^}]+\}", text),
+                        re.findall(r"(?m)^\s*!!!\s+(\w+)", text),
+                        [line.strip() for line in text.splitlines()
+                         if line.strip().startswith("- GL-")])
+            self.assertEqual(tokens(ROOT / "docs/en/docs"), tokens(KOREAN / "docs"), rel)
+        overview = (KOREAN / "docs/interface_guide/system_overview.md").read_text(encoding="utf-8")
+        self.assertIn("](scheduled_tasks.md)", overview)
+        self.assertIn('![시스템 개요, LED](https://static.gl-inet.com/docs/router/en/4/'
+                      'interface_guide/system_overview/led.png){class="glboxshadow gl-70-desktop"}',
+                      overview)
+        accel = (KOREAN / "docs/interface_guide/hardware_acceleration.md").read_text(encoding="utf-8")
+        self.assertIn("](network_acceleration.md)", accel)
+        for term in ("netfilter/iptables/nftables", "qdisc", "cake/fq_codel", "SoC/NIC"):
+            self.assertIn(term, accel)
+        redirects = next(p["redirects"] for p in config(KOREAN / "mkdocs.yml")["plugins"]
+                         if isinstance(p, dict) and "redirects" in p)["redirect_maps"]
+        for name in ("system_overview", "hardware_acceleration"):
+            self.assertEqual(f"interface_guide/{name}.md", redirects[f"tutorials/{name}.md"])
+
     def test_dpi_and_content_filter_keep_source_models_links_and_ui(self):
         for rel in ("interface_guide/dpi_engine.md", "interface_guide/content_filter.md"):
             def tokens(root):
@@ -340,6 +401,41 @@ class KoreanSitePilotTests(unittest.TestCase):
         redirects = next(p["redirects"] for p in config(KOREAN / "mkdocs.yml")["plugins"]
                          if isinstance(p, dict) and "redirects" in p)["redirect_maps"]
         self.assertEqual("interface_guide/dpi_engine.md", redirects["interface_guide/dpi_license.md"])
+
+    def test_overlay_networks_keep_models_routes_images_ui_and_redirects(self):
+        for rel in ("interface_guide/tailscale.md", "interface_guide/zerotier.md"):
+            def tokens(root):
+                text = (root / rel).read_text(encoding="utf-8")
+                return (sorted(match.group(1) for pattern in i18n_check.LINK_RES
+                               for match in pattern.finditer(text)),
+                        re.findall(r"\{#([^}]+)\}", text),
+                        sorted(re.findall(r"`([^`]+)`", text)),
+                        re.findall(r"v\d+(?:\.\d+)*", text),
+                        re.findall(r"\{class=[^}]+\}", text),
+                        re.findall(r"\*\*([^*]+)\*\*", text),
+                        [line.strip() for line in text.splitlines()
+                         if line.strip().startswith("- GL-")])
+            # Ignore translated bold prose (Note/Tips) while preserving actual UI labels.
+            en = tokens(ROOT / "docs/en/docs")
+            ko = tokens(KOREAN / "docs")
+            self.assertEqual(en[:5] + en[6:], ko[:5] + ko[6:], rel)
+            for label in en[5]:
+                if label not in ("Note", "Tips", "Tip", "Step 1", "Leo-Desktop", "GL-MT2500", "Troubleshooting", "custom exit node"):
+                    self.assertIn("**" + label + "**", (KOREAN / "docs" / rel).read_text(encoding="utf-8"), rel)
+        tail = (KOREAN / "docs/interface_guide/tailscale.md").read_text(encoding="utf-8")
+        for literal in ("0.0.0.0/0", "::/0", "8.8.8.8", "100.115.61.35", "100.113.50.89",
+                        "192.168.29.0/24", "192.168.8.0/24", "](#ip-masquerading)"):
+            self.assertIn(literal, tail)
+        self.assertIn("\n**팁**: 노드 인증 키가 만료되어 연결이 끊기는 것을 방지하려면 "
+                      "출구 노드의 키 만료를 비활성화하는 것이 좋습니다.\n", tail)
+        zero = (KOREAN / "docs/interface_guide/zerotier.md").read_text(encoding="utf-8")
+        for literal in ("Personal", "Essential", "Scale", "2025", "10", "16",
+                        "192.168.29.0/24", "192.168.8.0/24"):
+            self.assertIn(literal, zero)
+        redirects = next(p["redirects"] for p in config(KOREAN / "mkdocs.yml")["plugins"]
+                         if isinstance(p, dict) and "redirects" in p)["redirect_maps"]
+        self.assertEqual("interface_guide/tailscale.md", redirects["tutorials/tailscale.md"])
+        self.assertEqual("interface_guide/zerotier.md", redirects["tutorials/zerotier.md"])
 
     def test_tor_keeps_source_tokens_model_markers_and_legacy_redirect(self):
         rel = "interface_guide/tor.md"

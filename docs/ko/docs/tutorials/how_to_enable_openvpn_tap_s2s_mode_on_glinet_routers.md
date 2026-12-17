@@ -139,7 +139,7 @@ TAP-S2S는 **Global Proxy** 모드만 지원합니다. TAP-S2S가 활성화된 �
 
 OpenVPN 터널이 TAP-S2S 모드로 연결되면 클라이언트 라우터에서 다음 기능을 사용할 수 없습니다.
 
-- OpenVPN Server
+- VPN 서버
 - AdGuard Home
 - Parental Control
 - ZeroTier

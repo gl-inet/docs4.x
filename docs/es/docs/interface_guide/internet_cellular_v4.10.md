@@ -293,7 +293,7 @@ Haga clic en el icono de engranaje de la esquina superior derecha y seleccione *
 
 ## Routers no celulares {#non-cellular-routers}
 
-Aunque los routers no celulares no disponen de un módem celular integrado, puede conectar un dongle USB externo (no incluido) a su puerto USB para obtener conectividad celular.
+Los siguientes pasos se aplican a los modelos sin ranura integrada para tarjeta SIM que permiten conectar un módem USB externo (no incluido) al puerto USB para acceder a la red celular.
 
 **Antes de empezar**:
 

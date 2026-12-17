@@ -20,7 +20,7 @@ Usually, models with USB ports or MicroSD(TF) slots support network storage (i.e
 
 Network Storage stöds inte på enheter med högst 32MB flashlagring.
 
-| Router Model                           | Samba | Webdav | DLNA | USB Port | MicroSD Card |
+| Routermodell                           | Samba | WebDAV | DLNA | USB-port | MicroSD-kort |
 | :------------------------------------- | :---: | :---: | :---: | :------: | :----------: |
 | GL-MT6000 (Fortify)                    | √     | √     | √     | √        | -            |
 | GL-MG1300 (Mango 2)                    | √     | -     | -     | √        | -            |
@@ -114,7 +114,7 @@ Anslut lagringsenheten. När den identifieras visas sidan nedan.
 
 2. Klicka på **Quick Setup Share** för delningslänken.
 
-    ![enable webdav](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav2.png){class="glboxshadow"}
+    ![Snabbinställning av WebDAV-delning](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav2.png){class="glboxshadow"}
 
 3. Lägg till en användare och klicka på **Next**. Steget hoppas över om ett konto redan finns.
 
@@ -216,15 +216,15 @@ Anslut lagringsenheten. När den identifieras visas sidan nedan.
 
     Click **New Location**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Ny plats i Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
 
     Click **SMB**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Val av SMB i Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
     Ange **Host**, **Username** och **Password**. Markera **Anonymous** för anonym åtkomst.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
+    ![Anslutningsinställningar för SMB i Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
 
 === "iOS"
 
@@ -332,15 +332,15 @@ Anslut lagringsenheten. När den identifieras visas sidan nedan.
 
     Click **New Location**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Ny plats i Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
 
     Click **WebDAV**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Val av WebDAV i Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
     Input the **Host**, **Port**, **Username**, **Password**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
+    ![Anslutningsinställningar för WebDAV i Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
 
 === "iOS"
 

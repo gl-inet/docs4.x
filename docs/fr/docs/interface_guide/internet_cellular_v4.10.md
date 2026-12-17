@@ -293,7 +293,7 @@ Cliquez sur l’icône d’engrenage en haut à droite, puis sélectionnez **AT 
 
 ## Routeurs non cellulaires {#non-cellular-routers}
 
-Bien que les routeurs non cellulaires n’intègrent pas de modem cellulaire, vous pouvez brancher un dongle USB externe (non fourni) sur leur port USB pour obtenir une connectivité cellulaire.
+Les étapes suivantes concernent les modèles sans emplacement intégré pour carte SIM dont le port USB permet de brancher un modem USB externe (non fourni) pour se connecter au réseau cellulaire.
 
 **Avant de commencer** :
 

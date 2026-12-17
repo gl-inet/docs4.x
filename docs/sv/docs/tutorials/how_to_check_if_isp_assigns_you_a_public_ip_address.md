@@ -11,7 +11,7 @@ Om du är osäker på om du har en offentlig IP-adress kan du kontrollera det me
 1. Logga in på routerns administrationspanel.
     * För GL.iNet-routrar anger du `192.168.8.1` i en webbläsare och loggar in.
     * Om konfigurationen innehåller flera routrar loggar du in på den primära routerns administrationspanel.
-2. Leta reda på WAN-IP-adressen i routerns administrationspanel (t.ex. 42.XXX.XX.)
+2. Leta reda på WAN-IP-adressen i routerns administrationspanel (t.ex. 42.XXX.XX.XXX)
 ![locate ip address](https://static.gl-inet.com/docs/router/en/4/tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address/locate-ip-address.png){class="glboxshadow"}
 3. Sök efter `what is my ip` i en webbläsare.
 ![what is my ip](https://static.gl-inet.com/docs/router/en/4/tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address/search-what-is-my-ip.png){class="glboxshadow"}

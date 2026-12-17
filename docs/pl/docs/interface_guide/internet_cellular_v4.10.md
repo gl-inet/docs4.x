@@ -19,7 +19,7 @@ Większość routerów GL.iNet obsługuje łączność komórkową. Ten przewodn
 
 2. **Routery bez modemu komórkowego**
 
-    Są to inne typy routerów, takie jak routery domowe, podróżne i miniaturowe oraz bramy bezpieczeństwa. Zwykle mają port USB, do którego można podłączyć modem USB (brak w zestawie), aby korzystać z sieci komórkowej. Aby skonfigurować połączenie w tych modelach, zobacz [Routery bez modemu komórkowego](#non-cellular-routers).
+    Do tej grupy należą między innymi routery domowe, podróżne i miniaturowe oraz bramy bezpieczeństwa. Zwykle mają port USB, do którego można podłączyć modem USB (brak w zestawie), aby korzystać z sieci komórkowej. Aby skonfigurować połączenie w tych modelach, zobacz [Routery bez modemu komórkowego](#non-cellular-routers).
 
 **Uwaga:** niektóre karty SIM wymagają aktywacji przed pierwszym użyciem. Aby zapewnić zgodność, aktywuj kartę SIM w smartfonie przed włożeniem jej do routera.
 
@@ -293,7 +293,7 @@ Kliknij ikonę koła zębatego w prawym górnym rogu i wybierz **AT Command**.
 
 ## Routery bez modemu komórkowego {#non-cellular-routers}
 
-Routery bez modemu komórkowego nie mają wbudowanego modemu, ale można podłączyć zewnętrzny modem USB (sprzedawany oddzielnie) do portu USB, aby uzyskać łączność komórkową.
+Poniższe kroki dotyczą modeli bez wbudowanego gniazda karty SIM, do których można podłączyć zewnętrzny modem USB (brak w zestawie) przez port USB, aby korzystać z sieci komórkowej.
 
 **Zanim zaczniesz**:
 

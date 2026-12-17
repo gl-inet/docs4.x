@@ -29,7 +29,10 @@ La mayoría de los routers GL.iNet admiten conectividad celular. Esta guía cubr
 
 ## Configuración para modelos de una sola SIM {#setup-for-single-sim-models}
 
-Los siguientes pasos se aplican a modelos con un módem celular integrado y una sola ranura para tarjeta SIM, como el GL-XE300 Puli, o con un puerto USB para conectar un módem USB externo, como el GL-AXT1800 Slate AX.
+Los siguientes pasos se aplican a dos tipos de modelos:
+
+- Modelos con un módem celular integrado y una sola ranura para tarjeta SIM, como el GL-XE300 Puli.
+- Modelos sin ranura integrada para tarjeta SIM que permiten conectar un módem USB externo al puerto USB, como el GL-AXT1800 Slate AX.
 
 Aquí usaremos como ejemplo el **GL-AXT1800 (Slate AX)** con un módem USB externo.
 

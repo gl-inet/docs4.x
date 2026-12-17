@@ -11,7 +11,7 @@ Gebruik een van de volgende methoden om te controleren of je een openbaar IP-adr
 1. Log in to your router's admin panel.
     * Voer voor GL.iNet-routers `192.168.8.1` in een webbrowser in en meld je aan.
     * Als je meerdere routers hebt, meld je je aan bij het beheerpaneel van de primaire router.
-2. Zoek in het beheerpaneel het WAN-IP-adres, bijvoorbeeld 42.XXX.XX.
+2. Zoek in het beheerpaneel het WAN-IP-adres, bijvoorbeeld 42.XXX.XX.XXX.
 ![locate ip address](https://static.gl-inet.com/docs/router/en/4/tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address/locate-ip-address.png){class="glboxshadow"}
 3. In a web browser, search `what is my ip`.
 ![what is my ip](https://static.gl-inet.com/docs/router/en/4/tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address/search-what-is-my-ip.png){class="glboxshadow"}

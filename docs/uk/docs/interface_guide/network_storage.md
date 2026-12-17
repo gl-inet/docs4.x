@@ -20,7 +20,7 @@
 
 Пристрої з обсягом флешпам’яті 32MB або менше поки не підтримують мережеве сховище.
 
-| Модель маршрутизатора | Samba | Webdav | DLNA | Порт USB | Карта MicroSD |
+| Модель маршрутизатора | Samba | WebDAV | DLNA | Порт USB | Карта MicroSD |
 | :------------------------------------- | :---: | :---: | :---: | :------: | :----------: |
 | GL-MT6000 (Fortify)                    | √     | √     | √     | √        | -            |
 | GL-MG1300 (Mango 2)                    | √     | -     | -     | √        | -            |
@@ -114,7 +114,7 @@ USB-накопичувач можна підключити безпосеред�
 
 2. Натисніть **Quick Setup Share**, щоб налаштувати посилання для спільного доступу.
 
-    ![Увімкнення WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav2.png){class="glboxshadow"}
+    ![Швидке налаштування спільного доступу через WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav2.png){class="glboxshadow"}
 
 3. Додайте користувача та натисніть **Next**. Якщо обліковий запис уже є, цей крок буде пропущено.
 
@@ -216,15 +216,15 @@ USB-накопичувач можна підключити безпосеред�
 
     Натисніть **New Location**.
 
-    ![Налаштування підключення у Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Нове розташування в Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
 
     Натисніть **SMB**.
 
-    ![Налаштування підключення у Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Вибір служби SMB у Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
     Введіть **Host**, **Username** і **Password**. Якщо увімкнено **Anonymous Access**, установіть прапорець **Anonymous**.
 
-    ![Налаштування підключення у Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
+    ![Параметри підключення через SMB у Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
 
 === "iOS"
 
@@ -332,15 +332,15 @@ USB-накопичувач можна підключити безпосеред�
 
     Натисніть **New Location**.
 
-    ![Налаштування підключення у Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Нове розташування в Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
 
     Натисніть **WebDAV**.
 
-    ![Налаштування підключення у Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Вибір служби WebDAV у Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
     Введіть **Host**, **Port**, **Username** і **Password**.
 
-    ![Налаштування підключення у Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
+    ![Параметри підключення через WebDAV у Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
 
 === "iOS"
 

@@ -114,7 +114,7 @@ Conecte el dispositivo de almacenamiento. Cuando se detecte, la página se mostr
 
 2. Haga clic en **Quick Setup Share** para configurar el enlace compartido.
 
-    ![webdav 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav2.png){class="glboxshadow"}
+    ![Configuración rápida del uso compartido mediante WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav2.png){class="glboxshadow"}
 
 3. Añada un usuario y haga clic en **Next**. Este paso se omitirá si ya tiene una cuenta.
 
@@ -216,15 +216,15 @@ Conecte el dispositivo de almacenamiento. Cuando se detecte, la página se mostr
 
     Haga clic en **New Location**.
 
-    ![página principal de cx file explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Nueva ubicación en Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
 
     Haga clic en **SMB**.
 
-    ![página principal de cx file explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Selección del servicio SMB en Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
     Introduzca **Host**, **Username** y **Password**. Si se trata de **Anonymous Access**, marque **Anonymous**.
 
-    ![página principal de cx file explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
+    ![Configuración de la conexión SMB en Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
 
 === "iOS"
 
@@ -332,15 +332,15 @@ Conecte el dispositivo de almacenamiento. Cuando se detecte, la página se mostr
 
     Haga clic en **New Location**.
 
-    ![página principal de cx file explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Nueva ubicación en Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
 
     Haga clic en **WebDAV**.
 
-    ![página principal de cx file explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Selección del servicio WebDAV en Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
     Introduzca **Host**, **Port**, **Username** y **Password**.
 
-    ![página principal de cx file explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
+    ![Configuración de la conexión WebDAV en Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
 
 === "iOS"
 

@@ -19,7 +19,7 @@ La maggior parte dei router GL.iNet supporta la connettività cellulare. Questa 
 
 2. **Router non cellulari**
 
-    I router non cellulari includono altri tipi di router, ad esempio router domestici, da viaggio o mini router e gateway di sicurezza. Solitamente dispongono di una porta USB a cui collegare un dongle USB (non incluso) per la connettività cellulare. Per configurare la connessione cellulare su questi modelli, consulta [Router non cellulari](#non-cellular-routers).
+    I router non cellulari includono, ad esempio, i router domestici, i router da viaggio, i mini router e i gateway di sicurezza. Solitamente dispongono di una porta USB a cui collegare un dongle USB (non incluso) per la connettività cellulare. Per configurare la connessione cellulare su questi modelli, consulta [Router non cellulari](#non-cellular-routers).
 
 **Nota:** alcune SIM devono essere attivate prima del primo utilizzo. Per garantire la compatibilità, attiva la SIM in uno smartphone prima di inserirla nel router.
 
@@ -293,7 +293,7 @@ Fai clic sull'icona a forma di ingranaggio nell'angolo superiore destro e selezi
 
 ## Router non cellulari {#non-cellular-routers}
 
-Sebbene i router non cellulari non dispongano di un modem cellulare integrato, puoi collegare un dongle USB esterno (non incluso) alla porta USB per ottenere la connettività cellulare.
+I passaggi seguenti si applicano ai modelli senza slot SIM integrato a cui è possibile collegare un modem USB esterno (non incluso) tramite la porta USB per accedere alla rete cellulare.
 
 **Prima di iniziare**:
 

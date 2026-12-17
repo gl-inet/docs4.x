@@ -2,13 +2,15 @@
 
 У цій статті описано налаштування з’єднання NordVPN із виділеною IP-адресою на маршрутизаторах GL.iNet.
 
-У прикладі використовується GL-AXT1800.
+У прикладі використано Slate AX (GL-AXT1800). Меню можуть дещо відрізнятися залежно від версії прошивки.
 
-1. Увійдіть у Nord Account і перевірте відомості про виділену IP-адресу. У цьому прикладі призначена IP-адреса — **193.32.211.142**, а сервер — **United Kingdom #1625**.
+1. Увійдіть у Nord Account і перевірте відомості про виділену IP-адресу.
+
+    У цьому прикладі призначена IP-адреса — **193.32.211.142**, а сервер — **United Kingdom 1625**.
 
     ![Відомості про виділену IP-адресу NordVPN](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/dedicated_ip_info.png){class="glboxshadow"}
 
-2. Перейдіть на [https://nordvpn.com/ovpn/](https://nordvpn.com/ovpn/){target="_blank"} і знайдіть файл конфігурації для **United Kingdom #1625**. Завантажте конфігурацію UDP або TCP.
+2. Перейдіть на [https://nordvpn.com/ovpn/](https://nordvpn.com/ovpn/){target="_blank"} і знайдіть файл конфігурації для **United Kingdom 1625**. Завантажте конфігурацію UDP або TCP.
 
     ![Завантаження конфігурації виділеної IP-адреси NordVPN](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/download_dedicated_ip_config.png){class="glboxshadow"}
 
@@ -16,19 +18,27 @@
 
     ![Ручне налаштування NordVPN](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/nordvpn_manual_setup.png){class="glboxshadow"}
 
+    Нижче показано облікові дані служби.
+
     ![Облікові дані служби NordVPN](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/nordvpn_manual_setup_service_credential.png){class="glboxshadow"}
 
-4. Увійдіть у вебпанель адміністрування маршрутизатора та перейдіть до **VPN** > **OpenVPN Client**. Створіть нову групу, завантажте файл конфігурації з кроку 2 та введіть облікові дані служби з кроку 3.
+4. Увійдіть у вебпанель адміністрування маршрутизатора. Перейдіть до **VPN** -> **VPN Client Profile** і виберіть вкладку **OpenVPN** у верхньому правому куті. У прошивці v4.8 і попередніх версіях перейдіть до **VPN** -> **OpenVPN Client**. Потім натисніть **Add Manually**.
 
-    ![Налаштування NordVPN на маршрутизаторі GL.iNet](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/set_up_nordvpn_on_glinet_router.png){class="glboxshadow"}
+    ![Додавання вручну](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/add_manually.png){class="glboxshadow"}
 
-    Як показано вище, виявлено дійсний файл конфігурації. Уведіть облікові дані служби NordVPN.
+5. На лівій бічній панелі автоматично з’явиться група. Дайте їй описову назву й натисніть значок галочки.
 
-5. Натисніть значок із трьома крапками праворуч, щоб підключитися. Також можна відкрити **VPN Dashboard**, вибрати файл конфігурації та натиснути **Apply** для встановлення з’єднання.
+    Завантажте на маршрутизатор файл конфігурації, отриманий на кроці 2, введіть облікові дані служби з кроку 3 й натисніть **Apply**.
 
-6. Після підключення перевірте публічну IP-адресу [тут](https://whatismyipaddress.com/){target="_blank"} та переконайтеся, що вона збігається з виділеною IP-адресою NordVPN.
+    ![Завантаження конфігурації](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/upload_config_to_router.png){class="glboxshadow"}
 
-    ![Перевірка IP-адреси після підключення](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/check_ip_after_connected.png){class="glboxshadow"}
+6. Щоб підключитися, натисніть значок із трьома крапками праворуч. Перед підключенням можна також перейти до **VPN Dashboard**, вибрати файл конфігурації та налаштувати політику VPN.
+
+7. Коли маршрутизатор підключиться до NordVPN, відкрийте в браузері [https://whatismyipaddress.com/](https://whatismyipaddress.com/){target="_blank"} або інший сайт для перевірки IP-адреси.
+
+    Якщо показана IP-адреса збігається з виділеною IP-адресою від NordVPN, VPN-з’єднання встановлено успішно.
+
+    ![Перевірка IP-адреси](https://static.gl-inet.com/docs/router/en/4/tutorials/connect_to_nordvpn_dedicated_ip/check_ip_after_connected.png){class="glboxshadow"}
 
 ---
 

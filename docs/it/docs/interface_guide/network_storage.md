@@ -20,7 +20,7 @@ Di solito, i modelli con porte USB o slot MicroSD(TF) supportano Network Storage
 
 Per i dispositivi con memoria flash di 32 MB o inferiore, la funzione Network Storage non è ancora supportata.
 
-| Router Model                           | Samba | Webdav | DLNA | USB Port | MicroSD Card |
+| Modello di router                           | Samba | WebDAV | DLNA | Porta USB | Scheda MicroSD |
 | :------------------------------------- | :---: | :---: | :---: | :------: | :----------: |
 | GL-MT6000 (Fortify)                    | √     | √     | √     | √        | -            |
 | GL-MG1300 (Mango 2) | √ | - | - | √ | - |
@@ -116,7 +116,7 @@ Collega il dispositivo di archiviazione. Quando viene rilevato, la pagina verrà
 
 2. Fai clic su **Quick Setup Share** per impostare il link di condivisione.
 
-    ![enable webdav](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav2.png){class="glboxshadow"}
+    ![Configurazione rapida della condivisione WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav2.png){class="glboxshadow"}
 
 3. Aggiungi un utente e fai clic su **Next**. Questo passaggio verrà saltato se hai già un account.
 
@@ -218,15 +218,15 @@ Collega il dispositivo di archiviazione. Quando viene rilevato, la pagina verrà
 
     Fai clic su **New Location**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Nuova posizione in Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
 
     Fai clic su **SMB**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Selezione del servizio SMB in Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
     Inserisci **Host**, **Username** e **Password**. Se si tratta di **Anonymous Access**, seleziona **Anonymous**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
+    ![Impostazioni della connessione SMB in Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
 
 === "iOS"
 
@@ -334,15 +334,15 @@ Collega il dispositivo di archiviazione. Quando viene rilevato, la pagina verrà
 
     Fai clic su **New Location**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Nuova posizione in Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
 
     Fai clic su **WebDAV**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Selezione del servizio WebDAV in Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
     Inserisci **Host**, **Port**, **Username** e **Password**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
+    ![Impostazioni della connessione WebDAV in Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
 
 === "iOS"
 

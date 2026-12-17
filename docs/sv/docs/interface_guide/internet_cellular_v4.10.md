@@ -293,7 +293,7 @@ Klicka på kugghjulet uppe till höger och välj **AT Command**.
 
 ## Non-cellular Routers {#non-cellular-routers}
 
-Routrar utan inbyggt mobilmodem kan anslutas till mobilnät med en extern USB-dongel (medföljer inte).
+Följande steg gäller modeller utan inbyggd SIM-kortplats där du kan ansluta ett externt USB-modem (medföljer inte) till USB-porten för att komma åt mobilnätet.
 
 **Innan du börjar**:
 

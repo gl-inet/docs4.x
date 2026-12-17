@@ -16,9 +16,10 @@ A local-only Korean pilot exists under `docs/ko/`; Korean is not yet a published
 ## Translation Workflow {#translation-workflow}
 
 - Translate complete dependency chains in one reviewed batch, or wait until prerequisite translations have merged. Preserve source-relative article links; do not introduce English-site fallbacks in new translations.
-- Add navigation and redirects only for translated targets. When translating a target referenced by an existing English fallback, replace that fallback with the corresponding local link and refresh its translation-cache record.
+- Translate Markdown content first. Keep `docs/ko/mkdocs.yml` unchanged during content batches; complete its navigation and source redirects in one final integration after the eligible Markdown catalog is translated. Existing navigation and redirects must continue to resolve. Translated pages may temporarily be absent from navigation, but must still build, appear in generated search and have valid source-relative links. Before release, verify complete navigation and redirect coverage.
+- When translating a target referenced by an existing English fallback, replace that fallback with the corresponding local link and refresh its translation-cache record.
 - Keep article inventories, coverage counts and per-batch progress out of this reference and the README; use the rollout inventory and PR descriptions instead.
-- Submit translation batches serially. Start the next branch from fetched current master only after the preceding batch has merged; integrate shared navigation, cache and tests once per batch.
+- Submit translation batches serially. Start the next branch from fetched current master only after the preceding batch has merged. Record genuine cache updates for the translated Markdown files and retain applicable regression tests; defer navigation/configuration cache changes to the final integration.
 
 Preview with `..\Scripts\mkdocs.exe serve -f docs/ko/mkdocs.fast.yml`. Use `docs/ko/mkdocs.yml --strict` for final builds. Korean remains unpublished and outside routine scheduled translation; automated checks do not replace Korean-reader and browser/mobile review.
 

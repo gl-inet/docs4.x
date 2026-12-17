@@ -61,7 +61,7 @@ Before you begin:
 
     !!! Tip
     
-        1. The address displayed above is the remote address in the VPN configuration, i.e., the internet exit IP address of the connected OpenVPN client. 
+        1. The address displayed above is the server address used in the VPN configuration. It can be the server's public IP address, DDNS domain, or current WAN IP.
         
         2. If your server's public IP changes frequently, you can enable DDNS to use DDNS domain as the server address.
         

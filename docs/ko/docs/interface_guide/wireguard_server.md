@@ -107,7 +107,7 @@ GL.iNet 라우터에서 WireGuard 서버를 설정하려면 다음 동영상을 
 
     필요한 경우 공인 IP, DDNS 도메인, 현재 WAN IP 중에서 서버 주소를 지정할 수 있습니다. 이 기능은 펌웨어 v4.8부터 사용할 수 있습니다. 변경하면 구성 파일의 서버 주소도 동시에 업데이트됩니다.
 
-    예를 들어 네트워크의 공인 IP가 자주 변경된다면 [DDNS](https://docs.gl-inet.com/router/en/4/interface_guide/ddns/)를 활성화하고 DDNS 도메인을 서버 주소로 사용하는 것이 좋습니다.
+    예를 들어 네트워크의 공인 IP가 자주 변경된다면 [DDNS](ddns.md)를 활성화하고 DDNS 도메인을 서버 주소로 사용하는 것이 좋습니다.
 
     ![서버 주소 변경](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_server/change_server_address.png){class="glboxshadow"}
 

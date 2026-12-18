@@ -30,7 +30,7 @@ Watch this video or follow the steps below.
     
     If you are logging in for the first time, select a language and create a login password for the router's web Admin Panel.
 
-3. Connect your router to the public hotspot. Please refer to the [Repeater](../interface_guide/internet_repeater.md/) tutorial.
+3. Connect your router to the public hotspot. Please refer to the [Repeater](../interface_guide/internet_repeater.md) tutorial.
 
 ## Troubleshooting {#troubleshooting}
 

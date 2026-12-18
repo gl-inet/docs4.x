@@ -96,12 +96,30 @@ class KoreanSitePilotTests(unittest.TestCase):
         data = config(KOREAN / "mkdocs.yml")
         self.assertEqual("ko", data["theme"]["language"])
         self.assertEqual("https://docs.gl-inet.com/router/ko/4/", data["site_url"])
-        # Content batches may precede the final navigation/redirect integration.
-        # Every configured target must exist; not every translated page must be listed yet.
         translated = {path.relative_to(KOREAN / "docs").as_posix()
                       for path in (KOREAN / "docs").rglob("*.md")}
         self.assertTrue(set(PAGES).issubset(translated))
-        self.assertTrue(set(leaves(data["nav"])).issubset(translated))
+        # Downloads is intentionally excluded; it is the only external nav target.
+        downloads = "https://docs.gl-inet.com/router/en/4/downloads/"
+        nav_targets = list(leaves(data["nav"]))
+        self.assertEqual([downloads], [url for url in nav_targets if urlsplit(url).scheme])
+        self.assertTrue((set(nav_targets) - {downloads}).issubset(translated))
+        source = config(ROOT / "docs/en/mkdocs.yml")
+
+        def nav_shape(value):
+            if isinstance(value, str):
+                return downloads if value == "downloads/index.md" else value
+            if isinstance(value, list):
+                return [nav_shape(item) for item in value]
+            if isinstance(value, dict):
+                return [nav_shape(item) for item in value.values()]
+            self.fail(f"Unexpected navigation value: {value!r}")
+
+        # Compare the complete ordered hierarchy, not merely a subset of targets.
+        self.assertEqual(nav_shape(source["nav"]), nav_shape(data["nav"]))
+        redirects = lambda cfg: next(p["redirects"]["redirect_maps"] for p in cfg["plugins"]
+                                     if isinstance(p, dict) and "redirects" in p)
+        self.assertEqual(redirects(source), redirects(data))
         labels = [label for group in data["nav"] for label in group]
         self.assertEqual(len(labels), len(set(labels)), "Top-level navigation groups must be unique")
         search = next(p["search"] for p in data["plugins"] if isinstance(p, dict) and "search" in p)

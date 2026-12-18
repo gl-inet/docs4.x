@@ -1,6 +1,6 @@
 # 기본 라우터에서 포트 포워딩을 설정하는 방법 {#how-to-set-up-port-forwarding-on-your-primary-router}
 
-GL.iNet 라우터에서 서버(예: [OpenVPN 서버](how_to_set_up_openvpn_server.md) 또는 [WireGuard 서버](https://docs.gl-inet.com/router/en/4/tutorials/build_your_own_wireguard_home_server_with_two_glinet_routers/))를 설정하고 해당 라우터가 기본 라우터에 연결되어 있다면, 기본 라우터에서 포트 포워딩을 설정해야 합니다. 이렇게 해야 서버에 정상적으로 액세스할 수 있습니다.
+GL.iNet 라우터에서 서버(예: [OpenVPN 서버](how_to_set_up_openvpn_server.md) 또는 [WireGuard 서버](build_your_own_wireguard_home_server_with_two_glinet_routers.md))를 설정하고 해당 라우터가 기본 라우터에 연결되어 있다면, 기본 라우터에서 포트 포워딩을 설정해야 합니다. 이렇게 해야 서버에 정상적으로 액세스할 수 있습니다.
 
 기본 라우터와 GL.iNet 라우터 사이에 다른 라우터가 있다면, 이 중간 라우터 모두에서 포트 포워딩을 설정해야 합니다.
 

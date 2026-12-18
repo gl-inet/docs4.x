@@ -42,7 +42,7 @@ Select the file or drag and drop it into the upload area. The system will verify
 
 - **Keep Settings:** If this option is enabled, your current settings will be retained. Do NOT check this option when downgrading firmware.
 
-    **Note**: After upgrading, ensure the router is connected to the Internet, then open **APPLICATIONS** -> **Plug-ins** to trigger the automatic download and reinstallation of previously installed packages.
+    **Note**: If you installed additional packages before upgrading, ensure the router is connected to the Internet after the upgrade. Then open **APPLICATIONS** -> **Plug-ins** to trigger their automatic download and reinstallation.
 
 Click **Install** to upgrade. 
 

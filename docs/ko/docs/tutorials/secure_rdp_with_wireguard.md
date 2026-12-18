@@ -22,11 +22,11 @@
 
 3. WireGuard 클라이언트가 서버 LAN에 액세스하도록 허용하세요.
 
-    이 단계는 펌웨어 버전에 따라 다를 수 있습니다. 아래에서 WireGuard 클라이언트로 설정한 라우터의 펌웨어 버전을 선택하여 참고하세요.
+    이 단계는 펌웨어 버전에 따라 다를 수 있습니다. 아래에서 WireGuard 서버로 설정한 라우터의 펌웨어 버전을 선택하여 참고하세요.
 
     ??? note "펌웨어 v4.7 이하"
 
-        WireGuard 클라이언트에 로그인하고 **VPN** -> **VPN Dashboard**로 이동하세요. **VPN Server**를 찾아 오른쪽의 톱니바퀴 아이콘을 클릭하세요.
+        WireGuard 서버에 로그인하고 **VPN** -> **VPN Dashboard**로 이동하세요. **VPN Server**를 찾아 오른쪽의 톱니바퀴 아이콘을 클릭하세요.
 
         ![WireGuard 서버 옵션 열기](https://static.gl-inet.com/docs/router/en/4/tutorials/wireguard_rdp/wgserver_options1.png){class="glboxshadow"}
 
@@ -36,7 +36,7 @@
 
     ??? note "펌웨어 v4.8 이상"
 
-        WireGuard 클라이언트에 로그인하고 **VPN** -> **WireGuard Server**로 이동하세요. 오른쪽 위의 **Options**를 클릭하세요.
+        WireGuard 서버에 로그인하고 **VPN** -> **WireGuard Server**로 이동하세요. 오른쪽 위의 **Options**를 클릭하세요.
 
         ![펌웨어 v4.8 이상의 WireGuard 서버 옵션 열기](https://static.gl-inet.com/docs/router/en/4/tutorials/wireguard_rdp/wgserver_options1_v4.8.png){class="glboxshadow"}
 

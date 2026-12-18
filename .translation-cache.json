@@ -17026,11 +17026,10 @@
         "updated_at": 1793158423
       },
       "ko": {
-        "source_hash": "ae26c3f1ddfd62433a693c0d635fc9bd3bc4ce1a4b4a82cdf4093da78ac60c47",
-        "target_hash": "dca41c66b03560f822971d70b954b39d71f436aedaef4f1a3dc1c1fee122e101",
+        "source_hash": "e78f985b4a24a88b7d5bc85b59474a8b94688d32059cf8c57add6ff7fdc45fb0",
+        "target_hash": "994439cb65f3272545617f9868bdb8682762be9d32d13e86c4252dc7535aff03",
         "model": "gpt-6.1-sol",
-        "updated_at": 1797556726,
-        "source_blob": "b48ad969941b8322142486329244af8934a010ce"
+        "updated_at": 1797569101
       }
     }
   },

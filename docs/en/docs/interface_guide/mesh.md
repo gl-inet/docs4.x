@@ -27,7 +27,11 @@ Not sure which mode to choose? See [Mesh vs. Extender vs. Access Point Mode](#me
     - ※ GL-XE3000 (Puli AX)
     - ※ GL-X3000 (Spitz AX)
 
-    **Note**: Models marked with ※ support Mesh in Beta firmware.
+    **Note**:
+
+    1. Models marked with ※ support Mesh in Beta firmware.
+
+    2. GL-MT5000 (Brume 3) can only serve as the main router. It does not have built-in Wi-Fi, so mesh nodes must be connected to it via Ethernet cables.
 
 ??? "Unsupported Models"
     - GL-MT6000 (Fortify)

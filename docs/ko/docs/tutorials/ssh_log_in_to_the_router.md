@@ -106,7 +106,7 @@ Windows에서는 Windows Cmd, PowerShell, Bitvise 또는 PuTTY를 사용하여 �
 
 다음 동영상을 보고 Bitvise로 라우터에 로그인하세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/7yVd5UkKJ74" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7yVd5UkKJ74" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ### PuTTY 사용하기 {#using-putty}
 

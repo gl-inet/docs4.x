@@ -47,7 +47,7 @@
 
 물리형 eSIM 카드를 처음 사용하는 경우, 이 설정 동영상을 시청하거나 아래 단계에 따라 GL.iNet 라우터에서 설정하세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/SCex_vuvgNQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/SCex_vuvgNQ" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 **1단계:** 물리형 eSIM 카드를 라우터에 삽입하세요. 자세한 방법은 아래 이미지를 참고하세요.
 

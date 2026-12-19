@@ -1,49 +1,159 @@
 # GL.iNetルーターでOpenVPN TAP-S2Sモードを有効にする方法 {#how-to-enable-openvpn-tap-s2s-mode-on-glinet-routers}
 
-## 利用シナリオ {#usage-scenarios}
+OpenVPNのTAP-S2S（サイトツーサイト）モードは、OpenVPNトンネルを通じて2台のGL.iNetルーターのLANを接続します。
 
-TAP-S2S モードを有効にすると、OpenVPN クライアント側のデバイスから OpenVPN サーバー側のデバイスへリモートアクセスでき、OpenVPN サーバー側のデバイスから OpenVPN クライアント側のデバイスへもリモートアクセスできます。ただし、TAP-S2S モードを有効にすると、OpenVPN クライアント側で設定した VPN ルールは適用されなくなります。
+TAP-S2Sは、次のような場合に便利です。
 
-## TAP-S2S と TUN モード {#tap-s2s-vs-tun-mode}
+- 2つの独立したLANを接続し、両方のLANのデバイスが相互に通信できるようにする。
+- クライアントLANのインターネットトラフィックをサーバールーター経由でルーティングする。
 
-ネットワークトポロジー
+このチュートリアルでは、**GL-MT6000**をOpenVPNサーバールーター、**GL-X3000**をOpenVPNクライアントルーターとして使用します。
 
-![tap_s2s_topology](https://static.gl-inet.com/docs/router/en/4/tutorials/tap_s2s_vs_tun/tap_s2s_topology.png){class="glboxshadow"}
+## TAP-S2SとTUNモード {#tap-s2s-vs-tun-mode}
 
-![tun_topology](https://static.gl-inet.com/docs/router/en/4/tutorials/tap_s2s_vs_tun/tun_topology.png){class="glboxshadow"}
+OpenVPNでは、TAPはレイヤー2のイーサネットブリッジを使用し、TUNはレイヤー3のIPルーティングを使用します。
 
-TAP-S2S モードと TUN モードは物理的な接続方法は同じですが、論理的な接続方法が異なります。違いは次のとおりです。
+それぞれのネットワークトポロジーは次のとおりです。
 
-1. GL-X3000 の LAN 側デバイスが GL-MT6000 の管理パネルにアクセスする場合、TAP-S2S モードでは仮想 IP を使用しませんが、TUN モードでは使用します。
-2. GL-X3000 の LAN 側デバイスが GL-X3000 自身の管理パネルにアクセスする場合、TAP-S2S モードでは仮想 IP を使用しますが、TUN モードでは使用しません。
-3. GL-X3000 の LAN 側デバイスが GL-MT6000 の LAN 側にあるデバイスの IP アドレスを把握している場合、TAP-S2S モードでは直接リモートアクセスできますが、TUN モードでは追加設定を有効にしないと直接アクセスできません。
-4. TAP-S2S モードでは、GL-X3000 は GL-MT6000 を経由してインターネットにアクセスする必要があります。一方、TUN モードでは、GL-X3000 は直接インターネットにアクセスできます。そのため、TAP-S2S モードでは GL-X3000 で設定した VPN ルールは適用されず、GL-MT6000 で設定した VPN ルールに従う必要があります。
+![TAP-S2Sのネットワークトポロジー](https://static.gl-inet.com/docs/router/en/4/tutorials/tap_s2s_vs_tun/tap_s2s_topology.png){class="glboxshadow"}  
+<small>（TAP-S2Sのネットワークトポロジー）</small>
 
-## チュートリアル {#tutorials}
+![TUNのネットワークトポロジー](https://static.gl-inet.com/docs/router/en/4/tutorials/tap_s2s_vs_tun/tun_topology.png){class="glboxshadow"}  
+<small>（TUNのネットワークトポロジー）</small>
 
-まず、パブリック IP を持つルーター（ここでは GL-MT6000 とします）で OpenVPN Server を有効にし、デバイスモードを **TAP-S2S** に設定して **Apply** をクリックし、続いて **Export Client Configuration** をクリックします。
+主な違いは次のとおりです。
 
-![tutorials_select_mode](https://static.gl-inet.com/docs/router/en/4/tutorials/tap_s2s_vs_tun/tutorials_select_mode.png){class="glboxshadow"}
+| 動作 | TAP-S2Sモード | TUNモード |
+|---|---|---|
+| GL-X3000のLANからGL-MT6000の管理パネルにアクセス | 仮想IPアドレスを使用しない | 仮想IPアドレスを使用する |
+| GL-X3000のLANからGL-X3000の管理パネルにアクセス | 仮想IPアドレスを使用する | 仮想IPアドレスを使用しない |
+| GL-X3000のLANから、対象デバイスのIPを使ってGL-MT6000のLAN上のデバイスにアクセス | 直接アクセス可能 | 追加のルーティングまたは設定が必要 |
+| GL-X3000のネットワークからのインターネットアクセス | トラフィックはGL-MT6000を経由する | トラフィックはGL-X3000のインターネット接続を直接使用する |
+| クライアントネットワークに適用されるVPNポリシー | GL-MT6000のポリシーが適用される | GL-X3000のポリシーを適用できる |
 
-![tutorials_export](https://static.gl-inet.com/docs/router/en/4/tutorials/tap_s2s_vs_tun/tutorials_export.png){class="glboxshadow"}
+2つのLAN間で直接通信する必要がある場合は、TAP-S2Sを選択してください。ルーティングによるVPNアクセスと、クライアント側の独立したネットワークポリシーが必要な場合は、TUNモードを選択してください。
 
-さらに、別のルーター（ここでは GL-X3000 とします）で OpenVPN Client を有効にし、上記の手順でダウンロードした設定ファイルをインポートして **Apply** をクリックし、その後この機能を有効にします。
+## 前提条件 {#prerequisites}
 
-![tutorials_select_file](https://static.gl-inet.com/docs/router/en/4/tutorials/tap_s2s_vs_tun/tutorials_select_file.png){class="glboxshadow"}
+開始前に、次の条件を確認してください。
 
-![tutorials_start](https://static.gl-inet.com/docs/router/en/4/tutorials/tap_s2s_vs_tun/tutorials_start.png){class="glboxshadow"}
+- 両方のルーターでファームウェアv4.5以降を使用する必要があります。互換性を高め、最新の修正を利用するため、両方のルーターを最新のファームウェアに更新してください。
+- サーバールーターにはパブリックIPアドレスが必要です。
+- サーバールーターでOpenVPNサーバーを実行する必要があります。
+- クライアントルーターでOpenVPNクライアントを実行する必要があります。
+- 両方のルーターがインターネットに接続されていることを確認してください。
 
-この時点で、GL-X3000 ルーターの IP アドレスは変わります。GL-MT6000 の管理ダッシュボードにログインし、**Clients** を開くと、GL-X3000 の新しい IP アドレスを確認できます。
+## OpenVPNサーバーの設定 {#set-up-openvpn-server}
 
-![tutorials_new_IP_address](https://static.gl-inet.com/docs/router/en/4/tutorials/tap_s2s_vs_tun/tutorials_new_IP_address.png){class="glboxshadow"}
+1. GL-MT6000のWeb管理パネルにログインし、**VPN** -> **OpenVPN Server**に移動します。
 
-GL-MT6000 のネットワーク接続が失われた場合、OpenVPN Server を無効にした場合、または GL-X3000 で OpenVPN Client を無効にした場合、GL-X3000 の IP アドレスは元に戻ります。
+2. デバイスモードとして**TAP-S2S**を選択し、**Apply**をクリックします。
 
-注意事項:
+    ![TAP-S2Sモードの選択](https://static.gl-inet.com/docs/router/en/4/tutorials/tap_s2s_vs_tun/select_mode.png){class="glboxshadow"}
 
-- 両方のデバイスを v4.5 にアップグレードする必要があります。そうしないと接続できません。
-- TAP-S2S は Global Proxy Mode でのみ動作し、OpenVPN を有効にすると自動的に調整されます。
-- OpenVPN クライアントでこの機能を有効にすると、次の機能は使用できません: VPN サーバー、Adguard Home、Parental Control、ZeroTier、Tailscale、Tor、Firewall、Multi-WAN、LAN、DNS、Network Mode、IPv6、MAC Address、Drop-in Gateway、IGMP Snooping など。
+3. OpenVPN Serverページの下部にある**Export Client Configuration**をクリックします。
+
+    ![クライアント設定のエクスポート](https://static.gl-inet.com/docs/router/en/4/tutorials/tap_s2s_vs_tun/export_config1.jpg){class="glboxshadow"}
+
+    ポップアップウィンドウで**Export**をクリックし、後で使用するクライアント設定ファイルをダウンロードします。
+
+    ![クライアント設定のダウンロード](https://static.gl-inet.com/docs/router/en/4/tutorials/tap_s2s_vs_tun/export_config2.jpg){class="glboxshadow"}
+
+    !!! Tip "ヒント"
+
+        1. 上に表示されるアドレスは、VPN設定で使用されるサーバーアドレスです。サーバーのパブリックIPアドレス、DDNSドメイン、または現在のWAN IPを使用できます。
+
+        2. サーバーのパブリックIPが頻繁に変わる場合は、DDNSを有効にして、DDNSドメインをサーバーアドレスとして使用できます。
+
+        3. ファームウェアv4.8以降では、パブリックIP、DDNSドメイン、現在のWAN IPからサーバーアドレスを指定できます。変更すると、設定ファイル内のサーバーアドレスも同時に更新されます。
+
+4. 右上の**Start**をクリックしてサーバーを起動します。
+
+    ![サーバーの起動](https://static.gl-inet.com/docs/router/en/4/tutorials/tap_s2s_vs_tun/server_start.png){class="glboxshadow"}
+
+## OpenVPNクライアントの設定 {#set-up-openvpn-client}
+
+1. GL-X3000のWeb管理パネルにログインし、**VPN** -> **VPN Client Profile**に移動して、右上の**OpenVPN**タブを選択します。ファームウェアv4.8以前では、**VPN** -> **OpenVPN Client**に移動します。
+
+2. **Add Manually**をクリックします。
+
+    ![クライアントの手動追加](https://static.gl-inet.com/docs/router/en/4/tutorials/tap_s2s_vs_tun/client_add_manually.png){class="glboxshadow"}
+
+3. 左側のサイドバーにグループが自動作成されます。グループに分かりやすい名前を付け、チェックマークのアイコンをクリックします。
+
+    右側のアップロード領域に設定ファイルをアップロードします。
+
+    ![設定のアップロード](https://static.gl-inet.com/docs/router/en/4/tutorials/tap_s2s_vs_tun/upload_config.png){class="glboxshadow"}
+
+    設定ファイルが検証に合格するまで待ち、**Apply**をクリックします。
+
+    ![アップロードした設定の適用](https://static.gl-inet.com/docs/router/en/4/tutorials/tap_s2s_vs_tun/upload_config_apply.png){class="glboxshadow"}
+
+4. 設定ファイルがこのクライアントルーターにアップロードされます。右側の3点アイコンをクリックし、**Start**をクリックして接続を開始します。
+
+    ![接続の開始](https://static.gl-inet.com/docs/router/en/4/tutorials/tap_s2s_vs_tun/client_start.png){class="glboxshadow"}
+
+## 接続の確認 {#verify-the-connection}
+
+TAP-S2S接続が確立すると、クライアントルーターのメインLANがサーバールーターのLANにブリッジ接続されます。IPアドレスを自動取得するよう設定されたデバイスは、サーバールーターのDHCPサーバーからアドレスを取得するはずです。
+
+次の方法で接続を確認できます。
+
+??? note "VPNの状態を確認する"
+
+    クライアントルーターで**VPN** -> **VPN Dashboard**に移動し、OpenVPN接続がアクティブであることを確認します。
+
+??? note "クライアントルーターのIPアドレスを確認する"
+
+    TAP-S2Sが接続されると、クライアントルーターのIPアドレスが変わります。新しいIPアドレスを調べるには、サーバールーターのWeb管理パネルにログインし、**Clients**に移動します。
+
+    以下のようにクライアントルーターを見つけ、割り当てられたIPアドレスを確認します。
+
+    ![クライアントの新しいIPアドレス](https://static.gl-inet.com/docs/router/en/4/tutorials/tap_s2s_vs_tun/client_new_ip.png){class="glboxshadow"}
+
+    次のいずれかが発生すると、クライアントルーターは以前のネットワーク状態に戻り、元のIPアドレスが復元されます。
+
+    - サーバールーターのネットワーク接続が失われた場合。
+    - サーバールーターのWeb管理パネルでOpenVPNサーバーを無効にした場合。
+    - クライアントルーターのWeb管理パネルでOpenVPNクライアントを無効にした場合。
+
+??? note "接続されたデバイスのネットワーク設定を確認する"
+
+    クライアントルーターのメインLANに接続されたコンピューターで、IPアドレス、サブネットマスク、デフォルトゲートウェイを確認します。
+
+    コンピューターにはサーバールーターのLANサブネット内のIPアドレスが割り当てられ、デフォルトゲートウェイとしてサーバールーターのLAN IPアドレスが使用されるはずです。
+
+    コンピューターにクライアントルーターの元のサブネットのアドレスが残っている場合は、ネットワークに再接続するか、DHCPリースを更新してください。
+
+??? note "2つのサイト間のアクセスをテストする"
+
+    クライアントルーターのLANに接続されたデバイスから、対象デバイスのIPアドレスを使用してサーバールーターのLAN上のデバイスにアクセスします。たとえば、NASのWebインターフェースや、利用可能な別のローカルサービスを開きます。
+
+    逆方向でもテストを繰り返し、双方向のアクセスを確認します。
+
+    対象デバイスがICMPエコー要求を許可している場合は、`ping`も使用できます。対象デバイスのファイアウォールがこれらの要求をブロックする場合があるため、pingの失敗だけでVPNの問題と判断することはできません。
+
+## 制限事項 {#limitations}
+
+TAP-S2Sは**Global Proxy**モードのみをサポートします。TAP-S2Sが有効な間は、クライアントルーターに設定されたVPNポリシーは適用されません。クライアントネットワークのインターネットトラフィックは、サーバールーターに設定されたVPNポリシーに従います。
+
+TAP-S2SモードでOpenVPNトンネルが確立されると、クライアントルーターでは次の機能を使用できません。
+
+- VPN server
+- AdGuard Home
+- Parental Control
+- ZeroTier
+- Tailscale
+- Tor
+- Firewall
+- Multi-WAN
+- LAN
+- DNS
+- Network Mode
+- IPv6
+- MAC Address
+- Drop-in Gateway
+- IGMP Snooping
 
 ---
 

@@ -137,7 +137,7 @@ plugins:
         'user_guide/gl-s200/thread_mesh.md': 'user_guide/gl-s200/index.md#thread-mesh'
         'user_guide/gl-s200/gl_dev_board.md': 'user_guide/gl-s200/index.md#gl-dev-board'
         'user_guide/gl-s200/bluetooth.md': 'user_guide/gl-s200/index.md#bluetooth'
-        'user_guide/gl-s10/hardware_info.md': 'user_guide/gl-s200/index.md#product-overview'
+        'user_guide/gl-s10/hardware_info.md': 'user_guide/gl-s10/index.md#hardware-info'
         'user_guide/gl-s10/first_time_setup.md': 'user_guide/gl-s10/index.md#first-time-setup'
         'user_guide/gl-s10/user_manual.md': 'user_guide/gl-s10/index.md#user-manual'
         'user_guide/gl-s10/firmware_compilation_guide.md': 'user_guide/gl-s10/index.md#firmware-compilation-guide'
@@ -350,6 +350,9 @@ extra:
     - name: 日本語
       link: /router/ja/4/
       lang: ja
+    - name: 한국어
+      link: /router/ko/4/
+      lang: ko
     - name: Nederlands
       link: /router/nl/4/
       lang: nl

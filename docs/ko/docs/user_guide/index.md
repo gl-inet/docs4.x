@@ -170,7 +170,7 @@
   	  </a>
   	</div>
     <div class="gl-product-card">
-      <a href="gl-mt6000ft">
+      <a href="gl-mt6000ft/">
   	    <img src="https://static.gl-inet.com/www/images/products/general/product-list/product-list_mt6000_fortify.jpg" >
         <div class="gl-product-model">GL-MT6000</div>
         <div class="gl-product-model">(Fortify)</div>

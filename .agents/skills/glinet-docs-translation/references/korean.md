@@ -1,31 +1,31 @@
 # Korean Translation Rules {#korean-translation-rules}
 
-Use language code `ko` and display name `한국어`. The planned language root is `docs/ko/`, with site path `/router/ko/4/`. Documentation localization does not establish that the router firmware UI or downloadable manuals support Korean.
+Use language code `ko` and display name `한국어`. The language root is `docs/ko/`, with site path `/router/ko/4/`. Documentation localization does not establish that the router firmware UI or downloadable manuals support Korean.
 
-## Rollout Boundaries {#rollout-boundaries}
+## Maintenance Boundaries {#maintenance-boundaries}
 
-A local-only Korean pilot exists under `docs/ko/`; Korean is not yet a published site or scheduled translation target. Explicit validation and cache commands support Korean, and staged/PR checks recognize changed Korean files. Default reports/checks, `mark --lang all`, the automated patch guard, scheduled translation builds, deployment, and the public selector still cover only the active sites. A partial Korean directory does not activate it.
+Korean is an active translation target. Maintain it in routine syncs, default reports/checks, `mark --lang all`, automated patch validation, scheduled builds, deployment configuration, and the public language selector alongside the other localized languages. The public-launch integration enables this infrastructure on merge; do not infer a live deployment from configuration, a successful build, or merge alone. A deployment claim requires a deployment receipt, and browser acceptance is recorded separately.
 
 - Use current English sources only, including navigation, redirects, templates, and visible JavaScript strings. Record the English baseline for each translation batch; do not use another translation as the source.
-- Plan to cover all eligible English articles in reviewed batches. Confirm the launch scope before creating content, and do not expose a partial public site implicitly.
-- For the initial rollout, keep Downloads outside the Korean translation scope and point the homepage Manuals card and other relevant entry points explicitly to `/router/en/4/downloads/`. Do not create a Korean download list or infer Korean PDF URLs. Revisit this policy separately if Korean manuals become available.
+- Maintain all eligible English articles in reviewed incremental batches, including new pages and their dependencies.
+- Keep the whole Downloads page outside the Korean translation scope and point the homepage Manuals card and other relevant entry points explicitly to `/router/en/4/downloads/`. Do not create a Korean download list or infer Korean PDF URLs. Change this policy only with a separate request supported by actual manual availability.
 - Keep the English-only trailing Regulatory Statements exclusion. Do not copy localized-only legal declarations from other languages or generate new Korean declarations.
-- Record only reviewed Korean translations that pass the explicit checks below. Do not manually edit `.translation-cache.json` or enable scheduled Korean translation while the site is incomplete.
-- Review a small pilot before scaling up. Use the normal strict build and test actual Korean search, phone layout, navigation, and deep links before enabling deployment or public language switching.
+- Record only reviewed Korean translations that pass the checks below. Do not manually edit `.translation-cache.json` or fabricate cache records to hide pending work.
+- The user explicitly authorized public launch without a mandatory Korean-reader review and assigned browser acceptance to the user after deployment. This waiver is not human approval of the translation or evidence that browser acceptance passed.
 
 ## Translation Workflow {#translation-workflow}
 
 - Translate complete dependency chains in one reviewed batch, or wait until prerequisite translations have merged. Preserve source-relative article links; do not introduce English-site fallbacks in new translations.
-- Translate Markdown content first. Keep `docs/ko/mkdocs.yml` unchanged during content batches; complete its navigation and source redirects in one final integration after the eligible Markdown catalog is translated. Existing navigation and redirects must continue to resolve. Translated pages may temporarily be absent from navigation, but must still build, appear in generated search and have valid source-relative links. Before release, verify complete navigation and redirect coverage.
+- Update Markdown, `docs/ko/mkdocs.yml`, navigation, and source redirects together when an English change requires them. Keep navigation and redirects complete and resolving; do not defer routine configuration maintenance to a separate final integration. Verify generated search and source-relative links for affected pages.
 - When translating a target referenced by an existing English fallback, replace that fallback with the corresponding local link and refresh its translation-cache record.
-- Keep article inventories, coverage counts and per-batch progress out of this reference and the README; use the rollout inventory and PR descriptions instead.
-- Submit translation batches serially. Start the next branch from fetched current master only after the preceding batch has merged. Record genuine cache updates for the translated Markdown files and retain applicable regression tests; defer navigation/configuration cache changes to the final integration.
+- Keep article inventories, coverage counts and per-batch progress out of this reference and the README; use PR descriptions for task-specific reporting.
+- Submit translation batches serially. Start the next branch from fetched current master only after the preceding batch has merged. Record genuine cache updates for all changed Korean files, including navigation/configuration, and retain applicable regression tests.
 
-Preview with `..\Scripts\mkdocs.exe serve -f docs/ko/mkdocs.fast.yml`. Use `docs/ko/mkdocs.yml --strict` for final builds. Korean remains unpublished and outside routine scheduled translation; automated checks do not replace Korean-reader and browser/mobile review.
+Preview with `..\Scripts\mkdocs.exe serve -f docs/ko/mkdocs.fast.yml`. Use `docs/ko/mkdocs.yml --strict` for final builds. Automated checks establish structural and build results, not human translation approval or browser/mobile acceptance.
 
-## Explicit Bootstrap Checks {#explicit-bootstrap-checks}
+## Maintenance Checks {#maintenance-checks}
 
-Once the relevant Korean files exist, run from the repository root:
+Run from the repository root, using the actual changed pages:
 
 ```bash
 python scripts/anchors.py check --lang ko
@@ -35,7 +35,7 @@ python scripts/translation_delta.py mark docs/en/docs/interface_guide/example.md
 python scripts/translation_delta.py diff docs/en/docs/interface_guide/example.md --lang ko
 ```
 
-Replace `interface_guide/example.md` with a real reviewed page. Scoped i18n checks fail when a requested page or translation is missing. Changed-file checks and configuration marking permit not-yet-translated pages and not-yet-added English redirects during bootstrap, but still reject orphan pages and invalid or mismatched redirects already present in Korean. Before launch, run `python scripts/i18n_check.py --lang ko` to enforce whole-site coverage and complete redirect parity. `mark` refuses missing or invalid targets. Stage each changed Korean file together with its valid cache record; changed-file checks enforce this even while Korean is inactive. Downloads remains excluded from marking and bootstrap translation. The scheduled patch guard deliberately rejects Korean until a later, reviewed activation change.
+Replace `interface_guide/example.md` with a real reviewed page. Scoped i18n checks fail when a requested page or translation is missing. Also run `python scripts/i18n_check.py --lang ko` to enforce whole-site coverage and complete redirect parity, and follow the skill's all-language final validation. Do not rely on bootstrap exceptions for missing pages or redirects. `mark` refuses missing or invalid targets. Stage each changed Korean file together with its valid cache record. Downloads remains excluded from marking and translation. Korean is included in default checks, all-language cache operations, and scheduled patch validation.
 
 ## Style and Spacing {#style-and-spacing}
 
@@ -47,7 +47,7 @@ Replace `interface_guide/example.md` with a real reviewed page. Scoped i18n chec
 
 ## Terminology {#terminology}
 
-These preferred translations apply to explanatory prose and documentation navigation, not unverified firmware UI labels. Review them with the pilot and keep later terminology corrections consistent across the Korean content.
+These preferred translations apply to explanatory prose and documentation navigation, not unverified firmware UI labels. Keep terminology corrections consistent across the Korean content.
 
 | English | Korean |
 | --- | --- |
@@ -95,10 +95,10 @@ Keep brands, model names, protocols, and standards unchanged, including `GL.iNet
 - Preserve whether unmatched traffic is blocked, allowed, or sent over local WAN; whether failover uses another tunnel or All Other Traffic; and whether a setting is global or per-tunnel. Do not describe failover as load balancing.
 - Review `only`, `all`, `must`, negation, defaults, and enabled/disabled states carefully. Translate the stated behavior without adding inferred security guarantees or Korean-specific compatibility claims.
 
-## Korean Review Before Launch {#korean-review-before-launch}
+## Review and Acceptance {#review-and-acceptance}
 
-- Review the pilot with a Korean reader before expanding; do not label an automated draft as human-approved.
+- Do not label automated translation or review as human-approved. Korean-reader review is not a mandatory launch gate under the user's explicit waiver; record any actual human review only with its evidence.
 - Verify that Korean reads naturally and that remaining English is intentional UI text, a proper name, a technical identifier, or a quotation.
 - Verify heading IDs, Markdown structure, images, links, code, warnings, limits, and technical values against English.
-- Verify Korean fonts and wrapping on desktop and phone, real Korean search results, homepage and consent dialogs, and image-viewer accessibility labels.
-- Run explicit Korean repository checks and normal strict builds when the site exists, in addition to the active-language checks. Report unavailable checks or unresolved issues; do not bypass errors with fabricated cache records or unexplained allowlist entries.
+- Browser acceptance belongs to the user after deployment and is separate from translation review, repository checks, strict builds, and the deployment receipt. Its scope includes Korean fonts and wrapping on desktop and phone, real Korean search results, navigation and deep links, homepage and consent dialogs, and image-viewer accessibility labels. Record results only when supplied or observed; do not invent completion or turn this post-deployment acceptance into a mandatory prelaunch gate.
+- Run Korean repository checks and normal strict builds as part of all-active-language validation. Report unavailable checks or unresolved issues; do not bypass errors with fabricated cache records or unexplained allowlist entries.

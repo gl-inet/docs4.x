@@ -11,7 +11,7 @@ Configure these repository secrets before enabling the schedule:
 
 The workflow checks the cache delta, gives the repository and the translation
 skill to Codex, captures a patch and structured report, and then validates all
-nine localized MkDocs sites in a separate job. When changes exist and validation
+ten localized MkDocs sites, including Korean, in a separate job. When changes exist and validation
 passes, it opens a PR with the commit message `translation, from en to other`.
 English source issues are included in the PR report; when no PR can be opened,
 the workflow creates a GitHub issue with the same report.
@@ -26,7 +26,7 @@ and validate a fresh translation rather than publishing the outdated patch.
 Validation and publication each copy the original `scripts/translation_guard.py`
 outside the checkout before applying the patch, then run that trusted copy.
 The guard limits changes to localized files and `.translation-cache.json`,
-rejects non-regular files and the Downloads page for `nl`/`sv`/`uk`, verifies
+rejects non-regular files and the Downloads page for `ko`/`nl`/`sv`/`uk`, verifies
 that partial Downloads syncs for `de`/`es`/`fr`/`it`/`ja`/`pl` change only the
 introduction and keep the model download list byte-for-byte, preserves approved
 localized legal sections and their placement, and requires a completed report

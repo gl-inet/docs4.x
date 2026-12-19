@@ -30,7 +30,7 @@ Vea este vídeo o siga los pasos que se indican a continuación.
 
    Si está iniciando sesión por primera vez, seleccione un idioma y cree una contraseña de inicio de sesión para el panel de administración web del router.
 
-3. Conecte su router al punto de acceso público. Consulte el tutorial de [Repeater](../interface_guide/internet_repeater.md/).
+3. Conecte su router al punto de acceso público. Consulte el tutorial de [Repeater](../interface_guide/internet_repeater.md).
 
 ## Solución de problemas {#troubleshooting}
 

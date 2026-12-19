@@ -3,6 +3,11 @@ from pathlib import Path
 import unittest
 
 import yaml
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from doc_languages import ACTIVE_LANGS, ACTIVE_TRANSLATION_LANGS
+import translation_guard
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -90,13 +95,36 @@ class TranslationWorkflowTests(unittest.TestCase):
         self.assertIn('workflow_dispatch', workflow['on'])
         jobs = workflow['jobs']
         validate = '\n'.join(s.get('run', '') for s in jobs['validate']['steps'])
-        self.assertIn('for lang in de es fr it ja nl pl sv uk;', validate)
+        languages = ' '.join(ACTIVE_TRANSLATION_LANGS)
+        self.assertIn(f'for lang in {languages};', validate)
+        cleanup = next(s['run'] for s in jobs['validate']['steps']
+                       if s.get('name') == 'Remove generated sites')
+        self.assertIn(f'for lang in {languages};', cleanup)
+        self.assertEqual(ACTIVE_TRANSLATION_LANGS, translation_guard.LANGS)
         for check in ('--strict', 'i18n_check.py --base HEAD', 'anchors.py check', '--fail-on-delta --json'):
             self.assertIn(check, validate)
         reporter_checkout = jobs['report']['steps'][0]
         self.assertEqual(reporter_checkout['with']['ref'], '${{ github.sha }}')
         self.assertEqual(jobs['report']['needs'], ['prepare', 'translate', 'validate', 'publish'])
         self.assertEqual(jobs['translate']['outputs']['has_changes'], '${{ steps.diff.outputs.has_changes }}')
+
+    def test_public_language_boundaries_match_registry(self):
+        deploy = yaml.load((ROOT / '.github/workflows/deploy.yml').read_text(encoding='utf-8'),
+                           Loader=yaml.BaseLoader)
+        define = deploy['jobs']['prepare']['steps'][0]['run']
+        import json
+        self.assertIn('json=' + json.dumps(list(ACTIVE_LANGS), separators=(',', ':')), define)
+        pr = yaml.load((ROOT / '.github/workflows/pr-check.yml').read_text(encoding='utf-8'),
+                       Loader=yaml.BaseLoader)
+        for path in ('.github/workflows/deploy.yml', '.github/workflows/translation.yml',
+                     '.github/codex/prompts/translation.md', '.github/codex/prompts/pr-review.md'):
+            self.assertIn(path, pr['on']['pull_request']['paths'])
+        prompt = (ROOT / '.github/codex/prompts/translation.md').read_text(encoding='utf-8')
+        self.assertIn('--lang ' + ' '.join(ACTIVE_TRANSLATION_LANGS), prompt)
+        self.assertIn('Skip the Downloads page entirely for `nl`, `sv`, `uk`, and `ko`.', prompt)
+        for name in ('translation', 'pr-review'):
+            text = (ROOT / f'.github/codex/prompts/{name}.md').read_text(encoding='utf-8')
+            self.assertIn('supersedes preparation-only or inactive-Korean', text)
 
     def test_prompt_keeps_translation_on_the_prepared_revision(self):
         prompt = (ROOT / '.github/codex/prompts/translation.md').read_text(encoding='utf-8')

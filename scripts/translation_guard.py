@@ -13,7 +13,8 @@ import re
 import subprocess
 from pathlib import Path, PurePosixPath
 
-LANGS = ('de', 'es', 'fr', 'it', 'ja', 'nl', 'pl', 'sv', 'uk')
+# Keep this standalone: CI copies the trusted guard outside the checkout.
+LANGS = ('de', 'es', 'fr', 'it', 'ja', 'nl', 'pl', 'sv', 'uk', 'ko')
 PARTIAL_DOWNLOADS_LANGS = {'de', 'es', 'fr', 'it', 'ja', 'pl'}
 DOWNLOADS_PATH = ('docs', 'downloads', 'index.md')
 DOWNLOAD_BOUNDARY = re.compile(r'^- \[GL-[^\]]*\]\(')

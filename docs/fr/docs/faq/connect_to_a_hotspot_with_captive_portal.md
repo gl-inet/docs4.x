@@ -18,7 +18,7 @@ Un portail captif est une page web sur laquelle les points d'accès publics dema
 
 Regardez cette vidéo ou suivez les étapes ci-dessous.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/CM4_soLf9fw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/CM4_soLf9fw" title="Lecteur vidéo YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 1. Connectez un smartphone ou un ordinateur au routeur.
 
@@ -30,7 +30,7 @@ Regardez cette vidéo ou suivez les étapes ci-dessous.
     
     S'il s'agit de votre première connexion, sélectionnez une langue et créez un mot de passe de connexion pour le panneau d'administration web du routeur.
 
-3. Connectez votre routeur au point d'accès public. Veuillez consulter le tutoriel [Repeater](../interface_guide/internet_repeater.md/).
+3. Connectez votre routeur au point d'accès public. Veuillez consulter le tutoriel [Repeater](../interface_guide/internet_repeater.md).
 
 ## Dépannage {#troubleshooting}
 
@@ -42,7 +42,7 @@ Si vous n'arrivez pas à ouvrir le portail captif, il est possible que votre rou
 
 Lorsque vous connectez le routeur à un point d'accès public, l'activation des fonctions suivantes sur la page **Join Network** peut améliorer le taux de réussite de la connexion.
 
-![hotspot login mode & camouflage](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/hotspot_login_mode_camouflage.png){class="glboxshadow"}
+![Mode de connexion pour hotspots publics et camouflage](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/hotspot_login_mode_camouflage.png){class="glboxshadow"}
 
 - Auto-Enable Login Mode for Public Hotspots
 
@@ -58,39 +58,39 @@ Lorsque vous connectez le routeur à un point d'accès public, l'activation des 
 
 1. Connectez-vous au panneau d'administration web, puis accédez à **NETWORK -> DNS**. Assurez-vous que **DNS Rebinding Attack Protection** est désactivé et que **Mode** est réglé sur **Automatic**.
 
-    ![dns rebinding attack protection](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/dns_rebinding_attack_protection.png){class="glboxshadow" width="600"}
+    ![Protection contre les attaques de rebinding DNS](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/dns_rebinding_attack_protection.png){class="glboxshadow" width="600"}
 
 2. Dans le panneau d'administration web, accédez à **VPN -> VPN Dashboard**. Assurez-vous que toutes les connexions VPN sont désactivées.
 
     **Pour le firmware v4.7 et antérieur**, la page s'affiche comme ci-dessous.
     
-    ![vpn client disabled v4.7](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/vpn_client_is_disable.png){class="glboxshadow" width="600"}
+    ![Client VPN désactivé dans la version v4.7](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/vpn_client_is_disable.png){class="glboxshadow" width="600"}
     
     **Pour le firmware v4.8 et versions ultérieures**, la page s'affiche comme ci-dessous.
 
-    ![vpn client disabled v4.8](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/vpn_disabled_4.8.png){class="glboxshadow" width="600"}
+    ![Client VPN désactivé dans la version v4.8](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/vpn_disabled_4.8.png){class="glboxshadow" width="600"}
 
 3. Dans le panneau d'administration web, accédez à **APPLICATIONS -> AdGuard Home**. Assurez-vous qu'AdGuard Home est désactivé.
 
-    ![adguard home is stopped](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/adguardhome_init.png){class="glboxshadow"}
+    ![AdGuard Home est arrêté](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/adguardhome_init.png){class="glboxshadow"}
 
 4. Ouvrez un navigateur web, saisissez de nouveau l'adresse du portail captif ou actualisez sa page. Attendez une minute et vérifiez si vous êtes automatiquement redirigé vers la page d'authentification du portail captif.
 
     Si vous utilisez un smartphone et que votre navigateur web ne redirige pas vers le portail captif, désactivez puis réactivez le Wi-Fi du smartphone, puis reconnectez-vous au Wi-Fi du routeur. Le portail captif devrait s'afficher directement après la saisie du mot de passe Wi-Fi.
 
-    ![connected](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/connected.png){class="glboxshadow"}
+    ![Connexion établie](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/connected.png){class="glboxshadow"}
 
 ---
 
 ### Méthode 3 : clonage d'adresse MAC {#method-3mac-clone}
 
-Certains hôtels limitent le nombre d'appareils que chaque client peut connecter au Wi-Fi de l'hôtel en identifiant leurs adresses MAC, et enregistrent l'adresse MAC du premier appareil connecté. Dans ce cas, vous pouvez cloner vers le routeur l'adresse MAC utilisée par votre téléphone pour se connecter au Wi-Fi de l'hôtel, afin que le routeur utilise cette adresse MAC pour accéder au Wi-Fi de l'hôtel.
+Certains hôtels limitent le nombre d'appareils que chaque client peut connecter au Wi-Fi de l'hôtel en identifiant leurs adresses MAC, et enregistrent l'adresse MAC de chaque appareil lors de sa première connexion. Dans ce cas, vous pouvez cloner vers le routeur l'adresse MAC utilisée par votre téléphone pour se connecter au Wi-Fi de l'hôtel, afin que le routeur utilise cette adresse MAC pour accéder au Wi-Fi de l'hôtel.
 
 1. Connectez votre téléphone au Wi-Fi de l'hôtel. Relevez l'adresse MAC que votre téléphone utilise pour se connecter au Wi-Fi de l'hôtel.
 
     Voici un exemple sur iPhone (iOS 16.1.2) : allez dans Settings -> Wi-Fi -> sélectionnez le Wi-Fi de l'hôtel et vous verrez l'adresse Wi-Fi. Notez cette adresse.
 
-    ![iphone wifi private address](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/iphone_wifi_private_address.png){class="glboxshadow" width="350"}
+    ![Adresse Wi-Fi privée sur un iPhone](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/iphone_wifi_private_address.png){class="glboxshadow" width="350"}
 
     Sur certains anciens modèles, l'adresse MAC peut ne pas être disponible dans les paramètres Wi-Fi. Dans ce cas, l'appareil peut utiliser sa véritable adresse MAC pour se connecter au Wi-Fi public. Vous pouvez alors la trouver dans Settings > About (ou "About Phone") sur votre téléphone.
 
@@ -100,15 +100,15 @@ Certains hôtels limitent le nombre d'appareils que chaque client peut connecter
 
     Sélectionnez **Manual Mode**, saisissez l'adresse MAC obtenue à l'étape 1, puis cliquez sur **Apply**.
 
-    ![MAC manual](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/mac_address_manual.png){class="glboxshadow"}
+    ![Saisie manuelle de l'adresse MAC](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/mac_address_manual.png){class="glboxshadow"}
 
     **Pour le firmware v4.6 et versions ultérieures**, sélectionnez **INTERNET** dans la barre latérale gauche -> section **Repeater**, puis cliquez sur **Modify**.
 
-    ![repeater modify](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/repeater_modify.png){class="glboxshadow gl-90-desktop"}
+    ![Modification des paramètres du répéteur](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/repeater_modify.png){class="glboxshadow gl-90-desktop"}
 
     Dans la fenêtre contextuelle, réglez **MAC Mode** sur **Clone**, saisissez manuellement l'adresse MAC, puis cliquez sur **Apply**.
 
-    ![repeater clone mac](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/repeater_clone_mac.png){class="glboxshadow gl-90-desktop"}
+    ![Clonage de l'adresse MAC du répéteur](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/repeater_clone_mac.png){class="glboxshadow gl-90-desktop"}
 
 3. Il peut être nécessaire de redémarrer le routeur pour que la modification prenne effet.
 

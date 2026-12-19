@@ -2,13 +2,15 @@ You are running the repository's scheduled translation sync in a clean checkout 
 
 Use the `$glinet-docs-translation` skill and follow its Incremental Sync Workflow exactly. Read the repository `AGENTS.md`, the complete `.translation-cache.json` delta report at `.codex-run/translation-delta.json`, `.agents/skills/glinet-docs-translation/references/common.md`, and the target-language references before editing localized files.
 
+Korean (`ko`, `한국어`) is now an active public translation target. This launch decision supersedes preparation-only or inactive-Korean guidance in the translation skill and Korean reference: include Korean in routine syncs, default checks, cache marking, and strict builds. Keep its Downloads page entirely excluded, keep Manuals entry points directed to `/router/en/4/downloads/`, and do not infer Korean PDF URLs or firmware UI support. All other translation, scope, security, and review rules remain unchanged.
+
 ## Preconditions
 
 - Confirm the current branch is `master` and the working tree is clean. The workflow already checked out the prepared source SHA and restored the `master` branch at that revision; do not fetch, pull, switch to another revision, or create a different branch.
 - If the branch or working tree precondition fails, stop without editing and return `status: blocked`.
 - Treat the cache delta report as the source set. Each `hash_mismatch` and `cache_missing` entry lists the languages that are out of date for that English file; sync exactly those languages (plus necessary localized anchor-link/redirect repairs for title changes below) and do not infer the set only from recent commits.
 - For each out-of-date file and language, run `python scripts/translation_delta.py diff <en-file> --lang <lang>` to see what English changed since that language was synced. If it reports no stored English version, compare the whole English and localized pages.
-- Skip trailing `## Regulatory Statements` sections as required by the skill. For `de`, `es`, `fr`, `pl`, `it`, and `ja`, compare the Downloads introduction with English on every sync and update only the heading, opening explanatory paragraphs, and disclaimer when they differ, preserving the model download list byte-for-byte. Skip the Downloads page entirely for `nl`, `sv`, and `uk`.
+- Skip trailing `## Regulatory Statements` sections as required by the skill. For `de`, `es`, `fr`, `pl`, `it`, and `ja`, compare the Downloads introduction with English on every sync and update only the heading, opening explanatory paragraphs, and disclaimer when they differ, preserving the model download list byte-for-byte. Skip the Downloads page entirely for `nl`, `sv`, `uk`, and `ko`.
 
 ## Heading IDs and initial diagnostics {#heading-ids-and-initial-diagnostics}
 
@@ -54,9 +56,9 @@ Use the `$glinet-docs-translation` skill and follow its Incremental Sync Workflo
 ## Translation
 
 - First produce the English change list in your result, including added, modified, deleted, and renamed source files where applicable.
-- Sync `de`, `es`, `fr`, `it`, `ja`, `nl`, `pl`, `sv`, and `uk`. Preserve Markdown structure, UI labels, technical values, warnings, and protected localized declarations. Synchronize current English links, images and title-driven heading IDs; do not preserve stale localized values when the source changes them.
+- Sync `de`, `es`, `fr`, `it`, `ja`, `nl`, `pl`, `sv`, `uk`, and `ko`. Preserve Markdown structure, UI labels, technical values, warnings, and protected localized declarations. Synchronize current English links, images and title-driven heading IDs; do not preserve stale localized values when the source changes them.
 - Translate only changed portions of existing pages. Read the full English and localized pages and nearby terminology before editing.
-- Run `python scripts/i18n_check.py --lang de es fr it ja nl pl sv uk` and fix every error in the files you synced.
+- Run `python scripts/i18n_check.py --lang de es fr it ja nl pl sv uk ko` and fix every error in the files you synced.
 - Record each sync with `python scripts/translation_delta.py mark <en-file> ... --lang <langs> --model codex`. Do not edit `.translation-cache.json` in any other way. If `mark` refuses a language, fix the reported problem; if it cannot be fixed safely, leave that language unmarked and report it.
 - Use `--no-target-change` only for English changes that need no translation change, such as typo fixes, and only with the languages listed explicitly.
 - Sections headed `{#declaration-of-conformity}` or `{#safety-information}` exist only in localized pages and have no English counterpart. Keep every such section exactly as it is, including its heading level, text, and position, even when you rewrite or reorder the surrounding page. Before marking a page, check with `git diff` that none of its lines were removed or changed.
@@ -65,6 +67,6 @@ Use the `$glinet-docs-translation` skill and follow its Incremental Sync Workflo
 
 ## Validation
 
-Run `python scripts/i18n_check.py` and `python scripts/anchors.py check`; both must report no errors. Run strict MkDocs builds for all nine localized languages using their normal `mkdocs.yml` files. Remove generated `docs/<lang>/site` directories after the builds. Inspect the final diff for unrelated churn, mixed-language fragments, broken links or anchors, malformed Markdown, missing localized pages, and stale cache entries.
+Run `python scripts/i18n_check.py` and `python scripts/anchors.py check`; both must report no errors. Run strict MkDocs builds for all ten localized languages using their normal `mkdocs.yml` files. Remove generated `docs/<lang>/site` directories after the builds. Inspect the final diff for unrelated churn, mixed-language fragments, broken links or anchors, malformed Markdown, missing localized pages, and stale cache entries.
 
 Return only JSON matching `.github/codex/translation-output.schema.json`. Set `status` to `completed` when the sync and builds finish, `no_changes` when no edits were needed, `blocked` when a precondition or a blocking source issue prevents a safe sync, and `failed` when an unexpected operation fails.

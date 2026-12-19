@@ -1,4 +1,4 @@
-"""Repository-level safeguards for the local-only Korean pilot."""
+"""Repository-level safeguards for the public Korean site."""
 from html.parser import HTMLParser
 from pathlib import Path
 import re
@@ -82,17 +82,22 @@ class Links(HTMLParser):
 
 
 class KoreanSitePilotTests(unittest.TestCase):
-    def test_pilot_is_not_publicly_activated(self):
-        self.assertNotIn("ko", anchors.LANGS)
-        self.assertNotIn("ko", delta.DEFAULT_LANGS)
-        self.assertFalse(guard.allowed_path("docs/ko/docs/index.md"))
-        for path in (ROOT / "docs").glob("*/mkdocs.yml"):
+    def test_korean_is_publicly_activated(self):
+        self.assertIn("ko", anchors.LANGS)
+        self.assertIn("ko", delta.DEFAULT_LANGS)
+        self.assertTrue(guard.allowed_path("docs/ko/docs/index.md"))
+        self.assertFalse(guard.allowed_path("docs/ko/docs/downloads/index.md"))
+        for lang in anchors.LANGS:
+            path = ROOT / "docs" / lang / "mkdocs.yml"
             alternates = config(path).get("extra", {}).get("alternate", [])
-            self.assertNotIn("ko", [a["lang"] for a in alternates], str(path))
+            korean = [a for a in alternates if a["lang"] == "ko"]
+            self.assertEqual(1, len(korean), str(path))
+            self.assertEqual("한국어", korean[0]["name"], str(path))
+            self.assertEqual("/router/ko/4/", korean[0]["link"], str(path))
         deploy = (ROOT / ".github/workflows/deploy.yml").read_text(encoding="utf-8")
-        self.assertNotIn('"ko"', deploy)
+        self.assertIn('"ko"', deploy)
 
-    def test_navigation_and_redirect_targets_are_real_pilot_pages(self):
+    def test_navigation_and_redirect_targets_are_real_pages(self):
         data = config(KOREAN / "mkdocs.yml")
         self.assertEqual("ko", data["theme"]["language"])
         self.assertEqual("https://docs.gl-inet.com/router/ko/4/", data["site_url"])
@@ -124,7 +129,7 @@ class KoreanSitePilotTests(unittest.TestCase):
         self.assertEqual(len(labels), len(set(labels)), "Top-level navigation groups must be unique")
         search = next(p["search"] for p in data["plugins"] if isinstance(p, dict) and "search" in p)
         self.assertEqual("ko", search["lang"])
-        self.assertEqual([], i18n_check.check_language_files("ko", require_complete=False))
+        self.assertEqual([], i18n_check.check_language_files("ko"))
         self.assertFalse((KOREAN / "docs/downloads").exists())
 
     def test_all_translated_page_anchors_are_valid_without_navigation(self):
@@ -134,7 +139,7 @@ class KoreanSitePilotTests(unittest.TestCase):
         self.assertEqual([], report.errors)
 
     def test_relative_article_and_home_links_have_local_targets(self):
-        # Include new translations even when final navigation integration is deferred.
+        # Check all translations, not only pages linked from navigation.
         for path in (KOREAN / "docs").rglob("*.md"):
             rel = path.relative_to(KOREAN / "docs").as_posix()
             text = (KOREAN / "docs" / rel).read_text(encoding="utf-8")
@@ -571,7 +576,7 @@ class KoreanSitePilotTests(unittest.TestCase):
                     source.pop("title")
                     self.assertEqual(source, target)
 
-    def test_language_selector_uses_published_page_urls_in_standalone_preview(self):
+    def test_language_selector_uses_standard_page_aware_links(self):
         env = Environment(loader=ChoiceLoader([
             FileSystemLoader(str(KOREAN / "overrides")),
             DictLoader({".icons/material/translate.svg": "<svg></svg>"}),
@@ -588,12 +593,14 @@ class KoreanSitePilotTests(unittest.TestCase):
                     {**data, "docs_dir": str(KOREAN / "docs")}, None)
                 html = Links()
                 html.feed(env.get_template("partials/alternate.html").render(**hooked))
-                self.assertIn("https://docs.gl-inet.com/router/en/4/" + page_url, html.hrefs)
-                self.assertTrue(all(url.startswith("https://docs.gl-inet.com/router/") for url in html.hrefs))
+                self.assertIn("/router/en/4/" + page_url, html.hrefs)
+                self.assertIn("/router/ko/4/" + page_url, html.hrefs)
+                self.assertTrue(all(url.startswith("/router/") for url in html.hrefs))
         # 404 templates lack the page-aware context; their home fallback also works.
         html = Links()
         html.feed(env.get_template("partials/alternate.html").render(**context))
-        self.assertIn("https://docs.gl-inet.com/router/en/4/", html.hrefs)
+        self.assertIn("/router/en/4/", html.hrefs)
+        self.assertIn("/router/ko/4/", html.hrefs)
         # Already absolute links must not acquire a duplicate origin.
         html = Links()
         html.feed(env.get_template("partials/alternate.html").render(**context,

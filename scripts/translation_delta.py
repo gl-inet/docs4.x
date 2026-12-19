@@ -48,7 +48,7 @@ from typing import Iterable
 
 from doc_languages import ACTIVE_TRANSLATION_LANGS, SUPPORTED_TRANSLATION_LANGS
 
-# Korean bootstrap is opt-in; scheduled reports and `mark --lang all` stay active-only.
+# Scheduled reports and `mark --lang all` cover every active translation site.
 DEFAULT_LANGS = ACTIVE_TRANSLATION_LANGS
 SUPPORTED_LANGS = SUPPORTED_TRANSLATION_LANGS
 DEFAULT_EXTENSIONS = (".md", ".yml", ".yaml", ".html", ".js", ".css")

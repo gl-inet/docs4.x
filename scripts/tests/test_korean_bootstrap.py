@@ -1,4 +1,4 @@
-"""Korean is explicitly supported without activating an unfinished public site."""
+"""Active Korean language selection and snapshot-authoritative validation."""
 import io
 import json
 import os
@@ -19,7 +19,7 @@ import translation_delta as delta
 import translation_guard as guard
 
 
-ACTIVE = ("de", "es", "fr", "it", "ja", "nl", "pl", "sv", "uk")
+ACTIVE = ("de", "es", "fr", "it", "ja", "nl", "pl", "sv", "uk", "ko")
 
 
 class KoreanBootstrapTests(unittest.TestCase):
@@ -76,11 +76,13 @@ class KoreanBootstrapTests(unittest.TestCase):
     def mark(self):
         return self.capture(delta.cmd_mark, [self.source, "--lang", "ko", "--model", "test"])
 
-    def test_defaults_do_not_activate_korean_even_when_directory_exists(self):
+    def test_defaults_include_active_korean(self):
         self.assertEqual(ACTIVE, delta.DEFAULT_LANGS)
         self.assertEqual(("en", *ACTIVE), anchors.LANGS)
-        self.assertEqual(("en", *ACTIVE, "ko"), languages.SUPPORTED_LANGS)
-        # Invalid partial Korean content must not leak into implicit checks.
+        self.assertEqual(("en", *ACTIVE), languages.SUPPORTED_LANGS)
+        self.assertEqual(ACTIVE, languages.ACTIVE_TRANSLATION_LANGS)
+        self.assertEqual(ACTIVE, languages.SUPPORTED_TRANSLATION_LANGS)
+        # Invalid Korean content must participate in implicit checks.
         self.put(self.target, "# Broken Korean without an ID\n")
         with patch.object(anchors, "cmd_check", return_value=0) as check:
             self.capture(anchors.main, ["check"])
@@ -90,11 +92,15 @@ class KoreanBootstrapTests(unittest.TestCase):
             self.assertEqual(list(anchors.LANGS), [c.args[0] for c in check.call_args_list])
         code, output = self.capture(delta.cmd_report, ["--json"])
         self.assertEqual(0, code)
-        self.assertNotIn('"ko"', output)
+        self.assertIn('"ko"', output)
         self.capture(delta.cmd_mark, [self.source, "--lang", "all"])
         self.assertEqual({}, json.loads(Path(delta.CACHE_FILE).read_text()))
-        self.assertNotIn("ko", guard.LANGS)
-        self.assertFalse(guard.allowed_path(self.target))
+        self.assertEqual(ACTIVE, guard.LANGS)
+        self.assertTrue(guard.allowed_path(self.target))
+        for forbidden in ("docs/en/docs/page.md", "docs/xx/docs/page.md",
+                          "docs/ko/site/index.html", "docs/ko/../en/page.md",
+                          "scripts/doc_languages.py"):
+            self.assertFalse(guard.allowed_path(forbidden), forbidden)
         self.assertFalse(guard.allowed_path("docs/ko/docs/downloads/index.md"))
 
     def test_explicit_anchor_add_check_and_i18n_accept_korean(self):
@@ -131,8 +137,11 @@ class KoreanBootstrapTests(unittest.TestCase):
         self.assertEqual(2, sum(x.check == "foreign-script" for x in issues))
 
     def test_mark_diff_and_staged_cache_use_real_korean_hashes(self):
-        # Only one of two English pages is translated: incremental submission must pass.
+        # Active-language structure checks require complete page coverage. Keep
+        # the unrelated page in the baseline; only page.md and its cache record
+        # are submitted, preserving the incremental cache/snapshot regression.
         self.put("docs/en/docs/later.md", "# Later {#later}\n")
+        self.put("docs/ko/docs/later.md", "# 나중에 {#later}\n")
         self.commit()
         self.put(self.target, self.korean)
         self.git("add", self.target)
@@ -144,11 +153,13 @@ class KoreanBootstrapTests(unittest.TestCase):
         self.assertIn(record["source_hash"], delta.source_hashes(Path(self.source), Path(self.source).read_bytes()))
         self.git("add", delta.CACHE_FILE)
         self.assertEqual([], precommit.cache_errors(precommit.staged_files()))
-        self.assertEqual(0, self.capture(precommit.main, [])[0])
+        code, output = self.capture(precommit.main, [])
+        self.assertEqual(0, code, output)
         base = self.git("rev-parse", "HEAD").strip()
         self.commit()
         self.assertEqual([], precommit.cache_errors(precommit.staged_files(base), base=base))
-        self.assertEqual(0, self.capture(precommit.main, ["--base", base])[0])
+        code, output = self.capture(precommit.main, ["--base", base])
+        self.assertEqual(0, code, output)
         self.assertEqual(0, self.capture(delta.cmd_diff, [self.source, "--lang", "ko"])[0])
         self.put(self.target, self.korean + "\n추가 설명입니다.\n")
         self.git("add", self.target)
@@ -177,6 +188,16 @@ class KoreanBootstrapTests(unittest.TestCase):
         self.assertTrue(any("pending.md" in str(x) for x in i18n.check_language_files("ko")))
         Path("docs/ko/docs/orphan.md").unlink()
         self.put("docs/ko/mkdocs.yml", "site_name: 한국어 문서\nplugins: []\n")
+        before = Path(delta.CACHE_FILE).read_bytes()
+        code, output = self.capture(delta.cmd_mark, ["docs/en/mkdocs.yml", "--lang", "ko"])
+        self.assertEqual(1, code, output)
+        self.assertIn("redirect-mismatch", output)
+        self.assertEqual(before, Path(delta.CACHE_FILE).read_bytes())
+        # Active config marking succeeds only after redirect parity and target
+        # coverage are complete; the explicit partial-check API above remains.
+        self.put("docs/en/docs/later.md", "# Later {#later}\n")
+        self.put("docs/ko/docs/later.md", "# 나중에 {#later}\n")
+        self.put("docs/ko/mkdocs.yml", "site_name: 한국어 문서\nplugins:\n  - redirects:\n      redirect_maps:\n        old.md: page.md\n        pending.md: later.md\n")
         code, output = self.capture(delta.cmd_mark, ["docs/en/mkdocs.yml", "--lang", "ko"])
         self.assertEqual(0, code, output)
 

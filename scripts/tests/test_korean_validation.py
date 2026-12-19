@@ -22,7 +22,7 @@ import translation_guard as guard
 ACTIVE = ("de", "es", "fr", "it", "ja", "nl", "pl", "sv", "uk", "ko")
 
 
-class KoreanBootstrapTests(unittest.TestCase):
+class KoreanValidationTests(unittest.TestCase):
     source = "docs/en/docs/page.md"
     target = "docs/ko/docs/page.md"
     english = "# Setup {#setup}\n\nConnect the router.\n"
@@ -109,7 +109,7 @@ class KoreanBootstrapTests(unittest.TestCase):
         self.assertEqual(0, self.capture(anchors.main, ["add", "--lang", "ko"])[0])
         self.assertIn("{#setup}", Path(self.target).read_text(encoding="utf-8"))
         self.assertEqual(0, self.capture(anchors.main, ["check", "--lang", "ko"])[0])
-        # Scoped checks allow a reviewed pilot without declaring full coverage.
+        # Scoped checks validate a page independently of whole-site coverage.
         self.assertEqual(0, self.capture(i18n.main, ["page.md", "--lang", "ko"])[0])
         code, output = self.capture(i18n.main, ["typo.md", "--lang", "ko"])
         self.assertEqual(1, code)
@@ -176,7 +176,7 @@ class KoreanBootstrapTests(unittest.TestCase):
         self.assertEqual([], precommit.cache_errors(precommit.staged_files()))
         self.assertTrue(precommit.cache_errors(precommit.staged_files(base), base=base))
 
-    def test_bootstrap_files_keep_orphan_and_existing_redirect_checks(self):
+    def test_language_files_keep_orphan_and_existing_redirect_checks(self):
         self.put(self.target, self.korean)
         self.put("docs/ko/docs/orphan.md", "# 고아 {#orphan}\n")
         self.put("docs/en/mkdocs.yml", "plugins:\n  - redirects:\n      redirect_maps:\n        old.md: page.md\n        pending.md: later.md\n")
@@ -201,7 +201,7 @@ class KoreanBootstrapTests(unittest.TestCase):
         code, output = self.capture(delta.cmd_mark, ["docs/en/mkdocs.yml", "--lang", "ko"])
         self.assertEqual(0, code, output)
 
-    def test_staged_bootstrap_redirects_ignore_worktree_repairs(self):
+    def test_staged_redirects_ignore_worktree_repairs(self):
         self.put(self.target, self.korean)
         self.put("docs/en/docs/destination.md", "# Target {#target}\n")
         config = "plugins:\n  - redirects:\n      redirect_maps:\n        old.md: destination.md\n"
@@ -224,7 +224,7 @@ class KoreanBootstrapTests(unittest.TestCase):
         self.assertEqual(1, code)
         self.assertIn("redirect-target", output)
 
-    def test_unstaged_orphan_does_not_block_valid_staged_pilot(self):
+    def test_unstaged_orphan_does_not_block_valid_staged_translation(self):
         self.put(self.target, self.korean)
         self.assertEqual(0, self.mark()[0])
         self.git("add", self.target, delta.CACHE_FILE)

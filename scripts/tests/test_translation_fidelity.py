@@ -2,11 +2,18 @@
 
 This intentionally does not prove translated warnings/conditions or firmware
 claims. i18n_check/anchors and active-site tests own structural and link policy.
+Unchanged translations awaiting scheduled sync use their verified cached English
+baseline. Edited, synced and unrecorded targets still use current English.
 """
+import json
 from pathlib import Path
+import subprocess
+import tempfile
 import unittest
+from unittest.mock import patch
 
-from doc_fidelity import Table, compare, model_rows, sections
+from doc_fidelity import Table, compare, fidelity_source, model_rows, sections
+import translation_delta
 
 ROOT = Path(__file__).resolve().parents[2]
 # Historical FAQ scope; no launch dates, model inventories or expected counts.
@@ -95,9 +102,14 @@ def article_paths():
 
 
 class TranslationFidelityTests(unittest.TestCase):
+    def setUp(self):
+        self.cache = translation_delta.read_json(ROOT / translation_delta.CACHE_FILE)
+
     def pair(self, rel):
-        return tuple((ROOT / 'docs' / lang / 'docs' / rel).read_text(encoding='utf-8')
-                     for lang in ('en', 'ko'))
+        en, ko = ((ROOT / 'docs' / lang / 'docs' / rel).read_text(encoding='utf-8')
+                  for lang in ('en', 'ko'))
+        source = (Path('docs/en/docs') / rel).as_posix()
+        return fidelity_source(ROOT, source, 'ko', en, ko, self.cache), ko
 
     def test_repository_literal_fields(self):
         for path in article_paths():
@@ -141,6 +153,96 @@ class TranslationFidelityTests(unittest.TestCase):
                                fields=FIELDS.get(stem, ()))
                 self.assertEqual([], compare(en, ko, **options))
                 self.assertTrue(compare(en, ko.replace(old, new, 1), **options))
+
+
+class FidelityBaselineTests(unittest.TestCase):
+    SOURCE = 'docs/en/docs/interface_guide/upgrade.md'
+    OLD = '# Upgrade {#upgrade}\n## Local Upgrade {#local-upgrade}\nUse **SYSTEM** -> **Upgrade**.\n'
+    NEW = OLD + 'Open **APPLICATIONS** -> **Plug-ins**.\n'
+    TARGET = OLD.replace('# Upgrade ', '# 업그레이드 ').replace('Use ', '사용: ')
+
+    def setUp(self):
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        self.root = Path(directory.name)
+        subprocess.run(['git', 'init', '--quiet', str(self.root)], check=True)
+        self.blob = subprocess.check_output(
+            ['git', 'hash-object', '-w', '--stdin'], input=self.OLD.encode(),
+            cwd=self.root).decode().strip()
+        self.record = {'source_hash': translation_delta.sha256_text(self.OLD),
+                       'source_blob': self.blob,
+                       'target_hash': translation_delta.sha256_text(self.TARGET)}
+        self.cache = {self.SOURCE: {'targets': {'ko': self.record}}}
+
+    def selected(self, current=None, target=None, lang='ko', cache=None):
+        return fidelity_source(self.root, self.SOURCE, lang,
+                               self.NEW if current is None else current,
+                               self.TARGET if target is None else target,
+                               self.cache if cache is None else cache)
+
+    def test_pending_translation_uses_verified_recorded_source(self):
+        self.assertTrue(compare(self.NEW, self.TARGET))
+        self.assertEqual(self.OLD, self.selected())
+        self.assertEqual([], compare(self.selected(), self.TARGET))
+
+    def test_edited_target_still_requires_current_source(self):
+        for target in (self.TARGET.replace('**Upgrade**', '**Wrong**'),
+                       self.TARGET + 'Partial sync.\n'):
+            with self.subTest(target=target):
+                self.assertEqual(self.NEW, self.selected(target=target))
+                self.assertTrue(compare(self.selected(target=target), target))
+        updated = self.TARGET + 'Open **APPLICATIONS** -> **Plug-ins**.\n'
+        self.assertEqual([], compare(self.selected(target=updated), updated))
+
+    def test_synced_and_unrecorded_targets_use_current_source(self):
+        self.assertEqual(self.NEW, self.selected(cache={}))
+        self.assertEqual(self.NEW, self.selected(lang='ja'))
+        self.assertEqual(self.OLD, self.selected(current=self.OLD))
+        self.record['source_hash'] = translation_delta.sha256_text(self.NEW)
+        self.assertEqual(self.NEW, self.selected())
+        self.assertTrue(compare(self.selected(), self.TARGET))
+
+    def test_pending_baseline_does_not_hide_existing_translation_errors(self):
+        wrong = self.TARGET.replace('**Upgrade**', '**Wrong**')
+        self.record['target_hash'] = translation_delta.sha256_text(wrong)
+        self.assertTrue(compare(self.selected(target=wrong), wrong))
+
+    def test_missing_invalid_or_unavailable_baseline_fails_explicitly(self):
+        for blob in (None, '--help', '0' * 40):
+            with self.subTest(blob=blob):
+                self.record['source_blob'] = blob
+                with self.assertRaisesRegex(ValueError, 'source_blob|unavailable'):
+                    self.selected()
+
+    def test_blob_must_match_recorded_source_hash(self):
+        self.record['source_hash'] = '0' * 64
+        with self.assertRaisesRegex(ValueError, 'does not match source_hash'):
+            self.selected()
+
+    def test_crlf_baseline_matches_cache_normalization(self):
+        self.record['source_blob'] = subprocess.check_output(
+            ['git', 'hash-object', '-w', '--stdin'],
+            input=self.OLD.replace('\n', '\r\n').encode(), cwd=self.root).decode().strip()
+        self.assertEqual(self.OLD, self.selected())
+
+    def test_repository_check_accepts_pr336_style_english_only_change(self):
+        # Exercise the actual repository test, not just the baseline selector.
+        source = self.root / self.SOURCE
+        target = self.root / self.SOURCE.replace('/en/', '/ko/', 1)
+        source.parent.mkdir(parents=True)
+        target.parent.mkdir(parents=True)
+        source.write_text(self.NEW, encoding='utf-8')
+        target.write_text(self.TARGET, encoding='utf-8')
+        (self.root / translation_delta.CACHE_FILE).write_text(
+            json.dumps(self.cache), encoding='utf-8')
+        with patch(f'{__name__}.ROOT', self.root), patch(
+                f'{__name__}.article_paths', return_value=[source]):
+            case = TranslationFidelityTests('test_repository_literal_fields')
+            result = unittest.TestResult()
+            case.run(result)
+        self.assertEqual([], result.errors)
+        self.assertEqual([], result.failures)
+        self.assertEqual(1, result.testsRun)
 
 
 class FidelityFixtureTests(unittest.TestCase):

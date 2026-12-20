@@ -7,10 +7,45 @@ sections (including approved legal text) are not inspected.
 from collections import Counter
 from dataclasses import dataclass
 from html.parser import HTMLParser
+from pathlib import Path
 import re
+import subprocess
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import translation_delta
 
 
 HEADING = re.compile(r"(?m)^#{1,6} .*?\{#([^}]+)\}[^\n]*$")
+
+
+def fidelity_source(root, source, lang, current, target, cache):
+    """Check an unchanged pending translation against its recorded English.
+
+    New/unrecorded translations and edited targets still use current English.
+    A pending baseline must be available and match its recorded content hash;
+    missing history or corrupt metadata must not silently disable assertions.
+    This reads the cache only; scheduled translation remains responsible for sync.
+    """
+    record = translation_delta.target_record(cache, source, lang)
+    path = Path(source)
+    source_hash = record.get('source_hash')
+    if not source_hash or source_hash in translation_delta.sync_hashes(path, current):
+        return current
+    target_hash = translation_delta.sha256_text(target)
+    if target_hash != record.get('target_hash'):
+        return current
+    blob = record.get('source_blob')
+    if not isinstance(blob, str) or not re.fullmatch(r'[0-9a-f]{40}|[0-9a-f]{64}', blob):
+        raise ValueError(f'{source} ({lang}): pending translation has no valid source_blob')
+    result = subprocess.run(['git', 'cat-file', 'blob', blob], cwd=root,
+                            capture_output=True)
+    if result.returncode:
+        raise ValueError(f'{source} ({lang}): recorded English blob unavailable; fetch full history')
+    baseline = translation_delta.normalized_text(result.stdout)
+    if source_hash not in translation_delta.sync_hashes(path, baseline):
+        raise ValueError(f'{source} ({lang}): recorded English blob does not match source_hash')
+    return baseline
 
 
 def sections(text):

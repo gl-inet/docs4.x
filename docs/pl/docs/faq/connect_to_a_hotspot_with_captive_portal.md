@@ -30,7 +30,7 @@ Obejrzyj ten film lub wykonaj poniższe kroki.
     
     Jeśli logujesz się po raz pierwszy, wybierz język i utwórz hasło logowania do panelu administracyjnego WWW routera.
 
-3. Podłącz router do publicznego hotspotu. Zapoznaj się z poradnikiem [Repeater](../interface_guide/internet_repeater.md/).
+3. Podłącz router do publicznego hotspotu. Zapoznaj się z poradnikiem [Repeater](../interface_guide/internet_repeater.md).
 
 ## Rozwiązywanie problemów {#troubleshooting}
 
@@ -74,7 +74,7 @@ Podczas łączenia routera z publicznym hotspotem włączenie poniższych funkcj
 
     ![adguard home is stopped](https://static.gl-inet.com/docs/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/adguardhome_init.png){class="glboxshadow"}
 
-4. Otwórz przeglądarkę i ponownie wpisz adres strony captive portal albo odśwież stronę. Odczekaj chwilę i sprawdź, czy nastąpi automatyczne przekierowanie do strony uwierzytelniania captive portal.
+4. Otwórz przeglądarkę i ponownie wpisz adres strony captive portal albo odśwież stronę. Odczekaj minutę i sprawdź, czy nastąpi automatyczne przekierowanie do strony uwierzytelniania captive portal.
 
     Jeśli używasz smartfona, a przeglądarka nie przekierowuje do captive portal, wyłącz i włącz ponownie Wi-Fi w telefonie, a następnie połącz się ponownie z Wi-Fi routera. Captive portal powinien wyświetlić się od razu po wpisaniu hasła Wi-Fi.
 

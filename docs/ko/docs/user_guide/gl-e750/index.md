@@ -44,7 +44,7 @@ Mudi V2 (GL-E750V2)는 전 세계 통신사와 호환되는 휴대용 4G LTE 여
 
 이 동영상을 보거나 단계에 따라 Mudi V2를 설정하세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/4FzEgmYyy7k" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/4FzEgmYyy7k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ### 1. SIM 카드 삽입 {#1-insert-a-sim-card}
 

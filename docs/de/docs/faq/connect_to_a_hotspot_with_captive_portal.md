@@ -126,7 +126,7 @@ Sehen Sie sich dieses Video an oder folgen Sie den untenstehenden Schritten.
 
 
 
-3. Verbinden Sie Ihren Router mit dem öffentlichen Hotspot. Lesen Sie dazu die Anleitung [Repeater](../interface_guide/internet_repeater.md/).
+3. Verbinden Sie Ihren Router mit dem öffentlichen Hotspot. Lesen Sie dazu die Anleitung [Repeater](../interface_guide/internet_repeater.md).
 
 
 

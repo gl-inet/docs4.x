@@ -286,7 +286,7 @@ USB 드라이브는 USB 포트에 바로 연결할 수 있습니다. 휴대용 �
 
     여기서는 RaiDrive를 예로 설명합니다.
 
-    **Add**를 클릭하세요.
+    상단의 **Add** 버튼을 클릭하세요.
 
     ![RaiDrive WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/raidrive_add.png){class="glboxshadow"}
 
@@ -306,7 +306,7 @@ USB 드라이브는 USB 포트에 바로 연결할 수 있습니다. 휴대용 �
 
     여기서는 FE File Explorer를 예로 설명합니다.
 
-    Add 버튼을 클릭하세요.
+    상단의 **Add** 버튼을 클릭하세요.
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_add.png){class="glboxshadow"}
 
@@ -318,29 +318,29 @@ USB 드라이브는 USB 포트에 바로 연결할 수 있습니다. 휴대용 �
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_webdav_connection_setting.png){class="glboxshadow"}
 
-    *다음 보안 서버 (null)은 신뢰할 수 없는 인증서를 사용합니다. 이 서버를 신뢰하시겠습니까?*라는 경고가 표시될 수 있습니다. 이는 자체 서명 인증서를 사용하기 때문입니다. 이 서버를 신뢰하도록 선택하세요.
+    "The following secure server (null) uses an untrusted certificate. Trust this server?"라는 경고가 표시될 수 있습니다. 이는 라우터가 자체 서명 인증서를 사용하기 때문입니다. 이 서버를 신뢰하도록 선택하세요.
 
 === "Android"
 
     WebDAV를 지원하는 Android 앱은 여러 가지가 있으며, 여기서는 [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"}를 예로 설명합니다.
 
-    참고: Cx File Explorer는 익명 액세스를 지원하지 않습니다.
+    **참고**: Cx File Explorer는 익명 액세스를 지원하지 않습니다.
 
     홈 화면에서 **NETWORK**를 클릭하세요.
 
-    ![Cx File Explorer 홈 화면](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="400"}
+    ![Cx File Explorer 홈 화면](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="380"}
 
     **New Location**을 클릭하세요.
 
-    ![Cx File Explorer 새 위치](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Cx File Explorer 새 위치](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="380"}
 
     **WebDAV**를 클릭하세요.
 
-    ![Cx File Explorer WebDAV 서비스 선택](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Cx File Explorer WebDAV 서비스 선택](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="380"}
 
     **Host**, **Port**, **Username**, **Password**를 입력하세요.
 
-    ![Cx File Explorer WebDAV 연결 설정](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
+    ![Cx File Explorer WebDAV 연결 설정](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="380"}
 
 === "iOS"
 
@@ -348,21 +348,21 @@ USB 드라이브는 USB 포트에 바로 연결할 수 있습니다. 휴대용 �
 
     오른쪽 하단의 더하기 버튼을 클릭하세요.
 
-    ![Documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="560"}
+    ![Documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="380"}
 
     **Add Connection**을 클릭하세요.
 
-    ![Documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="560"}
+    ![Documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="380"}
 
     **WebDAV Server**를 클릭하세요.
 
-    ![Documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="560"}
+    ![Documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="380"}
 
     **Title**은 이 연결의 이름입니다. **URL**은 액세스 링크입니다. **Login**은 사용자 이름입니다.
 
     **Done** 버튼을 클릭하여 설정을 완료하세요.
 
-    ![Documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="560"}
+    ![Documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="380"}
 
 ## 모바일 앱 사용 {#using-mobile-app}
 

@@ -4,7 +4,7 @@ WireGuard®는 최첨단 암호화 기술을 사용하는 매우 간단하면서
 
 GL.iNet 라우터에서 WireGuard 서버를 설정하려면 다음 동영상을 보거나 아래 단계를 따르세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/jvc-CNmXfuM" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jvc-CNmXfuM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## 공인 IP 주소가 있는지 확인하기 {#make-sure-you-have-a-public-ip-address}
 
@@ -62,8 +62,8 @@ GL.iNet 라우터에서 WireGuard 서버를 설정하려면 다음 동영상을 
 
     - **Enable Obfuscation**: 활성화하면 서버가 AmneziaWG를 사용하며, AmneziaWG 난독화를 지원하는 클라이언트가 필요합니다. 매개변수에 익숙하지 않다면 기본 난독화 설정을 유지하는 것이 좋습니다. 다음 링크를 참고하세요.
 
-        - [GL.iNet 라우터의 AmneziaWG 난독화](https://docs.gl-inet.com/router/en/4/faq/amneziawg_obfuscation/)<br>
-        - [GL.iNet 라우터에서 VPN 난독화 설정하기](https://docs.gl-inet.com/router/en/4/tutorials/how_to_set_up_vpn_obfuscation_on_glinet_routers/)
+        - [GL.iNet 라우터의 AmneziaWG 난독화](../faq/amneziawg_obfuscation.md)<br>
+        - [GL.iNet 라우터에서 VPN 난독화 설정하기](../tutorials/how_to_set_up_vpn_obfuscation_on_glinet_routers.md)
 
 3. 프로필을 추가하세요.
 
@@ -83,7 +83,7 @@ GL.iNet 라우터에서 WireGuard 서버를 설정하려면 다음 동영상을 
 
         대부분의 경우 라우팅 규칙을 추가할 필요가 없습니다.
 
-        서버에서 WireGuard 클라이언트의 LAN 기기에 액세스하려면 **WireGuard Server** 페이지의 **Route Rules** 탭으로 전환하여 라우팅 규칙을 설정하세요. 자세한 안내는 [여기](https://docs.gl-inet.com/router/en/4/tutorials/wireguard_server_access_to_client_lan_side/)를 클릭하세요.
+        서버에서 WireGuard 클라이언트의 LAN 기기에 액세스하려면 **WireGuard Server** 페이지의 **Route Rules** 탭으로 전환하여 라우팅 규칙을 설정하세요. 자세한 안내는 [여기](../tutorials/wireguard_server_access_to_client_lan_side.md)를 클릭하세요.
 
         ![라우팅 규칙](https://static.gl-inet.com/docs/router/en/4/interface_guide/wireguard_server/route_rules.png){class="glboxshadow"}
 

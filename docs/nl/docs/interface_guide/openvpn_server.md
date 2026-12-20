@@ -4,7 +4,7 @@ OpenVPN is een opensource-VPN-protocol voor beveiligde site-to-site- of point-to
 
 Bekijk deze video of volg de onderstaande stappen om OpenVPN Server op een GL.iNet-router in te stellen.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/GSbytyaqOY0" title="YouTube-videospeler" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/GSbytyaqOY0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Controleren of je een openbaar IP-adres hebt {#make-sure-you-have-a-public-ip-address}
 

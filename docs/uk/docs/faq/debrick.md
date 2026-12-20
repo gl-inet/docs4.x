@@ -20,7 +20,7 @@
 
 Перегляньте це відео або виконайте наведені нижче дії, щоб відкрити вебінтерфейс U-Boot і перевстановити прошивку.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/pz0DidfIXRk" title="Відеопрогравач YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/pz0DidfIXRk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <small>Дії для перевстановлення прошивки через U-Boot загалом подібні. У відео використано Mudi/Mudi V2. Для інших моделей виконайте інструкції нижче.</small>
 

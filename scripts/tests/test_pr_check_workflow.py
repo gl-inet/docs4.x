@@ -24,6 +24,10 @@ class WorkflowCoverageTests(unittest.TestCase):
             "docs/**", "scripts/**", ".translation-cache.json", "requirements*.txt",
             ".githooks/**", "**/AGENTS.md", "CLAUDE.md", ".agents/**", ".claude/**",
             ".github/workflows/pr-check.yml",
+            ".github/workflows/deploy.yml",
+            ".github/workflows/translation.yml",
+            ".github/codex/prompts/translation.md",
+            ".github/codex/prompts/pr-review.md",
             ".github/workflows/related-articles.yml",
             ".github/codex/related-articles*",
             ".github/codex/prompts/related-articles.md",
@@ -53,13 +57,14 @@ class WorkflowCoverageTests(unittest.TestCase):
             ("docs/README.md\0", ["en"]),
             ("docs/unknown/docs/page.md\0", ["en"]),
             ("docs/README.md\0docs/uk/docs/page.md\0", ["uk"]),
+            ("docs/ko/docs/page.md\0docs/ko/mkdocs.yml\0", ["ko"]),
         ]
         for changed, expected in cases:
             with self.subTest(changed=changed), \
                     patch("subprocess.check_output", return_value=changed.encode("utf-8")) as diff, \
                     patch("subprocess.run") as build, \
                     patch.object(Path, "is_file", autospec=True,
-                                 side_effect=lambda p: p.parts[-2] in ("en", "de", "fr", "uk")), \
+                                 side_effect=lambda p: p.parts[-2] in ("en", "de", "fr", "uk", "ko")), \
                     patch.dict(os.environ, {"RUNNER_TEMP": "temporary"}):
                 exec(compile(self.build_code(), "workflow-build", "exec"), {})
                 self.assertEqual(diff.call_args.args[0], [

@@ -22,7 +22,7 @@ Flint (GL-AX1800) is een dual-band Wi-Fi 6-router met een verbindingssnelheid to
 
 Bekijk deze installatievideo of volg de onderstaande stappen.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ZAVn92F5RV8" title="YouTube-videospeler" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ZAVn92F5RV8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 <small>(In deze video wordt een andere GL.iNet-router gebruikt om de installatie te demonstreren, maar de stappen zijn hetzelfde voor Flint en andere routermodellen.)</small>
 
 ### 1. Inschakelen {#1-power-on}

@@ -17,7 +17,7 @@ Mango 2 (GL-MG1300) — перший дводіапазонний мініатю
 
 Перегляньте відео розпакування Mango 2 нижче.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/xwHgLdWPwPc" title="Відеопрогравач YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/xwHgLdWPwPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Налаштування Mango 2 {#how-to-set-up-mango-2}
 

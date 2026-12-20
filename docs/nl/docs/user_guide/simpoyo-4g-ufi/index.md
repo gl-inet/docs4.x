@@ -86,7 +86,7 @@ SIMPoYo uFi wordt geleverd met een vooraf geïnstalleerde simkaart die vóór ge
 
 Bekijk deze video of volg de onderstaande stappen om de SIMPoYo uFi-simkaart te activeren.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/0UokDjzp7Ek" title="YouTube-videospeler" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/0UokDjzp7Ek" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 **Stap 1**. Zoek het ICCID-nummer op het informatielabel aan de achterkant van SIMPoYo uFi.
 
@@ -102,7 +102,7 @@ SIMPoYo uFi werkt naadloos met de meeste reis- en thuisrouters van GL.iNet. Slui
 
 Bekijk deze video of volg de onderstaande stappen om SIMPoYo uFi met een GL.iNet-router te verbinden.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/sU2u4En04so" title="YouTube-videospeler" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/sU2u4En04so" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 **Stap 1**. Sluit SIMPoYo uFi aan op de USB-poort van je GL.iNet-router.
 

@@ -22,7 +22,7 @@ Beryl AX (GL-MT3000) is een compacte AX3000-reisrouter die het Wi-Fi 6-protocol 
 
 Bekijk deze installatievideo of volg de onderstaande stappen.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ZAVn92F5RV8" title="YouTube-videospeler" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ZAVn92F5RV8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ### 1. Inschakelen {#1-power-on}
 

@@ -20,7 +20,7 @@ Je hebt het volgende nodig.
 
 Bekijk de video of volg de onderstaande procedure om de U-Boot Web UI te openen en de firmware opnieuw te installeren.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/pz0DidfIXRk" title="YouTube-videospeler" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/pz0DidfIXRk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <small>De stappen voor herinstallatie via U-Boot zijn vrijwel gelijk. De video gebruikt Mudi/Mudi V2 als voorbeeld. Volg voor andere modellen de onderstaande procedure.</small>
 

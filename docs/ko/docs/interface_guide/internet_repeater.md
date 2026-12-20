@@ -1,6 +1,6 @@
 # 리피터로 기존 Wi-Fi를 통해 인터넷에 연결하기 {#connect-to-the-internet-via-an-existing-wi-fi-by-repeater}
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/7mZtz8u8--E" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7mZtz8u8--E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 리피터를 사용하면 호텔이나 카페의 무료 Wi-Fi처럼 기존의 다른 무선 네트워크에 라우터를 연결할 수 있습니다.
 

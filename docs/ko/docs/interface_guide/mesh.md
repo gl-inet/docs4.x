@@ -15,24 +15,28 @@ Mango 2 (GL-MG1300)와 Mudi 7 (GL-E5800)은 펌웨어 v4.10 이상에서도 메�
 ## 지원 모델 {#supported-models}
 
 ??? "지원 모델"
-    - ※GL-BE14000 (Flint 4)
-    - ※GL-BE10000 (Slate 7 Pro)
-    - ※GL-MT3600BE (Beryl 7)
     - GL-BE9300 (Flint 3)
-    - ※GL-BE6500 (Flint 3e)
     - GL-BE3600 (Slate 7)
     - GL-MT6000 (Flint 2)
-    - ※GL-XE3000 (Puli AX)
-    - ※GL-X3000 (Spitz AX)
     - GL-MT3000 (Beryl AX)
+    - ※ GL-BE14000 (Flint 4)
+    - ※ GL-BE10000 (Slate 7 Pro)
+    - ※ GL-MT3600BE (Beryl 7)
+    - ※ GL-MT5000 (Brume 3)
+    - ※ GL-BE6500 (Flint 3e)
+    - ※ GL-XE3000 (Puli AX)
+    - ※ GL-X3000 (Spitz AX)
 
-    **참고**: ※ 표시가 있는 모델은 베타 펌웨어에서 메시를 지원합니다.
+    **참고**:
+
+    1. ※ 표시가 있는 모델은 베타 펌웨어에서 메시를 지원합니다.
+
+    2. GL-MT5000 (Brume 3)는 메인 라우터로만 사용할 수 있습니다. Wi-Fi가 내장되어 있지 않으므로 메시 노드를 이더넷 케이블로 연결해야 합니다.
 
 ??? "지원하지 않는 모델"
     - GL-MT6000 (Fortify)
     - GL-MG1300 (Mango 2)
     - GL-E5800 (Mudi 7)
-    - GL-MT5000 (Brume 3)
     - GL-X2000 (Spitz Plus)
     - GL-B3000 (Marble)
     - GL-AX1800 (Flint)

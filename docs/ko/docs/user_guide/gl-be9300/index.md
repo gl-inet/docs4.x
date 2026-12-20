@@ -1,0 +1,427 @@
+# Flint 3 (GL-BE9300) 사용자 가이드 {#flint-3-gl-be9300-user-guide}
+
+## 제품 개요 {#product-overview}
+
+Flint 3 (GL-BE9300)은 가정 사용자, 소규모 사무실 및 높은 성능이 필요한 환경을 위해 설계된 트라이 밴드 Wi-Fi 7 데스크톱 라우터입니다. Wi-Fi 7 Multi-Link Operation (MLO)를 지원하며 2.4GHz, 5GHz 및 6GHz 대역을 하나의 연결로 지능적으로 결합해 간섭과 혼잡을 줄입니다. 4K QAM과 함께 사용할 경우 이론상 트라이 밴드 속도는 688Mbps(2.4GHz), 2882Mbps(5GHz) 및 5765Mbps(6GHz)에 달합니다. MLO 또는 6GHz 연결은 최고의 성능을 제공하며, 2.4GHz 대역은 IoT 장치 전용으로 사용할 수 있습니다.
+
+5× 2.5G 이더넷 포트(전용 WAN 1개, 전환 가능한 WAN/LAN 1개, LAN 3개)를 갖추고 최대 공유 대역폭 5Gbps의 듀얼 WAN 구성을 지원하며, 확장 기능을 위한 1× USB 3.0 포트도 제공합니다. 또한 광고 차단 및 추적 방지를 위한 AdGuard Home이 사전 설치되어 있고 Bark 자녀 보호와 30개 이상의 VPN 서비스를 지원하며 GoodCloud를 통한 원격 관리가 가능합니다. 성능, 실용성 및 보안을 균형 있게 제공합니다.
+
+![GL-BE9300 인터페이스](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be9300/hardware_info/be9300_interface.jpg){class="glboxshadow"}
+
+## 패키지 구성품 {#package-contents}
+
+- Flint 3 (GL-BE9300) 1개
+- 전원 어댑터 1개
+- 이더넷 케이블 1개
+- 사용자 설명서 1개
+- 감사 카드 1개
+- 변환기 1개(배송 국가에 따라 제공)
+
+아래에서 Flint 3의 개봉 동영상을 확인하세요.
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/qAq6IFtKtj0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+## Flint 3 설정 방법 {#how-to-set-up-flint-3}
+
+설정 동영상을 시청하거나 아래 단계를 따르세요.
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/WQqD-8NrAOQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+### 1. 전원 켜기 {#1-power-on}
+
+두 부분으로 구성된 전원 어댑터를 조립하세요. 라우터에 연결한 다음 콘센트에 꽂으세요. 자동으로 시작됩니다.
+
+### 2. 장치 연결 {#2-connect-device}
+
+컴퓨터, 노트북 또는 스마트폰과 같은 장치를 Wi-Fi 또는 이더넷으로 라우터에 연결하세요.
+
+- 이더넷
+
+    이더넷 케이블을 사용해 장치를 라우터의 LAN 포트에 연결하세요.
+
+- Wi-Fi
+
+    장치에서 Settings -> WLAN으로 이동하고 사용 가능한 네트워크 목록에서 라우터의 Wi-Fi 네트워크 이름을 찾은 다음 비밀번호를 입력해 연결하세요. 기본 네트워크 이름과 비밀번호는 라우터 라벨에서 확인할 수 있습니다.
+
+### 3. 웹 관리 패널에 로그인 {#3-log-in-to-web-admin-panel}
+
+웹 브라우저를 열고 주소 표시줄에 `192.168.8.1`을 입력해 로그인하세요. 언어를 선택하고 관리자 비밀번호를 설정한 다음 **Apply**를 클릭하세요.
+
+### 4. 인터넷 설정 {#4-internet-setup}
+
+**참고:** 다음 지침은 GL.iNet 웹 관리 패널을 통해 라우터를 설정하는 경우에 적용됩니다. GL.iNet 앱을 사용하려면 [앱을 다운로드하고](https://www.gl-inet.com/app/){target="_blank"} 화면의 지침을 따르세요.
+
+이더넷, 리피터, 테더링 및 셀룰러 중 지원되는 인터넷 연결 방법을 사용해 Flint 3을 설정하세요. [Multi-WAN](../../interface_guide/multi-wan.md) 기능을 사용하려면 인터넷 연결을 둘 이상 설정하세요.
+
+=== "이더넷"
+
+    ![이더넷 연결](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be9300/internet/be9300_ethernet.jpg){class="glboxshadow"}
+
+    Flint 3의 WAN 포트를 이더넷 케이블로 업스트림 장치(예: 모뎀)에 연결하세요.
+
+    인터넷에 성공적으로 연결되면 INTERNET 페이지의 Ethernet 섹션에 녹색 점이 표시됩니다.
+
+    자세한 내용은 [이더넷 케이블로 인터넷에 연결](../../interface_guide/internet_ethernet.md)을 참조하세요.
+
+=== "리피터"
+
+    ![리피터 연결](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be9300/internet/be9300_repeater.jpg){class="glboxshadow"}
+
+    1. 웹 관리 패널의 INTERNET 페이지에서 Repeater 섹션을 찾고 **Connect**를 클릭하세요.
+    2. 사용 가능한 네트워크에서 Wi-Fi 네트워크를 선택하세요.
+    3. 비밀번호를 입력한 다음 **Apply**를 클릭하세요.
+
+    인터넷에 성공적으로 연결되면 INTERNET 페이지의 Repeater 섹션에 녹색 점이 표시됩니다.
+
+    자세한 내용은 [기존 Wi-Fi 네트워크를 통해 인터넷에 연결](../../interface_guide/internet_repeater.md)을 참조하세요.
+
+=== "테더링"
+
+    ![테더링 연결](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be9300/internet/be9300_tethering.jpg){class="glboxshadow"}
+
+    1. USB 케이블을 사용해 모바일 장치(예: 스마트폰 또는 USB 동글)를 라우터의 USB 포트에 연결하세요.
+    2. 모바일 장치에서 Settings로 이동해 USB Tethering을 활성화하세요.
+    3. 웹 관리 패널의 INTERNET 페이지에서 Tethering 섹션의 **Connect**를 클릭하세요.
+
+    인터넷에 성공적으로 연결되면 INTERNET 페이지의 Tethering 섹션에 녹색 점이 표시됩니다.
+
+    자세한 내용은 [USB 테더링으로 인터넷에 연결](../../interface_guide/internet_tethering.md)을 참조하세요.
+
+=== "셀룰러"
+
+    ![셀룰러 연결](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-be9300/internet/be9300_cellular.jpg){class="glboxshadow"}
+
+    셀룰러 USB 모뎀을 Flint 3의 USB 포트에 연결하세요. USB 모뎀의 인터넷을 연결된 모든 장치와 공유할 때 유용합니다.
+
+    인터넷에 성공적으로 연결되면 INTERNET 페이지의 Cellular 섹션에 녹색 점이 표시됩니다.
+
+    자세한 내용은 [셀룰러를 통해 인터넷에 연결](../../interface_guide/internet_cellular.md)을 참조하세요.
+
+---
+
+아래에서는 Flint 3 웹 관리 패널의 기능을 소개합니다.
+
+## 무선 {#wireless}
+
+Wireless 페이지에서는 6GHz, 5GHz 및 2.4GHz Wi-Fi 네트워크의 설정을 구성할 수 있습니다. 여기에는 Wi-Fi 활성화, TX 전력 설정, Wi-Fi 이름(SSID) 지정, 무작위 BSSID 활성화, Wi-Fi 보안 모드 및 비밀번호 선택, SSID 표시 여부 구성, Wi-Fi 모드·대역폭·채널 선택이 포함됩니다.
+
+또한 Flint 3은 MLO Wi-Fi, 즉 Multi-Link Operation을 지원합니다. 여러 무선 네트워크를 동시에 결합해 더 높은 대역폭과 안정적인 연결을 제공합니다.
+
+Wireless 설정 방법은 [무선](../../interface_guide/wireless.md)을 참조하세요.
+
+## 메시 {#mesh}
+
+Mesh는 Wi-Fi EasyMesh™ 표준을 기반으로 전체 가정의 Wi-Fi 범위를 확장하고 원활한 로밍을 지원하는 기능입니다. GL.iNet 라우터가 여러 대 있다면 한 대를 기본 라우터로 설정하고 나머지를 메시 노드로 설정해 집 안에서 원활하게 Wi-Fi를 로밍할 수 있습니다.
+
+메시 설정 방법은 [메시](../../interface_guide/mesh.md)를 참조하세요.
+
+## 클라이언트 {#clients}
+
+Clients 페이지에는 연결된 장치 정보가 표시됩니다. 각 클라이언트의 이름, IP 및 MAC 주소, 다운로드·업로드 속도와 전체 트래픽을 확인할 수 있으며, 클라이언트를 차단하거나 다른 작업을 수행할 수 있습니다.
+
+Clients 설정 방법은 [클라이언트](../../interface_guide/clients.md)를 참조하세요.
+
+## 클라우드 서비스 {#cloud-services}
+
+=== "GL.iNet 계정"
+
+    GL.iNet Account를 사용하면 장치와 클라우드 서비스를 연결하고 관리할 수 있습니다. GoodCloud와 glinet App에 모두 원활하게 액세스해 안전하고 향상된 환경을 이용할 수 있습니다. 언제 어디서나 네트워크를 더욱 편리하게 관리할 수 있습니다.
+
+    GL.iNet Account 설정 방법은 [GL.iNet 계정](../../interface_guide/glinet_account.md)을 참조하세요.
+
+=== "GoodCloud"
+
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"}는 GL.iNet 라우터에 원격으로 액세스하고 관리하는 간편한 방법을 제공합니다.
+
+    GoodCloud 설정 방법은 [GoodCloud](../../interface_guide/cloud.md)를 참조하세요.
+
+=== "GoodPAS"
+
+    GoodPAS는 원활한 원격 액세스와 장치 관리를 위해 설계된 고급 네트워킹 기능입니다. GL.iNet 라우터 통합을 위해 특별히 제작된 GoodPAS는 트래픽 난독화 기능이 내장된 AmneziaWG 프로토콜을 사용해 안전하고 안정적인 연결을 보장합니다. GoodPAS를 사용하면 홈 네트워크에 원격으로 액세스할 수 있습니다. 홈 라우터가 GoodPAS 종료 노드로 작동하면 GoodPAS를 통해 전송되는 인터넷 트래픽은 해당 라우터의 WAN 공인 IP 주소를 사용합니다.
+
+    GoodPAS 설정 방법은 [GoodPAS](../../interface_guide/goodpas.md)를 참조하세요.
+
+## VPN {#vpn}
+
+VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하게 암호화된 트래픽을 생성합니다. VPN 클라이언트는 개인정보 보호와 보안을 강화하고, VPN 서버는 원격 네트워크에 액세스할 수 있게 합니다. Flint 3은 OpenVPN과 WireGuard를 지원합니다.
+
+=== "OpenVPN"
+
+    Flint 3 및 다른 GL.iNet 라우터는 강력한 보안을 제공하는 OpenVPN 프로토콜을 지원합니다. OpenVPN 설정 방법은 다음 튜토리얼을 따르세요.
+
+    * [OpenVPN 클라이언트 설정 방법](../../interface_guide/openvpn_client.md)
+    * [OpenVPN 서버 설정 방법](../../interface_guide/openvpn_server.md)
+
+=== "WireGuard"
+
+    Flint 3 및 다른 GL.iNet 라우터는 빠른 속도와 편리함을 제공하는 WireGuard 프로토콜을 지원합니다. WireGuard 설정 방법은 다음 튜토리얼을 따르세요.
+
+    * [WireGuard 클라이언트 설정 방법](../../interface_guide/wireguard_client.md)
+    * [WireGuard 서버 설정 방법](../../interface_guide/wireguard_server.md)
+
+## 네트워크 {#network}
+
+=== "Multi-WAN"
+
+    Multi-WAN은 여러 인터넷 연결(예: 셀룰러, 리피터 및 이더넷)을 동시에 사용하도록 라우터를 설정할 수 있는 네트워킹 기능입니다. 현재 인터넷 연결에 장애가 발생하면 라우터가 다른 인터넷 연결로 자동 전환합니다. 이를 통해 원활하고 중단 없는 인터넷 액세스를 유지할 수 있습니다.
+
+    Multi-WAN 설정 방법은 [Multi-WAN](../../interface_guide/multi-wan.md)을 참조하세요.
+
+=== "서브넷"
+
+    Subnet 페이지에서는 Main Network, Guest Network, IoT Network 및 사용자 지정 VLAN 네트워크를 중앙에서 구성하고 관리할 수 있습니다. 여러 서브넷을 생성하고 관리해 서로 다른 유형의 장치 또는 트래픽을 격리할 수 있습니다.
+
+    서브넷 설정 방법은 [서브넷](../../interface_guide/subnet.md)을 참조하세요.
+
+=== "이더넷 포트"
+
+    Ethernet Port 페이지에서는 WAN 및 LAN 포트를 구성하고, WAN/LAN 인터페이스를 Ethernet으로 설정하며, WAN 인터페이스의 MAC 모드와 MAC 주소를 지정하고, 협상된 네트워크 포트 속도를 표시할 수 있습니다.
+
+    Ethernet Port 설정 방법은 [이더넷 포트](../../interface_guide/ethernet_port_v4.10.md)를 참조하세요.
+
+---
+
+=== "DNS"
+
+    DNS 페이지에서는 사용자 지정 DNS 서버를 설정하고, DNS 재바인딩 공격 방어를 활성화하며, 모든 클라이언트의 DNS 설정을 재정의하고, 사용자 지정 DNS가 VPN DNS를 재정의하도록 허용할 수 있습니다. 업스트림 장치에서 자동으로 가져온 DNS 서버를 사용하거나 사용자 지정 DNS 서버를 수동으로 지정할 수 있습니다.
+
+    DNS 설정 방법은 [DNS](../../interface_guide/dns.md)를 참조하세요.
+
+=== "IPv6"
+
+    IPv6(Internet Protocol version 6)는 IPv4를 대체하도록 설계된 최신 인터넷 프로토콜 버전입니다. 훨씬 더 넓은 주소 공간을 제공해 사실상 무제한에 가까운 고유 IP 주소를 사용할 수 있으며, 이는 인터넷에 연결되는 장치 수 증가에 대응하는 데 필수적입니다.
+
+    IPv6 설정 방법은 [IPv6](../../interface_guide/ipv6.md)를 참조하세요.
+
+=== "IGMP 스누핑"
+
+    IGMP 스누핑은 이더넷 스위치에서 멀티캐스트 트래픽을 관리하고 제어하는 네트워크 최적화 기술입니다.
+
+    IGMP 스누핑 설정 방법은 [IGMP 스누핑](../../interface_guide/igmp_snooping.md)을 참조하세요.
+
+---
+
+=== "네트워크 모드"
+
+    Network Mode 페이지에서는 다양한 네트워크 배포 요구에 맞게 라우터의 작동 역할을 구성할 수 있습니다. 가정용 Wi-Fi 범위 확장부터 엔터프라이즈급 멀티 링크 네트워킹까지 다양한 시나리오에 맞는 모드를 선택할 수 있으며, 각 모드는 성능 최적화를 위해 특정 라우터 기능을 활성화하거나 비활성화합니다.
+
+    Network Mode 설정 방법은 [네트워크 모드](../../interface_guide/network_mode.md)를 참조하세요.
+
+=== "드롭인 게이트웨이"
+
+    Drop-in Gateway는 AdGuard Home, 암호화된 DNS 및 VPN 클라이언트를 포함해 기본 라우터의 기능을 확장합니다.
+
+    Drop-in Gateway 설정 방법은 다음 링크를 참조하세요.
+
+    - [드롭인 게이트웨이](../../interface_guide/drop-in_gateway.md)
+    - [드롭인 게이트웨이 설정 방법](../../tutorials/how_to_set_up_drop_in_gateway.md)
+
+=== "네트워크 가속"
+
+    네트워크 가속은 CPU 부하를 줄이고 트래픽 패킷 전달 속도를 높일 수 있습니다.
+
+    네트워크 가속 설정 방법은 [네트워크 가속](../../interface_guide/network_acceleration.md)을 참조하세요.
+
+## 흐름 제어 {#flow-control}
+
+=== "DPI 엔진"
+
+    DPI(Deep Packet Inspection)는 지능형 네트워크 관리의 핵심 기능입니다. 기존 라우터가 출발지 또는 목적지 주소만 식별하는 한계를 극복하고 데이터 패킷의 페이로드를 심층 분석하며, 트래픽 특성 라이브러리와의 비교를 통해 사용자가 액세스한 애플리케이션과 웹사이트를 정확히 식별해 세밀한 트래픽 분류 및 제어를 가능하게 합니다.
+
+    GL.iNet의 DPI 기능은 [Netify](https://www.netify.ai/){target="_blank"}와 통합되어 효율적인 배포를 위해 경량 임베디드 플러그인을 사용합니다. Netify의 온라인 업데이트 서명 데이터베이스를 통해 안정적인 관리가 가능하므로 네트워크를 더 정확하고 효율적으로 제어할 수 있습니다.
+
+    자세한 내용은 [DPI 엔진](../../interface_guide/dpi_engine.md)을 참조하세요.
+
+=== "데이터 통계"
+
+    데이터 통계는 애플리케이션별 네트워크 사용량을 분류하고 시각화하는 지능형 트래픽 인사이트 대시보드를 제공합니다. 이를 통해 실시간 및 과거 트래픽을 모니터링하고 네트워크 상태 파악과 제어를 향상할 수 있습니다.
+
+    자세한 내용은 [데이터 통계](../../interface_guide/data_statistics.md)를 참조하세요.
+
+=== "콘텐츠 필터"
+
+    콘텐츠 필터는 DPI 기반 분류로 작동하는 지능형 온라인 안전 기능입니다. 유해하거나 악성인 웹사이트를 자동으로 차단해 네트워크를 깨끗하고 안전하게 유지합니다.
+
+    자세한 내용은 [콘텐츠 필터](../../interface_guide/content_filter.md)를 참조하세요.
+
+---
+
+=== "QoS"
+
+    QoS(Quality of Service)는 네트워크가 혼잡할 때 화상 통화나 게임과 같은 중요한 활동에 우선순위를 부여해 대역폭을 최적화하고, 지연 시간을 줄이며, 전반적인 네트워크 성능을 향상합니다. 단, 이는 로컬 클라이언트 트래픽과 VPN 클라이언트 터널 트래픽에 적용되며 라우터가 VPN 서버로 작동할 때 수신되는 트래픽에는 적용되지 않습니다.
+
+    자세한 내용은 [QoS](../../interface_guide/qos.md)를 참조하세요.
+
+=== "SQM"
+
+    SQM(Smart Queue Management)은 라우터의 네트워크 트래픽을 지능적으로 관리해 지연 시간과 "버퍼블로트"를 최소화하고 게임과 음성 통화를 더욱 원활하게 합니다.
+
+    자세한 내용은 [SQM](../../interface_guide/sqm.md)을 참조하세요.
+
+=== "자녀 보호"
+
+    자녀 보호는 자녀의 장치를 관리하고 제어하도록 설계되었습니다. 화면 사용 시간을 제한하고 특정 콘텐츠에 대한 액세스를 제한할 수 있습니다.
+
+    자녀 보호 설정 방법은 [자녀 보호](../../interface_guide/parental_control_v4.9.md)를 참조하세요.
+
+## 보안 {#security}
+
+=== "포트 포워딩"
+
+    포트 포워딩을 사용하면 인터넷의 원격 서버와 장치가 사설 네트워크의 장치에 액세스할 수 있습니다.
+
+    포트 포워딩 설정 방법은 [포트 포워딩](../../interface_guide/port_forwarding.md)을 참조하세요.
+
+=== "ACL"
+
+    ACL(Access Control List)을 사용하면 연결 프로토콜, 장치 주소 및 포트를 기준으로 네트워크 트래픽을 관리하는 규칙을 만들 수 있습니다. 네트워크 액세스를 허용할지 차단할지 제어합니다. 여러 ACL 규칙이 충돌하면 시스템은 우선순위가 더 높은 규칙을 적용합니다.
+
+    자세한 내용은 [ACL](../../interface_guide/acl.md)을 참조하세요.
+
+=== "관리자 액세스"
+
+    Admin Access에서는 무단 액세스로부터 네트워크와 라우터를 보호하기 위한 다양한 보안 설정을 구성할 수 있습니다. 이 페이지에는 다음 옵션이 포함됩니다.
+
+    * Local Access Control: 로컬 네트워크에 연결된 장치에서 라우터 인터페이스에 액세스하는 것을 관리하고 제한합니다.
+    * Remote Access Control: 인터넷을 통한 원격 위치의 라우터 인터페이스 액세스를 구성하고 제한해 외부 위협에 대한 보안을 강화합니다.
+    * Open Ports on Router: 라우터에서 열려 있는 포트를 제어해 잠재적인 취약점과 무단 액세스를 제한합니다.
+
+    자세한 내용은 [관리자 액세스](../../interface_guide/admin_access.md)를 참조하세요.
+
+=== "NAT 모드"
+
+    NAT Mode 페이지에서는 Full Cone NAT 및 SIP ALG 기능을 활성화하거나 비활성화할 수 있습니다.
+
+    NAT 설정 방법은 [NAT 모드](../../interface_guide/nat_settings.md)를 참조하세요.
+
+## 애플리케이션 {#applications}
+
+=== "플러그인"
+
+    플러그인은 기존 컴퓨터 프로그램에 특정 기능을 추가해 기능을 사용자 지정하고 확장할 수 있게 하는 소프트웨어 구성 요소입니다.
+
+    플러그인 설정 방법은 [플러그인](../../interface_guide/plugins.md)을 참조하세요.
+
+=== "동적 DNS"
+
+    Dynamic DNS(DDNS)는 도메인과 연결된 IP 주소를 실시간으로 자동 감지하고 업데이트합니다. 도메인 이름을 라우터의 동적 공인 IP 주소에 매핑하므로 고정 IP 주소 없이도 원격으로 네트워크에 액세스할 수 있습니다.
+
+    Dynamic DNS 설정 방법은 [동적 DNS](../../interface_guide/ddns.md)를 참조하세요.
+
+=== "네트워크 저장소"
+
+    네트워크 저장소는 여러 사용자와 장치가 네트워크를 통해 파일에 액세스하고 공유할 수 있게 하는 중앙 집중식 데이터 저장 솔루션입니다.
+
+    네트워크 저장소 설정 방법은 [네트워크 저장소](../../interface_guide/network_storage.md)를 참조하세요.
+
+=== "AdGuard Home"
+
+    AdGuard Home은 DNS 서버로 작동해 홈 네트워크에 연결된 모든 장치에서 원치 않는 콘텐츠를 필터링하는 네트워크 전체 광고 및 추적기 차단 솔루션입니다.
+
+    AdGuard Home 설정 방법은 [AdGuard Home](../../interface_guide/adguardhome.md)을 참조하세요.
+
+---
+
+=== "Bark"
+
+    Flint 3에 통합된 Bark 서비스는 자녀의 디지털 세계를 보호하고 종합적인 온라인 보호를 제공하는 데 도움을 줍니다. 일반적으로 유료 구독이 필요합니다. 그러나 GL.iNet은 Bark와의 파트너십에 따라 Flint 3을 포함한 일부 라우터 모델에서 Bark Home 요금제를 무료로 제공해 추가 비용 없이 고급 모니터링과 알림을 이용할 수 있도록 합니다.
+
+    자세한 내용은 [Bark](../../interface_guide/bark.md)를 참조하세요.
+
+=== "Tailscale"
+
+    Tailscale은 어디서나 장치와 애플리케이션에 액세스할 수 있게 하는 VPN 서비스입니다.
+
+    Tailscale 설정 방법은 [Tailscale](../../interface_guide/tailscale.md)을 참조하세요.
+
+=== "ZeroTier"
+
+    ZeroTier는 인터넷을 통해 안전한 가상 네트워크를 만들고 장치를 마치 동일한 로컬 네트워크에 있는 것처럼 연결할 수 있게 하는 소프트웨어 정의 네트워킹 솔루션입니다.
+
+    ZeroTier 설정 방법은 [ZeroTier](../../interface_guide/zerotier.md)를 참조하세요.
+
+=== "Tor"
+
+    Tor(The Onion Router)는 인터넷에서 익명 통신을 가능하게 하는 개인정보 보호 중심 네트워크입니다. 자원봉사자가 운영하는 여러 서버(노드)를 통해 인터넷 트래픽을 라우팅해 사용자의 위치와 사용 정보를 숨기므로 온라인 활동을 추적하기 어렵게 합니다.
+
+    자세한 내용은 [Tor](../../interface_guide/tor.md)를 참조하세요.
+
+## 시스템 {#system}
+
+=== "개요"
+
+    Overview 페이지에서는 라우터의 현재 상태와 성능 지표를 종합적으로 확인할 수 있습니다. 이 페이지에서 다음을 확인할 수 있습니다.
+
+    * CPU Average Load: 라우터 CPU의 평균 부하를 모니터링해 성능을 평가하고 잠재적인 병목 현상을 식별합니다.
+    * Memory Usage: 라우터 메모리 사용량을 확인해 리소스를 관리합니다.
+    * LED Control: 라우터 LED를 켜거나 꺼서 장치의 시각적 표시를 사용자 지정합니다.
+    * Flash Usage: 라우터 플래시 저장소 사용량을 확인해 펌웨어와 구성 데이터를 저장할 공간이 충분한지 확인합니다.
+    * Device Info: 가동 시간, 호스트 이름, 모델, 아키텍처, OpenWrt 버전, 커널 버전, 장치 ID, 장치 MAC 및 장치 S/N을 포함한 라우터 시스템의 상세 정보를 확인합니다.
+    * External Storage: USB 드라이브나 TF 카드 등 라우터에 연결된 외부 저장 장치의 상태를 확인합니다.
+
+    이러한 기능은 라우터 작동을 효과적으로 관리하고 모니터링하는 데 필요한 정보와 제어 기능을 제공합니다.
+
+    자세한 지침은 [개요](../../interface_guide/system_overview.md)를 참조하세요.
+
+=== "관리자 비밀번호"
+
+    Admin Password 페이지에서는 라우터 관리 인터페이스의 비밀번호를 관리해 권한이 있는 사용자만 설정을 변경할 수 있도록 합니다.
+
+    자세한 내용은 [관리자 비밀번호](../../interface_guide/admin_password.md)를 참조하세요.
+
+=== "업그레이드"
+
+    Upgrade 페이지에서는 라우터의 펌웨어를 최신 버전으로 업데이트해 성능과 보안을 개선하고 새로운 기능을 이용할 수 있습니다. 이 페이지에서는 두 가지 업그레이드 옵션을 제공합니다.
+
+    * Firmware Online Upgrade: 제조업체 서버에서 최신 펌웨어 버전을 자동으로 확인합니다. 온라인에서 사용할 수 있는 경우 최신 버전을 설치할 수 있습니다.
+    * Firmware Local Upgrade: 컴퓨터에서 펌웨어 파일을 수동으로 업로드해 라우터를 업데이트하므로 업그레이드 버전과 시점을 직접 제어할 수 있습니다.
+
+    이러한 옵션을 사용하면 최신 개선 사항과 수정 사항을 적용해 라우터를 최신 상태로 유지할 수 있습니다.
+
+    자세한 지침은 [업그레이드](../../interface_guide/upgrade.md)를 참조하세요.
+
+=== "예약 작업"
+
+    Scheduled Tasks 페이지에서는 미리 정한 일정에 따라 다양한 라우터 기능을 자동화할 수 있어 편의성과 효율성이 향상됩니다. 이 페이지의 주요 기능은 다음과 같습니다.
+
+    * LED Display Schedule: 특정 시간에 라우터 LED를 자동으로 켜거나 끄도록 일정을 설정해 빛 공해를 줄입니다.
+    * Schedule Reboot: 지정된 간격으로 라우터가 자동으로 재부팅되도록 구성해 최적의 성능과 안정성을 유지하는 데 도움을 줍니다.
+    * Wi-Fi Status Schedule: 6GHz / 5GHz / 2.4GHz / MLO Wi-Fi 대역을 제어하는 일정을 설정해 네트워크 가용성과 전력 소비를 더욱 효율적으로 관리합니다.
+
+    이러한 예약 옵션을 사용하면 라우터 작동을 더욱 효과적으로 제어하고 특정 요구와 선호에 맞게 설정할 수 있습니다.
+
+    자세한 지침은 [예약 작업](../../interface_guide/scheduled_tasks.md)을 참조하세요.
+
+---
+
+=== "시간대"
+
+    Time Zone 페이지에서는 라우터의 올바른 시간대를 설정할 수 있습니다. 모든 예약 작업, 로그 및 시스템 이벤트에 현지 시간 기준의 정확한 타임스탬프가 기록되도록 하며, 정확한 기록과 시간 기반 구성의 올바른 실행에 중요한 설정입니다.
+
+    자세한 지침은 [시간대](../../interface_guide/time_zone.md)를 참조하세요.
+
+=== "펌웨어 초기화"
+
+    Reset Firmware 페이지에서는 라우터의 현재 펌웨어 버전을 기본 설정으로 초기화하고 모든 사용자 지정 구성을 삭제할 수 있습니다. 이 과정에서 현재 설치된 펌웨어 버전의 기본 설정으로 복원됩니다. 지속적인 문제를 해결하거나 현재 펌웨어의 기본 구성으로 새로 시작할 때 유용할 수 있습니다.
+
+    자세한 내용은 [펌웨어 초기화](../../interface_guide/reset_firmware.md)를 참조하세요.
+
+=== "로그"
+
+    Log 페이지에서는 라우터의 활동과 이벤트를 기록하는 다양한 로그에 액세스해 문제를 해결하고 성능을 모니터링할 수 있습니다. 이 페이지에는 다음이 포함됩니다.
+
+    * System Log: 시스템 수준의 이벤트와 활동에 대한 상세 로그입니다.
+    * Kernel Log: 커널의 작동 및 이벤트와 관련된 로그입니다.
+    * Crash Log: 시스템 충돌과 오류 기록으로, 중요한 문제를 진단하는 데 유용합니다.
+    * Cloud Log: 라우터에 통합된 GoodCloud 서비스와 관련된 상호 작용 및 활동 로그입니다.
+    * Nginx Log: 라우터에서 사용하는 경우 Nginx 웹 서버의 로그로, 웹 트래픽과 서버 작동을 보여 줍니다.
+
+    또한 이 페이지에는 Export Log 버튼이 있어 수집된 모든 로그를 기술 지원 분석용으로 내보낼 수 있습니다. 이 기능은 복잡한 문제를 진단하고 전문적인 지원을 받는 데 매우 유용합니다.
+
+    자세한 지침은 [로그](../../interface_guide/log.md)를 참조하세요.
+
+=== "고급 설정"
+
+    Advanced Settings 페이지에서는 OpenWrt LuCI 인터페이스를 통해 고급 구성 옵션에 액세스할 수 있습니다. 숙련된 사용자는 기본 인터페이스 옵션을 넘어 라우터의 설정과 기능을 세밀하게 조정할 수 있으며, 상세한 네트워크 구성, 방화벽 설정 및 기타 고급 시스템 사용자 지정을 포함합니다.
+
+    자세한 지침은 [고급 설정](../../interface_guide/advanced_settings.md)을 참조하세요.

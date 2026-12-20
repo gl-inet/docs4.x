@@ -1,6 +1,6 @@
 # Multi-WAN {#multi-wan}
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/D1s1WScLP4s" title="Відеопрогравач YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/D1s1WScLP4s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 У лівому меню вебпанелі адміністрування відкрийте **NETWORK** -> **Multi-WAN**.
 

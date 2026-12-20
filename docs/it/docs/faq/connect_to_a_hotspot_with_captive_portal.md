@@ -30,7 +30,7 @@ Guarda questo video oppure segui i passaggi seguenti.
 
     Se accedi per la prima volta, seleziona una lingua e crea una password di accesso per il pannello di amministrazione web del router.
 
-3. Collega il router all'hotspot pubblico. Fai riferimento al tutorial [Repeater](../interface_guide/internet_repeater.md/).
+3. Collega il router all'hotspot pubblico. Fai riferimento al tutorial [Repeater](../interface_guide/internet_repeater.md).
 
 ## Risoluzione dei problemi {#troubleshooting}
 

@@ -14,7 +14,7 @@ WireGuard®는 최첨단 암호화 기술을 사용하는 매우 간단하면서
 
 GL.iNet 라우터에서 WireGuard 클라이언트를 설정하려면 다음 동영상을 시청하거나 아래 단계를 따르세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/VIRcjB9k62A" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/VIRcjB9k62A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ---
 
@@ -43,7 +43,7 @@ GL.iNet 라우터는 다음 VPN 제공업체의 WireGuard 서비스를 기본 �
 
 웹 관리 패널이나 모바일 앱을 통해 GL.iNet 라우터에서 AzireVPN을 설정하려면 다음 동영상을 시청하세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Ra93wlDIekA" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Ra93wlDIekA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 또는 아래 단계에 따라 웹 관리 패널에서 AzireVPN을 설정하세요.
 

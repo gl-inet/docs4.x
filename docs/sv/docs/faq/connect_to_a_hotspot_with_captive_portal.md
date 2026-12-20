@@ -30,7 +30,7 @@ Titta på videon eller följ stegen nedan.
 
     Om du loggar in för första gången väljer du ett språk och skapar ett inloggningslösenord för routerns webbadministrationspanel.
 
-3. Anslut routern till den offentliga hotspoten. Följ guiden för [Repeater](../interface_guide/internet_repeater.md/).
+3. Anslut routern till den offentliga hotspoten. Följ guiden för [Repeater](../interface_guide/internet_repeater.md).
 
 ## Felsökning {#troubleshooting}
 

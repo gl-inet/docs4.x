@@ -4,7 +4,7 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
 Щоб налаштувати сервер WireGuard на маршрутизаторі GL.iNet, перегляньте відео або виконайте наведені нижче дії.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/jvc-CNmXfuM" title="Відеопрогравач YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jvc-CNmXfuM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Перевірка наявності публічної IP-адреси {#make-sure-you-have-a-public-ip-address}
 

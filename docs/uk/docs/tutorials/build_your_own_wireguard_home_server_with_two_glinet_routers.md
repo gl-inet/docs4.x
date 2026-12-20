@@ -4,7 +4,7 @@
 
 Перегляньте це відео або виконайте наведені нижче дії.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/7mJXA5MfMb8" title="Відеопрогравач YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7mJXA5MfMb8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 <small>(У відео налаштування VPN показано на GL-MT5000 (Brume 3) і GL-MT3600BE (Beryl 7).)</small>
 
 У наведених нижче діях використано GL-MT6000 (Flint 2) і GL-MT3000 (Beryl AX):

@@ -18,7 +18,7 @@ Un portail captif est une page web sur laquelle les points d'accès publics dema
 
 Regardez cette vidéo ou suivez les étapes ci-dessous.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/CM4_soLf9fw" title="Lecteur vidéo YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/CM4_soLf9fw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 1. Connectez un smartphone ou un ordinateur au routeur.
 

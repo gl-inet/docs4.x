@@ -18,7 +18,7 @@
 
 Перегляньте це відео або виконайте наведені нижче дії.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/CM4_soLf9fw" title="Відеопрогравач YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/CM4_soLf9fw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 1. Підключіть смартфон або комп’ютер до маршрутизатора.
 

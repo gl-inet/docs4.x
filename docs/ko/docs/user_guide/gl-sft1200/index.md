@@ -22,7 +22,7 @@ Opal (GL-SFT1200)은 1200Mbps 무선 전송 속도를 지원하는 포켓형 여
 
 설정 동영상을 시청하거나 아래 단계를 따르세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ZAVn92F5RV8" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ZAVn92F5RV8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 <small>(이 동영상은 다른 GL.iNet 라우터로 설정을 설명하지만 Opal 및 다른 라우터 모델에서도 단계는 동일합니다.)</small>
 
 ### 1. 전원 켜기 {#1-power-on}

@@ -19,13 +19,13 @@ Flint 2 (GL-MT6000) is een Wi-Fi 6-router voor thuis en kantoor die bijzonder ge
 
 Bekijk hieronder de uitpakvideo van Flint 2.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Ru1O-zxKgKg" title="YouTube-videospeler" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Ru1O-zxKgKg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Flint 2 instellen {#how-to-set-up-flint-2}
 
 Bekijk deze installatievideo of volg de onderstaande stappen.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ZAVn92F5RV8" title="YouTube-videospeler" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ZAVn92F5RV8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 <small>(In deze video wordt een andere GL.iNet-router gebruikt om de installatie te demonstreren, maar de stappen zijn hetzelfde voor Flint 2 en andere routermodellen.)</small>
 
 ### 1. Inschakelen {#1-power-on}

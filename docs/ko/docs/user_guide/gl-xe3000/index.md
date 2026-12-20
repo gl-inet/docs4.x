@@ -37,7 +37,7 @@ Puli AX (GL-XE3000)는 빠른 인터넷 속도를 제공하는 Wi-Fi 6 5G 셀룰
 
 설정 동영상을 보거나 아래 단계를 따르세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/N-p9NaXZmIM" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/N-p9NaXZmIM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 !!! note "시작하기 전에 다음 단계를 따르세요(셀룰러로 연결하는 경우)"
 
@@ -229,7 +229,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이의 트래픽을 안전하�
 
     장치에서 eSIM을 설정하고 관리하는 방법은 [이 튜토리얼](../../tutorials/how_to_use_esim_physical_card_with_glinet_routers.md)을 참조하세요.
 
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/hyHh8pAxgVw" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/hyHh8pAxgVw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## 네트워크 설정 {#network-settings}
 

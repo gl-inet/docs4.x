@@ -4,7 +4,7 @@
 
 다음 동영상을 시청하거나 아래 단계를 참고하세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/7mJXA5MfMb8" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7mJXA5MfMb8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 <small>(이 동영상에서는 GL-MT5000 (Brume 3)과 GL-MT3600BE (Beryl 7)를 사용하여 VPN 설정을 시연합니다.)</small>
 
 아래 단계에서는 GL-MT6000 (Flint 2)과 GL-MT3000 (Beryl AX)을 예로 사용합니다.

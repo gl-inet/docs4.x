@@ -17,7 +17,7 @@ Flint 4 (GL-BE14000)는 홈 라우터의 가능성을 새롭게 정의합니다.
 
 아래에서 Flint 4의 개봉 동영상을 확인하세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/x48iKZaLaN0" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/x48iKZaLaN0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## 터치스크린 {#touchscreen}
 
@@ -33,7 +33,7 @@ Flint 4 (GL-BE14000)는 홈 라우터의 가능성을 새롭게 정의합니다.
 
 이 설정 동영상을 시청하거나 아래 단계를 따르세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/N3zw02XGFSU" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/N3zw02XGFSU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ### 1. 전원 켜기 {#1-power-on}
 

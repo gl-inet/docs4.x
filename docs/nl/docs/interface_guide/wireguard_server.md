@@ -4,7 +4,7 @@ WireGuard® is een eenvoudige, snelle moderne VPN met geavanceerde cryptografie.
 
 Bekijk deze video of volg de onderstaande stappen om WireGuard Server op een GL.iNet-router in te stellen.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/jvc-CNmXfuM" title="YouTube-videospeler" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jvc-CNmXfuM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Controleren of je een openbaar IP-adres hebt {#make-sure-you-have-a-public-ip-address}
 

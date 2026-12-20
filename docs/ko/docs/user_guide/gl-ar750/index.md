@@ -14,7 +14,7 @@ Creta (GL-AR750)는 듀얼 밴드 여행용 AC 라우터입니다. 동시 듀얼
 
 Creta를 설정하려면 지원되는 네 가지 인터넷 연결 방법인 이더넷, 리피터, 테더링, 셀룰러 중 하나를 사용합니다. 설정 동영상을 보거나 아래 단계를 따르세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/3dm0w5kjAlc?si=3YykOcaz_YK_vp28" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3dm0w5kjAlc?si=3YykOcaz_YK_vp28" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 <small>(이 동영상은 다른 GL.iNet 라우터를 사용하여 설정을 설명하지만 Creta 및 다른 라우터 모델에서도 단계는 동일합니다.)</small>
 
 ### 1. Creta 전원 켜기 {#1-power-on-creta}

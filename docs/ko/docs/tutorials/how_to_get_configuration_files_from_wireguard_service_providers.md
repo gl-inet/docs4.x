@@ -56,7 +56,7 @@
 
     PIA 웹사이트에서는 WireGuard 구성 파일을 다운로드할 수 없습니다. [모바일 앱](../faq/mobile_app.md)을 사용하여 PIA VPN을 설정하세요.
 
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/Fc7NTdQ9QFo" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/Fc7NTdQ9QFo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ??? "PureVPN"
     ### PureVPN {#purevpn}

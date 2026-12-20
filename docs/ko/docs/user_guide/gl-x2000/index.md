@@ -36,7 +36,7 @@ Spitz Plus (GL-X2000)는 특히 원격 지역과 도로 여행 중 빠르고 안
 
 Spitz Plus를 설정하려면 지원되는 네 가지 인터넷 연결 방식 중 하나를 사용하세요: 셀룰러(SIM 필요), 이더넷, 리피터, 테더링. 설정 동영상을 보거나 아래 단계를 따르세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/-_K3xuAj4UA" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/-_K3xuAj4UA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 <small>(이 동영상은 Spitz Plus의 셀룰러 설정을 보여 줍니다. 다른 인터넷 연결 방식으로 Spitz Plus를 구성하려면 아래 단계를 참조하세요.)</small>
 
 !!! note "시작하기 전에 다음 단계를 따르세요(셀룰러 방식으로 연결하는 경우):"
@@ -221,7 +221,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
     eSIM 설정 및 관리 방법은 [이 튜토리얼](../../tutorials/how_to_use_esim_physical_card_with_glinet_routers.md)을 참조하세요.
 
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/hyHh8pAxgVw" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/hyHh8pAxgVw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## 네트워크 {#network}
 

@@ -86,7 +86,7 @@ SIMPoYo uFi에는 SIM 카드가 사전 설치되어 있으며, 사용 전에 활
 
 다음 동영상을 시청하거나 아래 단계에 따라 SIMPoYo uFi SIM 카드를 활성화하세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/0UokDjzp7Ek" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/0UokDjzp7Ek" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 **1단계**. SIMPoYo uFi 뒷면의 정보 라벨에서 ICCID 번호를 확인하세요.
 
@@ -102,7 +102,7 @@ SIMPoYo uFi는 대부분의 GL.iNet 여행용 및 가정용 라우터에서 원�
 
 다음 동영상을 시청하거나 아래 단계에 따라 SIMPoYo uFi를 GL.iNet 라우터에 연결하세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/sU2u4En04so" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/sU2u4En04so" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 **1단계**. SIMPoYo uFi를 GL.iNet 라우터의 USB 포트에 꽂으세요.
 

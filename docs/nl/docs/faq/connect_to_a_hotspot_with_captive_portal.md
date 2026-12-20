@@ -18,7 +18,7 @@ Een captive portal is een webpagina die gebruikers van een openbare hotspot moet
 
 Bekijk deze video of volg de onderstaande stappen.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/CM4_soLf9fw" title="YouTube-videospeler" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/CM4_soLf9fw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 1. Verbind een smartphone of computer met de router.
 

@@ -224,7 +224,7 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
     ![Auswahl des SMB-Dienstes in Cx File Explorer](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
-    Geben Sie **Host**, **Username** und **Password** ein. Bei **Anonymous Access** aktivieren Sie bitte **Anonymous**.
+    Geben Sie **Host**, **Username** und **Password** ein. Wenn Sie anonymen Zugriff verwenden, aktivieren Sie das Kontrollkästchen **Anonymous**.
 
     ![SMB-Verbindungseinstellungen in Cx File Explorer](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
 
@@ -284,11 +284,11 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
 === "Windows"
 
-    Es gibt viele Programme mit WebDAV-Unterstützung, zum Beispiel [RaiDrive](https://www.raidrive.com/){target="_blank"}, [Cyberduck](https://cyberduck.io/download/){target="_blank"} und [WinSCP](https://winscp.net/eng/index.php){target="_blank"}.
+    Viele Windows-Programme unterstützen WebDAV, zum Beispiel [RaiDrive](https://www.raidrive.com/){target="_blank"}, [Cyberduck](https://cyberduck.io/download/){target="_blank"} und [WinSCP](https://winscp.net/eng/index.php){target="_blank"}.
 
     Hier ist ein Beispiel mit RaiDrive.
 
-    Klicken Sie auf **Add**.
+    Klicken Sie oben auf die Schaltfläche **Add**.
 
     ![RaiDrive WebDAV](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/raidrive_add.png){class="glboxshadow"}
 
@@ -304,11 +304,11 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
 === "macOS"
 
-    Es gibt viele Apps mit WebDAV-Unterstützung, zum Beispiel [FE File Explorer](https://apps.apple.com/hk/app/fe-file-explorer/id1444382558?l=en&mt=12){target="_blank"} und [Cyberduck](https://cyberduck.io/download/){target="_blank"}.
+    Viele Apps unter macOS unterstützen WebDAV, zum Beispiel [FE File Explorer](https://apps.apple.com/hk/app/fe-file-explorer/id1444382558?l=en&mt=12){target="_blank"} und [Cyberduck](https://cyberduck.io/download/){target="_blank"}.
 
     Hier ist ein Beispiel mit FE File Explorer.
 
-    Klicken Sie auf die Schaltfläche **Add**.
+    Klicken Sie oben auf die Schaltfläche **Add**.
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/fe_file_explorer_add.png){class="glboxshadow"}
 
@@ -320,29 +320,29 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/fe_file_explorer_webdav_connection_setting.png){class="glboxshadow"}
 
-    Möglicherweise erscheint eine Warnung wie *The following secure server (null) uses an untrusted certificate. Trust this server?*. Das liegt daran, dass ein selbstsigniertes Zertifikat verwendet wird. Bitte vertrauen Sie diesem Zertifikat.
+    Möglicherweise erscheint die Warnung „The following secure server (null) uses an untrusted certificate. Trust this server?“. Dies liegt daran, dass der Router ein selbstsigniertes Zertifikat verwendet. Bitte vertrauen Sie diesem Server.
 
 === "Android"
 
     Es gibt viele Android-Apps mit WebDAV-Unterstützung. Hier ist ein Beispiel mit [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"}.
 
-    Hinweis: Cx File Explorer unterstützt keinen anonymen Zugriff.
+    **Hinweis**: Cx File Explorer unterstützt keinen anonymen Zugriff.
 
     Tippen Sie auf der Startseite auf **NETWORK**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="400"}
+    ![cx file explorer home page](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="380"}
 
     Tippen Sie auf **New Location**.
 
-    ![Neuer Speicherort in Cx File Explorer](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Neuer Speicherort in Cx File Explorer](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="380"}
 
     Tippen Sie auf **WebDAV**.
 
-    ![Auswahl des WebDAV-Dienstes in Cx File Explorer](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Auswahl des WebDAV-Dienstes in Cx File Explorer](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="380"}
 
     Geben Sie **Host**, **Port**, **Username** und **Password** ein.
 
-    ![WebDAV-Verbindungseinstellungen in Cx File Explorer](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
+    ![WebDAV-Verbindungseinstellungen in Cx File Explorer](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="380"}
 
 === "iOS"
 
@@ -350,21 +350,21 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
     Tippen Sie unten rechts auf die Plus-Schaltfläche.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="380"}
 
     Tippen Sie auf **Add Connection**.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="380"}
 
     Tippen Sie auf **WebDAV Server**.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="380"}
 
     **Title** ist der Name dieser Verbindung. **URL** ist der Zugriffslink. **Login** ist der Benutzername.
 
     Tippen Sie auf **Done**, um die Einrichtung abzuschließen.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="380"}
 
 ## Mobile App verwenden {#using-mobile-app}
 

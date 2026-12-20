@@ -222,7 +222,7 @@ Anslut lagringsenheten. När den identifieras visas sidan nedan.
 
     ![Val av SMB i Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
-    Ange **Host**, **Username** och **Password**. Markera **Anonymous** för anonym åtkomst.
+    Ange **Host**, **Username** och **Password**. Markera kryssrutan **Anonymous** om du använder anonym åtkomst.
 
     ![Anslutningsinställningar för SMB i Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
 
@@ -272,7 +272,7 @@ Anslut lagringsenheten. När den identifieras visas sidan nedan.
 
         ![documents samba](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="560"}
 
-        **Title** är anslutningsnamn, **URL** åtkomstlänk och **Login** användarnamn. Lämna Login och Password tomma för anonym åtkomst.
+        **Title** är anslutningsnamn, **URL** åtkomstlänk och **Login** användarnamn. Lämna **Login** och **Password** tomma om du använder anonym åtkomst.
 
         Klicka på **Done**.
 
@@ -282,11 +282,11 @@ Anslut lagringsenheten. När den identifieras visas sidan nedan.
 
 === "Windows"
 
-    WebDAV stöds av bland annat [RaiDrive](https://www.raidrive.com/){target="_blank"}, [Cyberduck](https://cyberduck.io/download/){target="_blank"} och [WinSCP](https://winscp.net/eng/index.php){target="_blank"}.
+    Många Windows-program stöder WebDAV, till exempel [RaiDrive](https://www.raidrive.com/){target="_blank"}, [Cyberduck](https://cyberduck.io/download/){target="_blank"} och [WinSCP](https://winscp.net/eng/index.php){target="_blank"}.
 
     Here is an example of RaiDrive.
 
-    Click **Add**.
+    Klicka på knappen **Add** högst upp.
 
     ![RaiDrive WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/raidrive_add.png){class="glboxshadow"}
 
@@ -302,11 +302,11 @@ Anslut lagringsenheten. När den identifieras visas sidan nedan.
 
 === "macOS"
 
-    WebDAV stöds av appar som [FE File Explorer](https://apps.apple.com/hk/app/fe-file-explorer/id1444382558?l=en&mt=12){target="_blank"} och [Cyberduck](https://cyberduck.io/download/){target="_blank"}.
+    Många appar på macOS stöder WebDAV, till exempel [FE File Explorer](https://apps.apple.com/hk/app/fe-file-explorer/id1444382558?l=en&mt=12){target="_blank"} och [Cyberduck](https://cyberduck.io/download/){target="_blank"}.
 
     Here is an example of FE File Explorer.
 
-    Click Add button.
+    Klicka på knappen **Add** högst upp.
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_add.png){class="glboxshadow"}
 
@@ -318,29 +318,29 @@ Anslut lagringsenheten. När den identifieras visas sidan nedan.
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_webdav_connection_setting.png){class="glboxshadow"}
 
-    Varningen *The following secure server (null) uses an untrusted certificate. Trust this server?* kan visas på grund av det självsignerade certifikatet. Godkänn servern.
+    Varningen "The following secure server (null) uses an untrusted certificate. Trust this server?" kan visas. Det beror på att routern använder ett självsignerat certifikat. Godkänn servern.
 
 === "Android"
 
     Flera Android-appar stöder WebDAV, till exempel [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"}.
 
-    Note: Cx File Explorer doesn't support anonymous access.
+    **Obs!** Cx File Explorer stöder inte anonym åtkomst.
 
     Klicka på **NETWORK** på startsidan.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="400"}
+    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="380"}
 
     Click **New Location**.
 
-    ![Ny plats i Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Ny plats i Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="380"}
 
     Click **WebDAV**.
 
-    ![Val av WebDAV i Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Val av WebDAV i Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="380"}
 
     Input the **Host**, **Port**, **Username**, **Password**.
 
-    ![Anslutningsinställningar för WebDAV i Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
+    ![Anslutningsinställningar för WebDAV i Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="380"}
 
 === "iOS"
 
@@ -348,21 +348,21 @@ Anslut lagringsenheten. När den identifieras visas sidan nedan.
 
     Klicka på plusknappen nere till höger.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="380"}
 
     Click **Add Connection**.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="380"}
 
     Click **WebDAV Server**.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="380"}
 
     **Title** är anslutningsnamn, **URL** åtkomstlänk och **Login** användarnamn.
 
     Klicka på **Done**.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="380"}
 
 ## Using Mobile App {#using-mobile-app}
 

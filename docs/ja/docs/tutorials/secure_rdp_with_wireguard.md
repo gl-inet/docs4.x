@@ -22,11 +22,11 @@
 
 3. WireGuardクライアントからサーバーLANへのアクセスを許可します。
 
-    この手順はファームウェアのバージョンによって異なる場合があります。WireGuardクライアントとして設定したルーターのファームウェアバージョンを以下から選択してください。
+    この手順はファームウェアのバージョンによって異なる場合があります。WireGuardサーバーとして設定したルーターのファームウェアバージョンを以下から選択してください。
 
     ??? note "ファームウェアv4.7以前の場合"
 
-        WireGuardクライアントにログインし、**VPN** -> **VPN Dashboard** に移動します。**VPN Server** を探し、右側の歯車アイコンをクリックします。
+        WireGuardサーバーにログインし、**VPN** -> **VPN Dashboard** に移動します。**VPN Server** を探し、右側の歯車アイコンをクリックします。
 
         ![wgserver options1](https://static.gl-inet.com/docs/router/en/4/tutorials/wireguard_rdp/wgserver_options1.png){class="glboxshadow"}
 
@@ -36,7 +36,7 @@
 
     ??? note "ファームウェアv4.8以降の場合"
 
-        WireGuardクライアントにログインし、**VPN** -> **WireGuard Server** に移動します。右上の **Options** をクリックします。
+        WireGuardサーバーにログインし、**VPN** -> **WireGuard Server** に移動します。右上の **Options** をクリックします。
 
         ![wgserver options1](https://static.gl-inet.com/docs/router/en/4/tutorials/wireguard_rdp/wgserver_options1_v4.8.png){class="glboxshadow"}
 

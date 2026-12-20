@@ -22,11 +22,11 @@ Ce tutoriel utilise deux routeurs GL.iNet pour montrer comment sécuriser Window
 
 3. Autorisez votre client WireGuard à accéder au LAN du serveur.
 
-    Cette étape peut varier selon la version du firmware. Sélectionnez ci-dessous la version du firmware du routeur configuré comme client WireGuard.
+    Cette étape peut varier selon la version du firmware. Sélectionnez ci-dessous la version du firmware du routeur configuré comme serveur WireGuard.
 
     ??? note "Pour le firmware v4.7 et les versions antérieures"
 
-        Connectez-vous à votre client WireGuard et accédez à **VPN** -> **VPN Dashboard**. Repérez **VPN Server** et cliquez sur l’icône d’engrenage à droite.
+        Connectez-vous à votre serveur WireGuard et accédez à **VPN** -> **VPN Dashboard**. Repérez **VPN Server** et cliquez sur l’icône d’engrenage à droite.
 
         ![wgserver options1](https://static.gl-inet.com/docs/router/en/4/tutorials/wireguard_rdp/wgserver_options1.png){class="glboxshadow"}
 
@@ -36,7 +36,7 @@ Ce tutoriel utilise deux routeurs GL.iNet pour montrer comment sécuriser Window
 
     ??? note "Pour le firmware v4.8 et les versions ultérieures"
 
-        Connectez-vous à votre client WireGuard et accédez à **VPN** -> **WireGuard Server**. Cliquez sur **Options** en haut à droite.
+        Connectez-vous à votre serveur WireGuard et accédez à **VPN** -> **WireGuard Server**. Cliquez sur **Options** en haut à droite.
 
         ![wgserver options1](https://static.gl-inet.com/docs/router/en/4/tutorials/wireguard_rdp/wgserver_options1_v4.8.png){class="glboxshadow"}
 

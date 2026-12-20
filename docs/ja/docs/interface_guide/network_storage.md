@@ -222,7 +222,7 @@ USB ドライブはそのまま USB ポートに接続できます。ポータ�
 
     ![Cx File Explorer での SMB サービスの選択](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
-    **Host**、**Username**、**Password** を入力します。**Anonymous Access** の場合は **Anonymous** にチェックを入れてください。
+    **Host**、**Username**、**Password** を入力します。匿名アクセスを使用する場合は、**Anonymous** チェックボックスを選択してください。
 
     ![Cx File Explorer の SMB 接続設定](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
 
@@ -282,11 +282,11 @@ USB ドライブはそのまま USB ポートに接続できます。ポータ�
 
 === "Windows"
 
-    WebDAV に対応したソフトウェアは多数あります。たとえば [RaiDrive](https://www.raidrive.com/){target="_blank"}、[Cyberduck](https://cyberduck.io/download/){target="_blank"}、[WinSCP](https://winscp.net/eng/index.php){target="_blank"} などがあります。
+    WebDAV に対応した Windows 用ソフトウェアは多数あります。たとえば [RaiDrive](https://www.raidrive.com/){target="_blank"}、[Cyberduck](https://cyberduck.io/download/){target="_blank"}、[WinSCP](https://winscp.net/eng/index.php){target="_blank"} などがあります。
 
     ここでは RaiDrive を例に説明します。
 
-    **Add** をクリックします。
+    上部の **Add** ボタンをクリックします。
 
     ![RaiDrive WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/raidrive_add.png){class="glboxshadow"}
 
@@ -302,11 +302,11 @@ USB ドライブはそのまま USB ポートに接続できます。ポータ�
 
 === "macOS"
 
-    WebDAV に対応したアプリは多数あります。たとえば [FE File Explorer](https://apps.apple.com/hk/app/fe-file-explorer/id1444382558?l=en&mt=12){target="_blank"} や [Cyberduck](https://cyberduck.io/download/){target="_blank"} などがあります。
+    WebDAV に対応した macOS 用アプリは多数あります。たとえば [FE File Explorer](https://apps.apple.com/hk/app/fe-file-explorer/id1444382558?l=en&mt=12){target="_blank"} や [Cyberduck](https://cyberduck.io/download/){target="_blank"} などがあります。
 
     ここでは FE File Explorer を例に説明します。
 
-    Add ボタンをクリックします。
+    上部の **Add** ボタンをクリックします。
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_add.png){class="glboxshadow"}
 
@@ -318,29 +318,29 @@ USB ドライブはそのまま USB ポートに接続できます。ポータ�
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_webdav_connection_setting.png){class="glboxshadow"}
 
-    *The following secure server (null) uses an untrusted certificate. Trust this server?* という警告が表示される場合があります。これは自己署名証明書を使用しているためです。信頼して続行してください。
+    "The following secure server (null) uses an untrusted certificate. Trust this server?" という警告が表示される場合があります。これはルーターが自己署名証明書を使用しているためです。信頼して続行してください。
 
 === "Android"
 
     WebDAV に対応した Android アプリは多数あります。ここでは [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"} を例に説明します。
 
-    注意: Cx File Explorer は匿名アクセスに対応していません。
+    **注**：Cx File Explorer は匿名アクセスに対応していません。
 
     ホーム画面で **NETWORK** をタップします。
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="400"}
+    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="380"}
 
     **New Location** をタップします。
 
-    ![Cx File Explorer での新しい場所の追加](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Cx File Explorer での新しい場所の追加](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="380"}
 
     **WebDAV** をタップします。
 
-    ![Cx File Explorer での WebDAV サービスの選択](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Cx File Explorer での WebDAV サービスの選択](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="380"}
 
     **Host**、**Port**、**Username**、**Password** を入力します。
 
-    ![Cx File Explorer の WebDAV 接続設定](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
+    ![Cx File Explorer の WebDAV 接続設定](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="380"}
 
 === "iOS"
 
@@ -348,21 +348,21 @@ USB ドライブはそのまま USB ポートに接続できます。ポータ�
 
     右下のプラスボタンをタップします。
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="380"}
 
     **Add Connection** をタップします。
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="380"}
 
     **WebDAV Server** をタップします。
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="380"}
 
     **Title** は接続名、**URL** はアクセスリンク、**Login** はユーザー名です。
 
     **Done** をタップして設定を完了します。
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="380"}
 
 ## モバイルアプリを使う {#using-mobile-app}
 

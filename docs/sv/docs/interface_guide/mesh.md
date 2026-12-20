@@ -15,24 +15,28 @@ Se [Mesh kontra Extender kontra Access Point](#mesh-vs-extender-vs-access-point-
 ## Modeller som stöds {#supported-models}
 
 ??? "Modeller som stöds"
-    - ※GL-BE14000 (Flint 4)
-    - ※GL-BE10000 (Slate 7 Pro)
-    - ※GL-MT3600BE (Beryl 7)
     - GL-BE9300 (Flint 3)
-    - ※GL-BE6500 (Flint 3e)
     - GL-BE3600 (Slate 7)
     - GL-MT6000 (Flint 2)
-    - ※GL-XE3000 (Puli AX)
-    - ※GL-X3000 (Spitz AX)
     - GL-MT3000 (Beryl AX)
+    - ※ GL-BE14000 (Flint 4)
+    - ※ GL-BE10000 (Slate 7 Pro)
+    - ※ GL-MT3600BE (Beryl 7)
+    - ※ GL-MT5000 (Brume 3)
+    - ※ GL-BE6500 (Flint 3e)
+    - ※ GL-XE3000 (Puli AX)
+    - ※ GL-X3000 (Spitz AX)
 
-    **Obs!** Modeller markerade med ※ stöder Mesh i betafirmware.
+    **Obs!**
+
+    1. Modeller markerade med ※ stöder Mesh i betafirmware.
+
+    2. GL-MT5000 (Brume 3) kan endast användas som huvudrouter. Den har inte inbyggt Wi-Fi, så Mesh-noder måste anslutas till den med Ethernet-kablar.
 
 ??? "Modeller som inte stöds"
     - GL-MT6000 (Fortify)
     - GL-MG1300 (Mango 2)
     - GL-E5800 (Mudi 7)
-    - GL-MT5000 (Brume 3)
     - GL-X2000 (Spitz Plus)
     - GL-B3000 (Marble)
     - GL-AX1800 (Flint)

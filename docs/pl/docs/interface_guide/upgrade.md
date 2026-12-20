@@ -39,7 +39,9 @@ Po przesłaniu pliku system zweryfikuje firmware.
 
 ![local upgrade uploaded](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/local_upgrade_uploaded.png){class="glboxshadow"}
 
-- **Keep Settings:** Po włączeniu tej opcji bieżące ustawienia zostaną zachowane, a po zakończeniu aktualizacji pojawi się monit o ponowną instalację pakietów zainstalowanych przez użytkownika. **NIE** zaznaczaj tej opcji podczas obniżania wersji firmware.
+- **Keep Settings:** Po włączeniu tej opcji bieżące ustawienia zostaną zachowane. **NIE** zaznaczaj tej opcji podczas obniżania wersji firmware.
+
+    **Uwaga**: Jeśli przed aktualizacją zainstalowano dodatkowe pakiety, upewnij się, że po aktualizacji router jest połączony z Internetem. Następnie otwórz **APPLICATIONS** -> **Plug-ins**, aby uruchomić ich automatyczne pobieranie i ponowną instalację.
 
 Kliknij **Install**, aby przeprowadzić aktualizację.
 

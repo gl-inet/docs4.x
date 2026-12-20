@@ -19,6 +19,11 @@ class TranslationWorkflowTests(unittest.TestCase):
             Loader=yaml.BaseLoader,
         )
 
+    def test_translation_model_is_explicitly_pinned(self):
+        steps = self.workflow()['jobs']['translate']['steps']
+        action = next(s for s in steps if s.get('uses', '').startswith('openai/codex-action@'))
+        self.assertEqual(action['with']['model'], 'gpt-6.1-sol')
+
     def test_all_translation_stages_use_the_prepared_revision(self):
         jobs = self.workflow()['jobs']
         self.assertEqual(jobs['prepare']['outputs']['source_sha'], '${{ steps.source.outputs.sha }}')

@@ -28,7 +28,7 @@ Reset 버튼을 **4초** 동안 누른 다음 놓으세요.
 
 동영상을 보거나 아래 단계를 따르세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/jguDqBWP-Fw" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jguDqBWP-Fw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 - **방법 1: 물리적 초기화 수단(버튼 또는 핀홀) 사용하기**
 
@@ -48,7 +48,7 @@ Reset 버튼을 **4초** 동안 누른 다음 놓으세요.
 
 다음 동영상은 Mudi 7 (GL-E5800)을 예로 들어 이 방법들을 보여 줍니다. 동일한 단계가 모든 터치스크린 모델에 적용됩니다.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/3Kx_StIFLqo" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3Kx_StIFLqo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 <small></small>
 
 ---

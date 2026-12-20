@@ -20,13 +20,13 @@ Mudi 7은 신뢰할 수 있고 사적인 네트워크를 제공하여 사이버 
 
 아래에서 Mudi 7 개봉 영상을 확인하세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/sCEIReC70Fw" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/sCEIReC70Fw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Mudi 7 설정 방법 {#how-to-set-up-mudi-7}
 
 설정 영상을 시청하거나 아래 단계를 따르세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/6xg8I0ohAMM" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/6xg8I0ohAMM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ### 1. SIM 카드 설치 {#1-install-sim-card}
 
@@ -303,7 +303,7 @@ Mudi 7을 초기화하는 방법은 터치스크린에서 직접 초기화, Rese
 
 이 영상을 시청하거나 아래 단계를 따르세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/3Kx_StIFLqo" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3Kx_StIFLqo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ### 터치스크린을 통한 초기화 {#reset-via-touchscreen}
 

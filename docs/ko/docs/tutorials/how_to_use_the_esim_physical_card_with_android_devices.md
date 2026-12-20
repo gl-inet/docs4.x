@@ -24,7 +24,7 @@
 
 물리형 eSIM 카드를 처음 사용하는 경우, 이 동영상을 시청하거나 아래 단계를 따르세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/I6rtcB8Se8w" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/I6rtcB8Se8w" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 #### 1. 인터넷 연결 {#1-connect-to-the-internet}
 

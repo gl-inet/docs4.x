@@ -18,7 +18,7 @@
 
 다음 동영상을 보거나 아래 단계를 따르세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/CM4_soLf9fw" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/CM4_soLf9fw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 1. 스마트폰이나 컴퓨터를 라우터에 연결하세요.
 

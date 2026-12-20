@@ -18,7 +18,7 @@
 
 다음 동영상을 시청하거나 아래 단계에 따라 GL.iNet 라우터에서 자녀 보호 기능을 설정하세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/pOyDwQRc3io" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/pOyDwQRc3io" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## 로컬 버전 {#local-version}
 

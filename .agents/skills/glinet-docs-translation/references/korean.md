@@ -89,7 +89,7 @@ Keep brands, model names, protocols, and standards unchanged, including `GL.iNet
 ## UI and Technical Accuracy {#ui-and-technical-accuracy}
 
 - Preserve literal product UI paths such as `**VPN** -> **VPN Dashboard**` when the source and screenshots show English. Use a Korean firmware label only when verified in the actual UI; do not substitute glossary terms as invented menu labels.
-- Translate website navigation, homepage cards, feedback prompts, consent text, and accessibility labels. Keep consent categories, callbacks, analytics behavior, identifiers, and non-text resource URLs equivalent to English.
+- Translate website navigation, homepage cards, feedback prompts, consent text, and accessibility labels, except the generic YouTube iframe title, which stays `YouTube video player` in English under `common.md`. Preserve existing titles describing specific video content. Keep consent categories, callbacks, analytics behavior, identifiers, and non-text resource URLs equivalent to English.
 - Follow `common.md` for Markdown and shared heading IDs. Translate the visible title only; copy its full explicit English-derived ID, including any section-context prefix, and preserve matching anchor links.
 - Distinguish the router, device, client, server, and remote peer. Do not interchange traffic sources and destinations, or matched and excluded traffic.
 - Preserve whether unmatched traffic is blocked, allowed, or sent over local WAN; whether failover uses another tunnel or All Other Traffic; and whether a setting is global or per-tunnel. Do not describe failover as load balancing.

@@ -26,7 +26,7 @@ Slate Plus (GL-A1300)는 네트워크 안정성과 효율적인 VPN 암호화 �
 
 설정 동영상을 시청하거나 아래 단계를 따르세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/zhY7AqmKJAc" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/zhY7AqmKJAc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 추가 안내가 필요하면 [최초 설정](../../faq/first_time_setup.md)을 참조하세요.
 

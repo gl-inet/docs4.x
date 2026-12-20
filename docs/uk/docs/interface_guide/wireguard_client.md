@@ -14,7 +14,7 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
 Щоб налаштувати клієнт WireGuard на маршрутизаторі GL.iNet, перегляньте це відео або виконайте наведені нижче дії.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/VIRcjB9k62A" title="Відеопрогравач YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/VIRcjB9k62A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ---
 
@@ -43,7 +43,7 @@ WireGuard® — простий, швидкий і сучасний VPN, який
 
 Перегляньте це відео, щоб налаштувати AzireVPN на маршрутизаторі GL.iNet через вебпанель адміністрування або мобільний застосунок.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Ra93wlDIekA" title="Відеопрогравач YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Ra93wlDIekA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 Або виконайте наведені нижче дії для налаштування AzireVPN через вебпанель адміністрування.
 

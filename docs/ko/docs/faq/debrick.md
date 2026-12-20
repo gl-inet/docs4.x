@@ -20,7 +20,7 @@ DIY 작업을 하거나 잘못된 펌웨어를 설치하여 라우터가 작동�
 
 다음 동영상 튜토리얼을 참고하거나 아래 절차에 따라 U-Boot 웹 UI에 접속하여 펌웨어를 다시 설치하세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/pz0DidfIXRk" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/pz0DidfIXRk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 <small>U-Boot로 펌웨어를 다시 설치하는 단계는 대체로 동일하며, 이 동영상에서는 Mudi/Mudi V2를 예로 사용합니다. 다른 모델은 아래 절차를 따르세요.</small>
 

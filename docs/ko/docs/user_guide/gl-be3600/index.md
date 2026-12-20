@@ -22,7 +22,7 @@ Slate 7 (GL-BE3600)은 Multi-Link Operation과 4K QAM을 비롯한 핵심 Wi-Fi 
 
 아래에서 Slate 7의 개봉 동영상을 확인하세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/bEuwGm0hQ5k" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/bEuwGm0hQ5k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 
 ## 터치스크린 {#touchscreen}
@@ -46,7 +46,7 @@ Slate 7 (GL-BE3600)은 Multi-Link Operation과 4K QAM을 비롯한 핵심 Wi-Fi 
 
 설정 동영상을 시청하거나 아래 단계를 따르세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/YMHQK8wSQGM" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/YMHQK8wSQGM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 <small>(이 동영상에서는 Slate 7을 Repeater로 설정하는 과정을 설명합니다. 다른 인터넷 연결 방법으로 Slate 7을 설정하려면 아래 단계를 참조하세요.)</small>
 
 ### 1. 전원 켜기 {#1-power-on}

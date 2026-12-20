@@ -206,12 +206,10 @@ class KoreanSiteTests(unittest.TestCase):
                     original, translated = dict(original), dict(translated)
                     title = translated.pop("title", None)
                     if "title" in original:
-                        source_title = original.pop("title")
+                        original.pop("title")
+                        # Keep a meaningful frame label without forcing Korean:
+                        # generic YouTube labels intentionally remain English.
                         self.assertTrue(title and title.strip(), (str(rel), section))
-                        # Generic player labels are localized prose, not product
-                        # titles. Accept natural Korean wording across all pages.
-                        if source_title == "YouTube video player":
-                            self.assertRegex(title, r"[가-힣]", (str(rel), section))
                     else:
                         self.assertIsNone(title, (str(rel), section))
                     self.assertEqual(original, translated, (str(rel), section))

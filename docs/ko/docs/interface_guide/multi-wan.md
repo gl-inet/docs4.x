@@ -1,6 +1,6 @@
 # Multi-WAN {#multi-wan}
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/D1s1WScLP4s" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/D1s1WScLP4s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 웹 관리 패널의 왼쪽에서 **NETWORK** -> **Multi-WAN**으로 이동하세요.
 

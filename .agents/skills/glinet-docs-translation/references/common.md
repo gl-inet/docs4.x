@@ -47,6 +47,7 @@ This repository contains localized GL.iNet router documentation. When translatin
 - Preserve admonition blocks such as `!!! Note` and keep their content complete.
 - Keep image URLs unchanged.
 - Keep relative links unchanged unless the localized file name or target path is intentionally different.
+- Keep the generic YouTube iframe label `title="YouTube video player"` in English in every language. Do not remove the title attribute or localize this generic label. Preserve existing descriptive titles that identify specific video content; do not replace them with the generic label. Other accessibility text remains subject to normal localization rules, and iframe URLs, permissions, and other non-text attributes must remain unchanged.
 
 ## Internal Links and Anchors
 

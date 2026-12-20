@@ -24,7 +24,7 @@ Brume 2 (GL-MT2500/GL-MT2500A)는 OpenWrt v21.02 운영 체제로 작동하는 �
 
 Brume 2를 설정하려면 이더넷, 테더링, 셀룰러 중 지원되는 인터넷 연결 방법 하나를 사용합니다. Brume 2에는 Wi-Fi 모듈이 없으므로 리피터는 지원되지 않습니다. 설정 동영상을 시청하거나 아래 단계를 따르세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/rpi_loOwUQM" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/rpi_loOwUQM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ### 1. 전원 켜기 {#1-power-on}
 

@@ -22,7 +22,7 @@ Flint (GL-AX1800)는 최대 600Mbps (2.4GHz) + 1200Mbps (5GHz)의 연결 속도�
 
 설정 동영상을 시청하거나 아래 단계를 따르세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ZAVn92F5RV8" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ZAVn92F5RV8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 <small>(이 동영상은 다른 GL.iNet 라우터로 설정 방법을 설명하지만, Flint와 다른 라우터 모델에도 동일한 단계가 적용됩니다.)</small>
 
 ### 1. 전원 켜기 {#1-power-on}

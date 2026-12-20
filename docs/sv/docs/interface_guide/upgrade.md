@@ -40,7 +40,9 @@ Välj filen eller dra den till uppladdningsområdet. Systemet verifierar firmwar
 
 ![local upgrade uploaded](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/local_upgrade_uploaded.png){class="glboxshadow"}
 
-- **Keep Settings:** Behåller aktuella inställningar och uppmanar dig att installera om egna paket. Markera INTE vid nedgradering.
+- **Keep Settings:** Om alternativet är aktiverat behålls dina aktuella inställningar. Markera INTE alternativet vid nedgradering av firmware.
+
+    **Obs!** Om du installerade ytterligare paket före uppgraderingen ska du se till att routern är ansluten till internet efter uppgraderingen. Öppna sedan **APPLICATIONS** -> **Plug-ins** för att starta automatisk hämtning och ominstallation av paketen.
 
 Click **Install** to upgrade.
 

@@ -15,24 +15,28 @@ Sie wissen nicht, welchen Modus Sie wählen sollen? Weitere Informationen finden
 ## Unterstützte Modelle {#supported-models}
 
 ??? "Unterstützte Modelle"
-    - ※GL-BE14000 (Flint 4)
-    - ※GL-BE10000 (Slate 7 Pro)
-    - ※GL-MT3600BE (Beryl 7)
     - GL-BE9300 (Flint 3)
-    - ※GL-BE6500 (Flint 3e)
     - GL-BE3600 (Slate 7)
     - GL-MT6000 (Flint 2)
-    - ※GL-XE3000 (Puli AX)
-    - ※GL-X3000 (Spitz AX)
     - GL-MT3000 (Beryl AX)
+    - ※ GL-BE14000 (Flint 4)
+    - ※ GL-BE10000 (Slate 7 Pro)
+    - ※ GL-MT3600BE (Beryl 7)
+    - ※ GL-MT5000 (Brume 3)
+    - ※ GL-BE6500 (Flint 3e)
+    - ※ GL-XE3000 (Puli AX)
+    - ※ GL-X3000 (Spitz AX)
 
-    **Hinweis**: Mit ※ gekennzeichnete Modelle unterstützen Mesh in der Beta-Firmware.
+    **Hinweis**:
+
+    1. Mit ※ gekennzeichnete Modelle unterstützen Mesh in der Beta-Firmware.
+
+    2. GL-MT5000 (Brume 3) kann nur als Hauptrouter dienen. Er verfügt nicht über integriertes WLAN, daher müssen Mesh-Knoten über Ethernet-Kabel mit ihm verbunden werden.
 
 ??? "Nicht unterstützte Modelle"
     - GL-MT6000 (Fortify)
     - GL-MG1300 (Mango 2)
     - GL-E5800 (Mudi 7)
-    - GL-MT5000 (Brume 3)
     - GL-X2000 (Spitz Plus)
     - GL-B3000 (Marble)
     - GL-AX1800 (Flint)

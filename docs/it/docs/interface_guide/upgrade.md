@@ -40,7 +40,9 @@ Seleziona il file oppure trascinalo nell'area di caricamento. Il sistema verific
 
 ![local upgrade uploaded](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/local_upgrade_uploaded.png){class="glboxshadow"}
 
-- **Keep Settings:** se questa opzione è abilitata, le impostazioni correnti verranno mantenute e ti verrà chiesto di reinstallare eventuali pacchetti installati dall'utente dopo il completamento dell'upgrade. NON selezionare questa opzione quando esegui un downgrade del firmware.
+- **Keep Settings:** se questa opzione è abilitata, le impostazioni correnti verranno mantenute. NON selezionare questa opzione quando esegui un downgrade del firmware.
+
+    **Nota**: se hai installato pacchetti aggiuntivi prima dell’aggiornamento, assicurati che il router sia connesso a Internet dopo l’aggiornamento. Poi apri **APPLICATIONS** -> **Plug-ins** per avviarne il download e la reinstallazione automatici.
 
 Fai clic su **Install** per eseguire l'upgrade.
 

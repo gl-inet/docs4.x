@@ -224,7 +224,7 @@ Connectez le périphérique de stockage. Lorsqu'il est détecté, la page s'affi
 
     ![Sélection du service SMB dans Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
-    Saisissez **Host**, **Username** et **Password**. Si **Anonymous Access** est activé, cochez **Anonymous**.
+    Saisissez **Host**, **Username** et **Password**. Si vous utilisez l’accès anonyme, cochez la case **Anonymous**.
 
     ![Paramètres de connexion SMB dans Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
 
@@ -288,7 +288,7 @@ Connectez le périphérique de stockage. Lorsqu'il est détecté, la page s'affi
     
     Voici un exemple avec RaiDrive.
 
-    Cliquez sur **Add**.
+    Cliquez sur le bouton **Add** en haut.
 
     ![RaiDrive WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/raidrive_add.png){class="glboxshadow"}
 
@@ -308,7 +308,7 @@ Connectez le périphérique de stockage. Lorsqu'il est détecté, la page s'affi
 
     Voici un exemple avec FE File Explorer.
 
-    Cliquez sur le bouton Add.
+    Cliquez sur le bouton **Add** en haut.
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_add.png){class="glboxshadow"}
 
@@ -320,29 +320,29 @@ Connectez le périphérique de stockage. Lorsqu'il est détecté, la page s'affi
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_webdav_connection_setting.png){class="glboxshadow"}
 
-    Il se peut qu'un avertissement s'affiche, indiquant *The following secure server (null) uses an untrusted certificate. Trust this server?* ; cela est dû à l'utilisation d'un certificat auto-signé, veuillez donc l'accepter.
+    Il se peut qu'un avertissement s'affiche, indiquant *The following secure server (null) uses an untrusted certificate. Trust this server?* ; cela est dû au certificat auto-signé utilisé par le routeur, veuillez donc l'accepter.
 
 === "Android"
 
     De nombreuses applications Android prennent en charge WebDAV. Voici un exemple avec [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"}.
 
-    Remarque : Cx File Explorer ne prend pas en charge l'accès anonyme.
+    **Remarque** : Cx File Explorer ne prend pas en charge l'accès anonyme.
 
     Sur la page d'accueil, cliquez sur **NETWORK**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="400"}
+    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="380"}
 
     Cliquez sur **New Location**.
     
-    ![Nouvel emplacement dans Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Nouvel emplacement dans Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="380"}
 
     Cliquez sur **WebDAV**.
 
-    ![Sélection du service WebDAV dans Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Sélection du service WebDAV dans Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="380"}
 
     Saisissez **Host**, **Port**, **Username** et **Password**.
 
-    ![Paramètres de connexion WebDAV dans Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
+    ![Paramètres de connexion WebDAV dans Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="380"}
 
 === "iOS"
 
@@ -350,21 +350,21 @@ Connectez le périphérique de stockage. Lorsqu'il est détecté, la page s'affi
 
     Cliquez sur le bouton plus en bas à droite.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="380"}
 
     Cliquez sur **Add Connection**.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="380"}
 
     Cliquez sur **WebDAV Server**.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="380"}
 
     **Title** correspond au nom de cette connexion. **URL** est le lien d'accès. **Login** est le nom d'utilisateur.
 
     Cliquez sur le bouton **Done** pour terminer cette configuration.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="380"}
 
 ## Utiliser l'application mobile {#using-mobile-app}
 

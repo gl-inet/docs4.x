@@ -40,7 +40,9 @@ Après le téléversement, le système vérifiera le firmware.
 
 ![local upgrade uploaded](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/local_upgrade_uploaded.png){class="glboxshadow"}
 
-- **Keep Settings:** si cette option est activée, les paramètres actuels seront conservés et vous serez invité à réinstaller les paquets installés par l'utilisateur une fois la mise à niveau terminée. N'activez **PAS** cette option lors d'un retour à une version antérieure du firmware.
+- **Keep Settings:** si cette option est activée, vos paramètres actuels seront conservés. N’activez **PAS** cette option lors d’un retour à une version antérieure du firmware.
+
+    **Remarque** : si vous avez installé des paquets supplémentaires avant la mise à niveau, assurez-vous que le routeur est connecté à Internet après celle-ci. Ouvrez ensuite **APPLICATIONS** -> **Plug-ins** pour déclencher leur téléchargement et leur réinstallation automatiques.
 
 Cliquez sur **Install** pour lancer la mise à niveau.
 

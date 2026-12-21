@@ -222,7 +222,7 @@ Sluit het opslagapparaat aan. Na detectie ziet de pagina er als volgt uit.
 
     ![SMB kiezen in Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
-    Voer **Host**, **Username** en **Password** in. Selecteer bij **Anonymous Access** **Anonymous**.
+    Voer **Host**, **Username** en **Password** in. Selecteer bij anonieme toegang het selectievakje **Anonymous**.
 
     ![SMB-verbindingsinstellingen in Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
 
@@ -286,7 +286,7 @@ Sluit het opslagapparaat aan. Na detectie ziet de pagina er als volgt uit.
 
     RaiDrive wordt als voorbeeld gebruikt.
 
-    Klik op **Add**.
+    Klik bovenaan op de knop **Add**.
 
     ![RaiDrive WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/raidrive_add.png){class="glboxshadow"}
 
@@ -306,7 +306,7 @@ Sluit het opslagapparaat aan. Na detectie ziet de pagina er als volgt uit.
 
     FE File Explorer wordt als voorbeeld gebruikt.
 
-    Klik op Add.
+    Klik bovenaan op de knop **Add**.
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_add.png){class="glboxshadow"}
 
@@ -318,29 +318,29 @@ Sluit het opslagapparaat aan. Na detectie ziet de pagina er als volgt uit.
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_webdav_connection_setting.png){class="glboxshadow"}
 
-    Er kan een waarschuwing verschijnen over een niet-vertrouwd certificaat. Dit komt door het zelfondertekende certificaat; vertrouw het om door te gaan.
+    Er kan een waarschuwing verschijnen: "The following secure server (null) uses an untrusted certificate. Trust this server?" Dit komt doordat de router een zelfondertekend certificaat gebruikt; vertrouw het om door te gaan.
 
 === "Android"
 
-Veel Android-apps ondersteunen WebDAV. [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"} wordt als voorbeeld gebruikt.
+    Veel Android-apps ondersteunen WebDAV. [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"} wordt als voorbeeld gebruikt.
 
-    Opmerking: Cx File Explorer ondersteunt geen anonieme toegang.
+    **Opmerking**: Cx File Explorer ondersteunt geen anonieme toegang.
 
     Klik op de startpagina op **NETWORK**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="400"}
+    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="380"}
 
     Klik op **New Location**.
 
-    ![Nieuwe locatie in Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Nieuwe locatie in Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="380"}
 
     Klik op **WebDAV**.
 
-    ![WebDAV kiezen in Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![WebDAV kiezen in Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="380"}
 
     Voer **Host**, **Port**, **Username** en **Password** in.
 
-    ![WebDAV-verbindingsinstellingen in Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
+    ![WebDAV-verbindingsinstellingen in Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="380"}
 
 === "iOS"
 
@@ -348,21 +348,21 @@ Veel Android-apps ondersteunen WebDAV. [Cx File Explorer](https://play.google.co
 
     Klik rechtsonder op de plusknop.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="380"}
 
     Klik op **Add Connection**.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="380"}
 
     Klik op **WebDAV Server**.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="380"}
 
     **Title** is de verbindingsnaam, **URL** de toegangslink en **Login** de gebruikersnaam.
 
     Klik op **Done** om de installatie te voltooien.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="380"}
 
 ## Mobiele app gebruiken {#using-mobile-app}
 

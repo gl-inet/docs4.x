@@ -22,11 +22,11 @@ In deze handleiding gebruiken we twee GL.iNet-routers als voorbeeld om te laten 
 
 3. Geef je WireGuard-client toegang tot het LAN van de server.
 
-    Deze stap kan per firmwareversie verschillen. Selecteer hieronder ter referentie de firmwareversie van de router die je als WireGuard-client hebt ingesteld.
+    Deze stap kan per firmwareversie verschillen. Selecteer hieronder ter referentie de firmwareversie van de router die je als WireGuard-server hebt ingesteld.
 
     ??? note "Voor firmware v4.7 en ouder"
 
-        Meld je aan bij je WireGuard-client en ga naar **VPN** -> **VPN Dashboard**. Zoek **VPN Server** en klik rechts op het tandwielpictogram.
+        Meld je aan bij je WireGuard-server en ga naar **VPN** -> **VPN Dashboard**. Zoek **VPN Server** en klik rechts op het tandwielpictogram.
 
         ![wgserver options1](https://static.gl-inet.com/docs/router/en/4/tutorials/wireguard_rdp/wgserver_options1.png){class="glboxshadow"}
 
@@ -36,7 +36,7 @@ In deze handleiding gebruiken we twee GL.iNet-routers als voorbeeld om te laten 
 
     ??? note "Voor firmware v4.8 en nieuwer"
 
-        Meld je aan bij je WireGuard-client en ga naar **VPN** -> **WireGuard Server**. Klik rechtsboven op **Options**.
+        Meld je aan bij je WireGuard-server en ga naar **VPN** -> **WireGuard Server**. Klik rechtsboven op **Options**.
 
         ![wgserver options1](https://static.gl-inet.com/docs/router/en/4/tutorials/wireguard_rdp/wgserver_options1_v4.8.png){class="glboxshadow"}
 

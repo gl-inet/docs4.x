@@ -22,11 +22,11 @@ Dieses Tutorial zeigt am Beispiel von zwei GL.iNet-Routern, wie Sie Windows RDP 
 
 3. Erlauben Sie Ihrem WireGuard-Client den Zugriff auf das Server-LAN.
 
-    Dieser Schritt kann je nach Firmware-Version abweichen. Wählen Sie unten die Firmware-Version des Routers aus, den Sie als WireGuard-Client eingerichtet haben.
+    Dieser Schritt kann je nach Firmware-Version abweichen. Wählen Sie unten die Firmware-Version des Routers aus, den Sie als WireGuard-Server eingerichtet haben.
 
     ??? note "Für Firmware v4.7 und früher"
 
-        Melden Sie sich bei Ihrem WireGuard-Client an und gehen Sie zu **VPN** -> **VPN Dashboard**. Suchen Sie **VPN Server** und klicken Sie rechts auf das Zahnradsymbol.
+        Melden Sie sich bei Ihrem WireGuard-Server an und gehen Sie zu **VPN** -> **VPN Dashboard**. Suchen Sie **VPN Server** und klicken Sie rechts auf das Zahnradsymbol.
 
         ![wgserver options1](https://static.gl-inet.com/docs/router/en/4/tutorials/wireguard_rdp/wgserver_options1.png){class="glboxshadow"}
 
@@ -36,7 +36,7 @@ Dieses Tutorial zeigt am Beispiel von zwei GL.iNet-Routern, wie Sie Windows RDP 
 
     ??? note "Für Firmware v4.8 und höher"
 
-        Melden Sie sich bei Ihrem WireGuard-Client an und gehen Sie zu **VPN** -> **WireGuard Server**. Klicken Sie oben rechts auf **Options**.
+        Melden Sie sich bei Ihrem WireGuard-Server an und gehen Sie zu **VPN** -> **WireGuard Server**. Klicken Sie oben rechts auf **Options**.
 
         ![wgserver options1](https://static.gl-inet.com/docs/router/en/4/tutorials/wireguard_rdp/wgserver_options1_v4.8.png){class="glboxshadow"}
 

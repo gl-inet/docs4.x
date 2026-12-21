@@ -15,24 +15,28 @@ Vous ne savez pas quel mode choisir ? Consultez la [comparaison des modes Mesh, 
 ## Modèles pris en charge {#supported-models}
 
 ??? "Modèles pris en charge"
-    - ※GL-BE14000 (Flint 4)
-    - ※GL-BE10000 (Slate 7 Pro)
-    - ※GL-MT3600BE (Beryl 7)
     - GL-BE9300 (Flint 3)
-    - ※GL-BE6500 (Flint 3e)
     - GL-BE3600 (Slate 7)
     - GL-MT6000 (Flint 2)
-    - ※GL-XE3000 (Puli AX)
-    - ※GL-X3000 (Spitz AX)
     - GL-MT3000 (Beryl AX)
+    - ※ GL-BE14000 (Flint 4)
+    - ※ GL-BE10000 (Slate 7 Pro)
+    - ※ GL-MT3600BE (Beryl 7)
+    - ※ GL-MT5000 (Brume 3)
+    - ※ GL-BE6500 (Flint 3e)
+    - ※ GL-XE3000 (Puli AX)
+    - ※ GL-X3000 (Spitz AX)
 
-    **Remarque** : les modèles marqués d’un ※ prennent en charge Mesh avec un firmware bêta.
+    **Remarque** :
+
+    1. Les modèles marqués d’un ※ prennent en charge Mesh avec un firmware bêta.
+
+    2. GL-MT5000 (Brume 3) peut uniquement servir de routeur principal. Il ne dispose pas de Wi-Fi intégré ; les nœuds Mesh doivent donc y être reliés par des câbles Ethernet.
 
 ??? "Modèles non pris en charge"
     - GL-MT6000 (Fortify)
     - GL-MG1300 (Mango 2)
     - GL-E5800 (Mudi 7)
-    - GL-MT5000 (Brume 3)
     - GL-X2000 (Spitz Plus)
     - GL-B3000 (Marble)
     - GL-AX1800 (Flint)

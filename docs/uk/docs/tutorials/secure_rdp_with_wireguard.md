@@ -22,11 +22,11 @@
 
 3. Дозвольте клієнту WireGuard доступ до локальної мережі сервера. <span id="allow-your-client-access-to-the-server-lan-side"></span>
 
-    Цей крок може відрізнятися залежно від версії прошивки. Нижче виберіть версію прошивки маршрутизатора, який налаштовано як клієнт WireGuard.
+    Цей крок може відрізнятися залежно від версії прошивки. Нижче виберіть версію прошивки маршрутизатора, який налаштовано як сервер WireGuard.
 
     ??? note "Для прошивки v4.7 і попередніх версій"
 
-        Увійдіть у клієнт WireGuard і відкрийте **VPN** -> **VPN Dashboard**. Знайдіть **VPN Server** і натисніть значок шестірні праворуч.
+        Увійдіть на сервер WireGuard і відкрийте **VPN** -> **VPN Dashboard**. Знайдіть **VPN Server** і натисніть значок шестірні праворуч.
 
         ![wgserver options1](https://static.gl-inet.com/docs/router/en/4/tutorials/wireguard_rdp/wgserver_options1.png){class="glboxshadow"}
 
@@ -36,7 +36,7 @@
 
     ??? note "Для прошивки v4.8 і новіших версій"
 
-        Увійдіть у клієнт WireGuard і відкрийте **VPN** -> **WireGuard Server**. Натисніть **Options** у верхньому правому куті.
+        Увійдіть на сервер WireGuard і відкрийте **VPN** -> **WireGuard Server**. Натисніть **Options** у верхньому правому куті.
 
         ![wgserver options1](https://static.gl-inet.com/docs/router/en/4/tutorials/wireguard_rdp/wgserver_options1_v4.8.png){class="glboxshadow"}
 

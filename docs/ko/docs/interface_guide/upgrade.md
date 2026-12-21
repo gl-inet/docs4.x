@@ -40,7 +40,9 @@
 
 ![업로드한 펌웨어 검증 결과](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/local_upgrade_uploaded.png){class="glboxshadow"}
 
-- **Keep Settings:** 이 옵션을 활성화하면 현재 설정이 유지되며, 업그레이드가 완료된 후 사용자가 설치한 패키지를 다시 설치하라는 메시지가 표시됩니다. 펌웨어를 다운그레이드할 때는 이 옵션을 선택하지 마세요.
+- **Keep Settings:** 이 옵션을 활성화하면 현재 설정이 유지됩니다. 펌웨어를 다운그레이드할 때는 이 옵션을 선택하지 마세요.
+
+    **참고**: 업그레이드 전에 추가 패키지를 설치했다면 업그레이드 후 라우터가 인터넷에 연결되어 있는지 확인하세요. 그런 다음 **APPLICATIONS** -> **Plug-ins**를 열어 패키지의 자동 다운로드 및 재설치를 시작하세요.
 
 **Install**을 클릭하여 업그레이드하세요.
 

@@ -22,11 +22,11 @@ Este tutorial utiliza dos routers GL.iNet como ejemplo para mostrar cómo proteg
 
 3. Permita que el cliente WireGuard acceda a la LAN del servidor.
 
-    Este paso puede variar según la versión del firmware. Seleccione a continuación la versión del firmware del router configurado como cliente WireGuard.
+    Este paso puede variar según la versión del firmware. Seleccione a continuación la versión del firmware del router configurado como servidor WireGuard.
 
     ??? note "Para firmware v4.7 y anteriores"
 
-        Inicie sesión en el cliente WireGuard y vaya a **VPN** -> **VPN Dashboard**. Busque **VPN Server** y haga clic en el icono de engranaje de la derecha.
+        Inicie sesión en el servidor WireGuard y vaya a **VPN** -> **VPN Dashboard**. Busque **VPN Server** y haga clic en el icono de engranaje de la derecha.
 
         ![wgserver options1](https://static.gl-inet.com/docs/router/en/4/tutorials/wireguard_rdp/wgserver_options1.png){class="glboxshadow"}
 
@@ -36,7 +36,7 @@ Este tutorial utiliza dos routers GL.iNet como ejemplo para mostrar cómo proteg
 
     ??? note "Para firmware v4.8 y posteriores"
 
-        Inicie sesión en el cliente WireGuard y vaya a **VPN** -> **WireGuard Server**. Haga clic en **Options** en la esquina superior derecha.
+        Inicie sesión en el servidor WireGuard y vaya a **VPN** -> **WireGuard Server**. Haga clic en **Options** en la esquina superior derecha.
 
         ![wgserver options1](https://static.gl-inet.com/docs/router/en/4/tutorials/wireguard_rdp/wgserver_options1_v4.8.png){class="glboxshadow"}
 

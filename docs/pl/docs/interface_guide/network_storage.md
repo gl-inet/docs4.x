@@ -224,7 +224,7 @@ Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się 
 
     ![Wybór usługi SMB w Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
-    Wprowadź **Host**, **Username**, **Password**. W przypadku **Anonymous Access** zaznacz opcję **Anonymous**.
+    Wprowadź **Host**, **Username**, **Password**. Jeśli korzystasz z dostępu anonimowego, zaznacz pole wyboru **Anonymous**.
 
     ![Ustawienia połączenia SMB w Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_smb.png){class="glboxshadow" width="350"}
 
@@ -288,7 +288,7 @@ Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się 
     
     Poniżej przedstawiono przykład z użyciem RaiDrive.
 
-    Kliknij **Add**.
+    Kliknij przycisk **Add** u góry.
 
     ![RaiDrive WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/raidrive_add.png){class="glboxshadow"}
 
@@ -308,7 +308,7 @@ Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się 
 
     Poniżej przedstawiono przykład z użyciem FE File Explorer.
 
-    Kliknij przycisk Add.
+    Kliknij przycisk **Add** u góry.
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_add.png){class="glboxshadow"}
 
@@ -320,29 +320,29 @@ Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się 
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_webdav_connection_setting.png){class="glboxshadow"}
 
-    Może pojawić się ostrzeżenie: *The following secure server (null) uses an untrusted certificate. Trust this server?* – wynika to z używania certyfikatu z podpisem własnym; zaakceptuj go.
+    Może pojawić się ostrzeżenie: *The following secure server (null) uses an untrusted certificate. Trust this server?* – wynika to z używania przez router certyfikatu z podpisem własnym; zaakceptuj go.
 
 === "Android"
 
     Istnieje wiele aplikacji Android obsługujących WebDAV; poniżej przedstawiono przykład z użyciem [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"}.
 
-    Uwaga: Cx File Explorer nie obsługuje dostępu anonimowego.
+    **Uwaga**: Cx File Explorer nie obsługuje dostępu anonimowego.
 
     Na stronie głównej kliknij **NETWORK**.
 
-    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="400"}
+    ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="380"}
 
     Kliknij **New Location**.
     
-    ![Nowa lokalizacja w Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Nowa lokalizacja w Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="380"}
 
     Kliknij **WebDAV**.
 
-    ![Wybór usługi WebDAV w Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Wybór usługi WebDAV w Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="380"}
 
     Wprowadź **Host**, **Port**, **Username**, **Password**.
 
-    ![Ustawienia połączenia WebDAV w Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
+    ![Ustawienia połączenia WebDAV w Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="380"}
 
 === "iOS"
 
@@ -350,21 +350,21 @@ Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się 
 
     Kliknij przycisk plus w prawym dolnym rogu.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="380"}
 
     Kliknij **Add Connection**.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="380"}
 
     Kliknij **WebDAV Server**.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="380"}
 
     Pole **Title** służy jako nazwa tego połączenia. **URL** to łącze dostępu. **Login** to nazwa użytkownika.
 
     Kliknij **Done**, aby zakończyć konfigurację.
 
-    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="560"}
+    ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="380"}
 
 ## Korzystanie z aplikacji mobilnej {#using-mobile-app}
 

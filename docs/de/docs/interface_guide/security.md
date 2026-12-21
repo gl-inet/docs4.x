@@ -1,8 +1,14 @@
 # Sicherheit {#security}
 
-> Diese Seite wurde mit Firmware v4.5 eingeführt.
+!!! note "Firmware-Verlauf"
 
-Gehen Sie auf der linken Seite des Web-Admin-Panels zu **SYSTEM** -> **Security**.
+    Die Seite **Security** wurde in Firmware v4.5 eingeführt.
+
+    In Firmware v4.5 bis v4.8 befand sich die Seite **Security** unter **SYSTEM** und enthielt vier Abschnitte: Admin Password, Access Control (in Firmware v4.7 und früher als Local Access Control bezeichnet), Remote Access Control und Open Ports on Router.
+
+    Seit Firmware v4.9 ist **SECURITY** ein Menüpunkt auf oberster Ebene. Die Einstellungen für **Admin Password** befinden sich jetzt unter **SYSTEM** -> **Admin Password**, die anderen drei Abschnitte unter **SECURITY** -> **Admin Access**. Einzelheiten finden Sie unter [Admin-Passwort](./admin_password.md) und [Admin-Zugriff](./admin_access.md).
+
+Gehen Sie in Firmware v4.5 bis v4.8 im Web-Admin-Panel zu **SYSTEM** -> **Security**. Für Firmware v4.9 und höher siehe [Admin-Passwort](admin_password.md) und [Admin-Zugriff](admin_access.md).
 
 Auf dieser Seite können Sie verschiedene Sicherheitseinstellungen konfigurieren, um Ihr Netzwerk und Ihren Router vor unbefugtem Zugriff zu schützen.
 

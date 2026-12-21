@@ -24,4 +24,8 @@ Introduzca su nombre de usuario y contraseña; luego haga clic en guardar e inic
 
 ---
 
+Artículos relacionados:
+
+- [Almacenamiento en red](../interface_guide/network_storage.md)
+
 ¿Todavía tiene preguntas? Visite nuestro [Foro de la comunidad](https://forum.gl-inet.com){target="_blank"} o [contáctenos](https://www.gl-inet.com/contacts/){target="_blank"}.

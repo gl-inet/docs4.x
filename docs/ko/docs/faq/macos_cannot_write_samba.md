@@ -71,4 +71,8 @@ exFAT으로 포맷된 저장 장치를 Samba 공유에 사용하는 경우, 일�
 
 ---
 
+관련 문서:
+
+- [네트워크 스토리지](../interface_guide/network_storage.md)
+
 궁금한 점이 더 있나요? [커뮤니티 포럼](https://forum.gl-inet.com){target="_blank"}을 방문하거나 [문의하기](https://www.gl-inet.com/contacts/){target="_blank"}를 이용하세요.

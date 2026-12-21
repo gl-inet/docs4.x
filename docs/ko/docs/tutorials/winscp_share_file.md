@@ -24,4 +24,8 @@ WinSCP를 실행하고 WebDAV와 TLS/SSL 암호화를 선택하세요. 그런 �
 
 ---
 
+관련 문서:
+
+- [네트워크 스토리지](../interface_guide/network_storage.md)
+
 궁금한 점이 더 있으신가요? [커뮤니티 포럼](https://forum.gl-inet.com){target="_blank"}을 방문하거나 [문의하기](https://www.gl-inet.com/contacts/){target="_blank"}를 이용하세요.

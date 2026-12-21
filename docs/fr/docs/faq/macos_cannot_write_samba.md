@@ -71,4 +71,8 @@ Essayez de résoudre ce problème à l'aide des méthodes suivantes.
 
 ---
 
+Articles connexes :
+
+- [Stockage réseau](../interface_guide/network_storage.md)
+
 Vous avez encore des questions ? Consultez notre [forum communautaire](https://forum.gl-inet.com){target="_blank"} ou [contactez-nous](https://www.gl-inet.com/contacts/){target="_blank"}.

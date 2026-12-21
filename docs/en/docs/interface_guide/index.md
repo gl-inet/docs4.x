@@ -104,7 +104,7 @@ Learn how to use our devices and add-on features with our step-by-step guides.
 ## System {#system}
 
 * [Overview](system_overview.md) - displays some hardware status and system info.
-* [Admin password](admin_password.md)
+* [Admin Password](admin_password.md)
 * [Upgrade](upgrade.md)
 * [Scheduled Tasks](scheduled_tasks.md) - to set schedules for LED display, Wi-Fi status and reboot.
 * [Display Management](display_management.md)

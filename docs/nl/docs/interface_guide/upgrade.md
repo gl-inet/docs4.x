@@ -40,7 +40,9 @@ Selecteer het bestand of sleep het naar het uploadgebied. Het systeem controleer
 
 ![local upgrade uploaded](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/local_upgrade_uploaded.png){class="glboxshadow"}
 
-- **Keep Settings:** wanneer dit is ingeschakeld, blijven de huidige instellingen behouden en word je na de upgrade gevraagd zelf geïnstalleerde pakketten opnieuw te installeren. Selecteer deze optie NIET bij een downgrade.
+- **Keep Settings:** wanneer dit is ingeschakeld, blijven je huidige instellingen behouden. Selecteer deze optie NIET bij een downgrade van de firmware.
+
+    **Opmerking**: als je vóór de upgrade extra pakketten hebt geïnstalleerd, zorg dan dat de router na de upgrade met internet is verbonden. Open vervolgens **APPLICATIONS** -> **Plug-ins** om ze automatisch te downloaden en opnieuw te installeren.
 
 Klik op **Install** om te upgraden.
 

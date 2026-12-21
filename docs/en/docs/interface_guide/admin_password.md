@@ -1,12 +1,18 @@
 # Admin Password {#admin-password}
 
-**Note:** The **Admin Password** page was introduced as a standalone page under **SYSTEM** in firmware v4.3. In firmware v4.5 through v4.8, the password settings were part of the [Security](security.md) page under **SYSTEM**. Starting with firmware v4.9, **Admin Password** was restored as a standalone page under **SYSTEM**.
+!!! note "Firmware History"
+
+    In firmware v4.3, the **Admin Password** page was introduced as a standalone page under **SYSTEM**. 
+    
+    From firmware v4.5 to v4.8, the Admin Password settings were moved into the **Security** page as one of its sections.
+    
+    Since firmware v4.9, the **Admin Password** page has been a standalone page under **SYSTEM** again.
 
 This page allows you to set or change the password for the router's administrative interface.
 
 ---
 
-On the left side of the web Admin Panel, go to **SYSTEM** -> **Admin Password**.
+On the left side of the web Admin Panel, go to **SYSTEM** -> **Admin Password**. For firmware v4.5 to v4.8, go to **SYSTEM** -> **Security** -> **Admin Password**.
 
 ![admin password](https://static.gl-inet.com/docs/router/en/4/interface_guide/admin_password/admin_password.png){class="glboxshadow"}
 

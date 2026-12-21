@@ -1,10 +1,14 @@
 # Security {#security}
 
-**Note:** This guide covers the **Security** page under **SYSTEM**, introduced in firmware v4.5 and available through v4.8.
+!!! note "Firmware History"
 
-Starting with firmware v4.9, **SECURITY** is a top-level menu. The admin password settings are under **SYSTEM** -> **Admin Password**, and the remaining settings described here are under **SECURITY** -> **Admin Access**. See [Admin Password](admin_password.md) and [Admin Access](admin_access.md) for details.
+    The **Security** page was introduced in firmware v4.5.
 
-In firmware v4.5 through v4.8, go to **SYSTEM** -> **Security** in the web Admin Panel.
+    In firmware v4.5 to v4.8, the **Security** page was under **SYSTEM** and contained four sections: Admin Password, Access Control (called Local Access Control in firmware v4.7 and earlier), Remote Access Control and Open Ports on Router.
+    
+    Since firmware v4.9, **SECURITY** is a top-level menu item. The **Admin Password** settings are now under **SYSTEM** -> **Admin Password**, and the other three sections are under **SECURITY** -> **Admin Access**. See [Admin Password](./admin_password.md) and [Admin Access](./admin_access.md) for details.
+
+In firmware v4.5 to v4.8, go to **SYSTEM** -> **Security** in the web Admin Panel. For firmware v4.9 and later, see [Admin Password](admin_password.md) and [Admin Access](admin_access.md).
 
 This page allows you to configure various security settings to protect your network and router from unauthorized access.
 

@@ -4,7 +4,7 @@ OpenVPN is an open‑source VPN protocol that uses virtual private network techn
 
 Bekijk deze video of volg de onderstaande stappen om een OpenVPN-client op een GL.iNet-router in te stellen.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/04sW3l6_rDM" title="YouTube-videospeler" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/04sW3l6_rDM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ---
 

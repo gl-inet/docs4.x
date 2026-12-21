@@ -16,7 +16,8 @@ class TranslationGuardTests(unittest.TestCase):
     def test_scope(self):
         for path in ('docs/de/docs/new.md', 'docs/ja/mkdocs.yml', 'docs/uk/mkdocs.yml',
                      '.translation-cache.json', 'docs/de/docs/regulatory_statement.md',
-                     'docs/fr/docs/fcc_ic_compliance_statements.md'):
+                     'docs/fr/docs/fcc_ic_compliance_statements.md',
+                     'docs/ko/docs/new.md', 'docs/ko/mkdocs.yml'):
             self.assertTrue(guard.allowed_path(path), path)
         for path in ('docs/en/docs/new.md', 'scripts/anchors.py', '../docs/de/a.md',
                      '/docs/de/a.md', 'docs/de/../../scripts/a.py',
@@ -27,7 +28,7 @@ class TranslationGuardTests(unittest.TestCase):
         for lang in guard.LANGS:
             allowed = lang in guard.PARTIAL_DOWNLOADS_LANGS
             self.assertEqual(allowed, guard.allowed_path(f'docs/{lang}/docs/downloads/index.md'))
-        for lang in ('nl', 'sv', 'uk'):
+        for lang in ('nl', 'sv', 'uk', 'ko'):
             self.assertFalse(guard.allowed_path(f'docs/{lang}/docs/downloads/index.md'))
 
     def test_downloads_partial_sync(self):

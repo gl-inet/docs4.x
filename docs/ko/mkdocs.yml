@@ -20,8 +20,7 @@ theme:
     - navigation.top
   favicon: https://static.gl-inet.com/docs/router/common/favicon.png
 
-# Local-only pilot: keep Korean out of scheduled translation and deployment.
-# Add source redirects only when their Korean targets exist.
+# Mirror the complete English source redirects.
 plugins:
   - search:
       lang: ko
@@ -29,39 +28,271 @@ plugins:
       locale: ko
   - redirects:
       redirect_maps:
-        'tutorials/first_time_setup.md': 'faq/first_time_setup.md'
-        'tutorials/openvpn_tcp_udp.md': 'faq/openvpn_tcp_udp.md'
-        'tutorials/admin_password.md': 'interface_guide/admin_password.md'
-        'tutorials/time_zone.md': 'interface_guide/time_zone.md'
-        'tutorials/wireguard_server.md': 'interface_guide/wireguard_server.md'
-        'tutorials/network_storage.md': 'interface_guide/network_storage.md'
-        'tutorials/igmp_snooping.md': 'interface_guide/igmp_snooping.md'
-        'tutorials/mobile_app.md': 'faq/mobile_app.md'
-        'tutorials/advanced_settings.md': 'interface_guide/advanced_settings.md'
-        'tutorials/led.md': 'faq/led.md'
-        'tutorials/reset_firmware.md': 'interface_guide/reset_firmware.md'
+        'tutorials/vpn_obfuscation.md': 'tutorials/how_to_set_up_vpn_obfuscation_on_glinet_routers.md'
+        'tutorials/vpn_cascading.md': 'tutorials/how_to_use_vpn_cascading_on_glinet_routers.md'
+        'tutorials/how_to_set_up_esim.md': 'tutorials/how_to_use_esim_physical_card_with_glinet_routers.md'
         'tutorials/tap_s2s_vs_tun.md': 'tutorials/how_to_enable_openvpn_tap_s2s_mode_on_glinet_routers.md'
-        'tutorials/cannot_access_web_admin_panel.md': 'faq/cannot_access_web_admin_panel.md'
-        'tutorials/debrick.md': 'faq/debrick.md'
-        'tutorials/repair_network_or_reset_firmware.md': 'faq/repair_network_or_reset_firmware.md'
-        'tutorials/firewall.md': 'interface_guide/firewall.md'
-        'tutorials/ipv6.md': 'interface_guide/ipv6.md'
-        'tutorials/clients.md': 'interface_guide/clients.md'
-        'tutorials/network_acceleration.md': 'interface_guide/network_acceleration.md'
-        'tutorials/hardware_acceleration.md': 'interface_guide/hardware_acceleration.md'
-        'tutorials/system_overview.md': 'interface_guide/system_overview.md'
-        'tutorials/plugins.md': 'interface_guide/plugins.md'
-        'tutorials/network_mode.md': 'interface_guide/network_mode.md'
+        'tutorials/build_your_own_openvpn_home_server_with_two_glrouter.md': 'tutorials/build_your_own_wireguard_home_server_with_two_glinet_routers.md'
+        'tutorials/can_i_use_multiwan_wired_input.md': 'tutorials/configure_dual_ethernet_wan.md'
         'interface_guide/firmware_upgrade.md': 'interface_guide/upgrade.md'
-        'tutorials/firmware_upgrade.md': 'interface_guide/upgrade.md'
-        'tutorials/log.md': 'interface_guide/log.md'
-        'tutorials/adguardhome.md': 'interface_guide/adguardhome.md'
-        'tutorials/scheduled_tasks.md': 'interface_guide/scheduled_tasks.md'
-        'tutorials/toggle_button_settings.md': 'interface_guide/toggle_button_settings.md'
-        'tutorials/tailscale.md': 'interface_guide/tailscale.md'
-        'tutorials/zerotier.md': 'interface_guide/zerotier.md'
-        'tutorials/tor.md': 'interface_guide/tor.md'
+        'faq/i_must_use_ethernet_wan_when_use_vpn.md': 'faq/do_i_have_to_configure_ethernet_wan_when_using_vpn.md'
+        'faq/gl-ax1800_upgrade_to_4.md': 'faq/upgrade_to_4.md'
+        'faq/gl-x3000_gl-xe3000_connection_optimization.md': 'faq/cellular_network_troubleshooting_guide.md'
+        'faq/where_to_download_firmware.md': 'faq/how_to_download_firmware.md'
+        'faq/can_i_add_brume2_into_app.md': 'faq/how_to_add_brume2_into_app.md'
+        'faq/i_replaced_my_old_router_with_gl_inet_router_but_no_internet.md': 'faq/no_internet_after_replacing_the_old_router_with_glinet.md'
+        'faq/my_wireguard_server_is_not_working.md': 'faq/wireguard_server_is_not_working.md'
+        'tutorials/how_to_use_simpoyo_esim_physical_card_with_glinet_routers.md': 'tutorials/how_to_use_esim_physical_card_with_glinet_routers.md'
+        'tutorials/how_to_use_the_simpoyo_esim_physical_card_with_android_devices.md': 'tutorials/how_to_use_the_esim_physical_card_with_android_devices.md'
+        'tutorials/how_to_access_server_lan_device_via_domain_name.md': 'tutorials/how_to_access_wgserver_lan_via_domain_name.md'
+        'tutorials/how_to_connect_glinet_router_to_an_eap_network_with_advanced_settings.md': 'tutorials/eap.md'
+        'interface_guide/network_port_management.md': 'interface_guide/ethernet_port.md'
         'interface_guide/dpi_license.md': 'interface_guide/dpi_engine.md'
+        'tutorials/how_to_change_x3000_and_xe3000_antennas.md': 'tutorials/how_to_install_or_change_antennas.md'
+        'interface_guide/vpn_dashboard_v4.9.md': 'interface_guide/vpn_dashboard.md'
+        'faq/amnezia_obfuscation_parameters.md': 'faq/amneziawg_obfuscation.md'
+        'faq/amneziawg_obfuscation_parameters.md': 'faq/amneziawg_obfuscation.md'
+        'tutorials/how_to_use_simpoyo_ufi.md': 'user_guide/simpoyo-4g-ufi/index.md'
+        'interface_guide/dual-ethernet_wan.md': 'interface_guide/ethernet_port.md'
+        'interface_guide/wireless_v4.9.md': 'interface_guide/wireless.md'
+        'faq/block_no_vpn_traffic.md': 'faq/block_non_vpn_traffic.md'
+        'tutorials/openthread_border_router_codelabs.md': 'https://docs.gl-inet.com/iot/en/thread_board_router/gl-s200/openthread_border_router_codelabs/'
+        'tutorials/mac_clone.md': 'interface_guide/mac_address.md'
+        'tutorials/adguardhome.md': 'interface_guide/adguardhome.md'
+        'tutorials/admin_password.md': 'interface_guide/admin_password.md'
+        'tutorials/advanced_settings.md': 'interface_guide/advanced_settings.md'
+        'tutorials/block_no_vpn_traffic.md': 'faq/block_non_vpn_traffic.md'
+        'tutorials/cannot_access_web_admin_panel.md': 'faq/cannot_access_web_admin_panel.md'
+        'tutorials/change_wan_to_lan.md': 'faq/change_wan_to_lan.md'
+        'tutorials/clients.md': 'interface_guide/clients.md'
+        'tutorials/cloud.md': 'interface_guide/cloud.md'
+        'tutorials/connect_to_a_hotspot_with_captive_portal.md': 'faq/connect_to_a_hotspot_with_captive_portal.md'
+        'tutorials/ddns.md': 'interface_guide/ddns.md'
+        'tutorials/debrick.md': 'faq/debrick.md'
+        'tutorials/dns.md': 'interface_guide/dns.md'
+        'tutorials/drop-in_gateway.md': 'interface_guide/drop-in_gateway.md'
+        'tutorials/dual-ethernet_wan.md': 'interface_guide/ethernet_port.md'
+        'tutorials/firewall.md': 'interface_guide/firewall.md'
+        'tutorials/firmware_upgrade.md': 'interface_guide/upgrade.md'
+        'tutorials/first_time_setup.md': 'faq/first_time_setup.md'
+        'tutorials/gl-ax1800_upgrade_to_4.md': 'faq/upgrade_to_4.md'
+        'tutorials/hardware_acceleration.md': 'interface_guide/hardware_acceleration.md'
+        'tutorials/igmp_snooping.md': 'interface_guide/igmp_snooping.md'
+        'tutorials/internet.md': 'interface_guide/internet.md'
+        'tutorials/internet_cellular.md': 'interface_guide/internet_cellular.md'
+        'tutorials/internet_ethernet.md': 'interface_guide/internet_ethernet.md'
+        'tutorials/internet_repeater.md': 'interface_guide/internet_repeater.md'
+        'tutorials/internet_tethering.md': 'interface_guide/internet_tethering.md'
+        'tutorials/iphone_tethering_fail.md': 'faq/iphone_tethering_fail.md'
+        'tutorials/ipv6.md': 'interface_guide/ipv6.md'
+        'tutorials/lan.md': 'interface_guide/lan.md'
+        'tutorials/led.md': 'faq/led.md'
+        'tutorials/log.md': 'interface_guide/log.md'
+        'tutorials/mac_address.md': 'interface_guide/mac_address.md'
+        'tutorials/mobile_app.md': 'faq/mobile_app.md'
+        'tutorials/multi-wan.md': 'interface_guide/multi-wan.md'
+        'tutorials/network_acceleration.md': 'interface_guide/network_acceleration.md'
+        'tutorials/network_mode.md': 'interface_guide/network_mode.md'
+        'tutorials/network_storage.md': 'interface_guide/network_storage.md'
+        'tutorials/openvpn_client.md': 'interface_guide/openvpn_client.md'
+        'tutorials/openvpn_server.md': 'interface_guide/openvpn_server.md'
+        'tutorials/openvpn_tcp_udp.md': 'faq/openvpn_tcp_udp.md'
+        'tutorials/parental_control.md': 'interface_guide/parental_control.md'
+        'tutorials/plugins.md': 'interface_guide/plugins.md'
+        'tutorials/produce_a_wired_connection.md': 'faq/produce_a_wired_connection.md'
+        'tutorials/remote_access_web_admin_panel.md': 'faq/remote_access_web_admin_panel.md'
+        'tutorials/remote_ssh_to_router.md': 'tutorials/ssh_log_in_to_the_router.md'
+        'tutorials/repair_network_or_reset_firmware.md': 'faq/repair_network_or_reset_firmware.md'
+        'tutorials/reset_firmware.md': 'interface_guide/reset_firmware.md'
+        'tutorials/scheduled_tasks.md': 'interface_guide/scheduled_tasks.md'
+        'tutorials/system_overview.md': 'interface_guide/system_overview.md'
+        'tutorials/tailscale.md': 'interface_guide/tailscale.md'
+        'tutorials/time_zone.md': 'interface_guide/time_zone.md'
+        'tutorials/toggle_button_settings.md': 'interface_guide/toggle_button_settings.md'
+        'tutorials/tor.md': 'interface_guide/tor.md'
+        'tutorials/upgrade_to_4.md': 'faq/upgrade_to_4.md'
+        'tutorials/vpn_dashboard.md': 'interface_guide/vpn_dashboard.md'
+        'tutorials/what_is_luci.md': 'faq/what_is_luci.md'
+        'tutorials/where_to_download_firmware.md': 'faq/how_to_download_firmware.md'
+        'tutorials/where_to_find_the_device_id_mac_sn.md': 'faq/where_to_find_the_device_id_mac_sn.md'
+        'tutorials/wireguard_client.md': 'interface_guide/wireguard_client.md'
+        'tutorials/wireguard_server.md': 'interface_guide/wireguard_server.md'
+        'tutorials/wireless.md': 'interface_guide/wireless.md'
+        'tutorials/zerotier.md': 'interface_guide/zerotier.md'
+        'user_guide/gl-xe3000/hardware_info.md': 'user_guide/gl-xe3000/index.md#product-overview'
+        'user_guide/gl-xe3000/first_time_setup.md': 'user_guide/gl-xe3000/index.md#how-to-set-up-puli-ax'
+        'user_guide/gl-xe3000/internet.md': 'user_guide/gl-xe3000/index.md#4-internet-setup'
+        'user_guide/gl-xe3000/wireless.md': 'user_guide/gl-xe3000/index.md#wireless'
+        'user_guide/gl-xe3000/clients.md': 'user_guide/gl-xe3000/index.md#clients'
+        'user_guide/gl-xe3000/vpn.md': 'user_guide/gl-xe3000/index.md#vpn'
+        'user_guide/gl-xe3000/applications.md': 'user_guide/gl-xe3000/index.md#applications'
+        'user_guide/gl-xe3000/network.md': 'user_guide/gl-xe3000/index.md#network-settings'
+        'user_guide/gl-xe3000/system.md': 'user_guide/gl-xe3000/index.md#system'
+        'user_guide/gl-s200/hardware_info.md': 'user_guide/gl-s200/index.md#product-overview'
+        'user_guide/gl-s200/first_time_setup.md': 'user_guide/gl-s200/index.md#first-time-setup'
+        'user_guide/gl-s200/internet.md': 'user_guide/gl-s200/index.md#internet'
+        'user_guide/gl-s200/wireless.md': 'user_guide/gl-s200/index.md#wireless'
+        'user_guide/gl-s200/clients.md': 'user_guide/gl-s200/index.md#clients'
+        'user_guide/gl-s200/vpn.md': 'user_guide/gl-s200/index.md#vpn'
+        'user_guide/gl-s200/applications.md': 'user_guide/gl-s200/index.md#applications'
+        'user_guide/gl-s200/network.md': 'user_guide/gl-s200/index.md#network'
+        'user_guide/gl-s200/system.md': 'user_guide/gl-s200/index.md#system'
+        'user_guide/gl-s200/thread_mesh.md': 'user_guide/gl-s200/index.md#thread-mesh'
+        'user_guide/gl-s200/gl_dev_board.md': 'user_guide/gl-s200/index.md#gl-dev-board'
+        'user_guide/gl-s200/bluetooth.md': 'user_guide/gl-s200/index.md#bluetooth'
+        'user_guide/gl-s10/hardware_info.md': 'user_guide/gl-s10/index.md#hardware-info'
+        'user_guide/gl-s10/first_time_setup.md': 'user_guide/gl-s10/index.md#first-time-setup'
+        'user_guide/gl-s10/user_manual.md': 'user_guide/gl-s10/index.md#user-manual'
+        'user_guide/gl-s10/firmware_compilation_guide.md': 'user_guide/gl-s10/index.md#firmware-compilation-guide'
+        'user_guide/gl-x3000/hardware_info.md': 'user_guide/gl-x3000/index.md#product-overview'
+        'user_guide/gl-x3000/first_time_setup.md': 'user_guide/gl-x3000/index.md#how-to-set-up-spitz-ax'
+        'user_guide/gl-x3000/internet.md': 'user_guide/gl-x3000/index.md#4-internet-setup'
+        'user_guide/gl-x3000/wireless.md': 'user_guide/gl-x3000/index.md#wireless'
+        'user_guide/gl-x3000/clients.md': 'user_guide/gl-x3000/index.md#clients'
+        'user_guide/gl-x3000/vpn.md': 'user_guide/gl-x3000/index.md#vpn'
+        'user_guide/gl-x3000/applications.md': 'user_guide/gl-x3000/index.md#applications'
+        'user_guide/gl-x3000/network.md': 'user_guide/gl-x3000/index.md#network-settings'
+        'user_guide/gl-x3000/system.md': 'user_guide/gl-x3000/index.md#system'
+        'user_guide/gl-mt3000/hardware_info.md': 'user_guide/gl-mt3000/index.md#product-overview'
+        'user_guide/gl-mt3000/first_time_setup.md': 'user_guide/gl-mt3000/index.md#how-to-set-up-beryl-ax'
+        'user_guide/gl-mt3000/internet.md': 'user_guide/gl-mt3000/index.md#4-internet-setup'
+        'user_guide/gl-mt3000/wireless.md': 'user_guide/gl-mt3000/index.md#wireless'
+        'user_guide/gl-mt3000/clients.md': 'user_guide/gl-mt3000/index.md#clients'
+        'user_guide/gl-mt3000/vpn.md': 'user_guide/gl-mt3000/index.md#vpn'
+        'user_guide/gl-mt3000/applications.md': 'user_guide/gl-mt3000/index.md#applications'
+        'user_guide/gl-mt3000/network.md': 'user_guide/gl-mt3000/index.md#network'
+        'user_guide/gl-mt3000/system.md': 'user_guide/gl-mt3000/index.md#system'
+        'user_guide/gl-axt1800/hardware_info.md': 'user_guide/gl-axt1800/index.md#product-overview'
+        'user_guide/gl-axt1800/first_time_setup.md': 'user_guide/gl-axt1800/index.md#how-to-set-up-slate-ax'
+        'user_guide/gl-axt1800/internet.md': 'user_guide/gl-axt1800/index.md#4-internet-setup'
+        'user_guide/gl-axt1800/wireless.md': 'user_guide/gl-axt1800/index.md#wireless'
+        'user_guide/gl-axt1800/clients.md': 'user_guide/gl-axt1800/index.md#clients'
+        'user_guide/gl-axt1800/vpn.md': 'user_guide/gl-axt1800/index.md#vpn'
+        'user_guide/gl-axt1800/applications.md': 'user_guide/gl-axt1800/index.md#applications'
+        'user_guide/gl-axt1800/network.md': 'user_guide/gl-axt1800/index.md#network'
+        'user_guide/gl-axt1800/system.md': 'user_guide/gl-axt1800/index.md#system'
+        'user_guide/gl-a1300/hardware_info.md': 'user_guide/gl-a1300/index.md#product-overview'
+        'user_guide/gl-a1300/first_time_setup.md': 'user_guide/gl-a1300/index.md#how-to-set-up-slate-plus'
+        'user_guide/gl-a1300/internet.md': 'user_guide/gl-a1300/index.md#4-internet-setup'
+        'user_guide/gl-a1300/wireless.md': 'user_guide/gl-a1300/index.md#wireless'
+        'user_guide/gl-a1300/clients.md': 'user_guide/gl-a1300/index.md#clients'
+        'user_guide/gl-a1300/vpn.md': 'user_guide/gl-a1300/index.md#vpn'
+        'user_guide/gl-a1300/applications.md': 'user_guide/gl-a1300/index.md#applications'
+        'user_guide/gl-a1300/network.md': 'user_guide/gl-a1300/index.md#network'
+        'user_guide/gl-a1300/system.md': 'user_guide/gl-a1300/index.md#system'
+        'user_guide/gl-ax1800/hardware_info.md': 'user_guide/gl-ax1800/index.md#product-overview'
+        'user_guide/gl-ax1800/first_time_setup.md': 'user_guide/gl-ax1800/index.md#how-to-set-up-flint'
+        'user_guide/gl-ax1800/internet.md': 'user_guide/gl-ax1800/index.md#4-internet-setup'
+        'user_guide/gl-ax1800/wireless.md': 'user_guide/gl-ax1800/index.md#wireless'
+        'user_guide/gl-ax1800/clients.md': 'user_guide/gl-ax1800/index.md#clients'
+        'user_guide/gl-ax1800/vpn.md': 'user_guide/gl-ax1800/index.md#vpn'
+        'user_guide/gl-ax1800/applications.md': 'user_guide/gl-ax1800/index.md#applications'
+        'user_guide/gl-ax1800/network.md': 'user_guide/gl-ax1800/index.md#network'
+        'user_guide/gl-ax1800/system.md': 'user_guide/gl-ax1800/index.md#system'
+        'user_guide/gl-mt2500/hardware_info.md': 'user_guide/gl-mt2500/index.md#product-overview'
+        'user_guide/gl-mt2500/first_time_setup.md': 'user_guide/gl-mt2500/index.md#how-to-set-up-brume-2'
+        'user_guide/gl-mt2500/internet.md': 'user_guide/gl-mt2500/index.md#4-internet-setup'
+        'user_guide/gl-mt2500/wireless.md': 'user_guide/gl-mt2500/index.md'
+        'user_guide/gl-mt2500/clients.md': 'user_guide/gl-mt2500/index.md#clients'
+        'user_guide/gl-mt2500/vpn.md': 'user_guide/gl-mt2500/index.md#vpn'
+        'user_guide/gl-mt2500/applications.md': 'user_guide/gl-mt2500/index.md#applications'
+        'user_guide/gl-mt2500/network.md': 'user_guide/gl-mt2500/index.md#network'
+        'user_guide/gl-mt2500/system.md': 'user_guide/gl-mt2500/index.md#system'
+        'user_guide/gl-sft1200/hardware_info.md': 'user_guide/gl-sft1200/index.md#product-overview'
+        'user_guide/gl-sft1200/first_time_setup.md': 'user_guide/gl-sft1200/index.md#how-to-set-up-opal'
+        'user_guide/gl-sft1200/internet.md': 'user_guide/gl-sft1200/index.md#4-internet-setup'
+        'user_guide/gl-sft1200/wireless.md': 'user_guide/gl-sft1200/index.md#wireless'
+        'user_guide/gl-sft1200/clients.md': 'user_guide/gl-sft1200/index.md#clients'
+        'user_guide/gl-sft1200/vpn.md': 'user_guide/gl-sft1200/index.md#vpn'
+        'user_guide/gl-sft1200/applications.md': 'user_guide/gl-sft1200/index.md#applications'
+        'user_guide/gl-sft1200/network.md': 'user_guide/gl-sft1200/index.md#network'
+        'user_guide/gl-sft1200/system.md': 'user_guide/gl-sft1200/index.md#system'
+        'user_guide/gl-m2/hardware_info.md': 'user_guide/gl-m2/index.md#hardware-info'
+        'user_guide/gl-m2/first_time_setup.md': 'user_guide/gl-m2/index.md#first-time-setup'
+        'user_guide/gl-mt1300/hardware_info.md': 'user_guide/gl-mt1300/index.md#product-overview'
+        'user_guide/gl-mt1300/first_time_setup.md': 'user_guide/gl-mt1300/index.md#first-time-setup'
+        'user_guide/gl-mt1300/internet.md': 'user_guide/gl-mt1300/index.md#internet'
+        'user_guide/gl-mt1300/wireless.md': 'user_guide/gl-mt1300/index.md#wireless'
+        'user_guide/gl-mt1300/clients.md': 'user_guide/gl-mt1300/index.md#clients'
+        'user_guide/gl-mt1300/vpn.md': 'user_guide/gl-mt1300/index.md#vpn'
+        'user_guide/gl-mt1300/applications.md': 'user_guide/gl-mt1300/index.md#applications'
+        'user_guide/gl-mt1300/network.md': 'user_guide/gl-mt1300/index.md#network'
+        'user_guide/gl-mt1300/system.md': 'user_guide/gl-mt1300/index.md#system'
+        'user_guide/gl-ap1300/hardware_info.md': 'user_guide/gl-ap1300/index.md#product-overview'
+        'user_guide/gl-ap1300/first_time_setup.md': 'user_guide/gl-ap1300/index.md#first-time-setup'
+        'user_guide/gl-ap1300/internet.md': 'user_guide/gl-ap1300/index.md#internet'
+        'user_guide/gl-ap1300/wireless.md': 'user_guide/gl-ap1300/index.md#wireless'
+        'user_guide/gl-ap1300/clients.md': 'user_guide/gl-ap1300/index.md#clients'
+        'user_guide/gl-ap1300/vpn.md': 'user_guide/gl-ap1300/index.md#vpn'
+        'user_guide/gl-ap1300/applications.md': 'user_guide/gl-ap1300/index.md#applications'
+        'user_guide/gl-ap1300/network.md': 'user_guide/gl-ap1300/index.md#network'
+        'user_guide/gl-ap1300/system.md': 'user_guide/gl-ap1300/index.md#system'
+        'user_guide/gl-x750/hardware_info.md': 'user_guide/gl-x750/index.md#product-overview'
+        'user_guide/gl-x750/first_time_setup.md': 'user_guide/gl-x750/index.md#first-time-setup'
+        'user_guide/gl-x750/internet.md': 'user_guide/gl-x750/index.md#internet'
+        'user_guide/gl-x750/wireless.md': 'user_guide/gl-x750/index.md#wireless'
+        'user_guide/gl-x750/clients.md': 'user_guide/gl-x750/index.md#clients'
+        'user_guide/gl-x750/vpn.md': 'user_guide/gl-x750/index.md#vpn'
+        'user_guide/gl-x750/applications.md': 'user_guide/gl-x750/index.md#applications'
+        'user_guide/gl-x750/network.md': 'user_guide/gl-x750/index.md#network'
+        'user_guide/gl-x750/system.md': 'user_guide/gl-x750/index.md#system'
+        'user_guide/gl-xe300/hardware_info.md': 'user_guide/gl-xe300/index.md#product-overview'
+        'user_guide/gl-xe300/first_time_setup.md': 'user_guide/gl-xe300/index.md#first-time-setup'
+        'user_guide/gl-xe300/internet.md': 'user_guide/gl-xe300/index.md#internet'
+        'user_guide/gl-xe300/wireless.md': 'user_guide/gl-xe300/index.md#wireless'
+        'user_guide/gl-xe300/clients.md': 'user_guide/gl-xe300/index.md#clients'
+        'user_guide/gl-xe300/vpn.md': 'user_guide/gl-xe300/index.md#vpn'
+        'user_guide/gl-xe300/applications.md': 'user_guide/gl-xe300/index.md#applications'
+        'user_guide/gl-xe300/network.md': 'user_guide/gl-xe300/index.md#network'
+        'user_guide/gl-xe300/system.md': 'user_guide/gl-xe300/index.md#system'
+        'user_guide/gl-x300b/hardware_info.md': 'user_guide/gl-x300b/index.md#product-overview'
+        'user_guide/gl-x300b/first_time_setup.md': 'user_guide/gl-x300b/index.md#first-time-setup'
+        'user_guide/gl-x300b/internet.md': 'user_guide/gl-x300b/index.md#internet'
+        'user_guide/gl-x300b/wireless.md': 'user_guide/gl-x300b/index.md#wireless'
+        'user_guide/gl-x300b/clients.md': 'user_guide/gl-x300b/index.md#clients'
+        'user_guide/gl-x300b/vpn.md': 'user_guide/gl-x300b/index.md#vpn'
+        'user_guide/gl-x300b/applications.md': 'user_guide/gl-x300b/index.md#applications'
+        'user_guide/gl-x300b/network.md': 'user_guide/gl-x300b/index.md#network'
+        'user_guide/gl-x300b/system.md': 'user_guide/gl-x300b/index.md#system'
+        'user_guide/gl-ar750s/hardware_info.md': 'user_guide/gl-ar750s/index.md#product-overview'
+        'user_guide/gl-ar750s/first_time_setup.md': 'user_guide/gl-ar750s/index.md#first-time-setup'
+        'user_guide/gl-ar750s/internet.md': 'user_guide/gl-ar750s/index.md#internet'
+        'user_guide/gl-ar750s/wireless.md': 'user_guide/gl-ar750s/index.md#wireless'
+        'user_guide/gl-ar750s/clients.md': 'user_guide/gl-ar750s/index.md#clients'
+        'user_guide/gl-ar750s/vpn.md': 'user_guide/gl-ar750s/index.md#vpn'
+        'user_guide/gl-ar750s/applications.md': 'user_guide/gl-ar750s/index.md#applications'
+        'user_guide/gl-ar750s/network.md': 'user_guide/gl-ar750s/index.md#network'
+        'user_guide/gl-ar750s/system.md': 'user_guide/gl-ar750s/index.md#system'
+        'user_guide/gl-b1300/hardware_info.md': 'user_guide/gl-b1300/index.md#product-overview'
+        'user_guide/gl-b1300/first_time_setup.md': 'user_guide/gl-b1300/index.md#first-time-setup'
+        'user_guide/gl-b1300/internet.md': 'user_guide/gl-b1300/index.md#internet'
+        'user_guide/gl-b1300/wireless.md': 'user_guide/gl-b1300/index.md#wireless'
+        'user_guide/gl-b1300/clients.md': 'user_guide/gl-b1300/index.md#clients'
+        'user_guide/gl-b1300/vpn.md': 'user_guide/gl-b1300/index.md#vpn'
+        'user_guide/gl-b1300/applications.md': 'user_guide/gl-b1300/index.md#applications'
+        'user_guide/gl-b1300/network.md': 'user_guide/gl-b1300/index.md#network'
+        'user_guide/gl-b1300/system.md': 'user_guide/gl-b1300/index.md#system'
+        'user_guide/gl-s1300/hardware_info.md': 'user_guide/gl-s1300/index.md#product-overview'
+        'user_guide/gl-s1300/first_time_setup.md': 'user_guide/gl-s1300/index.md#first-time-setup'
+        'user_guide/gl-s1300/internet.md': 'user_guide/gl-s1300/index.md#internet'
+        'user_guide/gl-s1300/wireless.md': 'user_guide/gl-s1300/index.md#wireless'
+        'user_guide/gl-s1300/clients.md': 'user_guide/gl-s1300/index.md#clients'
+        'user_guide/gl-s1300/vpn.md': 'user_guide/gl-s1300/index.md#vpn'
+        'user_guide/gl-s1300/applications.md': 'user_guide/gl-s1300/index.md#applications'
+        'user_guide/gl-s1300/network.md': 'user_guide/gl-s1300/index.md#network'
+        'user_guide/gl-s1300/system.md': 'user_guide/gl-s1300/index.md#system'
+        'user_guide/gl-mv1000/hardware_info.md': 'user_guide/gl-mv1000/index.md#product-overview'
+        'user_guide/gl-mv1000/first_time_setup.md': 'user_guide/gl-mv1000/index.md#first-time-setup'
+        'user_guide/gl-mv1000/internet.md': 'user_guide/gl-mv1000/index.md#internet'
+        'user_guide/gl-mv1000/wireless.md': 'user_guide/gl-mv1000/index.md'
+        'user_guide/gl-mv1000/clients.md': 'user_guide/gl-mv1000/index.md#clients'
+        'user_guide/gl-mv1000/vpn.md': 'user_guide/gl-mv1000/index.md#vpn'
+        'user_guide/gl-mv1000/applications.md': 'user_guide/gl-mv1000/index.md#applications'
+        'user_guide/gl-mv1000/network.md': 'user_guide/gl-mv1000/index.md#network'
+        'user_guide/gl-mv1000/system.md': 'user_guide/gl-mv1000/index.md#system'
+        'tutorials/index/index.md': 'interface_guide/index.md'
+        'tutorials/how_to_activate_top_up_sim_cards.md': 'index.md'
+        'tutorials/use_wireguard_to_secure_rdp_from_outside_network.md': 'tutorials/secure_rdp_with_wireguard.md'
 
 hooks:
   - ../../scripts/alternate_links.py
@@ -118,6 +349,9 @@ extra:
     - name: 日本語
       link: /router/ja/4/
       lang: ja
+    - name: 한국어
+      link: /router/ko/4/
+      lang: ko
     - name: Nederlands
       link: /router/nl/4/
       lang: nl
@@ -156,69 +390,266 @@ markdown_extensions:
       permalink: true
   - admonition
 
-# Only translated pilot pages belong in the local navigation.
-# Do not add a public Korean alternate or enable deployment during bootstrap.
 nav:
   - 홈: index.md
-  - FAQ:
+  - 사용자 가이드:
+    - 개요: user_guide/index.md
+    - GL-VB7200BE (Velica 7 Hub): user_guide/gl-vb7200be/index.md
+    - GL-VB3600BE (Velica 7 Node): user_guide/gl-vb3600be/index.md
+    - GL-MT6000 (Fortify): user_guide/gl-mt6000ft/index.md
+    - GL-MG1300 (Mango 2): user_guide/gl-mg1300/index.md
+    - GL-BE14000 (Flint 4): user_guide/gl-be14000/index.md
+    - GL-BE10000 (Slate 7 Pro): user_guide/gl-be10000/index.md
+    - GL-E5800 (Mudi 7): user_guide/gl-e5800/index.md
+    - GL-MT3600BE (Beryl 7): user_guide/gl-mt3600be/index.md
+    - GL-MT5000 (Brume 3): user_guide/gl-mt5000/index.md
+    - GL-BE9300 (Flint 3): user_guide/gl-be9300/index.md
+    - GL-BE6500 (Flint 3e): user_guide/gl-be6500/index.md
+    - GL-BE3600 (Slate 7): user_guide/gl-be3600/index.md
+    - GL-X2000 (Spitz Plus): user_guide/gl-x2000/index.md
+    - GL-B3000 (Marble): user_guide/gl-b3000/index.md
+    - GL-MT6000 (Flint 2): user_guide/gl-mt6000/index.md
+    - GL-XE3000 (Puli AX): user_guide/gl-xe3000/index.md
+    - GL-X3000 (Spitz AX): user_guide/gl-x3000/index.md
+    - GL-MT3000 (Beryl AX): user_guide/gl-mt3000/index.md
+    - GL-AXT1800 (Slate AX): user_guide/gl-axt1800/index.md
+    - GL-A1300 (Slate Plus): user_guide/gl-a1300/index.md
+    - GL-AX1800 (Flint): user_guide/gl-ax1800/index.md
+    - GL-MT2500/GL-MT2500A (Brume 2): user_guide/gl-mt2500/index.md
+    - GL-SFT1200 (Opal): user_guide/gl-sft1200/index.md
+    - GL-MT300N-V2 (Mango): user_guide/gl-mt300n-v2/index.md
+    - GL-AR300M (Shadow): user_guide/gl-ar300m/index.md
+    - GL-PAS100 (PAS100): user_guide/gl-pas100/index.md
+    - SIMPoYo 4G uFi: user_guide/simpoyo-4g-ufi/index.md
+    - GL-M2: user_guide/gl-m2/index.md
+    - GL-S200: user_guide/gl-s200/index.md
+    - GL-S20: user_guide/gl-s20/index.md
+    - GL-S10: user_guide/gl-s10/index.md
+    - GL-MT1300 (Beryl): user_guide/gl-mt1300/index.md
+    - GL-AP1300 (Cirrus): user_guide/gl-ap1300/index.md
+    - GL-E750/GL-E750V2 (Mudi/Mudi V2): user_guide/gl-e750/index.md
+    - GL-X750 (Spitz): user_guide/gl-x750/index.md
+    - GL-XE300 (Puli): user_guide/gl-xe300/index.md
+    - GL-X300B (Collie): user_guide/gl-x300b/index.md
+    - GL-AR750S (Slate): user_guide/gl-ar750s/index.md
+    - GL-AR750 (Creta): user_guide/gl-ar750/index.md
+    - GL-B1300 (Convexa-B): user_guide/gl-b1300/index.md
+    - GL-S1300 (Convexa-S): user_guide/gl-s1300/index.md
+    - GL-MV1000 (Brume): user_guide/gl-mv1000/index.md
+  - 자주 묻는 질문:
+    - 개요: faq/index.md
+    - 인터넷:
       - 최초 설정: faq/first_time_setup.md
-      - 'OpenVPN: TCP와 UDP 비교': faq/openvpn_tcp_udp.md
-      - GL.iNet 모바일 앱: faq/mobile_app.md
-      - LED 표시등 상태: faq/led.md
-      - U-Boot 버전 업그레이드: faq/upgrade_uboot_version.md
+      - 브라우저 경고: faq/warning_from_your_browser_during_setup.md
+      - 인터넷 연결 문제 해결 FAQ: faq/internet_connection_troubleshooting.md
+      - 캡티브 포털이 있는 공용 핫스팟에 연결: faq/connect_to_a_hotspot_with_captive_portal.md
+      - 이더넷 전용 장치를 Wi-Fi에 연결: faq/produce_a_wired_connection.md
+      - Flint 4의 10G SFP+ 포트 연결: faq/connecting_10g_sfp_plus_port_on_flint4.md
+    - 문제 안내:
+      - GL-MT2500/GL-X3000/GL-XE3000 문제 안내: faq/problem_notification_for_mt2500_x3000_xe3000.md
+      - GL-X3000/GL-X2000의 EE SIM 카드 연결 문제 안내 및 해결 방법: faq/problem_notification_and_solutions_for_x3000_x2000_failure_to_work_with_ee_sim_cards.md
+    - 문제 해결:
       - 웹 관리 패널에 액세스할 수 없음: faq/cannot_access_web_admin_panel.md
-      - 네트워크 복구 및 공장 초기화: faq/repair_network_or_reset_firmware.md
-      - U-Boot로 라우터 복구: faq/debrick.md
+      - Android 5G 핫스팟을 검색할 수 없음: faq/cannot_scan_android_5g_hotspot.md
+      - iPhone 5G 핫스팟을 검색할 수 없음: faq/cannot_scan_iphone_5g_hotspot.md
+      - iPhone 테더링 실패: faq/iphone_tethering_fail.md
+      - 셀룰러 네트워크 문제 해결 가이드: faq/cellular_network_troubleshooting_guide.md
+      - eSIM 프로필 설치 실패: faq/esim_profile_installation_failed.md
+      - 기존 라우터를 GL.iNet 라우터로 교체한 후 인터넷 연결 안 됨: faq/no_internet_after_replacing_the_old_router_with_glinet.md
+      - USB 모뎀이 작동하지 않음: faq/usb_modem_is_not_working_properly_on_gl_inet_router.md
+      - 네트워크 복구 또는 초기화: faq/repair_network_or_reset_firmware.md
+      - 라우터가 벽돌 상태가 된 경우 복구 방법: faq/debrick.md
+      - macOS에서 Samba 공유에 파일을 쓸 수 없음: faq/macos_cannot_write_samba.md
+      - WireGuard 서버가 정상적으로 작동하지 않음: faq/wireguard_server_is_not_working.md
+      - 펌웨어 업데이트 중 "Installing"에서 멈춤: faq/stuck_on_installing_during_firmware_update.md
+      - 펌웨어 초기화 중 "Reverting"에서 멈춤: faq/stuck_on_reverting_during_firmware_reset.md
+      - 펌웨어 재부팅 중 "Rebooting"에서 멈춤: faq/stuck_on_rebooting_during_firmware_reboot.md
+      - 서브넷 충돌 해결 방법: faq/how_to_resolve_a_subnet_conflict.md
+      - DDNS 테스트에서 메시지가 표시되는 이유: faq/why_do_I_get_a_message_from_ddns_test.md
+      - VPN 속도가 예상보다 느린 이유: faq/why_is_my_vpn_speed_slow.md
+      - 라우터에서 지원하는 장치 수: faq/what_is_the_device_capacity_of_my_router.md
+      - 라우터의 무선 커버리지: faq/what_is_the_wireless_coverage_of_my_router.md
+      - U-Boot 버전 업그레이드: faq/upgrade_uboot_version.md
+    - VPN:
+      - OpenVPN 설정 방법: interface_guide/openvpn_client.md
+      - WireGuard 설정 방법: interface_guide/wireguard_client.md
+      - VPN을 통하지 않는 트래픽 차단 방법: faq/block_non_vpn_traffic.md
+      - VPN 킬 스위치: faq/block_non_vpn_traffic.md
+      - TCP와 UDP 비교: faq/openvpn_tcp_udp.md
+      - OpenVPN DCO: faq/openvpn_dco.md
+      - AmneziaWG 난독화: faq/amneziawg_obfuscation.md
+      - 난독화된 WireGuard 서버에 연결할 수 없음: faq/cannot_connect_to_obfuscated_wireguard_server.md
+      - VPN 사용 시 이더넷 WAN 설정이 필요한가요: faq/do_i_have_to_configure_ethernet_wan_when_using_vpn.md
+    - 업그레이드:
+      - 펌웨어 다운로드: faq/how_to_download_firmware.md
+      - 수동 업그레이드 또는 다운그레이드: tutorials/how_to_upgrade_downgrade_router.md
+    - 기타:
+      - LED 표시등 상태: faq/led.md
+      - GL.iNet 모바일 앱: faq/mobile_app.md
+      - Brume 2를 모바일 앱에 추가: faq/how_to_add_brume2_into_app.md
+      - WAN을 LAN으로 변경: faq/change_wan_to_lan.md
+      - HTTPS로 GL.iNet 및 AdGuard Home에 액세스: faq/use_https_for_adh.md
+      - Starlink 안테나에 연결: faq/connect_glinetrouter_to_starlink.md
+      - 웹 관리 패널에 원격 액세스: faq/remote_access_web_admin_panel.md
+      - 공인 IP 확인: tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address.md
+      - Opal에서 Wi-Fi 통화 설정: faq/how_to_make_wifi_calling_work_on_opal.md
+      - 모든 MAC 주소 확인: faq/how_can_i_know_the_lan_wifi_mac.md
+      - 장치 정보 확인: faq/where_to_find_the_device_id_mac_sn.md
+      - LuCI란 무엇인가요: faq/what_is_luci.md
+  - 튜토리얼:
+    - 개요: tutorials/index.md
+    - VPN:
+      - OpenVPN 클라이언트 설정: tutorials/how_to_set_up_openvpn_client.md
+      - OpenVPN 서버 설정: tutorials/how_to_set_up_openvpn_server.md
+      - 나만의 WireGuard 홈 서버 구축: tutorials/build_your_own_wireguard_home_server_with_two_glinet_routers.md
+      - VPN 난독화 설정: tutorials/how_to_set_up_vpn_obfuscation_on_glinet_routers.md
+      - 전용 IP로 NordVPN에 연결: tutorials/how_to_connect_to_nordvpn_with_dedicated_ip_on_glinet_routers.md
+      - 전용 IP로 Surfshark에 연결: tutorials/how_to_connect_to_surfshark_with_dedicated_ip_on_glinet_routers.md
+      - 서버에서 OpenVPN 클라이언트 LAN에 액세스: tutorials/openvpn_server_access_client_lan_side.md
+      - 서버에서 WireGuard 클라이언트 LAN에 액세스: tutorials/wireguard_server_access_to_client_lan_side.md
+      - 클라이언트에서 도메인 이름으로 OpenVPN 서버 LAN에 액세스: tutorials/how_to_access_ovpnserver_lan_via_domain_name.md
+      - 클라이언트에서 도메인 이름으로 WireGuard 서버 LAN에 액세스: tutorials/how_to_access_wgserver_lan_via_domain_name.md
+      - OpenVPN TAP-S2S 활성화: tutorials/how_to_enable_openvpn_tap_s2s_mode_on_glinet_routers.md
+      - VPN 캐스케이딩 활성화: tutorials/how_to_use_vpn_cascading_on_glinet_routers.md
+      - WireGuard로 RDP 연결 보호: tutorials/secure_rdp_with_wireguard.md
+      - WireGuard 서비스 제공업체에서 구성 파일 받기: tutorials/how_to_get_configuration_files_from_wireguard_service_providers.md
+      - OpenVPN 클라이언트의 고정 IP 예약: tutorials/reserve_fixed_IP_for_ovpn_client.md
+      - VPN 클라이언트가 활성화된 상태에서 WAN 액세스 허용: tutorials/how_to_allow_access_to_wan_when_vpn_client_enabled.md
+      - VPN 클라이언트 DNS를 서버의 업스트림 DNS로 라우팅: tutorials/route_vpn_client_dns_to_server_upstream_dns.md
+      - OpenVPN 서버 인증서 업데이트: tutorials/how_to_update_openvpn_server_certificates.md
+      - AdGuard Home DNS가 VPN을 우회하도록 설정: tutorials/how_to_make_adguard_home_dns_bypass_vpn.md
+    - 셀룰러:
+      - SMS: tutorials/sms.md
+      - SMS 전달: tutorials/sms_forwarding.md
+      - 모뎀 로그 수집: tutorials/get_module_logs.md
+      - Quectel 모듈 업그레이드: tutorials/upgrade_quectel_module_software.md
+      - 반송파 집성 상태 확인: tutorials/how_to_check_carrier_aggregation.md
+      - 레저용 차량에서 Spitz AX 설정: tutorials/how_to_set_up_and_use_spitz_ax_gl-x3000_in_your_recreational_vehicle.md
+      - 외장 안테나 설치 또는 교체: tutorials/how_to_install_or_change_antennas.md
+      - 외장 셀룰러 안테나 이해하기: tutorials/understanding_external_cellular_antennas.md
+    - eSIM:
+      - GL.iNet 라우터에서 물리형 eSIM 카드 사용: tutorials/how_to_use_esim_physical_card_with_glinet_routers.md
+      - Android 기기에서 물리형 eSIM 카드 사용: tutorials/how_to_use_the_esim_physical_card_with_android_devices.md
+    - GoodCloud:
+      - 사이트 간 연결: tutorials/goodcloud_site_to_site.md
+      - GoodCloud를 통해 LuCI에 액세스: tutorials/how_to_access_the_luci_interface_via_goodcloud.md
+    - 네트워크:
+      - EAP 네트워크에 연결: tutorials/eap.md
+      - 게스트 네트워크 설정: tutorials/how_to_set_up_a_guest_network.md
+      - Wi-Fi 커버리지, 액세스 포인트 및 송신 출력 이해하기: tutorials/understanding_wifi_coverage_access_points_and_transmit_power.md
+      - 드롭인 게이트웨이 설정: tutorials/how_to_set_up_drop_in_gateway.md
+      - 기본 라우터에서 포트 포워딩 설정: tutorials/how_to_set_up_port_forwarding.md
+      - 듀얼 유선 WAN 연결 구성: tutorials/configure_dual_ethernet_wan.md
+      - USB-C OTG의 개념과 사용 방법: tutorials/what_is_usb-c_otg_and_how_to_share_your_network_via_usb-c_otg.md
+    - 기타:
+      - 클라이언트 기기 차단: tutorials/how_to_block_client_devices.md
+      - 클라이언트 장치에서 고정 IP 수동 설정: tutorials/manually_configure_static_ip.md
+      - 공인 IP 주소가 있는지 확인: tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address.md
+      - 라우터 업그레이드 또는 다운그레이드: tutorials/how_to_upgrade_downgrade_router.md
+      - SSH로 라우터에 로그인: tutorials/ssh_log_in_to_the_router.md
+      - WinSCP로 공유 파일에 액세스: tutorials/winscp_share_file.md
+      - WinSCP로 파일 수정: tutorials/how_to_use_winscp_to_modify_files_on_glinet_routers.md
+      - 게임용 NAT 유형 변경: tutorials/how_to_change_the_nat_type_on_gaming.md
+      - 모바일 앱 로그 확인: tutorials/how_to_retrieve_the_mobile_app_log.md
+      - 도메인 및 IP 필터링 규칙 구성: tutorials/how_to_configure_domain_and_ip_filtering_rules_for_glinet_routers_via_an_online_text_file.md
+      - GoodCloud를 통한 기술 지원: tutorials/technical_support_via_goodcloud.md
   - 인터페이스 가이드:
-      - 관리자 비밀번호: interface_guide/admin_password.md
-      - 시간대: interface_guide/time_zone.md
+    - 개요: interface_guide/index.md
+    - 인터넷 연결:
+      - 인터넷: interface_guide/internet.md
+      - 이더넷: interface_guide/internet_ethernet.md
+      - 리피터: interface_guide/internet_repeater.md
+      - 테더링: interface_guide/internet_tethering.md
+      - 셀룰러: interface_guide/internet_cellular_v4.10.md
+    - DNS:
+      - DNS: interface_guide/dns_v4.11.md
+    - 무선:
+      - 무선: interface_guide/wireless.md
+    - 메시:
+      - 메시: interface_guide/mesh.md
+    - 클라이언트:
+      - 클라이언트: interface_guide/clients.md
+    - 클라우드 서비스:
+      - GL.iNet 계정: interface_guide/glinet_account.md
+      - GoodCloud: interface_guide/cloud.md
+      - GoodPAS: interface_guide/goodpas_4.11.md
+      - AstroWarp: interface_guide/astrowarp.md
+    - VPN:
+      - VPN 대시보드: interface_guide/vpn_dashboard.md
+      - VPN 클라이언트 프로필: interface_guide/vpn_client_profile.md
+      - OpenVPN 클라이언트: interface_guide/openvpn_client.md
+      - OpenVPN 서버: interface_guide/openvpn_server.md
+      - WireGuard 클라이언트: interface_guide/wireguard_client.md
       - WireGuard 서버: interface_guide/wireguard_server.md
-      - Urban Shield VPN 설정: interface_guide/how_to_set_up_urban_shield_vpn_on_glinet_router.md
-      - 네트워크 스토리지: interface_guide/network_storage.md
+      - ExpressVPN 활성화: interface_guide/expressvpn_activation_guide.md
+    - 네트워크:
       - 방화벽: interface_guide/firewall.md
       - 포트 포워딩: interface_guide/port_forwarding.md
+      - Multi-WAN: interface_guide/multi-wan.md
+      - 서브넷: interface_guide/subnet.md
+      - LAN: interface_guide/lan_4.11.md
+      - 게스트 네트워크: interface_guide/guest_network.md
+      - IoT 네트워크: interface_guide/iot_network.md
+      - DNS: interface_guide/dns.md
+      - 이더넷 포트: interface_guide/ethernet_port_v4.10.md
       - IPv6: interface_guide/ipv6.md
-      - 클라이언트: interface_guide/clients.md
+      - MAC 주소: interface_guide/mac_address.md
+      - IGMP 스누핑: interface_guide/igmp_snooping.md
+      - 네트워크 모드: interface_guide/network_mode.md
+      - 드롭인 게이트웨이: interface_guide/drop-in_gateway.md
       - 하드웨어 가속: interface_guide/hardware_acceleration.md
       - 네트워크 가속: interface_guide/network_acceleration.md
-      - 네트워크 모드: interface_guide/network_mode.md
-      - 메시: interface_guide/mesh.md
       - NAT 설정: interface_guide/nat_settings.md
-      - UPnP: interface_guide/upnp.md
-      - IGMP 스누핑: interface_guide/igmp_snooping.md
+    - 트래픽 제어:
       - 네트워크 품질: interface_guide/network_quality.md
       - DPI 엔진: interface_guide/dpi_engine.md
       - 데이터 통계: interface_guide/data_statistics.md
       - 콘텐츠 필터: interface_guide/content_filter.md
       - QoS: interface_guide/qos.md
       - SQM: interface_guide/sqm.md
+      - 자녀 보호 기능 (v4.9): interface_guide/parental_control_v4.9.md
+    - 보안:
+      - 보안 검사: interface_guide/security_scan.md
+      - UPnP: interface_guide/upnp.md
+      - 포트 포워딩: interface_guide/port_forwarding.md
+      - ACL: interface_guide/acl.md
+      - 관리자 액세스: interface_guide/admin_access.md
+      - NAT 모드: interface_guide/nat_settings.md
+    - 애플리케이션:
       - 플러그인: interface_guide/plugins.md
+      - 동적 DNS: interface_guide/ddns.md
+      - 네트워크 스토리지: interface_guide/network_storage.md
+      - AdGuard Home: interface_guide/adguardhome.md
+      - 자녀 보호 기능: interface_guide/parental_control.md
+      - Bark: interface_guide/bark.md
       - Tailscale: interface_guide/tailscale.md
       - ZeroTier: interface_guide/zerotier.md
       - Tor: interface_guide/tor.md
-      - 보안: interface_guide/security.md
-      - ACL: interface_guide/acl.md
-      - 관리자 액세스: interface_guide/admin_access.md
-      - 보안 검사: interface_guide/security_scan.md
-      - AdGuard Home: interface_guide/adguardhome.md
-      - 시스템 개요: interface_guide/system_overview.md
+      - eSIM 관리: interface_guide/esim_management.md
+    - 시스템:
+      - 개요: interface_guide/system_overview.md
+      - 관리자 비밀번호: interface_guide/admin_password.md
       - 업그레이드: interface_guide/upgrade.md
       - 예약 작업: interface_guide/scheduled_tasks.md
       - 디스플레이 관리: interface_guide/display_management.md
       - USB 및 전원: interface_guide/usb_power.md
+      - 시간대: interface_guide/time_zone.md
       - 토글 버튼 설정: interface_guide/toggle_button_settings.md
-      - 로그: interface_guide/log.md
+      - 보안: interface_guide/security.md
       - 펌웨어 초기화: interface_guide/reset_firmware.md
+      - 로그: interface_guide/log.md
       - 고급 설정: interface_guide/advanced_settings.md
-      - UI 언어: interface_guide/ui_languages.md
+      - 언어: interface_guide/ui_languages.md
       - 도움말: interface_guide/help.md
-  - 튜토리얼:
-      - 서버에서 WireGuard 클라이언트 LAN에 액세스: tutorials/wireguard_server_access_to_client_lan_side.md
-      - 공인 IP 주소 확인: tutorials/how_to_check_if_isp_assigns_you_a_public_ip_address.md
-      - 기본 라우터의 포트 포워딩 설정: tutorials/how_to_set_up_port_forwarding.md
-      - OpenVPN TAP-S2S 활성화: tutorials/how_to_enable_openvpn_tap_s2s_mode_on_glinet_routers.md
-      - 도메인 및 IP 필터링 규칙 구성: tutorials/how_to_configure_domain_and_ip_filtering_rules_for_glinet_routers_via_an_online_text_file.md
-      - Wi-Fi 커버리지와 액세스 포인트 및 송신 출력 이해하기: tutorials/understanding_wifi_coverage_access_points_and_transmit_power.md
-      - 라우터 펌웨어 수동 업그레이드 또는 다운그레이드: tutorials/how_to_upgrade_downgrade_router.md
-      - 모바일 앱 로그 확인: tutorials/how_to_retrieve_the_mobile_app_log.md
-      - 클라이언트 기기 차단: tutorials/how_to_block_client_devices.md
+  - 기능 업데이트:
+    - 개요: features_update/index.md
+    - 펌웨어 v4.11: features_update/firmware_v4.11.md
+    - 펌웨어 v4.10: features_update/firmware_v4.10.md
+    - 펌웨어 v4.9: features_update/firmware_v4.9.md
+  - 동영상 라이브러리:
+    - 개요: video_library/index.md
+    - 신제품 소개: video_library/products.md
+    - 개봉 및 초기 설정: video_library/unboxing_first_set_up.md
+    - 동영상 튜토리얼: video_library/tutorials.md
+  - 다운로드:
+    - 개요: https://docs.gl-inet.com/router/en/4/downloads/

@@ -22,11 +22,11 @@ Guiden använder två GL.iNet-routrar som exempel för att visa hur Windows RDP 
 
 3. Tillåt WireGuard-klienten att komma åt serverns LAN.
 
-    Steget kan variera mellan firmwareversioner. Välj firmwareversionen för routern som används som WireGuard-klient nedan.
+    Steget kan variera mellan firmwareversioner. Välj firmwareversionen för routern som används som WireGuard-server nedan.
 
     ??? note "För firmware v4.7 och tidigare"
 
-        Logga in på WireGuard-klienten och gå till **VPN** -> **VPN Dashboard**. Leta reda på **VPN Server** och klicka på kugghjulsikonen till höger.
+        Logga in på WireGuard-servern och gå till **VPN** -> **VPN Dashboard**. Leta reda på **VPN Server** och klicka på kugghjulsikonen till höger.
 
         ![wgserver options1](https://static.gl-inet.com/docs/router/en/4/tutorials/wireguard_rdp/wgserver_options1.png){class="glboxshadow"}
 
@@ -36,7 +36,7 @@ Guiden använder två GL.iNet-routrar som exempel för att visa hur Windows RDP 
 
     ??? note "För firmware v4.8 och senare"
 
-        Logga in på WireGuard-klienten och gå till **VPN** -> **WireGuard Server**. Klicka på **Options** i det övre högra hörnet.
+        Logga in på WireGuard-servern och gå till **VPN** -> **WireGuard Server**. Klicka på **Options** i det övre högra hörnet.
 
         ![wgserver options1](https://static.gl-inet.com/docs/router/en/4/tutorials/wireguard_rdp/wgserver_options1_v4.8.png){class="glboxshadow"}
 

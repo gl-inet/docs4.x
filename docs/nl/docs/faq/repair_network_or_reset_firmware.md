@@ -26,7 +26,7 @@ Bij het herstellen van de fabrieksinstellingen worden alle gebruikersinstellinge
 
 Bekijk de video of volg de stappen hieronder.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/jguDqBWP-Fw" title="YouTube-videospeler" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jguDqBWP-Fw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 - **Methode 1: gebruik de resetknop of de resetopening**
 
@@ -46,7 +46,7 @@ Bekijk de video of volg de stappen hieronder.
 
 The following video demonstrates these methods using the Mudi 7 (GL-E5800). The same steps apply to all touchscreen models.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/3Kx_StIFLqo" title="YouTube-videospeler" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3Kx_StIFLqo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 <small></small>
 
 ---

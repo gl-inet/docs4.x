@@ -2,8 +2,7 @@
   Overrides material/partials/alternate.html so the language selector keeps the
   current page. Links are resolved per page by scripts/alternate_links.py; when
   that context is absent (e.g. 404.html) this falls back to the stock behaviour
-  of linking each language's home page. The local-only Korean pilot points at
-  published sibling sites rather than nonexistent paths on the preview server.
+  of linking each language's home page.
 -#}
 <div class="md-header__option">
   <div class="md-select">
@@ -15,8 +14,7 @@
       <ul class="md-select__list">
         {% for alt in alternate_links | default(config.extra.alternate, true) %}
           <li class="md-select__item">
-            {% set alternate_url = "https://docs.gl-inet.com" ~ alt.link if alt.link.startswith('/router/') else alt.link %}
-            <a href="{{ alternate_url | url }}" hreflang="{{ alt.lang }}" class="md-select__link">
+            <a href="{{ alt.link | url }}" hreflang="{{ alt.lang }}" class="md-select__link">
               {{ alt.name }}
             </a>
           </li>

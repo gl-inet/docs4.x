@@ -1,6 +1,6 @@
 # Via Repeater verbinding maken met een bestaand Wi-Fi-netwerk {#connect-to-the-internet-via-an-existing-wi-fi-by-repeater}
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/7mZtz8u8--E" title="YouTube-videospeler" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7mZtz8u8--E" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 Met Repeater verbind je de router met een bestaand draadloos netwerk, bijvoorbeeld gratis Wi-Fi in een hotel of café.
 

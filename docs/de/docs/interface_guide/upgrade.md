@@ -40,7 +40,9 @@ Wählen Sie die Datei aus oder ziehen Sie sie per Drag-and-drop in den Upload-Be
 
 ![local upgrade uploaded](https://static.gl-inet.com/docs/router/de/4/interface_guide/upgrade/local_upgrade_uploaded.png){class="glboxshadow"}
 
-- **Keep Settings:** Wenn diese Option aktiviert ist, bleiben die aktuellen Einstellungen erhalten, und Sie werden nach Abschluss des Upgrades aufgefordert, alle vom Benutzer installierten Pakete erneut zu installieren. Aktivieren Sie diese Option **NICHT**, wenn Sie die Firmware auf eine ältere Version zurücksetzen.
+- **Keep Settings:** Wenn diese Option aktiviert ist, bleiben Ihre aktuellen Einstellungen erhalten. Aktivieren Sie diese Option **NICHT**, wenn Sie die Firmware auf eine ältere Version zurücksetzen.
+
+    **Hinweis**: Wenn Sie vor dem Upgrade zusätzliche Pakete installiert haben, stellen Sie sicher, dass der Router nach dem Upgrade mit dem Internet verbunden ist. Öffnen Sie dann **APPLICATIONS** -> **Plug-ins**, um den automatischen Download und die Neuinstallation auszulösen.
 
 Klicken Sie auf **Install**, um das Upgrade zu starten.
 

@@ -8,6 +8,26 @@ ROOT = Path(__file__).resolve().parents[2]
 
 
 class ReviewWorkflowTests(unittest.TestCase):
+    def test_review_yaml_has_no_duplicate_mapping_keys(self):
+        node = yaml.compose(
+            (ROOT / '.github/workflows/pr-review.yml').read_text(encoding='utf-8'),
+            Loader=yaml.BaseLoader,
+        )
+
+        def check(current):
+            if isinstance(current, yaml.MappingNode):
+                keys = set()
+                for key, value in current.value:
+                    self.assertNotIn(key.value, keys,
+                                     f'Duplicate YAML key {key.value!r} at line {key.start_mark.line + 1}')
+                    keys.add(key.value)
+                    check(value)
+            elif isinstance(current, yaml.SequenceNode):
+                for item in current.value:
+                    check(item)
+
+        check(node)
+
     def test_trusted_executables_and_policy(self):
         workflow = yaml.load(
             (ROOT / '.github/workflows/pr-review.yml').read_text(encoding='utf-8'),
@@ -29,6 +49,8 @@ class ReviewWorkflowTests(unittest.TestCase):
                 if 'codex_review.py' in command:
                     self.assertIn('python3 -I trusted/scripts/codex_review.py', command)
         action = next(s for s in review['steps'] if s.get('uses', '').startswith('openai/codex-action@'))
+        self.assertEqual(action['with']['model'], 'gpt-6.1-sol')
+        self.assertEqual(action['with']['codex-args'], '["--ephemeral"]')
         self.assertEqual(action['with']['permission-profile'], ':read-only')
         self.assertEqual(action['with']['working-directory'], '${{ github.workspace }}/trusted')
         self.assertEqual(action['with']['prompt-file'],

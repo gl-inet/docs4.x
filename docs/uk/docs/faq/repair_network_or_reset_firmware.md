@@ -26,7 +26,7 @@
 
 Перегляньте відео або виконайте наведені нижче дії.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/jguDqBWP-Fw" title="Відеопрогравач YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/jguDqBWP-Fw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 - **Спосіб 1: скористайтеся кнопкою або отвором скидання**
 
@@ -46,7 +46,7 @@
 
 У відео нижче ці способи показано на Mudi 7 (GL-E5800). Такі самі дії застосовуються до всіх моделей із сенсорним екраном.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/3Kx_StIFLqo" title="Відеопрогравач YouTube" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3Kx_StIFLqo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 <small></small>
 
 ---

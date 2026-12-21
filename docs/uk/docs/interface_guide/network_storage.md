@@ -286,7 +286,7 @@ USB-накопичувач можна підключити безпосеред�
 
     У цьому прикладі використано RaiDrive.
 
-    Натисніть **Add**.
+    Натисніть кнопку **Add** угорі.
 
     ![Налаштування WebDAV у RaiDrive](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/raidrive_add.png){class="glboxshadow"}
 
@@ -306,7 +306,7 @@ USB-накопичувач можна підключити безпосеред�
 
     У цьому прикладі використано FE File Explorer.
 
-    Натисніть кнопку Add.
+    Натисніть кнопку **Add** угорі.
 
     ![Налаштування WebDAV у FE File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_add.png){class="glboxshadow"}
 
@@ -318,29 +318,29 @@ USB-накопичувач можна підключити безпосеред�
 
     ![Налаштування WebDAV у FE File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_webdav_connection_setting.png){class="glboxshadow"}
 
-    Може з’явитися попередження *The following secure server (null) uses an untrusted certificate. Trust this server?*. Воно пов’язане з використанням самопідписаного сертифіката. Підтвердьте довіру до сервера.
+    Може з’явитися попередження *The following secure server (null) uses an untrusted certificate. Trust this server?*. Воно пов’язане з тим, що маршрутизатор використовує самопідписаний сертифікат. Підтвердьте довіру до сервера.
 
 === "Android"
 
     Багато застосунків Android підтримують WebDAV. У цьому прикладі використано [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"}.
 
-    Примітка: Cx File Explorer не підтримує анонімний доступ.
+    **Примітка**: Cx File Explorer не підтримує анонімний доступ.
 
     На головній сторінці натисніть **NETWORK**.
 
-    ![Налаштування підключення у Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="400"}
+    ![Налаштування підключення у Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="380"}
 
     Натисніть **New Location**.
 
-    ![Нове розташування в Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
+    ![Нове розташування в Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="380"}
 
     Натисніть **WebDAV**.
 
-    ![Вибір служби WebDAV у Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
+    ![Вибір служби WebDAV у Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="380"}
 
     Введіть **Host**, **Port**, **Username** і **Password**.
 
-    ![Параметри підключення через WebDAV у Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="350"}
+    ![Параметри підключення через WebDAV у Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/cx_file_explorer_webdav.png){class="glboxshadow" width="380"}
 
 === "iOS"
 
@@ -348,21 +348,21 @@ USB-накопичувач можна підключити безпосеред�
 
     Натисніть кнопку з плюсом у нижньому правому куті.
 
-    ![Налаштування WebDAV у Documents](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="560"}
+    ![Налаштування WebDAV у Documents](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="380"}
 
     Натисніть **Add Connection**.
 
-    ![Налаштування WebDAV у Documents](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="560"}
+    ![Налаштування WebDAV у Documents](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="380"}
 
     Натисніть **WebDAV Server**.
 
-    ![Налаштування WebDAV у Documents](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="560"}
+    ![Налаштування WebDAV у Documents](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="380"}
 
     **Title** — назва з’єднання, **URL** — посилання для доступу, **Login** — ім’я користувача.
 
     Натисніть **Done**, щоб завершити налаштування.
 
-    ![Налаштування WebDAV у Documents](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="560"}
+    ![Налаштування WebDAV у Documents](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="380"}
 
 ## Використання мобільного застосунку {#using-mobile-app}
 

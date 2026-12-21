@@ -19,7 +19,7 @@ GL.iNet 라우터의 최초 설정 방법은 대부분 비슷합니다. 대부�
 
 동영상 가이드를 시청하거나 아래 단계를 따르세요.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/WW8wGk68lEU" title="YouTube 동영상 플레이어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/WW8wGk68lEU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 1. **전원 켜기**
 
@@ -64,10 +64,10 @@ GL.iNet 라우터의 최초 설정 방법은 대부분 비슷합니다. 대부�
 
 4. **인터넷에 연결하기**
 
-    * [이더넷 케이블로 인터넷에 연결](https://docs.gl-inet.com/router/en/4/interface_guide/internet_ethernet/)
-    * [기존 Wi-Fi로 인터넷에 연결](https://docs.gl-inet.com/router/en/4/interface_guide/internet_repeater/)
-    * [USB 테더링으로 인터넷에 연결](https://docs.gl-inet.com/router/en/4/interface_guide/internet_tethering/)
-    * [USB 모뎀으로 인터넷에 연결](https://docs.gl-inet.com/router/en/4/interface_guide/internet_cellular/)
+    * [이더넷 케이블로 인터넷에 연결](../interface_guide/internet_ethernet.md)
+    * [기존 Wi-Fi로 인터넷에 연결](../interface_guide/internet_repeater.md)
+    * [USB 테더링으로 인터넷에 연결](../interface_guide/internet_tethering.md)
+    * [USB 모뎀으로 인터넷에 연결](../interface_guide/internet_cellular.md)
 
 ## Wi-Fi가 없는 모델 {#for-models-that-dont-have-wi-fi}
 
@@ -99,9 +99,9 @@ GL.iNet 라우터의 최초 설정 방법은 대부분 비슷합니다. 대부�
 
 4. **인터넷에 연결하기**
 
-    * [이더넷 케이블로 인터넷에 연결](https://docs.gl-inet.com/router/en/4/interface_guide/internet_ethernet/)
-    * [USB 테더링으로 인터넷에 연결](https://docs.gl-inet.com/router/en/4/interface_guide/internet_tethering/)
-    * [USB 모뎀으로 인터넷에 연결](https://docs.gl-inet.com/router/en/4/interface_guide/internet_cellular/)
+    * [이더넷 케이블로 인터넷에 연결](../interface_guide/internet_ethernet.md)
+    * [USB 테더링으로 인터넷에 연결](../interface_guide/internet_tethering.md)
+    * [USB 모뎀으로 인터넷에 연결](../interface_guide/internet_cellular.md)
 
 ---
 

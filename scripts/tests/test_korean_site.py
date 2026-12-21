@@ -1,0 +1,274 @@
+"""Public Korean site integration, local navigation, media and consent contracts.
+
+Article UI, model and table fidelity belongs to test_translation_fidelity; these
+checks deliberately do not treat translated prose or a rollout inventory as API.
+"""
+from collections import defaultdict
+from html.parser import HTMLParser
+from pathlib import Path
+import posixpath
+import re
+import sys
+import unittest
+from types import SimpleNamespace
+from urllib.parse import unquote, urlsplit
+
+from jinja2 import ChoiceLoader, DictLoader, Environment, FileSystemLoader
+import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import anchors
+import alternate_links
+import i18n_check
+import translation_delta as delta
+import translation_guard as guard
+
+ROOT = Path(__file__).resolve().parents[2]
+KOREAN = ROOT / "docs/ko"
+ENGLISH = ROOT / "docs/en"
+DOWNLOADS = "https://docs.gl-inet.com/router/en/4/downloads/"
+
+
+def config(path):
+    return yaml.safe_load(path.read_text(encoding="utf-8"))
+
+
+def leaves(value):
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, list):
+        for item in value:
+            yield from leaves(item)
+    elif isinstance(value, dict):
+        for item in value.values():
+            yield from leaves(item)
+
+
+class Links(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.hrefs = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            self.hrefs.extend(value for key, value in attrs if key == "href")
+
+
+class Frames(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.frames = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "iframe":
+            self.frames.append(dict(attrs))
+
+
+def section_frames(path):
+    """Group frames by shared explicit heading ID, not translated headings."""
+    result = defaultdict(list)
+    section = None
+    # parse_headings handles the same Markdown heading syntax as anchor checks.
+    lines = path.read_text(encoding="utf-8").splitlines(keepends=True)
+    headings = {heading.index: heading.explicit_id for heading in anchors.parse_headings(lines)}
+    parser = Frames()
+    for index, line in enumerate(lines):
+        if index in headings:
+            section = headings[index]
+        previous = len(parser.frames)
+        parser.feed(line)
+        result[section].extend(parser.frames[previous:])
+    return {key: frames for key, frames in result.items() if frames}
+
+
+class KoreanSiteTests(unittest.TestCase):
+    def test_korean_is_publicly_activated(self):
+        self.assertIn("ko", anchors.LANGS)
+        self.assertIn("ko", delta.DEFAULT_LANGS)
+        self.assertTrue(guard.allowed_path("docs/ko/docs/index.md"))
+        self.assertFalse(guard.allowed_path("docs/ko/docs/downloads/index.md"))
+        for lang in anchors.LANGS:
+            path = ROOT / "docs" / lang / "mkdocs.yml"
+            data = config(path)
+            korean = [a for a in data.get("extra", {}).get("alternate", []) if a["lang"] == "ko"]
+            self.assertEqual(1, len(korean), str(path))
+            self.assertEqual("한국어", korean[0]["name"], str(path))
+            self.assertEqual("/router/ko/4/", korean[0]["link"], str(path))
+            self.assertIn("../../scripts/alternate_links.py", data["hooks"], str(path))
+
+    def test_navigation_and_redirect_targets_are_real_pages(self):
+        data = config(KOREAN / "mkdocs.yml")
+        source = config(ENGLISH / "mkdocs.yml")
+        self.assertEqual("ko", data["theme"]["language"])
+        self.assertEqual("https://docs.gl-inet.com/router/ko/4/", data["site_url"])
+        translated = {path.relative_to(KOREAN / "docs").as_posix()
+                      for path in (KOREAN / "docs").rglob("*.md")}
+        nav_targets = list(leaves(data["nav"]))
+        self.assertEqual([DOWNLOADS], [url for url in nav_targets if urlsplit(url).scheme])
+        self.assertTrue((set(nav_targets) - {DOWNLOADS}).issubset(translated))
+
+        def nav_shape(value):
+            if isinstance(value, str):
+                return DOWNLOADS if value == "downloads/index.md" else value
+            if isinstance(value, list):
+                return [nav_shape(item) for item in value]
+            if isinstance(value, dict):
+                return [nav_shape(item) for item in value.values()]
+            self.fail(f"Unexpected navigation value: {value!r}")
+
+        self.assertEqual(nav_shape(source["nav"]), nav_shape(data["nav"]))
+        def redirects(cfg):
+            return next(p["redirects"]["redirect_maps"] for p in cfg["plugins"]
+                        if isinstance(p, dict) and "redirects" in p)
+        self.assertEqual(redirects(source), redirects(data))
+        for target in redirects(data).values():
+            if not urlsplit(target).scheme:
+                self.assertIn(target.split("#", 1)[0], translated)
+        labels = [label for group in data["nav"] for label in group]
+        self.assertEqual(len(labels), len(set(labels)))
+        search = next(p["search"] for p in data["plugins"] if isinstance(p, dict) and "search" in p)
+        self.assertEqual("ko", search["lang"])
+        self.assertEqual([], i18n_check.check_language_files("ko"))
+        self.assertFalse((KOREAN / "docs/downloads").exists())
+
+    def test_all_translated_page_anchors_are_valid_without_navigation(self):
+        report = anchors.Report()
+        anchors.check_lang("ko", anchors.load_lang("ko"), anchors.load_lang("en"), report)
+        self.assertEqual([], report.errors)
+
+    def assert_local_docs_link(self, rel, url):
+        """Check docs links, without mistaking shared static assets for EN fallback."""
+        parsed = urlsplit(url)
+        path = unquote(parsed.path)
+        if parsed.scheme or parsed.netloc or path.startswith("/"):
+            is_docs_host = parsed.hostname in (None, "docs.gl-inet.com")
+            if is_docs_host and path.startswith("/router/"):
+                if url == DOWNLOADS:
+                    return
+                if re.match(r"^/router/[^/]+/4(?:/|$)", path):
+                    self.fail(f"Use a source-relative Korean documentation link: {rel}: {url}")
+                # Other versions may be intentional external resources (e.g. v3 SSH).
+                source = (ENGLISH / "docs" / rel).read_text(encoding="utf-8")
+                source_urls = {link for pattern in i18n_check.LINK_RES
+                               for link in pattern.findall(source)}
+                self.assertIn(url, source_urls, (rel, url))
+            return
+        if not path:
+            return
+        resolved = posixpath.normpath(posixpath.join(posixpath.dirname(rel), path))
+        self.assertFalse(resolved.startswith("../"), (rel, url))
+        candidate = KOREAN / "docs" / resolved
+        if candidate.is_file():
+            return
+        self.assertTrue((candidate / "index.md").is_file()
+                        or (not candidate.suffix and candidate.with_suffix(".md").is_file()),
+                        (rel, url))
+
+    def test_all_korean_documentation_links_use_existing_local_targets(self):
+        for path in (KOREAN / "docs").rglob("*.md"):
+            rel = path.relative_to(KOREAN / "docs").as_posix()
+            text = path.read_text(encoding="utf-8")
+            for pattern in i18n_check.LINK_RES:
+                for url in pattern.findall(text):
+                    with self.subTest(page=rel, url=url):
+                        self.assert_local_docs_link(rel, url)
+
+    def test_valid_cross_article_links_are_allowed_but_missing_targets_fail(self):
+        # These used to be forbidden solely because a rollout batch was a leaf.
+        self.assert_local_docs_link("interface_guide/qos.md", "../faq/first_time_setup.md")
+        self.assert_local_docs_link("interface_guide/data_statistics.md", "time_zone.md")
+        self.assert_local_docs_link("index.md", DOWNLOADS)
+        self.assert_local_docs_link("index.md", "https://static.gl-inet.com/docs/router/en/4/image.png")
+        for url in ("missing-link-regression.md", "network_mode.does-not-exist", "../../outside.md",
+                    "https://docs.gl-inet.com/router/en/4/faq/first_time_setup/"):
+            with self.subTest(url=url), self.assertRaises(AssertionError):
+                self.assert_local_docs_link("interface_guide/qos.md", url)
+
+    def test_home_links_have_local_targets(self):
+        html = Links()
+        html.feed((KOREAN / "overrides/home.html").read_text(encoding="utf-8"))
+        self.assertIn(DOWNLOADS, html.hrefs)
+        for url in html.hrefs:
+            if not url.startswith(("{{", "{%")):
+                self.assert_local_docs_link("index.md", url)
+
+    def test_iframe_attributes_match_source_by_shared_section(self):
+        frame_count = 0
+        for path in (KOREAN / "docs").rglob("*.md"):
+            rel = path.relative_to(KOREAN / "docs")
+            source = section_frames(ENGLISH / "docs" / rel)
+            target = section_frames(path)
+            self.assertEqual(source.keys(), target.keys(), str(rel))
+            for section, frames in source.items():
+                self.assertEqual(len(frames), len(target[section]), (str(rel), section))
+                frame_count += len(frames)
+                for original, translated in zip(frames, target[section]):
+                    original, translated = dict(original), dict(translated)
+                    title = translated.pop("title", None)
+                    if "title" in original:
+                        original.pop("title")
+                        # Keep a meaningful frame label without forcing Korean:
+                        # generic YouTube labels intentionally remain English.
+                        self.assertTrue(title and title.strip(), (str(rel), section))
+                    else:
+                        self.assertIsNone(title, (str(rel), section))
+                    self.assertEqual(original, translated, (str(rel), section))
+        self.assertGreater(frame_count, 0)
+
+    def selector(self):
+        env = Environment(loader=ChoiceLoader([
+            FileSystemLoader(str(KOREAN / "overrides")),
+            DictLoader({".icons/material/translate.svg": "<svg></svg>"}),
+        ]))
+        env.filters["url"] = lambda value: value
+        data = config(KOREAN / "mkdocs.yml")
+        data["theme"]["icon"] = {}
+        return env.get_template("partials/alternate.html"), data
+
+    def test_language_selector_renders_real_hook_same_page_and_missing_page_fallback(self):
+        template, data = self.selector()
+        context = {"config": data, "lang": SimpleNamespace(t=lambda value: value)}
+        for rel, page_url in (("index.md", ""), ("faq/first_time_setup.md", "faq/first_time_setup/"),
+                              ("missing-selector-regression.md", "missing-selector-regression/")):
+            page = SimpleNamespace(file=SimpleNamespace(src_path=rel), url=page_url)
+            hooked = alternate_links.on_page_context(dict(context), page,
+                {**data, "docs_dir": str(KOREAN / "docs")}, None)
+            html = Links()
+            html.feed(template.render(**hooked))
+            expected = []
+            for alt in data["extra"]["alternate"]:
+                lang = alt["lang"]
+                suffix = page_url if (ROOT / "docs" / lang / "docs" / rel).is_file() else ""
+                expected.append(alt["link"] + suffix)
+            self.assertEqual(expected, html.hrefs)
+            if rel == "missing-selector-regression.md":
+                self.assertEqual([alt["link"] for alt in data["extra"]["alternate"]], html.hrefs)
+            self.assertTrue(all(url.startswith("/router/") for url in html.hrefs))
+        # The actual 404 context has no hook-generated alternate_links.
+        html = Links()
+        html.feed(template.render(**context))
+        self.assertEqual([alt["link"] for alt in data["extra"]["alternate"]], html.hrefs)
+        # Absolute resolved links must not receive another origin or path prefix.
+        absolute = "https://docs.gl-inet.com/router/en/4/faq/first_time_setup/"
+        html = Links()
+        html.feed(template.render(**context, alternate_links=[
+            {"name": "English", "lang": "en", "link": absolute}]))
+        self.assertEqual([absolute], html.hrefs)
+
+    def test_analytics_and_consent_behavior_remain_source_equivalent(self):
+        # Analytics is shared executable behavior; CSS and Korean prose are not.
+        self.assertEqual((ENGLISH / "docs/javascripts/analytics.js").read_bytes(),
+                         (KOREAN / "docs/javascripts/analytics.js").read_bytes())
+        en = (ENGLISH / "docs/javascripts/cookieconsent.js").read_text(encoding="utf-8")
+        ko = (KOREAN / "docs/javascripts/cookieconsent.js").read_text(encoding="utf-8")
+        self.assertEqual(en[:en.index("    language:")], ko[:ko.index("    language:")])
+        self.assertEqual([line.rstrip() for line in en[en.index("    onConsent:"):].splitlines()],
+                         [line.rstrip() for line in ko[ko.index("    onConsent:"):].splitlines()])
+        categories = lambda text: re.findall(r"linkedCategory:\s*'([^']+)'", text)
+        self.assertEqual(categories(en), categories(ko))
+        self.assertEqual({"necessary", "analytics", "chat", "marketing"}, set(categories(ko)))
+        self.assertIn("default: 'ko'", ko)
+
+
+if __name__ == "__main__":
+    unittest.main()

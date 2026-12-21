@@ -24,4 +24,8 @@ Input your user name and password, then click save and login, the shared folder 
 
 ---
 
+Related Articles:
+
+- [Network Storage](../interface_guide/network_storage.md)
+
 Still have questions? Visit our [Community Forum](https://forum.gl-inet.com){target="_blank"} or [Contact us](https://www.gl-inet.com/contacts/){target="_blank"}.

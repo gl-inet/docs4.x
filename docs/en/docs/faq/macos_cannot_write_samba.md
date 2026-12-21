@@ -71,4 +71,8 @@ Try solving this issue by the following methods.
 
 ---
 
+Related Articles:
+
+- [Network Storage](../interface_guide/network_storage.md)
+
 Still have questions? Visit our [Community Forum](https://forum.gl-inet.com){target="_blank"} or [Contact us](https://www.gl-inet.com/contacts/){target="_blank"}.

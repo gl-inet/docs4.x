@@ -27,7 +27,7 @@ Select the appropriate steps based on your device model.
 2. Download the cfg configuration file and adjust the buffer size.
 
     ```
-    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/4G_5G_2.cfg
+    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/Qaul_default.cfg
     ```
 
     ```
@@ -37,7 +37,7 @@ Select the appropriate steps based on your device model.
 3. Run the following command to start modem log capture. Replace `/tmp/mountd/disk1_part1` with the actual mount path of your USB flash disk.
 
     ```
-    diag_mdlog -u -i -f /etc/4G_5G_2.cfg -o /tmp/mountd/disk1_part1/diag_$(date +%Y%m%d%H%M) & 
+    diag_mdlog -u -i -f /etc/Qaul_default.cfg -o /tmp/mountd/disk1_part1/diag_$(date +%Y%m%d%H%M) & 
     ```
 
 4. Reboot the modem. Replace `<sim_slot>` with the number of the currently active SIM card slot (`1` or `2`).

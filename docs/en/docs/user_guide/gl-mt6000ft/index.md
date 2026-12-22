@@ -286,7 +286,7 @@ On the left side of the web Admin Panel, go to **SECURITY**.
 
 === "Security Scan"
 
-    The Security Scan performs a security check on your router. It evaluates your router's security settings and produces a security score, alongside risk alerts and optimization suggestions. You can adjust your configurations based on the scan results to enhance router's security.
+    The Security Scan performs a security check on your router. It evaluates your router's security settings and produces a security score, alongside risk alerts and optimization suggestions. You can adjust your configurations based on the scan results to enhance your router's security.
 
     Please refer to [Security Scan](../../interface_guide/security_scan.md) for details.
 

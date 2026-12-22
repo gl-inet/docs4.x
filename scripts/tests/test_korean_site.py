@@ -10,6 +10,7 @@ import posixpath
 import re
 import sys
 import unittest
+from unittest.mock import patch
 from types import SimpleNamespace
 from urllib.parse import unquote, urlsplit
 
@@ -133,8 +134,38 @@ class KoreanSiteTests(unittest.TestCase):
 
     def test_all_translated_page_anchors_are_valid_without_navigation(self):
         report = anchors.Report()
-        anchors.check_lang("ko", anchors.load_lang("ko"), anchors.load_lang("en"), report)
+        # Validate Korean headings and links independently of translation backlog.
+        # Source parity for edited translations belongs to precommit.py/i18n_check.py.
+        anchors.check_lang("ko", anchors.load_lang("ko"), {}, report)
         self.assertEqual([], report.errors)
+
+    def test_anchor_validation_allows_english_headings_to_advance(self):
+        rel = "tutorials/example.md"
+        korean = anchors.load_page("ko", KOREAN / "docs" / rel,
+            "# 예시 {#example}\n\n[이전 단계](#old-steps)\n\n## 단계 {#old-steps}\n")
+        english = anchors.load_page("en", ENGLISH / "docs" / rel,
+            "# Example {#example}\n\n## Access steps {#access-steps}\n\n## Internet {#internet}\n")
+        pages = {"ko": {rel: korean}, "en": {rel: english}}
+        with patch.object(anchors, "load_lang", side_effect=pages.__getitem__):
+            self.test_all_translated_page_anchors_are_valid_without_navigation()
+
+    def test_anchor_validation_still_rejects_invalid_local_anchors(self):
+        cases = (
+            ("# 예시\n", "heading has no explicit ID"),
+            ("# 예시 {#Example}\n", "ID is not lowercase ASCII kebab-case"),
+            ("# 예시 {#example}\n\n## 중복 {#example}\n", "duplicate ID"),
+            ("# 예시 {#example}\n\n[링크](#missing)\n", "broken anchor link"),
+            ("# 예시 {#example}\n\n[링크](target.md#missing)\n", "broken anchor link"),
+        )
+        target = anchors.load_page("ko", KOREAN / "docs/target.md",
+            "# 대상 {#target}\n")
+        for text, error in cases:
+            with self.subTest(error=error, text=text):
+                page = anchors.load_page("ko", KOREAN / "docs/example.md", text)
+                with patch.object(anchors, "load_lang",
+                        return_value={page.rel: page, target.rel: target}):
+                    with self.assertRaisesRegex(AssertionError, error):
+                        self.test_all_translated_page_anchors_are_valid_without_navigation()
 
     def assert_local_docs_link(self, rel, url):
         """Check docs links, without mistaking shared static assets for EN fallback."""

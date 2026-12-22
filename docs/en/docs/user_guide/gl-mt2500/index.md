@@ -82,7 +82,7 @@ The following sections describe each menu in the left navigation bar of the Brum
 
 On the left side of the web Admin Panel, go to **INTERNET**.
 
-This page displays your router's internet connection status, Wi-Fi status, and the number of connected devices. It also allows you to configure up to three internet access methods: Ethernet, Tethering, and Cellular, depending on your router model. You can use the Setup Wizard to guide you through configuring internet access.
+This page displays your router's internet connection status and the number of connected devices. It also allows you to configure up to three internet access methods: Ethernet, Tethering, and Cellular, depending on your router model. You can use the Setup Wizard to guide you through configuring internet access.
 
 To set up Internet, refer to [Internet](../../interface_guide/internet.md).
 

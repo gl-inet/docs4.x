@@ -149,6 +149,8 @@ On the left side of the web Admin Panel, go to **CLOUD SERVICES**.
 
     GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} provides an easy and simple way to remotely access and manage GL.iNet routers. 
 
+    To set up GoodCloud, refer to [GoodCloud](../../interface_guide/cloud.md).
+
 === "GoodPAS"
 
     GoodPAS is an advanced networking feature designed for seamless remote access and device management. Built specifically for GL.iNet router integration, GoodPAS employs the AmneziaWG protocol with built-in traffic obfuscation to ensure secure and stable connections. GoodPAS lets you access your home network remotely. When your home router serves as the GoodPAS exit node, Internet traffic sent through GoodPAS uses that router's WAN public IP address.

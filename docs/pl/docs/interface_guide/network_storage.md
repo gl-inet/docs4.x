@@ -2,23 +2,23 @@
 
 ## Wprowadzenie {#introduction}
 
-Magazyn sieciowy umożliwia bezprzewodowe udostępnianie plików między urządzeniami poprzez podłączenie dysku USB lub karty SD do routera. Router przekształca urządzenie pamięci masowej w udostępniony dysk sieciowy, dostępny dla wszystkich urządzeń połączonych przez Wi-Fi.
+Magazyn sieciowy umożliwia udostępnianie plików z dysku USB lub karty microSD podłączonej do routera. Urządzenia w sieci mogą uzyskiwać dostęp do udostępnionych folderów za pomocą obsługiwanego protokołu udostępniania plików, zgodnie ze skonfigurowanymi uprawnieniami dostępu.
 
-Niektóre modele GL.iNet mają gniazda kart MicroSD(TF), inne zaś porty USB obsługujące pamięci USB i przenośne dyski zewnętrzne. Możesz skonfigurować Samba, WebDAV i DLNA dla tych urządzeń pamięci masowej, które obsługują popularne formaty, takie jak NTFS, FAT32 i EXT4.
+W zależności od modelu routery GL.iNet mają gniazdo karty microSD (TF), port USB do podłączania pamięci USB i przenośnych zewnętrznych dysków twardych lub oba te złącza. Pliki można udostępniać przez Samba, WebDAV lub DLNA, w zależności od usług obsługiwanych przez dany model. Obsługiwane systemy plików obejmują NTFS, FAT32 i ext4.
 
 !!! Note 
 
-    1. Pobór energii przez dysk twardy USB jest dość duży. Używaj go z zewnętrznym zasilaczem, w przeciwnym razie może to spowodować nieprawidłowe działanie.
+    1. Dyski twarde USB mogą wymagać więcej energii, niż może dostarczyć port USB routera. Użyj zewnętrznego zasilacza, jeśli dysk tego wymaga.
 
-    2. Niektóre modele mają port USB lub gniazdo MicroSD, ale ograniczoną przestrzeń pamięci masowej i nie obsługują magazynu sieciowego.
+    2. Niektóre modele mają port USB, ale nie obsługują magazynu sieciowego z powodu ograniczonej pojemności wewnętrznej pamięci flash.
 
-    3. Panel administratora umożliwia tylko zarządzanie folderami udostępnionymi. Do zarządzania plikami na urządzeniu pamięci masowej użyj [aplikacji mobilnej](https://www.gl-inet.com/app/#download-app-glinet){target="_blank"}.
+    3. Panel administratora WWW umożliwia konfigurowanie udostępnionych folderów, ale nie zarządzanie plikami. Do zarządzania plikami na urządzeniu pamięci masowej użyj zgodnego klienta opisanego poniżej lub [aplikacji mobilnej](https://www.gl-inet.com/app/#download-app-glinet){target="_blank"}.
 
 ## Obsługiwane modele {#supported-models}
 
-Zazwyczaj modele z portami USB lub gniazdami MicroSD(TF) obsługują magazyn sieciowy (tj. udostępnianie plików).
+Poniższa tabela zawiera modele obsługujące magazyn sieciowy oraz usługi dostępne w każdym z nich.
 
-W przypadku urządzeń z pamięcią flash o pojemności 32 MB lub mniejszej funkcja magazynu sieciowego nie jest jeszcze obsługiwana.
+Magazyn sieciowy nie jest obsługiwany w modelach z wewnętrzną pamięcią flash o pojemności 32 MB lub mniejszej.
 
 | Model routera                          | Samba | WebDAV | DLNA | Port USB | Karta MicroSD |
 | :------------------------------------- | :---: | :---: | :---: | :------: | :----------: |
@@ -48,15 +48,15 @@ W przypadku urządzeń z pamięcią flash o pojemności 32 MB lub mniejszej funk
 
 ## Podłączanie urządzenia pamięci masowej {#connect-storage-device}
 
-W przypadku karty TF najpierw wyłącz router, włóż kartę TF, a następnie uruchom router ponownie.
+Aby włożyć kartę microSD (TF), wyłącz router, włóż kartę, a następnie ponownie włącz router.
 
-W przypadku pamięci USB możesz ją bezpośrednio podłączyć do portu USB. W przypadku przenośnego dysku zewnętrznego, jeśli masz oddzielny zasilacz, podłącz go do zasilacza.
+Podłącz dysk USB do portu USB routera. Jeśli dysk wymaga zewnętrznego zasilacza, podłącz również zasilacz.
 
 Zaloguj się do panelu administratora routera i przejdź do **APPLICATIONS** -> **Network Storage**.
 
 ![network storage](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/network_storage_init.png){class="glboxshadow"}
 
-Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się jak poniżej.
+Gdy router wykryje urządzenie pamięci masowej, na stronie pojawią się jego szczegóły, jak pokazano poniżej.
 
 ![network storage, disk found](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/disk_found.png){class="glboxshadow"}
 
@@ -67,37 +67,37 @@ Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się 
     ![enable samba](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba1.png){class="glboxshadow"}
 
 
-    * Allow Access Samba from WAN: Włącz, jeśli chcesz, aby urządzenia nadrzędne miały dostęp do Samba.
+    * **Allow Access Samba from WAN**: Włącz tę opcję, aby umożliwić urządzeniom w sieci po stronie WAN routera dostęp do usługi Samba.
 
-2. Kliknij **Quick Setup Share**, aby ustawić łącze udostępniania.
+2. Kliknij **Quick Setup Share**, aby skonfigurować udostępniony folder.
 
     ![samba quick setup share](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba2.png){class="glboxshadow"}
 
-3. Dodaj użytkownika i kliknij **Next**. Ten krok zostanie pominięty, jeśli masz już konto.
+3. Dodaj użytkownika i kliknij **Next**. Ten krok jest pomijany, jeśli istnieje już konto użytkownika do udostępniania plików.
 
     ![samba quick setup share, add a user](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba3.png){class="glboxshadow"}
 
-4. Kliknij ikonę trójkąta, aby wyświetlić wszystkie foldery. Wybierz folder do udostępnienia lub kliknij nazwę dysku (disk1_part1), jeśli chcesz udostępnić cały dysk. Następnie kliknij **Next**.
+4. Kliknij ikonę trójkąta, aby rozwinąć listę folderów. Wybierz folder do udostępnienia, a następnie kliknij **Next**. Aby udostępnić wszystkie foldery w danej pozycji pamięci masowej, wybierz jej nazwę (na przykład `disk1_part1`).
 
     ![samba quick setup share, add shared folder](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba4.png){class="glboxshadow"}
 
 5. Skonfiguruj folder udostępniony.
 
-    Ze względów bezpieczeństwa nie zaleca się włączania opcji **Anonymous Access**.
+    Ze względów bezpieczeństwa pozostaw opcję **Anonymous Access** wyłączoną.
 
-    Użytkownik utworzony w poprzednim kroku zostanie domyślnie dodany do grupy **Read-Only User**. Jeśli chcesz, aby ten użytkownik mógł zapisywać lub usuwać pliki, usuń go z grupy Read-Only User i dodaj do grupy **Read-Write User**, a następnie kliknij **Apply**.
+    Nowy użytkownik jest domyślnie dodawany do **Read-Only User**. Aby umożliwić mu modyfikowanie lub usuwanie plików, usuń go z **Read-Only User** i dodaj do **Read-Write User**. Kliknij **Apply**, aby zapisać ustawienia.
 
     ![samba quick setup share, shared folder settings](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba5.png){class="glboxshadow"}
 
-6. Uzyskaj łącze dostępu do folderu.
+6. Skopiuj łącze dostępu do folderu.
 
-    Na stronie zostanie wyświetlone łącze dla systemów Windows i Unix-like. Systemy Unix-like obejmują Android, iOS, macOS, Ubuntu itp.
+    Strona wyświetla łącza dostępu dla systemu Windows oraz systemów uniksopodobnych, w tym macOS, Linux, Android i iOS.
     
-    Teraz możesz uzyskać dostęp do udostępnionego folderu za pośrednictwem usługi Samba za pomocą tych łączy. Kliknij [tutaj](#samba-client), aby uzyskać szczegóły.
+    Użyj odpowiedniego łącza, aby uzyskać dostęp do udostępnionego folderu. Instrukcje znajdziesz w sekcji [Klient Samba](#samba-client).
 
     ![samba quick setup share, folder access link](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba6.png){class="glboxshadow"}
 
-    **Uwaga:** Jeśli włączysz opcję **Allow Access Samba from WAN** i uzyskasz dostęp do folderu udostępnionego z sieci nadrzędnej, zastąp adres IP routera (domyślnie 192.168.8.1) w łączu dostępu adresem IP WAN routera, który znajdziesz na stronie INTERNET w panelu administratora.
+    **Uwaga:** Jeśli opcja **Allow Access Samba from WAN** jest włączona i uzyskujesz dostęp do udostępnionego folderu z sieci po stronie WAN routera, zastąp adres IP LAN w łączu dostępu (domyślnie 192.168.8.1) adresem IP WAN routera, wyświetlanym na stronie **INTERNET** w panelu administratora WWW.
 
 ---
 
@@ -107,42 +107,42 @@ Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się 
 
     ![enable webdav](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav1.png){class="glboxshadow"}
 
-    * Allow Access WebDAV from WAN: Włącz, jeśli chcesz, aby urządzenia nadrzędne miały dostęp do WebDAV.
+    * **Allow Access WebDAV from WAN**: Włącz tę opcję, aby umożliwić urządzeniom w sieci po stronie WAN routera dostęp do usługi WebDAV.
 
-    * WebDAV Protocol: **HTTP** jest nieszyfrowany; używaj go na własne ryzyko. **HTTPS** jest szyfrowany i używa certyfikatu z podpisem własnym.
+    * **WebDAV Protocol**: **HTTP** nie szyfruje ruchu. **HTTPS** szyfruje ruch i używa certyfikatu z podpisem własnym.
 
-    * WebDAV Port: Nie ma potrzeby modyfikowania numeru portu, chyba że wystąpi konflikt. Zalecany zakres numerów portów to 1024–65535.
+    * **WebDAV Port**: Zachowaj domyślny port, chyba że koliduje z inną usługą. Jeśli go zmienisz, użyj portu z zalecanego zakresu 1024–65535.
 
 
-2. Kliknij **Quick Setup Share**, aby ustawić łącze udostępniania.
+2. Kliknij **Quick Setup Share**, aby skonfigurować udostępniony folder.
 
     ![Szybka konfiguracja udostępniania przez WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav2.png){class="glboxshadow"}
 
-3. Dodaj użytkownika i kliknij **Next**. Ten krok zostanie pominięty, jeśli masz już konto.
+3. Dodaj użytkownika i kliknij **Next**. Ten krok jest pomijany, jeśli istnieje już konto użytkownika do udostępniania plików.
 
     ![webdav quick setup share, add a user](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav3.png){class="glboxshadow"}
 
-4. Kliknij ikonę trójkąta, aby wyświetlić wszystkie foldery. Wybierz folder do udostępnienia lub kliknij nazwę dysku (disk1_part1), aby udostępnić cały dysk. Następnie kliknij **Next**.
+4. Kliknij ikonę trójkąta, aby rozwinąć listę folderów. Wybierz folder do udostępnienia, a następnie kliknij **Next**. Aby udostępnić wszystkie foldery w danej pozycji pamięci masowej, wybierz jej nazwę (na przykład `disk1_part1`).
 
     ![webdav quick setup share, add shared folder](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav4.png){class="glboxshadow"}
 
 5. Skonfiguruj folder udostępniony.
 
-    Ze względów bezpieczeństwa nie zaleca się włączania opcji **Anonymous Access**.
+    Ze względów bezpieczeństwa pozostaw opcję **Anonymous Access** wyłączoną.
 
-    Użytkownik utworzony w poprzednim kroku zostanie domyślnie dodany do grupy **Read-Only User**. Jeśli chcesz, aby ten użytkownik mógł zapisywać lub usuwać pliki, usuń go z grupy Read-Only User i dodaj do grupy **Read-Write User**, a następnie kliknij **Apply**.
+    Nowy użytkownik jest domyślnie dodawany do **Read-Only User**. Aby umożliwić mu modyfikowanie lub usuwanie plików, usuń go z **Read-Only User** i dodaj do **Read-Write User**. Kliknij **Apply**, aby zapisać ustawienia.
 
     ![webdav quick setup share, shared folder settings](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav5.png){class="glboxshadow"}
 
-6. Uzyskaj łącze dostępu do folderu.
+6. Skopiuj łącze dostępu do folderu.
 
-    Na stronie zostanie wyświetlone łącze dla systemów Windows i Unix-like. Systemy Unix-like obejmują Android, iOS, macOS, Ubuntu itp.
+    Strona wyświetla łącza dostępu dla systemu Windows oraz systemów uniksopodobnych, w tym macOS, Linux, Android i iOS.
     
-    Teraz możesz uzyskać dostęp do udostępnionego folderu za pośrednictwem usługi WebDAV za pomocą tych łączy. Kliknij [tutaj](#webdav-client), aby uzyskać szczegóły.
+    Użyj odpowiedniego łącza, aby uzyskać dostęp do udostępnionego folderu. Instrukcje znajdziesz w sekcji [Klient WebDAV](#webdav-client).
 
     ![webdav quick setup share, folder access link](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav6.png){class="glboxshadow"}
 
-    **Uwaga:** Jeśli włączysz opcję **Allow Access WebDAV from WAN** i uzyskasz dostęp do folderu udostępnionego z sieci nadrzędnej, zastąp adres IP routera (domyślnie 192.168.8.1) w łączu dostępu adresem IP WAN routera, który znajdziesz na stronie INTERNET w panelu administratora.
+    **Uwaga:** Jeśli opcja **Allow Access WebDAV from WAN** jest włączona i uzyskujesz dostęp do udostępnionego folderu z sieci po stronie WAN routera, zastąp adres IP LAN w łączu dostępu (domyślnie 192.168.8.1) adresem IP WAN routera, wyświetlanym na stronie **INTERNET** w panelu administratora WWW.
 
 ---
 
@@ -152,11 +152,11 @@ Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się 
 
     ![enable dlna](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/dlna1.png){class="glboxshadow"}
 
-2. W razie potrzeby zmień **Share Path** po prawej stronie.
+2. W razie potrzeby zmień **Share Path**.
 
     ![dlna share path](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/dlna2.png){class="glboxshadow"}
 
-3. Podłącz telewizor Smart TV do routera. Serwer DLNA zostanie wykryty automatycznie.
+3. Podłącz telewizor Smart TV zgodny z DLNA do sieci routera, a następnie użyj odtwarzacza multimedialnego telewizora, aby znaleźć serwer DLNA.
 
 ---
 
@@ -164,7 +164,7 @@ Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się 
 
 === "Windows"
 
-    Poniżej przedstawiono przykład dla systemu Windows 11, który ma również zastosowanie do systemu Windows 10.
+    Poniższy przykład dotyczy systemu Windows 11. Kroki są podobne w systemie Windows 10, choć opcje menu mogą się różnić.
 
     Otwórz Eksplorator plików i kliknij prawym przyciskiem myszy **Ten komputer** (w lewym panelu). Z wyświetlonego menu kontekstowego wybierz **Pokaż więcej opcji** -> **Dodaj lokalizację sieciową**.
 
@@ -174,11 +174,11 @@ Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się 
 
     ![windows 11 add network location](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/windows11_add_network_location_2.png){class="glboxshadow"}
 
-    Wprowadź łącze dostępu do Samba. Następnie kliknij **Dalej**.
+    Wprowadź łącze dostępu dla systemu Windows wyświetlone w ustawieniach Samba, a następnie kliknij **Next**.
 
     ![windows 11 add network location](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/windows11_add_network_location_3.png){class="glboxshadow"}
 
-    Nadaj nazwę tej lokalizacji. Kliknij **Dalej**.
+    Wprowadź nazwę tej lokalizacji sieciowej, a następnie kliknij **Next**.
 
     ![windows 11 add network location](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/windows11_add_network_location_4.png){class="glboxshadow"}
 
@@ -186,41 +186,41 @@ Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się 
 
     ![windows 11 add network location](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/windows11_add_network_location_5.png){class="glboxshadow"}
 
-    Jeśli wymagana jest nazwa użytkownika i hasło, zostaniesz poproszony o ich podanie. Następnie kliknij **OK**.
+    Jeśli pojawi się monit, wprowadź nazwę użytkownika i hasło do udostępniania plików, a następnie kliknij **OK**.
 
     ![windows 11 add network location](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/windows11_add_network_location_6.png){class="glboxshadow"}
 
 === "macOS"
 
-    Dostęp do Samba możliwy jest przez Findera.
+    Użyj Findera, aby uzyskać dostęp do udostępnionego folderu przez SMB.
 
-    Otwórz Findera i kliknij Idź -> Połącz z serwerem w menu. Skopiuj i wklej łącze dostępu do Samba.
+    Otwórz Findera i wybierz **Go** -> **Connect to Server** z paska menu. Wklej łącze dostępu dla systemów uniksopodobnych wyświetlone w ustawieniach Samba.
 
     ![network storage, mac os finder connect to server](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/finder_connect_to_server.png){class="glboxshadow"}
 
-    System poprosi o podanie nazwy użytkownika i hasła; nazwa użytkownika pochodzi z ustawień **Shared Folder Settings**.
+    Gdy pojawi się monit, wprowadź nazwę użytkownika i hasło utworzone podczas konfiguracji udostępnionego folderu.
     
-    Jeśli skonfigurowałeś dostęp anonimowy, wybierz opcję **Guest** na poniższym zrzucie ekranu.
+    Jeśli opcja **Anonymous Access** jest włączona, wybierz zamiast tego **Guest**.
 
     ![network storage, mac os finder connect to server username password](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/finder_username_password.png){class="glboxshadow"}
 
-    Kliknij **Continue** – Samba pojawi się na pasku bocznym Findera.
+    Kliknij **Continue**. Połączony serwer pojawi się na pasku bocznym Findera.
 
     ![network storage, mac os finder samba connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/finder_samba_connected.png){class="glboxshadow"}
 
 === "Android"
 
-    Istnieje wiele aplikacji Android obsługujących Samba; poniżej przedstawiono przykład z użyciem [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"}.
+    Wiele aplikacji na Androida obsługuje udostępnianie plików SMB. Poniższy przykład wykorzystuje [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"}.
 
-    Na stronie głównej kliknij **NETWORK**.
+    Na ekranie głównym stuknij **NETWORK**.
 
     ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="400"}
 
-    Kliknij **New Location**.
+    Stuknij **New Location**.
     
     ![Nowa lokalizacja w Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
 
-    Kliknij **SMB**.
+    Stuknij **SMB**.
 
     ![Wybór usługi SMB w Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
@@ -230,53 +230,53 @@ Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się 
 
 === "iOS"
 
-    Aplikacja iOS [Files](https://apps.apple.com/us/app/files/id1232058109){target="_blank"} obsługuje Samba; możesz też użyć innych aplikacji, np. [Documents](https://apps.apple.com/us/app/documents-file-reader-browser/id364901807){target="_blank"}.
+    Aplikacja iOS [Files](https://apps.apple.com/us/app/files/id1232058109){target="_blank"} obsługuje udostępnianie plików SMB. Możesz też użyć innych aplikacji, takich jak [Documents](https://apps.apple.com/us/app/documents-file-reader-browser/id364901807){target="_blank"}.
 
-    W następnej sekcji opisano, jak połączyć się z Samba za pomocą aplikacji **Files** i **Documents**.
+    Poniższe przykłady pokazują, jak uzyskać dostęp do udostępnionego folderu za pomocą każdej z aplikacji.
 
     - Przewodnik połączenia z serwerem Samba za pomocą aplikacji [Files](https://apps.apple.com/us/app/files/id1232058109){target="_blank"}.
 
-        Otwórz aplikację **Files**. Jest ona zainstalowana domyślnie, więc powinna być widoczna na ekranie głównym. Ponieważ Files jest teraz aplikacją usuwalną, może być konieczne jej ponowne zainstalowanie z App Store, jeśli nie jest widoczna.
+        Otwórz aplikację **Files**. Jeśli została wcześniej usunięta, zainstaluj ją ponownie z App Store.
 
         ![search files on iphone](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/ios15-iphone-12-pro-home-screen-search-files.jpg){class="glboxshadow" width="300"}
 
-        Upewnij się, że jesteś na karcie **Browse** na dole ekranu. Stuknij ikonę „…" (trzy kropki) w prawym górnym rogu, aby wyświetlić menu kontekstowe aplikacji.
+        Stuknij kartę **Browse** u dołu ekranu, a następnie przycisk **More** (trzy kropki) w prawym górnym rogu.
         
         ![ios files set up SMB](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/ios_files_smb_1.png){class="glboxshadow" width="560"}
 
-        Stuknij opcję **Connect to Server** przy górze menu. Na następnym ekranie wprowadź adres URL połączenia z serwerem. Adres URL znajdziesz w sekcji [Shared Link](#set-up-samba). Stuknij przycisk **Next** w prawym górnym rogu, aby kontynuować.
+        Stuknij **Connect to Server**. Wprowadź łącze dostępu dla systemów uniksopodobnych uzyskane w sekcji [Konfiguracja Samba](#set-up-samba), a następnie stuknij **Connect**.
 
         ![ios files set up SMB](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/ios_files_smb_2.png){class="glboxshadow" width="560"}
 
-        Na następnym ekranie możesz wprowadzić dane uwierzytelniające, jeśli łączysz się z chronionym udziałem sieciowym. Stuknij **Registered User** i wypełnij pola **Name** i **Password** nazwą użytkownika i hasłem Samba. Możesz stuknąć „Guest", jeśli włączyłeś opcję **Anonymous Access**.
+        Wybierz **Registered User** i wprowadź nazwę użytkownika i hasło do udostępniania plików w polach **Name** i **Password**. Jeśli opcja **Anonymous Access** jest włączona, wybierz zamiast tego **Guest**.
 
         ![ios files set up SMB](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/ios_files_smb_3.png){class="glboxshadow" width="560"}
 
-        Naciśnij przycisk **Next** w prawym górnym rogu, aby zakończyć połączenie. Urządzenie iOS powinno pomyślnie połączyć się z serwerem i wyświetlić listę dostępnych udziałów.
+        Stuknij **Next**, aby połączyć się z serwerem i wyświetlić dostępne udostępnione foldery.
 
         ![ios files set up SMB](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/ios_files_smb_4.png){class="glboxshadow" width="560"}
 
-        Udział Samba zostanie wyświetlony na dole menu, pod nagłówkiem **Shared**.
+        Połączony serwer pojawi się w sekcji **Shared** na karcie **Browse**.
 
         ![ios files set up SMB](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/ios_files_smb_5.png){class="glboxshadow" width="560"}
 
     - Przewodnik połączenia z serwerem Samba za pomocą aplikacji [Documents](https://apps.apple.com/us/app/documents-file-reader-browser/id364901807){target="_blank"}.
 
-        Kliknij przycisk plus w prawym dolnym rogu.
+        Stuknij przycisk plus w prawym dolnym rogu.
 
         ![documents samba](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="560"}
 
-        Kliknij **Add Connection**.
+        Stuknij **Add Connection**.
 
         ![documents samba](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="560"}
 
-        Kliknij **Windows SMB**.
+        Stuknij **Windows SMB**.
 
         ![documents samba](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="560"}
 
-        Pole **Title** służy jako nazwa tego połączenia. **URL** to łącze dostępu. **Login** to nazwa użytkownika. W przypadku dostępu anonimowego pozostaw pola **Login** i **Password** puste.
+        Wprowadź nazwę połączenia w polu **Title**, łącze dostępu w polu **URL** oraz nazwę użytkownika i hasło do udostępniania plików w polach **Login** i **Password**. Jeśli opcja **Anonymous Access** jest włączona, pozostaw pola **Login** i **Password** puste.
 
-        Kliknij **Done**, aby zakończyć konfigurację.
+        Stuknij **Done**, aby zapisać połączenie.
 
         ![documents samba](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/documents_4_samba.png){class="glboxshadow" width="560"}
 
@@ -294,11 +294,11 @@ Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się 
 
     W obszarze **Storage** kliknij **NAS** -> **WebDAV**.
 
-    W obszarze **Address** zaznacz lub odznacz pole wyboru przy Address, aby przełączyć się między https/http, i wprowadź adres.
+    W obszarze **Address** zaznacz lub odznacz pole wyboru obok **Address**, aby wybrać HTTPS lub HTTP, a następnie wprowadź adres. Użyj protokołu skonfigurowanego w ustawieniach WebDAV routera.
 
-    W obszarze **Account** wprowadź nazwę użytkownika i hasło lub zaznacz opcję **Anonymous**.
+    W obszarze **Account** wprowadź nazwę użytkownika i hasło do udostępniania plików. Jeśli opcja **Anonymous Access** jest włączona na routerze, wybierz zamiast tego **Anonymous**.
 
-    Na koniec kliknij **Connect** – w Eksploratorze plików pojawi się dysk X.
+    Kliknij **Connect**. Udostępniony folder pojawi się w Eksploratorze plików pod wybraną literą dysku.
 
     ![RaiDrive WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/raidrive_new_drive_webdav.png){class="glboxshadow"}
 
@@ -316,27 +316,27 @@ Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się 
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_webdav.png){class="glboxshadow"}
 
-    Wprowadź ustawienia połączenia. W przypadku dostępu anonimowego pozostaw pola **User Name** i **Password** puste. Następnie kliknij **Save & Connect**.
+    Wprowadź ustawienia połączenia. Jeśli opcja **Anonymous Access** jest włączona na routerze, pozostaw pola **User Name** i **Password** puste. Kliknij **Save & Connect**.
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_webdav_connection_setting.png){class="glboxshadow"}
 
-    Może pojawić się ostrzeżenie: *The following secure server (null) uses an untrusted certificate. Trust this server?* – wynika to z używania przez router certyfikatu z podpisem własnym; zaakceptuj go.
+    Podczas łączenia przez HTTPS może pojawić się ostrzeżenie dotyczące certyfikatu, ponieważ router używa certyfikatu z podpisem własnym. Przed zaakceptowaniem certyfikatu upewnij się, że adres serwera jest zgodny z adresem routera.
 
 === "Android"
 
     Istnieje wiele aplikacji Android obsługujących WebDAV; poniżej przedstawiono przykład z użyciem [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"}.
 
-    **Uwaga**: Cx File Explorer nie obsługuje dostępu anonimowego.
+    **Uwaga:** Cx File Explorer nie obsługuje dostępu anonimowego w połączeniach WebDAV.
 
-    Na stronie głównej kliknij **NETWORK**.
+    Na ekranie głównym stuknij **NETWORK**.
 
     ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="380"}
 
-    Kliknij **New Location**.
+    Stuknij **New Location**.
     
     ![Nowa lokalizacja w Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="380"}
 
-    Kliknij **WebDAV**.
+    Stuknij **WebDAV**.
 
     ![Wybór usługi WebDAV w Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="380"}
 
@@ -348,32 +348,37 @@ Podłącz urządzenie pamięci masowej. Po jego wykryciu strona wyświetli się 
 
     Istnieje wiele aplikacji iOS obsługujących WebDAV; poniżej przedstawiono przykład z użyciem [Documents](https://apps.apple.com/us/app/documents-file-reader-browser/id364901807){target="_blank"}.
 
-    Kliknij przycisk plus w prawym dolnym rogu.
+    Stuknij przycisk plus w prawym dolnym rogu.
 
     ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="380"}
 
-    Kliknij **Add Connection**.
+    Stuknij **Add Connection**.
 
     ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="380"}
 
-    Kliknij **WebDAV Server**.
+    Stuknij **WebDAV Server**.
 
     ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="380"}
 
-    Pole **Title** służy jako nazwa tego połączenia. **URL** to łącze dostępu. **Login** to nazwa użytkownika.
+    Wprowadź nazwę połączenia w polu **Title**, łącze dostępu w polu **URL** oraz nazwę użytkownika i hasło do udostępniania plików w polach **Login** i **Password**.
 
-    Kliknij **Done**, aby zakończyć konfigurację.
+    Stuknij **Done**, aby zapisać połączenie.
 
     ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="380"}
 
 ## Korzystanie z aplikacji mobilnej {#using-mobile-app}
 
-Panel administratora umożliwia tylko zarządzanie folderami udostępnionymi. Do zarządzania plikami na urządzeniu pamięci masowej użyj [aplikacji mobilnej](https://www.gl-inet.com/app/#download-app-glinet){target="_blank"}.
+Panel administratora WWW umożliwia konfigurowanie udostępnionych folderów, ale nie zarządzanie plikami. Możesz używać [aplikacji mobilnej](https://www.gl-inet.com/app/#download-app-glinet){target="_blank"} do zarządzania plikami po połączeniu z routerem przez sieć lokalną.
 
-- Podczas dostępu za pośrednictwem **sieci lokalnej** aplikacja wyświetla urządzenie pamięci masowej wraz z jego pojemnością i obsługuje odczyt/zapis.
+- Po połączeniu z routerem przez aplikację za pośrednictwem **sieci lokalnej** możesz wyświetlać urządzenie pamięci masowej i jego pojemność oraz odczytywać i zapisywać pliki.
 
-- Podczas dostępu za pośrednictwem **chmury** aplikacja wyświetla urządzenie pamięci masowej wraz z jego pojemnością, ale nie obsługuje odczytu/zapisu.
+- Po połączeniu z routerem przez aplikację za pośrednictwem **chmury** możesz wyświetlać urządzenie pamięci masowej i jego pojemność, ale nie możesz odczytywać ani zapisywać plików.
 
 ---
+
+Powiązane artykuły:
+
+- [macOS nie może zapisywać do udziału Samba](../faq/macos_cannot_write_samba.md)
+- [Używanie WinSCP do uzyskiwania dostępu do udostępnionych plików](../tutorials/winscp_share_file.md)
 
 Masz pytania? Odwiedź nasze [Forum społeczności](https://forum.gl-inet.com){target="_blank"} lub [Skontaktuj się z nami](https://www.gl-inet.com/contacts/){target="_blank"}.

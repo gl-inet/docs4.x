@@ -24,5 +24,9 @@ Wprowadź nazwę użytkownika i hasło, a następnie kliknij **Save** i **Login*
 
 ---
 
+Powiązane artykuły:
+
+- [Magazyn sieciowy](../interface_guide/network_storage.md)
+
 Masz więcej pytań? Odwiedź nasze [Forum społeczności](https://forum.gl-inet.com){target="_blank"} lub [Skontaktuj się z nami](https://www.gl-inet.com/contacts/){target="_blank"}.
 

@@ -1,8 +1,14 @@
 # セキュリティ {#security}
 
-**注意**: このページはファームウェア v4.5 で導入されました。
+!!! note "ファームウェアの変遷"
 
-Web 管理パネルの左側で、**SYSTEM** -> **Security** に移動します。
+    **Security** ページは、ファームウェア v4.5 で導入されました。
+
+    ファームウェア v4.5 から v4.8 では、**Security** ページは **SYSTEM** 配下にあり、Admin Password、Access Control（ファームウェア v4.7 以前では Local Access Control）、Remote Access Control、Open Ports on Router の 4 つのセクションで構成されていました。
+
+    ファームウェア v4.9 以降、**SECURITY** は最上位のメニュー項目になりました。**Admin Password** の設定は **SYSTEM** -> **Admin Password** に、残りの 3 つのセクションは **SECURITY** -> **Admin Access** にあります。詳細は[管理者パスワード](./admin_password.md)と[管理者アクセス](./admin_access.md)を参照してください。
+
+ファームウェア v4.5 から v4.8 では、Web 管理パネルの **SYSTEM** -> **Security** に移動します。ファームウェア v4.9 以降については、[管理者パスワード](admin_password.md)と[管理者アクセス](admin_access.md)を参照してください。
 
 このページでは、不正アクセスからネットワークとルーターを保護するための各種セキュリティ設定を構成できます。
 

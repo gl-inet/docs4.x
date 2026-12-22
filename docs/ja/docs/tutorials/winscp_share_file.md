@@ -24,4 +24,8 @@ WinSCP を起動し、WebDAV を選択して TLS/SSL encryption も選択しま�
 
 ---
 
+関連記事：
+
+- [ネットワークストレージ](../interface_guide/network_storage.md)
+
 ご不明な点がある場合は、[コミュニティフォーラム](https://forum.gl-inet.com){target="_blank"} または [お問い合わせ](https://www.gl-inet.com/contacts/){target="_blank"} をご利用ください。

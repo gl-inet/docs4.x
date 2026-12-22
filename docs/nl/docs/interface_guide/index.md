@@ -104,7 +104,7 @@ Leer met onze stapsgewijze handleidingen hoe je onze apparaten en aanvullende fu
 ## Systeem {#system}
 
 * [Overview](system_overview.md) - toont informatie over de hardwarestatus en het systeem.
-* [Admin password](admin_password.md)
+* [Admin Password](admin_password.md)
 * [Upgrade](upgrade.md)
 * [Scheduled Tasks](scheduled_tasks.md) - om schema's voor het ledscherm, de Wi-Fi-status en herstarts in te stellen.
 * [Display Management](display_management.md)

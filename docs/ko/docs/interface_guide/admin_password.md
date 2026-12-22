@@ -1,12 +1,18 @@
 # 관리자 비밀번호 {#admin-password}
 
-**참고**: 이 페이지는 펌웨어 v4.3부터 [Security](security.md)에 통합되었으며, 펌웨어 v4.9부터 다시 독립된 페이지로 제공됩니다.
+!!! note "펌웨어 변경 이력"
+
+    펌웨어 v4.3에서 **Admin Password** 페이지가 **SYSTEM** 아래의 독립된 페이지로 도입되었습니다.
+
+    펌웨어 v4.5부터 v4.8까지는 관리자 비밀번호 설정이 **Security** 페이지의 한 섹션으로 이동했습니다.
+
+    펌웨어 v4.9부터 **Admin Password** 페이지가 다시 **SYSTEM** 아래의 독립된 페이지로 제공됩니다.
 
 이 페이지에서는 라우터 관리 인터페이스의 비밀번호를 설정하거나 변경할 수 있습니다.
 
 ---
 
-웹 관리 패널의 왼쪽에서 **SYSTEM** > **Admin Password**로 이동하세요.
+웹 관리 패널의 왼쪽에서 **SYSTEM** -> **Admin Password**로 이동하세요. 펌웨어 v4.5부터 v4.8까지는 **SYSTEM** -> **Security** -> **Admin Password**로 이동하세요.
 
 ![관리자 비밀번호](https://static.gl-inet.com/docs/router/en/4/interface_guide/admin_password/admin_password.png){class="glboxshadow"}
 

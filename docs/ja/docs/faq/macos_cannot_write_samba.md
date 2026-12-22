@@ -71,4 +71,8 @@ Samba 共有に exFAT 形式のストレージデバイスを使用している�
 
 ---
 
+関連記事：
+
+- [ネットワークストレージ](../interface_guide/network_storage.md)
+
 ご不明な点がある場合は、[コミュニティフォーラム](https://forum.gl-inet.com){target="_blank"} または [お問い合わせ](https://www.gl-inet.com/contacts/){target="_blank"} をご利用ください。

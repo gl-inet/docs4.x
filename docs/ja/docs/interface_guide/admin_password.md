@@ -1,12 +1,18 @@
 # 管理者パスワード {#admin-password}
 
-**注意**: このページはファームウェア v4.3 以降 [Security](security.md) に統合され、ファームウェア v4.9 以降は独立したページとして復元されました。
+!!! note "ファームウェアの変遷"
+
+    ファームウェア v4.3 では、**Admin Password** が **SYSTEM** 配下の独立したページとして導入されました。
+
+    ファームウェア v4.5 から v4.8 では、管理者パスワードの設定は **Security** ページ内のセクションに移動しました。
+
+    ファームウェア v4.9 以降、**Admin Password** は再び **SYSTEM** 配下の独立したページになりました。
 
 このページでは、ルーターの管理インターフェース用パスワードを設定または変更できます。
 
 ---
 
-Web管理パネルの左側で、**SYSTEM** > **Admin Password** に移動します。
+Web 管理パネルの左側で、**SYSTEM** -> **Admin Password** に移動します。ファームウェア v4.5 から v4.8 では、**SYSTEM** -> **Security** -> **Admin Password** に移動します。
 
 ![admin password](https://static.gl-inet.com/docs/router/en/4/interface_guide/admin_password/admin_password.png){class="glboxshadow"}
 

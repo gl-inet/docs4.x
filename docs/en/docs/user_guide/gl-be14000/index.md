@@ -108,9 +108,19 @@ Configure your Flint 4 using one of the supported internet connection methods: E
 
 ---
 
-Below is an overview of the features in the Flint 4 web Admin Panel.
+The following sections describe each menu in the left navigation bar of the Flint 4 web Admin Panel.
+
+## Internet {#internet}
+
+On the left side of the web Admin Panel, go to **INTERNET**.
+
+This page displays your router's internet connection status, Wi-Fi status, and the number of connected devices. It also allows you to configure up to four internet access methods: Ethernet, Repeater, Tethering, and Cellular, depending on your router model. You can use the Setup Wizard to guide you through configuring internet access.
+
+To set up Internet, refer to [Internet](../../interface_guide/internet.md).
 
 ## Wireless {#wireless}
+
+On the left side of the web Admin Panel, go to **WIRELESS**.
 
 The Wireless page allows you to configure various Wi-Fi networks for your Flint 4, including MLO Wi-Fi, Main Network, Guest Network and IoT Network.
 
@@ -118,11 +128,15 @@ Please refer to [Wireless](../../interface_guide/wireless.md) for details.
 
 ## Clients {#clients}
 
+On the left side of the web Admin Panel, go to **CLIENTS**.
+
 The Clients page displays information about connected devices. For each client, it shows the name, IP and MAC addresses, download and upload speeds, total traffic, and provides the ability to block the client or perform other actions.
 
 Please refer to [Clients](../../interface_guide/clients.md) for details.
 
 ## Cloud Services {#cloud-services}
+
+On the left side of the web Admin Panel, go to **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -137,6 +151,8 @@ Please refer to [Clients](../../interface_guide/clients.md) for details.
     Please refer to [AstroWarp](../../interface_guide/astrowarp.md) for details.
 
 ## VPN {#vpn}
+
+On the left side of the web Admin Panel, go to **VPN**.
 
 A VPN (virtual private network) creates a secure, encrypted traffic between your device and the VPN server. It provides an added layer of privacy and security (VPN client) and allows you to access a remote network (VPN server). Flint 4 supports OpenVPN and WireGuard protocols. 
 
@@ -155,6 +171,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
     * [How to set up a WireGuard server](../../interface_guide/wireguard_server.md)
 
 ## Network {#network}
+
+On the left side of the web Admin Panel, go to **NETWORK**.
 
 === "Multi-WAN"
 
@@ -219,6 +237,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
 
 ## Flow Control {#flow-control}
 
+On the left side of the web Admin Panel, go to **FLOW CONTROL**.
+
 === "DPI Engine"
 
     DPI (Deep Packet Inspection) is a core capability of intelligent network management. It can overcome the limitation of traditional routers (which only identify source or destination addresses), analyze data packet payloads in depth, and accurately identify user-accessed applications and websites through feature library comparison, enabling refined traffic classification and control. 
@@ -261,6 +281,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
 
 ## Security {#security}
 
+On the left side of the web Admin Panel, go to **SECURITY**.
+
 === "Port Forwarding"
 
     Port forwarding allows remote servers and devices on the internet to access devices on a private network. 
@@ -290,6 +312,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
     Please refer to [NAT Mode](../../interface_guide/nat_settings.md) for details.
 
 ## Applications {#applications}
+
+On the left side of the web Admin Panel, go to **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -342,6 +366,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
     Please refer to [Tor](../../interface_guide/tor.md) for details.
 
 ## System {#system}
+
+On the left side of the web Admin Panel, go to **SYSTEM**.
 
 === "Overview"
 

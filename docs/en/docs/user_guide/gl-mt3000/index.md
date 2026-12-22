@@ -96,7 +96,21 @@ Configure your Beryl AX using one of the supported internet connection methods: 
 
     Please refer to [Connect to the Internet via cellular](../../interface_guide/internet_cellular.md) for detailed instructions.
 
+---
+
+The following sections describe each menu in the left navigation bar of the Beryl AX web Admin Panel.
+
+## Internet {#internet}
+
+On the left side of the web Admin Panel, go to **INTERNET**.
+
+This page displays your router's internet connection status, Wi-Fi status, and the number of connected devices. It also allows you to configure up to four internet access methods: Ethernet, Repeater, Tethering, and Cellular, depending on your router model. You can use the Setup Wizard to guide you through configuring internet access.
+
+To set up Internet, refer to [Internet](../../interface_guide/internet.md).
+
 ## DNS {#dns}
+
+On the left side of the web Admin Panel, go to **DNS**.
 
 The DNS settings on your router control how domain names are translated into IP addresses. This page allows you to use the DNS server(s) automatically obtained from upstream devices, or set custom ones. You can also configure DNS options and edit static host rules.
 
@@ -104,11 +118,15 @@ To set up DNS, refer to [DNS](../../interface_guide/dns_v4.11.md).
 
 ## Wireless {#wireless}
 
+On the left side of the web Admin Panel, go to **WIRELESS**.
+
 The Wireless page allows you to configure settings for both 5 GHz and 2.4 GHz Wi-Fi networks, including enabling/disabling Wi-Fi, setting TX power, specifying the Wi-Fi name (SSID), enabling/disabling randomized BSSID, selecting Wi-Fi security mode, setting Wi-Fi password, configuring SSID visibility, choosing the Wi-Fi mode, bandwidth, and channel.
 
 To set up Wireless, refer to [Wireless](../../interface_guide/wireless.md).
 
 ## Mesh {#mesh}
+
+On the left side of the web Admin Panel, go to **MESH**.
 
 Mesh is a feature based on the Wi-Fi EasyMesh™ standard that extends whole-home Wi‑Fi coverage and enables seamless roaming. If you have multiple GL.iNet routers, set one as the main router and the rest as mesh nodes for seamless Wi-Fi roaming around your home.
 
@@ -116,11 +134,15 @@ To set up Mesh, refer to [Mesh](../../interface_guide/mesh.md).
 
 ## Clients {#clients}
 
+On the left side of the web Admin Panel, go to **CLIENTS**.
+
 The Clients page displays information about connected devices. For each client, it shows the device name, connection type (i.e., via ethernet or Wi-Fi), IP and MAC addresses, download and upload speeds, total traffic, and provides the ability to reserve IP, block the client or perform other actions.
 
 To set up Clients, refer to [Clients](../../interface_guide/clients.md).
 
 ## Cloud Services {#cloud-services}
+
+On the left side of the web Admin Panel, go to **CLOUD SERVICES**.
 
 === "GL.iNet Account"
 
@@ -138,9 +160,11 @@ To set up Clients, refer to [Clients](../../interface_guide/clients.md).
 
     GoodPAS is an advanced networking feature designed for seamless remote access and device management. Built specifically for GL.iNet router integration, GoodPAS employs the AmneziaWG protocol with built-in traffic obfuscation to ensure secure and stable connections. GoodPAS lets you access your home network remotely. When your home router serves as the GoodPAS exit node, Internet traffic sent through GoodPAS uses that router's WAN public IP address.
 
-    To set up GoodPAS, refer to [GoodPAS](../../interface_guide/goodpas.md).
+    To set up GoodPAS, refer to [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
 ## VPN {#vpn}
+
+On the left side of the web Admin Panel, go to **VPN**.
 
 A VPN (virtual private network) creates a secure, encrypted traffic between your device and the VPN server. It provides an additional layer of privacy and security (VPN client) and allows you to access a remote network (VPN server). Beryl AX (and other GL.iNet routers) supports OpenVPN and WireGuard.
 
@@ -160,6 +184,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
 
 ## Network {#network}
 
+On the left side of the web Admin Panel, go to **NETWORK**.
+
 === "Multi-WAN"
 
     Multi-WAN is a networking feature that allows you to set up your router with multiple internet connections (e.g., cellular, repeater, and ethernet) at the same time. If your current internet connection fails, the router will automatically switch to another internet connection. This ensures smooth and uninterrupted internet access. 
@@ -169,6 +195,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
 === "LAN"
 
     The LAN page provides centralized configuration and management of the Main Network, Guest Network, IoT Network, and custom VLAN networks. You can create and manage multiple subnets to isolate different types of devices or traffic.
+
+    To set up LAN, refer to [LAN](../../interface_guide/lan_4.11.md).
 
 === "Ethernet Port"
 
@@ -213,6 +241,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
 
 ## Flow Control {#flow-control}
 
+On the left side of the web Admin Panel, go to **FLOW CONTROL**.
+
 === "Network Quality"
 
     The Network Quality dashboard monitors your internet connection quality in real time. It evaluates responsiveness, latency, and DNS performance while detecting connection drops and packet loss. These metrics help you identify network instability and connectivity issues that bandwidth tests alone may not reveal.
@@ -252,6 +282,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
     To set up parental control, refer to [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Security {#security}
+
+On the left side of the web Admin Panel, go to **SECURITY**.
 
 === "Security Scan"
 
@@ -296,6 +328,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
     To set up NAT settings, refer to [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Applications {#applications}
+
+On the left side of the web Admin Panel, go to **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -342,6 +376,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
     To set up Tor, refer to [Tor](../../interface_guide/tor.md).
 
 ## System {#system}
+
+On the left side of the web Admin Panel, go to **SYSTEM**.
 
 === "Overview"
 

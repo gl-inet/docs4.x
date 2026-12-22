@@ -106,15 +106,43 @@ Configure your Fortify using one of the supported internet connection methods: E
 
 ---
 
-Below is an overview of the features in the Fortify web Admin Panel.
+The following sections describe each menu in the left navigation bar of the Fortify web Admin Panel.
+
+## Internet {#internet}
+
+On the left side of the web Admin Panel, go to **INTERNET**.
+
+This page displays your router's internet connection status, Wi-Fi status, and the number of connected devices. It also allows you to configure up to four internet access methods: Ethernet, Repeater, Tethering, and Cellular, depending on your router model. You can use the Setup Wizard to guide you through configuring internet access.
+
+To set up Internet, refer to [Internet](../../interface_guide/internet.md).
+
+## DNS {#dns}
+
+On the left side of the web Admin Panel, go to **DNS**.
+
+The DNS settings on your router control how domain names are translated into IP addresses. This page allows you to use the DNS server(s) automatically obtained from upstream devices, or set custom ones. You can also configure DNS options and edit static host rules.
+
+To set up DNS, refer to [DNS](../../interface_guide/dns_v4.11.md).
 
 ## Wireless {#wireless}
+
+On the left side of the web Admin Panel, go to **WIRELESS**.
 
 The Wireless page lets you configure Fortify’s Wi-Fi networks, including Main Network, Guest Network and IoT Network. Each network supports both the 2.4 GHz and 5 GHz bands.
 
 To set up Wireless, refer to [Wireless](../../interface_guide/wireless.md).
 
+## Mesh {#mesh}
+
+On the left side of the web Admin Panel, go to **MESH**.
+
+Mesh is a feature based on the Wi-Fi EasyMesh™ standard that extends whole-home Wi‑Fi coverage and enables seamless roaming. If you have multiple GL.iNet routers, set one as the main router and the rest as mesh nodes for seamless Wi-Fi roaming around your home.
+
+To set up Mesh, refer to [Mesh](../../interface_guide/mesh.md).
+
 ## Clients {#clients}
+
+On the left side of the web Admin Panel, go to **CLIENTS**.
 
 The Clients page displays information about connected devices, including device name, connection type, IP and MAC addresses, download and upload speeds, traffic, and provides the ability to block specific client with one click or perform other actions.
 
@@ -122,19 +150,29 @@ Please refer to [Clients](../../interface_guide/clients.md) for details.
 
 ## Cloud Services {#cloud-services}
 
+On the left side of the web Admin Panel, go to **CLOUD SERVICES**.
+
+=== "GL.iNet Account"
+
+    The GL.iNet Account allows you to connect and manage your devices and cloud services. You can access both GoodCloud and the glinet App seamlessly, ensuring a secure and improved experience. This provides you a more convenient way to manage your network from anywhere, at any time.
+
+    To set up GL.iNet Account, refer to [GL.iNet Account](../../interface_guide/glinet_account.md).
+
 === "GoodCloud"
 
-    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} provides an easy and simple way to remotely access and manage your GL.iNet routers. 
-    
-    Please refer to [GoodCloud](../../interface_guide/cloud.md) for details.
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} provides an easy and simple way to remotely access and manage GL.iNet routers. 
 
-=== "AstroWarp"
+    To set up GoodCloud, refer to [GoodCloud](../../interface_guide/cloud.md).
 
-    AstroWarp is a feature built for seamless remote networking on GL.iNet routers. It adopts the AmneziaWG protocol with built-in traffic obfuscation, delivering stable and secure remote access anytime, anywhere.
-    
-    Please refer to [AstroWarp](../../interface_guide/astrowarp.md) for details.
+=== "GoodPAS"
+
+    GoodPAS is an advanced networking feature designed for seamless remote access and device management. Built specifically for GL.iNet router integration, GoodPAS employs the AmneziaWG protocol with built-in traffic obfuscation to ensure secure and stable connections. GoodPAS lets you access your home network remotely. When your home router serves as the GoodPAS exit node, Internet traffic sent through GoodPAS uses that router's WAN public IP address.
+
+    To set up GoodPAS, refer to [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
 ## VPN {#vpn}
+
+On the left side of the web Admin Panel, go to **VPN**.
 
 A VPN (virtual private network) establishes secure, encrypted traffic tunnels between your local device and the VPN server. It adds an extra layer of privacy and security to the VPN client, and enables access to the remote VPN server network.
 
@@ -148,6 +186,8 @@ To set up a WireGuard server, refer to [WireGuard Server](../../interface_guide/
 
 ## Network {#network}
 
+On the left side of the web Admin Panel, go to **NETWORK**.
+
 === "Multi-WAN"
 
     Multi-WAN is a networking feature that allows you to set up your router with multiple internet connections (e.g., cellular, repeater, and ethernet) at the same time. If your current internet connection fails, the router will automatically switch to another internet connection. This ensures smooth and uninterrupted internet access. 
@@ -156,35 +196,15 @@ To set up a WireGuard server, refer to [WireGuard Server](../../interface_guide/
 
 === "LAN"
 
-    A LAN, or Local Area Network, is a network that connects computers and devices within a limited geographic area, such as a home or office. This is the local network your device joins when connected to the main Wi-Fi or via an Ethernet cable. The LAN page covers Basic Settings, DHCP Server Settings, and Address Reservation.
+    The LAN page provides centralized configuration and management of the Main Network, Guest Network, IoT Network, and custom VLAN networks. You can create and manage multiple subnets to isolate different types of devices or traffic. 
     
-    Please refer to [LAN](../../interface_guide/lan.md) for details.
-
-=== "Guest Network"
-
-    The Guest Network page lets you create a dedicated Wi-Fi network for visitors. Isolated from the primary network, it enhances security while providing convenient internet access. You can set a guest subnet within the IPv4 private address ranges `192.168.0.0/16`, `172.16.0.0/12`, or `10.0.0.0/8`, specify the gateway and netmask IP addresses.
-
-    Please refer to [Guest Network](../../interface_guide/guest_network.md) for details.
-
-=== "IoT Network"
-
-    The IoT Network page allows you to create a dedicated Wi-Fi network for IoT devices. Isolated from the primary network, it delivers better compatibility and improved security.
-    
-    Please refer to [IoT Network](../../interface_guide/iot_network.md) for details.
-
-<br>
-
-=== "DNS"
-
-    The DNS settings on your router control how domain names are translated into IP addresses. This page lets you use the DNS server(s) automatically obtained from upstream devices, or set custom ones, and configure DNS priorities.
-
-    Please refer to [DNS](../../interface_guide/dns.md) for details.
+    Please refer to [LAN](../../interface_guide/lan_4.11.md) for details.
 
 === "Ethernet Port"
 
     The Ethernet Port page allows you to manage Ethernet port roles (WAN/LAN) and view port details such as MAC address and negotiated speed.
 
-    Please refer to [Ethernet Port](../../interface_guide/ethernet_port.md) for details.
+    Please refer to [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md) for details.
 
 === "IPv6"
 
@@ -192,13 +212,13 @@ To set up a WireGuard server, refer to [WireGuard Server](../../interface_guide/
     
     Please refer to [IPV6](../../interface_guide/ipv6.md) for details.
 
+<br>
+
 === "IGMP Snooping"
 
     IGMP snooping is a network optimization technique used in Ethernet switches to manage and control multicast traffic. 
     
     Please refer to [IGMP Snooping](../../interface_guide/igmp_snooping.md) for details.
-
-<br>
 
 === "Network Mode"
 
@@ -220,13 +240,13 @@ To set up a WireGuard server, refer to [WireGuard Server](../../interface_guide/
 
 ## Flow Control {#flow-control}
 
-=== "DPI Engine"
+On the left side of the web Admin Panel, go to **FLOW CONTROL**.
 
-    DPI (Deep Packet Inspection) is a core capability of intelligent network management. It can overcome the limitation of traditional routers (which only identify source or destination addresses), analyze data packet payloads in depth, and accurately identify user-accessed applications and websites through feature library comparison, enabling refined traffic classification and control. 
-    
-    Integrated with [Netify](https://www.netify.ai/){target="_blank"}, GL.iNet DPI feature adopts a lightweight embedded plug-in for efficient deployment. With Netify online-updated signature database, it enables reliable management, making network control more accurate and efficient.
+=== "Network Quality"
 
-    Please refer to [DPI Engine](../../interface_guide/dpi_engine.md) for details.
+    The Network Quality dashboard monitors your internet connection quality in real time. It evaluates responsiveness, latency, and DNS performance while detecting connection drops and packet loss. These metrics help you identify network instability and connectivity issues that bandwidth tests alone may not reveal.
+
+    Please refer to [Network Quality](../../interface_guide/network_quality.md) for details.
 
 === "Data Statistics"
 
@@ -262,17 +282,33 @@ To set up a WireGuard server, refer to [WireGuard Server](../../interface_guide/
 
 ## Security {#security}
 
-=== "Port forwarding"
+On the left side of the web Admin Panel, go to **SECURITY**.
 
-    Port forwarding allows remote servers and devices on the internet to access devices on a private network. 
-    
-    Please refer to [Port Forwarding](../../interface_guide/port_forwarding.md) for details.
+=== "Security Scan"
+
+    The Security Scan performs a security check on your router. It evaluates your router's security settings and produces a security score, alongside risk alerts and optimization suggestions. You can adjust your configurations based on the scan results to enhance your router's security.
+
+    Please refer to [Security Scan](../../interface_guide/security_scan.md) for details.
 
 === "ACL"
 
     ACL, short for Access Control List, lets you create rules to manage network traffic based on connection protocols, device addresses and ports. It controls whether to allow or block network access. If multiple ACL rules conflict, the system applies the one with higher priority.
 
     Please refer to [ACL](../../interface_guide/acl.md) for details.
+
+=== "Port forwarding"
+
+    Port forwarding allows remote servers and devices on the internet to access devices on a private network. 
+    
+    Please refer to [Port Forwarding](../../interface_guide/port_forwarding.md) for details.
+
+---
+
+=== "UPnP"
+
+    UPnP (Universal Plug and Play) allows compatible LAN devices and applications to automatically request port mappings on GL.iNet routers. These mappings forward incoming WAN traffic to specified LAN IP addresses and ports, allowing external clients to connect to local services without manually configured port forwarding rules.
+
+    Please refer to [UPnP](../../interface_guide/upnp.md) for details.
 
 === "Admin Access"
 
@@ -291,6 +327,8 @@ To set up a WireGuard server, refer to [WireGuard Server](../../interface_guide/
     Please refer to [NAT Mode](../../interface_guide/nat_settings.md) for details.
 
 ## Applications {#applications}
+
+On the left side of the web Admin Panel, go to **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -345,6 +383,8 @@ To set up a WireGuard server, refer to [WireGuard Server](../../interface_guide/
     Please refer to [Tor](../../interface_guide/tor.md) for details.
 
 ## System {#system}
+
+On the left side of the web Admin Panel, go to **SYSTEM**.
 
 === "Overview"
 

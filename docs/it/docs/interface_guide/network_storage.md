@@ -2,23 +2,23 @@
 
 ## Introduction {#introduction}
 
-Network storage consente la condivisione wireless dei file tra dispositivi collegando un'unità USB o una scheda SD al router. Il router converte il dispositivo di archiviazione in un'unità di rete condivisa, accessibile a tutti i dispositivi connessi al Wi-Fi.
+L'archiviazione di rete consente di condividere file da un'unità USB o una scheda microSD collegata al router. I dispositivi della rete possono accedere alle cartelle condivise utilizzando un protocollo di condivisione file supportato e in base alle autorizzazioni di accesso configurate.
 
-Alcuni modelli GL.iNet dispongono di slot per schede MicroSD(TF), mentre altri dispongono di porte USB e supportano chiavette USB e hard disk esterni portatili. Puoi configurare Samba, WebDAV e DLNA per questi dispositivi di archiviazione, che supportano formati comuni come NTFS, FAT32 ed EXT4.
+A seconda del modello, i router GL.iNet dispongono di uno slot per schede microSD (TF), una porta USB per chiavette USB e dischi rigidi esterni portatili, oppure entrambi. Puoi condividere file tramite Samba, WebDAV o DLNA, a seconda dei servizi supportati dal modello. I file system supportati includono NTFS, FAT32 ed ext4.
 
 !!! Note
 
-    1. Il consumo energetico di un hard disk USB è piuttosto elevato. Usalo con un'alimentazione esterna, altrimenti potrebbe causare malfunzionamenti.
+    1. I dischi rigidi USB possono richiedere più energia di quella fornita dalla porta USB del router. Usa un alimentatore esterno se richiesto dall'unità.
 
-    2. Alcuni modelli hanno una porta USB o uno slot MicroSD ma dispongono di uno spazio di archiviazione limitato e non supportano Network Storage.
+    2. Alcuni modelli hanno una porta USB ma non supportano l’archiviazione di rete a causa della capacità limitata della memoria flash interna.
 
-    3. Il pannello di amministrazione web consente solo di gestire le cartelle condivise. Per gestire i file sul dispositivo di archiviazione, usa la [mobile app](https://www.gl-inet.com/app/#download-app-glinet){target="_blank"}.
+    3. Il pannello di amministrazione web consente di configurare le cartelle condivise, ma non di gestire i file. Per gestire i file sul dispositivo di archiviazione, usa un client compatibile come descritto di seguito oppure l’[app mobile](https://www.gl-inet.com/app/#download-app-glinet){target="_blank"}.
 
 ## Supported Models {#supported-models}
 
-Di solito, i modelli con porte USB o slot MicroSD(TF) supportano Network Storage, cioè la condivisione dei file.
+La tabella seguente elenca i modelli che supportano l’archiviazione di rete e i servizi disponibili per ciascun modello.
 
-Per i dispositivi con memoria flash di 32 MB o inferiore, la funzione Network Storage non è ancora supportata.
+L’archiviazione di rete non è supportata sui modelli con 32 MB o meno di memoria flash interna.
 
 | Modello di router                           | Samba | WebDAV | DLNA | Porta USB | Scheda MicroSD |
 | :------------------------------------- | :---: | :---: | :---: | :------: | :----------: |
@@ -48,15 +48,15 @@ Per i dispositivi con memoria flash di 32 MB o inferiore, la funzione Network St
 
 ## Collegare il dispositivo di archiviazione {#connect-storage-device}
 
-Per una scheda TF, devi prima spegnere il router, inserire la scheda TF e poi riaccendere il router.
+Per inserire una scheda microSD (TF), spegni il router, inserisci la scheda e riaccendi il router.
 
-Per un'unità USB, puoi inserirla direttamente nella porta USB. Per un hard disk esterno portatile, se disponi di un'alimentazione separata, collegalo all'alimentazione.
+Collega un’unità USB alla porta USB del router. Se l’unità richiede un alimentatore esterno, collega anche quest’ultimo.
 
 Accedi al pannello di amministrazione web del router e vai su **APPLICATIONS** -> **Network Storage**.
 
 ![network storage](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/network_storage_init.png){class="glboxshadow"}
 
-Collega il dispositivo di archiviazione. Quando viene rilevato, la pagina verrà visualizzata come mostrato di seguito.
+Quando il router rileva il dispositivo di archiviazione, la pagina ne mostra i dettagli, come illustrato di seguito.
 
 ![network storage, disk found](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/disk_found.png){class="glboxshadow"}
 
@@ -67,37 +67,37 @@ Collega il dispositivo di archiviazione. Quando viene rilevato, la pagina verrà
     ![enable samba](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba1.png){class="glboxshadow"}
 
 
-    * Allow Access Samba from WAN: abilitalo se vuoi che i dispositivi a monte possano accedere a Samba.
+    * **Allow Access Samba from WAN**: abilita questa opzione per consentire ai dispositivi sulla rete lato WAN del router di accedere al servizio Samba.
 
-2. Fai clic su **Quick Setup Share** per impostare il link di condivisione.
+2. Fai clic su **Quick Setup Share** per configurare una cartella condivisa.
 
     ![samba quick setup share](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba2.png){class="glboxshadow"}
 
-3. Aggiungi un utente e fai clic su **Next**. Questo passaggio verrà saltato se hai già un account.
+3. Aggiungi un utente e fai clic su **Next**. Questo passaggio viene saltato se esiste già un account utente per la condivisione file.
 
     ![samba quick setup share, add a user](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba3.png){class="glboxshadow"}
 
-4. Fai clic sull'icona a triangolo per mostrare tutte le cartelle. Seleziona una cartella da condividere oppure fai clic sul nome del disco (`disk1_part1`) se vuoi condividere l'intero disco. Poi fai clic su **Next**.
+4. Fai clic sull’icona a triangolo per espandere l’elenco delle cartelle. Seleziona una cartella da condividere, quindi fai clic su **Next**. Per condividere tutte le cartelle di una voce di archiviazione, selezionane il nome (ad esempio, `disk1_part1`).
 
     ![samba quick setup share, add shared folder](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba4.png){class="glboxshadow"}
 
 5. Configura la cartella condivisa.
 
-    Per motivi di sicurezza, non è consigliato abilitare **Anonymous Access**.
+    Per sicurezza, lascia **Anonymous Access** disabilitato.
 
-    L'utente creato nel passaggio precedente verrà aggiunto per impostazione predefinita a **Read-Only User**. Se vuoi che questo utente possa scrivere o eliminare file, rimuovilo da Read-Only User e aggiungilo a **Read-Write User**, quindi fai clic su **Apply**.
+    Il nuovo utente viene aggiunto a **Read-Only User** per impostazione predefinita. Per consentirgli di modificare o eliminare file, rimuovilo da **Read-Only User** e aggiungilo a **Read-Write User**. Fai clic su **Apply** per salvare le impostazioni.
 
     ![samba quick setup share, shared folder settings](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba5.png){class="glboxshadow"}
 
-6. Ottieni il link di accesso alla cartella.
+6. Copia il link di accesso alla cartella.
 
-    La pagina mostrerà il link per Windows e per sistemi operativi di tipo Unix. I sistemi di tipo Unix includono Android, iOS, macOS, Ubuntu, ecc.
+    La pagina mostra i link di accesso per Windows e per i sistemi operativi di tipo Unix, inclusi macOS, Linux, Android e iOS.
 
-    Ora puoi accedere alla cartella condivisa tramite il servizio Samba usando questi link. Fai clic [qui](#samba-client) per i dettagli.
+    Usa il link appropriato per accedere alla cartella condivisa. Per le istruzioni, consulta [Client Samba](#samba-client).
 
     ![samba quick setup share, folder access link](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba6.png){class="glboxshadow"}
 
-    **Nota:** se abiliti **Allow Access Samba from WAN** e accedi alla cartella condivisa dalla rete superiore, sostituisci l'IP del router (predefinito 192.168.8.1) nel link di accesso con l'IP WAN del router, che puoi trovare nella pagina INTERNET del pannello di amministrazione web.
+    **Nota:** se **Allow Access Samba from WAN** è abilitato e accedi alla cartella condivisa dalla rete lato WAN del router, sostituisci l’indirizzo IP LAN nel link di accesso (192.168.8.1 per impostazione predefinita) con l’indirizzo IP WAN del router, mostrato nella pagina **INTERNET** del pannello di amministrazione web.
 
 ---
 
@@ -107,42 +107,42 @@ Collega il dispositivo di archiviazione. Quando viene rilevato, la pagina verrà
 
     ![enable webdav](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav1.png){class="glboxshadow"}
 
-    * Allow Access WebDAV from WAN: abilitalo se vuoi che i dispositivi a monte possano accedere a WebDAV.
+    * **Allow Access WebDAV from WAN**: abilita questa opzione per consentire ai dispositivi sulla rete lato WAN del router di accedere al servizio WebDAV.
 
-    * WebDAV Protocol: **HTTP** non è crittografato; usalo a tuo rischio. **HTTPS** è crittografato e usa un certificato autofirmato.
+    * **WebDAV Protocol**: **HTTP** non crittografa il traffico. **HTTPS** crittografa il traffico e utilizza un certificato autofirmato.
 
-    * WebDAV Port: non è necessario modificare il numero di porta a meno che non ci sia un conflitto. L'intervallo di porte consigliato è 1024 - 65535.
+    * **WebDAV Port**: mantieni la porta predefinita, salvo conflitti con altri servizi. Se la cambi, usa una porta nell’intervallo consigliato di 1024–65535.
 
 
-2. Fai clic su **Quick Setup Share** per impostare il link di condivisione.
+2. Fai clic su **Quick Setup Share** per configurare una cartella condivisa.
 
     ![Configurazione rapida della condivisione WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav2.png){class="glboxshadow"}
 
-3. Aggiungi un utente e fai clic su **Next**. Questo passaggio verrà saltato se hai già un account.
+3. Aggiungi un utente e fai clic su **Next**. Questo passaggio viene saltato se esiste già un account utente per la condivisione file.
 
     ![webdav quick setup share, add a user](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav3.png){class="glboxshadow"}
 
-4. Fai clic sull'icona a triangolo per mostrare tutte le cartelle. Seleziona una cartella da condividere oppure fai clic sul nome del disco (`disk1_part1`) per condividere l'intero disco. Poi fai clic su **Next**.
+4. Fai clic sull’icona a triangolo per espandere l’elenco delle cartelle. Seleziona una cartella da condividere, quindi fai clic su **Next**. Per condividere tutte le cartelle di una voce di archiviazione, selezionane il nome (ad esempio, `disk1_part1`).
 
     ![webdav quick setup share, add shared folder](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav4.png){class="glboxshadow"}
 
 5. Configura la cartella condivisa.
 
-    Per motivi di sicurezza, non è consigliato abilitare **Anonymous Access**.
+    Per sicurezza, lascia **Anonymous Access** disabilitato.
 
-    L'utente creato nel passaggio precedente verrà aggiunto per impostazione predefinita a **Read-Only User**. Se vuoi che questo utente possa scrivere o eliminare file, rimuovilo da Read-Only User e aggiungilo a **Read-Write User**, quindi fai clic su **Apply**.
+    Il nuovo utente viene aggiunto a **Read-Only User** per impostazione predefinita. Per consentirgli di modificare o eliminare file, rimuovilo da **Read-Only User** e aggiungilo a **Read-Write User**. Fai clic su **Apply** per salvare le impostazioni.
 
     ![webdav quick setup share, shared folder settings](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav5.png){class="glboxshadow"}
 
-6. Ottieni il link di accesso alla cartella.
+6. Copia il link di accesso alla cartella.
 
-    La pagina mostrerà il link per Windows e per sistemi operativi di tipo Unix. I sistemi di tipo Unix includono Android, iOS, macOS, Ubuntu, ecc.
+    La pagina mostra i link di accesso per Windows e per i sistemi operativi di tipo Unix, inclusi macOS, Linux, Android e iOS.
 
-    Ora puoi accedere alla cartella condivisa tramite il servizio WebDAV usando questi link. Fai clic [qui](#webdav-client) per i dettagli.
+    Usa il link appropriato per accedere alla cartella condivisa. Per le istruzioni, consulta [Client WebDAV](#webdav-client).
 
     ![webdav quick setup share, folder access link](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav6.png){class="glboxshadow"}
 
-    **Nota:** se hai abilitato **Allow Access WebDAV from WAN** e accedi alla cartella condivisa dalla rete superiore, sostituisci l'IP del router (predefinito 192.168.8.1) nel link di accesso con l'IP WAN del router, che puoi trovare nella pagina INTERNET del pannello di amministrazione web.
+    **Nota:** se **Allow Access WebDAV from WAN** è abilitato e accedi alla cartella condivisa dalla rete lato WAN del router, sostituisci l’indirizzo IP LAN nel link di accesso (192.168.8.1 per impostazione predefinita) con l’indirizzo IP WAN del router, mostrato nella pagina **INTERNET** del pannello di amministrazione web.
 
 ---
 
@@ -152,11 +152,11 @@ Collega il dispositivo di archiviazione. Quando viene rilevato, la pagina verrà
 
     ![enable dlna](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/dlna1.png){class="glboxshadow"}
 
-2. Se necessario, modifica **Share Path** sulla destra.
+2. Modifica **Share Path** se necessario.
 
     ![dlna share path](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/dlna2.png){class="glboxshadow"}
 
-3. Connetti la smart TV al router: il server DLNA verrà rilevato automaticamente.
+3. Collega una smart TV compatibile con DLNA alla rete del router, quindi usa il lettore multimediale della TV per trovare il server DLNA.
 
 ---
 
@@ -164,9 +164,9 @@ Collega il dispositivo di archiviazione. Quando viene rilevato, la pagina verrà
 
 === "Windows"
 
-    Ecco un esempio con Windows 11, valido anche per Windows 10.
+    L’esempio seguente utilizza Windows 11. I passaggi sono simili in Windows 10, anche se le opzioni dei menu possono variare.
 
-    Apri Esplora file, quindi fai clic con il pulsante destro su **This PC** (nel pannello sinistro). Dal menu contestuale risultante, seleziona **Show more options** -> **Add a network location**
+    Apri Esplora file e fai clic con il pulsante destro su **This PC** nel pannello sinistro. Seleziona **Show more options** -> **Add a network location**.
 
     ![windows 11 add network location](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/windows11_add_network_location.png){class="glboxshadow"}
 
@@ -174,11 +174,11 @@ Collega il dispositivo di archiviazione. Quando viene rilevato, la pagina verrà
 
     ![windows 11 add network location](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/windows11_add_network_location_2.png){class="glboxshadow"}
 
-    Inserisci il link di accesso Samba. Poi fai clic su **Next**.
+    Inserisci il link di accesso per Windows mostrato nelle impostazioni di Samba, quindi fai clic su **Next**.
 
     ![windows 11 add network location](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/windows11_add_network_location_3.png){class="glboxshadow"}
 
-    Assegna un nome a questa posizione. Fai clic su **Next**.
+    Inserisci un nome per questa posizione di rete, quindi fai clic su **Next**.
 
     ![windows 11 add network location](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/windows11_add_network_location_4.png){class="glboxshadow"}
 
@@ -186,41 +186,41 @@ Collega il dispositivo di archiviazione. Quando viene rilevato, la pagina verrà
 
     ![windows 11 add network location](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/windows11_add_network_location_5.png){class="glboxshadow"}
 
-    Se sono necessari nome utente e password, ti verrà chiesto di inserire le credenziali. Poi fai clic su **OK**.
+    Se richiesto, inserisci il nome utente e la password per la condivisione file, quindi fai clic su **OK**.
 
     ![windows 11 add network location](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/windows11_add_network_location_6.png){class="glboxshadow"}
 
 === "macOS"
 
-    Puoi accedere a Samba tramite Finder.
+    Usa Finder per accedere alla cartella condivisa tramite SMB.
 
-    Apri Finder e fai clic su Go -> Connect to Server nel menu. Copia e incolla il link di accesso Samba.
+    Apri Finder e seleziona **Go** -> **Connect to Server** dalla barra dei menu. Incolla il link di accesso per sistemi di tipo Unix mostrato nelle impostazioni di Samba.
 
     ![network storage, mac os finder connect to server](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/finder_connect_to_server.png){class="glboxshadow"}
 
-    Ti verrà chiesto il nome utente e la password; il nome utente è quello impostato quando hai configurato **Shared Folder Settings**.
+    Quando richiesto, inserisci il nome utente e la password creati durante la configurazione della cartella condivisa.
 
-    Se hai configurato l'accesso anonimo, scegli **Guest** nell'immagine qui sotto.
+    Se **Anonymous Access** è abilitato, seleziona invece **Guest**.
 
     ![network storage, mac os finder connect to server username password](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/finder_username_password.png){class="glboxshadow"}
 
-    Fai clic su **Continue** e Samba verrà mostrato nella barra laterale del Finder.
+    Fai clic su **Continue**. Il server connesso compare nella barra laterale di Finder.
 
     ![network storage, mac os finder samba connected](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/finder_samba_connected.png){class="glboxshadow"}
 
 === "Android"
 
-    Esistono molte app Android che supportano Samba; ecco un esempio con [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"}.
+    Molte app Android supportano la condivisione file tramite SMB. L’esempio seguente utilizza [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"}.
 
-    Nella home page, fai clic su **NETWORK**.
+    Nella schermata iniziale, tocca **NETWORK**.
 
     ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="400"}
 
-    Fai clic su **New Location**.
+    Tocca **New Location**.
 
     ![Nuova posizione in Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="400"}
 
-    Fai clic su **SMB**.
+    Tocca **SMB**.
 
     ![Selezione del servizio SMB in Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="350"}
 
@@ -230,53 +230,53 @@ Collega il dispositivo di archiviazione. Quando viene rilevato, la pagina verrà
 
 === "iOS"
 
-    L'app iOS [Files](https://apps.apple.com/us/app/files/id1232058109){target="_blank"} supporta Samba, oppure puoi usare altre app, ad esempio [Documents](https://apps.apple.com/us/app/documents-file-reader-browser/id364901807){target="_blank"}.
+    L’app iOS [Files](https://apps.apple.com/us/app/files/id1232058109){target="_blank"} supporta la condivisione file tramite SMB. Puoi anche usare altre app, come [Documents](https://apps.apple.com/us/app/documents-file-reader-browser/id364901807){target="_blank"}.
 
-    La sezione seguente descrive come collegarsi a Samba usando rispettivamente l'app **Files** e l'app **Documents**.
+    Gli esempi seguenti mostrano come accedere alla cartella condivisa con ciascuna app.
 
-    - Guida alla connessione a un server Samba tramite l'app [Files](https://apps.apple.com/us/app/files/id1232058109){target="_blank"}.
+    - Connessione a un server Samba con l'app [Files](https://apps.apple.com/us/app/files/id1232058109){target="_blank"}.
 
-        Apri l'app **Files**. È installata per impostazione predefinita, quindi dovresti trovarla nella schermata Home. Poiché **Files** ora è un'app rimovibile, potresti doverla reinstallare dall'App Store se non compare.
+        Apri l’app **Files**. Se l’hai rimossa in precedenza, reinstallala dall’App Store.
 
         ![search files on iphone](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/ios15-iphone-12-pro-home-screen-search-files.jpg){class="glboxshadow" width="300"}
 
-        Assicurati di essere nella scheda **Browse** nella parte inferiore dello schermo. Tocca l'icona "..." (tre puntini) in alto a destra per mostrare il menu contestuale dell'app.
+        Tocca la scheda **Browse** nella parte inferiore dello schermo, quindi il pulsante **More** (tre puntini) nell’angolo superiore destro.
 
         ![ios files set up SMB](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/ios_files_smb_1.png){class="glboxshadow" width="560"}
 
-        Tocca l'opzione **Connect to Server** nella parte superiore del menu. Nella schermata successiva, inserisci l'URL di connessione del server. Puoi trovare l'URL in [Shared Link](#set-up-samba). Tocca il pulsante **Next** in alto a destra per continuare.
+        Tocca **Connect to Server**. Inserisci il link di accesso per sistemi di tipo Unix ottenuto in [Configurare Samba](#set-up-samba), quindi tocca **Connect**.
 
         ![ios files set up SMB](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/ios_files_smb_2.png){class="glboxshadow" width="560"}
 
-        La schermata successiva consente di inserire le credenziali di autenticazione se ti collegherai a una condivisione di rete protetta. Tocca **Registered User** e compila i campi **Name** e **Password** con il nome utente e la password Samba. Puoi anche toccare "Guest" se abiliti **Anonymous Access**.
+        Seleziona **Registered User** e inserisci il nome utente e la password per la condivisione file nei campi **Name** e **Password**. Se **Anonymous Access** è abilitato, seleziona invece **Guest**.
 
         ![ios files set up SMB](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/ios_files_smb_3.png){class="glboxshadow" width="560"}
 
-        Premi il pulsante **Next** in alto a destra per completare la connessione. Il tuo dispositivo iOS dovrebbe collegarsi correttamente al server e mostrare un elenco delle condivisioni disponibili.
+        Tocca **Next** per connetterti al server e visualizzare le cartelle condivise disponibili.
 
         ![ios files set up SMB](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/ios_files_smb_4.png){class="glboxshadow" width="560"}
 
-        La condivisione Samba verrà elencata nella parte inferiore del menu, sotto l'intestazione **Shared**.
+        Il server connesso compare in **Shared** nella scheda **Browse**.
 
         ![ios files set up SMB](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/ios_files_smb_5.png){class="glboxshadow" width="560"}
 
-    - Guida alla connessione a un server Samba tramite l'app [Documents](https://apps.apple.com/us/app/documents-file-reader-browser/id364901807){target="_blank"}.
+    - Connessione a un server Samba con l'app [Documents](https://apps.apple.com/us/app/documents-file-reader-browser/id364901807){target="_blank"}.
 
-        Fai clic sul pulsante più nell'angolo inferiore destro.
+        Tocca il pulsante più nell’angolo inferiore destro.
 
         ![documents samba](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="560"}
 
-        Fai clic su **Add Connection**.
+        Tocca **Add Connection**.
 
         ![documents samba](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="560"}
 
-        Fai clic su **Windows SMB**.
+        Tocca **Windows SMB**.
 
         ![documents samba](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="560"}
 
-        **Title** è il nome di questa connessione. **URL** è il link di accesso. **Login** è il nome utente. Se si tratta di accesso anonimo, lascia semplicemente vuoti **Login** e **Password**.
+        Inserisci un nome per la connessione in **Title**, il link di accesso in **URL** e il nome utente e la password per la condivisione file in **Login** e **Password**. Se **Anonymous Access** è abilitato, lascia vuoti **Login** e **Password**.
 
-        Fai clic sul pulsante **Done** per completare la configurazione.
+        Tocca **Done** per salvare la connessione.
 
         ![documents samba](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/documents_4_samba.png){class="glboxshadow" width="560"}
 
@@ -284,9 +284,9 @@ Collega il dispositivo di archiviazione. Quando viene rilevato, la pagina verrà
 
 === "Windows"
 
-    Esistono molti software che supportano WebDAV, ad esempio [RaiDrive](https://www.raidrive.com/){target="_blank"}, [Cyberduck](https://cyberduck.io/download/){target="_blank"}, [WinSCP](https://winscp.net/eng/index.php){target="_blank"}.
+    Molte applicazioni Windows supportano WebDAV, tra cui [RaiDrive](https://www.raidrive.com/){target="_blank"}, [Cyberduck](https://cyberduck.io/download/){target="_blank"} e [WinSCP](https://winscp.net/eng/index.php){target="_blank"}.
 
-    Ecco un esempio con RaiDrive.
+    L’esempio seguente utilizza RaiDrive.
 
     Fai clic sul pulsante **Add** in alto.
 
@@ -294,11 +294,11 @@ Collega il dispositivo di archiviazione. Quando viene rilevato, la pagina verrà
 
     Nell'area **Storage**, fai clic su **NAS** -> **WebDAV**.
 
-    Nell'area **Address**, seleziona o deseleziona la casella vicino ad Address per passare tra https/http, quindi inserisci l'indirizzo.
+    Nell’area **Address**, seleziona o deseleziona la casella accanto a **Address** per scegliere HTTPS o HTTP, quindi inserisci l’indirizzo. Usa il protocollo configurato nelle impostazioni WebDAV del router.
 
-    Nell'area **Account**, inserisci nome utente e password oppure seleziona **Anonymous**.
+    Nell’area **Account**, inserisci il nome utente e la password per la condivisione file. Se **Anonymous Access** è abilitato sul router, seleziona invece **Anonymous**.
 
-    Infine, fai clic su **Connect**: verrà aggiunta un'unità X in Esplora file.
+    Fai clic su **Connect**. La cartella condivisa compare in Esplora file con la lettera di unità selezionata.
 
     ![RaiDrive WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/raidrive_new_drive_webdav.png){class="glboxshadow"}
 
@@ -306,7 +306,7 @@ Collega il dispositivo di archiviazione. Quando viene rilevato, la pagina verrà
 
     Esistono molte app che supportano WebDAV, ad esempio [FE File Explorer](https://apps.apple.com/hk/app/fe-file-explorer/id1444382558?l=en&mt=12){target="_blank"}, [Cyberduck](https://cyberduck.io/download/){target="_blank"}.
 
-    Ecco un esempio con FE File Explorer.
+    L’esempio seguente utilizza FE File Explorer.
 
     Fai clic sul pulsante **Add** in alto.
 
@@ -316,27 +316,27 @@ Collega il dispositivo di archiviazione. Quando viene rilevato, la pagina verrà
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_webdav.png){class="glboxshadow"}
 
-    Inserisci le impostazioni di connessione. Se si tratta di accesso anonimo, lascia semplicemente vuoti **User Name** e **Password**. Poi fai clic su **Save & Connect**.
+    Inserisci le impostazioni di connessione. Se **Anonymous Access** è abilitato sul router, lascia vuoti **User Name** e **Password**. Fai clic su **Save & Connect**.
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/fe_file_explorer_webdav_connection_setting.png){class="glboxshadow"}
 
-    Potrebbe comparire un avviso come *The following secure server (null) uses an untrusted certificate. Trust this server?*, perché il router usa un certificato autofirmato; in questo caso, consideralo attendibile.
+    Quando ti connetti tramite HTTPS, potrebbe comparire un avviso sul certificato perché il router utilizza un certificato autofirmato. Verifica che l’indirizzo del server corrisponda al router prima di accettare il certificato.
 
 === "Android"
 
-    Esistono molte app Android che supportano WebDAV; ecco un esempio con [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"}.
+    Molte app Android supportano WebDAV. L’esempio seguente utilizza [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"}.
 
-    **Nota**: Cx File Explorer non supporta l'accesso anonimo.
+    **Nota:** Cx File Explorer non supporta l’accesso anonimo per le connessioni WebDAV.
 
-    Nella home page, fai clic su **NETWORK**.
+    Nella schermata iniziale, tocca **NETWORK**.
 
     ![cx file explorer home page](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_home.png){class="glboxshadow" width="380"}
 
-    Fai clic su **New Location**.
+    Tocca **New Location**.
 
     ![Nuova posizione in Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_new_location.png){class="glboxshadow" width="380"}
 
-    Fai clic su **WebDAV**.
+    Tocca **WebDAV**.
 
     ![Selezione del servizio WebDAV in Cx File Explorer](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba_client/cx_file_explorer_remote.png){class="glboxshadow" width="380"}
 
@@ -346,34 +346,39 @@ Collega il dispositivo di archiviazione. Quando viene rilevato, la pagina verrà
 
 === "iOS"
 
-    Esistono molte app iOS che supportano WebDAV; ecco un esempio con [Documents](https://apps.apple.com/us/app/documents-file-reader-browser/id364901807){target="_blank"}.
+    Molte app iOS supportano WebDAV. L’esempio seguente utilizza [Documents](https://apps.apple.com/us/app/documents-file-reader-browser/id364901807){target="_blank"}.
 
-    Fai clic sul pulsante più nell'angolo inferiore destro.
+    Tocca il pulsante più nell’angolo inferiore destro.
 
     ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_1.png){class="glboxshadow" width="380"}
 
-    Fai clic su **Add Connection**.
+    Tocca **Add Connection**.
 
     ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_2.png){class="glboxshadow" width="380"}
 
-    Fai clic su **WebDAV Server**.
+    Tocca **WebDAV Server**.
 
     ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="380"}
 
-    **Title** è il nome di questa connessione. **URL** è il link di accesso. **Login** è il nome utente.
+    Inserisci un nome per la connessione in **Title**, il link di accesso in **URL** e il nome utente e la password per la condivisione file in **Login** e **Password**.
 
-    Fai clic sul pulsante **Done** per completare la configurazione.
+    Tocca **Done** per salvare la connessione.
 
     ![documents WebDAV](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="380"}
 
 ## Using Mobile App {#using-mobile-app}
 
-Il pannello di amministrazione web consente solo di gestire le cartelle condivise. Per gestire i file sul dispositivo di archiviazione, usa la [mobile app](https://www.gl-inet.com/app/#download-app-glinet){target="_blank"}.
+Il pannello di amministrazione web consente di configurare le cartelle condivise, ma non di gestire i file. Puoi usare l’[app mobile](https://www.gl-inet.com/app/#download-app-glinet){target="_blank"} per gestire i file quando sei connesso al router tramite la rete locale.
 
-- Quando accedi all'app tramite la **rete locale**, vengono mostrati il dispositivo di archiviazione e la sua capacità, ed è supportato l'accesso in lettura/scrittura.
+- Quando ti connetti al router tramite l’app sulla **rete locale**, puoi visualizzare il dispositivo di archiviazione e la sua capacità, nonché leggere e scrivere file.
 
-- Quando accedi all'app tramite il **cloud**, vengono mostrati il dispositivo di archiviazione e la sua capacità, ma l'accesso in lettura/scrittura non è supportato.
+- Quando ti connetti al router tramite l’app attraverso il **cloud**, puoi visualizzare il dispositivo di archiviazione e la sua capacità, ma non puoi leggere o scrivere file.
 
 ---
+
+Articoli correlati:
+
+- [macOS non riesce a scrivere su una condivisione Samba](../faq/macos_cannot_write_samba.md)
+- [Usare WinSCP per accedere ai file condivisi](../tutorials/winscp_share_file.md)
 
 Hai ancora domande? Visita il nostro [Community Forum](https://forum.gl-inet.com){target="_blank"} o [contattaci](https://www.gl-inet.com/contacts/){target="_blank"}.

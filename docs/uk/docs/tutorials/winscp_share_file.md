@@ -24,4 +24,8 @@
 
 ---
 
+Пов’язані статті:
+
+- [Мережеве сховище](../interface_guide/network_storage.md)
+
 Залишилися запитання? Відвідайте наш [форум спільноти](https://forum.gl-inet.com){target="_blank"} або [зв’яжіться з нами](https://www.gl-inet.com/contacts/){target="_blank"}.

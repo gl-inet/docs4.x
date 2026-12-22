@@ -1,12 +1,18 @@
 # Hasło administratora {#admin-password}
 
-**Uwaga**: Strona Admin Password została od firmware v4.3 zintegrowana z [Security](security.md), a od firmware v4.9 została przywrócona jako osobna strona.
+!!! note "Historia firmware"
+
+    W firmware v4.3 wprowadzono **Admin Password** jako osobną stronę w menu **SYSTEM**.
+
+    W wersjach firmware od v4.5 do v4.8 ustawienia hasła administratora znajdowały się w jednej z sekcji strony **Security**.
+
+    Od firmware v4.9 **Admin Password** jest ponownie osobną stroną w menu **SYSTEM**.
 
 Ta strona umożliwia ustawienie lub zmianę hasła do interfejsu administracyjnego routera.
 
 ---
 
-Po lewej stronie panelu administracyjnego WWW przejdź do **SYSTEM** > **Admin Password**.
+Po lewej stronie panelu administracyjnego WWW przejdź do **SYSTEM** -> **Admin Password**. W wersjach firmware od v4.5 do v4.8 przejdź do **SYSTEM** -> **Security** -> **Admin Password**.
 
 ![admin password](https://static.gl-inet.com/docs/router/en/4/interface_guide/admin_password/admin_password.png){class="glboxshadow"}
 

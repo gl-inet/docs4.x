@@ -24,4 +24,8 @@ Ange användarnamn och lösenord, klicka på Save och logga in. Den delade mappe
 
 ---
 
+Relaterade artiklar:
+
+- [Nätverkslagring](../interface_guide/network_storage.md)
+
 Har du fortfarande frågor? Besök vårt [communityforum](https://forum.gl-inet.com){target="_blank"} eller [kontakta oss](https://www.gl-inet.com/contacts/){target="_blank"}.

@@ -1,8 +1,14 @@
 # 보안 {#security}
 
-**참고**: 이 페이지는 펌웨어 v4.5에서 도입되었습니다.
+!!! note "펌웨어 변경 이력"
 
-웹 관리 패널의 왼쪽에서 **SYSTEM** -> **Security**로 이동하세요.
+    **Security** 페이지는 펌웨어 v4.5에서 도입되었습니다.
+
+    펌웨어 v4.5부터 v4.8까지 **Security** 페이지는 **SYSTEM** 아래에 있었으며, Admin Password, Access Control(펌웨어 v4.7 이하에서는 Local Access Control), Remote Access Control, Open Ports on Router의 네 섹션으로 구성되었습니다.
+
+    펌웨어 v4.9부터 **SECURITY**는 최상위 메뉴 항목입니다. **Admin Password** 설정은 **SYSTEM** -> **Admin Password**에 있고, 나머지 세 섹션은 **SECURITY** -> **Admin Access**에 있습니다. 자세한 내용은 [관리자 비밀번호](./admin_password.md)와 [관리자 액세스](./admin_access.md)를 참고하세요.
+
+펌웨어 v4.5부터 v4.8까지는 웹 관리 패널에서 **SYSTEM** -> **Security**로 이동하세요. 펌웨어 v4.9 이상은 [관리자 비밀번호](admin_password.md)와 [관리자 액세스](admin_access.md)를 참고하세요.
 
 이 페이지에서는 무단 액세스로부터 네트워크와 라우터를 보호하기 위한 다양한 보안 설정을 구성할 수 있습니다.
 

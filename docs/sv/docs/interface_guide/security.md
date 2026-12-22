@@ -1,8 +1,14 @@
 # Security {#security}
 
-**Note**: This page was introduced in firmware v4.5.
+!!! note "Firmwarehistorik"
 
-Öppna **SYSTEM** -> **Security** på vänster sida i webbadministrationspanelen.
+    Sidan **Security** introducerades i firmware v4.5.
+
+    I firmware v4.5 till v4.8 låg sidan **Security** under **SYSTEM** och innehöll fyra sektioner: Admin Password, Access Control (kallad Local Access Control i firmware v4.7 och tidigare), Remote Access Control och Open Ports on Router.
+
+    Sedan firmware v4.9 är **SECURITY** ett alternativ på huvudmenyn. Inställningarna för **Admin Password** finns nu under **SYSTEM** -> **Admin Password**, medan de övriga tre sektionerna finns under **SECURITY** -> **Admin Access**. Se [Admin Password](./admin_password.md) och [Admin Access](./admin_access.md) för mer information.
+
+I firmware v4.5 till v4.8 öppnar du **SYSTEM** -> **Security** i webbadministrationspanelen. För firmware v4.9 och senare, se [Admin Password](admin_password.md) och [Admin Access](admin_access.md).
 
 På sidan kan du konfigurera olika säkerhetsinställningar för att skydda nätverket och routern mot obehörig åtkomst.
 

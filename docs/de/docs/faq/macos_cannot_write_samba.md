@@ -71,4 +71,8 @@ Versuchen Sie, dieses Problem mit den folgenden Methoden zu beheben.
 
 ---
 
+Weiterführende Artikel:
+
+- [Netzwerkspeicher](../interface_guide/network_storage.md)
+
 Haben Sie noch Fragen? Besuchen Sie unser [Community Forum](https://forum.gl-inet.com){target="_blank"} oder [Kontaktieren Sie uns](https://www.gl-inet.com/contacts/){target="_blank"}.

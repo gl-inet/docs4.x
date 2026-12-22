@@ -71,4 +71,8 @@ Probeer het probleem met de volgende methoden op te lossen.
 
 ---
 
+Gerelateerde artikelen:
+
+- [Netwerkopslag](../interface_guide/network_storage.md)
+
 Heb je nog vragen? Bezoek ons [Community Forum](https://forum.gl-inet.com){target="_blank"} of [neem contact met ons op](https://www.gl-inet.com/contacts/){target="_blank"}.

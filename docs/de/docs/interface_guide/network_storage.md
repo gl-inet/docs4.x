@@ -2,23 +2,23 @@
 
 ## Einführung {#introduction}
 
-Mit Network Storage können Dateien drahtlos zwischen Geräten freigegeben werden, indem Sie ein USB-Laufwerk oder eine SD-Karte an Ihren Router anschließen. Der Router stellt das Speichergerät als freigegebenes Netzlaufwerk bereit, auf das alle über Wi-Fi verbundenen Geräte zugreifen können.
+Mit Network Storage können Sie Dateien von einem an den Router angeschlossenen USB-Laufwerk oder einer microSD-Karte freigeben. Geräte im Netzwerk können über ein unterstütztes Dateifreigabeprotokoll und entsprechend den konfigurierten Zugriffsberechtigungen auf freigegebene Ordner zugreifen.
 
-Einige GL.iNet-Modelle verfügen über einen MicroSD(TF)-Kartenslot, andere über USB-Ports für USB-Sticks und tragbare externe Festplatten. Für diese Speichergeräte können Sie Samba, WebDAV und DLNA konfigurieren. Unterstützt werden gängige Formate wie NTFS, FAT32 und EXT4.
+Je nach Modell verfügen GL.iNet-Router über einen microSD-(TF)-Kartensteckplatz, einen USB-Port für USB-Sticks und tragbare externe Festplatten oder beides. Sie können Dateien über Samba, WebDAV oder DLNA freigeben, abhängig davon, welche Dienste Ihr Modell unterstützt. Unterstützte Dateisysteme sind NTFS, FAT32 und ext4.
 
 !!! Note 
 
-    1. Der Stromverbrauch einer USB-Festplatte ist relativ hoch. Verwenden Sie sie mit externer Stromversorgung, da es sonst zu Fehlfunktionen kommen kann.
+    1. USB-Festplatten benötigen möglicherweise mehr Strom, als der USB-Port des Routers liefern kann. Verwenden Sie eine externe Stromversorgung, falls das Laufwerk diese benötigt.
 
-    2. Einige Modelle besitzen zwar einen USB-Port oder einen MicroSD-Slot, verfügen jedoch nur über begrenzten Speicherplatz und unterstützen kein Network Storage.
+    2. Einige Modelle besitzen einen USB-Port, unterstützen jedoch wegen des begrenzten internen Flash-Speichers kein Network Storage.
 
-    3. Im webbasierten Admin Panel können Sie nur freigegebene Ordner verwalten. Um Dateien auf Ihrem Speichergerät zu verwalten, verwenden Sie bitte die [mobile app](https://www.gl-inet.com/app/#download-app-glinet){target="_blank"}.
+    3. Im webbasierten Admin Panel können Sie freigegebene Ordner konfigurieren, aber keine Dateien verwalten. Verwenden Sie zur Dateiverwaltung einen kompatiblen Client wie unten beschrieben oder die [mobile App](https://www.gl-inet.com/app/#download-app-glinet){target="_blank"}.
 
 ## Unterstützte Modelle {#supported-models}
 
-In der Regel unterstützen Modelle mit USB-Port oder MicroSD(TF)-Slot Network Storage, also die Dateifreigabe.
+Die folgende Tabelle zeigt die Modelle, die Network Storage unterstützen, und die jeweils verfügbaren Dienste.
 
-Bei Geräten mit 32 MB Flash-Speicher oder weniger wird die Network-Storage-Funktion derzeit nicht unterstützt.
+Modelle mit 32 MB internem Flash-Speicher oder weniger unterstützen Network Storage nicht.
 
 | Routermodell                           | Samba | WebDAV | DLNA | USB-Port | MicroSD-Karte |
 | :------------------------------------- | :---: | :---: | :---: | :------: | :-----------: |
@@ -48,15 +48,15 @@ Bei Geräten mit 32 MB Flash-Speicher oder weniger wird die Network-Storage-Funk
 
 ## Speichergerät anschließen {#connect-storage-device}
 
-Bei einer TF-Karte müssen Sie den Router zunächst ausschalten, die TF-Karte einsetzen und den Router anschließend wieder einschalten.
+Schalten Sie zum Einsetzen einer microSD-(TF)-Karte den Router aus, setzen Sie die Karte ein und schalten Sie den Router anschließend wieder ein.
 
-Ein USB-Laufwerk können Sie direkt an den USB-Port anschließen. Bei einer tragbaren externen Festplatte verbinden Sie diese bitte zusätzlich mit einer separaten Stromversorgung, falls vorhanden.
+Schließen Sie ein USB-Laufwerk an den USB-Port des Routers an. Falls das Laufwerk eine externe Stromversorgung benötigt, schließen Sie diese ebenfalls an.
 
 Melden Sie sich am webbasierten Admin Panel des Routers an und gehen Sie zu **APPLICATIONS** -> **Network Storage**.
 
 ![network storage](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/network_storage_init.png){class="glboxshadow"}
 
-Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wie unten angezeigt.
+Sobald der Router das Speichergerät erkennt, zeigt die Seite dessen Details wie unten dargestellt an.
 
 ![network storage, disk found](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/disk_found.png){class="glboxshadow"}
 
@@ -66,38 +66,38 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
     ![samba 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba1.png){class="glboxshadow"}
 
-    * **Allow Access Samba from WAN**: Wenn Geräte im vorgelagerten Netzwerk auf den Samba-Dienst zugreifen sollen.
+    * **Allow Access Samba from WAN**: Aktivieren Sie diese Option, damit Geräte im Netzwerk auf der WAN-Seite des Routers auf den Samba-Dienst zugreifen können.
 
 
-2. Klicken Sie auf **Quick Setup Share**, um den Freigabelink einzurichten.
+2. Klicken Sie auf **Quick Setup Share**, um einen freigegebenen Ordner einzurichten.
 
     ![samba 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba2.png){class="glboxshadow"}
 
-3. Fügen Sie einen Benutzer hinzu und klicken Sie auf **Next**. Wenn bereits ein Konto vorhanden ist, wird dieser Schritt übersprungen.
+3. Fügen Sie einen Benutzer hinzu und klicken Sie auf **Next**. Dieser Schritt wird übersprungen, wenn bereits ein Benutzerkonto für die Dateifreigabe vorhanden ist.
 
     ![samba 3](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba3.png){class="glboxshadow"}
 
-4. Klicken Sie auf das Dreiecksymbol, um alle Ordner anzuzeigen. Wählen Sie einen Ordner zur Freigabe aus und klicken Sie auf **Next**. Wenn Sie die gesamte Festplatte freigeben möchten, wählen Sie stattdessen den Datenträgernamen (z. B. disk1_part1).
+4. Klicken Sie auf das Dreiecksymbol, um die Ordnerliste aufzuklappen. Wählen Sie einen Ordner zur Freigabe aus und klicken Sie auf **Next**. Um alle Ordner unter einem Speichereintrag freizugeben, wählen Sie dessen Namen aus (zum Beispiel `disk1_part1`).
 
     ![samba 4](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba4.png){class="glboxshadow"}
 
 5. Richten Sie den freigegebenen Ordner ein.
 
-    Der im vorherigen Schritt erstellte Benutzer wird standardmäßig zu **Read-Only User** hinzugefügt. Wenn er Dateien schreiben oder löschen können soll, entfernen Sie ihn aus Read-Only User, fügen Sie ihn zu **Read-Write User** hinzu und klicken Sie auf **Apply**.
+    Der neue Benutzer wird standardmäßig zu **Read-Only User** hinzugefügt. Damit er Dateien ändern oder löschen kann, entfernen Sie ihn aus **Read-Only User** und fügen Sie ihn zu **Read-Write User** hinzu. Klicken Sie auf **Apply**, um die Einstellungen zu speichern.
 
-    Aus Sicherheitsgründen wird empfohlen, **Anonymous Access** nicht zu aktivieren.
+    Lassen Sie **Anonymous Access** aus Sicherheitsgründen deaktiviert.
 
     ![samba 5](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba5.png){class="glboxshadow"}
 
-6. Rufen Sie den Zugriffslink für den Ordner ab.
+6. Kopieren Sie den Zugriffslink für den Ordner.
 
-    Auf der Seite wird der Link für Windows und Unix-ähnliche Betriebssysteme angezeigt. Zu Unix-ähnlichen Systemen zählen unter anderem Android, iOS, macOS und Ubuntu.
+    Die Seite zeigt Zugriffslinks für Windows und Unix-ähnliche Betriebssysteme an, darunter macOS, Linux, Android und iOS.
 
-    Sie können jetzt über den Samba-Dienst über diese Links auf Ihren freigegebenen Ordner zugreifen. Details finden Sie [hier](#samba-client).
+    Verwenden Sie den passenden Link, um auf den freigegebenen Ordner zuzugreifen. Eine Anleitung finden Sie unter [Samba-Client](#samba-client).
 
     ![samba 6](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/samba6.png){class="glboxshadow"}
 
-    **Hinweis:** Wenn Sie **Allow Access Samba from WAN** aktivieren und aus einem vorgelagerten Netzwerk auf den freigegebenen Ordner zugreifen, ersetzen Sie bitte die Router-IP im Zugriffslink (standardmäßig `192.168.8.1`) durch die WAN-IP Ihres Routers. Diese finden Sie auf der INTERNET-Seite im webbasierten Admin Panel.
+    **Hinweis:** Wenn **Allow Access Samba from WAN** aktiviert ist und Sie aus dem Netzwerk auf der WAN-Seite des Routers auf den freigegebenen Ordner zugreifen, ersetzen Sie die LAN-IP-Adresse im Zugriffslink (standardmäßig 192.168.8.1) durch die WAN-IP-Adresse des Routers. Diese wird auf der Seite **INTERNET** im webbasierten Admin Panel angezeigt.
 
 ---
 
@@ -107,42 +107,42 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
     ![webdav 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav1.png){class="glboxshadow"}
 
-    * **Allow Access WebDAV from WAN**: Wenn Geräte im vorgelagerten Netzwerk auf den WebDAV-Dienst zugreifen sollen.
+    * **Allow Access WebDAV from WAN**: Aktivieren Sie diese Option, damit Geräte im Netzwerk auf der WAN-Seite des Routers auf den WebDAV-Dienst zugreifen können.
 
-    * **WebDAV Protocol**: **HTTP** ist nicht verschlüsselt; verwenden Sie es auf eigenes Risiko. **HTTPS** ist verschlüsselt und verwendet ein selbstsigniertes Zertifikat.
+    * **WebDAV Protocol**: **HTTP** verschlüsselt den Datenverkehr nicht. **HTTPS** verschlüsselt den Datenverkehr und verwendet ein selbstsigniertes Zertifikat.
 
-    * **WebDAV Port**: Die Portnummer muss nur geändert werden, wenn es einen Konflikt gibt. Der empfohlene Portbereich ist 1024 bis 65535.
+    * **WebDAV Port**: Behalten Sie den Standardport bei, sofern kein Konflikt mit einem anderen Dienst besteht. Wenn Sie ihn ändern, verwenden Sie einen Port im empfohlenen Bereich von 1024–65535.
 
 
-2. Klicken Sie auf **Quick Setup Share**, um den Freigabelink einzurichten.
+2. Klicken Sie auf **Quick Setup Share**, um einen freigegebenen Ordner einzurichten.
 
     ![Schnelleinrichtung einer WebDAV-Freigabe](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav2.png){class="glboxshadow"}
 
-3. Fügen Sie einen Benutzer hinzu und klicken Sie auf **Next**. Wenn bereits ein Konto vorhanden ist, wird dieser Schritt übersprungen.
+3. Fügen Sie einen Benutzer hinzu und klicken Sie auf **Next**. Dieser Schritt wird übersprungen, wenn bereits ein Benutzerkonto für die Dateifreigabe vorhanden ist.
 
     ![webdav 3](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav3.png){class="glboxshadow"}
 
-4. Klicken Sie auf das Dreiecksymbol, um alle Ordner anzuzeigen. Wählen Sie einen Ordner zur Freigabe aus und klicken Sie auf **Next**. Wenn Sie die gesamte Festplatte freigeben möchten, wählen Sie stattdessen den Datenträgernamen (z. B. disk1_part1).
+4. Klicken Sie auf das Dreiecksymbol, um die Ordnerliste aufzuklappen. Wählen Sie einen Ordner zur Freigabe aus und klicken Sie auf **Next**. Um alle Ordner unter einem Speichereintrag freizugeben, wählen Sie dessen Namen aus (zum Beispiel `disk1_part1`).
 
     ![webdav 4](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav4.png){class="glboxshadow"}
 
 5. Richten Sie den freigegebenen Ordner ein.
 
-    Der im vorherigen Schritt erstellte Benutzer wird standardmäßig zu **Read-Only User** hinzugefügt. Wenn er Dateien schreiben oder löschen können soll, entfernen Sie ihn aus Read-Only User, fügen Sie ihn zu **Read-Write User** hinzu und klicken Sie auf **Apply**.
+    Der neue Benutzer wird standardmäßig zu **Read-Only User** hinzugefügt. Damit er Dateien ändern oder löschen kann, entfernen Sie ihn aus **Read-Only User** und fügen Sie ihn zu **Read-Write User** hinzu. Klicken Sie auf **Apply**, um die Einstellungen zu speichern.
 
-    Aus Sicherheitsgründen wird empfohlen, **Anonymous Access** nicht zu aktivieren.
+    Lassen Sie **Anonymous Access** aus Sicherheitsgründen deaktiviert.
 
     ![webdav 5](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav5.png){class="glboxshadow"}
 
-6. Rufen Sie den Zugriffslink für den Ordner ab.
+6. Kopieren Sie den Zugriffslink für den Ordner.
 
-    Auf der Seite wird der Link für Windows und Unix-ähnliche Betriebssysteme angezeigt. Zu Unix-ähnlichen Systemen zählen unter anderem Android, iOS, macOS und Ubuntu.
+    Die Seite zeigt Zugriffslinks für Windows und Unix-ähnliche Betriebssysteme an, darunter macOS, Linux, Android und iOS.
 
-    Sie können jetzt über den WebDAV-Dienst über diese Links auf Ihren freigegebenen Ordner zugreifen. Details finden Sie [hier](#webdav-client).
+    Verwenden Sie den passenden Link, um auf den freigegebenen Ordner zuzugreifen. Eine Anleitung finden Sie unter [WebDAV-Client](#webdav-client).
 
     ![webdav 6](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/webdav6.png){class="glboxshadow"}
 
-    **Hinweis:** Wenn Sie **Allow Access WebDAV from WAN** aktivieren und aus einem vorgelagerten Netzwerk auf den freigegebenen Ordner zugreifen, ersetzen Sie bitte die Router-IP im Zugriffslink (standardmäßig `192.168.8.1`) durch die WAN-IP Ihres Routers. Diese finden Sie auf der INTERNET-Seite im webbasierten Admin Panel.
+    **Hinweis:** Wenn **Allow Access WebDAV from WAN** aktiviert ist und Sie aus dem Netzwerk auf der WAN-Seite des Routers auf den freigegebenen Ordner zugreifen, ersetzen Sie die LAN-IP-Adresse im Zugriffslink (standardmäßig 192.168.8.1) durch die WAN-IP-Adresse des Routers. Diese wird auf der Seite **INTERNET** im webbasierten Admin Panel angezeigt.
 
 ---
 
@@ -152,11 +152,11 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
     ![enable dlna](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/dlna1.png){class="glboxshadow"}
 
-2. Ändern Sie bei Bedarf den Share Path auf der rechten Seite.
+2. Ändern Sie bei Bedarf den **Share Path**.
 
     ![dlna share path](https://static.gl-inet.com/docs/router/en/4/interface_guide/network_storage/dlna2.png){class="glboxshadow"}
 
-3. Verbinden Sie Ihren Smart-TV mit dem Router. Er erkennt den DLNA-Server automatisch.
+3. Verbinden Sie einen DLNA-kompatiblen Smart-TV mit dem Netzwerk des Routers und suchen Sie anschließend mit dessen Mediaplayer nach dem DLNA-Server.
 
 ---
 
@@ -164,7 +164,7 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
 === "Windows"
 
-    Hier ist ein Beispiel mit Windows 11; es gilt auch für Windows 10.
+    Das folgende Beispiel verwendet Windows 11. Die Schritte sind unter Windows 10 ähnlich, die Menüoptionen können jedoch abweichen.
 
     Öffnen Sie den Datei-Explorer und klicken Sie dann mit der rechten Maustaste auf **This PC** (im linken Bereich). Wählen Sie im Kontextmenü **Show more options** -> **Add a network location**.
 
@@ -174,11 +174,11 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
     ![windows 11 add network location](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/windows11_add_network_location_2.png){class="glboxshadow"}
 
-    Geben Sie den Samba-Zugriffslink ein und klicken Sie dann auf **Next**.
+    Geben Sie den in den Samba-Einstellungen angezeigten Windows-Zugriffslink ein und klicken Sie auf **Next**.
 
     ![windows 11 add network location](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/windows11_add_network_location_3.png){class="glboxshadow"}
 
-    Geben Sie diesem Speicherort einen Namen. Klicken Sie auf **Next**.
+    Geben Sie einen Namen für diesen Netzwerkspeicherort ein und klicken Sie auf **Next**.
 
     ![windows 11 add network location](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/windows11_add_network_location_4.png){class="glboxshadow"}
 
@@ -186,31 +186,31 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
     ![windows 11 add network location](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/windows11_add_network_location_5.png){class="glboxshadow"}
 
-    Wenn Benutzername und Passwort erforderlich sind, werden Sie zur Eingabe der Zugangsdaten aufgefordert. Klicken Sie dann auf **OK**.
+    Geben Sie bei Aufforderung Ihren Benutzernamen und Ihr Passwort für die Dateifreigabe ein und klicken Sie auf **OK**.
 
     ![windows 11 add network location](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/windows11_add_network_location_6.png){class="glboxshadow"}
 
 === "macOS"
 
-    Auf Samba können Sie über den Finder zugreifen.
+    Verwenden Sie den Finder, um über SMB auf den freigegebenen Ordner zuzugreifen.
 
-    Öffnen Sie den Finder und klicken Sie im Menü auf Go -> Connect to Server. Kopieren Sie den Samba-Zugriffslink und fügen Sie ihn ein.
+    Öffnen Sie den Finder und wählen Sie in der Menüleiste **Go** -> **Connect to Server**. Fügen Sie den in den Samba-Einstellungen angezeigten Unix-Zugriffslink ein.
 
     ![network storage, mac os finder connect to server](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/finder_connect_to_server.png){class="glboxshadow"}
 
-    Anschließend werden Sie nach Benutzername und Passwort gefragt. Der Benutzername entspricht dem Namen, den Sie bei **Shared Folder Settings** eingerichtet haben.
+    Geben Sie bei Aufforderung den Benutzernamen und das Passwort ein, die Sie beim Einrichten des freigegebenen Ordners erstellt haben.
 
-    Wenn Sie anonymen Zugriff eingerichtet haben, wählen Sie in der folgenden Abbildung bitte **Guest**.
+    Wenn **Anonymous Access** aktiviert ist, wählen Sie stattdessen **Guest**.
 
     ![network storage, mac os finder connect to server username password](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/finder_username_password.png){class="glboxshadow"}
 
-    Klicken Sie auf **Continue**. Danach wird Samba in der Seitenleiste des Finders angezeigt.
+    Klicken Sie auf **Continue**. Der verbundene Server erscheint in der Seitenleiste des Finders.
 
     ![network storage, mac os finder samba connected](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/finder_samba_connected.png){class="glboxshadow"}
 
 === "Android"
 
-    Es gibt viele Android-Apps mit Samba-Unterstützung. Hier ist ein Beispiel mit [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"}.
+    Viele Android-Apps unterstützen die Dateifreigabe über SMB. Das folgende Beispiel verwendet [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"}.
 
     Tippen Sie auf der Startseite auf **NETWORK**.
 
@@ -230,33 +230,33 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
 === "iOS"
 
-    Die iOS-App [Files](https://apps.apple.com/us/app/files/id1232058109){target="_blank"} unterstützt Samba. Alternativ können Sie andere Apps verwenden, z. B. [Documents](https://apps.apple.com/us/app/documents-file-reader-browser/id364901807){target="_blank"}.
+    Die iOS-App [Files](https://apps.apple.com/us/app/files/id1232058109){target="_blank"} unterstützt die Dateifreigabe über SMB. Sie können auch andere Apps wie [Documents](https://apps.apple.com/us/app/documents-file-reader-browser/id364901807){target="_blank"} verwenden.
 
-    Im folgenden Abschnitt wird beschrieben, wie Sie sich jeweils mit der **Files**-App und der **Documents**-App mit Samba verbinden.
+    Die folgenden Beispiele zeigen, wie Sie mit den beiden Apps auf den freigegebenen Ordner zugreifen.
 
     - Anleitung zum Verbinden mit einem Samba-Server über die [Files](https://apps.apple.com/us/app/files/id1232058109){target="_blank"}-App.
 
-        Öffnen Sie die **Files**-App. Sie ist standardmäßig installiert und sollte auf Ihrem Home-Bildschirm zu finden sein. Da **Files** inzwischen entfernt werden kann, müssen Sie die App gegebenenfalls erneut aus dem App Store installieren, wenn sie nicht angezeigt wird.
+        Öffnen Sie die **Files**-App. Falls Sie sie zuvor entfernt haben, installieren Sie sie erneut aus dem App Store.
 
         ![search files on iphone](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/ios15-iphone-12-pro-home-screen-search-files.jpg){class="glboxshadow" width="300"}
 
-        Stellen Sie sicher, dass Sie sich unten auf der Registerkarte **Browse** befinden. Tippen Sie oben rechts auf das Symbol „…“ (drei Punkte), um das Kontextmenü der App anzuzeigen.
+        Tippen Sie unten auf die Registerkarte **Browse** und anschließend oben rechts auf **More** (drei Punkte).
 
         ![ios files set up SMB](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/ios_files_smb_1.png){class="glboxshadow" width="560"}
 
-        Tippen Sie oben im Menü auf **Connect to Server**. Geben Sie auf dem nächsten Bildschirm die URL für die Serververbindung ein. Sie finden die URL unter [Shared Link](#set-up-samba). Tippen Sie oben rechts auf **Next**, um fortzufahren.
+        Tippen Sie auf **Connect to Server**. Geben Sie den unter [Samba einrichten](#set-up-samba) erhaltenen Unix-Zugriffslink ein und tippen Sie auf **Connect**.
 
         ![ios files set up SMB](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/ios_files_smb_2.png){class="glboxshadow" width="560"}
 
-        Auf dem folgenden Bildschirm können Sie die Zugangsdaten eingeben, wenn Sie sich mit einer geschützten Netzwerkfreigabe verbinden. Tippen Sie auf **Registered User** und füllen Sie **Name** und **Password** mit Ihrem Samba-Benutzernamen und -Passwort aus. Alternativ können Sie auf **Guest** tippen, wenn Sie **Anonymous Access** aktiviert haben.
+        Wählen Sie **Registered User** und geben Sie Ihren Benutzernamen und Ihr Passwort für die Dateifreigabe in die Felder **Name** und **Password** ein. Wenn **Anonymous Access** aktiviert ist, wählen Sie stattdessen **Guest**.
 
         ![ios files set up SMB](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/ios_files_smb_3.png){class="glboxshadow" width="560"}
 
-        Tippen Sie oben rechts auf **Next**, um die Verbindung abzuschließen. Ihr iOS-Gerät sollte sich erfolgreich mit dem Server verbinden und eine Liste der verfügbaren Freigaben anzeigen.
+        Tippen Sie auf **Next**, um sich mit dem Server zu verbinden und die verfügbaren freigegebenen Ordner anzuzeigen.
 
         ![ios files set up SMB](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/ios_files_smb_4.png){class="glboxshadow" width="560"}
 
-        Die Samba-Freigabe wird unten im Menü unter der Überschrift **Shared** aufgeführt.
+        Der verbundene Server erscheint unter **Shared** auf der Registerkarte **Browse**.
 
         ![ios files set up SMB](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/ios_files_smb_5.png){class="glboxshadow" width="560"}
 
@@ -274,9 +274,9 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
         ![documents samba](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="560"}
 
-        **Title** ist der Name dieser Verbindung. **URL** ist der Zugriffslink. **Login** ist der Benutzername. Wenn anonymer Zugriff aktiviert ist, lassen Sie **Login** und **Password** einfach leer.
+        Geben Sie in **Title** einen Namen für die Verbindung, in **URL** den Zugriffslink und in **Login** und **Password** Ihre Zugangsdaten für die Dateifreigabe ein. Wenn **Anonymous Access** aktiviert ist, lassen Sie **Login** und **Password** leer.
 
-        Tippen Sie auf **Done**, um die Einrichtung abzuschließen.
+        Tippen Sie auf **Done**, um die Verbindung zu speichern.
 
         ![documents samba](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/samba_client/documents_4_samba.png){class="glboxshadow" width="560"}
 
@@ -286,7 +286,7 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
     Es gibt viele Programme mit WebDAV-Unterstützung, zum Beispiel [RaiDrive](https://www.raidrive.com/){target="_blank"}, [Cyberduck](https://cyberduck.io/download/){target="_blank"} und [WinSCP](https://winscp.net/eng/index.php){target="_blank"}.
 
-    Hier ist ein Beispiel mit RaiDrive.
+    Das folgende Beispiel verwendet RaiDrive.
 
     Klicken Sie oben auf die Schaltfläche **Add**.
 
@@ -294,11 +294,11 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
     Klicken Sie im Bereich **Storage** auf **NAS** -> **WebDAV**.
 
-    Aktivieren oder deaktivieren Sie im Bereich **Address** das Kontrollkästchen neben Address, um zwischen HTTPS und HTTP umzuschalten, und geben Sie anschließend die Adresse ein.
+    Aktivieren oder deaktivieren Sie im Bereich **Address** das Kontrollkästchen neben **Address**, um HTTPS oder HTTP auszuwählen, und geben Sie die Adresse ein. Verwenden Sie das in den WebDAV-Einstellungen des Routers konfigurierte Protokoll.
 
-    Geben Sie im Bereich **Account** Benutzername und Passwort ein oder aktivieren Sie **Anonymous**.
+    Geben Sie im Bereich **Account** Ihren Benutzernamen und Ihr Passwort für die Dateifreigabe ein. Wenn **Anonymous Access** auf dem Router aktiviert ist, wählen Sie stattdessen **Anonymous**.
 
-    Klicken Sie abschließend auf **Connect**. Danach wird im Datei-Explorer ein Laufwerk X hinzugefügt.
+    Klicken Sie auf **Connect**. Der freigegebene Ordner erscheint im Datei-Explorer unter dem ausgewählten Laufwerksbuchstaben.
 
     ![RaiDrive WebDAV](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/raidrive_new_drive_webdav.png){class="glboxshadow"}
 
@@ -306,7 +306,7 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
     Es gibt viele Apps mit WebDAV-Unterstützung, zum Beispiel [FE File Explorer](https://apps.apple.com/hk/app/fe-file-explorer/id1444382558?l=en&mt=12){target="_blank"} und [Cyberduck](https://cyberduck.io/download/){target="_blank"}.
 
-    Hier ist ein Beispiel mit FE File Explorer.
+    Das folgende Beispiel verwendet FE File Explorer.
 
     Klicken Sie oben auf die Schaltfläche **Add**.
 
@@ -316,17 +316,17 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/fe_file_explorer_webdav.png){class="glboxshadow"}
 
-    Geben Sie die Verbindungseinstellungen ein. Wenn anonymer Zugriff aktiviert ist, lassen Sie **User Name** und **Password** einfach leer. Klicken Sie dann auf **Save & Connect**.
+    Geben Sie die Verbindungseinstellungen ein. Wenn **Anonymous Access** auf dem Router aktiviert ist, lassen Sie **User Name** und **Password** leer. Klicken Sie auf **Save & Connect**.
 
     ![FE File Explorer WebDAV](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/fe_file_explorer_webdav_connection_setting.png){class="glboxshadow"}
 
-    Möglicherweise erscheint eine Warnung wie *The following secure server (null) uses an untrusted certificate. Trust this server?*. Das liegt daran, dass der Router ein selbstsigniertes Zertifikat verwendet. Bitte vertrauen Sie diesem Zertifikat.
+    Beim Verbinden über HTTPS kann eine Zertifikatswarnung erscheinen, weil der Router ein selbstsigniertes Zertifikat verwendet. Prüfen Sie vor dem Akzeptieren des Zertifikats, ob die Serveradresse mit der Adresse Ihres Routers übereinstimmt.
 
 === "Android"
 
     Es gibt viele Android-Apps mit WebDAV-Unterstützung. Hier ist ein Beispiel mit [Cx File Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer&hl=en&gl=US){target="_blank"}.
 
-    **Hinweis**: Cx File Explorer unterstützt keinen anonymen Zugriff.
+    **Hinweis:** Cx File Explorer unterstützt bei WebDAV-Verbindungen keinen anonymen Zugriff.
 
     Tippen Sie auf der Startseite auf **NETWORK**.
 
@@ -360,20 +360,25 @@ Schließen Sie das Speichergerät an. Sobald es erkannt wurde, wird die Seite wi
 
     ![documents WebDAV](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/documents_3.png){class="glboxshadow" width="380"}
 
-    **Title** ist der Name dieser Verbindung. **URL** ist der Zugriffslink. **Login** ist der Benutzername.
+    Geben Sie in **Title** einen Namen für die Verbindung, in **URL** den Zugriffslink und in **Login** und **Password** Ihre Zugangsdaten für die Dateifreigabe ein.
 
-    Tippen Sie auf **Done**, um die Einrichtung abzuschließen.
+    Tippen Sie auf **Done**, um die Verbindung zu speichern.
 
     ![documents WebDAV](https://static.gl-inet.com/docs/router/de/4/interface_guide/network_storage/webdav_client/documents_4_webdav.png){class="glboxshadow" width="380"}
 
 ## Mobile App verwenden {#using-mobile-app}
 
-Im webbasierten Admin Panel können Sie nur freigegebene Ordner verwalten. Um Dateien auf Ihrem Speichergerät zu verwalten, verwenden Sie bitte die [mobile app](https://www.gl-inet.com/app/#download-app-glinet){target="_blank"}.
+Im webbasierten Admin Panel können Sie freigegebene Ordner konfigurieren, aber keine Dateien verwalten. Mit der [mobilen App](https://www.gl-inet.com/app/#download-app-glinet){target="_blank"} können Sie Dateien verwalten, wenn Sie über das lokale Netzwerk mit dem Router verbunden sind.
 
-- Beim Zugriff über das **lokale Netzwerk** werden Ihr Speichergerät und dessen Kapazität angezeigt, und Lese-/Schreibzugriff wird unterstützt.
+- Wenn Sie über die App im **lokalen Netzwerk** eine Verbindung zum Router herstellen, können Sie das Speichergerät und dessen Kapazität anzeigen sowie Dateien lesen und schreiben.
 
-- Beim Zugriff über die **Cloud** werden Ihr Speichergerät und dessen Kapazität angezeigt, jedoch wird kein Lese-/Schreibzugriff unterstützt.
+- Wenn Sie über die App über die **Cloud** eine Verbindung zum Router herstellen, können Sie das Speichergerät und dessen Kapazität anzeigen, aber keine Dateien lesen oder schreiben.
 
 ---
+
+Weiterführende Artikel:
+
+- [macOS kann nicht auf eine Samba-Freigabe schreiben](../faq/macos_cannot_write_samba.md)
+- [Mit WinSCP auf freigegebene Dateien zugreifen](../tutorials/winscp_share_file.md)
 
 Haben Sie noch Fragen? Besuchen Sie unser [Community Forum](https://forum.gl-inet.com){target="_blank"} oder [kontaktieren Sie uns](https://www.gl-inet.com/contacts/){target="_blank"}.

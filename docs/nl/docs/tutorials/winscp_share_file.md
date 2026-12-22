@@ -24,4 +24,8 @@ Voer je gebruikersnaam en wachtwoord in, sla de gegevens op en meld je aan. De g
 
 ---
 
+Gerelateerde artikelen:
+
+- [Netwerkopslag](../interface_guide/network_storage.md)
+
 Still have questions? Visit our [Community Forum](https://forum.gl-inet.com){target="_blank"} or [Contact us](https://www.gl-inet.com/contacts/){target="_blank"}.

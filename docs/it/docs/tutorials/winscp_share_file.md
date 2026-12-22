@@ -24,4 +24,8 @@ Inserisci nome utente e password, quindi fai clic su save e login: la cartella c
 
 ---
 
+Articoli correlati:
+
+- [Archiviazione di rete](../interface_guide/network_storage.md)
+
 Hai ancora domande? Visita il nostro [Community Forum](https://forum.gl-inet.com){target="_blank"} oppure [contattaci](https://www.gl-inet.com/contacts/){target="_blank"}.

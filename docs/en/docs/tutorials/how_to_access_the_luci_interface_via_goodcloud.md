@@ -8,6 +8,8 @@ GL.iNet [GoodCloud](https://www.goodcloud.xyz/){target="_blank"} breaks through 
 - Network Environment: The network to which the router is connected is stable and can access the Internet normally.
 - Device Binding: [Bind your GL.iNet router to your GoodCloud account](../interface_guide/cloud.md#bind-devices-to-cloud). If you don't have a GoodCloud account, please [register](https://www.goodcloud.xyz/){target="_blank"} one.
 
+**Note**: Ensure LuCI is installed on your router before proceeding. If it is not installed, go to **SYSTEM** -> **Advanced Settings** to install it.
+
 ## Steps to Access the LuCI Interface via GoodCloud {#steps-to-access-the-luci-interface-via-goodcloud}
 
 ### For Firmware Version 4.7 or Above {#for-firmware-version-47-or-above}
@@ -18,11 +20,17 @@ Starting from v4.7, users can directly access the LuCI page from the GoodCloud p
 
 2. On the left side -> **Devices** -> **Bound Devices**, Click the name of the device you want to access, then you will see the icons of Remote Web Access.
 
-    ![remote gui](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/remote_gui_mt6000.png){class="glboxshadow"}
+    ![remote gui](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/remote_gui_mg1300.png){class="glboxshadow"}
 
-    The pop-up window displays the port 80. Change the port to **8080**, click Apply.
+    Click **Remote GUI**, select **HTTP** or **HTTPS**, and enter the corresponding port, as shown below.
 
-    ![change port](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/change_port.png){class="glboxshadow"}
+    - **HTTP**: Set the port to `8080`, then click Apply.
+
+        ![change port 1](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/change_port_1.png){class="glboxshadow" width=500}
+
+    - **HTTPS** (firmware v4.8 and later): Set the port to `8443`, then click Apply.
+
+        ![change port 2](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/change_port_2.png){class="glboxshadow" width=500}
 
 3. You will be redirected to the LuCI login page. Enter your admin password to log in.
 
@@ -30,7 +38,7 @@ Starting from v4.7, users can directly access the LuCI page from the GoodCloud p
 
 4. You have successfully logged in to LuCI.
 
-    ![luci interface](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/log_in_luci_mt6000.png){class="glboxshadow"}    
+    ![luci interface](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/log_in_luci_mg1300.png){class="glboxshadow" width=600}    
 
 ### For Firmware Version 4.6 or Below {#for-firmware-version-46-or-below}
 

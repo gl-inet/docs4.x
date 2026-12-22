@@ -27,7 +27,7 @@ Select the appropriate steps based on your device model.
 2. Download the cfg configuration file and adjust the buffer size.
 
     ```
-    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/4G_5G_2.cfg
+    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/Qaul_default.cfg
     ```
 
     ```

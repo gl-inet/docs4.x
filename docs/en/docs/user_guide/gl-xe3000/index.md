@@ -149,7 +149,7 @@ To set up Wireless, refer to [Wireless](../../interface_guide/wireless_v4.8.md).
 
 ## Clients {#clients}
 
-On the left side of the web Admin Panel, go to **CLIENT**.
+On the left side of the web Admin Panel, go to **CLIENTS**.
 
 The Clients page displays information about connected devices. For each client, it shows the name, IP and MAC addresses, download and upload speeds, total traffic, and provides the ability to block the client or perform other actions.
 

@@ -73,7 +73,13 @@ Failover is the default mode when there are multi-wan connections. If the active
 
 ![multi-wan failover](https://static.gl-inet.com/docs/router/en/4/interface_guide/multi-wan/failover.png){class="glboxshadow"}
 
-You can set the priority of each interface: when the currently used interface fails, the router switches to the next available interface with the highest priority. Once a higher-priority connection is restored, the router will automatically switch back to it.
+You can set the priority of each interface. If the active interface fails, the router sends new connections through the next available interface with the highest priority. When a higher-priority interface becomes available again, new connections use that interface.
+
+For example, if **WAN 1** is the higher-priority interface and **WAN 2** is the backup:
+
+1. If WAN 1 fails, new connections use WAN 2.
+2. When WAN 1 is available again, new connections use WAN 1.
+3. Connections that were already established through WAN 2 stay on WAN 2 until they end. They are not moved to WAN 1, because moving them would interrupt those connections.
 
 ### Load Balance {#load-balance}
 

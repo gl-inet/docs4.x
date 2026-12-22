@@ -130,9 +130,19 @@ Configure your Spitz Plus using one of the supported internet connection methods
 
 ---
 
-Below is an overview of the features in the Spitz Plus web Admin Panel.
+The following sections describe each menu in the left navigation bar of the Spitz Plus web Admin Panel.
+
+## Internet {#internet}
+
+On the left side of the web Admin Panel, go to **INTERNET**.
+
+This page displays your router's internet connection status, Wi-Fi status, and the number of connected devices. It also allows you to configure up to four internet access methods: Ethernet, Repeater, Tethering, and Cellular, depending on your router model. You can use the Setup Wizard to guide you through configuring internet access. 
+
+To set up Internet, refer to [Internet](../../interface_guide/internet.md).
 
 ## Wireless {#wireless}
+
+On the left side of the web Admin Panel, go to **WIRELESS**.
 
 The Wireless page allows you to configure settings for both 5 GHz and 2.4 GHz Wi-Fi networks, including enabling/disabling Wi-Fi, setting TX power, specifying the Wi-Fi name (SSID), enabling/disabling randomized BSSID, selecting Wi-Fi security mode, setting Wi-Fi password, configuring SSID visibility, choosing the Wi-Fi mode, bandwidth, and channel.
 
@@ -140,11 +150,15 @@ To set up Wireless, refer to [Wireless](../../interface_guide/wireless_v4.8.md).
 
 ## Clients {#clients}
 
+On the left side of the web Admin Panel, go to **CLIENTS**.
+
 The Clients page displays information about connected devices. For each client, it shows the device name, connection type (i.e., via ethernet or Wi-Fi), IP and MAC addresses, download and upload speeds, total traffic, and provides the ability to reserve IP, block the client or perform other actions.
 
 To set up Clients, refer to [Clients](../../interface_guide/clients.md).
 
 ## Cloud Services {#cloud-services}
+
+On the left side of the web Admin Panel, go to **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -161,6 +175,8 @@ To set up Clients, refer to [Clients](../../interface_guide/clients.md).
     **Note**: Please upgrade your Spitz Plus to firmware v4.8 or above to use AstroWarp.
 
 ## VPN {#vpn}
+
+On the left side of the web Admin Panel, go to **VPN**.
 
 A VPN (virtual private network) creates a secure, encrypted traffic between your device and the VPN server. It provides an additional layer of privacy and security (VPN client) and allows you to access a remote network (VPN server). Spitz Plus supports OpenVPN and WireGuard. 
 
@@ -179,6 +195,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
     * [How to set up a WireGuard server](../../interface_guide/wireguard_server.md)
 
 ## Applications {#applications}
+
+On the left side of the web Admin Panel, go to **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -228,6 +246,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
     
 ## Network {#network}
 
+On the left side of the web Admin Panel, go to **NETWORK**.
+
 === "Port forwarding"
 
     Port forwarding allows remote servers and devices on the internet to access devices on a private network. To set up port forwarding, refer to [Port Forwarding](../../interface_guide/port_forwarding.md). 
@@ -263,7 +283,6 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
     The Port Management page allows you to configure the WAN and LAN ports, set the WAN/LAN interface to Ethernet, specify the MAC mode and MAC address for the WAN interface, and show the negotiated network port rate.
 
     To manage Ethernet ports, refer to [Port Management](../../interface_guide/ethernet_port.md).
-
 
 === "Network Mode"
 
@@ -302,6 +321,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
     To set up NAT settings, refer to [NAT Settings](../../interface_guide/nat_settings.md).
 
 ## System {#system}
+
+On the left side of the web Admin Panel, go to **SYSTEM**.
 
 === "Overview"
 

@@ -365,15 +365,21 @@ First, connect a device (e.g., computer, laptop or smartphone) to the Mudi 7 via
 
 Next, open a web browser and enter `192.168.8.1` in the address bar to access the login page. Select your language, set your admin password, and click **Apply**. You will then be logged into the Mudi 7 web Admin Panel.
 
-The following sections describe each item in the left sidebar of the Mudi 7 web Admin Panel.
+---
+
+The following sections describe each menu in the left navigation bar of the Mudi 7 web Admin Panel.
 
 ## Internet {#internet}
+
+On the left side of the web Admin Panel, go to **INTERNET**.
 
 The Internet page displays your router's internet connection status, Wi-Fi status, and the number of connected devices. On Mudi 7, you can configure Ethernet, Repeater, Tethering, Cellular, and USB Ethernet. You can use the Setup Wizard to guide you through configuring internet access.
 
 To set up Internet, refer to [Internet setup](#4-internet-setup).
 
 ## Wireless {#wireless}
+
+On the left side of the web Admin Panel, go to **WIRELESS**.
 
 The Wireless page allows you to configure settings for the 6 GHz, 5 GHz, and 2.4 GHz Wi-Fi networks, including enabling Wi-Fi, setting TX power, specifying the Wi-Fi name (SSID), enabling randomized BSSID, selecting Wi-Fi security mode and password, configuring SSID visibility, choosing the Wi-Fi mode, bandwidth, and channel. 
 
@@ -387,11 +393,15 @@ To set up Wireless, refer to [Wireless](../../interface_guide/wireless.md).
 
 ## Clients {#clients}
 
+On the left side of the web Admin Panel, go to **CLIENTS**.
+
 The Clients page displays information about connected devices. For each client, it shows the name, IP and MAC addresses, download and upload speeds, total traffic, and provides the ability to block the client or perform other actions.
 
 To set up Clients, refer to [Clients](../../interface_guide/clients.md).
 
 ## Cloud Services {#cloud-services}
+
+On the left side of the web Admin Panel, go to **CLOUD SERVICES**.
 
 === "GL.iNet Account"
 
@@ -405,13 +415,15 @@ To set up Clients, refer to [Clients](../../interface_guide/clients.md).
     
     To set up GoodCloud, refer to [GoodCloud](../../interface_guide/cloud.md).
 
-=== "AstroWarp"
+=== "GoodPAS"
 
-    AstroWarp is an advanced networking platform designed to provide seamless remote networking and remote device management. Built specifically for GL.iNet router integration, AstroWarp supports comprehensive device management across entire networks, enabling both upper and lower device control. With a focus on network-wide management and future support for hardware-level control, AstroWarp offers a more robust and dependable solution for managing devices and maintaining secure, stable networks. 
+    GoodPAS is an advanced networking feature designed for seamless remote access and device management. Built specifically for GL.iNet router integration, GoodPAS employs the AmneziaWG protocol with built-in traffic obfuscation to ensure secure and stable connections. GoodPAS lets you access your home network remotely. When your home router serves as the GoodPAS exit node, Internet traffic sent through GoodPAS uses that router's WAN public IP address.
+
+    To set up GoodPAS, refer to [GoodPAS](../../interface_guide/goodpas.md).
     
-    To set up AstroWarp, refer to [AstroWarp](../../interface_guide/astrowarp.md).
-
 ## VPN {#vpn}
+
+On the left side of the web Admin Panel, go to **VPN**.
 
 A VPN (virtual private network) creates a secure, encrypted traffic between your device and the VPN server. It provides an added layer of privacy and security (VPN client) and allows you to access a remote network (VPN server). Mudi 7 supports OpenVPN and WireGuard. 
 
@@ -430,6 +442,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
     * [How to set up a WireGuard server](../../interface_guide/wireguard_server.md)
 
 ## Network {#network}
+
+On the left side of the web Admin Panel, go to **NETWORK**.
 
 === "Multi-WAN"
 
@@ -498,6 +512,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
 
 ## Flow Control {#flow-control}
 
+On the left side of the web Admin Panel, go to **FLOW CONTROL**.
+
 === "DPI Engine"
 
     DPI (Deep Packet Inspection) is a core capability of intelligent network management. It can overcome the limitation of traditional routers (which only identify source or destination addresses), analyze data packet payloads in depth, and accurately identify user-accessed applications and websites through feature library comparison, enabling refined traffic classification and control. 
@@ -540,6 +556,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
 
 ## Security {#security}
 
+On the left side of the web Admin Panel, go to **SECURITY**.
+
 === "Port Forwarding"
 
     Port forwarding allows remote servers and devices on the internet to access devices on a private network. 
@@ -569,6 +587,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
     To set up NAT settings, refer to [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Applications {#applications}
+
+On the left side of the web Admin Panel, go to **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -615,6 +635,8 @@ A VPN (virtual private network) creates a secure, encrypted traffic between your
     To set up Tor, refer to [Tor](../../interface_guide/tor.md).
 
 ## System {#system}
+
+On the left side of the web Admin Panel, go to **SYSTEM**.
 
 === "Overview"
 

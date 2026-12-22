@@ -9465,8 +9465,8 @@
       "ko": {
         "source_hash": "b393f9373caa44e5c4d7f447e6cbe85b5b45ff86ff81ff8d738e7fcfa8c37b4d",
         "target_hash": "e6b37ed796dee036535fb6718e24a3cc46514d001b27990f89fc199cebef2ec7",
-        "model": "manual-sync",
-        "updated_at": 1797501762,
+        "model": "reviewed-no-target-change",
+        "updated_at": 1797502016,
         "source_blob": "2e567641890c4bfe73031b3290730957fbe8a558"
       }
     }

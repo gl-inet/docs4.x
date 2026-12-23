@@ -381,13 +381,13 @@ To set up Internet, refer to [Internet setup](#4-internet-setup).
 
 On the left side of the web Admin Panel, go to **WIRELESS**.
 
-The Wireless page allows you to configure settings for the 6 GHz, 5 GHz, and 2.4 GHz Wi-Fi networks, including enabling Wi-Fi, setting TX power, specifying the Wi-Fi name (SSID), enabling randomized BSSID, selecting Wi-Fi security mode and password, configuring SSID visibility, choosing the Wi-Fi mode, bandwidth, and channel. 
+The Wireless page allows you to configure Mudi 7's Main Network, Guest Network, and IoT Network. Mudi 7 supports the 2.4 GHz, 5 GHz, and 6 GHz bands; the frequency bands available for different Wi-Fi networks may vary.
 
 To set up Wireless, refer to [Wireless](../../interface_guide/wireless.md).
 
 **Note**: There are some differences in the wireless settings of the Mudi 7 compared with those of other GL.iNet Wi-Fi 7 routers.
 
-1. Due to chipset hardware constraints, the 5 GHz and 6 GHz Wi-Fi cannot be enabled simultaneously.
+1. Due to chipset hardware constraints, the 5 GHz and 6 GHz Wi-Fi cannot be enabled simultaneously. The IoT Network does not support the 6 GHz band.
 2. When Repeater is enabled, the Guest Network will be automatically disabled.
 3. As required by regulations, switch Wi-Fi to Outdoor mode when using it outdoors. This may reduce the coverage range. You can switch the Usage Environment (Indoor or Outdoor) at the top of the Wireless page. 
 
@@ -550,7 +550,7 @@ On the left side of the web Admin Panel, go to **FLOW CONTROL**.
 
 === "Parental Control"
 
-    Parental Control is designed to help you manage and control your children's devices. It includes limiting their screen time and restricting their access to certain content.
+    Parental Control is designed to help you manage your children's online activity through flexible scheduling and content restrictions. You can block inappropriate apps and websites in one click or enter domains manually as needed.
 
     To set up parental control, refer to [Parental Control](../../interface_guide/parental_control_v4.9.md).
 

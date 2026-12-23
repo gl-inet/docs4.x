@@ -191,7 +191,7 @@ On the left side of the web Admin Panel, go to **NETWORK**.
 
 === "Multi-WAN"
 
-    Multi-WAN is a networking feature that allows you to set up your router with multiple internet connections (e.g., cellular, repeater, and ethernet) at the same time. If your current internet connection fails, the router will automatically switch to another internet connection. This ensures smooth and uninterrupted internet access. See [Multi-WAN](../../interface_guide/multi-wan.md) for details. 
+    Multi-WAN allows you to configure Ethernet and Repeater internet connections. In Failover mode, if the active connection fails, the router automatically switches to the other available connection. See [Multi-WAN](../../interface_guide/multi-wan.md) for details.
 
 === "Subnet"
 

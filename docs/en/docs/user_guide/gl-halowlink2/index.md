@@ -105,7 +105,7 @@ Follow the steps below to set the HaLowLink 2 as an Access Point.
 3. Log in to the main router and create a DHCP reservation for the remote camera. Assign it a static IP address in the main subnet, such as `192.168.8.100`, to avoid IP changes in case of router or camera restarts.
 4. Add the camera to the NVR, either automatically by discovery or manually by IP address.
 
-**Note:** This method is the only one that preserves ONVIF and mDNS auto-discovery, because all devices remain in the same broadcast domain.
+**Note:** This method preserves ONVIF and mDNS auto-discovery, because all devices remain in the same broadcast domain.
 
 ### Method 2. Double NAT with Port Forwarding {#method-2-double-nat-with-port-forwarding}
 
@@ -199,7 +199,7 @@ On the left side of the web Admin Panel, go to **NETWORK**.
 
 === "Ethernet Port"
 
-    The Ethernet Port page displays router's all interfaces. You can view the connection status of each interface, manage Ethernet port roles (WAN or LAN), and view port details such as MAC address, negotiated speed, and current link status. Additionally, you can assign physical interfaces to any subnets you have created. See [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md) for details.
+    The Ethernet Port page displays all of the router's interfaces. You can view the connection status of each interface, manage Ethernet port roles (WAN or LAN), and view port details such as MAC address, negotiated speed, and current link status. Additionally, you can assign physical interfaces to any subnets you have created. See [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md) for details.
 
 === "DNS"
 
@@ -221,7 +221,7 @@ On the left side of the web Admin Panel, go to **NETWORK**.
 
 === "Network Acceleration"
 
-    Network acceleration can reduce CPU load and speeds up traffic packet forwarding. See [Network Acceleration](../../interface_guide/network_acceleration.md) for details.
+    Network acceleration can reduce CPU load and speed up traffic packet forwarding. See [Network Acceleration](../../interface_guide/network_acceleration.md) for details.
 
 ## Flow Control {#flow-control}
 

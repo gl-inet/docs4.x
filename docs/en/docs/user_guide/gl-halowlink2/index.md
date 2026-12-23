@@ -16,8 +16,6 @@ HaLowLink 2 is a long-range Wi-Fi HaLow router designed for IoT connectivity acr
 
 ![install antenna](https://static.gl-inet.com/docs/router/en/4/user_guide/halowlink2/install_antenna.png){class="glboxshadow" width="450"}
 
-For initial setup with two HaLowLink 2 units, place both near your upstream router. Move the remote unit to its intended location after confirming that the HaLow link works.
-
 ### 2. Connect your device {#2-connect-your-device}
 
 Connect your device (e.g., a computer or smartphone) to the HaLowLink 2 you are setting up using either method below.
@@ -38,8 +36,6 @@ Open a web browser on your connected device and enter [http://192.168.8.1](http:
 
 ![web login 2](https://static.gl-inet.com/docs/router/en/4/user_guide/halowlink2/login2.png){class="glboxshadow"}
 <small>(Set up your Wi-Fi networks)</small>
-
-If you are setting up two HaLowLink 2 units, connect to and configure each separately before proceeding. Use each unit's own Wi-Fi network or LAN connection to access its Admin Panel.
 
 !!! note "Check for subnet conflicts"
 
@@ -127,7 +123,7 @@ HaLowLink 2 maintains its NAT and DHCP functionality, so does the main router, t
 
 If you use method 1, `ping <camera-ip>` from the NVR or PC connected to the main router.
 
-If you use method 2, test the RTSP port, for example `nc -vz <camera-ip> 554`. Open the RTSP URL in VLC to confirm the stream plays.
+If you use method 2, test the forwarded RTSP port from the NVR or PC connected to the main router, for example `nc -vz <halowlink2-wan-ip> 554`. Open the forwarded RTSP URL in VLC to confirm the stream plays.
 
 ## Internet {#internet}
 

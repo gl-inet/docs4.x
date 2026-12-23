@@ -8,8 +8,6 @@ HaLowLink 2 is a long-range Wi-Fi HaLow router designed for IoT connectivity acr
 
 ## How to set up HaLowLink 2 {#how-to-set-up-halowlink-2}
 
-Follow the steps below to initialize your HaLowLink 2 router. To extend your network over a Wi-Fi HaLow link, use two units: a **main unit** connected to your upstream router and a **remote unit** placed where you need connectivity. Complete Steps 1-3 for each unit in turn, then follow Step 4 to connect them.
-
 ### 1. Install the antenna {#1-install-the-antenna}
 
 1. Attach the HaLow antenna to the antenna connector on the router.
@@ -45,7 +43,7 @@ If you are setting up two HaLowLink 2 units, connect to and configure each separ
 
 !!! note "Check for subnet conflicts"
 
-    If you use two HaLowLink 2 units, make sure your upstream router, HaLowLink 2 main unit, and HaLowLink 2 remote unit use separate LAN subnets. If a unit reports a conflict, open **NETWORK** -> **LAN** on that unit and change its LAN IP address to an unused subnet. 
+    If you use two HaLowLink 2 units, make sure your upstream router, HaLowLink 2 main unit, and HaLowLink 2 remote unit use separate LAN subnets. If a unit reports a conflict, open **NETWORK** -> **Subnet** on that unit, click **Edit** under **Main Network**, and change **Router IP Address** to an unused subnet.
     
     For example, change the default IP `192.168.8.1` to `192.168.20.1` only if the `192.168.20.0/24` subnet is not already used by another router in this setup. Apply the change, reconnect your device, and log in at the new address. Use that address for subsequent setup steps.
 
@@ -127,11 +125,9 @@ HaLowLink 2 maintains its NAT and DHCP functionality, so does the main router, t
 
 ### Verify connection {#verify-connection}
 
-Work through the following steps in order to verify the connection.
+If you use method 1, `ping <camera-ip>` from the NVR or PC connected to the main router.
 
-1. `ping <camera-ip>` from the NVR or PC connected to the main router.
-2. Test the RTSP port, for example `nc -vz <camera-ip> 554`.
-3. Open the RTSP URL in VLC to confirm the stream plays.
+If you use method 2, test the RTSP port, for example `nc -vz <camera-ip> 554`. Open the RTSP URL in VLC to confirm the stream plays.
 
 ## Internet {#internet}
 
@@ -169,7 +165,7 @@ On the left side of the web Admin Panel, go to **CLOUD SERVICES**.
 
 On the left side of the web Admin Panel, go to **VPN**.
 
-A VPN (virtual private network) creates a secure, encrypted traffic tunnel between your device and the VPN server. It provides an additonal layer of privacy and security for VPN client, and allows you to access a remote network on the VPN server side.
+A VPN (virtual private network) creates a secure, encrypted traffic tunnel between your device and the VPN server. It provides an additional layer of privacy and security for VPN client, and allows you to access a remote network on the VPN server side.
 
 Click the following tabs to learn VPN features on GL.iNet routers.
 
@@ -181,11 +177,11 @@ Click the following tabs to learn VPN features on GL.iNet routers.
 
     The VPN Client Profile page provides a more streamlined management for VPN client connection. It allows you to log in to some integrated VPN services and download their profiles easily for VPN connection, or manually upload your configuration files exported from other VPN provider's website. See [VPN Client Profile](../../interface_guide/vpn_client_profile.md) for details.
 
-=== "OpenVPN Sever" 
+=== "OpenVPN Server" 
 
     OpenVPN is an open-source VPN protocol that uses virtual private network techniques to establish secure site-to-site or point-to-point connections.
     
-    HaLowLink 2 (and other GL.iNet routers) support the OpenVPN protocol and can be set as a WireGuard server. See [OpenVPN Server](../../interface_guide/openvpn_server.md) for details.
+    HaLowLink 2 (and other GL.iNet routers) support the OpenVPN protocol and can be set as an OpenVPN server. See [OpenVPN Server](../../interface_guide/openvpn_server.md) for details.
 
 === "WireGuard Server"
     

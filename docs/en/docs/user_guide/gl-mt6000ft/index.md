@@ -128,7 +128,7 @@ To set up DNS, refer to [DNS](../../interface_guide/dns_v4.11.md).
 
 On the left side of the web Admin Panel, go to **WIRELESS**.
 
-The Wireless page lets you configure Fortify’s Wi-Fi networks, including Main Network, Guest Network and IoT Network. Each network supports both the 2.4 GHz and 5 GHz bands.
+The Wireless page lets you configure Fortify's Wi-Fi networks, including Main Network, Guest Network and IoT Network. Each network supports both the 2.4 GHz and 5 GHz bands.
 
 To set up Wireless, refer to [Wireless](../../interface_guide/wireless.md).
 
@@ -166,7 +166,9 @@ On the left side of the web Admin Panel, go to **CLOUD SERVICES**.
 
 === "GoodPAS"
 
-    GoodPAS is an advanced networking feature designed for seamless remote access and device management. Built specifically for GL.iNet router integration, GoodPAS employs the AmneziaWG protocol with built-in traffic obfuscation to ensure secure and stable connections. GoodPAS lets you access your home network remotely. When your home router serves as the GoodPAS exit node, Internet traffic sent through GoodPAS uses that router's WAN public IP address.
+    GoodPAS is an advanced networking feature designed for seamless remote access and device management. The GoodPAS feature built into GL.iNet routers uses the AmneziaWG protocol with built-in traffic obfuscation to provide secure and stable connections. 
+    
+    GoodPAS establishes secure connections between a Main Node and one or more Client Nodes. It allows Fortify to act as a Main Node on your home network. Connected Client Nodes can remotely access your home network and route Internet traffic through it.
 
     To set up GoodPAS, refer to [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
@@ -202,7 +204,7 @@ On the left side of the web Admin Panel, go to **NETWORK**.
 
 === "Ethernet Port"
 
-    The Ethernet Port page allows you to manage Ethernet port roles (WAN/LAN) and view port details such as MAC address and negotiated speed.
+    The Ethernet Port page allows you to view each port's connection status, manage Ethernet port roles (WAN/LAN), and view details such as MAC address and negotiated speed. You can also assign physical ports to any subnets you have created.
 
     Please refer to [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md) for details.
 
@@ -276,7 +278,7 @@ On the left side of the web Admin Panel, go to **FLOW CONTROL**.
 
 === "Parental Control"
 
-    Parental Control is designed to help you manage and control your children's devices. It includes limiting their screen time and restricting their access to certain content.
+    Parental Control is designed to help you manage your children's online activity through flexible scheduling and content restrictions. You can block inappropriate apps and websites in one click or enter domains manually as needed.
 
     Please refer to [Parental Control](../../interface_guide/parental_control_v4.9.md) for details.
 

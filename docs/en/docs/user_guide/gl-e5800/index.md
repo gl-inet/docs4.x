@@ -381,7 +381,7 @@ To set up Internet, refer to [Internet setup](#4-internet-setup).
 
 On the left side of the web Admin Panel, go to **WIRELESS**.
 
-The Wireless page allows you to configure settings for the 6 GHz, 5 GHz, and 2.4 GHz Wi-Fi networks, including enabling Wi-Fi, setting TX power, specifying the Wi-Fi name (SSID), enabling randomized BSSID, selecting Wi-Fi security mode and password, configuring SSID visibility, choosing the Wi-Fi mode, bandwidth, and channel. 
+The Wireless page allows you to configure Mudi 7's Wi-Fi networks, including the Main Network, Guest Network, and IoT Network. For each network type, you can independently enable and configure the 2.4 GHz, 5 GHz, and 6 GHz bands, except that the IoT Network does not support 6 GHz. 
 
 To set up Wireless, refer to [Wireless](../../interface_guide/wireless.md).
 
@@ -550,7 +550,7 @@ On the left side of the web Admin Panel, go to **FLOW CONTROL**.
 
 === "Parental Control"
 
-    Parental Control is designed to help you manage and control your children's devices. It includes limiting their screen time and restricting their access to certain content.
+    Parental Control is designed to help you manage your children's online activity through flexible scheduling and content restrictions. You can block inappropriate apps and websites in one click or enter domains manually as needed.
 
     To set up parental control, refer to [Parental Control](../../interface_guide/parental_control_v4.9.md).
 

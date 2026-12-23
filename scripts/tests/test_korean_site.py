@@ -4,6 +4,7 @@ Article UI, model and table fidelity belongs to test_translation_fidelity; these
 checks deliberately do not treat translated prose or a rollout inventory as API.
 """
 from collections import defaultdict
+from copy import deepcopy
 from html.parser import HTMLParser
 from pathlib import Path
 import posixpath
@@ -97,40 +98,78 @@ class KoreanSiteTests(unittest.TestCase):
             self.assertEqual("/router/ko/4/", korean[0]["link"], str(path))
             self.assertIn("../../scripts/alternate_links.py", data["hooks"], str(path))
 
-    def test_navigation_and_redirect_targets_are_real_pages(self):
-        data = config(KOREAN / "mkdocs.yml")
-        source = config(ENGLISH / "mkdocs.yml")
-        self.assertEqual("ko", data["theme"]["language"])
-        self.assertEqual("https://docs.gl-inet.com/router/ko/4/", data["site_url"])
-        translated = {path.relative_to(KOREAN / "docs").as_posix()
-                      for path in (KOREAN / "docs").rglob("*.md")}
+    def assert_local_navigation_and_redirects(self, data, pages):
+        def local_target(target):
+            rel, _, fragment = target.partition("#")
+            self.assertIn(rel, pages, f"Missing Korean target: {target}")
+            if fragment:
+                self.assertIn(fragment, pages[rel].rendered_ids,
+                              f"Missing Korean anchor: {target}")
+
         nav_targets = list(leaves(data["nav"]))
         self.assertEqual([DOWNLOADS], [url for url in nav_targets if urlsplit(url).scheme])
-        self.assertTrue((set(nav_targets) - {DOWNLOADS}).issubset(translated))
+        for target in nav_targets:
+            if target != DOWNLOADS:
+                local_target(target)
+        for plugin in data.get("plugins", []):
+            if not isinstance(plugin, dict) or "redirects" not in plugin:
+                continue
+            for source, target in plugin["redirects"]["redirect_maps"].items():
+                self.assertNotIn(source, pages, f"Shadowed Korean redirect: {source}")
+                if not urlsplit(target).scheme:
+                    local_target(target)
 
-        def nav_shape(value):
-            if isinstance(value, str):
-                return DOWNLOADS if value == "downloads/index.md" else value
-            if isinstance(value, list):
-                return [nav_shape(item) for item in value]
-            if isinstance(value, dict):
-                return [nav_shape(item) for item in value.values()]
-            self.fail(f"Unexpected navigation value: {value!r}")
-
-        self.assertEqual(nav_shape(source["nav"]), nav_shape(data["nav"]))
-        def redirects(cfg):
-            return next(p["redirects"]["redirect_maps"] for p in cfg["plugins"]
-                        if isinstance(p, dict) and "redirects" in p)
-        self.assertEqual(redirects(source), redirects(data))
-        for target in redirects(data).values():
-            if not urlsplit(target).scheme:
-                self.assertIn(target.split("#", 1)[0], translated)
+    def test_navigation_and_redirect_targets_are_real_pages(self):
+        data = config(KOREAN / "mkdocs.yml")
+        self.assertEqual("ko", data["theme"]["language"])
+        self.assertEqual("https://docs.gl-inet.com/router/ko/4/", data["site_url"])
+        # English pages, navigation and redirects may advance before localization.
+        # Keep this site check local. The scheduled translation workflow syncs
+        # navigation and checks completeness with i18n_check.py and the cache.
+        self.assert_local_navigation_and_redirects(data, anchors.load_lang("ko"))
         labels = [label for group in data["nav"] for label in group]
         self.assertEqual(len(labels), len(set(labels)))
         search = next(p["search"] for p in data["plugins"] if isinstance(p, dict) and "search" in p)
         self.assertEqual("ko", search["lang"])
-        self.assertEqual([], i18n_check.check_language_files("ko"))
         self.assertFalse((KOREAN / "docs/downloads").exists())
+
+    def test_navigation_allows_pending_english_pages(self):
+        original_config = config
+
+        def changed_english(path):
+            data = original_config(path)
+            if path == ENGLISH / "mkdocs.yml":
+                data["nav"] = [{"New English section": [{"New page": "pending.md"}]}]
+                data["plugins"] = [{"redirects": {"redirect_maps": {"old.md": "pending.md"}}}]
+            return data
+
+        # Exercise the real site check with divergent English configuration,
+        # including a whole new section and redirects awaiting translation.
+        with patch(f"{__name__}.config", side_effect=changed_english):
+            self.test_navigation_and_redirect_targets_are_real_pages()
+
+    def test_navigation_still_rejects_invalid_local_targets(self):
+        page = anchors.load_page("ko", KOREAN / "docs/page.md", "# 예시 {#example}\n")
+        data = {
+            "nav": [{"예시": "page.md#example"}, {"다운로드": DOWNLOADS}],
+            "plugins": [{"redirects": {"redirect_maps": {"old.md": "page.md#example"}}}],
+        }
+        self.assert_local_navigation_and_redirects(data, {"page.md": page})
+        for target in ("missing.md", "page.md#missing"):
+            with self.subTest(kind="nav", target=target):
+                invalid = deepcopy(data)
+                invalid["nav"][0] = {"예시": target}
+                with self.assertRaises(AssertionError):
+                    self.assert_local_navigation_and_redirects(invalid, {"page.md": page})
+            with self.subTest(kind="redirect", target=target):
+                invalid = deepcopy(data)
+                invalid["plugins"][0]["redirects"]["redirect_maps"]["old.md"] = target
+                with self.assertRaises(AssertionError):
+                    self.assert_local_navigation_and_redirects(invalid, {"page.md": page})
+        invalid = deepcopy(data)
+        invalid["plugins"][0]["redirects"]["redirect_maps"] = {"page.md": "page.md#example"}
+        with self.assertRaisesRegex(AssertionError, "Shadowed Korean redirect"):
+            self.assert_local_navigation_and_redirects(invalid, {"page.md": page})
 
     def test_all_translated_page_anchors_are_valid_without_navigation(self):
         report = anchors.Report()

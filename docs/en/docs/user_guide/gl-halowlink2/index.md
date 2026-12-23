@@ -21,7 +21,7 @@ HaLowLink 2 is a long-range Wi-Fi HaLow router designed for IoT connectivity acr
 Connect your device (e.g., a computer or smartphone) to the HaLowLink 2 you are setting up using either method below.
 
 - **Ethernet:** Connect your device to the router's **LAN** port using an Ethernet cable.
-- **Wi-Fi:** On your device, go to Settings -> WLAN and find the HaLowLink 2 Wi-Fi network name (**SSID**) from the available network list. Enter the **Wi-Fi Key** to join it. You can find the default network name and password printed on the HaLowLink 2's bottom label.
+- **Wi-Fi:** On your device, go to Settings -> WLAN and find the HaLowLink 2 Wi-Fi network name (**SSID**) from the available network list. Enter the **Wi-Fi Key** to join it. You can find the default network name and password printed on the HaLowLink 2 bottom label.
 
 !!! Tip
 
@@ -49,13 +49,13 @@ Connect your HaLowLink 2 router to the Internet via Ethernet or Repeater connect
 
 !!! note "Ethernet"
 
-    1. Connect a **LAN** port on your upstream router to the HaLowLink 2's **WAN** port using an Ethernet cable. 
+    1. Connect a **LAN** port on your upstream router to the **WAN** port of HaLowLink 2 using an Ethernet cable. 
     2. If the connection is active, the Status LED indicator on the HaLowLink 2 unit turns solid green.
-    3. Log in to your HaLowLink 2's web Admin Panel and go to **INTERNET** -> **Ethernet** section. If the connection is active, the Ethernet details such as IP address, Gateway will be displayed here.
+    3. Log in to your HaLowLink 2 web Admin Panel and go to **INTERNET** -> **Ethernet** section. If the connection is active, the Ethernet details such as IP address, Gateway will be displayed here.
 
 !!! note "Repeater"
 
-    1. Log in to your HaLowLink 2's web Admin Panel and go to **INTERNET** -> **Repeater** section. 
+    1. Log in to your HaLowLink 2 web Admin Panel and go to **INTERNET** -> **Repeater** section. 
     2. Click **Connect** and scan for nearby Wi-Fi networks.
     3. Select your upstream router's Wi-Fi from the available network list, enter the correct password and connect.
     4. If the connection is active, the Status LED indicator on the HaLowLink 2 unit turns solid green, and the Repeater details such as IP address, Gateway will be displayed on the INTERNET page.
@@ -81,8 +81,8 @@ In this example, HaLowLink 2 (`192.168.10.0/24`) connects to a main router (`192
 ### Before you begin {#before-you-begin}
 
 - Log in to both the main router and the Wi-Fi HaLow router.
+- Record the WAN IP address of the HaLowLink 2 as assigned by the main router. You may need it later in the setup.
 - Record the camera's MAC address and current IP address.
-- Assign the camera a fixed IP address — either a DHCP reservation on whichever device serves DHCP for it, or a static address on the camera itself. A camera that changes address after a reboot will break any mapping you configure here.
 - Confirm the ports the camera uses. The table below lists the common set.
 
     | Port | Protocol | Purpose |
@@ -96,12 +96,12 @@ In this example, HaLowLink 2 (`192.168.10.0/24`) connects to a main router (`192
 
 In this setup, the HaLowLink 2 router acts as an Access Point that disables its NAT and DHCP functionality, and the main router does the NAT and serves as the DHCP server. All devices connected to both the main router and HaLowLink 2 receive addresses from the main router and share one subnet.
 
-**Note**: After switching to Access Point mode, the HaLowLink 2's web Admin Panel will be unavailable through its original LAN IP address. Instead, you need to log in to the upstream router to find the IP address it assigns to the HaLowLink 2, then use this IP address to access the latter's web Admin Panel. If you do not have access to the upstream router, press and hold the Reset button on your HaLowLink 2 for **4 seconds** to revert it to the default Router mode.
+**Note**: After switching to Access Point mode, the HaLowLink 2 web Admin Panel will be unavailable through its original LAN IP address. Instead, you need to log in to the upstream router to find the IP address it assigns to the HaLowLink 2, then use this IP address to access the latter's web Admin Panel. If you do not have access to the upstream router, press and hold the Reset button on your HaLowLink 2 for **4 seconds** to revert it to the default Router mode.
 
 Follow the steps below to set the HaLowLink 2 as an Access Point.
 
 1. Connect a LAN port of the main router to the WAN port of the HaLowLink 2 router using an Ethernet cable. Leave the HaLow router's LAN port unconnected.
-2. Log in to the HaLowLink 2's web Admin Panel and go to **NETWORK** -> **Network Mode**. Select the **Access Point** mode and click **Apply**.
+2. Log in to the HaLowLink 2 web Admin Panel and go to **NETWORK** -> **Network Mode**. Select the **Access Point** mode and click **Apply**.
 3. Log in to the main router and create a DHCP reservation for the remote camera. Assign it a static IP address in the main subnet, such as `192.168.8.100`, to avoid IP changes in case of router or camera restarts.
 4. Add the camera to the NVR, either automatically by discovery or manually by IP address.
 
@@ -109,15 +109,19 @@ Follow the steps below to set the HaLowLink 2 as an Access Point.
 
 ### Method 2. Double NAT with Port Forwarding {#method-2-double-nat-with-port-forwarding}
 
-Use this method if you want to keep the HaLowLink 2's separate subnet, for example to isolate broadcast traffic.
+Use this method if you want to keep the HaLowLink 2 separate subnet, for example to isolate broadcast traffic.
 
 Both HaLowLink 2 and the main router retain their NAT and DHCP functionality, resulting in double NAT in this network setup.
 
-1. Log in to the HaLowLink 2's web Admin Panel and go to **SECURITY** -> **Port Forwarding**. Create port forwarding rules for each port the NVR needs.
+1. Log in to the HaLowLink 2 web Admin Panel and go to **NETWORK** -> **Subnet**. Click **Edit** under **Main Network**, and locate **Address Reservation**.
+
+2. Create a DHCP reservation for the camera and assign it a static IP address, such as `192.168.10.100`, to avoid IP changes in case of router or camera restarts.
+
+3. Open **SECURITY** -> **Port Forwarding**. Create port forwarding rules for each port the NVR needs.
 
     For example, forward `HaLowLink 2's WAN IP:554` to `Camera's IP:554`. Repeat for the HTTP, ONVIF, and vendor streaming ports. Do not forward camera ports to the internet.
 
-2. In the NVR, add the camera manually using the forwarded address, for example `rtsp://HaLowLink 2's WAN IP:554/...`.
+4. In the NVR, add the camera manually using the forwarded address, for example `rtsp://HaLowLink 2's WAN IP:554/...`.
 
 ### Verify connection {#verify-connection}
 

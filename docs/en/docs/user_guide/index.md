@@ -214,6 +214,19 @@
   </div>
 </div>
 
+## Wi-Fi HaLow Router {#wi-fi-halow-router}
+
+<div class="gl-product-row">
+  <div class="gl-product-row-box">
+    <div class="gl-product-card">
+      <a href="gl-halowlink2/">
+        <img src="https://static.gl-inet.com/www/images/products/general/product-list/product-list_halowlink2.png" >
+        <div class="gl-product-model">HaLowLink 2</div>
+      </a>
+    </div>
+  </div>
+</div>
+
 ## Security Gateway {#security-gateway}
 
 <div class="gl-product-row">

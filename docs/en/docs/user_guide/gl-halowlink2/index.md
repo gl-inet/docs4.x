@@ -62,7 +62,7 @@ Connect your HaLowLink 2 router to the Internet via Ethernet or Repeater connect
 
 ### 5. Connect to HaLowLink 2 {#5-connect-to-halowlink-2}
 
-Connect your camera, sensor, computer, or other device to the HaLowLink 2 over an **Ethernet cable**, **2.4 GHz Wi-Fi** or **HaLow Sub-1Ghz Wi-Fi**.
+Connect your camera, sensor, computer, or other device to the HaLowLink 2 over an **Ethernet cable**, **2.4 GHz Wi-Fi** or **HaLow Sub-1 GHz Wi-Fi**.
 
 Check that the connected devices can access the network. If the HaLow link is weak or unstable, move the device closer and keep them away from large obstructions and metal cabinets.
 
@@ -111,7 +111,7 @@ Follow the steps below to set the HaLowLink 2 as an Access Point.
 
 Use this method if you want to keep the HaLowLink 2's separate subnet, for example to isolate broadcast traffic.
 
-HaLowLink 2 maintains its NAT and DHCP functionality, so does the main router, thus there will be a double NAT in this network setup.
+Both HaLowLink 2 and the main router retain their NAT and DHCP functionality, resulting in double NAT in this network setup.
 
 1. Log in to the HaLowLink 2's web Admin Panel and go to **SECURITY** -> **Port Forwarding**. Create port forwarding rules for each port the NVR needs.
 

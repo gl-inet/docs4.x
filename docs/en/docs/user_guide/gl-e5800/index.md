@@ -381,7 +381,7 @@ To set up Internet, refer to [Internet setup](#4-internet-setup).
 
 On the left side of the web Admin Panel, go to **WIRELESS**.
 
-The Wireless page allows you to configure Mudi 7's Main Network, Guest Network, and IoT Network. Mudi 7 supports the 2.4 GHz, 5 GHz, and 6 GHz bands, with available bands varying by network type.
+The Wireless page allows you to configure Mudi 7's Main Network, Guest Network, and IoT Network. Mudi 7 supports the 2.4 GHz, 5 GHz, and 6 GHz bands; the frequency bands available for different Wi-Fi networks may vary.
 
 To set up Wireless, refer to [Wireless](../../interface_guide/wireless.md).
 

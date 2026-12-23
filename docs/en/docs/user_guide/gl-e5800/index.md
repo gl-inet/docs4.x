@@ -381,13 +381,13 @@ To set up Internet, refer to [Internet setup](#4-internet-setup).
 
 On the left side of the web Admin Panel, go to **WIRELESS**.
 
-The Wireless page allows you to configure Mudi 7's Wi-Fi networks, including the Main Network, Guest Network, and IoT Network. For each network type, you can independently enable and configure the 2.4 GHz, 5 GHz, and 6 GHz bands, except that the IoT Network does not support 6 GHz. 
+The Wireless page allows you to configure Mudi 7's Main Network, Guest Network, and IoT Network. Mudi 7 supports the 2.4 GHz, 5 GHz, and 6 GHz bands, with available bands varying by network type.
 
 To set up Wireless, refer to [Wireless](../../interface_guide/wireless.md).
 
 **Note**: There are some differences in the wireless settings of the Mudi 7 compared with those of other GL.iNet Wi-Fi 7 routers.
 
-1. Due to chipset hardware constraints, the 5 GHz and 6 GHz Wi-Fi cannot be enabled simultaneously.
+1. Due to chipset hardware constraints, the 5 GHz and 6 GHz Wi-Fi cannot be enabled simultaneously. The IoT Network does not support the 6 GHz band.
 2. When Repeater is enabled, the Guest Network will be automatically disabled.
 3. As required by regulations, switch Wi-Fi to Outdoor mode when using it outdoors. This may reduce the coverage range. You can switch the Usage Environment (Indoor or Outdoor) at the top of the Wireless page. 
 

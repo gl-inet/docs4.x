@@ -25,7 +25,7 @@ Connect your device (e.g., a computer or smartphone) to the HaLowLink 2 you are 
 
 !!! Tip
 
-    Standard phones and laptops connect to HaLowLink 2 through its 2.4 GHz Wi-Fi or LAN port. If you want to connect to its Sub-1GHz Wi-Fi HaLow network, a HaLow-enabled device is required.
+    Standard phones and laptops connect to HaLowLink 2 through its 2.4 GHz Wi-Fi or LAN port. If you want to connect to its Sub-1 GHz Wi-Fi HaLow network, a HaLow-enabled device is required.
 
 ### 3. Log in to web Admin Panel {#3-log-in-to-web-admin-panel}
 
@@ -37,23 +37,17 @@ Open a web browser on your connected device and enter [http://192.168.8.1](http:
 ![web login 2](https://static.gl-inet.com/docs/router/en/4/user_guide/halowlink2/login2.png){class="glboxshadow"}
 <small>(Set up your Wi-Fi networks)</small>
 
-!!! note "Check for subnet conflicts"
-
-    If you use two HaLowLink 2 units, make sure your upstream router, HaLowLink 2 main unit, and HaLowLink 2 remote unit use separate LAN subnets. If a unit reports a conflict, open **NETWORK** -> **Subnet** on that unit, click **Edit** under **Main Network**, and change **Router IP Address** to an unused subnet.
-    
-    For example, change the default IP `192.168.8.1` to `192.168.20.1` only if the `192.168.20.0/24` subnet is not already used by another router in this setup. Apply the change, reconnect your device, and log in at the new address. Use that address for subsequent setup steps.
-
 ### 4. Router internet setup {#4-router-internet-setup}
 
 Connect your HaLowLink 2 router to the Internet via Ethernet or Repeater connection. If you want to use the Multi-WAN feature for Internet failover or load balance, set up both Ethernet and Repeater connections.
 
-!!! note "Ethernet"
+=== "Ethernet"
 
-    1. Connect a **LAN** port on your upstream router to the **WAN** port of HaLowLink 2 using an Ethernet cable. 
+    1. Connect the **WAN** port of HaLowLink 2 to a modem or an upstream router using an Ethernet cable.
     2. If the connection is active, the Status LED indicator on the HaLowLink 2 unit turns solid green.
     3. Log in to your HaLowLink 2 web Admin Panel and go to **INTERNET** -> **Ethernet** section. If the connection is active, the Ethernet details such as IP address, Gateway will be displayed here.
 
-!!! note "Repeater"
+=== "Repeater"
 
     1. Log in to your HaLowLink 2 web Admin Panel and go to **INTERNET** -> **Repeater** section. 
     2. Click **Connect** and scan for nearby Wi-Fi networks.
@@ -68,19 +62,37 @@ Check that the connected devices can access the network. If the HaLow link is we
 
 *Wi-Fi HaLow range can reach up to 1 km (0.6 miles), depending on obstacles, interference, and the installation environment.*
 
+## Use Case 1. Using a single unit to extend coverage {#use-case-1-using-a-single-unit-to-extend-coverage}
+
+If your existing main router does not support Sub-1 GHz Wi-Fi, its range may be too limited to reach distant IoT devices. Add a HaLowLink 2 router to extend coverage over long distances with its Sub-1 GHz (HaLow) radio, which reaches up to 1 km (0.6 miles), keeping remote cameras, sensors, and other smart devices connected.
+
+![topology 1](https://static.gl-inet.com/docs/router/en/4/user_guide/halowlink2/topology-1.jpg){class="glboxshadow"}
+
+As shown above, **HaLowLink 2** `192.168.20.0/24` connects to a main router **GL-BE9300 Flint 3** `192.168.8.0/24` in the upstream through an Ethernet cable or Wi-Fi (i.e., set it as a repeater). As a result, devices such as cameras and sensors can still connect to Wi-Fi either over 2.4 GHz or Sub-1 GHz, even if they are located far away.
+
+## Use Case 2. Using two units for further distance {#use-case-2-using-two-units-for-further-distance}
+
+If your cameras, sensors, and other IoT devices are located too far from your main property, you can deploy a pair of HaLowLink 2 units. The Main unit connects to the Internet via Ethernet, while the Remote unit links back over a long-range Sub-1 GHz (HaLow) Wi-Fi connection—up to 1 km*—and provides 2.4 GHz Wi-Fi for the remote site.
+
+![topology 2](https://static.gl-inet.com/docs/router/en/4/user_guide/halowlink2/topology-2.png){class="glboxshadow"}
+
+*Wi-Fi HaLow range can reach up to 1 km (0.6 miles), depending on obstacles, interference, and the installation environment.*
+
+!!! note "Check for subnet conflicts"
+
+    When using two HaLowLink 2 units, make sure your upstream router (if any), HaLowLink 2 main unit, and HaLowLink 2 remote unit use separate LAN subnets. If a unit reports a conflict, open **NETWORK** -> **Subnet** on that unit, click **Edit** under **Main Network**, and change **Router IP Address** to an unused subnet.
+    
+    For example, change the default IP `192.168.8.1` to `192.168.20.1` only if the `192.168.20.0/24` subnet is not already used by another router in this setup. Apply the change, reconnect your device, and log in at the new address. Use that address for subsequent setup steps.
+
 ## Local camera access {#local-camera-access}
 
-This section describes how to reach a camera connected to the Wi-Fi HaLow router from an NVR or PC on the main router's LAN.
+This section describes how to reach a camera connected to the HaLowLink 2 router from an NVR or PC on the main router's LAN. Choose one of the methods below.
 
-### Network topology {#network-topology}
-
-In this example, HaLowLink 2 (`192.168.10.0/24`) connects to a main router (`192.168.8.0/24`) in the upstream through an Ethernet cable. Cameras and sensors connect to the HaLow router over 2.4 GHz or Sub-1 GHz Wi-Fi. The NVR or PC that needs to reach those devices is connected to the main router.
-
-![local camera access topology](https://static.gl-inet.com/docs/router/en/4/user_guide/halowlink2/local_access_topology.png){class="glboxshadow"}
+![topology 3](https://static.gl-inet.com/docs/router/en/4/user_guide/halowlink2/topology-3.png){class="glboxshadow"}
 
 ### Before you begin {#before-you-begin}
 
-- Log in to both the main router and the Wi-Fi HaLow router.
+- Log in to both the main router and the HaLowLink 2 router.
 - Record the WAN IP address of the HaLowLink 2 as assigned by the main router. You may need it later in the setup.
 - Record the camera's MAC address and current IP address.
 - Confirm the ports the camera uses. The table below lists the common set.
@@ -92,7 +104,7 @@ In this example, HaLowLink 2 (`192.168.10.0/24`) connects to a main router (`192
     | 8000 | TCP | Vendor streaming (model-dependent) |
     | 3702 | UDP | ONVIF WS-Discovery (multicast `239.255.255.250`) |
 
-### Method 1. AP mode {#method-1-ap-mode}
+### Method 1. Access Point mode {#method-1-access-point-mode}
 
 In this setup, the HaLowLink 2 router acts as an Access Point that disables its NAT and DHCP functionality, and the main router does the NAT and serves as the DHCP server. All devices connected to both the main router and HaLowLink 2 receive addresses from the main router and share one subnet.
 
@@ -100,9 +112,12 @@ In this setup, the HaLowLink 2 router acts as an Access Point that disables its 
 
 Follow the steps below to set the HaLowLink 2 as an Access Point.
 
-1. Connect a LAN port of the main router to the WAN port of the HaLowLink 2 router using an Ethernet cable. Leave the HaLow router's LAN port unconnected.
+1. Connect a LAN port of the main router to the WAN port of the HaLowLink 2 using an Ethernet cable. Leave the HaLow router's LAN port unconnected.
+
 2. Log in to the HaLowLink 2 web Admin Panel and go to **NETWORK** -> **Network Mode**. Select the **Access Point** mode and click **Apply**.
+
 3. Log in to the main router and create a DHCP reservation for the remote camera. Assign it a static IP address in the main subnet, such as `192.168.8.100`, to avoid IP changes in case of router or camera restarts.
+
 4. Add the camera to the NVR, either automatically by discovery or manually by IP address.
 
 **Note:** This method preserves ONVIF and mDNS auto-discovery, because all devices remain in the same broadcast domain.
@@ -113,15 +128,19 @@ Use this method if you want to keep the HaLowLink 2 separate subnet, for example
 
 Both HaLowLink 2 and the main router retain their NAT and DHCP functionality, resulting in double NAT in this network setup.
 
-1. Log in to the HaLowLink 2 web Admin Panel and go to **NETWORK** -> **Subnet**. Click **Edit** under **Main Network**, and locate **Address Reservation**.
+1. Connect a LAN port of the main router to the WAN port of the HaLowLink 2 using an Ethernet cable. Leave the HaLow router's LAN port unconnected.
+    
+    If you prefer a Wi-Fi link between the main router and the HaLowLink 2, set up the HaLowLink 2 as a repeater.
 
-2. Create a DHCP reservation for the camera and assign it a static IP address, such as `192.168.10.100`, to avoid IP changes in case of router or camera restarts.
+2. Log in to the HaLowLink 2 web Admin Panel and go to **NETWORK** -> **Subnet**. Click **Edit** under **Main Network**, and locate **Address Reservation**.
 
-3. Open **SECURITY** -> **Port Forwarding**. Create port forwarding rules for each port the NVR needs.
+3. Create a DHCP reservation for the camera and assign it a static IP address, such as `192.168.20.100`, to avoid IP changes in case of router or camera restarts.
 
+4. Open **SECURITY** -> **Port Forwarding**. Create port forwarding rules for each port the NVR needs.
+    
     For example, forward `HaLowLink 2's WAN IP:554` to `Camera's IP:554`. Repeat for the HTTP, ONVIF, and vendor streaming ports. Do not forward camera ports to the internet.
 
-4. In the NVR, add the camera manually using the forwarded address, for example `rtsp://HaLowLink 2's WAN IP:554/...`.
+5. In the NVR, add the camera manually using the forwarded address, for example `rtsp://HaLowLink 2's WAN IP:554/...`.
 
 ### Verify connection {#verify-connection}
 

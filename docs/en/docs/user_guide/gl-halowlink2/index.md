@@ -68,9 +68,9 @@ If your existing main router does not support Sub-1 GHz Wi-Fi, its range may be 
 
 ![topology 1](https://static.gl-inet.com/docs/router/en/4/user_guide/halowlink2/topology-1.jpg){class="glboxshadow"}
 
-As shown above, **HaLowLink 2** `192.168.20.0/24` connects to a main router **GL-BE9300 Flint 2** `192.168.8.0/24` in the upstream through an Ethernet cable or Wi-Fi (i.e., set it as a repeater). As a result, devices such as cameras and sensors can still connect to Wi-Fi either over 2.4 GHz or Sub-1 GHz, even if they are located far away.
+As shown above, **HaLowLink 2** `192.168.20.0/24` connects to a main router **GL-BE9300 Flint 3** `192.168.8.0/24` in the upstream through an Ethernet cable or Wi-Fi (i.e., set it as a repeater). As a result, devices such as cameras and sensors can still connect to Wi-Fi either over 2.4 GHz or Sub-1 GHz, even if they are located far away.
 
-## Use Case 2. Using two units for further distance {#use-case-2-using-two-unit-for-further-distance}
+## Use Case 2. Using two units for further distance {#use-case-2-using-two-units-for-further-distance}
 
 If your cameras, sensors, and other IoT devices are located too far from your main property, you can deploy a pair of HaLowLink 2 units. The Main unit connects to the Internet via Ethernet, while the Remote unit links back over a long-range Sub-1 GHz (HaLow) Wi-Fi connection—up to 1 km*—and provides 2.4 GHz Wi-Fi for the remote site.
 
@@ -84,7 +84,7 @@ If your cameras, sensors, and other IoT devices are located too far from your ma
     
     For example, change the default IP `192.168.8.1` to `192.168.20.1` only if the `192.168.20.0/24` subnet is not already used by another router in this setup. Apply the change, reconnect your device, and log in at the new address. Use that address for subsequent setup steps.
 
-## Local camera access {#local-canera-access}
+## Local camera access {#local-camera-access}
 
 This section describes how to reach a camera connected to the HaLowLink 2 router from an NVR or PC on the main router's LAN. Choose one of the methods below.
 
@@ -142,7 +142,7 @@ Both HaLowLink 2 and the main router retain their NAT and DHCP functionality, re
 
 5. In the NVR, add the camera manually using the forwarded address, for example `rtsp://HaLowLink 2's WAN IP:554/...`.
 
-### Verify connection {#vefiry-connection}
+### Verify connection {#verify-connection}
 
 If you use method 1, `ping <camera-ip>` from the NVR or PC connected to the main router.
 

@@ -112,41 +112,31 @@ The following sections describe each menu in the left navigation bar of the Fort
 
 On the left side of the web Admin Panel, go to **INTERNET**.
 
-This page displays your router's internet connection status, Wi-Fi status, and the number of connected devices. It also allows you to configure up to four internet access methods: Ethernet, Repeater, Tethering, and Cellular, depending on your router model. You can use the Setup Wizard to guide you through configuring internet access.
-
-To set up Internet, refer to [Internet](../../interface_guide/internet.md).
+This page displays your router's internet connection status, Wi-Fi status, and the number of connected devices. It also allows you to configure up to four internet access methods: Ethernet, Repeater, Tethering, and Cellular, depending on your router model. You can use the Setup Wizard to guide you through configuring internet access. See [Internet](../../interface_guide/internet.md) for details.
 
 ## DNS {#dns}
 
 On the left side of the web Admin Panel, go to **DNS**.
 
-The DNS settings on your router control how domain names are translated into IP addresses. This page allows you to use the DNS server(s) automatically obtained from upstream devices, or set custom ones. You can also configure DNS options and edit static host rules.
-
-To set up DNS, refer to [DNS](../../interface_guide/dns_v4.11.md).
+The DNS settings on your router control how domain names are translated into IP addresses. This page allows you to use the DNS server(s) automatically obtained from upstream devices, or set custom ones. You can also configure DNS options and edit static host rules. See [DNS](../../interface_guide/dns_v4.11.md) for details.
 
 ## Wireless {#wireless}
 
 On the left side of the web Admin Panel, go to **WIRELESS**.
 
-The Wireless page lets you configure Fortify's Wi-Fi networks, including Main Network, Guest Network and IoT Network. Each network supports both the 2.4 GHz and 5 GHz bands.
-
-To set up Wireless, refer to [Wireless](../../interface_guide/wireless.md).
+The Wireless page lets you configure Fortify's Wi-Fi networks, including Main Network, Guest Network and IoT Network. Each network supports both the 2.4 GHz and 5 GHz bands. See [Wireless](../../interface_guide/wireless.md) for details.
 
 ## Mesh {#mesh}
 
 On the left side of the web Admin Panel, go to **MESH**.
 
-Mesh is a feature based on the Wi-Fi EasyMesh™ standard that extends whole-home Wi‑Fi coverage and enables seamless roaming. If you have multiple GL.iNet routers, set one as the main router and the rest as mesh nodes for seamless Wi-Fi roaming around your home.
-
-To set up Mesh, refer to [Mesh](../../interface_guide/mesh.md).
+Mesh is a feature based on the Wi-Fi EasyMesh™ standard that extends whole-home Wi‑Fi coverage and enables seamless roaming. If you have multiple GL.iNet routers, set one as the main router and the rest as mesh nodes for seamless Wi-Fi roaming around your home. See [Mesh](../../interface_guide/mesh.md) for details.
 
 ## Clients {#clients}
 
 On the left side of the web Admin Panel, go to **CLIENTS**.
 
-The Clients page displays information about connected devices, including device name, connection type, IP and MAC addresses, download and upload speeds, traffic, and provides the ability to block specific client with one click or perform other actions.
-
-Please refer to [Clients](../../interface_guide/clients.md) for details.
+The Clients page displays information about connected devices, including device name, connection type, IP and MAC addresses, download and upload speeds, traffic, and provides the ability to block specific client with one click or perform other actions. See [Clients](../../interface_guide/clients.md) for details.
 
 ## Cloud Services {#cloud-services}
 
@@ -154,23 +144,15 @@ On the left side of the web Admin Panel, go to **CLOUD SERVICES**.
 
 === "GL.iNet Account"
 
-    The GL.iNet Account allows you to connect and manage your devices and cloud services. You can access both GoodCloud and the glinet App seamlessly, ensuring a secure and improved experience. This provides you a more convenient way to manage your network from anywhere, at any time.
-
-    To set up GL.iNet Account, refer to [GL.iNet Account](../../interface_guide/glinet_account.md).
+    The GL.iNet Account allows you to connect and manage your devices and cloud services. You can access both GoodCloud and the glinet App seamlessly, ensuring a secure and improved experience. This provides you a more convenient way to manage your network from anywhere, at any time. See [GL.iNet Account](../../interface_guide/glinet_account.md) for details.
 
 === "GoodCloud"
 
-    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} provides an easy and simple way to remotely access and manage GL.iNet routers. 
-
-    To set up GoodCloud, refer to [GoodCloud](../../interface_guide/cloud.md).
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} provides an easy and simple way to remotely access and manage GL.iNet routers. See [GoodCloud](../../interface_guide/cloud.md) for details.
 
 === "GoodPAS"
 
-    GoodPAS is an advanced networking feature designed for seamless remote access and device management. The GoodPAS feature built into GL.iNet routers uses the AmneziaWG protocol with built-in traffic obfuscation to provide secure and stable connections. 
-    
-    GoodPAS establishes secure connections between a Main Node and one or more Client Nodes. It allows Fortify to act as a Main Node on your home network. Connected Client Nodes can remotely access your home network and route Internet traffic through it.
-
-    To set up GoodPAS, refer to [GoodPAS](../../interface_guide/goodpas_4.11.md).
+    GoodPAS is a networking feature designed for seamless remote access and device management. It uses the AmneziaWG protocol with traffic obfuscation to make VPN connections less likely to be detected and intercepted. With GoodPAS, you can establish secure connections between a Main Node and one or more Client Nodes. Fortify can act as a Main Node on your home network. Connected Client Nodes can remotely access your home network and route Internet traffic through it. See [GoodPAS](../../interface_guide/goodpas_4.11.md) for details.
 
 ## VPN {#vpn}
 
@@ -180,11 +162,11 @@ A VPN (virtual private network) establishes secure, encrypted traffic tunnels be
 
 Fortify integrates with [ExpressVPN](https://www.expressvpn.com/){target="_blank"}, allowing you to activate an ExpressVPN connection in minutes. Every Fortify device comes with a complimentary one-year ExpressVPN subscription. You may redeem the subscription and connect your ExpressVPN account directly on the router’s web admin panel. When an ExpressVPN tunnel is connected, the router encrypts and routes traffic through that tunnel according to your VPN policy settings.
 
-To redeem free subscription and set up VPN tunnel, refer to [ExpressVPN Activation Guide](../../interface_guide/expressvpn_activation_guide.md).
+To redeem free subscription and set up VPN tunnel, see [ExpressVPN Activation Guide](../../interface_guide/expressvpn_activation_guide.md).
 
-To set up an OpenVPN server, refer to [OpenVPN Server](../../interface_guide/openvpn_server.md).
+To set up an OpenVPN server, see [OpenVPN Server](../../interface_guide/openvpn_server.md).
 
-To set up a WireGuard server, refer to [WireGuard Server](../../interface_guide/wireguard_server.md).
+To set up a WireGuard server, see [WireGuard Server](../../interface_guide/wireguard_server.md).
 
 ## Network {#network}
 
@@ -192,53 +174,37 @@ On the left side of the web Admin Panel, go to **NETWORK**.
 
 === "Multi-WAN"
 
-    Multi-WAN is a networking feature that allows you to set up your router with multiple internet connections (e.g., cellular, repeater, and ethernet) at the same time. If your current internet connection fails, the router will automatically switch to another internet connection. This ensures smooth and uninterrupted internet access. 
-
-    Please refer to [Multi-WAN](../../interface_guide/multi-wan.md) for details.
+    Multi-WAN is a networking feature that allows you to set up your router with multiple internet connections (e.g., cellular, repeater, and ethernet) at the same time. If your current internet connection fails, the router will automatically switch to another to ensure smooth and uninterrupted internet access. See [Multi-WAN](../../interface_guide/multi-wan.md) for details.
 
 === "LAN"
 
-    The LAN page provides centralized configuration and management of the Main Network, Guest Network, IoT Network, and custom VLAN networks. You can create and manage multiple subnets to isolate different types of devices or traffic. 
-    
-    Please refer to [LAN](../../interface_guide/lan_4.11.md) for details.
+    The LAN page provides centralized configuration and management of the Main Network, Guest Network, IoT Network, and custom VLAN networks. You can create and manage multiple subnets to isolate different types of devices or traffic. See [LAN](../../interface_guide/lan_4.11.md) for details.
 
 === "Ethernet Port"
 
-    The Ethernet Port page allows you to view each port's connection status, manage Ethernet port roles (WAN/LAN), and view details such as MAC address and negotiated speed. You can also assign physical ports to any subnets you have created.
-
-    Please refer to [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md) for details.
+    The Ethernet Port page allows you to view each port's connection status, manage Ethernet port roles (WAN/LAN), and view details such as MAC address and negotiated speed. You can also assign physical ports to any subnets you have created. See [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md) for details.
 
 === "IPv6"
 
-    IPv6, or Internet Protocol version 6, is the most recent version of the Internet Protocol designed to replace IPv4. It provides a vastly larger address space, allowing for a virtually unlimited number of unique IP addresses, which is essential for accommodating the growing number of devices connected to the internet. 
-    
-    Please refer to [IPV6](../../interface_guide/ipv6.md) for details.
+    IPv6, or Internet Protocol version 6, is the most recent version of the Internet Protocol designed to replace IPv4. It provides a vastly larger address space, allowing for a virtually unlimited number of unique IP addresses, which is essential for accommodating the growing number of devices connected to the internet. See [IPV6](../../interface_guide/ipv6.md) for details.
 
 <br>
 
 === "IGMP Snooping"
 
-    IGMP snooping is a network optimization technique used in Ethernet switches to manage and control multicast traffic. 
-    
-    Please refer to [IGMP Snooping](../../interface_guide/igmp_snooping.md) for details.
+    IGMP snooping is a network optimization technique used in Ethernet switches to manage and control multicast traffic. See [IGMP Snooping](../../interface_guide/igmp_snooping.md) for details.
 
 === "Network Mode"
 
-    Network mode refers to the configuration settings that determine how a device connects to a network and communicates with other devices. 
-    
-    To set up network mode, refer to [Network Mode](../../interface_guide/network_mode.md).
+    Network mode refers to the configuration settings that determine how a device connects to a network and communicates with other devices. See [Network Mode](../../interface_guide/network_mode.md) for details.
 
 === "Drop-in Gateway"
 
-    Drop-in Gateway extends the functionality of your main router with features it may not have, including AdGuard Home, encrypted DNS, and VPN. 
-    
-    To set up drop-in gateway, refer to [How to set up drop-in gateway](../../tutorials/how_to_set_up_drop_in_gateway.md). 
+    Drop-in Gateway extends the functionality of your main router with features it may not have, including AdGuard Home, encrypted DNS, and VPN. See [Drop-in Gateway](../../interface_guide/drop-in_gateway.md) for details. 
 
 === "Network Acceleration"
 
-    Network acceleration can reduce CPU load and speeds up traffic packet forwarding.
-    
-    To set up network acceleration, refer to [Network Acceleration](../../interface_guide/network_acceleration.md).
+    Network acceleration can reduce CPU load and speeds up traffic packet forwarding. See [Network Acceleration](../../interface_guide/network_acceleration.md) for details.
 
 ## Flow Control {#flow-control}
 
@@ -246,41 +212,29 @@ On the left side of the web Admin Panel, go to **FLOW CONTROL**.
 
 === "Network Quality"
 
-    The Network Quality dashboard monitors your internet connection quality in real time. It evaluates responsiveness, latency, and DNS performance while detecting connection drops and packet loss. These metrics help you identify network instability and connectivity issues that bandwidth tests alone may not reveal.
-
-    Please refer to [Network Quality](../../interface_guide/network_quality.md) for details.
+    The Network Quality dashboard monitors your internet connection quality in real time. It evaluates responsiveness, latency, and DNS performance while detecting connection drops and packet loss. These metrics help you identify network instability and connectivity issues that bandwidth tests alone may not reveal. See [Network Quality](../../interface_guide/network_quality.md) for details.
 
 === "Data Statistics"
 
-    Data Statistics offers an intelligent traffic insight dashboard that categorizes and visualizes network usage by applications, helping you monitor real-time and historical traffic for better network awareness and control.
-
-    Please refer to [Data Statistics](../../interface_guide/data_statistics.md) for details.
+    Data Statistics offers an intelligent traffic insight dashboard that categorizes and visualizes network usage by applications, helping you monitor real-time and historical traffic for better network awareness and control. See [Data Statistics](../../interface_guide/data_statistics.md) for details.
 
 === "Content Filter"
 
-    Content Filter provides smart online safety powered by DPI-based classification, automatically blocking harmful or malicious websites to keep your network clean and secure.
-
-    Please refer to [Content Filter](../../interface_guide/content_filter.md) for details.
+    Content Filter provides smart online safety powered by DPI-based classification, automatically blocking harmful or malicious websites to keep your network clean and secure. See [Content Filter](../../interface_guide/content_filter.md) for details.
 
 <br>
 
 === "QoS"
 
-    QoS (Quality of Service) optimizes bandwidth allocation by prioritizing critical activities (e.g., video calls, gaming) during network congestion, reducing latency and improving overall network performance. Note that this applies to local client traffic and VPN Client tunnel traffic, but not to traffic received when the router functions as a VPN Server.
-
-    Please refer to [QoS](../../interface_guide/qos.md) for details.
+    QoS (Quality of Service) optimizes bandwidth allocation by prioritizing critical activities (e.g., video calls, gaming) during network congestion, reducing latency and improving overall network performance. Note that this applies to local client traffic and VPN Client tunnel traffic, but not to traffic received when the router functions as a VPN Server. See [QoS](../../interface_guide/qos.md) for details.
 
 === "SQM"
 
-    SQM (Smart Queue Management) intelligently manages your router's network traffic to minimize latency and "bufferbloat", ensuring smoother gaming and voice calls.
-
-    Please refer to [SQM](../../interface_guide/sqm.md) for details.
+    SQM (Smart Queue Management) intelligently manages your router's network traffic to minimize latency and "bufferbloat", ensuring smoother gaming and voice calls. See [SQM](../../interface_guide/sqm.md) for details.
 
 === "Parental Control"
 
-    Parental Control is designed to help you manage your children's online activity through flexible scheduling and content restrictions. You can block inappropriate apps and websites in one click or enter domains manually as needed.
-
-    Please refer to [Parental Control](../../interface_guide/parental_control_v4.9.md) for details.
+    Parental Control is designed to help you manage your children's online activity through flexible scheduling and content restrictions. You can block inappropriate apps and websites in one click or enter domains manually as needed. See [Parental Control](../../interface_guide/parental_control_v4.9.md) for details.
 
 ## Security {#security}
 
@@ -288,29 +242,21 @@ On the left side of the web Admin Panel, go to **SECURITY**.
 
 === "Security Scan"
 
-    The Security Scan performs a security check on your router. It evaluates your router's security settings and produces a security score, alongside risk alerts and optimization suggestions. You can adjust your configurations based on the scan results to enhance your router's security.
-
-    Please refer to [Security Scan](../../interface_guide/security_scan.md) for details.
+    The Security Scan performs a security check on your router. It evaluates your router's security settings and produces a security score, alongside risk alerts and optimization suggestions. You can adjust your configurations based on the scan results to enhance your router's security. See [Security Scan](../../interface_guide/security_scan.md) for details.
 
 === "ACL"
 
-    ACL, short for Access Control List, lets you create rules to manage network traffic based on connection protocols, device addresses and ports. It controls whether to allow or block network access. If multiple ACL rules conflict, the system applies the one with higher priority.
+    ACL, short for Access Control List, lets you create rules to manage network traffic based on connection protocols, device addresses and ports. It controls whether to allow or block network access. If multiple ACL rules conflict, the system applies the one with higher priority. See [ACL](../../interface_guide/acl.md) for details.
 
-    Please refer to [ACL](../../interface_guide/acl.md) for details.
+=== "Port Forwarding"
 
-=== "Port forwarding"
+    Port Forwarding allows remote servers and devices on the internet to access devices on a private network. See [Port Forwarding](../../interface_guide/port_forwarding.md) for details.
 
-    Port forwarding allows remote servers and devices on the internet to access devices on a private network. 
-    
-    Please refer to [Port Forwarding](../../interface_guide/port_forwarding.md) for details.
-
----
+<br>
 
 === "UPnP"
 
-    UPnP (Universal Plug and Play) allows compatible LAN devices and applications to automatically request port mappings on GL.iNet routers. These mappings forward incoming WAN traffic to specified LAN IP addresses and ports, allowing external clients to connect to local services without manually configured port forwarding rules.
-
-    Please refer to [UPnP](../../interface_guide/upnp.md) for details.
+    UPnP (Universal Plug and Play) allows compatible LAN devices and applications to automatically request port mappings on GL.iNet routers. These mappings forward incoming WAN traffic to specified LAN IP addresses and ports, allowing external clients to connect to local services without manually configured port forwarding rules. See [UPnP](../../interface_guide/upnp.md) for details.
 
 === "Admin Access"
 
@@ -320,13 +266,11 @@ On the left side of the web Admin Panel, go to **SECURITY**.
     * Remote Access Control: Configure and restrict access to the router's interface from remote locations over the internet, enhancing security against external threats.
     * Open Ports on Router: Control which ports are open on the router, limiting potential vulnerabilities and unauthorized access.
 
-    Please refer to [Admin Access](../../interface_guide/admin_access.md) for details.
+    See [Admin Access](../../interface_guide/admin_access.md) for details.
 
 === "NAT Mode"
 
-    NAT Mode page allows you to enable or disable Full Cone NAT and SIP ALG (Application Layer Gateway) functionality.
-
-    Please refer to [NAT Mode](../../interface_guide/nat_settings.md) for details.
+    NAT Mode page allows you to enable or disable Full Cone NAT and SIP ALG (Application Layer Gateway) functionality. See [NAT Mode](../../interface_guide/nat_settings.md) for details.
 
 ## Applications {#applications}
 
@@ -334,55 +278,39 @@ On the left side of the web Admin Panel, go to **APPLICATIONS**.
 
 === "Plug-ins"
 
-    A plug-in is a software component that adds specific features or functionalities to an existing computer program, allowing for customization and enhancement of its capabilities. 
-    
-    Please refer to [Plug-ins](../../interface_guide/plugins.md) for details.
+    A plug-in is a software component that adds specific features or functionalities to an existing computer program, allowing for customization and enhancement of its capabilities. See [Plug-ins](../../interface_guide/plugins.md) for details.
 
 === "Dynamic DNS"
 
-    Dynamic DNS (DDNS) automatically detects and updates the IP address associated with a domain in real-time. It maps a domain name to your router's dynamic public IP address, so you can access your network remotely without a static IP address. 
-    
-    Please refer to [Dynamic DNS](../../interface_guide/ddns.md) for details.
+    Dynamic DNS (DDNS) automatically detects and updates the IP address associated with a domain in real-time. It maps a domain name to your router's dynamic public IP address, so you can access your network remotely without a static IP address. See [Dynamic DNS](../../interface_guide/ddns.md) for details.
 
 === "Network Storage"
 
-    Network storage refers to a centralized data storage solution that allows multiple users and devices to access and share files over a network. 
-    
-    Please refer to [Network Storage](../../interface_guide/network_storage.md) for details.
+    Network storage refers to a centralized data storage solution that allows multiple users and devices to access and share files over a network. See [Network Storage](../../interface_guide/network_storage.md) for details.
 
 === "AdGuard Home"
 
-    AdGuard Home is a network-wide ad and tracker blocking solution that acts as a DNS server to filter unwanted content across all devices connected to a home network. 
-    
-    Please refer to [AdGuard Home](../../interface_guide/adguardhome.md) for details.
+    AdGuard Home is a network-wide ad and tracker blocking solution that acts as a DNS server to filter unwanted content across all devices connected to a home network. See [AdGuard Home](../../interface_guide/adguardhome.md) for details.
 
 <br>
 
 === "Bark"
 
-    The [Bark](https://www.bark.us/){target="_blank"} service can help protect your child's digital world and provide comprehensive online protection. It typically requires a paid subscription. However, as part of GL.iNet partnership with Bark, we offer the Bark Home plan for free on Fortify (GL-MT6000), providing advanced monitoring and alerts at no extra cost.
-
-    Please refer to [Bark](../../interface_guide/bark.md) for details.
+    The [Bark](https://www.bark.us/){target="_blank"} service can help protect your child's digital world and provide comprehensive online protection. It typically requires a paid subscription. However, as part of GL.iNet partnership with Bark, we offer the Bark Home plan for free on Fortify (GL-MT6000), providing advanced monitoring and alerts at no extra cost. See [Bark](../../interface_guide/bark.md) for details.
 
 === "Tailscale"
 
     Tailscale is a VPN service that makes the devices and applications you own accessible anywhere in the world, securely and effortlessly. 
 
-    Fortify (GL-MT6000) integrates with Tailscale, allowing you to join the router into a Tailscale virtual network. Once connected, you can access it remotely, including its WAN and LAN resources.
-    
-    Please refer to [Tailscale](../../interface_guide/tailscale.md) for details.
+    Fortify (GL-MT6000) integrates with Tailscale, allowing you to join the router into a Tailscale virtual network. Once connected, you can access it remotely, including its WAN and LAN resources. See [Tailscale](../../interface_guide/tailscale.md) for details.
 
 === "ZeroTier"
 
-    ZeroTier is a software-defined networking solution that enables users to create secure, virtual networks over the internet, connecting devices as if they were on the same local network. 
-    
-    Please refer to [ZeroTier](../../interface_guide/zerotier.md) for details.
+    ZeroTier is a software-defined networking solution that enables users to create secure, virtual networks over the internet, connecting devices as if they were on the same local network. See [ZeroTier](../../interface_guide/zerotier.md) for details.
 
 === "Tor"
 
-    Tor (derived from The Onion Router) is a free and open-source software for enabling anonymous communication. It helps users to explore the internet with privacy.
-
-    Please refer to [Tor](../../interface_guide/tor.md) for details.
+    Tor (derived from The Onion Router) is a free and open-source software for enabling anonymous communication. It helps users to explore the internet with privacy. See [Tor](../../interface_guide/tor.md) for details.
 
 ## System {#system}
 
@@ -399,15 +327,11 @@ On the left side of the web Admin Panel, go to **SYSTEM**.
     * Device Info: Access detailed information about your router's system, including uptime, hostname, model, architecture, OpenWrt version, kernel version, device ID, device MAC and device S/N.
     * External Storage: Check the status of any external storage devices connected to the router, such as USB drives or TF cards.
     
-    These features provide essential insights and controls, helping you to effectively manage and monitor your router's operation.
-
-    Please refer to [Overview](../../interface_guide/system_overview.md) for details.
+    These features provide essential insights and controls, helping you to effectively manage and monitor your router's operation. See [Overview](../../interface_guide/system_overview.md) for details.
 
 === "Admin Password"
 
-    The Admin Password page allows you to set or change the password for the router's administrative interface.
-
-    Please refer to [Admin Password](../../interface_guide/admin_password.md) for details.
+    The Admin Password page allows you to set or change the password for the router's administrative interface. See [Admin Password](../../interface_guide/admin_password.md) for details.
 
 === "Upgrade"
 
@@ -416,7 +340,7 @@ On the left side of the web Admin Panel, go to **SYSTEM**.
     * Firmware Online Upgrade: Automatically check for the latest firmware version from the manufacturer's server. You can install the latest one if available online.
     * Firmware Local Upgrade: Manually upload a firmware file from your computer to update the router, providing control over the upgrade version and timing.
 
-    Please refer to [Upgrade](../../interface_guide/upgrade.md) for details.
+    See [Upgrade](../../interface_guide/upgrade.md) for details.
 
 === "Scheduled Tasks"
 
@@ -426,23 +350,17 @@ On the left side of the web Admin Panel, go to **SYSTEM**.
     * Schedule Reboot: Configure your router to reboot automatically at specified intervals, helping to maintain optimal performance and stability.
     * 5GHz / 2.4GHz Wi-Fi Status Schedule: Set a schedule to control the 5GHz / 2.4GHz Wi-Fi band, allowing for better management of network availability and power consumption.
     
-    These scheduling options provide you with greater control over your router's operations, ensuring it meets your specific needs and preferences.
-
-    Please refer to [Scheduled Tasks](../../interface_guide/scheduled_tasks.md) for details.
+    These scheduling options provide you with greater control over your router's operations, ensuring it meets your specific needs and preferences. See [Scheduled Tasks](../../interface_guide/scheduled_tasks.md) for details.
 
 <br>
 
 === "Time Zone"
 
-    The Time Zone page allows you to set the correct time zone for your router, ensuring that all scheduled tasks, logs, and system events are accurately timestamped according to your local time. This setting is crucial for maintaining precise records and for the proper execution of time-based configurations.
-
-    Please refer to [Time Zone](../../interface_guide/time_zone.md) for details.
+    The Time Zone page allows you to set the correct time zone for your router, ensuring that all scheduled tasks, logs, and system events are accurately timestamped according to your local time. This setting is crucial for maintaining precise records and for the proper execution of time-based configurations. See [Time Zone](../../interface_guide/time_zone.md) for details.
 
 === "Reset Firmware"
 
-    The Reset Firmware page allows you to reset your router's current firmware version to its default settings, erasing all custom configurations. This process will restore the router to the default settings of the currently installed firmware version. This can be useful for troubleshooting persistent issues or starting fresh with the current firmware's default configuration.
-
-    Please refer to [Reset Firmware](../../interface_guide/reset_firmware.md) for details.
+    The Reset Firmware page allows you to reset your router's current firmware version to its default settings, erasing all custom configurations. This process will restore the router to the default settings of the currently installed firmware version. This can be useful for troubleshooting persistent issues or starting fresh with the current firmware's default configuration. See [Reset Firmware](../../interface_guide/reset_firmware.md) for details.
 
 === "Log"
 
@@ -454,15 +372,11 @@ On the left side of the web Admin Panel, go to **SYSTEM**.
     * Cloud Log: Logs of interactions and activities related to GoodCloud services integrated with the router.
     * Nginx Log: Logs from the Nginx web server, if used by the router, detailing web traffic and server operations.
     
-    Additionally, the page features an Export Log button, allowing you to export all collected logs for technical support analysis. This function is invaluable for diagnosing complex issues and obtaining professional assistance.
-
-    Please refer to [Log](../../interface_guide/log.md) for details.
+    Additionally, the page features an Export Log button, allowing you to export all collected logs for technical support analysis. This function is invaluable for diagnosing complex issues and obtaining professional assistance. See [Log](../../interface_guide/log.md) for details.
 
 === "Advanced Settings"
 
-    The Advanced Settings page provides access to advanced configuration options through the OpenWrt LuCI interface, allowing experienced users to fine-tune their router's settings and functionalities beyond the basic interface options. This includes detailed network configurations, firewall settings, and other advanced system customizations.
-
-    Please refer to [Advanced Settings](../../interface_guide/advanced_settings.md) for details.
+    The Advanced Settings page provides access to advanced configuration options through the OpenWrt LuCI interface, allowing experienced users to fine-tune their router's settings and functionalities beyond the basic interface options. This includes detailed network configurations, firewall settings, and other advanced system customizations. See [Advanced Settings](../../interface_guide/advanced_settings.md) for details.
 
 ## Regulatory Statements {#regulatory-statements}
 

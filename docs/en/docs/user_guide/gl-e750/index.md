@@ -26,13 +26,12 @@ To turn on or off the Standby Mode, press the power button for 3 seconds. You wi
 
 ## Package Contents {#package-contents}
 
-![gl-e750v2 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/first_time_setup/e750v2_unboxing.jpg){class="glboxshadow"}
+![gl-e750v2 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/first_time_setup/e750v2_unboxing.png){class="glboxshadow"}
 
 - 1 x Mudi V2 (GL-E750V2) portable 4G LTE router
 - 1 x Power adapter 
 - 4 x Converters (US, EU, UK & AU plugs)
 - 1 X User manual
-- 1 x Warranty card
 - 1 x Ethernet cable
 - 1 x USB-C port replicator 
 - 1 x USB-C to USB-C cable
@@ -44,38 +43,33 @@ To turn on or off the Standby Mode, press the power button for 3 seconds. You wi
 
 ## First-time Setup {#first-time-setup}
 
-Watch this video or follow the steps to set up Mudi V2.
+Watch this video or follow the steps below to set up Mudi V2.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/4FzEgmYyy7k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-### 1. Insert a SIM Card {#1-insert-a-sim-card}
+1. Remove the back cover.
 
-Insert a SIM Card and an optional MicroSD card into Mudi V2 (GL-E750V2).
+    Use the notch on the back side of the Mudi V2 as a leverage point to pry open a small back cover. When the back cover slightly goes up (from around 25 degrees to 30 degrees or so), pull it up to open it.
 
-Note: If you are using a SIM card, you must insert it into your device before powering it on. 
+2. Insert a SIM card into the slot as suggested by the symbol near the corner.
 
-1. Turn to the backside of Mudi V2 (GL-E750V2).
-2. Poke your finger into the hole near the edge of the lid.
-3. Slide along the edge.
-4. When the lid slightly goes up (from around 25 degrees to 30 degrees or so), pull it up for the opening.
-5. Insert the card into the card slot as suggested by the symbol near the corner.
-6. Press the lid down to close the cover plate.
+3. Restore the back cover and put it back on.
 
-### 2. Power on {#2-power-on}
+4. Press the power button to turn on your Mudi V2.
 
-Press the power button to turn on the device.
+    ![gl-e750v2 poweron](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_power-on.png){class="glboxshadow"}
 
-![gl-e750v2 poweron](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_power-on.png){class="glboxshadow"}
+**Tips**: 
 
-When Mudi V2 (GL-E750V2)'s power is off, you can still check the battery status by pressing the power button. The OLED screen will show the battery status when you click the power button.
+- Please insert a SIM Card and an optional MicroSD card into Mudi V2 before powering it on.
 
-![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_battery.png){class="glboxshadow"}
+- When Mudi V2's power is off, you can still check the battery status by pressing the power button once. The OLED screen will show the battery status when you click the power button.
 
-Make sure you are using a standard 5V/2A power adapter. Otherwise, it may cause malfunction.
+    ![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_battery.png){class="glboxshadow"}
 
-![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_charge.png){class="glboxshadow"}
+- When charging the device, use a standard 5V/2A power adapter. Otherwise, it may cause malfunction.
 
----
+    ![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_charge.png){class="glboxshadow"}
 
 ## INTERNET {#internet}
 

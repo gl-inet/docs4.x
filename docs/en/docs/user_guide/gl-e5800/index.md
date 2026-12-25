@@ -453,7 +453,7 @@ On the left side of the web Admin Panel, go to **NETWORK**.
 
 === "Subnet"
 
-    The Subnet page provides centralized configuration and management of the Main Network, Guest Network, IoT Network, and custom VLAN networks. You can create and manage multiple subnets to isolate different types of devices or traffic.
+    The Subnet page provides centralized configuration and management of the Main Network and Guest Network.
 
     To set up subnet, refer to [Subnet](../../interface_guide/subnet.md). 
 

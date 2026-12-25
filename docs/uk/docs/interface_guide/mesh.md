@@ -15,6 +15,7 @@ Mesh — це функція на основі стандарту Wi-Fi EasyMesh
 ## Підтримувані моделі {#supported-models}
 
 ??? "Підтримувані моделі"
+    - GL-MT6000 (Fortify)
     - GL-BE9300 (Flint 3)
     - GL-BE3600 (Slate 7)
     - GL-MT6000 (Flint 2)
@@ -34,7 +35,6 @@ Mesh — це функція на основі стандарту Wi-Fi EasyMesh
     2. GL-MT5000 (Brume 3) може працювати лише як головний маршрутизатор. Він не має вбудованого Wi-Fi, тому вузли Mesh потрібно підключати до нього кабелями Ethernet.
 
 ??? "Непідтримувані моделі"
-    - GL-MT6000 (Fortify)
     - GL-MG1300 (Mango 2)
     - GL-E5800 (Mudi 7)
     - GL-X2000 (Spitz Plus)

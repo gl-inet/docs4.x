@@ -134,7 +134,7 @@ To set up Clients, refer to [Clients](../../interface_guide/clients.md).
 
 On the left side of the web Admin Panel, go to **VPN**.
 
-A VPN (virtual private network) creates a secure, encrypted traffic between your device and the VPN server. It provides an added layer of privacy and security (VPN client) and allows you to access a remote network (VPN server). Slate Plus (and other GL.iNet routers) supports OpenVPN and WireGuard. Additionally, it supports Tor.
+A VPN (virtual private network) creates a secure, encrypted tunnel between your device and the VPN server. It provides an additional layer of privacy and security for VPN client, and allows you to access a remote network on the VPN server side. Slate Plus (and other GL.iNet routers) supports OpenVPN and WireGuard. Additionally, it supports Tor.
 
 === "OpenVPN" 
 

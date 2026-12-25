@@ -106,15 +106,43 @@ Wi-Fi를 설정하세요. Wi-Fi 정보를 변경한 경우 업데이트된 인�
 
 ---
 
-다음은 Fortify 웹 관리 패널의 기능 개요입니다.
+다음 섹션에서는 Fortify 웹 관리 패널의 왼쪽 탐색 모음에 있는 각 메뉴를 설명합니다.
+
+## 인터넷 {#internet}
+
+웹 관리 패널 왼쪽에서 **INTERNET** 메뉴로 이동하세요.
+
+이 페이지에는 라우터의 인터넷 연결 상태, Wi-Fi 상태 및 연결된 장치 수가 표시됩니다. 라우터 모델에 따라 최대 4가지 인터넷 액세스 방식(Ethernet, Repeater, Tethering, Cellular)을 구성할 수 있습니다. Setup Wizard를 사용하여 인터넷 액세스 설정에 대한 안내를 받을 수 있습니다.
+
+인터넷을 설정하려면 [인터넷](../../interface_guide/internet.md)을 참조하세요.
+
+## DNS {#dns}
+
+웹 관리 패널 왼쪽에서 **DNS** 메뉴로 이동하세요.
+
+라우터의 DNS 설정은 도메인 이름이 IP 주소로 변환되는 방식을 제어합니다. 이 페이지에서는 업스트림 장치에서 자동으로 가져온 DNS 서버를 사용하거나 사용자 지정 서버를 설정할 수 있습니다. DNS 옵션을 구성하고 정적 호스트 규칙을 편집할 수도 있습니다.
+
+DNS를 설정하려면 [DNS](../../interface_guide/dns_v4.11.md)를 참조하세요.
 
 ## 무선 {#wireless}
+
+웹 관리 패널 왼쪽에서 **WIRELESS** 메뉴로 이동하세요.
 
 Wireless 페이지에서는 Main Network, Guest Network 및 IoT Network를 포함한 Fortify의 Wi-Fi 네트워크를 구성할 수 있습니다. 각 네트워크는 2.4 GHz 및 5 GHz 대역을 모두 지원합니다.
 
 무선 설정 방법은 [무선](../../interface_guide/wireless.md)을 참조하세요.
 
+## 메시 {#mesh}
+
+웹 관리 패널 왼쪽에서 **MESH** 메뉴로 이동하세요.
+
+메시는 Wi-Fi EasyMesh™ 표준을 기반으로 집 전체의 Wi-Fi 범위를 확장하고 끊김 없는 로밍을 제공하는 기능입니다. GL.iNet 라우터가 여러 대 있다면 한 대를 메인 라우터로, 나머지를 메시 노드로 설정하여 집 안에서 끊김 없는 Wi-Fi 로밍을 사용할 수 있습니다.
+
+메시를 설정하려면 [메시](../../interface_guide/mesh.md)를 참조하세요.
+
 ## 클라이언트 {#clients}
+
+웹 관리 패널 왼쪽에서 **CLIENTS** 메뉴로 이동하세요.
 
 Clients 페이지에는 장치 이름, 연결 유형, IP 및 MAC 주소, 다운로드 및 업로드 속도, 트래픽을 포함한 연결된 장치 정보가 표시되며, 한 번의 클릭으로 특정 클라이언트를 차단하거나 다른 작업을 수행할 수 있습니다.
 
@@ -122,19 +150,31 @@ Clients 페이지에는 장치 이름, 연결 유형, IP 및 MAC 주소, 다운�
 
 ## 클라우드 서비스 {#cloud-services}
 
+웹 관리 패널 왼쪽에서 **CLOUD SERVICES** 메뉴로 이동하세요.
+
+=== "GL.iNet 계정"
+
+    GL.iNet Account를 사용하면 장치와 클라우드 서비스를 연결하고 관리할 수 있습니다. GoodCloud와 glinet App에 모두 원활하게 액세스할 수 있어 안전하고 향상된 사용 환경을 제공합니다. 이를 통해 언제 어디서나 네트워크를 더욱 편리하게 관리할 수 있습니다.
+
+    자세한 내용은 [GL.iNet 계정](../../interface_guide/glinet_account.md)을 참조하세요.
+
 === "GoodCloud"
 
-    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"}는 GL.iNet 라우터에 원격으로 액세스하고 관리하는 쉽고 간단한 방법을 제공합니다.
-    
-    자세한 내용은 [GoodCloud](../../interface_guide/cloud.md)를 참조하세요.
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"}는 GL.iNet 라우터에 원격으로 액세스하고 관리하는 쉽고 간편한 방법을 제공합니다.
 
-=== "AstroWarp"
+    GoodCloud를 설정하려면 [GoodCloud](../../interface_guide/cloud.md)를 참조하세요.
 
-    AstroWarp는 GL.iNet 라우터에서 원활한 원격 네트워킹을 제공하도록 구축된 기능입니다. 트래픽 난독화가 내장된 AmneziaWG 프로토콜을 사용하여 언제 어디서나 안정적이고 안전한 원격 액세스를 제공합니다.
-    
-    자세한 내용은 [AstroWarp](../../interface_guide/astrowarp.md)를 참조하세요.
+=== "GoodPAS"
+
+    GoodPAS는 원활한 원격 액세스와 장치 관리를 위해 설계된 고급 네트워킹 기능입니다. GL.iNet 라우터에 내장된 GoodPAS 기능은 트래픽 난독화가 내장된 AmneziaWG 프로토콜을 사용하여 안전하고 안정적인 연결을 제공합니다.
+
+    GoodPAS는 Main Node와 하나 이상의 Client Node 사이에 안전한 연결을 설정합니다. Fortify는 홈 네트워크에서 Main Node로 작동할 수 있습니다. 연결된 Client Node는 홈 네트워크에 원격으로 액세스하고 해당 네트워크를 통해 인터넷 트래픽을 라우팅할 수 있습니다.
+
+    GoodPAS를 설정하려면 [GoodPAS](../../interface_guide/goodpas_4.11.md)를 참조하세요.
 
 ## VPN {#vpn}
+
+웹 관리 패널 왼쪽에서 **VPN** 메뉴로 이동하세요.
 
 VPN(가상 사설망)은 로컬 장치와 VPN 서버 사이에 안전하고 암호화된 트래픽 터널을 설정합니다. VPN 클라이언트의 개인 정보 보호 및 보안을 한층 강화하고 원격 VPN 서버 네트워크에 액세스할 수 있게 합니다.
 
@@ -148,6 +188,8 @@ WireGuard 서버 설정 방법은 [WireGuard 서버](../../interface_guide/wireg
 
 ## 네트워크 {#network}
 
+웹 관리 패널 왼쪽에서 **NETWORK** 메뉴로 이동하세요.
+
 === "Multi-WAN"
 
     Multi-WAN은 셀룰러, 리피터 및 이더넷 등의 여러 인터넷 연결을 라우터에 동시에 설정할 수 있는 네트워킹 기능입니다. 현재 인터넷 연결에 장애가 발생하면 라우터가 자동으로 다른 인터넷 연결로 전환합니다. 이를 통해 원활하고 끊김 없는 인터넷 액세스를 유지합니다.
@@ -156,35 +198,15 @@ WireGuard 서버 설정 방법은 [WireGuard 서버](../../interface_guide/wireg
 
 === "LAN"
 
-    LAN(Local Area Network, 근거리 통신망)은 집이나 사무실처럼 제한된 지리적 영역 내의 컴퓨터와 장치를 연결하는 네트워크입니다. 장치가 기본 Wi-Fi 또는 이더넷 케이블을 통해 연결될 때 참여하는 로컬 네트워크입니다. LAN 페이지에는 Basic Settings, DHCP Server Settings 및 Address Reservation이 있습니다.
-    
-    자세한 내용은 [LAN](../../interface_guide/lan.md)을 참조하세요.
+    LAN 페이지에서는 Main Network, Guest Network, IoT Network 및 사용자 지정 VLAN 네트워크를 중앙에서 구성하고 관리할 수 있습니다. 다양한 유형의 장치 또는 트래픽을 격리하기 위해 여러 서브넷을 만들고 관리할 수 있습니다.
 
-=== "게스트 네트워크"
-
-    Guest Network 페이지에서는 방문자를 위한 전용 Wi-Fi 네트워크를 만들 수 있습니다. 기본 네트워크와 격리하여 보안을 강화하면서 편리한 인터넷 액세스를 제공합니다. IPv4 사설 주소 범위 `192.168.0.0/16`, `172.16.0.0/12` 또는 `10.0.0.0/8` 내에서 게스트 서브넷을 설정하고 게이트웨이 및 넷마스크 IP 주소를 지정할 수 있습니다.
-
-    자세한 내용은 [게스트 네트워크](../../interface_guide/guest_network.md)를 참조하세요.
-
-=== "IoT 네트워크"
-
-    IoT Network 페이지에서는 IoT 장치용 전용 Wi-Fi 네트워크를 만들 수 있습니다. 기본 네트워크와 격리하여 호환성과 보안을 향상시킵니다.
-    
-    자세한 내용은 [IoT 네트워크](../../interface_guide/iot_network.md)를 참조하세요.
-
-<br>
-
-=== "DNS"
-
-    라우터의 DNS 설정은 도메인 이름이 IP 주소로 변환되는 방식을 제어합니다. 이 페이지에서는 업스트림 장치에서 자동으로 가져온 DNS 서버를 사용하거나 사용자 지정 DNS 서버를 설정하고 DNS 우선순위를 구성할 수 있습니다.
-
-    자세한 내용은 [DNS](../../interface_guide/dns.md)를 참조하세요.
+    자세한 내용은 [LAN](../../interface_guide/lan_4.11.md)을 참조하세요.
 
 === "이더넷 포트"
 
-    Ethernet Port 페이지에서는 이더넷 포트 역할(WAN/LAN)을 관리하고 MAC 주소 및 협상된 속도 등의 포트 세부 정보를 확인할 수 있습니다.
+    Ethernet Port 페이지에서는 각 포트의 연결 상태를 확인하고, 이더넷 포트 역할(WAN/LAN)을 관리하고, MAC 주소와 협상된 속도 등의 정보를 확인할 수 있습니다. 물리적 포트를 생성한 서브넷에 할당할 수도 있습니다.
 
-    자세한 내용은 [이더넷 포트](../../interface_guide/ethernet_port.md)를 참조하세요.
+    자세한 내용은 [이더넷 포트](../../interface_guide/ethernet_port_v4.10.md)를 참조하세요.
 
 === "IPv6"
 
@@ -192,13 +214,13 @@ WireGuard 서버 설정 방법은 [WireGuard 서버](../../interface_guide/wireg
     
     자세한 내용은 [IPv6](../../interface_guide/ipv6.md)를 참조하세요.
 
+<br>
+
 === "IGMP 스누핑"
 
     IGMP 스누핑은 이더넷 스위치에서 멀티캐스트 트래픽을 관리하고 제어하는 데 사용하는 네트워크 최적화 기법입니다.
     
     자세한 내용은 [IGMP 스누핑](../../interface_guide/igmp_snooping.md)을 참조하세요.
-
-<br>
 
 === "네트워크 모드"
 
@@ -220,13 +242,13 @@ WireGuard 서버 설정 방법은 [WireGuard 서버](../../interface_guide/wireg
 
 ## 트래픽 제어 {#flow-control}
 
-=== "DPI 엔진"
+웹 관리 패널 왼쪽에서 **FLOW CONTROL** 메뉴로 이동하세요.
 
-    DPI(Deep Packet Inspection, 심층 패킷 검사)는 지능형 네트워크 관리의 핵심 기능입니다. 출발지 또는 목적지 주소만 식별하는 기존 라우터의 한계를 극복하고, 데이터 패킷의 페이로드를 심층 분석하며, 특징 라이브러리와 비교하여 사용자가 액세스한 애플리케이션과 웹사이트를 정확하게 식별하므로 세밀한 트래픽 분류와 제어가 가능합니다.
-    
-    [Netify](https://www.netify.ai/){target="_blank"}와 통합된 GL.iNet DPI 기능은 효율적인 배포를 위해 경량 임베디드 플러그인을 사용합니다. 온라인으로 업데이트되는 Netify 시그니처 데이터베이스를 통해 안정적인 관리가 가능하며, 네트워크 제어의 정확성과 효율성이 향상됩니다.
+=== "네트워크 품질"
 
-    자세한 내용은 [DPI 엔진](../../interface_guide/dpi_engine.md)을 참조하세요.
+    Network Quality 대시보드는 인터넷 연결 품질을 실시간으로 모니터링합니다. 응답성, 지연 시간 및 DNS 성능을 평가하고 연결 끊김과 패킷 손실을 감지합니다. 이러한 지표는 대역폭 테스트만으로 드러나지 않을 수 있는 네트워크 불안정과 연결 문제를 식별하는 데 도움이 됩니다.
+
+    자세한 내용은 [네트워크 품질](../../interface_guide/network_quality.md)을 참조하세요.
 
 === "데이터 통계"
 
@@ -256,11 +278,25 @@ WireGuard 서버 설정 방법은 [WireGuard 서버](../../interface_guide/wireg
 
 === "자녀 보호"
 
-    자녀 보호는 자녀의 장치를 관리하고 제어할 수 있도록 설계되었습니다. 화면 사용 시간을 제한하고 특정 콘텐츠에 대한 액세스를 제한하는 기능이 포함됩니다.
+    자녀 보호 기능은 유연한 일정과 콘텐츠 제한을 통해 자녀의 온라인 활동을 관리하도록 설계되었습니다. 부적절한 앱과 웹사이트를 한 번의 클릭으로 차단하거나 필요에 따라 도메인을 직접 입력할 수 있습니다.
 
     자세한 내용은 [자녀 보호](../../interface_guide/parental_control_v4.9.md)를 참조하세요.
 
 ## 보안 {#security}
+
+웹 관리 패널 왼쪽에서 **SECURITY** 메뉴로 이동하세요.
+
+=== "보안 검사"
+
+    Security Scan은 라우터의 보안을 점검합니다. 라우터의 보안 설정을 평가하고 위험 알림 및 최적화 제안과 함께 보안 점수를 제공합니다. 검사 결과를 바탕으로 구성을 조정하여 라우터의 보안을 강화할 수 있습니다.
+
+    자세한 내용은 [보안 검사](../../interface_guide/security_scan.md)를 참조하세요.
+
+=== "ACL"
+
+    ACL(Access Control List, 액세스 제어 목록)을 사용하면 연결 프로토콜, 장치 주소 및 포트를 기반으로 네트워크 트래픽을 관리하는 규칙을 만들 수 있습니다. 네트워크 액세스를 허용하거나 차단할지 제어합니다. 여러 ACL 규칙이 충돌하면 시스템은 우선순위가 더 높은 규칙을 적용합니다.
+
+    자세한 내용은 [ACL](../../interface_guide/acl.md)을 참조하세요.
 
 === "포트 포워딩"
 
@@ -268,11 +304,13 @@ WireGuard 서버 설정 방법은 [WireGuard 서버](../../interface_guide/wireg
     
     자세한 내용은 [포트 포워딩](../../interface_guide/port_forwarding.md)을 참조하세요.
 
-=== "ACL"
+---
 
-    ACL(Access Control List, 액세스 제어 목록)을 사용하면 연결 프로토콜, 장치 주소 및 포트를 기반으로 네트워크 트래픽을 관리하는 규칙을 만들 수 있습니다. 네트워크 액세스를 허용하거나 차단할지 제어합니다. 여러 ACL 규칙이 충돌하면 시스템은 우선순위가 더 높은 규칙을 적용합니다.
+=== "UPnP"
 
-    자세한 내용은 [ACL](../../interface_guide/acl.md)을 참조하세요.
+    UPnP(Universal Plug and Play)를 사용하면 호환되는 LAN 장치와 애플리케이션이 GL.iNet 라우터에서 포트 매핑을 자동으로 요청할 수 있습니다. 이 매핑은 들어오는 WAN 트래픽을 지정된 LAN IP 주소와 포트로 전달하므로 외부 클라이언트가 포트 포워딩 규칙을 수동으로 구성하지 않고도 로컬 서비스에 연결할 수 있습니다.
+
+    자세한 내용은 [UPnP](../../interface_guide/upnp.md)를 참조하세요.
 
 === "관리자 액세스"
 
@@ -291,6 +329,8 @@ WireGuard 서버 설정 방법은 [WireGuard 서버](../../interface_guide/wireg
     자세한 내용은 [NAT 모드](../../interface_guide/nat_settings.md)를 참조하세요.
 
 ## 애플리케이션 {#applications}
+
+웹 관리 패널 왼쪽에서 **APPLICATIONS** 메뉴로 이동하세요.
 
 === "플러그인"
 
@@ -345,6 +385,8 @@ WireGuard 서버 설정 방법은 [WireGuard 서버](../../interface_guide/wireg
     자세한 내용은 [Tor](../../interface_guide/tor.md)를 참조하세요.
 
 ## 시스템 {#system}
+
+웹 관리 패널 왼쪽에서 **SYSTEM** 메뉴로 이동하세요.
 
 === "개요"
 

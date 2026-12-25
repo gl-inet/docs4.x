@@ -73,7 +73,13 @@ Failover jest trybem domyślnym, gdy dostępnych jest kilka połączeń WAN. Je�
 
 ![multi-wan failover](https://static.gl-inet.com/docs/router/en/4/interface_guide/multi-wan/failover.png){class="glboxshadow"}
 
-Możesz ustawić priorytet każdego interfejsu. Gdy aktualnie używany interfejs ulegnie awarii, router przełączy się na następny dostępny interfejs o najwyższym priorytecie. Po przywróceniu połączenia o wyższym priorytecie router automatycznie przełączy się z powrotem na ten interfejs.
+Możesz ustawić priorytet każdego interfejsu. Jeśli aktywny interfejs ulegnie awarii, router kieruje nowe połączenia przez następny dostępny interfejs o najwyższym priorytecie. Gdy interfejs o wyższym priorytecie ponownie stanie się dostępny, nowe połączenia korzystają z niego.
+
+Na przykład, jeśli **WAN 1** ma wyższy priorytet, a **WAN 2** jest połączeniem zapasowym:
+
+1. Jeśli WAN 1 ulegnie awarii, nowe połączenia korzystają z WAN 2.
+2. Gdy WAN 1 ponownie stanie się dostępny, nowe połączenia korzystają z WAN 1.
+3. Połączenia już nawiązane przez WAN 2 pozostają na WAN 2 do czasu ich zakończenia. Nie są przenoszone na WAN 1, ponieważ spowodowałoby to ich przerwanie.
 
 ### Load Balance (równoważenie obciążenia) {#load-balance}
 

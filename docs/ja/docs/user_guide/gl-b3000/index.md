@@ -79,7 +79,19 @@ Webブラウザーを開き、アドレスバーに `192.168.8.1` を入力し�
 
 ---
 
+以下のセクションでは、MarbleのWeb管理パネルの左側ナビゲーションバーにある各メニューを説明します。
+
+## インターネット {#internet}
+
+Web管理パネルの左側で、**INTERNET**に移動します。
+
+このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大2種類のインターネット接続方法（Ethernet、Repeater）を設定できます。
+
+設定方法は、[Internet](../../interface_guide/internet.md)を参照してください。
+
 ## Wireless {#wireless}
+
+Web管理パネルの左側で、**WIRELESS**に移動します。
 
 Wirelessページでは、5 GHzおよび2.4 GHzのWi-Fiネットワークの設定を行えます。Wi-Fiの有効化・無効化、送信電力、Wi-Fi名（SSID）、Wi-Fiセキュリティモードとパスワード、SSIDの表示、Wi-Fiモード、帯域幅、チャネルなどを設定できます。
 
@@ -87,11 +99,15 @@ Wireless の設定については、[Wireless](../../interface_guide/wireless_v4
 
 ## Clients {#clients}
 
+Web管理パネルの左側で、**CLIENTS**に移動します。
+
 Clients ページでは、接続中のデバイス情報を確認できます。各クライアントについて、デバイス名、接続方式（Ethernet または Wi-Fi）、IPアドレス、MACアドレス、ダウンロード速度、アップロード速度、合計トラフィックが表示され、クライアントのブロックやその他の操作も行えます。
 
 Clientsの設定については、[Clients](../../interface_guide/clients.md)を参照してください。
 
 ## VPN {#vpn}
+
+Web管理パネルの左側で、**VPN**に移動します。
 
 VPN（仮想プライベートネットワーク）は、デバイスとVPNサーバーの間に安全な暗号化トンネルを作成します。VPNクライアントとしてプライバシーとセキュリティを強化し、VPNサーバーとしてリモートネットワークへのアクセスも可能にします。Marble（およびその他の GL.iNet ルーター）は OpenVPN、WireGuard、Tor をサポートしています。
 
@@ -116,6 +132,8 @@ VPN（仮想プライベートネットワーク）は、デバイスとVPNサ�
     * [Torの設定方法](../../interface_guide/tor.md)
 
 ## アプリケーション {#applications}
+
+Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
 === "プラグイン"
 
@@ -154,6 +172,8 @@ VPN（仮想プライベートネットワーク）は、デバイスとVPNサ�
     Tailscale は、どこからでもデバイスやアプリケーションにアクセスできるVPNサービスです。Tailscale の設定については、[Tailscale](../../interface_guide/tailscale.md)を参照してください。
 
 ## ネットワーク {#network}
+
+Web管理パネルの左側で、**NETWORK**に移動します。
 
 === "ファイアウォール"
 
@@ -275,6 +295,8 @@ VPN（仮想プライベートネットワーク）は、デバイスとVPNサ�
     詳細な設定手順や詳しい情報については、[NAT設定](../../interface_guide/nat_settings.md)を参照してください。
 
 ## システム {#system}
+
+Web管理パネルの左側で、**SYSTEM**に移動します。
 
 === "概要"
 

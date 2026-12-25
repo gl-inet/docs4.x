@@ -108,9 +108,19 @@ Skonfiguruj Flint 4, korzystając z jednej z obsługiwanych metod połączenia: 
 
 ---
 
-Poniżej przedstawiono funkcje dostępne w panelu administracyjnym Flint 4.
+Poniższe sekcje opisują poszczególne menu na lewym pasku nawigacyjnym panelu administracyjnego routera Flint 4.
+
+## Internet {#internet}
+
+Po lewej stronie panelu administracyjnego przejdź do **INTERNET**.
+
+Ta strona wyświetla stan połączenia routera z Internetem, stan Wi-Fi oraz liczbę podłączonych urządzeń. W zależności od modelu routera pozwala również skonfigurować maksymalnie cztery metody dostępu do Internetu: Ethernet, Repeater, Tethering i Cellular. Kreator Setup Wizard prowadzi przez konfigurację dostępu do Internetu.
+
+Instrukcje konfiguracji znajdziesz w artykule [Internet](../../interface_guide/internet.md).
 
 ## Wireless {#wireless}
+
+Po lewej stronie panelu administracyjnego przejdź do **WIRELESS**.
 
 Strona Wireless umożliwia skonfigurowanie różnych sieci Wi-Fi routera Flint 4, w tym MLO Wi-Fi, Main Network, Guest Network i IoT Network.
 
@@ -118,11 +128,15 @@ Szczegółowe informacje zawiera strona [Wireless](../../interface_guide/wireles
 
 ## Klienci {#clients}
 
+Po lewej stronie panelu administracyjnego przejdź do **CLIENTS**.
+
 Strona Clients wyświetla informacje o podłączonych urządzeniach. Dla każdego klienta pokazuje nazwę, adres IP i MAC, szybkość pobierania i wysyłania oraz całkowity ruch. Umożliwia również zablokowanie klienta lub wykonanie innych działań.
 
 Szczegółowe informacje zawiera strona [Clients](../../interface_guide/clients.md).
 
 ## Usługi chmurowe {#cloud-services}
+
+Po lewej stronie panelu administracyjnego przejdź do **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -137,6 +151,8 @@ Szczegółowe informacje zawiera strona [Clients](../../interface_guide/clients.
     Szczegółowe informacje zawiera strona [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
+
+Po lewej stronie panelu administracyjnego przejdź do **VPN**.
 
 VPN (wirtualna sieć prywatna) tworzy bezpieczne, szyfrowane połączenie między urządzeniem a serwerem VPN. Zapewnia dodatkową warstwę prywatności i bezpieczeństwa (klient VPN) oraz umożliwia dostęp do sieci zdalnej (serwer VPN). Flint 4 obsługuje protokoły OpenVPN i WireGuard.
 
@@ -155,6 +171,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczne, szyfrowane połączenie międz
     * [Konfiguracja serwera WireGuard](../../interface_guide/wireguard_server.md)
 
 ## Sieć {#network}
+
+Po lewej stronie panelu administracyjnego przejdź do **NETWORK**.
 
 === "Multi-WAN"
 
@@ -219,6 +237,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczne, szyfrowane połączenie międz
 
 ## Kontrola ruchu {#flow-control}
 
+Po lewej stronie panelu administracyjnego przejdź do **FLOW CONTROL**.
+
 === "DPI Engine"
 
     DPI (Deep Packet Inspection) jest podstawą inteligentnego zarządzania siecią. Eliminuje ograniczenie tradycyjnych routerów, które rozpoznają jedynie adres źródłowy lub docelowy, analizując szczegółowo zawartość pakietów. Porównanie z biblioteką sygnatur pozwala dokładnie identyfikować aplikacje i witryny używane przez użytkowników oraz precyzyjnie klasyfikować i kontrolować ruch.
@@ -255,11 +275,13 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczne, szyfrowane połączenie międz
 
 === "Parental Control"
 
-    Parental Control pomaga zarządzać urządzeniami dzieci i kontrolować je, między innymi przez ograniczanie czasu korzystania z ekranu i dostępu do określonych treści.
+    Parental Control umożliwia zarządzanie aktywnością dzieci w Internecie za pomocą elastycznych harmonogramów i ograniczeń treści. Możesz jednym kliknięciem blokować nieodpowiednie aplikacje i witryny lub w razie potrzeby ręcznie wprowadzać domeny.
 
     Szczegółowe informacje zawiera strona [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Bezpieczeństwo {#security}
+
+Po lewej stronie panelu administracyjnego przejdź do **SECURITY**.
 
 === "Port Forwarding"
 
@@ -290,6 +312,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczne, szyfrowane połączenie międz
     Szczegółowe informacje zawiera strona [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Aplikacje {#applications}
+
+Po lewej stronie panelu administracyjnego przejdź do **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -342,6 +366,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczne, szyfrowane połączenie międz
     Szczegółowe informacje zawiera strona [Tor](../../interface_guide/tor.md).
 
 ## System {#system}
+
+Po lewej stronie panelu administracyjnego przejdź do **SYSTEM**.
 
 === "Overview"
 

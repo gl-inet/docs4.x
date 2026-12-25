@@ -86,7 +86,19 @@ Konfigurera Mango med någon av de internetanslutningsmetoder som stöds: Ethern
 
 ---
 
+Följande avsnitt beskriver varje meny i navigeringsfältet till vänster i webbadministrationspanelen för Mango.
+
+## Internet {#internet}
+
+Gå till **INTERNET** till vänster i webbadministrationspanelen.
+
+Den här sidan visar routerns internetanslutningsstatus, Wi-Fi-status och antalet anslutna enheter. Du kan också konfigurera upp till fyra metoder för internetåtkomst: Ethernet, Repeater, Tethering och Cellular, beroende på routermodell.
+
+Läs [Internet](../../interface_guide/internet.md).
+
 ## Wireless {#wireless}
+
+Gå till **WIRELESS** till vänster i webbadministrationspanelen.
 
 På sidan Wireless kan du konfigurera inställningar för Wi-Fi-nätverken på 2.4 GHz, bland annat aktivering av Wi-Fi, sändareffekt, Wi-Fi-namn (SSID), säkerhetsläge och lösenord för Wi-Fi, SSID-synlighet, Wi-Fi-läge, bandbredd och kanal.
 
@@ -94,11 +106,15 @@ Mer information finns i [Wireless](../../interface_guide/wireless_v4.8.md).
 
 ## Clients {#clients}
 
+Gå till **CLIENTS** till vänster i webbadministrationspanelen.
+
 På sidan Clients visas information om anslutna enheter. För varje klient visas namn, IP- och MAC-adresser, nedladdnings- och uppladdningshastighet samt total trafik. Du kan även blockera klienten eller utföra andra åtgärder.
 
 Information om hur du konfigurerar Clients finns i [Clients](../../interface_guide/clients.md).
 
 ## VPN {#vpn}
+
+Gå till **VPN** till vänster i webbadministrationspanelen.
 
 Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindelse mellan din enhet och VPN-servern. Det ger ett extra lager av integritet och säkerhet (VPN-klient) och låter dig få åtkomst till ett fjärrnätverk (VPN-server). Mango och andra GL.iNet-routrar stöder OpenVPN och WireGuard.
 
@@ -117,6 +133,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     * [Konfigurera en WireGuard-server](../../interface_guide/wireguard_server.md)
 
 ## Program {#applications}
+
+Gå till **APPLICATIONS** till vänster i webbadministrationspanelen.
 
 === "Plug-ins"
 
@@ -137,6 +155,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     Information om hur du konfigurerar GoodCloud finns i [GoodCloud](../../interface_guide/cloud.md).
 
 ## Network {#network}
+
+Gå till **NETWORK** till vänster i webbadministrationspanelen.
 
 === "Firewall"
 
@@ -232,6 +252,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     Information om hur du konfigurerar IGMP snooping finns i [IGMP Snooping](../../interface_guide/igmp_snooping.md).
 
 ## System {#system}
+
+Gå till **SYSTEM** till vänster i webbadministrationspanelen.
 
 === "Overview"
 

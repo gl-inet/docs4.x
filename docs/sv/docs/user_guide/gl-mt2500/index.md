@@ -76,13 +76,27 @@ Anslut enheten (t.ex. en stationär eller bärbar dator) till routerns LAN-port 
 
 ---
 
+Följande avsnitt beskriver varje meny i navigeringsfältet till vänster i webbadministrationspanelen för Brume 2.
+
+## Internet {#internet}
+
+Gå till **INTERNET** till vänster i webbadministrationspanelen.
+
+Den här sidan visar routerns internetanslutningsstatus och antalet anslutna enheter. Du kan också konfigurera upp till tre metoder för internetåtkomst: Ethernet, Tethering och Cellular, beroende på routermodell. Du kan använda Setup Wizard för att få hjälp med att konfigurera internetåtkomsten.
+
+Läs [Internet](../../interface_guide/internet.md).
+
 ## Clients {#clients}
+
+Gå till **CLIENTS** till vänster i webbadministrationspanelen.
 
 På sidan Clients visas information om anslutna enheter. För varje klient visas enhetsnamn, IP- och MAC-adresser, nedladdnings- och uppladdningshastighet samt total trafik. Du kan även reservera en IP-adress, blockera klienten eller utföra andra åtgärder.
 
 Information om hur du konfigurerar Clients finns i [Clients](../../interface_guide/clients.md).
 
 ## Molntjänster {#cloud-services}
+
+Gå till **CLOUD SERVICES** till vänster i webbadministrationspanelen.
 
 === "GoodCloud"
 
@@ -97,6 +111,8 @@ Information om hur du konfigurerar Clients finns i [Clients](../../interface_gui
     Information om hur du konfigurerar AstroWarp finns i [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
+
+Gå till **VPN** till vänster i webbadministrationspanelen.
 
 Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindelse mellan din enhet och VPN-servern. Det ger ett extra lager av integritet och säkerhet (VPN-klient) och låter dig få åtkomst till ett fjärrnätverk (VPN-server). Brume 2 och andra GL.iNet-routrar stöder OpenVPN och WireGuard. Brume 2 stöder även Tor.
 
@@ -121,6 +137,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     * [Konfigurera Tor](../../interface_guide/tor.md).
 
 ## Program {#applications}
+
+Gå till **APPLICATIONS** till vänster i webbadministrationspanelen.
 
 === "Plug-ins"
 
@@ -167,6 +185,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     Information om hur du konfigurerar Tailscale finns i [Tailscale](../../interface_guide/tailscale.md).
 
 ## Network {#network}
+
+Gå till **NETWORK** till vänster i webbadministrationspanelen.
 
 === "Port forwarding"
 
@@ -235,6 +255,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     Information om hur du konfigurerar NAT-inställningar finns i [NAT Settings](../../interface_guide/nat_settings.md).
 
 ## System {#system}
+
+Gå till **SYSTEM** till vänster i webbadministrationspanelen.
 
 === "Overview"
 

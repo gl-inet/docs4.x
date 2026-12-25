@@ -106,15 +106,43 @@ Konfigurera Fortify med någon av de internetanslutningsmetoder som stöds: Ethe
 
 ---
 
-Nedan finns en översikt över funktionerna i webbadministrationspanelen för Fortify.
+Följande avsnitt beskriver varje meny i navigeringsfältet till vänster i webbadministrationspanelen för Fortify.
+
+## Internet {#internet}
+
+Gå till **INTERNET** till vänster i webbadministrationspanelen.
+
+Den här sidan visar routerns internetanslutningsstatus, Wi-Fi-status och antalet anslutna enheter. Du kan också konfigurera upp till fyra metoder för internetåtkomst: Ethernet, Repeater, Tethering och Cellular, beroende på routermodell. Du kan använda Setup Wizard för att få hjälp med att konfigurera internetåtkomsten.
+
+Läs [Internet](../../interface_guide/internet.md).
+
+## DNS {#dns}
+
+Gå till **DNS** till vänster i webbadministrationspanelen.
+
+Routerns DNS-inställningar styr hur domännamn översätts till IP-adresser. På den här sidan kan du använda DNS-servrar som hämtas automatiskt från uppströmsenheter eller ange egna servrar. Du kan också konfigurera DNS-alternativ och redigera statiska värdregler.
+
+Läs [DNS](../../interface_guide/dns_v4.11.md).
 
 ## Wireless {#wireless}
+
+Gå till **WIRELESS** till vänster i webbadministrationspanelen.
 
 På sidan Wireless kan du konfigurera Wi-Fi-nätverken på Fortify, däribland Main Network, Guest Network och IoT Network. Varje nätverk stöder både 2.4 GHz- och 5 GHz-banden.
 
 Information om hur du konfigurerar Wireless finns i [Wireless](../../interface_guide/wireless.md).
 
+## Mesh {#mesh}
+
+Gå till **MESH** till vänster i webbadministrationspanelen.
+
+Mesh är en funktion baserad på standarden Wi-Fi EasyMesh™ som utökar Wi-Fi-täckningen i hela hemmet och möjliggör sömlös roaming. Om du har flera GL.iNet-routrar ställer du in en som huvudrouter och resten som mesh-noder för sömlös Wi-Fi-roaming i hemmet.
+
+Läs [Mesh](../../interface_guide/mesh.md).
+
 ## Clients {#clients}
+
+Gå till **CLIENTS** till vänster i webbadministrationspanelen.
 
 På sidan Clients visas information om anslutna enheter, däribland enhetsnamn, anslutningstyp, IP- och MAC-adresser, nedladdnings- och uppladdningshastighet samt trafik. Du kan även blockera en viss klient med ett klick eller utföra andra åtgärder.
 
@@ -122,19 +150,31 @@ Mer information finns i [Clients](../../interface_guide/clients.md).
 
 ## Molntjänster {#cloud-services}
 
+Gå till **CLOUD SERVICES** till vänster i webbadministrationspanelen.
+
+=== "GL.iNet Account"
+
+    Med GL.iNet Account kan du ansluta och hantera enheter och molntjänster. Du får smidig åtkomst till både GoodCloud och glinet App för en säker och förbättrad upplevelse. Det gör det enklare att hantera nätverket när och var som helst.
+
+    Läs [GL.iNet Account](../../interface_guide/glinet_account.md).
+
 === "GoodCloud"
 
-    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} är ett enkelt sätt att fjärransluta till och hantera dina GL.iNet-routrar.
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} är ett enkelt sätt att fjärransluta till och hantera GL.iNet-routrar.
 
-    Mer information finns i [GoodCloud](../../interface_guide/cloud.md).
+    Läs [GoodCloud](../../interface_guide/cloud.md).
 
-=== "AstroWarp"
+=== "GoodPAS"
 
-    AstroWarp är en funktion för smidiga fjärrnätverk på GL.iNet-routrar. Den använder AmneziaWG-protokollet med inbyggd trafikobfuskering och ger stabil och säker fjärråtkomst när och var som helst.
+    GoodPAS är en avancerad nätverksfunktion för smidig fjärråtkomst och enhetshantering. GoodPAS-funktionen som är inbyggd i GL.iNet-routrar använder AmneziaWG-protokollet med inbyggd trafikobfuskering för säkra och stabila anslutningar.
 
-    Mer information finns i [AstroWarp](../../interface_guide/astrowarp.md).
+    GoodPAS upprättar säkra anslutningar mellan en Main Node och en eller flera Client Nodes. Funktionen gör att Fortify kan fungera som Main Node i hemnätverket. Anslutna Client Nodes kan få fjärråtkomst till hemnätverket och routa internettrafik genom det.
+
+    Läs [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
 ## VPN {#vpn}
+
+Gå till **VPN** till vänster i webbadministrationspanelen.
 
 Ett VPN (virtuellt privat nätverk) upprättar säkra, krypterade trafiktunnlar mellan den lokala enheten och VPN-servern. Det ger VPN-klienten ytterligare integritet och säkerhet och möjliggör åtkomst till VPN-serverns fjärrnätverk.
 
@@ -148,6 +188,8 @@ Information om hur du konfigurerar a WireGuard server finns i [WireGuard Server]
 
 ## Network {#network}
 
+Gå till **NETWORK** till vänster i webbadministrationspanelen.
+
 === "Multi-WAN"
 
     Multi-WAN är en nätverksfunktion som gör att du kan konfigurera routern med flera internetanslutningar (t.ex. mobilnät, repeater och Ethernet) samtidigt. Om den aktuella internetanslutningen slutar fungera växlar routern automatiskt till en annan internetanslutning. Det ger en smidig och oavbruten internetåtkomst.
@@ -156,35 +198,15 @@ Information om hur du konfigurerar a WireGuard server finns i [WireGuard Server]
 
 === "LAN"
 
-    Ett LAN, eller Local Area Network, ansluter datorer och enheter inom ett begränsat geografiskt område, till exempel ett hem eller kontor. Det är det lokala nätverk som enheten ansluter till via huvudnätverkets Wi-Fi eller en Ethernet-kabel. Sidan LAN omfattar Basic Settings, DHCP Server Settings och Address Reservation.
+    På sidan LAN kan du konfigurera och hantera Main Network, Guest Network, IoT Network och anpassade VLAN-nätverk centralt. Du kan skapa och hantera flera subnät för att isolera olika typer av enheter eller trafik.
 
-    Mer information finns i [LAN](../../interface_guide/lan.md).
-
-=== "Guest Network"
-
-    På sidan Guest Network kan du skapa ett särskilt Wi-Fi-nätverk för besökare. Det är isolerat från det primära nätverket och förbättrar säkerheten samtidigt som det ger smidig internetåtkomst. Du kan ange ett gästsubnät inom de privata IPv4-adressintervallen `192.168.0.0/16`, `172.16.0.0/12` eller `10.0.0.0/8` samt ange IP-adresserna för gateway och nätmask.
-
-    Mer information finns i [Guest Network](../../interface_guide/guest_network.md).
-
-=== "IoT Network"
-
-    På sidan IoT Network kan du skapa ett särskilt Wi-Fi-nätverk för IoT-enheter. Det är isolerat från det primära nätverket och ger bättre kompatibilitet och säkerhet.
-
-    Mer information finns i [IoT Network](../../interface_guide/iot_network.md).
-
-<br>
-
-=== "DNS"
-
-    Routerns DNS-inställningar styr hur domännamn översätts till IP-adresser. På sidan kan du använda DNS-servrar som automatiskt hämtas från uppströms enheter eller ange egna och konfigurera DNS-prioriteter.
-
-    Mer information finns i [DNS](../../interface_guide/dns.md).
+    Läs [LAN](../../interface_guide/lan_4.11.md).
 
 === "Ethernet Port"
 
-    På sidan Ethernet Port kan du hantera Ethernet-portarnas roller (WAN/LAN) och visa portinformation som MAC-adress och förhandlad hastighet.
+    På sidan Ethernet Port kan du visa anslutningsstatusen för varje port, hantera Ethernet-portroller (WAN/LAN) och visa uppgifter som MAC-adress och förhandlad hastighet. Du kan också tilldela fysiska portar till de subnät som du har skapat.
 
-    Mer information finns i [Ethernet Port](../../interface_guide/ethernet_port.md).
+    Läs [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
 
 === "IPv6"
 
@@ -192,13 +214,13 @@ Information om hur du konfigurerar a WireGuard server finns i [WireGuard Server]
 
     Mer information finns i [IPV6](../../interface_guide/ipv6.md).
 
+<br>
+
 === "IGMP Snooping"
 
     IGMP snooping är en teknik för nätverksoptimering som används i Ethernet-switchar för att hantera och styra multicast-trafik.
 
     Mer information finns i [IGMP Snooping](../../interface_guide/igmp_snooping.md).
-
-<br>
 
 === "Network Mode"
 
@@ -220,13 +242,13 @@ Information om hur du konfigurerar a WireGuard server finns i [WireGuard Server]
 
 ## Flow Control {#flow-control}
 
-=== "DPI Engine"
+Gå till **FLOW CONTROL** till vänster i webbadministrationspanelen.
 
-    DPI (Deep Packet Inspection) är en central funktion för intelligent nätverkshantering. Den övervinner begränsningen hos traditionella routrar, som endast identifierar käll- eller destinationsadresser, genom att analysera datapaketens nyttolast på djupet och exakt identifiera program och webbplatser som användaren öppnar genom jämförelse med ett funktionsbibliotek. Det möjliggör detaljerad klassificering och styrning av trafiken.
+=== "Network Quality"
 
-    GL.iNets DPI-funktion är integrerad med [Netify](https://www.netify.ai/){target="_blank"} och använder ett resurssnålt inbäddat insticksprogram för effektiv distribution. Netifys signaturdatabas uppdateras online och möjliggör tillförlitlig hantering, vilket gör nätverksstyrningen mer exakt och effektiv.
+    Instrumentpanelen Network Quality övervakar internetanslutningens kvalitet i realtid. Den utvärderar svarstider, latens och DNS-prestanda och identifierar avbrutna anslutningar och paketförlust. Dessa mätvärden hjälper dig att upptäcka instabilitet och anslutningsproblem som enbart bandbreddstester kanske inte visar.
 
-    Mer information finns i [DPI Engine](../../interface_guide/dpi_engine.md).
+    Läs [Network Quality](../../interface_guide/network_quality.md).
 
 === "Data Statistics"
 
@@ -256,11 +278,25 @@ Information om hur du konfigurerar a WireGuard server finns i [WireGuard Server]
 
 === "Parental Control"
 
-    Parental Control hjälper dig att hantera och styra dina barns enheter. Funktionen kan bland annat begränsa deras skärmtid och åtkomst till visst innehåll.
+    Parental Control hjälper dig att hantera dina barns aktiviteter på nätet med flexibla scheman och innehållsbegränsningar. Du kan blockera olämpliga appar och webbplatser med ett klick eller ange domäner manuellt efter behov.
 
     Mer information finns i [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Security {#security}
+
+Gå till **SECURITY** till vänster i webbadministrationspanelen.
+
+=== "Security Scan"
+
+    Security Scan utför en säkerhetskontroll av routern. Funktionen utvärderar routerns säkerhetsinställningar och ger en säkerhetspoäng tillsammans med riskvarningar och optimeringsförslag. Du kan justera konfigurationen utifrån skanningsresultaten för att förbättra routerns säkerhet.
+
+    Läs [Security Scan](../../interface_guide/security_scan.md).
+
+=== "ACL"
+
+    ACL, en förkortning av Access Control List, låter dig skapa regler för att hantera nätverkstrafik utifrån anslutningsprotokoll, enhetsadresser och portar. Funktionen styr om nätverksåtkomst ska tillåtas eller blockeras. Om flera ACL-regler står i konflikt tillämpar systemet regeln med högst prioritet.
+
+    Mer information finns i [ACL](../../interface_guide/acl.md).
 
 === "Port forwarding"
 
@@ -268,11 +304,13 @@ Information om hur du konfigurerar a WireGuard server finns i [WireGuard Server]
 
     Mer information finns i [Port Forwarding](../../interface_guide/port_forwarding.md).
 
-=== "ACL"
+---
 
-    ACL, en förkortning av Access Control List, låter dig skapa regler för att hantera nätverkstrafik utifrån anslutningsprotokoll, enhetsadresser och portar. Funktionen styr om nätverksåtkomst ska tillåtas eller blockeras. Om flera ACL-regler står i konflikt tillämpar systemet regeln med högst prioritet.
+=== "UPnP"
 
-    Mer information finns i [ACL](../../interface_guide/acl.md).
+    UPnP (Universal Plug and Play) gör det möjligt för kompatibla LAN-enheter och program att automatiskt begära portmappningar på GL.iNet-routrar. Dessa mappningar vidarebefordrar inkommande WAN-trafik till angivna LAN-IP-adresser och portar, så att externa klienter kan ansluta till lokala tjänster utan manuellt konfigurerade regler för portvidarebefordran.
+
+    Läs [UPnP](../../interface_guide/upnp.md).
 
 === "Admin Access"
 
@@ -291,6 +329,8 @@ Information om hur du konfigurerar a WireGuard server finns i [WireGuard Server]
     Mer information finns i [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Program {#applications}
+
+Gå till **APPLICATIONS** till vänster i webbadministrationspanelen.
 
 === "Plug-ins"
 
@@ -345,6 +385,8 @@ Information om hur du konfigurerar a WireGuard server finns i [WireGuard Server]
     Mer information finns i [Tor](../../interface_guide/tor.md).
 
 ## System {#system}
+
+Gå till **SYSTEM** till vänster i webbadministrationspanelen.
 
 === "Overview"
 

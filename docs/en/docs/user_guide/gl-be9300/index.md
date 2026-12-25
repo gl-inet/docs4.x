@@ -99,7 +99,7 @@ Configure your Flint 3 using one of the supported internet connection methods: E
 
 ---
 
-The following sections describe each menu in the left navigation bar of the  Flint 3 web Admin Panel.
+The following sections describe each menu in the left navigation bar of the Flint 3 web Admin Panel.
 
 ## Internet {#internet}
 

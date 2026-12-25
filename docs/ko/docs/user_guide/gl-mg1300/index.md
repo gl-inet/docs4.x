@@ -101,21 +101,43 @@ Wi-Fi 정보를 변경하면 업데이트된 자격 증명을 사용하여 장�
 
 ---
 
-아래는 Mango 2 웹 관리 패널의 기능 개요입니다.
+다음 섹션에서는 Mango 2 웹 관리 패널의 왼쪽 탐색 모음에 있는 각 메뉴를 설명합니다.
+
+## 인터넷 {#internet}
+
+웹 관리 패널 왼쪽에서 **INTERNET** 메뉴로 이동하세요.
+
+이 페이지에는 라우터의 인터넷 연결 상태, Wi-Fi 상태 및 연결된 장치 수가 표시됩니다. 라우터 모델에 따라 최대 4가지 인터넷 액세스 방식(Ethernet, Repeater, Tethering, Cellular)을 구성할 수 있습니다. Setup Wizard를 사용하여 인터넷 액세스 설정에 대한 안내를 받을 수 있습니다.
+
+인터넷을 설정하려면 [인터넷](../../interface_guide/internet.md)을 참조하세요.
+
+## DNS {#dns}
+
+웹 관리 패널 왼쪽에서 **DNS** 메뉴로 이동하세요.
+
+라우터의 DNS 설정은 도메인 이름이 IP 주소로 변환되는 방식을 제어합니다. 이 페이지에서는 업스트림 장치에서 자동으로 가져온 DNS 서버를 사용하거나 사용자 지정 서버를 설정할 수 있습니다. DNS 옵션을 구성하고 정적 호스트 규칙을 편집할 수도 있습니다.
+
+DNS를 설정하려면 [DNS](../../interface_guide/dns_v4.11.md)를 참조하세요.
 
 ## 무선 {#wireless}
 
-Wireless 페이지에서는 Main Network, Guest Network 및 IoT Network를 포함한 다양한 Wi-Fi 네트워크를 구성할 수 있습니다. 각 Wi-Fi 네트워크 유형에 대해 5 GHz 및 2.4 GHz 대역을 각각 독립적으로 구성할 수 있습니다. 각 대역을 활성화하고 Wi-Fi SSID, 보안 모드, 비밀번호 등의 기본 설정을 구성하며 무작위 BSSID를 활성화할 수도 있습니다.
+웹 관리 패널 왼쪽에서 **WIRELESS** 메뉴로 이동하세요.
+
+Wireless 페이지에서는 Main Network, Guest Network 및 IoT Network를 포함한 Mango 2의 Wi-Fi 네트워크를 구성할 수 있습니다. 각 네트워크는 2.4 GHz 및 5 GHz 대역을 지원하며 대역별로 구성할 수 있습니다.
 
 무선 설정을 구성하려면 [무선](../../interface_guide/wireless.md)을 참조하세요.
 
 ## 클라이언트 {#clients}
+
+웹 관리 패널 왼쪽에서 **CLIENTS** 메뉴로 이동하세요.
 
 Clients 페이지에는 연결된 장치 정보가 표시됩니다. 각 클라이언트의 이름, IP 및 MAC 주소, 다운로드 및 업로드 속도, 전체 트래픽을 확인할 수 있으며 클라이언트 차단 등의 작업을 수행할 수 있습니다.
 
 클라이언트를 설정하려면 [클라이언트](../../interface_guide/clients.md)를 참조하세요.
 
 ## 클라우드 서비스 {#cloud-services}
+
+웹 관리 패널 왼쪽에서 **CLOUD SERVICES** 메뉴로 이동하세요.
 
 === "GL.iNet 계정"
 
@@ -127,13 +149,19 @@ Clients 페이지에는 연결된 장치 정보가 표시됩니다. 각 클라�
 
     GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"}는 GL.iNet 라우터에 원격으로 액세스하고 관리하는 쉽고 간편한 방법을 제공합니다.
 
+    GoodCloud를 설정하려면 [GoodCloud](../../interface_guide/cloud.md)를 참조하세요.
+
 === "GoodPAS"
 
-    GoodPAS는 원활한 원격 액세스와 장치 관리를 위해 설계된 고급 네트워킹 기능입니다. GL.iNet 라우터 통합을 위해 제작된 GoodPAS는 트래픽 난독화가 내장된 AmneziaWG 프로토콜을 사용하여 안전하고 안정적인 연결을 제공합니다. GoodPAS를 사용하면 홈 네트워크에 원격으로 액세스할 수 있습니다. 홈 라우터가 GoodPAS 종료 노드로 작동하면 GoodPAS를 통해 전송되는 인터넷 트래픽은 해당 라우터의 WAN 공인 IP 주소를 사용합니다.
+    GoodPAS는 원활한 원격 액세스와 장치 관리를 위해 설계된 고급 네트워킹 기능입니다. GL.iNet 라우터에 내장된 GoodPAS 기능은 트래픽 난독화가 내장된 AmneziaWG 프로토콜을 사용하여 안전하고 안정적인 연결을 제공합니다.
 
-    GoodPAS를 설정하려면 [GoodPAS](../../interface_guide/goodpas.md)를 참조하세요.
+    GoodPAS는 Main Node와 하나 이상의 Client Node 사이에 안전한 연결을 설정합니다. Mango 2가 Client Node로 작동하여 Main Node에 연결할 수 있습니다. 홈 네트워크에 Main Node를 설정하면 Mango 2에 연결된 장치가 홈 네트워크에 원격으로 액세스하고 해당 네트워크를 통해 인터넷 트래픽을 라우팅할 수 있습니다.
+
+    GoodPAS를 설정하려면 [GoodPAS](../../interface_guide/goodpas_4.11.md)를 참조하세요.
 
 ## VPN {#vpn}
+
+웹 관리 패널 왼쪽에서 **VPN** 메뉴로 이동하세요.
 
 VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화된 트래픽을 생성합니다. VPN 클라이언트는 개인정보 보호 및 보안을 추가로 제공하고, VPN 서버는 원격 네트워크에 액세스할 수 있도록 합니다. Mango 2는 OpenVPN과 WireGuard를 지원합니다.
 
@@ -153,29 +181,25 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
 ## 네트워크 {#network}
 
+웹 관리 패널 왼쪽에서 **NETWORK** 메뉴로 이동하세요.
+
 === "Multi-WAN"
 
     Multi-WAN은 셀룰러, 리피터, 이더넷 등 여러 인터넷 연결을 라우터에 동시에 설정할 수 있는 네트워킹 기능입니다. 현재 인터넷 연결에 장애가 발생하면 라우터가 다른 인터넷 연결로 자동 전환합니다. 이를 통해 원활하고 중단 없는 인터넷 액세스를 보장합니다.
 
     Multi-WAN을 설정하려면 [Multi-WAN](../../interface_guide/multi-wan.md)을 참조하세요.
 
-=== "서브넷"
+=== "LAN"
 
-    Subnet 페이지에서는 Main Network, Guest Network, IoT Network 및 사용자 지정 VLAN 네트워크를 중앙에서 구성하고 관리할 수 있습니다. 다양한 유형의 장치 또는 트래픽을 격리하기 위해 여러 서브넷을 만들고 관리할 수 있습니다.
+    LAN 페이지에서는 Main Network, Guest Network, IoT Network 및 사용자 지정 VLAN 네트워크를 중앙에서 구성하고 관리할 수 있습니다. 다양한 유형의 장치 또는 트래픽을 격리하기 위해 여러 서브넷을 만들고 관리할 수 있습니다.
 
-    서브넷을 설정하려면 [서브넷](../../interface_guide/subnet.md)을 참조하세요.
+    LAN을 설정하려면 [LAN](../../interface_guide/lan_4.11.md)을 참조하세요.
 
 === "이더넷 포트"
 
-    Ethernet Port 페이지에서는 WAN 및 LAN 포트를 구성하고, WAN/LAN 인터페이스를 Ethernet으로 설정하고, WAN 인터페이스의 MAC 모드와 MAC 주소를 지정하고, 협상된 네트워크 포트 속도를 표시할 수 있습니다.
+    Ethernet Port 페이지에서는 각 포트의 연결 상태를 확인하고, 이더넷 포트 역할(WAN/LAN)을 관리하고, MAC 주소와 협상된 속도 등의 정보를 확인할 수 있습니다. 물리적 포트를 생성한 서브넷에 할당할 수도 있습니다.
 
     이더넷 포트를 설정하려면 [이더넷 포트](../../interface_guide/ethernet_port_v4.10.md)를 참조하세요.
-
-=== "DNS"
-
-    DNS 페이지에서는 사용자 지정 DNS 서버 설정, DNS 리바인딩 공격 보호 활성화, 모든 클라이언트의 DNS 설정 재정의, 사용자 지정 DNS가 VPN DNS를 재정의하도록 허용하는 설정을 구성할 수 있습니다. 업스트림 장치에서 자동으로 가져온 DNS 서버를 사용하거나 사용자 지정 DNS 서버를 수동으로 지정할 수 있습니다.
-
-    DNS를 설정하려면 [DNS](../../interface_guide/dns.md)를 참조하세요.
 
 ---
 
@@ -205,11 +229,15 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
 ## 트래픽 제어 {#flow-control}
 
-자녀 보호 기능은 자녀의 장치를 관리하고 제어하도록 설계되었습니다. 화면 사용 시간을 제한하고 특정 콘텐츠에 대한 액세스를 제한할 수 있습니다.
+웹 관리 패널 왼쪽에서 **FLOW CONTROL** 메뉴로 이동하세요.
+
+자녀 보호 기능은 유연한 일정과 콘텐츠 제한을 통해 자녀의 온라인 활동을 관리하도록 설계되었습니다. 부적절한 앱과 웹사이트를 한 번의 클릭으로 차단하거나 필요에 따라 도메인을 직접 입력할 수 있습니다.
 
 자녀 보호 기능을 설정하려면 [자녀 보호](../../interface_guide/parental_control_v4.9.md)를 참조하세요.
 
 ## 보안 {#security}
+
+웹 관리 패널 왼쪽에서 **SECURITY** 메뉴로 이동하세요.
 
 === "포트 포워딩"
 
@@ -230,6 +258,8 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
     NAT 설정을 구성하려면 [NAT 모드](../../interface_guide/nat_settings.md)를 참조하세요.
 
 ## 애플리케이션 {#applications}
+
+웹 관리 패널 왼쪽에서 **APPLICATIONS** 메뉴로 이동하세요.
 
 === "플러그인"
 
@@ -256,6 +286,8 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
     Tailscale을 설정하려면 [Tailscale](../../interface_guide/tailscale.md)을 참조하세요.
 
 ## 시스템 {#system}
+
+웹 관리 패널 왼쪽에서 **SYSTEM** 메뉴로 이동하세요.
 
 === "개요"
 

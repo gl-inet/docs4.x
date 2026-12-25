@@ -86,7 +86,19 @@ Configura Shadow usando uno dei metodi di connessione Internet supportati: Ether
 
 ---
 
+Le sezioni seguenti descrivono ogni menu nella barra di navigazione sinistra del pannello di amministrazione web di Shadow.
+
+## Internet {#internet}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **INTERNET**.
+
+Questa pagina mostra lo stato della connessione Internet del router, lo stato del Wi-Fi e il numero di dispositivi collegati. Consente inoltre di configurare fino a quattro metodi di accesso a Internet: Ethernet, Repeater, Tethering e Cellular, a seconda del modello di router.
+
+Per configurare Internet, consulta [Internet](../../interface_guide/internet.md).
+
 ## Wireless {#wireless}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **WIRELESS**.
 
 La pagina Wireless consente di configurare le impostazioni delle reti Wi-Fi a 2.4 GHz, tra cui l’attivazione del Wi-Fi, la potenza di trasmissione, il nome Wi-Fi (SSID), la modalità di sicurezza e la password Wi-Fi, la visibilità dell’SSID, la modalità Wi-Fi, la larghezza di banda e il canale.
 
@@ -94,11 +106,15 @@ Per configurarla, fai riferimento a [Wireless](../../interface_guide/wireless_v4
 
 ## Client {#clients}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLIENTS**.
+
 La pagina Clients mostra informazioni sui dispositivi collegati. Per ogni client visualizza nome, indirizzi IP e MAC, velocità di download e upload, traffico totale e offre la possibilità di bloccare il client o eseguire altre azioni.
 
 Per configurarla, fai riferimento a [Clients](../../interface_guide/clients.md).
 
 ## VPN {#vpn}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **VPN**.
 
 Una VPN (rete privata virtuale) crea traffico sicuro e crittografato tra il dispositivo e il server VPN. Offre un ulteriore livello di privacy e sicurezza come client VPN e consente di accedere a una rete remota come server VPN. Shadow, come gli altri router GL.iNet, supporta OpenVPN e WireGuard.
 
@@ -117,6 +133,8 @@ Una VPN (rete privata virtuale) crea traffico sicuro e crittografato tra il disp
     * [Come configurare un server WireGuard](../../interface_guide/wireguard_server.md)
 
 ## Applicazioni {#applications}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -232,6 +250,8 @@ Una VPN (rete privata virtuale) crea traffico sicuro e crittografato tra il disp
     Per configurarlo, fai riferimento a [IGMP Snooping](../../interface_guide/igmp_snooping.md).
 
 ## Sistema {#system}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM**.
 
 === "Overview"
 

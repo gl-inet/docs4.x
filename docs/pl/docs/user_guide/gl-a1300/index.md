@@ -104,7 +104,19 @@ Skonfiguruj Slate Plus, korzystając z jednej z obsługiwanych metod połączeni
 
 ---
 
+Poniższe sekcje opisują poszczególne menu na lewym pasku nawigacyjnym panelu administracyjnego routera Slate Plus.
+
+## Internet {#internet}
+
+Po lewej stronie panelu administracyjnego przejdź do **INTERNET**.
+
+Ta strona wyświetla stan połączenia routera z Internetem, stan Wi-Fi oraz liczbę podłączonych urządzeń. W zależności od modelu routera pozwala również skonfigurować maksymalnie cztery metody dostępu do Internetu: Ethernet, Repeater, Tethering i Cellular.
+
+Instrukcje konfiguracji znajdziesz w artykule [Internet](../../interface_guide/internet.md).
+
 ## Wireless {#wireless}
+
+Po lewej stronie panelu administracyjnego przejdź do **WIRELESS**.
 
 Strona Wireless umożliwia konfigurację ustawień sieci Wi-Fi 5 GHz i 2.4 GHz, w tym włączanie Wi-Fi, ustawianie mocy nadawania, nazwy Wi-Fi (SSID), trybu zabezpieczeń i hasła Wi-Fi, widoczności SSID, trybu Wi-Fi, szerokości pasma i kanału.
 
@@ -112,11 +124,15 @@ Aby skonfigurować Wireless, zapoznaj się z [Wireless](../../interface_guide/wi
 
 ## CLIENTS {#clients}
 
+Po lewej stronie panelu administracyjnego przejdź do **CLIENTS**.
+
 Strona Clients wyświetla informacje o podłączonych urządzeniach. Dla każdego klienta pokazuje nazwę, adresy IP i MAC, prędkości pobierania i wysyłania, całkowity ruch oraz umożliwia blokowanie klienta i wykonywanie innych działań.
 
 Aby skonfigurować Clients, zapoznaj się z [Clients](../../interface_guide/clients.md).
 
 ## VPN {#vpn}
+
+Po lewej stronie panelu administracyjnego przejdź do **VPN**.
 
 VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany tunel między Twoim urządzeniem a serwerem VPN. Zapewnia dodatkową warstwę prywatności i bezpieczeństwa (klient VPN), a także umożliwia dostęp do sieci zdalnej (serwer VPN). Slate Plus (podobnie jak inne routery GL.iNet) obsługuje OpenVPN i WireGuard. Dodatkowo obsługuje także Tor.
 
@@ -141,6 +157,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany tunel między Twoim
     * [Jak skonfigurować Tor](../../interface_guide/tor.md).
 
 ## Aplikacje {#applications}
+
+Po lewej stronie panelu administracyjnego przejdź do **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -193,6 +211,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany tunel między Twoim
     Aby skonfigurować Tailscale, zapoznaj się z [Tailscale](../../interface_guide/tailscale.md).
 
 ## Sieć {#network}
+
+Po lewej stronie panelu administracyjnego przejdź do **NETWORK**.
 
 === "Firewall"
 
@@ -278,6 +298,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany tunel między Twoim
     Aby skonfigurować ustawienia NAT, zapoznaj się z [NAT Settings](../../interface_guide/nat_settings.md).
 
 ## System {#system}
+
+Po lewej stronie panelu administracyjnego przejdź do **SYSTEM**.
 
 === "Overview"
 

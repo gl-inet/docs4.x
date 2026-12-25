@@ -96,9 +96,19 @@ Configurez votre Slate 7 Pro avec l’une des méthodes de connexion Internet pr
 
 ---
 
-Vous trouverez ci-dessous un aperçu des fonctionnalités du panneau d’administration web du Slate 7 Pro.
+Les sections suivantes décrivent chaque menu de la barre de navigation gauche du panneau d’administration web de Slate 7 Pro.
+
+## Internet {#internet}
+
+Dans la partie gauche du panneau d’administration web, allez dans **INTERNET**.
+
+Cette page affiche l’état de la connexion Internet de votre routeur, l’état du Wi-Fi et le nombre d’appareils connectés. Selon le modèle de votre routeur, elle permet également de configurer jusqu’à quatre méthodes d’accès à Internet : Ethernet, Repeater, Tethering et Cellular. Le Setup Wizard vous guide dans la configuration de l’accès à Internet.
+
+Pour les instructions de configuration, consultez [Internet](../../interface_guide/internet.md).
 
 ## Réseau sans fil {#wireless}
+
+Dans la partie gauche du panneau d’administration web, allez dans **WIRELESS**.
 
 La page Wireless permet de configurer les paramètres des réseaux Wi‑Fi 6 GHz, 5 GHz et 2,4 GHz, notamment l’activation du Wi‑Fi, le réglage de la puissance TX, le nom du réseau Wi‑Fi (SSID), l’activation d’un BSSID aléatoire, le choix du mode de sécurité Wi‑Fi et du mot de passe, la visibilité du SSID, ainsi que le mode Wi‑Fi, la bande passante et le canal.
 
@@ -108,11 +118,15 @@ Pour configurer le Wi‑Fi, consultez [Wireless](../../interface_guide/wireless.
 
 ## Clients {#clients}
 
+Dans la partie gauche du panneau d’administration web, allez dans **CLIENTS**.
+
 La page Clients affiche les informations sur les appareils connectés. Pour chaque client, elle indique le nom, les adresses IP et MAC, les vitesses de téléchargement et d’envoi, le trafic total, et permet également de bloquer le client ou d’effectuer d’autres actions.
 
 Pour configurer les Clients, consultez [Clients](../../interface_guide/clients.md).
 
 ## Services Cloud {#cloud-services}
+
+Dans la partie gauche du panneau d’administration web, allez dans **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -127,6 +141,8 @@ Pour configurer les Clients, consultez [Clients](../../interface_guide/clients.m
     Pour configurer AstroWarp, consultez [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
+
+Dans la partie gauche du panneau d’administration web, allez dans **VPN**.
 
 Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre votre appareil et le serveur VPN. Il ajoute une couche supplémentaire de confidentialité et de sécurité (client VPN) et vous permet d’accéder à un réseau distant (serveur VPN). Le Slate 7 Pro prend en charge OpenVPN et WireGuard.
 
@@ -145,6 +161,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     * [Comment configurer un serveur WireGuard](../../interface_guide/wireguard_server.md)
 
 ## Réseau {#network}
+
+Dans la partie gauche du panneau d’administration web, allez dans **NETWORK**.
 
 === "Multi-WAN"
 
@@ -215,6 +233,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
 
 ## Contrôle du flux {#flow-control}
 
+Dans la partie gauche du panneau d’administration web, allez dans **FLOW CONTROL**.
+
 === "DPI Engine"
 
     Le DPI (Deep Packet Inspection) est une capacité essentielle de la gestion réseau intelligente. Il permet de dépasser les limites des routeurs traditionnels (qui n’identifient que les adresses source ou de destination), d’analyser en profondeur le contenu des paquets de données et d’identifier avec précision les applications et sites web consultés par l’utilisateur grâce à la comparaison avec une base de signatures, ce qui permet une classification et un contrôle affinés du trafic.
@@ -257,6 +277,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
 
 ## Sécurité {#security}
 
+Dans la partie gauche du panneau d’administration web, allez dans **SECURITY**.
+
 === "Redirection de port"
 
     La redirection de port permet aux serveurs distants et aux appareils sur Internet d’accéder aux appareils d’un réseau privé.
@@ -280,6 +302,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     Pour configurer les paramètres NAT, consultez [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Applications {#applications}
+
+Dans la partie gauche du panneau d’administration web, allez dans **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -326,6 +350,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     Pour plus de détails, consultez [Tor](../../interface_guide/tor.md).
 
 ## Système {#system}
+
+Dans la partie gauche du panneau d’administration web, allez dans **SYSTEM**.
 
 === "Vue d’ensemble"
 

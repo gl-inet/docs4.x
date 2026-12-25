@@ -102,7 +102,19 @@ Konfigurera Flint 2 med någon av de internetanslutningsmetoder som stöds: Ethe
 
 ---
 
+Följande avsnitt beskriver varje meny i navigeringsfältet till vänster i webbadministrationspanelen för Flint 2.
+
+## Internet {#internet}
+
+Gå till **INTERNET** till vänster i webbadministrationspanelen.
+
+Den här sidan visar routerns internetanslutningsstatus, Wi-Fi-status och antalet anslutna enheter. Du kan också konfigurera upp till fyra metoder för internetåtkomst: Ethernet, Repeater, Tethering och Cellular, beroende på routermodell. Du kan använda Setup Wizard för att få hjälp med att konfigurera internetåtkomsten.
+
+Läs [Internet](../../interface_guide/internet.md).
+
 ## DNS {#dns}
+
+Gå till **DNS** till vänster i webbadministrationspanelen.
 
 Routerns DNS-inställningar styr hur domännamn omvandlas till IP-adresser. På den här sidan kan du använda DNS-servrar som hämtas automatiskt från uppströmsenheter eller ange egna. Du kan även konfigurera DNS-alternativ och redigera statiska värdregler.
 
@@ -110,11 +122,15 @@ Mer information finns i [DNS](../../interface_guide/dns_v4.11.md).
 
 ## Wireless {#wireless}
 
-På sidan Wireless kan du konfigurera inställningarna för Wi-Fi-nätverk på både 5 GHz och 2.4 GHz. Du kan bland annat aktivera eller inaktivera Wi-Fi, ange sändningseffekt, Wi-Fi-namn (SSID) och Wi-Fi-lösenord, aktivera eller inaktivera slumpmässig BSSID, välja Wi-Fi-säkerhetsläge, konfigurera SSID-synlighet samt välja Wi-Fi-läge, bandbredd och kanal.
+Gå till **WIRELESS** till vänster i webbadministrationspanelen.
+
+På sidan Wireless kan du konfigurera Wi-Fi-nätverken på Flint 2, däribland Main Network, Guest Network och IoT Network. Varje nätverk stöder banden 2.4 GHz och 5 GHz, som du kan konfigurera separat.
 
 Information om hur du konfigurerar Wireless finns i [Wireless](../../interface_guide/wireless.md).
 
 ## Mesh {#mesh}
+
+Gå till **MESH** till vänster i webbadministrationspanelen.
 
 Mesh är en funktion baserad på standarden Wi-Fi EasyMesh™ som utökar Wi-Fi-täckningen i hela hemmet och möjliggör sömlös roaming. Om du har flera GL.iNet-routrar ställer du in en som huvudrouter och resten som mesh-noder för sömlös Wi-Fi-roaming i hemmet.
 
@@ -122,11 +138,15 @@ Mer information finns i [Mesh](../../interface_guide/mesh.md).
 
 ## Clients {#clients}
 
+Gå till **CLIENTS** till vänster i webbadministrationspanelen.
+
 På sidan Clients visas information om anslutna enheter. För varje klient visas enhetsnamn, anslutningstyp (dvs. Ethernet eller Wi-Fi), IP- och MAC-adresser, nedladdnings- och uppladdningshastighet samt total trafik. Du kan även reservera en IP-adress, blockera klienten eller utföra andra åtgärder.
 
 Information om hur du konfigurerar Clients finns i [Clients](../../interface_guide/clients.md).
 
 ## Molntjänster {#cloud-services}
+
+Gå till **CLOUD SERVICES** till vänster i webbadministrationspanelen.
 
 === "GL.iNet Account"
 
@@ -142,11 +162,15 @@ Information om hur du konfigurerar Clients finns i [Clients](../../interface_gui
 
 === "GoodPAS"
 
-    GoodPAS är en avancerad nätverksfunktion för smidig fjärråtkomst och enhetshantering. GoodPAS är särskilt utvecklat för integrering med GL.iNet-routrar och använder AmneziaWG-protokollet med inbyggd trafikobfuskering för säkra och stabila anslutningar. Med GoodPAS kan du fjärransluta till hemnätverket. När hemroutern fungerar som GoodPAS-utgångsnod använder internettrafik som skickas via GoodPAS routerns offentliga WAN-IP-adress.
+    GoodPAS är en avancerad nätverksfunktion för smidig fjärråtkomst och enhetshantering. GoodPAS-funktionen som är inbyggd i GL.iNet-routrar använder AmneziaWG-protokollet med inbyggd trafikobfuskering för säkra och stabila anslutningar.
 
-    Information om hur du konfigurerar GoodPAS finns i [GoodPAS](../../interface_guide/goodpas.md).
+    GoodPAS upprättar säkra anslutningar mellan en Main Node och en eller flera Client Nodes. Funktionen gör att Flint 2 kan fungera som Main Node i hemnätverket. Anslutna Client Nodes kan få fjärråtkomst till hemnätverket och routa internettrafik genom det.
+
+    Läs [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
 ## VPN {#vpn}
+
+Gå till **VPN** till vänster i webbadministrationspanelen.
 
 Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindelse mellan din enhet och VPN-servern. Det ger ett extra lager av integritet och säkerhet (VPN-klient) och låter dig få åtkomst till ett fjärrnätverk (VPN-server). Flint 2 och andra GL.iNet-routrar stöder OpenVPN och WireGuard.
 
@@ -166,6 +190,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
 
 ## Network {#network}
 
+Gå till **NETWORK** till vänster i webbadministrationspanelen.
+
 === "Multi-WAN"
 
     Multi-WAN är en nätverksfunktion som gör att du kan konfigurera routern med flera internetanslutningar (t.ex. mobilnät, repeater och Ethernet) samtidigt. Om den aktuella internetanslutningen slutar fungera växlar routern automatiskt till en annan internetanslutning. Det ger en smidig och oavbruten internetåtkomst.
@@ -176,9 +202,11 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
 
     LAN-sidan ger central konfiguration och hantering av huvudnätverket, gästnätverket, IoT-nätverket och anpassade VLAN-nätverk. Du kan skapa och hantera flera subnät för att isolera olika typer av enheter eller trafik.
 
+    Läs [LAN](../../interface_guide/lan_4.11.md).
+
 === "Ethernet Port"
 
-    På sidan Ethernet Port kan du konfigurera WAN- och LAN-portarna, ange Ethernet för WAN/LAN-gränssnittet, ange MAC-läge och MAC-adress för WAN-gränssnittet samt visa nätverksportens förhandlade hastighet.
+    På sidan Ethernet Port kan du visa anslutningsstatusen för varje port, hantera Ethernet-portroller (WAN/LAN) och visa uppgifter som MAC-adress och förhandlad hastighet. Du kan också tilldela fysiska portar till de subnät som du har skapat.
 
     Information om hur du konfigurerar ethernet Port finns i [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
 
@@ -219,6 +247,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
 
 ## Flow Control {#flow-control}
 
+Gå till **FLOW CONTROL** till vänster i webbadministrationspanelen.
+
 === "Network Quality"
 
     Instrumentpanelen Network Quality övervakar internetanslutningens kvalitet i realtid. Den utvärderar svarsförmåga, latens och DNS-prestanda och upptäcker anslutningsavbrott och paketförluster. Dessa mätvärden hjälper dig att identifiera instabilitet i nätverket och anslutningsproblem som enbart bandbreddstester kanske inte visar.
@@ -253,11 +283,13 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
 
 === "Parental Control"
 
-    Parental Control hjälper dig att hantera och styra dina barns enheter. Funktionen kan bland annat begränsa deras skärmtid och åtkomst till visst innehåll.
+    Parental Control hjälper dig att hantera dina barns aktiviteter på nätet med flexibla scheman och innehållsbegränsningar. Du kan blockera olämpliga appar och webbplatser med ett klick eller ange domäner manuellt efter behov.
 
     Information om hur du konfigurerar parental control finns i [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Security {#security}
+
+Gå till **SECURITY** till vänster i webbadministrationspanelen.
 
 === "Security Scan"
 
@@ -303,6 +335,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
 
 ## Program {#applications}
 
+Gå till **APPLICATIONS** till vänster i webbadministrationspanelen.
+
 === "Plug-ins"
 
     Ett insticksprogram är en programvarukomponent som lägger till särskilda funktioner i ett befintligt datorprogram. På så sätt kan programmets funktioner anpassas och utökas.
@@ -321,13 +355,19 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
 
     Information om hur du konfigurerar nätverkslagring finns i [Network Storage](../../interface_guide/network_storage.md).
 
-<br>
-
 === "AdGuard Home"
 
     AdGuard Home är en lösning som blockerar annonser och spårare i hela nätverket. Den fungerar som en DNS-server som filtrerar oönskat innehåll på alla enheter som är anslutna till hemnätverket.
 
     Information om hur du konfigurerar AdGuard Home finns i [AdGuard Home](../../interface_guide/adguardhome.md).
+
+<br>
+
+=== "Bark"
+
+    Tjänsten [Bark](https://www.bark.us/){target="_blank"} kan hjälpa till att skydda ditt barns digitala miljö och ge heltäckande skydd online. Den kräver vanligtvis en betalprenumeration. Genom GL.iNets samarbete med Bark erbjuder GL.iNet dock abonnemanget Bark Home utan kostnad på Flint 2 (GL-MT6000), med avancerad övervakning och varningar utan extra kostnad.
+
+    Läs [Bark](../../interface_guide/bark.md).
 
 === "Tailscale"
 
@@ -348,6 +388,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     Mer information finns i [Tor](../../interface_guide/tor.md).
 
 ## System {#system}
+
+Gå till **SYSTEM** till vänster i webbadministrationspanelen.
 
 === "Overview"
 
@@ -393,6 +435,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
 
     Detaljerade anvisningar finns i [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
 
+<br>
+
 === "Time Zone"
 
     På sidan Time Zone kan du ange rätt tidszon för routern. Då tidsstämplas alla schemalagda uppgifter, loggar och systemhändelser korrekt enligt din lokala tid. Inställningen är viktig för korrekta register och för att tidsbaserade konfigurationer ska köras på rätt sätt.
@@ -404,8 +448,6 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     På sidan Reset Firmware kan du återställa routerns aktuella firmwareversion till standardinställningarna. Alla anpassade konfigurationer raderas. Processen återställer routern till standardinställningarna för den installerade firmwareversionen. Det kan vara användbart vid felsökning av återkommande problem eller om du vill börja om med standardkonfigurationen för aktuell firmware.
 
     Detaljerade anvisningar finns i [Reset Firmware](../../interface_guide/reset_firmware.md).
-
-<br>
 
 === "Log"
 

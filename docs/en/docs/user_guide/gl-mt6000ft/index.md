@@ -360,7 +360,7 @@ On the left side of the web Admin Panel, go to **APPLICATIONS**.
 
 === "Bark"
 
-    The [Bark](https://www.bark.us/){target="_blank"} service can help protect your child's digital world and provide comprehensive online protection. It typically requires a paid subscription. However, as part of GL.iNet partnership with Bark, we offers the Bark Home plan for free on Fortify (GL-MT6000), providing advanced monitoring and alerts at no extra cost.
+    The [Bark](https://www.bark.us/){target="_blank"} service can help protect your child's digital world and provide comprehensive online protection. It typically requires a paid subscription. However, as part of GL.iNet partnership with Bark, we offer the Bark Home plan for free on Fortify (GL-MT6000), providing advanced monitoring and alerts at no extra cost.
 
     Please refer to [Bark](../../interface_guide/bark.md) for details.
 

@@ -99,7 +99,19 @@ Configura Flint usando uno dei metodi di connessione Internet supportati: Ethern
 
 ---
 
+Le sezioni seguenti descrivono ogni menu nella barra di navigazione sinistra del pannello di amministrazione web di Flint.
+
+## Internet {#internet}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **INTERNET**.
+
+Questa pagina mostra lo stato della connessione Internet del router, lo stato del Wi-Fi e il numero di dispositivi collegati. Consente inoltre di configurare fino a quattro metodi di accesso a Internet: Ethernet, Repeater, Tethering e Cellular, a seconda del modello di router. Puoi utilizzare Setup Wizard per farti guidare nella configurazione dell’accesso a Internet.
+
+Per configurare Internet, consulta [Internet](../../interface_guide/internet.md).
+
 ## Wireless {#wireless}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **WIRELESS**.
 
 La pagina Wireless consente di configurare le impostazioni delle reti Wi-Fi a 5 GHz e 2,4 GHz, inclusi attivazione del Wi-Fi, potenza TX, nome della rete Wi-Fi (SSID), BSSID casuale, modalità di sicurezza Wi-Fi e password, visibilità dell'SSID, modalità Wi-Fi, larghezza di banda e canale.
 
@@ -107,11 +119,15 @@ Per configurarla, fai riferimento a [Wireless](../../interface_guide/wireless_v4
 
 ## Client {#clients}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLIENTS**.
+
 La pagina Clients mostra informazioni sui dispositivi collegati. Per ogni client visualizza nome, indirizzi IP e MAC, velocità di download e upload, traffico totale e offre la possibilità di bloccare il client o eseguire altre azioni.
 
 Per configurarla, fai riferimento a [Clients](../../interface_guide/clients.md).
 
 ## Servizi cloud {#cloud-services}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -126,6 +142,8 @@ Per configurarla, fai riferimento a [Clients](../../interface_guide/clients.md).
     Per configurarla, fai riferimento a [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **VPN**.
 
 Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il tuo dispositivo e il server VPN. Offre un ulteriore livello di privacy e sicurezza (client VPN) e consente di accedere a una rete remota (server VPN). Flint supporta OpenVPN e WireGuard.
 
@@ -144,6 +162,8 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
     * [Come configurare un server WireGuard](../../interface_guide/wireguard_server.md)
 
 ## Rete {#network}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **NETWORK**.
 
 === "Multi-WAN"
 
@@ -205,11 +225,15 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
 
 ## Controllo del traffico {#flow-control}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **FLOW CONTROL**.
+
 Parental Control consente di gestire e controllare i dispositivi dei bambini, limitandone il tempo di utilizzo e l'accesso a determinati contenuti.
 
 Per configurarlo, fai riferimento a [Parental Control](../../interface_guide/parental_control.md).
 
 ## Sicurezza {#security}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SECURITY**.
 
 === "Port Forwarding"
 
@@ -234,6 +258,8 @@ Per configurarlo, fai riferimento a [Parental Control](../../interface_guide/par
     Per configurarla, fai riferimento a [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Applicazioni {#applications}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -280,6 +306,8 @@ Per configurarlo, fai riferimento a [Parental Control](../../interface_guide/par
     * [Come configurare Tor](../../interface_guide/tor.md).
 
 ## Sistema {#system}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM**.
 
 === "Overview"
 

@@ -27,7 +27,7 @@
 2. cfg 설정 파일을 다운로드하고 버퍼 크기를 조정하세요.
 
     ```
-    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/4G_5G_2.cfg
+    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/Qaul_default.cfg
     ```
 
     ```
@@ -37,7 +37,7 @@
 3. 다음 명령을 실행하여 모뎀 로그 수집을 시작하세요. `/tmp/mountd/disk1_part1`을 USB 플래시 드라이브의 실제 마운트 경로로 바꾸세요.
 
     ```
-    diag_mdlog -u -i -f /etc/4G_5G_2.cfg -o /tmp/mountd/disk1_part1/diag_$(date +%Y%m%d%H%M) & 
+    diag_mdlog -u -i -f /etc/Qaul_default.cfg -o /tmp/mountd/disk1_part1/diag_$(date +%Y%m%d%H%M) &
     ```
 
 4. 모뎀을 재부팅하세요. `<sim_slot>`을 현재 활성화된 SIM 카드 슬롯 번호(`1` 또는 `2`)로 바꾸세요.

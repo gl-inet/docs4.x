@@ -101,23 +101,35 @@ Konfigurera Beryl 7 med någon av de internetanslutningsmetoder som stöds: Ethe
 
 ---
 
-Nedan finns en översikt över funktionerna i webbadministrationspanelen för Beryl 7.
+Följande avsnitt beskriver varje meny i navigeringsfältet till vänster i webbadministrationspanelen för Beryl 7.
+
+## Internet {#internet}
+
+Gå till **INTERNET** till vänster i webbadministrationspanelen.
+
+Den här sidan visar routerns internetanslutningsstatus, Wi-Fi-status och antalet anslutna enheter. Du kan också konfigurera upp till fyra metoder för internetåtkomst: Ethernet, Repeater, Tethering och Cellular, beroende på routermodell. Du kan använda Setup Wizard för att få hjälp med att konfigurera internetåtkomsten.
+
+Läs [Internet](../../interface_guide/internet.md).
 
 ## Wireless {#wireless}
 
-På sidan Wireless kan du konfigurera inställningarna för Wi-Fi-nätverk på både 5 GHz och 2.4 GHz. Du kan bland annat aktivera Wi-Fi, ange sändningseffekt och Wi-Fi-namn (SSID), aktivera slumpmässig BSSID, välja Wi-Fi-säkerhetsläge och lösenord, konfigurera SSID-synlighet samt välja Wi-Fi-läge, bandbredd och kanal.
+Gå till **WIRELESS** till vänster i webbadministrationspanelen.
 
-Dessutom stöder Beryl 7 MLO Wi-Fi, dvs. Multi-Link Operation, som kombinerar flera trådlösa nätverk samtidigt för högre bandbredd och tillförlitligare anslutningar.
+På sidan Wireless kan du konfigurera MLO Wi-Fi, Main Network, Guest Network och IoT Network. Välj både 2.4 GHz och 5 GHz när du skapar ett MLO Wi-Fi-nätverk. För Main-, Guest- och IoT-nätverken kan du konfigurera varje band separat.
 
 Information om hur du konfigurerar Wireless finns i [Wireless](../../interface_guide/wireless.md).
 
 ## Clients {#clients}
+
+Gå till **CLIENTS** till vänster i webbadministrationspanelen.
 
 På sidan Clients visas information om anslutna enheter. För varje klient visas namn, IP- och MAC-adresser, nedladdnings- och uppladdningshastighet samt total trafik. Du kan även blockera klienten eller utföra andra åtgärder.
 
 Information om hur du konfigurerar Clients finns i [Clients](../../interface_guide/clients.md).
 
 ## Molntjänster {#cloud-services}
+
+Gå till **CLOUD SERVICES** till vänster i webbadministrationspanelen.
 
 === "GoodCloud"
 
@@ -132,6 +144,8 @@ Information om hur du konfigurerar Clients finns i [Clients](../../interface_gui
     Information om hur du konfigurerar AstroWarp finns i [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
+
+Gå till **VPN** till vänster i webbadministrationspanelen.
 
 Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindelse mellan din enhet och VPN-servern. Det ger ett extra lager av integritet och säkerhet (VPN-klient) och låter dig få åtkomst till ett fjärrnätverk (VPN-server). Beryl 7 stöder OpenVPN och WireGuard.
 
@@ -150,6 +164,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     * [Konfigurera en WireGuard-server](../../interface_guide/wireguard_server.md)
 
 ## Network {#network}
+
+Gå till **NETWORK** till vänster i webbadministrationspanelen.
 
 === "Multi-WAN"
 
@@ -226,6 +242,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
 
 ## Flow Control {#flow-control}
 
+Gå till **FLOW CONTROL** till vänster i webbadministrationspanelen.
+
 === "DPI Engine"
 
     DPI (Deep Packet Inspection) är en central funktion för intelligent nätverkshantering. Den övervinner begränsningen hos traditionella routrar, som endast identifierar käll- eller destinationsadresser, genom att analysera datapaketens nyttolast på djupet och exakt identifiera program och webbplatser som användaren öppnar genom jämförelse med ett funktionsbibliotek. Det möjliggör detaljerad klassificering och styrning av trafiken.
@@ -262,11 +280,13 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
 
 === "Parental Control"
 
-    Parental Control hjälper dig att hantera och styra dina barns enheter. Funktionen kan bland annat begränsa deras skärmtid och åtkomst till visst innehåll.
+    Parental Control hjälper dig att hantera dina barns aktiviteter på nätet med flexibla scheman och innehållsbegränsningar. Du kan blockera olämpliga appar och webbplatser med ett klick eller ange domäner manuellt efter behov.
 
     Information om hur du konfigurerar parental control finns i [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Security {#security}
+
+Gå till **SECURITY** till vänster i webbadministrationspanelen.
 
 === "Port Forwarding"
 
@@ -297,6 +317,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     Information om hur du konfigurerar NAT settings finns i [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Program {#applications}
+
+Gå till **APPLICATIONS** till vänster i webbadministrationspanelen.
 
 === "Plug-ins"
 
@@ -343,6 +365,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     * [How to set up Tor](../../interface_guide/tor.md)
 
 ## System {#system}
+
+Gå till **SYSTEM** till vänster i webbadministrationspanelen.
 
 === "Overview"
 

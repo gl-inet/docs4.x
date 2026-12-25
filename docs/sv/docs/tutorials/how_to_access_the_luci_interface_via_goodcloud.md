@@ -8,21 +8,29 @@ GL.iNet [GoodCloud](https://www.goodcloud.xyz/){target="_blank"} överbryggar ge
 - Nätverksmiljö: Nätverket som routern är ansluten till är stabilt och har normal internetåtkomst.
 - Enhetskoppling: [Koppla GL.iNet-routern till ditt GoodCloud-konto](../interface_guide/cloud.md#bind-devices-to-cloud). Om du inte har ett GoodCloud-konto kan du [registrera](https://www.goodcloud.xyz/){target="_blank"} ett.
 
-## Steg för att öppna LuCI-gränssnittet via GoodCloud {#steps-to-access-the-luci-interface-via-goodcloud}
+**Obs**: Kontrollera att LuCI är installerat på routern innan du fortsätter. Om det inte är installerat går du till **SYSTEM** -> **Advanced Settings** för att installera det.
 
-### För firmwareversion 4.7 och senare {#for-firmware-version-47-or-above}
+## Steg för åtkomst {#access-steps}
+
+### För firmware v4.7 och senare {#for-firmware-v47-and-later}
 
 Från och med v4.7 kan användare öppna LuCI-sidan direkt från GoodCloud-plattformen utan att gå via routerns webbadministrationspanel.
 
 1. Logga in på ditt GoodCloud-konto [här](https://www.goodcloud.xyz/){target="_blank"}.
 
-2. Gå till **Devices** -> **Bound Devices** till vänster och klicka på namnet på enheten som du vill öppna. Ikonerna för Remote Web Access visas.
+2. Välj **Devices** -> **Bound Devices** i sidofältet till vänster. Klicka på namnet på enheten som du vill öppna. Knappen **Remote GUI** visas i det övre högra hörnet.
 
-    ![remote gui](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/remote_gui_mt6000.png){class="glboxshadow"}
+    ![Fjärrgränssnitt](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/remote_gui_mg1300.png){class="glboxshadow"}
 
-    Dialogrutan visar port 80. Ändra porten till **8080** och klicka på Apply.
+    Klicka på **Remote GUI**, välj **HTTP** eller **HTTPS** och ange motsvarande port.
 
-    ![change port](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/change_port.png){class="glboxshadow"}
+    - **HTTP**: Ange port `8080` och klicka på **Apply**.
+
+        ![Ändra HTTP-port](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/change_port_1.png){class="glboxshadow" width=500}
+
+    - **HTTPS** (firmware v4.8 och senare): Ange port `8443` och klicka på **Apply**.
+
+        ![Ändra HTTPS-port](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/change_port_2.png){class="glboxshadow" width=500}
 
 3. Du omdirigeras till LuCI:s inloggningssida. Ange administratörslösenordet och logga in.
 
@@ -30,25 +38,25 @@ Från och med v4.7 kan användare öppna LuCI-sidan direkt från GoodCloud-platt
 
 4. Du har nu loggat in på LuCI.
 
-    ![luci interface](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/log_in_luci_mt6000.png){class="glboxshadow"}
+    ![LuCI-gränssnitt](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/log_in_luci_mg1300.png){class="glboxshadow" width=600}
 
-### För firmwareversion 4.6 och tidigare {#for-firmware-version-46-or-below}
+### För firmware v4.6 och tidigare {#for-firmware-v46-and-earlier}
 
 1. Logga in på ditt GoodCloud-konto [här](https://www.goodcloud.xyz/){target="_blank"}.
 
-2. Gå till **Devices** -> **Bound Devices** till vänster och klicka på namnet på enheten som du vill öppna. Ikonerna för Remote Web Access visas.
+2. Välj **Devices** -> **Bound Devices** i sidofältet till vänster. Klicka på namnet på enheten som du vill öppna. Knappen **Remote Web Access** visas i det övre högra hörnet.
 
     ![remote gui](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/remote_gui_of_bound_device.png){class="glboxshadow"}
 
-    Dialogrutan visar port 80. Klicka på Apply.
+    Klicka på **Remote Web Access**. Dialogrutan visar port `80`. Klicka på **Apply**.
 
     ![visit web apply](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/visit_web_apply.png){class="glboxshadow"}
 
-3. Du omdirigeras till GL.iNets inloggningssida för administrationspanelen. Ange administratörslösenordet och logga in.
+3. Du omdirigeras till inloggningssidan för GL.iNet-administrationspanelen. Ange administratörslösenordet och logga in.
 
     ![admin panel login](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/admin_panel_login.png){class="glboxshadow"}
 
-4. När du har loggat in går du till SYSTEM -> Advanced Settings till vänster och klickar på länken till LuCI-gränssnittet.
+4. Efter inloggningen väljer du **SYSTEM** -> **Advanced Settings** i sidofältet till vänster. Klicka på länken för att öppna LuCI-gränssnittet.
 
     ![advanced settings](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/advanced_settings.png){class="glboxshadow"}
 

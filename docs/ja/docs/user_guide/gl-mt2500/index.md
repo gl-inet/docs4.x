@@ -76,13 +76,27 @@ Web ブラウザを開き、アドレスバーに `192.168.8.1` と入力して�
 
 ---
 
+以下のセクションでは、Brume 2のWeb管理パネルの左側ナビゲーションバーにある各メニューを説明します。
+
+## インターネット {#internet}
+
+Web管理パネルの左側で、**INTERNET**に移動します。
+
+このページには、ルーターのインターネット接続状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大3種類のインターネット接続方法（Ethernet、Tethering、Cellular）を設定できます。Setup Wizardを使用すると、案内に従ってインターネット接続を設定できます。
+
+設定方法は、[Internet](../../interface_guide/internet.md)を参照してください。
+
 ## Clients {#clients}
+
+Web管理パネルの左側で、**CLIENTS**に移動します。
 
 Clients ページには、接続中のデバイス情報が表示されます。各クライアントについて、デバイス名、IP アドレス、MAC アドレス、ダウンロード/アップロード速度、総トラフィックが表示され、IP の予約、クライアントのブロック、その他の操作も行えます。
 
 Clients の設定については、[Clients](../../interface_guide/clients.md)を参照してください。
 
 ## クラウドサービス {#cloud-services}
+
+Web管理パネルの左側で、**CLOUD SERVICES**に移動します。
 
 === "GoodCloud"
 
@@ -97,6 +111,8 @@ Clients の設定については、[Clients](../../interface_guide/clients.md)�
     AstroWarp の設定については、[AstroWarp](../../interface_guide/astrowarp.md)を参照してください。
 
 ## VPN {#vpn}
+
+Web管理パネルの左側で、**VPN**に移動します。
 
 VPN（仮想プライベートネットワーク）は、デバイスと VPN サーバー間に安全で暗号化された通信を作成します。プライバシーとセキュリティを強化し（VPN クライアント）、リモートネットワークへのアクセス（VPN サーバー）も可能にします。Brume 2（およびその他の GL.iNet ルーター）は OpenVPN と WireGuard に対応しています。さらに Tor にも対応しています。
 
@@ -121,6 +137,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     * [Tor の設定方法](../../interface_guide/tor.md)。
 
 ## アプリケーション {#applications}
+
+Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
 === "Plug-ins"
 
@@ -167,6 +185,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     Tailscale の設定については、[Tailscale](../../interface_guide/tailscale.md)を参照してください。
 
 ## ネットワーク {#network}
+
+Web管理パネルの左側で、**NETWORK**に移動します。
 
 === "Port forwarding"
 
@@ -235,6 +255,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     NAT 設定については、[NAT Settings](../../interface_guide/nat_settings.md)を参照してください。
 
 ## システム {#system}
+
+Web管理パネルの左側で、**SYSTEM**に移動します。
 
 === "Overview"
 

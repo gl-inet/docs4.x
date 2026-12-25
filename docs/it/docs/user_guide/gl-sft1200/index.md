@@ -97,7 +97,21 @@ Configura Opal utilizzando uno dei metodi di connessione Internet supportati: Et
 
     Per istruzioni dettagliate, fai riferimento a [Connessione a Internet tramite rete cellulare](../../interface_guide/internet_cellular.md).
 
+---
+
+Le sezioni seguenti descrivono ogni menu nella barra di navigazione sinistra del pannello di amministrazione web di Opal.
+
+## Internet {#internet}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **INTERNET**.
+
+Questa pagina mostra lo stato della connessione Internet del router, lo stato del Wi-Fi e il numero di dispositivi collegati. Consente inoltre di configurare fino a quattro metodi di accesso a Internet: Ethernet, Repeater, Tethering e Cellular, a seconda del modello di router. Puoi utilizzare Setup Wizard per farti guidare nella configurazione dell’accesso a Internet.
+
+Per configurare Internet, consulta [Internet](../../interface_guide/internet.md).
+
 ## Wireless {#wireless}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **WIRELESS**.
 
 La pagina Wireless consente di configurare le impostazioni delle reti Wi-Fi a 5 GHz e 2,4 GHz, tra cui abilitazione del Wi-Fi, impostazione della potenza TX, definizione del nome della rete Wi-Fi (SSID), abilitazione del BSSID casuale, selezione della modalità di sicurezza Wi-Fi e della password, configurazione della visibilità dell'SSID, scelta della modalità Wi-Fi, della larghezza di banda e del canale.
 
@@ -105,11 +119,15 @@ Per ulteriori informazioni, consulta [Wireless](../../interface_guide/wireless_v
 
 ## Client {#clients}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLIENTS**.
+
 La pagina Client mostra le informazioni sui dispositivi connessi. Per ogni client visualizza nome, indirizzi IP e MAC, velocità di download e upload, traffico totale e offre la possibilità di bloccare il client o eseguire altre azioni.
 
 Per configurare i client, fai riferimento a [Clients](../../interface_guide/clients.md).
 
 ## Servizi cloud {#cloud-services}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -126,6 +144,8 @@ Per configurare i client, fai riferimento a [Clients](../../interface_guide/clie
     **Nota:** aggiorna il firmware del router alla versione 4.8 o superiore prima di utilizzare questa funzione.
 
 ## VPN {#vpn}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **VPN**.
 
 Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il tuo dispositivo e il server VPN. Offre un ulteriore livello di privacy e sicurezza (client VPN) e consente di accedere a una rete remota (server VPN). Opal supporta OpenVPN e WireGuard.
 
@@ -144,6 +164,8 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
     * [Come configurare un server WireGuard](../../interface_guide/wireguard_server.md)
 
 ## Rete {#network}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **NETWORK**.
 
 === "Multi-WAN"
 
@@ -212,6 +234,8 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
 
 ## Sicurezza {#security}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SECURITY**.
+
 === "Port Forwarding"
 
     Il port forwarding consente a server remoti e dispositivi su Internet di accedere ai dispositivi presenti su una rete privata.
@@ -236,6 +260,8 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
 
 ## Applicazioni {#applications}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **APPLICATIONS**.
+
 === "Plug-in"
 
     Un plug-in è un componente software che aggiunge funzionalità specifiche a un programma esistente, consentendo la personalizzazione e l'ampliamento delle sue capacità.
@@ -257,6 +283,8 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
     **Nota:** aggiorna il firmware del router alla versione 4.8 o superiore prima di utilizzare questa funzione.
 
 ## Sistema {#system}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM**.
 
 === "Panoramica"
 

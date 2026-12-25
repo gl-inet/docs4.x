@@ -97,7 +97,21 @@ Konfigurera Opal med någon av de internetanslutningsmetoder som stöds: Etherne
 
     Detaljerade anvisningar finns i [Connect to the Internet via cellular](../../interface_guide/internet_cellular.md).
 
+---
+
+Följande avsnitt beskriver varje meny i navigeringsfältet till vänster i webbadministrationspanelen för Opal.
+
+## Internet {#internet}
+
+Gå till **INTERNET** till vänster i webbadministrationspanelen.
+
+Den här sidan visar routerns internetanslutningsstatus, Wi-Fi-status och antalet anslutna enheter. Du kan också konfigurera upp till fyra metoder för internetåtkomst: Ethernet, Repeater, Tethering och Cellular, beroende på routermodell. Du kan använda Setup Wizard för att få hjälp med att konfigurera internetåtkomsten.
+
+Läs [Internet](../../interface_guide/internet.md).
+
 ## Wireless {#wireless}
+
+Gå till **WIRELESS** till vänster i webbadministrationspanelen.
 
 På sidan Wireless kan du konfigurera inställningarna för Wi-Fi-nätverk på 5 GHz och 2.4 GHz. Du kan bland annat aktivera Wi-Fi, ange sändningseffekt och Wi-Fi-namn (SSID), aktivera slumpmässig BSSID, välja Wi-Fi-säkerhetsläge och lösenord, konfigurera SSID-synlighet samt välja Wi-Fi-läge, bandbredd och kanal.
 
@@ -105,11 +119,15 @@ Mer information finns i [Wireless](../../interface_guide/wireless_v4.8.md).
 
 ## Clients {#clients}
 
+Gå till **CLIENTS** till vänster i webbadministrationspanelen.
+
 På sidan Clients visas information om anslutna enheter. För varje klient visas namn, IP- och MAC-adresser, nedladdnings- och uppladdningshastighet samt total trafik. Du kan även blockera klienten eller utföra andra åtgärder.
 
 Information om hur du konfigurerar Clients finns i [Clients](../../interface_guide/clients.md).
 
 ## Molntjänster {#cloud-services}
+
+Gå till **CLOUD SERVICES** till vänster i webbadministrationspanelen.
 
 === "GoodCloud"
 
@@ -126,6 +144,8 @@ Information om hur du konfigurerar Clients finns i [Clients](../../interface_gui
     **Obs!** Uppgradera routerns firmware till version 4.8 eller senare innan du använder funktionen.
 
 ## VPN {#vpn}
+
+Gå till **VPN** till vänster i webbadministrationspanelen.
 
 Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindelse mellan din enhet och VPN-servern. Det ger ett extra lager av integritet och säkerhet (VPN-klient) och låter dig få åtkomst till ett fjärrnätverk (VPN-server). Opal stöder OpenVPN och WireGuard.
 
@@ -144,6 +164,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     * [Konfigurera en WireGuard-server](../../interface_guide/wireguard_server.md)
 
 ## Network {#network}
+
+Gå till **NETWORK** till vänster i webbadministrationspanelen.
 
 === "Multi-WAN"
 
@@ -212,6 +234,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
 
 ## Security {#security}
 
+Gå till **SECURITY** till vänster i webbadministrationspanelen.
+
 === "Port Forwarding"
 
     Portvidarebefordran gör det möjligt för fjärrservrar och enheter på internet att få åtkomst till enheter i ett privat nätverk.
@@ -236,6 +260,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
 
 ## Program {#applications}
 
+Gå till **APPLICATIONS** till vänster i webbadministrationspanelen.
+
 === "Plug-ins"
 
     Ett insticksprogram är en programvarukomponent som lägger till särskilda funktioner i ett befintligt datorprogram. På så sätt kan programmets funktioner anpassas och utökas.
@@ -257,6 +283,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     **Obs!** Uppgradera routerns firmware till version 4.8 eller senare innan du använder funktionen.
 
 ## System {#system}
+
+Gå till **SYSTEM** till vänster i webbadministrationspanelen.
 
 === "Overview"
 

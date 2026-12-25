@@ -365,9 +365,13 @@ Verbind eerst een apparaat, zoals een computer, laptop of smartphone, via Wi-Fi,
 
 Open vervolgens een webbrowser en voer `192.168.8.1` in de adresbalk in om de aanmeldpagina te openen. Selecteer je taal, stel het beheerderswachtwoord in en klik op **Apply**. Je bent nu aangemeld bij het webbeheerpaneel van Mudi 7.
 
-De volgende gedeelten beschrijven de onderdelen in de linkerzijbalk van het webbeheerpaneel van de Mudi 7.
+---
+
+De volgende gedeelten beschrijven elk menu in de linkernavigatiebalk van het webbeheerpaneel van Mudi 7.
 
 ## Internet {#internet}
+
+Ga links in het webbeheerpaneel naar **INTERNET**.
 
 De pagina Internet toont de status van de internetverbinding en Wi-Fi en het aantal verbonden apparaten. Op de Mudi 7 kun je Ethernet, Repeater, Tethering, Cellular en USB Ethernet configureren. De installatiewizard helpt je bij het instellen van internettoegang.
 
@@ -375,23 +379,29 @@ Zie [Internet instellen](#4-internet-setup).
 
 ## Wireless {#wireless}
 
-Op de pagina Wireless kun je instellingen voor de 6 GHz-, 5 GHz- en 2.4 GHz-Wi-Fi-netwerken configureren. Je kunt Wi-Fi inschakelen, het TX-vermogen instellen, de Wi-Fi-naam (SSID) opgeven, een willekeurige BSSID inschakelen, de Wi-Fi-beveiligingsmodus en het wachtwoord selecteren, de zichtbaarheid van de SSID configureren en de Wi-Fi-modus, bandbreedte en het kanaal kiezen.
+Ga links in het webbeheerpaneel naar **WIRELESS**.
+
+Op de pagina Wireless kun je Main Network, Guest Network en IoT Network van Mudi 7 configureren. Mudi 7 ondersteunt de 2.4 GHz-, 5 GHz- en 6 GHz-band; de beschikbare frequentiebanden kunnen per Wi-Fi-netwerk verschillen.
 
 Raadpleeg [Wireless](../../interface_guide/wireless.md) om Wireless in te stellen.
 
 **Opmerking**: de instellingen voor het draadloze netwerk van Mudi 7 verschillen op enkele punten van die van andere GL.iNet Wi-Fi 7-routers.
 
-1. Door hardwarebeperkingen van de chipset kunnen 5 GHz- en 6 GHz-Wi-Fi niet tegelijk worden ingeschakeld.
+1. Door hardwarebeperkingen van de chipset kunnen 5 GHz- en 6 GHz-Wi-Fi niet tegelijk worden ingeschakeld. IoT Network ondersteunt de 6 GHz-band niet.
 2. Wanneer Repeater is ingeschakeld, wordt Guest Network automatisch uitgeschakeld.
 3. Schakel Wi-Fi volgens de regelgeving naar de modus Outdoor wanneer je het buiten gebruikt. Hierdoor kan het bereik afnemen. Je kunt Usage Environment (Indoor of Outdoor) bovenaan de pagina Wireless wijzigen.
 
 ## Clients {#clients}
+
+Ga links in het webbeheerpaneel naar **CLIENTS**.
 
 De pagina Clients toont informatie over verbonden apparaten. Voor elke client worden de naam, het IP- en MAC-adres, de download- en uploadsnelheid en het totale verkeer weergegeven. Je kunt de client ook blokkeren en andere handelingen uitvoeren.
 
 Raadpleeg [Clients](../../interface_guide/clients.md) om Clients in te stellen.
 
 ## Clouddiensten {#cloud-services}
+
+Ga links in het webbeheerpaneel naar **CLOUD SERVICES**.
 
 === "GL.iNet Account"
 
@@ -405,13 +415,15 @@ Raadpleeg [Clients](../../interface_guide/clients.md) om Clients in te stellen.
     
     Raadpleeg [GoodCloud](../../interface_guide/cloud.md) om GoodCloud in te stellen.
 
-=== "AstroWarp"
+=== "GoodPAS"
 
-    AstroWarp is een geavanceerd netwerkplatform voor naadloze externe netwerken en extern apparaatbeheer. AstroWarp is speciaal ontwikkeld voor integratie met GL.iNet-routers en ondersteunt uitgebreid apparaatbeheer voor volledige netwerken, waaronder het beheer van boven- en onderliggende apparaten. Door zich te richten op netwerkbreed beheer en toekomstige ondersteuning voor beheer op hardwareniveau biedt AstroWarp een robuustere en betrouwbaardere oplossing voor apparaatbeheer en het onderhouden van veilige, stabiele netwerken.
+    GoodPAS is een geavanceerde netwerkfunctie voor naadloze externe toegang en apparaatbeheer. GoodPAS is speciaal ontwikkeld voor integratie met GL.iNet-routers en gebruikt het AmneziaWG-protocol met ingebouwde verkeersobfuscatie voor veilige en stabiele verbindingen. Met GoodPAS heb je op afstand toegang tot je thuisnetwerk. Wanneer je thuisrouter als GoodPAS exit node werkt, gebruikt internetverkeer dat via GoodPAS wordt verzonden het openbare WAN-IP-adres van die router.
 
-    Raadpleeg [AstroWarp](../../interface_guide/astrowarp.md) om AstroWarp in te stellen.
+    Raadpleeg [GoodPAS](../../interface_guide/goodpas.md).
 
 ## VPN {#vpn}
+
+Ga links in het webbeheerpaneel naar **VPN**.
 
 Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding voor verkeer tussen je apparaat en de VPN-server. Een VPN biedt extra privacy en beveiliging via een VPN-client en geeft je via een VPN-server toegang tot een extern netwerk. Mudi 7 ondersteunt OpenVPN en WireGuard.
 
@@ -430,6 +442,8 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
     * [Een WireGuard-server instellen](../../interface_guide/wireguard_server.md)
 
 ## Netwerk {#network}
+
+Ga links in het webbeheerpaneel naar **NETWORK**.
 
 === "Multi-WAN"
 
@@ -498,6 +512,8 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
 
 ## Flow Control {#flow-control}
 
+Ga links in het webbeheerpaneel naar **FLOW CONTROL**.
+
 === "DPI Engine"
 
     DPI (Deep Packet Inspection) is een kernfunctie voor intelligent netwerkbeheer. DPI omzeilt de beperking van traditionele routers, die alleen bron- of bestemmingsadressen identificeren, analyseert de inhoud van gegevenspakketten grondig en identificeert door vergelijking met een kenmerkenbibliotheek nauwkeurig welke toepassingen en websites gebruikers openen. Hierdoor zijn fijnmazige verkeersclassificatie en -regeling mogelijk.
@@ -534,11 +550,13 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
 
 === "Parental Control"
 
-    Parental Control is bedoeld om je te helpen de apparaten van je kinderen te beheren. Je kunt onder meer de schermtijd beperken en toegang tot bepaalde inhoud blokkeren.
+    Met Parental Control kun je de onlineactiviteiten van je kinderen beheren met flexibele schema’s en inhoudsbeperkingen. Je kunt ongepaste apps en websites met één klik blokkeren of zo nodig handmatig domeinen invoeren.
 
     Raadpleeg [Parental Control](../../interface_guide/parental_control_v4.9.md) om ouderlijk toezicht in te stellen.
 
 ## Security {#security}
+
+Ga links in het webbeheerpaneel naar **SECURITY**.
 
 === "Port Forwarding"
 
@@ -569,6 +587,8 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
     Raadpleeg [NAT Mode](../../interface_guide/nat_settings.md) om de NAT-instellingen te configureren.
 
 ## Toepassingen {#applications}
+
+Ga links in het webbeheerpaneel naar **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -615,6 +635,8 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
     Raadpleeg [Tor](../../interface_guide/tor.md) om Tor in te stellen.
 
 ## Systeem {#system}
+
+Ga links in het webbeheerpaneel naar **SYSTEM**.
 
 === "Overview"
 

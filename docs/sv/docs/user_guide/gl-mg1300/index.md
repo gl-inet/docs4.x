@@ -101,21 +101,43 @@ Konfigurera Mango 2 med någon av de internetanslutningsmetoder som stöds: Ethe
 
 ---
 
-Nedan finns en översikt över funktionerna i webbadministrationspanelen för Mango 2.
+Följande avsnitt beskriver varje meny i navigeringsfältet till vänster i webbadministrationspanelen för Mango 2.
+
+## Internet {#internet}
+
+Gå till **INTERNET** till vänster i webbadministrationspanelen.
+
+Den här sidan visar routerns internetanslutningsstatus, Wi-Fi-status och antalet anslutna enheter. Du kan också konfigurera upp till fyra metoder för internetåtkomst: Ethernet, Repeater, Tethering och Cellular, beroende på routermodell. Du kan använda Setup Wizard för att få hjälp med att konfigurera internetåtkomsten.
+
+Läs [Internet](../../interface_guide/internet.md).
+
+## DNS {#dns}
+
+Gå till **DNS** till vänster i webbadministrationspanelen.
+
+Routerns DNS-inställningar styr hur domännamn översätts till IP-adresser. På den här sidan kan du använda DNS-servrar som hämtas automatiskt från uppströmsenheter eller ange egna servrar. Du kan också konfigurera DNS-alternativ och redigera statiska värdregler.
+
+Läs [DNS](../../interface_guide/dns_v4.11.md).
 
 ## Wireless {#wireless}
 
-På sidan Wireless kan du konfigurera olika Wi-Fi-nätverk, däribland Main Network, Guest Network och IoT Network. För varje nätverkstyp kan banden 5 GHz och 2.4 GHz konfigureras oberoende. Du kan även aktivera och konfigurera grundläggande inställningar för varje band, till exempel Wi-Fi SSID, säkerhetsläge, lösenord och slumpmässig BSSID.
+Gå till **WIRELESS** till vänster i webbadministrationspanelen.
+
+På sidan Wireless kan du konfigurera Wi-Fi-nätverken på Mango 2, däribland Main Network, Guest Network och IoT Network. Varje nätverk stöder banden 2.4 GHz och 5 GHz, som du kan konfigurera separat.
 
 Information om hur du konfigurerar Wireless finns i [Wireless](../../interface_guide/wireless.md).
 
 ## Clients {#clients}
+
+Gå till **CLIENTS** till vänster i webbadministrationspanelen.
 
 På sidan Clients visas information om anslutna enheter. För varje klient visas namn, IP- och MAC-adresser, nedladdnings- och uppladdningshastighet samt total trafik. Du kan även blockera klienten eller utföra andra åtgärder.
 
 Information om hur du konfigurerar Clients finns i [Clients](../../interface_guide/clients.md).
 
 ## Molntjänster {#cloud-services}
+
+Gå till **CLOUD SERVICES** till vänster i webbadministrationspanelen.
 
 === "GL.iNet Account"
 
@@ -127,13 +149,19 @@ Information om hur du konfigurerar Clients finns i [Clients](../../interface_gui
 
     GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} är ett enkelt sätt att fjärransluta till och hantera GL.iNet-routrar.
 
+    Läs [GoodCloud](../../interface_guide/cloud.md).
+
 === "GoodPAS"
 
-    GoodPAS är en avancerad nätverksfunktion för smidig fjärråtkomst och enhetshantering. GoodPAS är särskilt utvecklat för integrering med GL.iNet-routrar och använder AmneziaWG-protokollet med inbyggd trafikobfuskering för säkra och stabila anslutningar. Med GoodPAS kan du fjärransluta till hemnätverket. När hemroutern fungerar som GoodPAS-utgångsnod använder internettrafik som skickas via GoodPAS routerns offentliga WAN-IP-adress.
+    GoodPAS är en avancerad nätverksfunktion för smidig fjärråtkomst och enhetshantering. GoodPAS-funktionen som är inbyggd i GL.iNet-routrar använder AmneziaWG-protokollet med inbyggd trafikobfuskering för säkra och stabila anslutningar.
 
-    Information om hur du konfigurerar GoodPAS finns i [GoodPAS](../../interface_guide/goodpas.md).
+    GoodPAS upprättar säkra anslutningar mellan en Main Node och en eller flera Client Nodes. Funktionen gör att Mango 2 kan fungera som Client Node och ansluta till en Main Node. När du konfigurerar en Main Node i hemnätverket kan enheter som är anslutna till Mango 2 få fjärråtkomst till hemnätverket och routa internettrafik genom det.
+
+    Läs [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
 ## VPN {#vpn}
+
+Gå till **VPN** till vänster i webbadministrationspanelen.
 
 Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindelse mellan din enhet och VPN-servern. Det ger ett extra lager av integritet och säkerhet (VPN-klient) och låter dig få åtkomst till ett fjärrnätverk (VPN-server). Mango 2 stöder OpenVPN och WireGuard.
 
@@ -153,6 +181,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
 
 ## Network {#network}
 
+Gå till **NETWORK** till vänster i webbadministrationspanelen.
+
 === "Multi-WAN"
 
     Multi-WAN är en nätverksfunktion som gör att du kan konfigurera routern med flera internetanslutningar (t.ex. mobilnät, repeater och Ethernet) samtidigt. Om den aktuella internetanslutningen slutar fungera växlar routern automatiskt till en annan internetanslutning. Det ger en smidig och oavbruten internetåtkomst.
@@ -160,23 +190,17 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     Information om hur du konfigurerar Multi-WAN finns i [Multi-WAN](../../interface_guide/multi-wan.md).
 
 
-=== "Subnet"
+=== "LAN"
 
-    På den här sidan kan du konfigurera och hantera **Main Network**, **Guest Network**, **IoT Network** och egna **VLAN Networks** centralt. Du kan skapa och hantera flera subnät för att isolera olika typer av enheter eller trafik.
+    På sidan LAN kan du konfigurera och hantera Main Network, Guest Network, IoT Network och anpassade VLAN-nätverk centralt. Du kan skapa och hantera flera subnät för att isolera olika typer av enheter eller trafik.
 
-    Information om hur du konfigurerar subnet finns i [Subnet](../../interface_guide/subnet.md).
+    Läs [LAN](../../interface_guide/lan_4.11.md).
 
 === "Ethernet Port"
 
-    På sidan Ethernet Port kan du konfigurera WAN- och LAN-portarna, ange Ethernet för WAN/LAN-gränssnittet, ange MAC-läge och MAC-adress för WAN-gränssnittet samt visa nätverksportens förhandlade hastighet.
+    På sidan Ethernet Port kan du visa anslutningsstatusen för varje port, hantera Ethernet-portroller (WAN/LAN) och visa uppgifter som MAC-adress och förhandlad hastighet. Du kan också tilldela fysiska portar till de subnät som du har skapat.
 
     Information om hur du konfigurerar ethernet Port finns i [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
-
-=== "DNS"
-
-    På sidan DNS kan du ange anpassade DNS-servrar, aktivera skydd mot DNS-rebinding-attacker, åsidosätta DNS-inställningarna för alla klienter och tillåta att anpassad DNS åsidosätter VPN-DNS. Du kan använda DNS-servrar som hämtas automatiskt från uppströmsenheter eller ange anpassade DNS-servrar manuellt.
-
-    Information om hur du konfigurerar DNS finns i [DNS](../../interface_guide/dns.md).
 
 ---
 
@@ -206,11 +230,15 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
 
 ## Flow Control {#flow-control}
 
-Parental Control hjälper dig att hantera och styra dina barns enheter. Funktionen kan bland annat begränsa deras skärmtid och åtkomst till visst innehåll.
+Gå till **FLOW CONTROL** till vänster i webbadministrationspanelen.
+
+Parental Control hjälper dig att hantera dina barns aktiviteter på nätet med flexibla scheman och innehållsbegränsningar. Du kan blockera olämpliga appar och webbplatser med ett klick eller ange domäner manuellt efter behov.
 
 Information om hur du konfigurerar parental control finns i [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Security {#security}
+
+Gå till **SECURITY** till vänster i webbadministrationspanelen.
 
 === "Port Forwarding"
 
@@ -231,6 +259,8 @@ Information om hur du konfigurerar parental control finns i [Parental Control](.
     Information om hur du konfigurerar NAT settings finns i [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Program {#applications}
+
+Gå till **APPLICATIONS** till vänster i webbadministrationspanelen.
 
 === "Plug-ins"
 
@@ -257,6 +287,8 @@ Information om hur du konfigurerar parental control finns i [Parental Control](.
     Information om hur du konfigurerar Tailscale finns i [Tailscale](../../interface_guide/tailscale.md).
 
 ## System {#system}
+
+Gå till **SYSTEM** till vänster i webbadministrationspanelen.
 
 === "Overview"
 

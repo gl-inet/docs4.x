@@ -108,9 +108,19 @@ Ethernet（SFP+）、Ethernet（RJ45）、Repeater、Tethering、Cellularのい�
 
 ---
 
-以下では、Flint 4のWeb管理パネルで利用できる機能の概要を説明します。
+以下のセクションでは、Flint 4のWeb管理パネルの左側ナビゲーションバーにある各メニューを説明します。
+
+## インターネット {#internet}
+
+Web管理パネルの左側で、**INTERNET**に移動します。
+
+このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。Setup Wizardを使用すると、案内に従ってインターネット接続を設定できます。
+
+設定方法は、[Internet](../../interface_guide/internet.md)を参照してください。
 
 ## Wireless {#wireless}
+
+Web管理パネルの左側で、**WIRELESS**に移動します。
 
 Wirelessページでは、MLO Wi-Fi、Main Network、Guest Network、IoT Networkなど、Flint 4の各種Wi-Fiネットワークを設定できます。
 
@@ -118,11 +128,15 @@ Wirelessページでは、MLO Wi-Fi、Main Network、Guest Network、IoT Network
 
 ## クライアント {#clients}
 
+Web管理パネルの左側で、**CLIENTS**に移動します。
+
 Clientsページには、接続中のデバイスに関する情報が表示されます。各クライアントの名前、IPアドレス、MACアドレス、ダウンロードおよびアップロード速度、総トラフィックを確認でき、クライアントのブロックやその他の操作も行えます。
 
 詳細は[Clients](../../interface_guide/clients.md)を参照してください。
 
 ## クラウドサービス {#cloud-services}
+
+Web管理パネルの左側で、**CLOUD SERVICES**に移動します。
 
 === "GoodCloud"
 
@@ -137,6 +151,8 @@ Clientsページには、接続中のデバイスに関する情報が表示さ�
     詳細は[AstroWarp](../../interface_guide/astrowarp.md)を参照してください。
 
 ## VPN {#vpn}
+
+Web管理パネルの左側で、**VPN**に移動します。
 
 VPN（仮想プライベートネットワーク）は、デバイスとVPNサーバーの間に安全な暗号化通信を構築します。VPNクライアントとしてプライバシーと安全性を高めるほか、VPNサーバーとしてリモートネットワークへのアクセスを可能にします。Flint 4はOpenVPNとWireGuardプロトコルに対応しています。
 
@@ -155,6 +171,8 @@ VPN（仮想プライベートネットワーク）は、デバイスとVPNサ�
     * [WireGuardサーバーを設定する](../../interface_guide/wireguard_server.md)
 
 ## ネットワーク {#network}
+
+Web管理パネルの左側で、**NETWORK**に移動します。
 
 === "Multi-WAN"
 
@@ -219,6 +237,8 @@ VPN（仮想プライベートネットワーク）は、デバイスとVPNサ�
 
 ## フロー制御 {#flow-control}
 
+Web管理パネルの左側で、**FLOW CONTROL**に移動します。
+
 === "DPI Engine"
 
     DPI（Deep Packet Inspection）は、インテリジェントなネットワーク管理の中核となる機能です。送信元または宛先アドレスのみを識別する従来のルーターの制約を超え、パケットのペイロードを詳細に分析します。シグネチャライブラリとの照合により、ユーザーが利用するアプリケーションやWebサイトを正確に識別し、きめ細かなトラフィックの分類と制御を実現します。
@@ -255,11 +275,13 @@ VPN（仮想プライベートネットワーク）は、デバイスとVPNサ�
 
 === "Parental Control"
 
-    Parental Controlは、子どものデバイスを管理および制御するための機能です。画面の使用時間を制限し、特定のコンテンツへのアクセスを制限できます。
+    Parental Controlでは、柔軟なスケジュール設定とコンテンツ制限により、お子様のオンライン活動を管理できます。不適切なアプリやWebサイトをワンクリックでブロックしたり、必要に応じてドメインを手動で入力したりできます。
 
     詳細は[Parental Control](../../interface_guide/parental_control_v4.9.md)を参照してください。
 
 ## セキュリティ {#security}
+
+Web管理パネルの左側で、**SECURITY**に移動します。
 
 === "Port Forwarding"
 
@@ -290,6 +312,8 @@ VPN（仮想プライベートネットワーク）は、デバイスとVPNサ�
     詳細は[NAT Mode](../../interface_guide/nat_settings.md)を参照してください。
 
 ## アプリケーション {#applications}
+
+Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
 === "Plug-ins"
 
@@ -342,6 +366,8 @@ VPN（仮想プライベートネットワーク）は、デバイスとVPNサ�
     詳細は[Tor](../../interface_guide/tor.md)を参照してください。
 
 ## システム {#system}
+
+Web管理パネルの左側で、**SYSTEM**に移動します。
 
 === "Overview"
 

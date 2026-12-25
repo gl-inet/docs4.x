@@ -97,7 +97,21 @@ Opal は、Ethernet、Repeater、Tethering、Cellular のいずれかの対応�
 
     詳細な手順については、[Cellular 経由でインターネットに接続する](../../interface_guide/internet_cellular.md) を参照してください。
 
+---
+
+以下のセクションでは、OpalのWeb管理パネルの左側ナビゲーションバーにある各メニューを説明します。
+
+## インターネット {#internet}
+
+Web管理パネルの左側で、**INTERNET**に移動します。
+
+このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。Setup Wizardを使用すると、案内に従ってインターネット接続を設定できます。
+
+設定方法は、[Internet](../../interface_guide/internet.md)を参照してください。
+
 ## Wireless {#wireless}
+
+Web管理パネルの左側で、**WIRELESS**に移動します。
 
 Wireless ページでは、5 GHz および 2.4 GHz Wi-Fi ネットワークの設定を行えます。Wi-Fi の有効化、送信出力（TX power）の設定、Wi-Fi 名（SSID）の指定、ランダム化 BSSID の有効化、Wi-Fi セキュリティモードとパスワードの設定、SSID の表示設定、Wi-Fi モード、帯域幅、チャンネルの選択が含まれます。
 
@@ -105,11 +119,15 @@ Wireless ページでは、5 GHz および 2.4 GHz Wi-Fi ネットワークの�
 
 ## Clients {#clients}
 
+Web管理パネルの左側で、**CLIENTS**に移動します。
+
 Clients ページには、接続されているデバイスの情報が表示されます。各クライアントについて、名前、IP アドレス、MAC アドレス、ダウンロード/アップロード速度、総トラフィックを確認でき、クライアントのブロックやその他の操作も実行できます。
 
 Clients を設定するには、[Clients](../../interface_guide/clients.md) を参照してください。
 
 ## クラウドサービス {#cloud-services}
+
+Web管理パネルの左側で、**CLOUD SERVICES**に移動します。
 
 === "GoodCloud"
 
@@ -126,6 +144,8 @@ Clients を設定するには、[Clients](../../interface_guide/clients.md) を�
     **注：** この機能を使用する前に、ルーターのファームウェアをバージョン 4.8 以上にアップグレードしてください。
 
 ## VPN {#vpn}
+
+Web管理パネルの左側で、**VPN**に移動します。
 
 VPN（仮想プライベートネットワーク）は、デバイスと VPN サーバー間に安全で暗号化された通信を作成します。プライバシーとセキュリティを強化し（VPN クライアント）、リモートネットワークへのアクセス（VPN サーバー）も可能にします。Opal は OpenVPN と WireGuard に対応しています。
 
@@ -144,6 +164,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     * [WireGuard サーバーの設定方法](../../interface_guide/wireguard_server.md)
 
 ## ネットワーク {#network}
+
+Web管理パネルの左側で、**NETWORK**に移動します。
 
 === "Multi-WAN"
 
@@ -212,6 +234,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
 
 ## セキュリティ {#security}
 
+Web管理パネルの左側で、**SECURITY**に移動します。
+
 === "Port Forwarding"
 
     ポートフォワーディングにより、インターネット上のリモートサーバーやデバイスがプライベートネットワーク内のデバイスにアクセスできます。
@@ -236,6 +260,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
 
 ## アプリケーション {#applications}
 
+Web管理パネルの左側で、**APPLICATIONS**に移動します。
+
 === "Plug-ins"
 
     プラグインは、既存のコンピュータープログラムに特定の機能を追加するソフトウェアコンポーネントで、機能のカスタマイズや拡張を可能にします。
@@ -257,6 +283,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     **注：** この機能を使用する前に、ルーターのファームウェアをバージョン 4.8 以上にアップグレードしてください。
 
 ## システム {#system}
+
+Web管理パネルの左側で、**SYSTEM**に移動します。
 
 === "Overview"
 

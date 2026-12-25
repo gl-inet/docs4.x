@@ -208,7 +208,7 @@ Here are the steps to set gl-inet-07 as an Exit Node. For an alternative custom 
 
     ![tailscale edit route settings](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes/tailscale_subnet_alert_lan.png){class="glboxshadow"}
 
-    In the pop-up window, approve the router's LAN subnet routes and click **save**.
+    In the pop-up window, approve the router's LAN subnet routes and click **Save**.
 
     ![tailscale enable subnet route](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes/tailscale_enable_subnet_routes.png){class="glboxshadow" width=500}
 
@@ -280,7 +280,7 @@ Here are the steps to set the GL-MT3000 as an Exit Node.
 
     Once the changes are applied, the Exit Node label under the GL-MT3000 will turn blue.
 
-    ![run exit node4](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/run_exit_node5.png){class="glboxshadow"}
+    ![run exit node5](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/run_exit_node5.png){class="glboxshadow"}
 
 6. Disable key expiry. 
 
@@ -306,7 +306,7 @@ Here are the steps to set the GL-MT3000 as an Exit Node.
 
 8. Test connectivity.
 
-    1. On your travel laptop, open a web browser and visit [ipcheck.ing](https://ipcheck.ing/){target="_blank"} or any other IP lookup website. The page will display the public IP address belonging to your Tailscale exit node, confirming the laptop is accessing the internet via the exit node (the GL-GL-MT3000 located in Hong Kong, in this example).
+    1. On your travel laptop, open a web browser and visit [ipcheck.ing](https://ipcheck.ing/){target="_blank"} or any other IP lookup website. The page will display the public IP address belonging to your Tailscale exit node, confirming the laptop is accessing the internet via the exit node (the GL-MT3000 located in Hong Kong, in this example).
 
         ![ip hk](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/ip_hk.png){class="glboxshadow"}
 
@@ -350,7 +350,7 @@ Follow the steps below to configure a **custom exit node** on the GL‑BE9300.
 
     When IP Masquerading is enabled, subnet routes do not need to be configured in the Tailscale Admin console. LAN clients connected to the router can access the Tailscale network directly via the router's Tailscale virtual IP. 
     
-    In this example, the GL-BE9300 (100.90.133.4) and GL-MT3000 (100.79.239.16) have Tailscale virtual IP addresses. If a PC is connected to the GL‑BE9300, it can directly access GL‑MG1300's web Admin Panel using GL‑BE9300's Tailscale interface IP as the source address.
+    In this example, the GL-BE9300 (100.90.133.4) and GL-MT3000 (100.79.239.16) have Tailscale virtual IP addresses. If a PC is connected to the GL‑BE9300, it can directly access GL‑MT3000's web Admin Panel using GL‑BE9300's Tailscale interface IP as the source address.
 
     ![test iP masquerading](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/ip-masquerading/test_ip_masquerading.png){class="glboxshadow"}
 

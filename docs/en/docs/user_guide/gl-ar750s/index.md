@@ -16,10 +16,9 @@ The package includes:
 - 1 x Slate (GL-AR750S)
 - 1 x Ethernet cable
 - 1 x Thank you card
-- 1 x Warranty card
 - 1 x Power adapter (Selected plug type)
 
-![gl-ar750s unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750s/first_time_setup/ar750s_unboxing.jpg){class="glboxshadow"}
+![gl-ar750s unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750s/first_time_setup/ar750s_unboxing.png){class="glboxshadow"}
 
 ## Specifications {#specifications}
 

@@ -44,9 +44,7 @@ Configure your Shadow using one of the supported internet connection methods: Et
     
     Connect an ethernet cable between your router's WAN port and an upstream device such as a modem. 
     
-    Once successfully connected to the internet, a green dot will appear in the Ethernet section on the INTERNET page.
-
-    Please refer to [Connect to the Internet via an Ethernet cable](../../interface_guide/internet_ethernet.md) for detailed instructions.
+    Once successfully connected to the internet, a green dot will appear in the Ethernet section on the INTERNET page. See [Connect to the Internet via an Ethernet cable](../../interface_guide/internet_ethernet.md) for details.
 
 === "Repeater"
 
@@ -56,9 +54,7 @@ Configure your Shadow using one of the supported internet connection methods: Et
     2. Select a Wi-Fi network from the available networks. 
     3. Enter the password, then click **Apply**.
     
-    Once successfully connected to the internet, a green dot will appear in the Repeater section on the INTERNET page.
-
-    Please refer to [Connect to the Internet via an existing Wi-Fi network](../../interface_guide/internet_repeater.md) for detailed instructions.
+    Once successfully connected to the internet, a green dot will appear in the Repeater section on the INTERNET page. See [Connect to the Internet via an existing Wi-Fi network](../../interface_guide/internet_repeater.md) for details.
 
 === "Tethering"
 
@@ -68,9 +64,7 @@ Configure your Shadow using one of the supported internet connection methods: Et
     2. On your mobile device, go to Settings and enable USB Tethering. 
     3. On the INTERNET page of the web Admin Panel, click **Connect** in the Tethering section. 
     
-    Once successfully connected to the internet, a green dot will appear in the Tethering section on the INTERNET page.
-
-    Please refer to [Connect to the Internet via USB tethering](../../interface_guide/internet_tethering.md) for detailed instructions.
+    Once successfully connected to the internet, a green dot will appear in the Tethering section on the INTERNET page. See [Connect to the Internet via USB tethering](../../interface_guide/internet_tethering.md) for details.
 
 === "Cellular"
 
@@ -82,7 +76,7 @@ Configure your Shadow using one of the supported internet connection methods: Et
     2. On the INTERNET page of the web admin panel, locate the Cellular section and click **Connect**.
     3. Once successfully connected to the internet, a green dot will appear in the Cellular section on the INTERNET page.
 
-    Please refer to [Connect to the Internet via a USB modem](../../interface_guide/internet_cellular.md) for detailed instructions.
+    See [Connect to the Internet via a USB modem](../../interface_guide/internet_cellular.md) for details.
 
 ---
 
@@ -92,45 +86,51 @@ The following sections describe each menu in the left navigation bar of the Shad
 
 On the left side of the web Admin Panel, go to **INTERNET**.
 
-This page displays your router's internet connection status, Wi-Fi status, and the number of connected devices. It also allows you to configure up to four internet access methods: Ethernet, Repeater, Tethering, and Cellular, depending on your router model.
-
-To set up Internet, refer to [Internet](../../interface_guide/internet.md).
+This page displays your router's internet connection status, Wi-Fi status, and the number of connected devices. It also allows you to configure up to four internet access methods: Ethernet, Repeater, Tethering, and Cellular, depending on your router model. See [Internet](../../interface_guide/internet.md) for details.
 
 ## Wireless {#wireless}
 
 On the left side of the web Admin Panel, go to **WIRELESS**.
 
-The Wireless page allows you to configure settings for the 2.4 GHz Wi-Fi networks, including enabling Wi-Fi, setting TX power, specifying the Wi-Fi name (SSID), selecting Wi-Fi security mode and password, configuring SSID visibility, choosing the Wi-Fi mode, bandwidth, and channel. 
-
-To set up Wireless, refer to [Wireless](../../interface_guide/wireless_v4.8.md).
+The Wireless page allows you to configure settings for the 2.4 GHz Wi-Fi networks, including enabling Wi-Fi, setting TX power, specifying the Wi-Fi name (SSID), selecting Wi-Fi security mode and password, configuring SSID visibility, choosing the Wi-Fi mode, bandwidth, and channel. See [Wireless](../../interface_guide/wireless_v4.8.md) for details.
 
 ## Clients {#clients}
 
 On the left side of the web Admin Panel, go to **CLIENTS**.
 
-The Clients page displays information about connected devices. For each client, it shows the name, IP and MAC addresses, download and upload speeds, total traffic, and provides the ability to block the client or perform other actions.
-
-To set up Clients, refer to [Clients](../../interface_guide/clients.md).
+The Clients page displays information about connected devices. For each client, it shows the name, IP and MAC addresses, download and upload speeds, total traffic, and provides the ability to block the client or perform other actions. See [Clients](../../interface_guide/clients.md) for details.
 
 ## VPN {#vpn}
 
 On the left side of the web Admin Panel, go to **VPN**.
 
-A VPN (virtual private network) creates a secure, encrypted traffic between your device and the VPN server. It provides an added layer of privacy and security (VPN client) and allows you to access a remote network (VPN server). Shadow (and other GL.iNet routers) supports OpenVPN and WireGuard.
+A VPN (virtual private network) creates a secure, encrypted tunnel between your device and the VPN server. It provides an additional layer of privacy and security for the VPN client, and allows you to access a remote network on the VPN server side.
 
-=== "OpenVPN" 
+OpenVPN is an open-source VPN protocol that uses virtual private network techniques to establish secure site-to-site or point-to-point connections. 
 
-    Shadow (and other GL.iNet routers) supports the OpenVPN protocol which offers strong security. To set up OpenVPN, follow these tutorials:
+WireGuard® is a simple yet fast and modern VPN that utilizes state-of-the-art cryptography. It aims to be faster, simpler, leaner, and more useful than IPSec, while avoiding the massive headache.
 
-    * [How to set up an OpenVPN client](../../interface_guide/openvpn_client.md)
-    * [How to set up an OpenVPN server](../../interface_guide/openvpn_server.md)
+Click the following tabs to learn VPN features on GL.iNet routers.
 
-=== "WireGuard"
+=== "VPN Dashboard"
 
-    Shadow (and other GL.iNet routers) supports the WireGuard protocol which offers great speeds and convenience. To set up WireGuard, follow these tutorials:
+    The VPN Dashboard displays VPN connection details, such as routing rules, connected server, traffic statistics, client virtual IP, and connection log, and allows users to configure advanced settings such as the VPN Kill Switch, IP Masquerading, and MTU. See [VPN Dashboard](../../interface_guide/vpn_dashboard.md) for details.
 
-    * [How to set up a WireGuard client](../../interface_guide/wireguard_client.md)
-    * [How to set up a WireGuard server](../../interface_guide/wireguard_server.md)
+=== "OpenVPN Client"
+
+    The OpenVPN Client page allows you to log in to an integrated VPN service NordVPN and download their profiles easily for VPN connection. You can also manually upload your configuration files if you subscribed to other VPN services. See [OpenVPN Client](../../interface_guide/openvpn_client.md) for details.
+
+=== "OpenVPN Server"
+
+    The OpenVPN Server page lets you set your router as an OpenVPN server. If you want to change some parameters, such as tunnel IP, transmission protocol, listen port, authentication method, etc., you can also directly set them on the page before exporting the configuration file for your client to connect to. See [OpenVPN Server](../../interface_guide/openvpn_server.md) for details.
+
+=== "WireGuard Client"
+
+    The WireGuard Client page allows you to log in to some integrated VPN services and download their profiles easily for VPN connection. You can also manually upload your configuration files if you subscribed to other VPN services. See [WireGuard Client](../../interface_guide/wireguard_client.md) for details.
+
+=== "WireGuard Server"
+
+    The WireGuard Server page lets you set your router as a WireGuard server. If you want to change some parameters, such as Tunnel IP, Listen Port, PrivateKey&PublicKey, etc., you can also directly set them on the page before exporting the configuration file for your client to connect to. See [WireGuard Server](../../interface_guide/wireguard_server.md) for details.
 
 ## Applications {#applications}
 
@@ -138,21 +138,15 @@ On the left side of the web Admin Panel, go to **APPLICATIONS**.
 
 === "Plug-ins"
 
-    Plug-ins are add-on features that enhance the functionality of your router. 
-    
-    To set up plug-ins, refer to [Plug-ins](../../interface_guide/plugins.md).
+    Plug-ins are add-on features that enhance the functionality of your router. See [Plug-ins](../../interface_guide/plugins.md) for details.
 
 === "Dynamic DNS"
 
-    Dynamic DNS (DDNS) automatically detects and updates the IP address associated with a domain in real-time. It maps a domain name to your router's dynamic public IP address, so you can access your network remotely without a static IP address. 
-    
-    To set up dynamic DNS, refer to [Dynamic DNS](../../interface_guide/ddns.md). 
+    Dynamic DNS (DDNS) automatically detects and updates the IP address associated with a domain in real-time. It maps a domain name to your router's dynamic public IP address, so you can access your network remotely without a static IP address. See [Dynamic DNS](../../interface_guide/ddns.md) for details.
 
 === "GoodCloud"
 
-    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} cloud management service provide an easy and simple way to remotely access and manage GL.iNet routers. 
-    
-    To set up GoodCloud, refer to [GoodCloud](../../interface_guide/cloud.md).
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} cloud management service provide an easy and simple way to remotely access and manage GL.iNet routers. See [GoodCloud](../../interface_guide/cloud.md) for details.
 
 ## Network {#network}
 
@@ -164,13 +158,11 @@ On the left side of the web Admin Panel, go to **APPLICATIONS**.
     * Open Ports: Monitor and control which ports on your router are open, helping to prevent unauthorized access and potential security threats.
     * DMZ (Demilitarized Zone): Expose one device to the Internet by forwarding all inbound traffic to it.
 
-    To set up firewall-related settings, refer to [Firewall](../../interface_guide/firewall.md).
+    See [Firewall](../../interface_guide/firewall.md) for details.
 
 === "Multi-WAN"
 
-    Multi-WAN is a networking feature that allows you to set up your router with multiple internet connections (e.g., cellular, repeater, and ethernet) at the same time. If your current internet connection fails, the router will automatically switch to another internet connection. This ensures smooth and uninterrupted internet access. 
-
-    To set up multi-WAN, refer to [Multi-WAN](../../interface_guide/multi-wan.md). 
+    Multi-WAN is a networking feature that allows you to set up your router with multiple internet connections (e.g., cellular, repeater, and ethernet) at the same time. If your current internet connection fails, the router will automatically switch to another internet connection. This ensures smooth and uninterrupted internet access. See [Multi-WAN](../../interface_guide/multi-wan.md) for details.
 
 === "LAN"
 
@@ -181,9 +173,9 @@ On the left side of the web Admin Panel, go to **APPLICATIONS**.
     * DHCP: Enable or configure the Dynamic Host Configuration Protocol, which automatically assigns IP addresses to devices on your network.
     * Address Reservation: Reserve specific IP addresses for particular devices, ensuring they always receive the same IP address from the DHCP server.
 
-    To set up LAN, refer to [LAN](../../interface_guide/lan.md). 
+    See [LAN](../../interface_guide/lan.md) for details.
 
----
+<br>
 
 === "DNS"
 
@@ -193,9 +185,7 @@ On the left side of the web Admin Panel, go to **APPLICATIONS**.
     * Manual DNS: Manually set DNS servers of your choice, allowing for customized control over DNS queries and potentially faster resolution times.
     * DNS Proxy: Enable DNS proxy to route DNS requests from your devices through a specified DNS server, providing an additional layer of control over DNS traffic.
 
-    These settings allow you to optimize your network's DNS performance and security according to your specific needs.
-
-    To set up DNS, refer to [DNS](../../interface_guide/dns.md).
+    These settings allow you to optimize your network's DNS performance and security according to your specific needs. See [DNS](../../interface_guide/dns.md) for details.
 
 === "Network Mode"
 
@@ -206,7 +196,7 @@ On the left side of the web Admin Panel, go to **APPLICATIONS**.
     * Extender: Work as a range extender, boosting the signal of your existing wireless network to cover a larger area and eliminate dead zones.
     * WDS (Wireless Distribution System): Similar to Extender, please choose WDS if your main router supports WDS mode.
 
-    To set up network mode, refer to [Network Mode](../../interface_guide/network_mode.md).
+    See [Network Mode](../../interface_guide/network_mode.md) for details.
 
 === "IPv6"
 
@@ -217,11 +207,9 @@ On the left side of the web Admin Panel, go to **APPLICATIONS**.
     * NAT6: Utilize Network Address Translation for IPv6 (NAT6) to translate between internal and external IPv6 addresses, similar to how NAT works for IPv4.
     * Static IPv6: Manually configure a static IPv6 address for your router, providing a fixed address for consistent connectivity and easier management of network services.
 
-    These modes provide flexible IPv6 configuration options to suit different network environments.
+    These modes provide flexible IPv6 configuration options to suit different network environments. See [IPv6](../../interface_guide/ipv6.md) for details.
 
-    To set up IPv6, refer to [IPv6](../../interface_guide/ipv6.md).
-
----
+<br>
 
 === "MAC Address"
 
@@ -231,23 +219,17 @@ On the left side of the web Admin Panel, go to **APPLICATIONS**.
     * Clone: Clone the MAC address of a specific client device. This is particularly useful in scenarios where network access is restricted to certain devices.
     * Manual: Manually specify a custom MAC address for your router. Additionally, you can use the Random button to generate a random MAC address, providing flexibility and enhanced privacy.
 
-    These features enable you to manage your router's MAC addresses effectively, ensuring compatibility and flexibility within various network environments.
-
-    To manage MAC address, refer to [MAC Address](../../interface_guide/mac_address.md).
+    These features enable you to manage your router's MAC addresses effectively, ensuring compatibility and flexibility within various network environments. See [MAC Address](../../interface_guide/mac_address.md) for details.
 
 === "Drop-in Gateway"
 
-    Drop-in Gateway extends the functionality of your main router with features it may not have, including AdGuard Home, encrypted DNS, and VPN. 
-    
-    To set up Drop-in Gateway, refer to [How to set up Drop-in Gateway](../../tutorials/how_to_set_up_drop_in_gateway.md).
+    Drop-in Gateway extends the functionality of your main router with features it may not have, including AdGuard Home, encrypted DNS, and VPN. See [Drop-in Gateway](../../interface_guide/drop-in_gateway.md) for details.
 
 === "IGMP Snooping"
 
     The IGMP Snooping page allows you to configure settings that optimize multicast traffic management within your network. IGMP Snooping listens to and extracts information from IGMP protocol packets, establishing and maintaining Layer 2 multicast forwarding tables. This ensures that multicast group data is forwarded only to hosts that have joined the multicast group, preventing unwanted multicast traffic from reaching other hosts.
 
-    These settings help optimize network performance and efficiency, particularly in environments with significant multicast traffic, such as streaming video or online gaming.
-
-    To set up IGMP snooping, refer to [IGMP Snooping](../../interface_guide/igmp_snooping.md).
+    These settings help optimize network performance and efficiency, particularly in environments with significant multicast traffic, such as streaming video or online gaming. See [IGMP Snooping](../../interface_guide/igmp_snooping.md) for details.
 
 ## System {#system}
 
@@ -263,9 +245,7 @@ On the left side of the web Admin Panel, go to **SYSTEM**.
     * LED Control: Toggle the router's LED lights on or off, allowing for customization of the device's visual indicators.
     * System Info: Access detailed information about your router's system, including firmware version, uptime, and network status.
     
-    These features provide essential insights and controls, helping you to effectively manage and monitor your router's operation.
-
-    Please refer to [Overview](../../interface_guide/system_overview.md) for detailed instructions.
+    These features provide essential insights and controls, helping you to effectively manage and monitor your router's operation. See [Overview](../../interface_guide/system_overview.md) for details.
 
 === "Upgrade"
 
@@ -274,9 +254,7 @@ On the left side of the web Admin Panel, go to **SYSTEM**.
     * Online Upgrade: Automatically check for the latest firmware version from the manufacturer's server. You can install the latest one if available online.
     * Local Upgrade: Manually upload a firmware file from your computer to update the router, providing control over the upgrade version and timing.
 
-    These options allow you to keep your router up-to-date with the latest improvements and fixes.
-
-    Please refer to [Upgrade](../../interface_guide/upgrade.md) for detailed instructions.
+    These options allow you to keep your router up-to-date with the latest improvements and fixes. See [Upgrade](../../interface_guide/upgrade.md) for details.
 
 === "Scheduled Tasks"
 
@@ -286,31 +264,23 @@ On the left side of the web Admin Panel, go to **SYSTEM**.
     * Schedule Reboot: Configure your router to reboot automatically at specified intervals, helping to maintain optimal performance and stability.
     * 2.4GHz Wi-Fi Status Schedule: Set a schedule to control the 2.4GHz Wi-Fi band, allowing for better management of network availability and power consumption.
     
-    These scheduling options provide you with greater control over your router's operations, ensuring it meets your specific needs and preferences.
+    These scheduling options provide you with greater control over your router's operations, ensuring it meets your specific needs and preferences. See [Scheduled Tasks](../../interface_guide/scheduled_tasks.md) for details.
 
-    Please refer to [Scheduled Tasks](../../interface_guide/scheduled_tasks.md) for detailed instructions.
-
----
+<br>
 
 === "Admin Password"
 
-    The Admin Password page allows you to set or change the password for your router's administrative interface, ensuring that only authorized users can access and modify the router's settings. This password is crucial for maintaining the security and integrity of your network, protecting against unauthorized access and configuration changes.
-
-    Please refer to [Admin Password](../../interface_guide/admin_password.md) for detailed instructions.
+    The Admin Password page allows you to set or change the password for your router's administrative interface, ensuring that only authorized users can access and modify the router's settings. This password is crucial for maintaining the security and integrity of your network, protecting against unauthorized access and configuration changes. See [Admin Password](../../interface_guide/admin_password.md) for details.
 
 === "Time Zone"
 
-    The Time Zone page allows you to set the correct time zone for your router, ensuring that all scheduled tasks, logs, and system events are accurately timestamped according to your local time. This setting is crucial for maintaining precise records and for the proper execution of time-based configurations.
-
-    Please refer to [Time Zone](../../interface_guide/time_zone.md) for detailed instructions.
+    The Time Zone page allows you to set the correct time zone for your router, ensuring that all scheduled tasks, logs, and system events are accurately timestamped according to your local time. This setting is crucial for maintaining precise records and for the proper execution of time-based configurations. See [Time Zone](../../interface_guide/time_zone.md) for details.
 
 === "Toggle Button Settings"
 
-    The Toggle Button Settings page allows you to configure the physical toggle button on your router, enabling you to assign specific functions to the button for quick access and control. This feature provides convenient shortcuts for common tasks and settings, enhancing the user experience and simplifying router management.
+    The Toggle Button Settings page allows you to configure the physical toggle button on your router, enabling you to assign specific functions to the button for quick access and control. This feature provides convenient shortcuts for common tasks and settings, enhancing the user experience and simplifying router management. See [Toggle Button Settings](../../interface_guide/toggle_button_settings.md) for details.
 
-    Please refer to [Toggle Button Settings](../../interface_guide/toggle_button_settings.md) for detailed instructions.
-
----
+<br>
 
 === "Log"
 
@@ -322,18 +292,12 @@ On the left side of the web Admin Panel, go to **SYSTEM**.
     * Cloud Log: Logs of interactions and activities related to GoodCloud services integrated with the router.
     * Nginx Log: Logs from the Nginx web server, if used by the router, detailing web traffic and server operations.
     
-    Additionally, the page features an Export Log button, allowing you to export all collected logs for technical support analysis. This function is invaluable for diagnosing complex issues and obtaining professional assistance.
-
-    Please refer to [Log](../../interface_guide/log.md) for detailed instructions.
+    Additionally, the page features an Export Log button, allowing you to export all collected logs for technical support analysis. This function is invaluable for diagnosing complex issues and obtaining professional assistance. See [Log](../../interface_guide/log.md) for details.
 
 === "Reset Firmware"
 
-    The Reset Firmware page allows you to reset your router's current firmware version to its default settings, erasing all custom configurations. This process will restore the router to the default settings of the currently installed firmware version. This can be useful for troubleshooting persistent issues or starting fresh with the current firmware's default configuration.
-
-    Please refer to [Reset Firmware](../../interface_guide/reset_firmware.md) for detailed instructions.
+    The Reset Firmware page allows you to reset your router's current firmware version to its default settings, erasing all custom configurations. This process will restore the router to the default settings of the currently installed firmware version. This can be useful for troubleshooting persistent issues or starting fresh with the current firmware's default configuration. See [Reset Firmware](../../interface_guide/reset_firmware.md) for details.
 
 === "Advanced Settings"
 
-    The Advanced Settings page provides access to advanced configuration options through the OpenWrt LuCI interface, allowing experienced users to fine-tune their router's settings and functionalities beyond the basic interface options. This includes detailed network configurations, firewall settings, and other advanced system customizations.
-
-    Please refer to [Advanced Settings](../../interface_guide/advanced_settings.md) for detailed instructions.
+    The Advanced Settings page provides access to advanced configuration options through the OpenWrt LuCI interface, allowing experienced users to fine-tune their router's settings and functionalities beyond the basic interface options. This includes detailed network configurations, firewall settings, and other advanced system customizations. See [Advanced Settings](../../interface_guide/advanced_settings.md) for details.

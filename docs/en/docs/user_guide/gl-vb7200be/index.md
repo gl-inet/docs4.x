@@ -204,7 +204,7 @@ This page lets you configure MLO Wi-Fi, Main Network, Guest Network, and IoT Net
 
 On the left side of the web Admin Panel, go to **MESH**.
 
-Mesh is a feature based on the Wi-Fi EasyMesh™ standard that extends whole-home Wi-Fi coverage and enables seamless roaming. The two Nodes included in the Velica 7 Mesh System are factory-paired with the Hub and join automatically during [Mesh System setup](#set-up-the-mesh-system). For general information about managing nodes, see [Mesh](../../interface_guide/mesh.md#manage-nodes).
+Mesh is a feature based on the Wi-Fi EasyMesh™ standard that extends whole-home Wi-Fi coverage and enables seamless roaming. The two Nodes included in the Velica 7 Mesh System are factory-paired with the Hub and join automatically during [Mesh System setup](#set-up-the-mesh-system). For general information about managing nodes, see [Mesh](../../interface_guide/mesh.md#manage-nodes) for details.
 
 ## Clients {#clients}
 
@@ -232,21 +232,32 @@ On the left side of the web Admin Panel, go to **CLOUD SERVICES**.
 
 On the left side of the web Admin Panel, go to **VPN**.
 
-A VPN (virtual private network) creates a secure, encrypted tunnel between your device and the VPN server. It provides an added layer of privacy and security (VPN client) and allows you to access a remote network (VPN server). Velica 7 Mesh Hub supports OpenVPN and WireGuard protocols.
+A VPN (virtual private network) creates a secure, encrypted tunnel between your device and the VPN server. It provides an additional layer of privacy and security for the VPN client, and allows you to access a remote network on the VPN server side.
 
-=== "OpenVPN" 
+Click the following tabs to learn VPN features on GL.iNet routers.
+
+=== "VPN Dashboard"
+
+    The VPN Dashboard displays VPN connection details, such as routing rules, connected server, traffic statistics, client virtual IP, and connection log, and allows users to configure advanced settings such as the VPN Kill Switch, IP Masquerading, and MTU. See [VPN Dashboard](../../interface_guide/vpn_dashboard.md) for details.
+
+=== "VPN Client Profile"
+
+    The VPN Client Profile page provides a more streamlined management for VPN client connection. It allows you to log in to some integrated VPN services and download their profiles easily for VPN connection, or manually upload your configuration files exported from other VPN provider's website. See [VPN Client Profile](../../interface_guide/vpn_client_profile.md) for details.
+
+    - To set your router as an OpenVPN client, see [OpenVPN Client](../../interface_guide/openvpn_client.md).
+    - To set your router as a WireGuard client, see [WireGuard Client](../../interface_guide/wireguard_client.md).
+
+=== "OpenVPN Server" 
+
+    OpenVPN is an open-source VPN protocol that uses virtual private network techniques to establish secure site-to-site or point-to-point connections.
     
-    Velica 7 Mesh Hub (and other GL.iNet routers) support the OpenVPN protocol which offers strong security. To set up OpenVPN, follow these tutorials:
+    Velica 7 Mesh Hub (and other GL.iNet routers) support the OpenVPN protocol and can be set as an OpenVPN server. See [OpenVPN Server](../../interface_guide/openvpn_server.md) for details.
 
-    * [How to set up an OpenVPN client](../../interface_guide/openvpn_client.md)
-    * [How to set up an OpenVPN server](../../interface_guide/openvpn_server.md)
-
-=== "WireGuard"
-
-    Velica 7 Mesh Hub (and other GL.iNet routers) support the WireGuard protocol which offers great speeds and convenience. To set up WireGuard, follow these tutorials:
-
-    * [How to set up a WireGuard client](../../interface_guide/wireguard_client.md)
-    * [How to set up a WireGuard server](../../interface_guide/wireguard_server.md)
+=== "WireGuard Server"
+    
+    WireGuard® is an extremely simple yet fast and modern VPN that utilizes state-of-the-art cryptography. It aims to be faster, simpler, leaner, and more useful than IPSec, while avoiding the massive headache.
+    
+    Velica 7 Mesh Hub (and other GL.iNet routers) support the WireGuard protocol and can be set as a WireGuard server. See [WireGuard Server](../../interface_guide/wireguard_server.md) for details.
 
 ## Network {#network}
 

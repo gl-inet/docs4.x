@@ -62,7 +62,7 @@ Check that the connected devices can access the network. If the HaLow link is we
 
 *Wi-Fi HaLow range can reach up to 1 km (0.6 miles), depending on obstacles, interference, and the installation environment.*
 
-## Use Case 1. Using a single unit to extend coverage {#use-case-1-using-a-single-unit-to-extend-coverage}
+## Using a single unit to extend coverage {#using-a-single-unit-to-extend-coverage}
 
 If your existing main router does not support Sub-1 GHz Wi-Fi, its range may be too limited to reach distant IoT devices. Add a HaLowLink 2 router to extend coverage over long distances with its Sub-1 GHz (HaLow) radio, which reaches up to 1 km (0.6 miles), keeping remote cameras, sensors, and other smart devices connected.
 
@@ -70,7 +70,7 @@ If your existing main router does not support Sub-1 GHz Wi-Fi, its range may be 
 
 As shown above, **HaLowLink 2** `192.168.20.0/24` connects to a main router **GL-BE9300 Flint 3** `192.168.8.0/24` in the upstream through an Ethernet cable or Wi-Fi (i.e., set it as a repeater). As a result, devices such as cameras and sensors can still connect to Wi-Fi either over 2.4 GHz or Sub-1 GHz, even if they are located far away.
 
-## Use Case 2. Using two units for further distance {#use-case-2-using-two-units-for-further-distance}
+## Using two units for further distance {#using-two-units-for-further-distance}
 
 If your cameras, sensors, and other IoT devices are located too far from your main property, you can deploy a pair of HaLowLink 2 units. The Main unit connects to the Internet via Ethernet, while the Remote unit links back over a long-range Sub-1 GHz (HaLow) Wi-Fi connection—up to 1 km*—and provides 2.4 GHz Wi-Fi for the remote site.
 
@@ -184,17 +184,20 @@ On the left side of the web Admin Panel, go to **CLOUD SERVICES**.
 
 On the left side of the web Admin Panel, go to **VPN**.
 
-A VPN (virtual private network) creates a secure, encrypted traffic tunnel between your device and the VPN server. It provides an additional layer of privacy and security for VPN client, and allows you to access a remote network on the VPN server side.
+A VPN (virtual private network) creates a secure, encrypted tunnel between your device and the VPN server. It provides an additional layer of privacy and security for the VPN client, and allows you to access a remote network on the VPN server side.
 
 Click the following tabs to learn VPN features on GL.iNet routers.
 
 === "VPN Dashboard"
 
-    The VPN dashboard displays VPN connection details, such as routing rules, connected server, traffic statistics, client virtual IP, and connection log, and allows users to configure advanced settings such as the VPN Kill Switch, IP Masquerading, and MTU. See [VPN Dashboard](../../interface_guide/vpn_dashboard.md) for details.
+    The VPN Dashboard displays VPN connection details, such as routing rules, connected server, traffic statistics, client virtual IP, and connection log, and allows users to configure advanced settings such as the VPN Kill Switch, IP Masquerading, and MTU. See [VPN Dashboard](../../interface_guide/vpn_dashboard.md) for details.
 
 === "VPN Client Profile"
 
     The VPN Client Profile page provides a more streamlined management for VPN client connection. It allows you to log in to some integrated VPN services and download their profiles easily for VPN connection, or manually upload your configuration files exported from other VPN provider's website. See [VPN Client Profile](../../interface_guide/vpn_client_profile.md) for details.
+
+    - To set your router as an OpenVPN client, see [OpenVPN Client](../../interface_guide/openvpn_client.md).
+    - To set your router as a WireGuard client, see [WireGuard Client](../../interface_guide/wireguard_client.md).
 
 === "OpenVPN Server" 
 
@@ -228,7 +231,7 @@ On the left side of the web Admin Panel, go to **NETWORK**.
 
     The DNS page allows you to set custom DNS servers, enable DNS rebinding attack protection, override the DNS settings of all clients, and allow custom DNS to override VPN DNS. You can use DNS servers automatically obtained from upstream devices or manually specify custom DNS servers. See [DNS](../../interface_guide/dns.md) for details.
 
----
+<br>
 
 === "IPv6"
 
@@ -326,7 +329,7 @@ On the left side of the web Admin Panel, go to **SYSTEM**.
     
     These scheduling options provide you with greater control over your router's operations, ensuring it meets your specific needs and preferences. See [Scheduled Tasks](../../interface_guide/scheduled_tasks.md) for details.
 
----
+<br>
 
 === "Time Zone"
 

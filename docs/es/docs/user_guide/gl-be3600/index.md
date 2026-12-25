@@ -122,17 +122,27 @@ Configure su Slate 7 con uno de los métodos de conexión a Internet compatibles
 
 ---
 
-A continuación se ofrece una visión general de las funciones del panel de administración web de Slate 7.
+Las siguientes secciones describen cada menú de la barra de navegación izquierda del panel de administración web de Slate 7.
+
+## Internet {#internet}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **INTERNET**.
+
+Esta página muestra el estado de la conexión a Internet del router, el estado de Wi-Fi y el número de dispositivos conectados. También permite configurar hasta cuatro métodos de acceso a Internet: Ethernet, Repeater, Tethering y Cellular, según el modelo de router. Puede utilizar Setup Wizard para guiarle en la configuración del acceso a Internet.
+
+Para configurar Internet, consulte [Internet](../../interface_guide/internet.md).
 
 ## Wireless {#wireless}
 
-La página Wireless le permite configurar ajustes para las redes Wi-Fi de 5 GHz y 2,4 GHz, incluyendo activar el Wi-Fi, ajustar la potencia TX, definir el nombre de la red Wi-Fi (SSID), activar el BSSID aleatorio, seleccionar el modo de seguridad Wi-Fi y la contraseña, configurar la visibilidad del SSID y elegir el modo Wi-Fi, el ancho de banda y el canal.
+En el menú lateral izquierdo del panel de administración web, vaya a **WIRELESS**.
 
-Además, Slate 7 es compatible con MLO Wi-Fi, es decir, Multi-Link Operation, que combina varias redes inalámbricas simultáneamente para lograr mayor ancho de banda y conexiones más fiables.
+La página Wireless permite configurar MLO Wi-Fi, Main Network, Guest Network e IoT Network. Seleccione tanto 2.4 GHz como 5 GHz al crear una red MLO Wi-Fi. Para las redes Main, Guest e IoT, puede configurar cada banda por separado.
 
 Para configurar Wireless, consulte [Wireless](../../interface_guide/wireless.md).
 
 ## Mesh {#mesh}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **MESH**.
 
 Mesh es una función basada en el estándar Wi-Fi EasyMesh™ que amplía la cobertura Wi-Fi de todo el hogar y permite una itinerancia fluida. Si tiene varios routers GL.iNet, configure uno como router principal y los demás como nodos mesh para desplazarse por su hogar sin interrupciones en la conexión Wi-Fi.
 
@@ -140,11 +150,15 @@ Para configurar Mesh, consulte [Mesh](../../interface_guide/mesh.md).
 
 ## Clients {#clients}
 
+En el menú lateral izquierdo del panel de administración web, vaya a **CLIENTS**.
+
 La página Clients muestra información sobre los dispositivos conectados. Para cada cliente, se muestra el nombre, las direcciones IP y MAC, las velocidades de descarga y subida, el tráfico total y la posibilidad de bloquear el cliente o realizar otras acciones.
 
 Para configurar Clients, consulte [Clients](../../interface_guide/clients.md).
 
 ## Servicios en la nube {#cloud-services}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **CLOUD SERVICES**.
 
 === "GL.iNet Account"
 
@@ -166,6 +180,8 @@ Para configurar Clients, consulte [Clients](../../interface_guide/clients.md).
 
 ## VPN {#vpn}
 
+En el menú lateral izquierdo del panel de administración web, vaya a **VPN**.
+
 Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositivo y el servidor VPN. Proporciona una capa adicional de privacidad y seguridad (cliente VPN) y le permite acceder a una red remota (servidor VPN). Slate 7 es compatible con OpenVPN y WireGuard.
 
 === "OpenVPN"
@@ -184,6 +200,8 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
 
 ## Network {#network}
 
+En el menú lateral izquierdo del panel de administración web, vaya a **NETWORK**.
+
 === "Multi-WAN"
 
     Multi-WAN es una función de red que le permite configurar el router con varias conexiones a Internet, por ejemplo cellular, repeater y ethernet, al mismo tiempo. Si falla la conexión a Internet actual, el router cambiará automáticamente a otra conexión. Esto garantiza un acceso a Internet fluido e ininterrumpido.
@@ -198,7 +216,7 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
 
 === "Ethernet Port"
 
-    La página Ethernet Port le permite configurar los puertos WAN y LAN, establecer la interfaz WAN/LAN en Ethernet, especificar el modo MAC y la dirección MAC de la interfaz WAN, y mostrar la velocidad negociada del puerto de red.
+    La página Ethernet Port permite consultar el estado de conexión de cada puerto, gestionar las funciones de los puertos Ethernet (WAN/LAN) y ver detalles como la dirección MAC y la velocidad negociada. También puede asignar puertos físicos a cualquiera de las subredes que haya creado.
 
     Para gestionar los puertos Ethernet, consulte [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
 
@@ -247,6 +265,8 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
 
 ## Control de flujo {#flow-control}
 
+En el menú lateral izquierdo del panel de administración web, vaya a **FLOW CONTROL**.
+
 === "DPI Engine"
 
     DPI, Deep Packet Inspection, es una capacidad central de la gestión inteligente de redes. Puede superar la limitación de los routers tradicionales, que solo identifican direcciones de origen o destino, analizar en profundidad la carga útil de los paquetes de datos e identificar con precisión las aplicaciones y sitios web a los que accede el usuario mediante la comparación con bibliotecas de firmas, lo que permite una clasificación y un control del tráfico más detallados.
@@ -283,11 +303,13 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
 
 === "Parental Control"
 
-    Parental Control está diseñado para ayudarle a administrar y controlar los dispositivos de sus hijos. Incluye limitar el tiempo de pantalla y restringir el acceso a determinados contenidos.
+    Parental Control está diseñado para ayudarle a gestionar la actividad en línea de sus hijos mediante horarios flexibles y restricciones de contenido. Puede bloquear aplicaciones y sitios web inapropiados con un solo clic o introducir dominios manualmente según sea necesario.
 
     Para configurar el control parental, consulte [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Seguridad {#security}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **SECURITY**.
 
 === "Port Forwarding"
 
@@ -318,6 +340,8 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
     Para configurar los ajustes NAT, consulte [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Aplicaciones {#applications}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -364,6 +388,8 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
     Para obtener más información, consulte [Tor](../../interface_guide/tor.md).
 
 ## System {#system}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **SYSTEM**.
 
 === "Overview"
 

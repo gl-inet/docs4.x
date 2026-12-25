@@ -27,7 +27,7 @@
 2. cfg 設定ファイルをダウンロードし、バッファーサイズを調整します。
 
     ```
-    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/4G_5G_2.cfg
+    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/Qaul_default.cfg
     ```
 
     ```
@@ -37,7 +37,7 @@
 3. 次のコマンドを実行して、モデムログの取得を開始します。`/tmp/mountd/disk1_part1` は、USBメモリーの実際のマウントパスに置き換えてください。
 
     ```
-    diag_mdlog -u -i -f /etc/4G_5G_2.cfg -o /tmp/mountd/disk1_part1/diag_$(date +%Y%m%d%H%M) &
+    diag_mdlog -u -i -f /etc/Qaul_default.cfg -o /tmp/mountd/disk1_part1/diag_$(date +%Y%m%d%H%M) &
     ```
 
 4. モデムを再起動します。`<sim_slot>` は、現在有効なSIMカードスロットの番号（`1` または `2`）に置き換えてください。

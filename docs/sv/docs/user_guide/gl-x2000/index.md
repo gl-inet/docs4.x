@@ -127,9 +127,19 @@ Konfigurera Spitz Plus med någon av de internetanslutningsmetoder som stöds: C
 
 ---
 
-Nedan finns en översikt över funktionerna i webbadministrationspanelen för Spitz Plus.
+Följande avsnitt beskriver varje meny i navigeringsfältet till vänster i webbadministrationspanelen för Spitz Plus.
+
+## Internet {#internet}
+
+Gå till **INTERNET** till vänster i webbadministrationspanelen.
+
+Den här sidan visar routerns internetanslutningsstatus, Wi-Fi-status och antalet anslutna enheter. Du kan också konfigurera upp till fyra metoder för internetåtkomst: Ethernet, Repeater, Tethering och Cellular, beroende på routermodell. Du kan använda Setup Wizard för att få hjälp med att konfigurera internetåtkomsten.
+
+Läs [Internet](../../interface_guide/internet.md).
 
 ## Wireless {#wireless}
+
+Gå till **WIRELESS** till vänster i webbadministrationspanelen.
 
 På sidan Wireless kan du konfigurera inställningarna för Wi-Fi-nätverk på både 5 GHz och 2.4 GHz. Du kan bland annat aktivera eller inaktivera Wi-Fi, ange sändningseffekt, Wi-Fi-namn (SSID) och Wi-Fi-lösenord, aktivera eller inaktivera slumpmässig BSSID, välja Wi-Fi-säkerhetsläge, konfigurera SSID-synlighet samt välja Wi-Fi-läge, bandbredd och kanal.
 
@@ -137,11 +147,15 @@ Mer information finns i [Wireless](../../interface_guide/wireless_v4.8.md).
 
 ## Clients {#clients}
 
+Gå till **CLIENTS** till vänster i webbadministrationspanelen.
+
 På sidan Clients visas information om anslutna enheter. För varje klient visas enhetsnamn, anslutningstyp (Ethernet eller Wi-Fi), IP- och MAC-adresser, nedladdnings- och uppladdningshastighet samt total trafik. Du kan även reservera en IP-adress, blockera klienten eller utföra andra åtgärder.
 
 Information om hur du konfigurerar Clients finns i [Clients](../../interface_guide/clients.md).
 
 ## Molntjänster {#cloud-services}
+
+Gå till **CLOUD SERVICES** till vänster i webbadministrationspanelen.
 
 === "GoodCloud"
 
@@ -158,6 +172,8 @@ Information om hur du konfigurerar Clients finns i [Clients](../../interface_gui
     **Obs!** Uppgradera Spitz Plus till firmware v4.8 eller senare för att använda AstroWarp.
 
 ## VPN {#vpn}
+
+Gå till **VPN** till vänster i webbadministrationspanelen.
 
 Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindelse mellan din enhet och VPN-servern. Det ger ett extra lager av integritet och säkerhet (VPN-klient) och låter dig få åtkomst till ett fjärrnätverk (VPN-server). Spitz Plus stöder OpenVPN och WireGuard.
 
@@ -176,6 +192,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     * [Konfigurera en WireGuard-server](../../interface_guide/wireguard_server.md)
 
 ## Program {#applications}
+
+Gå till **APPLICATIONS** till vänster i webbadministrationspanelen.
 
 === "Plug-ins"
 
@@ -224,6 +242,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     <iframe width="560" height="315" src="https://www.youtube.com/embed/hyHh8pAxgVw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Network {#network}
+
+Gå till **NETWORK** till vänster i webbadministrationspanelen.
 
 === "Port forwarding"
 
@@ -299,6 +319,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     Information om hur du konfigurerar NAT-inställningar finns i [NAT Settings](../../interface_guide/nat_settings.md).
 
 ## System {#system}
+
+Gå till **SYSTEM** till vänster i webbadministrationspanelen.
 
 === "Overview"
 

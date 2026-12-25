@@ -102,7 +102,19 @@ Configureer je Flint 2 met een van de ondersteunde methoden voor internetverbind
 
 ---
 
+De volgende gedeelten beschrijven elk menu in de linkernavigatiebalk van het webbeheerpaneel van Flint 2.
+
+## Internet {#internet}
+
+Ga links in het webbeheerpaneel naar **INTERNET**.
+
+Deze pagina toont de status van de internetverbinding van je router, de Wi-Fi-status en het aantal verbonden apparaten. Je kunt ook maximaal vier methoden voor internettoegang configureren: Ethernet, Repeater, Tethering en Cellular, afhankelijk van je routermodel. Je kunt de Setup Wizard gebruiken om je te begeleiden bij het instellen van internettoegang.
+
+Raadpleeg [Internet](../../interface_guide/internet.md).
+
 ## DNS {#dns}
+
+Ga links in het webbeheerpaneel naar **DNS**.
 
 De DNS-instellingen van je router bepalen hoe domeinnamen worden omgezet in IP-adressen. Op deze pagina kun je de DNS-servers gebruiken die automatisch van upstream-apparaten worden verkregen, of aangepaste servers instellen. Je kunt ook DNS-opties configureren en statische hostregels bewerken.
 
@@ -110,11 +122,15 @@ Raadpleeg [DNS](../../interface_guide/dns_v4.11.md) voor meer informatie.
 
 ## Wireless {#wireless}
 
-Op de pagina Wireless kun je instellingen voor zowel het 5 GHz- als het 2.4 GHz-Wi-Fi-netwerk configureren. Je kunt Wi-Fi in- of uitschakelen, het TX-vermogen instellen, de Wi-Fi-naam (SSID) opgeven, een willekeurige BSSID in- of uitschakelen, de Wi-Fi-beveiligingsmodus selecteren, het Wi-Fi-wachtwoord instellen, de zichtbaarheid van de SSID configureren en de Wi-Fi-modus, bandbreedte en het kanaal kiezen.
+Ga links in het webbeheerpaneel naar **WIRELESS**.
+
+Op de pagina Wireless kun je de Wi-Fi-netwerken van Flint 2 configureren, waaronder Main Network, Guest Network en IoT Network. Elk netwerk ondersteunt de 2.4 GHz- en 5 GHz-band, die je afzonderlijk kunt configureren.
 
 Raadpleeg [Wireless](../../interface_guide/wireless.md) om Wireless in te stellen.
 
 ## Mesh {#mesh}
+
+Ga links in het webbeheerpaneel naar **MESH**.
 
 Mesh is een functie op basis van de Wi-Fi EasyMesh™-standaard die de Wi-Fi-dekking in het hele huis uitbreidt en naadloos roamen mogelijk maakt. Als je meerdere GL.iNet-routers hebt, stel je er één in als hoofdrouter en de overige als mesh-nodes voor naadloos Wi-Fi-roamen in huis.
 
@@ -122,11 +138,15 @@ Raadpleeg [Mesh](../../interface_guide/mesh.md) voor meer informatie.
 
 ## Clients {#clients}
 
+Ga links in het webbeheerpaneel naar **CLIENTS**.
+
 De pagina Clients toont informatie over verbonden apparaten. Voor elke client worden de apparaatnaam, het verbindingstype (via Ethernet of Wi-Fi), de IP- en MAC-adressen, de download- en uploadsnelheid en het totale verkeer weergegeven. Je kunt ook een IP-adres reserveren, de client blokkeren en andere handelingen uitvoeren.
 
 Raadpleeg [Clients](../../interface_guide/clients.md) om Clients in te stellen.
 
 ## Clouddiensten {#cloud-services}
+
+Ga links in het webbeheerpaneel naar **CLOUD SERVICES**.
 
 === "GL.iNet Account"
 
@@ -142,11 +162,15 @@ Raadpleeg [Clients](../../interface_guide/clients.md) om Clients in te stellen.
 
 === "GoodPAS"
 
-    GoodPAS is een geavanceerde netwerkfunctie voor naadloze externe toegang en apparaatbeheer. GoodPAS is speciaal ontwikkeld voor integratie met GL.iNet-routers en gebruikt het AmneziaWG-protocol met ingebouwde verkeersobfuscatie voor veilige en stabiele verbindingen. Met GoodPAS heb je op afstand toegang tot je thuisnetwerk. Wanneer je thuisrouter als GoodPAS exit node werkt, gebruikt internetverkeer dat via GoodPAS wordt verzonden het openbare WAN-IP-adres van die router.
+    GoodPAS is een geavanceerde netwerkfunctie voor naadloze externe toegang en apparaatbeheer. De ingebouwde GoodPAS-functie op GL.iNet-routers gebruikt het AmneziaWG-protocol met ingebouwde verkeersobfuscatie voor veilige en stabiele verbindingen.
 
-    Raadpleeg [GoodPAS](../../interface_guide/goodpas.md) om GoodPAS in te stellen.
+    GoodPAS brengt veilige verbindingen tot stand tussen een Main Node en een of meer Client Nodes. Hiermee kan Flint 2 als Main Node in je thuisnetwerk werken. Verbonden Client Nodes kunnen op afstand toegang krijgen tot je thuisnetwerk en internetverkeer via dat netwerk routeren.
+
+    Raadpleeg [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
 ## VPN {#vpn}
+
+Ga links in het webbeheerpaneel naar **VPN**.
 
 Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding voor verkeer tussen je apparaat en de VPN-server. Een VPN biedt extra privacy en beveiliging via een VPN-client en geeft je via een VPN-server toegang tot een extern netwerk. Flint 2 en andere GL.iNet-routers ondersteunen OpenVPN en WireGuard.
 
@@ -166,6 +190,8 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
 
 ## Netwerk {#network}
 
+Ga links in het webbeheerpaneel naar **NETWORK**.
+
 === "Multi-WAN"
 
     Multi-WAN is een netwerkfunctie waarmee je op je router meerdere internetverbindingen tegelijk kunt instellen, zoals Cellular, Repeater en Ethernet. Als de huidige internetverbinding uitvalt, schakelt de router automatisch over naar een andere internetverbinding. Dit zorgt voor soepele en ononderbroken internettoegang.
@@ -176,9 +202,11 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
 
     De LAN-pagina biedt centraal beheer en centrale configuratie van het hoofdnetwerk, gastnetwerk, IoT-netwerk en aangepaste VLAN-netwerken. Je kunt meerdere subnetten maken en beheren om verschillende soorten apparaten of verkeer van elkaar te isoleren.
 
+    Raadpleeg [LAN](../../interface_guide/lan_4.11.md).
+
 === "Ethernet Port"
 
-    Op de pagina Ethernet Port kun je de WAN- en LAN-poorten configureren, de WAN/LAN-interface op Ethernet instellen, de MAC-modus en het MAC-adres voor de WAN-interface opgeven en de onderhandelde snelheid van de netwerkpoort weergeven.
+    Op de pagina Ethernet Port kun je de verbindingsstatus van elke poort bekijken, Ethernet-poortrollen (WAN/LAN) beheren en details zoals het MAC-adres en de onderhandelde snelheid bekijken. Je kunt ook fysieke poorten toewijzen aan subnetten die je hebt gemaakt.
 
     Raadpleeg [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md) om de Ethernet-poort in te stellen.
 
@@ -219,6 +247,8 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
 
 ## Flow Control {#flow-control}
 
+Ga links in het webbeheerpaneel naar **FLOW CONTROL**.
+
 === "Network Quality"
 
     Het dashboard Network Quality bewaakt de kwaliteit van je internetverbinding in realtime. Het beoordeelt de reactiesnelheid, latentie en DNS-prestaties en detecteert verbindingsonderbrekingen en pakketverlies. Met deze meetwaarden kun je netwerkinstabiliteit en verbindingsproblemen opsporen die alleen bandbreedtetests mogelijk niet aantonen.
@@ -253,11 +283,13 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
 
 === "Parental Control"
 
-    Parental Control is bedoeld om je te helpen de apparaten van je kinderen te beheren. Je kunt onder meer de schermtijd beperken en toegang tot bepaalde inhoud blokkeren.
+    Met Parental Control kun je de onlineactiviteiten van je kinderen beheren met flexibele schema’s en inhoudsbeperkingen. Je kunt ongepaste apps en websites met één klik blokkeren of zo nodig handmatig domeinen invoeren.
 
     Raadpleeg [Parental Control](../../interface_guide/parental_control_v4.9.md) om ouderlijk toezicht in te stellen.
 
 ## Security {#security}
+
+Ga links in het webbeheerpaneel naar **SECURITY**.
 
 === "Security Scan"
 
@@ -303,6 +335,8 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
 
 ## Toepassingen {#applications}
 
+Ga links in het webbeheerpaneel naar **APPLICATIONS**.
+
 === "Plug-ins"
 
     Een plug-in is een softwareonderdeel dat specifieke functies of mogelijkheden aan een bestaand computerprogramma toevoegt, zodat de mogelijkheden van het programma kunnen worden aangepast en uitgebreid.
@@ -321,13 +355,19 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
 
     Raadpleeg [Network Storage](../../interface_guide/network_storage.md) om netwerkopslag in te stellen.
 
-<br>
-
 === "AdGuard Home"
 
     AdGuard Home blokkeert advertenties en trackers in het hele netwerk. De toepassing werkt als DNS-server en filtert ongewenste inhoud op alle apparaten die met een thuisnetwerk zijn verbonden.
 
     Raadpleeg [AdGuard Home](../../interface_guide/adguardhome.md) om AdGuard Home in te stellen.
+
+<br>
+
+=== "Bark"
+
+    De dienst [Bark](https://www.bark.us/){target="_blank"} kan helpen de digitale wereld van je kind te beschermen en uitgebreide online beveiliging bieden. Normaal is hiervoor een betaald abonnement vereist. Door de samenwerking tussen GL.iNet en Bark biedt GL.iNet het Bark Home-abonnement echter gratis aan op Flint 2 (GL-MT6000), met geavanceerde bewaking en waarschuwingen zonder extra kosten.
+
+    Raadpleeg [Bark](../../interface_guide/bark.md).
 
 === "Tailscale"
 
@@ -348,6 +388,8 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
     Raadpleeg [Tor](../../interface_guide/tor.md) voor meer informatie.
 
 ## Systeem {#system}
+
+Ga links in het webbeheerpaneel naar **SYSTEM**.
 
 === "Overview"
 
@@ -393,6 +435,8 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
 
     Raadpleeg [Scheduled Tasks](../../interface_guide/scheduled_tasks.md) voor uitgebreide instructies.
 
+<br>
+
 === "Time Zone"
 
     Op de pagina Time Zone kun je de juiste tijdzone voor je router instellen. Hierdoor krijgen alle geplande taken, logboeken en systeemgebeurtenissen een nauwkeurig tijdstempel op basis van je lokale tijd. Deze instelling is essentieel voor nauwkeurige registraties en een correcte uitvoering van tijdgebonden configuraties.
@@ -404,8 +448,6 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
     Op de pagina Reset Firmware kun je de huidige firmwareversie van je router terugzetten naar de standaardinstellingen. Alle aangepaste configuraties worden daarbij gewist. Dit proces herstelt de standaardinstellingen van de firmwareversie die momenteel is geïnstalleerd. Dit kan nuttig zijn om aanhoudende problemen op te lossen of opnieuw te beginnen met de standaardconfiguratie van de huidige firmware.
 
     Raadpleeg [Reset Firmware](../../interface_guide/reset_firmware.md) voor uitgebreide instructies.
-
-<br>
 
 === "Log"
 

@@ -102,7 +102,19 @@ Skonfiguruj Flint 2, korzystając z jednej z obsługiwanych metod połączenia z
 
 ---
 
+Poniższe sekcje opisują poszczególne menu na lewym pasku nawigacyjnym panelu administracyjnego routera Flint 2.
+
+## Internet {#internet}
+
+Po lewej stronie panelu administracyjnego przejdź do **INTERNET**.
+
+Ta strona wyświetla stan połączenia routera z Internetem, stan Wi-Fi oraz liczbę podłączonych urządzeń. W zależności od modelu routera pozwala również skonfigurować maksymalnie cztery metody dostępu do Internetu: Ethernet, Repeater, Tethering i Cellular. Kreator Setup Wizard prowadzi przez konfigurację dostępu do Internetu.
+
+Instrukcje konfiguracji znajdziesz w artykule [Internet](../../interface_guide/internet.md).
+
 ## DNS {#dns}
+
+Po lewej stronie panelu administracyjnego przejdź do **DNS**.
 
 Ustawienia DNS routera określają sposób rozwiązywania nazw domen na adresy IP. Na tej stronie możesz korzystać z serwerów DNS uzyskanych automatycznie z urządzeń nadrzędnych lub ustawić własne. Możesz również skonfigurować opcje DNS i edytować statyczne reguły hostów.
 
@@ -110,11 +122,15 @@ Więcej informacji znajdziesz w sekcji [DNS](../../interface_guide/dns_v4.11.md)
 
 ## Wireless {#wireless}
 
-Strona Wireless umożliwia konfigurację ustawień sieci Wi-Fi 5GHz i 2.4GHz, w tym włączanie i wyłączanie Wi-Fi, ustawianie mocy TX, określanie nazwy sieci Wi-Fi (SSID), włączanie i wyłączanie losowego BSSID, wybór trybu zabezpieczeń Wi-Fi, ustawianie hasła Wi-Fi, konfigurację widoczności SSID oraz wybór trybu Wi-Fi, szerokości pasma i kanału.
+Po lewej stronie panelu administracyjnego przejdź do **WIRELESS**.
+
+Strona Wireless umożliwia konfigurację sieci Wi-Fi routera Flint 2, w tym Main Network, Guest Network i IoT Network. Każda sieć obsługuje pasma 2.4 GHz i 5 GHz, które można konfigurować osobno.
 
 Zapoznaj się z poradnikiem [Wireless](../../interface_guide/wireless.md).
 
 ## Mesh {#mesh}
+
+Po lewej stronie panelu administracyjnego przejdź do **MESH**.
 
 Mesh to funkcja oparta na standardzie Wi-Fi EasyMesh™, która rozszerza zasięg Wi-Fi na cały dom i umożliwia płynny roaming. Jeśli masz kilka routerów GL.iNet, ustaw jeden jako router główny, a pozostałe jako węzły mesh, aby zapewnić płynny roaming Wi-Fi w całym domu.
 
@@ -122,11 +138,15 @@ Więcej informacji znajdziesz w sekcji [Mesh](../../interface_guide/mesh.md).
 
 ## CLIENTS {#clients}
 
+Po lewej stronie panelu administracyjnego przejdź do **CLIENTS**.
+
 Strona Clients wyświetla informacje o podłączonych urządzeniach. Dla każdego klienta pokazuje nazwę urządzenia, typ połączenia (tj. przez Ethernet lub Wi-Fi), adresy IP i MAC, prędkości pobierania i wysyłania, całkowity transfer oraz umożliwia rezerwację adresu IP, zablokowanie klienta lub wykonanie innych działań.
 
 Zapoznaj się z poradnikiem [Clients](../../interface_guide/clients.md).
 
 ## Usługi chmurowe {#cloud-services}
+
+Po lewej stronie panelu administracyjnego przejdź do **CLOUD SERVICES**.
 
 === "GL.iNet Account"
 
@@ -142,11 +162,15 @@ Zapoznaj się z poradnikiem [Clients](../../interface_guide/clients.md).
 
 === "GoodPAS"
 
-    GoodPAS to zaawansowana funkcja sieciowa zapewniająca płynny zdalny dostęp i zarządzanie urządzeniami. Rozwiązanie zaprojektowano specjalnie do integracji z routerami GL.iNet i wykorzystuje ono protokół AmneziaWG z wbudowanym maskowaniem ruchu, aby zapewnić bezpieczne i stabilne połączenia. GoodPAS umożliwia zdalny dostęp do sieci domowej. Gdy router domowy pełni funkcję węzła wyjściowego GoodPAS, ruch internetowy wysyłany przez GoodPAS korzysta z publicznego adresu IP WAN tego routera.
+    GoodPAS to zaawansowana funkcja sieciowa zaprojektowana z myślą o płynnym zdalnym dostępie i zarządzaniu urządzeniami. Funkcja GoodPAS wbudowana w routery GL.iNet korzysta z protokołu AmneziaWG z wbudowanym zaciemnianiem ruchu, aby zapewnić bezpieczne i stabilne połączenia.
 
-    Instrukcje konfiguracji zawiera strona [GoodPAS](../../interface_guide/goodpas.md).
+    GoodPAS ustanawia bezpieczne połączenia między Main Node a co najmniej jednym Client Node. Router Flint 2 może działać jako Main Node w sieci domowej. Podłączone Client Nodes mogą uzyskiwać zdalny dostęp do tej sieci i kierować przez nią ruch internetowy.
+
+    Instrukcje konfiguracji znajdziesz w artykule [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
 ## VPN {#vpn}
+
+Po lewej stronie panelu administracyjnego przejdź do **VPN**.
 
 VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany ruch między Twoim urządzeniem a serwerem VPN. Zapewnia dodatkową warstwę prywatności i bezpieczeństwa (klient VPN) oraz umożliwia dostęp do sieci zdalnej (serwer VPN). Flint 2 (i inne routery GL.iNet) obsługuje OpenVPN i WireGuard.
 
@@ -166,6 +190,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany ruch między Twoim 
 
 ## Sieć {#network}
 
+Po lewej stronie panelu administracyjnego przejdź do **NETWORK**.
+
 === "Multi-WAN"
 
     Multi-WAN to funkcja sieciowa, która umożliwia skonfigurowanie routera z wieloma połączeniami internetowymi (np. cellular, repeater i ethernet) jednocześnie. Jeśli bieżące połączenie internetowe przestanie działać, router automatycznie przełączy się na inne połączenie internetowe. Zapewnia to płynny i nieprzerwany dostęp do Internetu. 
@@ -176,9 +202,11 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany ruch między Twoim 
 
     Strona LAN umożliwia scentralizowaną konfigurację sieci głównej, sieci gościnnej, sieci IoT i niestandardowych sieci VLAN oraz zarządzanie nimi. Możesz tworzyć wiele podsieci i zarządzać nimi, aby izolować różne typy urządzeń lub ruchu.
 
+    Instrukcje konfiguracji znajdziesz w artykule [LAN](../../interface_guide/lan_4.11.md).
+
 === "Ethernet Port"
 
-    Strona Ethernet Port umożliwia konfigurację portów WAN i LAN, ustawienie interfejsu WAN/LAN jako Ethernet, określenie trybu MAC i adresu MAC dla interfejsu WAN oraz wyświetlenie wynegocjowanej prędkości portu sieciowego.
+    Strona Ethernet Port umożliwia sprawdzanie stanu połączenia każdego portu, zarządzanie rolami portów Ethernet (WAN/LAN) oraz wyświetlanie szczegółów, takich jak adres MAC i wynegocjowana prędkość. Możesz również przypisywać porty fizyczne do dowolnych utworzonych podsieci.
 
     Zapoznaj się z poradnikiem [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
 
@@ -219,6 +247,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany ruch między Twoim 
 
 ## Kontrola ruchu {#flow-control}
 
+Po lewej stronie panelu administracyjnego przejdź do **FLOW CONTROL**.
+
 === "Network Quality"
 
     Panel Network Quality monitoruje jakość połączenia internetowego w czasie rzeczywistym. Ocenia szybkość reakcji, opóźnienia i wydajność DNS, wykrywając zerwania połączenia i utratę pakietów. Te wskaźniki pomagają identyfikować niestabilność sieci i problemy z łącznością, których same testy przepustowości mogą nie wykryć.
@@ -253,11 +283,13 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany ruch między Twoim 
 
 === "Parental Control"
 
-    Parental Control pomaga zarządzać urządzeniami dzieci i kontrolować ich użycie. Obejmuje to ograniczanie czasu korzystania z ekranu oraz blokowanie dostępu do określonych treści. 
+    Parental Control umożliwia zarządzanie aktywnością dzieci w Internecie za pomocą elastycznych harmonogramów i ograniczeń treści. Możesz jednym kliknięciem blokować nieodpowiednie aplikacje i witryny lub w razie potrzeby ręcznie wprowadzać domeny.
 
     Aby skonfigurować kontrolę rodzicielską, zapoznaj się z sekcją [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Bezpieczeństwo {#security}
+
+Po lewej stronie panelu administracyjnego przejdź do **SECURITY**.
 
 === "Security Scan"
 
@@ -303,6 +335,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany ruch między Twoim 
 
 ## Applications {#applications}
 
+Po lewej stronie panelu administracyjnego przejdź do **APPLICATIONS**.
+
 === "Plug-ins"
 
     Wtyczka to komponent oprogramowania, który dodaje określone funkcje lub możliwości do istniejącego programu komputerowego, umożliwiając jego dostosowanie i rozszerzenie. 
@@ -329,6 +363,14 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany ruch między Twoim 
     
     Zapoznaj się z poradnikiem [AdGuard Home](../../interface_guide/adguardhome.md).
 
+<br>
+
+=== "Bark"
+
+    Usługa [Bark](https://www.bark.us/){target="_blank"} może pomóc chronić cyfrowy świat Twojego dziecka i zapewnić kompleksową ochronę w Internecie. Zwykle wymaga płatnej subskrypcji. Jednakże w ramach partnerstwa GL.iNet z firmą Bark oferujemy bezpłatny plan Bark Home na urządzeniu Flint 2 (GL-MT6000), zapewniający zaawansowane monitorowanie i alerty bez dodatkowych kosztów.
+
+    Aby uzyskać szczegółowe informacje, zobacz [Bark](../../interface_guide/bark.md).
+
 === "Tailscale"
 
     Tailscale to usługa VPN, która umożliwia dostęp do urządzeń i aplikacji z dowolnego miejsca. 
@@ -348,6 +390,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany ruch między Twoim 
     Szczegółowe informacje zawiera strona [Tor](../../interface_guide/tor.md).
 
 ## System {#system}
+
+Po lewej stronie panelu administracyjnego przejdź do **SYSTEM**.
 
 === "Overview"
 
@@ -393,6 +437,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany ruch między Twoim 
 
     Szczegółowe instrukcje znajdziesz w artykule [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
 
+<br>
+
 === "Time Zone"
 
     Strona Time Zone umożliwia ustawienie prawidłowej strefy czasowej routera, dzięki czemu wszystkie zaplanowane zadania, logi i zdarzenia systemowe otrzymują dokładne znaczniki czasu zgodne z czasem lokalnym. To ustawienie ma kluczowe znaczenie dla prowadzenia precyzyjnych rejestrów i prawidłowego działania konfiguracji opartych na czasie.
@@ -404,8 +450,6 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany ruch między Twoim 
     Strona Reset Firmware umożliwia przywrócenie bieżącej wersji firmware routera do ustawień domyślnych, usuwając wszystkie niestandardowe konfiguracje. Proces ten przywraca router do ustawień domyślnych aktualnie zainstalowanej wersji firmware. Może to być przydatne przy rozwiązywaniu uporczywych problemów lub gdy chcesz rozpocząć konfigurację od nowa z domyślnymi ustawieniami obecnego firmware.
 
     Szczegółowe instrukcje znajdziesz w artykule [Reset Firmware](../../interface_guide/reset_firmware.md).
-
-<br>
 
 === "Log"
 

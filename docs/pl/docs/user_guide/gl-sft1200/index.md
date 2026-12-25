@@ -97,7 +97,21 @@ Skonfiguruj router Opal za pomocą jednej z obsługiwanych metod połączenia: E
 
     Szczegółowe instrukcje znajdziesz w artykule [Połączenie z Internetem przez sieć komórkową](../../interface_guide/internet_cellular.md).
 
+---
+
+Poniższe sekcje opisują poszczególne menu na lewym pasku nawigacyjnym panelu administracyjnego routera Opal.
+
+## Internet {#internet}
+
+Po lewej stronie panelu administracyjnego przejdź do **INTERNET**.
+
+Ta strona wyświetla stan połączenia routera z Internetem, stan Wi-Fi oraz liczbę podłączonych urządzeń. W zależności od modelu routera pozwala również skonfigurować maksymalnie cztery metody dostępu do Internetu: Ethernet, Repeater, Tethering i Cellular. Kreator Setup Wizard prowadzi przez konfigurację dostępu do Internetu.
+
+Instrukcje konfiguracji znajdziesz w artykule [Internet](../../interface_guide/internet.md).
+
 ## Wireless {#wireless}
+
+Po lewej stronie panelu administracyjnego przejdź do **WIRELESS**.
 
 Strona Wireless umożliwia konfigurację ustawień sieci Wi-Fi 5 GHz i 2,4 GHz, w tym włączanie Wi-Fi, ustawianie mocy TX, określanie nazwy sieci Wi-Fi (SSID), włączanie losowego BSSID, wybór trybu zabezpieczeń Wi-Fi i hasła, konfigurację widoczności SSID, wybór trybu Wi-Fi, pasma i kanału.
 
@@ -105,11 +119,15 @@ Więcej informacji znajdziesz w sekcji [Wireless](../../interface_guide/wireless
 
 ## CLIENTS {#clients}
 
+Po lewej stronie panelu administracyjnego przejdź do **CLIENTS**.
+
 Strona Clients wyświetla informacje o podłączonych urządzeniach. Dla każdego klienta pokazuje nazwę, adresy IP i MAC, prędkości pobierania i wysyłania, całkowity ruch oraz umożliwia zablokowanie klienta lub wykonanie innych czynności.
 
 Aby zarządzać klientami, zapoznaj się z poradnikiem [Clients](../../interface_guide/clients.md).
 
 ## Usługi chmurowe {#cloud-services}
+
+Po lewej stronie panelu administracyjnego przejdź do **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -126,6 +144,8 @@ Aby zarządzać klientami, zapoznaj się z poradnikiem [Clients](../../interface
     **Uwaga:** Przed skorzystaniem z tej funkcji zaktualizuj firmware routera do wersji 4.8 lub nowszej.
 
 ## VPN {#vpn}
+
+Po lewej stronie panelu administracyjnego przejdź do **VPN**.
 
 VPN (wirtualna sieć prywatna) tworzy bezpieczne, szyfrowane połączenie między Twoim urządzeniem a serwerem VPN. Zapewnia dodatkową warstwę prywatności i bezpieczeństwa (klient VPN) oraz umożliwia dostęp do sieci zdalnej (serwer VPN). Opal obsługuje OpenVPN i WireGuard.
 
@@ -144,6 +164,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczne, szyfrowane połączenie międz
     * [Jak skonfigurować serwer WireGuard](../../interface_guide/wireguard_server.md)
 
 ## Sieć {#network}
+
+Po lewej stronie panelu administracyjnego przejdź do **NETWORK**.
 
 === "Multi-WAN"
 
@@ -212,6 +234,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczne, szyfrowane połączenie międz
 
 ## Bezpieczeństwo {#security}
 
+Po lewej stronie panelu administracyjnego przejdź do **SECURITY**.
+
 === "Port Forwarding"
 
     Przekierowanie portów umożliwia zdalnym serwerom i urządzeniom w Internecie dostęp do urządzeń w sieci prywatnej.
@@ -236,6 +260,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczne, szyfrowane połączenie międz
 
 ## Aplikacje {#applications}
 
+Po lewej stronie panelu administracyjnego przejdź do **APPLICATIONS**.
+
 === "Plug-ins"
 
     Wtyczka (plug-in) to komponent oprogramowania, który dodaje określone funkcje lub możliwości do istniejącego programu, umożliwiając jego dostosowanie i rozszerzenie.
@@ -257,6 +283,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczne, szyfrowane połączenie międz
     **Uwaga:** Przed skorzystaniem z tej funkcji zaktualizuj firmware routera do wersji 4.8 lub nowszej.
 
 ## System {#system}
+
+Po lewej stronie panelu administracyjnego przejdź do **SYSTEM**.
 
 === "Overview"
 

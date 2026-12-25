@@ -27,7 +27,7 @@ Wybierz odpowiednią procedurę dla modelu swojego urządzenia.
 2. Pobierz plik konfiguracyjny cfg i dostosuj rozmiar bufora.
 
     ```
-    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/4G_5G_2.cfg
+    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/Qaul_default.cfg
     ```
 
     ```
@@ -37,7 +37,7 @@ Wybierz odpowiednią procedurę dla modelu swojego urządzenia.
 3. Uruchom poniższe polecenie, aby rozpocząć rejestrowanie logów modemu. Zastąp `/tmp/mountd/disk1_part1` rzeczywistą ścieżką montowania pamięci USB.
 
     ```
-    diag_mdlog -u -i -f /etc/4G_5G_2.cfg -o /tmp/mountd/disk1_part1/diag_$(date +%Y%m%d%H%M) &
+    diag_mdlog -u -i -f /etc/Qaul_default.cfg -o /tmp/mountd/disk1_part1/diag_$(date +%Y%m%d%H%M) &
     ```
 
 4. Uruchom modem ponownie. Zastąp `<sim_slot>` numerem aktualnie aktywnego gniazda karty SIM (`1` lub `2`).

@@ -365,9 +365,13 @@ Najpierw podłącz urządzenie (np. komputer, laptop albo smartfon) do Mudi 7 pr
 
 Następnie otwórz przeglądarkę internetową i wpisz `192.168.8.1` w pasku adresu, aby przejść do strony logowania. Wybierz język, ustaw hasło administratora i kliknij **Apply**. Następnie zostaniesz zalogowany do web Admin Panel Mudi 7.
 
-Poniższe sekcje opisują pozycje na lewym pasku bocznym panelu administracyjnego Mudi 7.
+---
+
+Poniższe sekcje opisują poszczególne menu na lewym pasku nawigacyjnym panelu administracyjnego routera Mudi 7.
 
 ## Internet {#internet}
+
+Po lewej stronie panelu administracyjnego przejdź do **INTERNET**.
 
 Strona Internet pokazuje stan połączenia internetowego i sieci Wi-Fi oraz liczbę podłączonych urządzeń. Na Mudi 7 można skonfigurować Ethernet, Repeater, Tethering, Cellular i USB Ethernet. Kreator konfiguracji pomaga skonfigurować dostęp do internetu.
 
@@ -375,23 +379,29 @@ Zobacz [Konfiguracja internetu](#4-internet-setup).
 
 ## Wireless {#wireless}
 
-Strona Wireless umożliwia konfigurację ustawień sieci Wi-Fi 6 GHz, 5 GHz i 2,4 GHz, w tym włączanie Wi-Fi, ustawienie mocy TX, określenie nazwy sieci Wi-Fi (SSID), włączenie losowego BSSID, wybór trybu zabezpieczeń Wi-Fi i hasła, konfigurację widoczności SSID oraz wybór trybu Wi-Fi, szerokości pasma i kanału.
+Po lewej stronie panelu administracyjnego przejdź do **WIRELESS**.
+
+Strona Wireless umożliwia konfigurację sieci Main Network, Guest Network i IoT Network routera Mudi 7. Mudi 7 obsługuje pasma 2.4 GHz, 5 GHz i 6 GHz; pasma dostępne dla poszczególnych sieci Wi-Fi mogą się różnić.
 
 Aby skonfigurować Wireless, zapoznaj się z [Wireless](../../interface_guide/wireless.md).
 
 **Uwaga**: Ustawienia sieci bezprzewodowej w Mudi 7 różnią się nieco od ustawień innych routerów GL.iNet Wi-Fi 7.
 
-1. Ze względu na ograniczenia sprzętowe chipsetu Wi-Fi 5 GHz i 6 GHz nie mogą być włączone jednocześnie.
+1. Ze względu na ograniczenia sprzętowe chipsetu Wi-Fi 5 GHz i 6 GHz nie mogą być włączone jednocześnie. Sieć IoT Network nie obsługuje pasma 6 GHz.
 2. Gdy Repeater jest włączony, Guest Network zostanie automatycznie wyłączona.
 3. Zgodnie z przepisami podczas korzystania z Wi-Fi na zewnątrz należy przełączyć je w tryb Outdoor. Może to zmniejszyć zasięg sygnału. Ustawienie Usage Environment (Indoor lub Outdoor) możesz zmienić u góry strony Wireless.
 
 ## Clients {#clients}
+
+Po lewej stronie panelu administracyjnego przejdź do **CLIENTS**.
 
 Strona Clients wyświetla informacje o podłączonych urządzeniach. Dla każdego klienta pokazuje nazwę, adresy IP i MAC, prędkości pobierania i wysyłania, łączny ruch oraz umożliwia zablokowanie klienta lub wykonanie innych działań.
 
 Aby skonfigurować Clients, zapoznaj się z [Clients](../../interface_guide/clients.md).
 
 ## Usługi chmurowe {#cloud-services}
+
+Po lewej stronie panelu administracyjnego przejdź do **CLOUD SERVICES**.
 
 === "GL.iNet Account"
 
@@ -405,13 +415,15 @@ Aby skonfigurować Clients, zapoznaj się z [Clients](../../interface_guide/clie
     
     Aby skonfigurować GoodCloud, zapoznaj się z [GoodCloud](../../interface_guide/cloud.md).
 
-=== "AstroWarp"
+=== "GoodPAS"
 
-    AstroWarp to zaawansowana platforma sieciowa zaprojektowana z myślą o płynnej pracy zdalnej sieci i zdalnym zarządzaniu urządzeniami. Została stworzona specjalnie do integracji z routerami GL.iNet i obsługuje kompleksowe zarządzanie urządzeniami w całych sieciach, umożliwiając kontrolę zarówno urządzeń nadrzędnych, jak i podrzędnych. Koncentrując się na zarządzaniu całą siecią oraz przyszłej obsłudze kontroli na poziomie sprzętowym, AstroWarp oferuje solidniejsze i bardziej niezawodne rozwiązanie do zarządzania urządzeniami oraz utrzymywania bezpiecznych i stabilnych sieci.
-    
-    Aby skonfigurować AstroWarp, zapoznaj się z [AstroWarp](../../interface_guide/astrowarp.md).
+    GoodPAS to zaawansowana funkcja sieciowa zaprojektowana z myślą o płynnym zdalnym dostępie i zarządzaniu urządzeniami. Opracowana specjalnie dla routerów GL.iNet, korzysta z protokołu AmneziaWG z wbudowanym zaciemnianiem ruchu, aby zapewnić bezpieczne i stabilne połączenia. GoodPAS umożliwia zdalny dostęp do sieci domowej. Gdy router domowy pełni funkcję węzła wyjściowego GoodPAS, ruch internetowy przesyłany przez GoodPAS korzysta z publicznego adresu IP WAN tego routera.
+
+    Instrukcje konfiguracji znajdziesz w artykule [GoodPAS](../../interface_guide/goodpas.md).
 
 ## VPN {#vpn}
+
+Po lewej stronie panelu administracyjnego przejdź do **VPN**.
 
 VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany tunel ruchu między Twoim urządzeniem a serwerem VPN. Zapewnia dodatkową warstwę prywatności i bezpieczeństwa (klient VPN) oraz umożliwia dostęp do sieci zdalnej (serwer VPN). Mudi 7 obsługuje OpenVPN i WireGuard.
 
@@ -430,6 +442,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany tunel ruchu między
     * [Jak skonfigurować serwer WireGuard](../../interface_guide/wireguard_server.md)
 
 ## Network {#network}
+
+Po lewej stronie panelu administracyjnego przejdź do **NETWORK**.
 
 === "Multi-WAN"
 
@@ -498,6 +512,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany tunel ruchu między
 
 ## Flow Control {#flow-control}
 
+Po lewej stronie panelu administracyjnego przejdź do **FLOW CONTROL**.
+
 === "DPI Engine"
 
     DPI (Deep Packet Inspection) jest podstawą inteligentnego zarządzania siecią. Eliminuje ograniczenie tradycyjnych routerów, które rozpoznają jedynie adres źródłowy lub docelowy, analizując szczegółowo zawartość pakietów. Porównanie z biblioteką sygnatur pozwala dokładnie identyfikować aplikacje i witryny używane przez użytkowników oraz precyzyjnie klasyfikować i kontrolować ruch.
@@ -534,11 +550,13 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany tunel ruchu między
 
 === "Parental Control"
 
-    Parental Control pomaga zarządzać urządzeniami dzieci i kontrolować je. Obejmuje ograniczanie czasu spędzanego przed ekranem oraz blokowanie dostępu do określonych treści.
+    Parental Control umożliwia zarządzanie aktywnością dzieci w Internecie za pomocą elastycznych harmonogramów i ograniczeń treści. Możesz jednym kliknięciem blokować nieodpowiednie aplikacje i witryny lub w razie potrzeby ręcznie wprowadzać domeny.
 
     Aby skonfigurować kontrolę rodzicielską, zapoznaj się z sekcją [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Security {#security}
+
+Po lewej stronie panelu administracyjnego przejdź do **SECURITY**.
 
 === "Port Forwarding"
 
@@ -569,6 +587,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany tunel ruchu między
     Aby skonfigurować ustawienia NAT, zapoznaj się z [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Applications {#applications}
+
+Po lewej stronie panelu administracyjnego przejdź do **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -615,6 +635,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany tunel ruchu między
     Aby skonfigurować Tor, zapoznaj się z [Tor](../../interface_guide/tor.md).
 
 ## System {#system}
+
+Po lewej stronie panelu administracyjnego przejdź do **SYSTEM**.
 
 === "Overview"
 

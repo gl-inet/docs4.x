@@ -127,9 +127,19 @@ Configureer je Spitz Plus met een van de ondersteunde methoden voor internetverb
 
 ---
 
-Hieronder vind je een overzicht van de functies in het webbeheerpaneel van Spitz Plus.
+De volgende gedeelten beschrijven elk menu in de linkernavigatiebalk van het webbeheerpaneel van Spitz Plus.
+
+## Internet {#internet}
+
+Ga links in het webbeheerpaneel naar **INTERNET**.
+
+Deze pagina toont de status van de internetverbinding van je router, de Wi-Fi-status en het aantal verbonden apparaten. Je kunt ook maximaal vier methoden voor internettoegang configureren: Ethernet, Repeater, Tethering en Cellular, afhankelijk van je routermodel. Je kunt de Setup Wizard gebruiken om je te begeleiden bij het instellen van internettoegang.
+
+Raadpleeg [Internet](../../interface_guide/internet.md).
 
 ## Wireless {#wireless}
+
+Ga links in het webbeheerpaneel naar **WIRELESS**.
 
 Op de pagina Wireless kun je instellingen voor zowel het 5 GHz- als het 2.4 GHz-Wi-Fi-netwerk configureren. Je kunt Wi-Fi in- of uitschakelen, het TX-vermogen instellen, de Wi-Fi-naam (SSID) opgeven, een willekeurige BSSID in- of uitschakelen, de Wi-Fi-beveiligingsmodus selecteren, het Wi-Fi-wachtwoord instellen, de zichtbaarheid van de SSID configureren en de Wi-Fi-modus, bandbreedte en het kanaal kiezen.
 
@@ -137,11 +147,15 @@ Raadpleeg [Wireless](../../interface_guide/wireless_v4.8.md) voor meer informati
 
 ## Clients {#clients}
 
+Ga links in het webbeheerpaneel naar **CLIENTS**.
+
 De pagina Clients toont informatie over verbonden apparaten. Voor elke client worden de apparaatnaam, het verbindingstype (via Ethernet of Wi-Fi), de IP- en MAC-adressen, de download- en uploadsnelheid en het totale verkeer weergegeven. Je kunt ook een IP-adres reserveren, de client blokkeren en andere handelingen uitvoeren.
 
 Raadpleeg [Clients](../../interface_guide/clients.md) om Clients in te stellen.
 
 ## Clouddiensten {#cloud-services}
+
+Ga links in het webbeheerpaneel naar **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -158,6 +172,8 @@ Raadpleeg [Clients](../../interface_guide/clients.md) om Clients in te stellen.
     **Opmerking**: werk Spitz Plus bij naar firmware v4.8 of hoger om AstroWarp te gebruiken.
 
 ## VPN {#vpn}
+
+Ga links in het webbeheerpaneel naar **VPN**.
 
 Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding voor verkeer tussen je apparaat en de VPN-server. Een VPN biedt extra privacy en beveiliging via een VPN-client en geeft je via een VPN-server toegang tot een extern netwerk. Spitz Plus ondersteunt OpenVPN en WireGuard.
 
@@ -176,6 +192,8 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
     * [Een WireGuard-server instellen](../../interface_guide/wireguard_server.md)
 
 ## Toepassingen {#applications}
+
+Ga links in het webbeheerpaneel naar **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -224,6 +242,8 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
     <iframe width="560" height="315" src="https://www.youtube.com/embed/hyHh8pAxgVw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Netwerk {#network}
+
+Ga links in het webbeheerpaneel naar **NETWORK**.
 
 === "Port forwarding"
 
@@ -299,6 +319,8 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
     Raadpleeg [NAT Settings](../../interface_guide/nat_settings.md) om de NAT-instellingen te configureren.
 
 ## Systeem {#system}
+
+Ga links in het webbeheerpaneel naar **SYSTEM**.
 
 === "Overview"
 

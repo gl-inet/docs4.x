@@ -76,13 +76,27 @@ Ouvrez un navigateur web, saisissez `192.168.8.1` dans la barre d'adresse et con
 
 ---
 
+Les sections suivantes décrivent chaque menu de la barre de navigation gauche du panneau d’administration web de Brume 2.
+
+## Internet {#internet}
+
+Dans la partie gauche du panneau d’administration web, allez dans **INTERNET**.
+
+Cette page affiche l’état de la connexion Internet de votre routeur et le nombre d’appareils connectés. Selon le modèle de votre routeur, elle permet également de configurer jusqu’à trois méthodes d’accès à Internet : Ethernet, Tethering et Cellular. Le Setup Wizard vous guide dans la configuration de l’accès à Internet.
+
+Pour les instructions de configuration, consultez [Internet](../../interface_guide/internet.md).
+
 ## Clients {#clients}
+
+Dans la partie gauche du panneau d’administration web, allez dans **CLIENTS**.
 
 La page Clients affiche des informations sur les appareils connectés. Pour chaque client, elle indique le nom de l'appareil, les adresses IP et MAC, les vitesses de téléchargement et d'envoi, le trafic total, et permet de réserver une IP, de bloquer le client ou d'effectuer d'autres actions.
 
 Pour configurer les clients, consultez [Clients](../../interface_guide/clients.md).
 
 ## Services cloud {#cloud-services}
+
+Dans la partie gauche du panneau d’administration web, allez dans **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -97,6 +111,8 @@ Pour configurer les clients, consultez [Clients](../../interface_guide/clients.m
     Pour configurer AstroWarp, consultez [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
+
+Dans la partie gauche du panneau d’administration web, allez dans **VPN**.
 
 Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre votre appareil et le serveur VPN. Il ajoute une couche supplémentaire de confidentialité et de sécurité (client VPN) et vous permet d'accéder à un réseau distant (serveur VPN). Brume 2 (comme les autres routeurs GL.iNet) prend en charge OpenVPN et WireGuard. Il prend également en charge Tor.
 
@@ -121,6 +137,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     * [Comment configurer Tor](../../interface_guide/tor.md).
 
 ## Applications {#applications}
+
+Dans la partie gauche du panneau d’administration web, allez dans **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -167,6 +185,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     Pour configurer Tailscale, consultez [Tailscale](../../interface_guide/tailscale.md).
 
 ## Réseau {#network}
+
+Dans la partie gauche du panneau d’administration web, allez dans **NETWORK**.
 
 === "Redirection de ports"
 
@@ -235,6 +255,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     Pour configurer les paramètres NAT, consultez [Paramètres NAT](../../interface_guide/nat_settings.md).
 
 ## Système {#system}
+
+Dans la partie gauche du panneau d’administration web, allez dans **SYSTEM**.
 
 === "Aperçu"
 

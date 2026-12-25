@@ -126,9 +126,19 @@ Richten Sie Ihren Slate 7 Pro mit einer der unterstützten Methoden für den Int
 
 ---
 
-Nachfolgend finden Sie eine Übersicht über die Funktionen im Web-Admin-Panel von Slate 7 Pro.
+Die folgenden Abschnitte beschreiben die einzelnen Menüs in der linken Navigationsleiste des Web-Admin-Panels von Slate 7 Pro.
+
+## Internet {#internet}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **INTERNET**.
+
+Diese Seite zeigt den Status der Internetverbindung Ihres Routers, den Wi-Fi-Status und die Anzahl der verbundenen Geräte an. Außerdem können Sie je nach Routermodell bis zu vier Internetzugangsmethoden konfigurieren: Ethernet, Repeater, Tethering und Cellular. Der Setup Wizard führt Sie durch die Einrichtung des Internetzugangs.
+
+Informationen zur Einrichtung finden Sie unter [Internet](../../interface_guide/internet.md).
 
 ## WLAN {#wireless}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **WIRELESS**.
 
 Auf der Seite Wireless können Sie Einstellungen für die 6-GHz-, 5-GHz- und 2,4-GHz-Wi-Fi-Netzwerke konfigurieren, darunter das Aktivieren von Wi-Fi, das Festlegen der TX-Leistung, das Definieren von Wi-Fi-Name (SSID), das Aktivieren einer zufälligen BSSID, die Auswahl von Wi-Fi-Sicherheitsmodus und Passwort, die Konfiguration der SSID-Sichtbarkeit sowie die Auswahl von Wi-Fi-Modus, Bandbreite und Kanal.
 
@@ -138,11 +148,15 @@ Informationen zur Einrichtung von Wireless finden Sie unter [Wireless](../../int
 
 ## Clients {#clients}
 
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **CLIENTS**.
+
 Auf der Seite Clients werden Informationen zu verbundenen Geräten angezeigt. Für jeden Client werden Name, IP- und MAC-Adressen, Download- und Upload-Geschwindigkeiten sowie das gesamte Datenvolumen angezeigt. Außerdem können Sie Clients blockieren oder weitere Aktionen ausführen.
 
 Informationen zur Einrichtung von Clients finden Sie unter [Clients](../../interface_guide/clients.md).
 
 ## Cloud-Dienste {#cloud-services}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -157,6 +171,8 @@ Informationen zur Einrichtung von Clients finden Sie unter [Clients](../../inter
     Informationen zur Einrichtung finden Sie unter [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **VPN**.
 
 Ein VPN (Virtual Private Network) erstellt einen sicheren, verschlüsselten Datenverkehr zwischen Ihrem Gerät und dem VPN-Server. Es bietet eine zusätzliche Ebene für Privatsphäre und Sicherheit (VPN-Client) und ermöglicht den Zugriff auf ein entferntes Netzwerk (VPN-Server). Slate 7 Pro unterstützt die Protokolle OpenVPN und WireGuard.
 
@@ -175,6 +191,8 @@ Ein VPN (Virtual Private Network) erstellt einen sicheren, verschlüsselten Date
     * [WireGuard-Server einrichten](../../interface_guide/wireguard_server.md)
 
 ## Netzwerk {#network}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **NETWORK**.
 
 === "Multi-WAN"
 
@@ -245,6 +263,8 @@ Ein VPN (Virtual Private Network) erstellt einen sicheren, verschlüsselten Date
 
 ## Durchflusskontrolle {#flow-control}
 
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **FLOW CONTROL**.
+
 === "DPI Engine"
 
     DPI (Deep Packet Inspection) ist eine Kernfunktion des intelligenten Netzwerkmanagements. Sie überwindet die Einschränkungen herkömmlicher Router, die nur Quell- oder Zieladressen identifizieren, analysiert Paketnutzdaten im Detail und erkennt über den Abgleich mit einer Signaturdatenbank präzise die vom Benutzer aufgerufenen Anwendungen und Websites. So werden eine feinere Klassifizierung und Steuerung des Datenverkehrs ermöglicht.
@@ -287,6 +307,8 @@ Ein VPN (Virtual Private Network) erstellt einen sicheren, verschlüsselten Date
 
 ## Sicherheit {#security}
 
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **SECURITY**.
+
 === "Port Forwarding"
 
     Portweiterleitung ermöglicht es entfernten Servern und Geräten im Internet, auf Geräte in einem privaten Netzwerk zuzugreifen.
@@ -310,6 +332,8 @@ Ein VPN (Virtual Private Network) erstellt einen sicheren, verschlüsselten Date
     Weitere Informationen finden Sie unter [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Anwendungen {#applications}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -356,6 +380,8 @@ Ein VPN (Virtual Private Network) erstellt einen sicheren, verschlüsselten Date
     Informationen zur Einrichtung finden Sie unter [Tor](../../interface_guide/tor.md).
 
 ## System {#system}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **SYSTEM**.
 
 === "Overview"
 

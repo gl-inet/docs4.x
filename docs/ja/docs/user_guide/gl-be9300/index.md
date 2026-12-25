@@ -99,17 +99,27 @@ Webブラウザーでアドレスバーに`192.168.8.1`を入力してログイ�
 
 ---
 
-以下は、Flint 3のWeb管理パネルの機能の概要です。
+以下のセクションでは、Flint 3のWeb管理パネルの左側ナビゲーションバーにある各メニューを説明します。
+
+## インターネット {#internet}
+
+Web管理パネルの左側で、**INTERNET**に移動します。
+
+このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。Setup Wizardを使用すると、案内に従ってインターネット接続を設定できます。
+
+設定方法は、[Internet](../../interface_guide/internet.md)を参照してください。
 
 ## Wireless {#wireless}
 
-Wirelessページでは、6GHz、5 GHz、2.4 GHz Wi-Fiネットワークの設定を構成できます。Wi-Fiの有効化、送信出力（TX power）の設定、Wi-Fi名（SSID）の指定、ランダムBSSIDの有効化、Wi-Fiセキュリティモードとパスワードの選択、SSIDの表示/非表示の設定、Wi-Fiモード、帯域幅、チャネルの選択が含まれます。
+Web管理パネルの左側で、**WIRELESS**に移動します。
 
-また、Flint 3はMLO Wi-Fi（Multi-Link Operation）をサポートしており、複数のWi-Fiネットワークを同時に組み合わせて、より高い帯域幅とより信頼性の高い接続を実現します。
+Wirelessページでは、MLO Wi-Fi、Main Network、Guest Network、IoT Networkを設定できます。MLO Wi-Fiネットワークを作成する際は、2.4 GHz、5 GHz、6 GHzのうち少なくとも2つの帯域を選択してください。Main Network、Guest Network、IoT Networkでは、各帯域を個別に有効化して設定できます。ただし、IoT Networkは6 GHzに対応していません。
 
 Wirelessの設定については、[Wireless](../../interface_guide/wireless.md)を参照してください。
 
 ## Mesh {#mesh}
+
+Web管理パネルの左側で、**MESH**に移動します。
 
 Meshは、Wi-Fi EasyMesh™規格に基づいて家全体のWi-Fiカバレッジを拡張し、シームレスなローミングを実現する機能です。複数のGL.iNetルーターがある場合は、1台をメインルーター、残りをメッシュノードとして設定すると、家の中を移動してもシームレスにWi-Fiを利用できます。
 
@@ -117,11 +127,15 @@ Meshの設定については、[Mesh](../../interface_guide/mesh.md)を参照し
 
 ## Clients {#clients}
 
+Web管理パネルの左側で、**CLIENTS**に移動します。
+
 Clientsページには、接続されたデバイスに関する情報が表示されます。各クライアントについて、名前、IPアドレスとMACアドレス、ダウンロード速度とアップロード速度、合計トラフィックが表示され、クライアントをブロックしたりその他のアクションを実行したりできます。
 
 Clientsの設定については、[Clients](../../interface_guide/clients.md)を参照してください。
 
 ## クラウドサービス {#cloud-services}
+
+Web管理パネルの左側で、**CLOUD SERVICES**に移動します。
 
 === "GL.iNet Account"
 
@@ -143,6 +157,8 @@ Clientsの設定については、[Clients](../../interface_guide/clients.md)を
 
 ## VPN {#vpn}
 
+Web管理パネルの左側で、**VPN**に移動します。
+
 VPN（仮想プライベートネットワーク）は、デバイスと VPN サーバー間に安全で暗号化された通信を作成します。プライバシーとセキュリティを強化し（VPN クライアント）、リモートネットワークへのアクセス（VPN サーバー）も可能にします。Flint 3 は OpenVPN と WireGuard に対応しています。
 
 === "OpenVPN"
@@ -161,6 +177,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
 
 ## ネットワーク {#network}
 
+Web管理パネルの左側で、**NETWORK**に移動します。
+
 === "Multi-WAN"
 
     Multi-WANは、ルーターに複数のインターネット接続（Cellular、Repeater、Ethernetなど）を同時に設定できるネットワーク機能です。現在のインターネット接続に障害が発生すると、ルーターは自動的に別のインターネット接続に切り替えます。これにより、スムーズで途切れないインターネットアクセスが確保されます。
@@ -175,7 +193,7 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
 
 === "Ethernet Port"
 
-    Ethernet Portページでは、WANポートとLANポートの設定、WAN/LANインターフェースのEthernetへの設定、WANインターフェースのMACモードとMACアドレスの指定、ネットワークポートのネゴシエート速度の確認を行えます。
+    Ethernet Portページでは、各ポートの接続状態の確認、Ethernetポートの役割（WAN/LAN）の管理、MACアドレスやネゴシエート速度などの詳細の確認ができます。また、作成済みの任意のサブネットに物理ポートを割り当てることもできます。
 
     Ethernet Portの設定については、[Ethernet Port](../../interface_guide/ethernet_port_v4.10.md)を参照してください。
 
@@ -224,6 +242,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
 
 ## フロー制御 {#flow-control}
 
+Web管理パネルの左側で、**FLOW CONTROL**に移動します。
+
 === "DPI Engine"
 
     DPI（Deep Packet Inspection）は、インテリジェントなネットワーク管理の中核となる機能です。送信元または宛先アドレスのみを識別する従来のルーターの制約を超え、パケットのペイロードを詳細に分析します。シグネチャライブラリとの照合により、ユーザーが利用するアプリケーションやWebサイトを正確に識別し、きめ細かなトラフィックの分類と制御を実現します。
@@ -260,11 +280,13 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
 
 === "Parental Control"
 
-    Parental Controlは、子どものデバイスを管理および制御するための機能です。画面の使用時間を制限し、特定のコンテンツへのアクセスを制限できます。
+    Parental Controlでは、柔軟なスケジュール設定とコンテンツ制限により、お子様のオンライン活動を管理できます。不適切なアプリやWebサイトをワンクリックでブロックしたり、必要に応じてドメインを手動で入力したりできます。
 
     ペアレンタルコントロールの設定については、[Parental Control](../../interface_guide/parental_control_v4.9.md)を参照してください。
 
 ## セキュリティ {#security}
+
+Web管理パネルの左側で、**SECURITY**に移動します。
 
 === "Port Forwarding"
 
@@ -295,6 +317,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     NAT設定については、[NAT Mode](../../interface_guide/nat_settings.md)を参照してください。
 
 ## アプリケーション {#applications}
+
+Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
 === "Plug-ins"
 
@@ -347,6 +371,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     詳細は[Tor](../../interface_guide/tor.md)を参照してください。
 
 ## システム {#system}
+
+Web管理パネルの左側で、**SYSTEM**に移動します。
 
 === "Overview"
 

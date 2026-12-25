@@ -76,13 +76,27 @@ Abra un navegador web, introduzca `192.168.8.1` en la barra de direcciones e ini
 
 ---
 
+Las siguientes secciones describen cada menú de la barra de navegación izquierda del panel de administración web de Brume 2.
+
+## Internet {#internet}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **INTERNET**.
+
+Esta página muestra el estado de la conexión a Internet del router y el número de dispositivos conectados. También permite configurar hasta tres métodos de acceso a Internet: Ethernet, Tethering y Cellular, según el modelo de router. Puede utilizar Setup Wizard para guiarle en la configuración del acceso a Internet.
+
+Para configurar Internet, consulte [Internet](../../interface_guide/internet.md).
+
 ## Clients {#clients}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **CLIENTS**.
 
 La página Clients muestra información sobre los dispositivos conectados. Para cada cliente, se muestra el nombre del dispositivo, las direcciones IP y MAC, las velocidades de descarga y subida, el tráfico total, y ofrece la posibilidad de reservar IP, bloquear el cliente o realizar otras acciones.
 
 Para configurar Clients, consulte [Clients](../../interface_guide/clients.md).
 
 ## Servicios en la nube {#cloud-services}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -97,6 +111,8 @@ Para configurar Clients, consulte [Clients](../../interface_guide/clients.md).
     Para configurar AstroWarp, consulte [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **VPN**.
 
 Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositivo y el servidor VPN. Proporciona una capa adicional de privacidad y seguridad cuando se usa como cliente VPN y permite acceder a una red remota cuando se usa como servidor VPN. Brume 2, al igual que otros routers GL.iNet, es compatible con OpenVPN y WireGuard. Además, también es compatible con Tor.
 
@@ -121,6 +137,8 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
     * [Cómo configurar Tor](../../interface_guide/tor.md).
 
 ## Aplicaciones {#applications}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -167,6 +185,8 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
     Para configurar Tailscale, consulte [Tailscale](../../interface_guide/tailscale.md).
 
 ## Network {#network}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **NETWORK**.
 
 === "Port forwarding"
 
@@ -235,6 +255,8 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
     Para configurar NAT Settings, consulte [NAT Settings](../../interface_guide/nat_settings.md).
 
 ## Sistema {#system}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **SYSTEM**.
 
 === "Overview"
 

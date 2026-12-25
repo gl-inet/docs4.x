@@ -365,9 +365,13 @@ Mudi 7のWeb管理パネルにログインすると、より多くの設定を�
 
 次に、Webブラウザーを開き、アドレスバーに `192.168.8.1` を入力してログインページにアクセスします。言語を選択し、管理者パスワードを設定して **Apply** をクリックします。これでMudi 7のWeb管理パネルにログインできます。
 
-以下では、Mudi 7のWeb管理パネルの左側のサイドバーにある各項目について説明します。
+---
+
+以下のセクションでは、Mudi 7のWeb管理パネルの左側ナビゲーションバーにある各メニューを説明します。
 
 ## インターネット {#internet}
+
+Web管理パネルの左側で、**INTERNET**に移動します。
 
 インターネットページには、インターネットとWi-Fiの接続状態、接続中の端末数が表示されます。Mudi 7ではEthernet, Repeater, Tethering, Cellular、USB Ethernetを設定できます。セットアップウィザードに従ってインターネット接続を設定することもできます。
 
@@ -375,23 +379,29 @@ Mudi 7のWeb管理パネルにログインすると、より多くの設定を�
 
 ## Wireless {#wireless}
 
-Wirelessページでは、6 GHz、5 GHz、2.4 GHzのWi-Fiネットワークの設定を行えます。Wi-Fiの有効化、送信出力（TX power）の設定、Wi-Fi名（SSID）の指定、ランダム化BSSIDの有効化、Wi-Fiセキュリティモードとパスワードの設定、SSIDの表示設定、Wi-Fiモード、帯域幅、チャンネルの選択が含まれます。
+Web管理パネルの左側で、**WIRELESS**に移動します。
+
+Wirelessページでは、Mudi 7のMain Network、Guest Network、IoT Networkを設定できます。Mudi 7は2.4 GHz、5 GHz、6 GHzの帯域に対応しています。利用可能な周波数帯域は、Wi-Fiネットワークによって異なる場合があります。
 
 Wirelessの設定については、[Wireless](../../interface_guide/wireless.md)を参照してください。
 
 **注意**: Mudi 7 の Wireless 設定には、他の GL.iNet Wi-Fi 7 ルーターと異なる点がいくつかあります。
 
-1. チップセットのハードウェア制約により、5 GHzと6 GHz Wi-Fiを同時に有効にできません。
+1. チップセットのハードウェア制約により、5 GHzと6 GHz Wi-Fiを同時に有効にできません。IoT Networkは6 GHz帯に対応していません。
 2. Repeaterが有効になっている場合、Guest Networkは自動的に無効になります。
 3. 規制により、屋外で使用する場合はWi-FiをOutdoorモードに切り替える必要があります。これにより、通信範囲が狭くなる可能性があります。Wirelessページの上部で、使用環境（IndoorまたはOutdoor）を切り替えることができます。
 
 ## Clients {#clients}
+
+Web管理パネルの左側で、**CLIENTS**に移動します。
 
 Clients ページには、接続中のデバイスに関する情報が表示されます。各クライアントについて、名前、IPアドレス、MACアドレス、ダウンロード速度、アップロード速度、合計トラフィックを確認でき、クライアントをブロックしたり、その他の操作を実行したりできます。
 
 Clientsの設定については、[Clients](../../interface_guide/clients.md)を参照してください。
 
 ## クラウドサービス {#cloud-services}
+
+Web管理パネルの左側で、**CLOUD SERVICES**に移動します。
 
 === "GL.iNet Account"
 
@@ -405,13 +415,15 @@ Clientsの設定については、[Clients](../../interface_guide/clients.md)を
     
     GoodCloudの設定については、[GoodCloud](../../interface_guide/cloud.md)を参照してください。
 
-=== "AstroWarp"
+=== "GoodPAS"
 
-    AstroWarp は、シームレスなリモートネットワーク接続とリモートデバイス管理を実現する高度なネットワーキングプラットフォームです。GL.iNet ルーターとの連携に特化しており、ネットワーク全体のデバイス管理をサポートし、上位・下位デバイスの制御も可能にします。将来的なハードウェアレベル制御にも対応できる設計で、安全かつ安定したネットワークを維持するための堅牢で信頼性の高いソリューションを提供します。
-    
-    AstroWarpの設定については、[AstroWarp](../../interface_guide/astrowarp.md)を参照してください。
+    GoodPASは、シームレスなリモートアクセスとデバイス管理のための高度なネットワーク機能です。GL.iNetルーター向けに開発されており、トラフィック難読化を内蔵したAmneziaWGプロトコルを使用して、安全で安定した接続を提供します。GoodPASを使用すると、自宅のネットワークにリモートアクセスできます。自宅のルーターをGoodPASの出口ノードとして使用する場合、GoodPAS経由のインターネットトラフィックには、そのルーターのWANパブリックIPアドレスが使用されます。
+
+    設定方法は、[GoodPAS](../../interface_guide/goodpas.md)を参照してください。
 
 ## VPN {#vpn}
+
+Web管理パネルの左側で、**VPN**に移動します。
 
 VPN（仮想プライベートネットワーク）は、デバイスとVPNサーバー間の安全で暗号化されたトラフィックを作成します。VPNクライアントとしてプライバシーとセキュリティの追加レイヤーを提供し、VPNサーバーとしてリモートネットワークにアクセスできます。Mudi 7はOpenVPNとWireGuardをサポートしています。
 
@@ -430,6 +442,8 @@ VPN（仮想プライベートネットワーク）は、デバイスとVPNサ�
     * [WireGuardサーバーの設定方法](../../interface_guide/wireguard_server.md)
 
 ## ネットワーク {#network}
+
+Web管理パネルの左側で、**NETWORK**に移動します。
 
 === "Multi-WAN"
 
@@ -498,6 +512,8 @@ VPN（仮想プライベートネットワーク）は、デバイスとVPNサ�
 
 ## フロー制御 {#flow-control}
 
+Web管理パネルの左側で、**FLOW CONTROL**に移動します。
+
 === "DPI Engine"
 
     DPI（Deep Packet Inspection）は、インテリジェントなネットワーク管理の中核となる機能です。送信元または宛先アドレスのみを識別する従来のルーターの制約を超え、パケットのペイロードを詳細に分析します。シグネチャライブラリとの照合により、ユーザーが利用するアプリケーションやWebサイトを正確に識別し、きめ細かなトラフィックの分類と制御を実現します。
@@ -534,11 +550,13 @@ VPN（仮想プライベートネットワーク）は、デバイスとVPNサ�
 
 === "Parental Control"
 
-    Parental Controlは、子どものデバイスを管理および制御するために設計されています。スクリーン時間の制限や特定コンテンツへのアクセス制限が含まれます。
+    Parental Controlでは、柔軟なスケジュール設定とコンテンツ制限により、お子様のオンライン活動を管理できます。不適切なアプリやWebサイトをワンクリックでブロックしたり、必要に応じてドメインを手動で入力したりできます。
 
     ペアレンタルコントロールの設定については、[Parental Control](../../interface_guide/parental_control_v4.9.md)を参照してください。
 
 ## セキュリティ {#security}
+
+Web管理パネルの左側で、**SECURITY**に移動します。
 
 === "Port Forwarding"
 
@@ -569,6 +587,8 @@ VPN（仮想プライベートネットワーク）は、デバイスとVPNサ�
     NAT設定については、[NAT Mode](../../interface_guide/nat_settings.md)を参照してください。
 
 ## アプリケーション {#applications}
+
+Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
 === "Plug-ins"
 
@@ -615,6 +635,8 @@ VPN（仮想プライベートネットワーク）は、デバイスとVPNサ�
     Torの設定については、[Tor](../../interface_guide/tor.md)を参照してください。
 
 ## システム {#system}
+
+Web管理パネルの左側で、**SYSTEM**に移動します。
 
 === "Overview"
 

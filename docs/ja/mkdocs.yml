@@ -391,6 +391,7 @@ nav:
   - ホーム: index.md
   - ユーザーガイド:
       - 概要: user_guide/index.md
+      - HaLowLink 2: user_guide/gl-halowlink2/index.md
       - GL-VB7200BE (Velica 7 Hub): user_guide/gl-vb7200be/index.md
       - GL-VB3600BE (Velica 7 Node): user_guide/gl-vb3600be/index.md
       - GL-MT6000 (Fortify): user_guide/gl-mt6000ft/index.md
@@ -579,17 +580,6 @@ nav:
           - WireGuard クライアント: interface_guide/wireguard_client.md
           - WireGuard サーバー: interface_guide/wireguard_server.md
           - ExpressVPNのアクティベーション: interface_guide/expressvpn_activation_guide.md
-      - アプリケーション:
-          - プラグイン: interface_guide/plugins.md
-          - ダイナミック DNS: interface_guide/ddns.md
-          - ネットワークストレージ: interface_guide/network_storage.md
-          - AdGuard Home: interface_guide/adguardhome.md
-          - ペアレンタルコントロール: interface_guide/parental_control.md
-          - Bark: interface_guide/bark.md
-          - Tailscale: interface_guide/tailscale.md
-          - ZeroTier: interface_guide/zerotier.md
-          - Tor: interface_guide/tor.md
-          - eSIM 管理: interface_guide/esim_management.md
       - ネットワーク:
           - ファイアウォール: interface_guide/firewall.md
           - ポートフォワーディング: interface_guide/port_forwarding.md
@@ -600,11 +590,11 @@ nav:
           - IoT ネットワーク: interface_guide/iot_network.md
           - DNS: interface_guide/dns.md
           - Ethernet ポート: interface_guide/ethernet_port_v4.10.md
-          - ネットワークモード: interface_guide/network_mode.md
           - IPv6: interface_guide/ipv6.md
           - MAC アドレス: interface_guide/mac_address.md
-          - ドロップインゲートウェイ: interface_guide/drop-in_gateway.md
           - IGMP スヌーピング: interface_guide/igmp_snooping.md
+          - ネットワークモード: interface_guide/network_mode.md
+          - ドロップインゲートウェイ: interface_guide/drop-in_gateway.md
           - ハードウェアアクセラレーション: interface_guide/hardware_acceleration.md
           - ネットワークアクセラレーション: interface_guide/network_acceleration.md
           - NAT 設定: interface_guide/nat_settings.md
@@ -623,18 +613,29 @@ nav:
           - ACL: interface_guide/acl.md
           - 管理者アクセス: interface_guide/admin_access.md
           - NATモード: interface_guide/nat_settings.md
+      - アプリケーション:
+          - プラグイン: interface_guide/plugins.md
+          - ダイナミック DNS: interface_guide/ddns.md
+          - ネットワークストレージ: interface_guide/network_storage.md
+          - AdGuard Home: interface_guide/adguardhome.md
+          - ペアレンタルコントロール: interface_guide/parental_control.md
+          - Bark: interface_guide/bark.md
+          - Tailscale: interface_guide/tailscale.md
+          - ZeroTier: interface_guide/zerotier.md
+          - Tor: interface_guide/tor.md
+          - eSIM 管理: interface_guide/esim_management.md
       - システム:
           - 概要: interface_guide/system_overview.md
+          - 管理者パスワード: interface_guide/admin_password.md
           - アップグレード: interface_guide/upgrade.md
           - スケジュールされたタスク: interface_guide/scheduled_tasks.md
-          - 管理者パスワード: interface_guide/admin_password.md
           - ディスプレイ管理: interface_guide/display_management.md
           - USB & 電源: interface_guide/usb_power.md
           - タイムゾーン: interface_guide/time_zone.md
           - トグルボタン設定: interface_guide/toggle_button_settings.md
-          - ログ: interface_guide/log.md
           - セキュリティ: interface_guide/security.md
           - ファームウェアのリセット: interface_guide/reset_firmware.md
+          - ログ: interface_guide/log.md
           - 詳細設定: interface_guide/advanced_settings.md
           - 言語: interface_guide/ui_languages.md
           - ヘルプ: interface_guide/help.md

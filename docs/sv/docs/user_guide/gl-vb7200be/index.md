@@ -321,7 +321,7 @@ Gå till **FLOW CONTROL** till vänster i webbadministrationspanelen.
 
 === "Parental Control"
 
-    Parental Control hjälper dig att hantera och styra dina barns enheter. Funktionen kan bland annat begränsa deras skärmtid och åtkomst till visst innehåll. Mer information finns i [Parental Control](../../interface_guide/parental_control_v4.9.md).
+    Parental Control hjälper dig att hantera dina barns aktiviteter på nätet med flexibla scheman och innehållsbegränsningar. Du kan blockera olämpliga appar och webbplatser med ett klick eller ange domäner manuellt efter behov. Läs [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Säkerhet {#security}
 

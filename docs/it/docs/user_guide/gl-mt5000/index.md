@@ -79,15 +79,27 @@ Configura Brume 3 utilizzando uno dei metodi di connessione Internet supportati:
 
 ---
 
-Di seguito trovi una panoramica delle funzioni disponibili nel pannello di amministrazione web di Brume 3.
+Le sezioni seguenti descrivono ogni menu nella barra di navigazione sinistra del pannello di amministrazione web di Brume 3.
+
+## Internet {#internet}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **INTERNET**.
+
+Questa pagina mostra lo stato della connessione Internet del router e il numero di dispositivi collegati. Consente inoltre di configurare fino a tre metodi di accesso a Internet: Ethernet, Tethering e Cellular, a seconda del modello di router. Puoi utilizzare Setup Wizard per farti guidare nella configurazione dell’accesso a Internet.
+
+Per configurare Internet, consulta [Internet](../../interface_guide/internet.md).
 
 ## Client {#clients}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLIENTS**.
 
 La pagina Client mostra le informazioni sui dispositivi connessi. Per ogni client vengono visualizzati nome, indirizzi IP e MAC, velocità di download e upload, traffico totale, oltre alla possibilità di bloccare il client o eseguire altre azioni.
 
 Per configurare i client, fai riferimento a [Client](../../interface_guide/clients.md).
 
 ## Servizi cloud {#cloud-services}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -102,6 +114,8 @@ Per configurare i client, fai riferimento a [Client](../../interface_guide/clien
     Per configurare AstroWarp, fai riferimento a [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **VPN**.
 
 Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il tuo dispositivo e il server VPN. Fornisce un ulteriore livello di privacy e sicurezza (client VPN) e consente di accedere a una rete remota (server VPN). Brume 3 supporta OpenVPN e WireGuard.
 
@@ -120,6 +134,8 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
     * [Come configurare un server WireGuard](../../interface_guide/wireguard_server.md)
 
 ## Rete {#network}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **NETWORK**.
 
 === "Multi-WAN"
 
@@ -184,6 +200,8 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
 
 ## Controllo del traffico {#flow-control}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **FLOW CONTROL**.
+
 === "DPI Engine"
 
     DPI (Deep Packet Inspection) è una funzionalità centrale della gestione intelligente della rete. Può superare i limiti dei router tradizionali, che identificano solo indirizzi di origine o destinazione, analizzare in profondità il payload dei pacchetti dati e identificare con precisione applicazioni e siti web visitati dagli utenti tramite il confronto con una libreria di firme, consentendo una classificazione e un controllo raffinati del traffico.
@@ -226,6 +244,8 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
 
 ## Sicurezza {#security}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SECURITY**.
+
 === "Port Forwarding"
 
     Il port forwarding consente a server remoti e dispositivi su Internet di accedere ai dispositivi presenti su una rete privata.
@@ -255,6 +275,8 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
     Per configurare le impostazioni NAT, fai riferimento a [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Applicazioni {#applications}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **APPLICATIONS**.
 
 === "Plug-in"
 
@@ -301,6 +323,8 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
     * [Come configurare Tor](../../interface_guide/tor.md)
 
 ## Sistema {#system}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM**.
 
 === "Panoramica"
 

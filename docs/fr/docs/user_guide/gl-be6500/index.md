@@ -101,23 +101,35 @@ Configurez votre Flint 3e avec l'une des méthodes de connexion Internet prises 
 
 ---
 
-Vous trouverez ci-dessous un aperçu des fonctionnalités du panneau d'administration web du Flint 3e.
+Les sections suivantes décrivent chaque menu de la barre de navigation gauche du panneau d’administration web de Flint 3e.
+
+## Internet {#internet}
+
+Dans la partie gauche du panneau d’administration web, allez dans **INTERNET**.
+
+Cette page affiche l’état de la connexion Internet de votre routeur, l’état du Wi-Fi et le nombre d’appareils connectés. Selon le modèle de votre routeur, elle permet également de configurer jusqu’à quatre méthodes d’accès à Internet : Ethernet, Repeater, Tethering et Cellular. Le Setup Wizard vous guide dans la configuration de l’accès à Internet.
+
+Pour les instructions de configuration, consultez [Internet](../../interface_guide/internet.md).
 
 ## Wi-Fi {#wireless}
 
-La page Wireless vous permet de configurer les paramètres des réseaux Wi-Fi 5 GHz et 2.4 GHz, notamment l'activation du Wi-Fi, la puissance TX, le nom du réseau Wi-Fi (SSID), l'activation d'un BSSID aléatoire, le mode de sécurité Wi-Fi et le mot de passe, la visibilité du SSID, ainsi que le mode Wi-Fi, la bande passante et le canal.
-    
-En outre, Flint 3e prend en charge le Wi-Fi MLO, c'est-à-dire Multi-Link Operation, qui combine plusieurs réseaux sans fil simultanément afin d'offrir une bande passante plus élevée et des connexions plus fiables.
+Dans la partie gauche du panneau d’administration web, allez dans **WIRELESS**.
+
+La page Wireless permet de configurer le Wi-Fi MLO ainsi que les réseaux Main Network, Guest Network et IoT Network. Lors de la création d’un réseau Wi-Fi MLO, sélectionnez les bandes 2.4 GHz et 5 GHz. Pour les réseaux Main Network, Guest Network et IoT Network, vous pouvez configurer chaque bande séparément.
 
 Pour configurer Wireless, reportez-vous à [Wireless](../../interface_guide/wireless.md).
 
 ## Clients {#clients}
+
+Dans la partie gauche du panneau d’administration web, allez dans **CLIENTS**.
 
 La page Clients affiche les informations relatives aux appareils connectés. Pour chaque client, elle indique le nom, les adresses IP et MAC, les vitesses de téléchargement et d'envoi, le trafic total, et permet de bloquer le client ou d'effectuer d'autres actions.
 
 Pour configurer Clients, reportez-vous à [Clients](../../interface_guide/clients.md).
 
 ## Services cloud {#cloud-services}
+
+Dans la partie gauche du panneau d’administration web, allez dans **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -132,6 +144,8 @@ Pour configurer Clients, reportez-vous à [Clients](../../interface_guide/client
     Pour configurer AstroWarp, reportez-vous à [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
+
+Dans la partie gauche du panneau d’administration web, allez dans **VPN**.
 
 Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre votre appareil et le serveur VPN. Il ajoute une couche supplémentaire de confidentialité et de sécurité (client VPN) et vous permet d'accéder à un réseau distant (serveur VPN). Flint 3e prend en charge OpenVPN et WireGuard.
 
@@ -150,6 +164,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     * [Configurer un serveur WireGuard](../../interface_guide/wireguard_server.md)
 
 ## Réseau {#network}
+
+Dans la partie gauche du panneau d’administration web, allez dans **NETWORK**.
 
 === "Multi-WAN"
 
@@ -226,6 +242,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
 
 ## Contrôle du trafic {#flow-control}
 
+Dans la partie gauche du panneau d’administration web, allez dans **FLOW CONTROL**.
+
 === "DPI Engine"
 
     DPI (Deep Packet Inspection) est une fonction essentielle de la gestion intelligente des réseaux. Elle dépasse les limites des routeurs traditionnels, qui identifient uniquement les adresses source ou de destination, en analysant en profondeur le contenu des paquets. La comparaison avec une bibliothèque de signatures identifie avec précision les applications et sites Web consultés afin d’affiner la classification et le contrôle du trafic.
@@ -262,11 +280,13 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
 
 === "Parental Control"
 
-    Parental Control aide à gérer et à contrôler les appareils de vos enfants, notamment en limitant leur temps d’écran et l’accès à certains contenus.
+    Parental Control vous permet de gérer les activités en ligne de vos enfants grâce à des horaires flexibles et à des restrictions de contenu. Vous pouvez bloquer les applications et sites web inappropriés en un clic ou saisir manuellement des domaines selon vos besoins.
 
     Pour configurer le contrôle parental, consultez [contrôle parental](../../interface_guide/parental_control_v4.9.md).
 
 ## Sécurité {#security}
+
+Dans la partie gauche du panneau d’administration web, allez dans **SECURITY**.
 
 === "Port Forwarding"
 
@@ -297,6 +317,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     Pour configurer les paramètres NAT, consultez [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Applications {#applications}
+
+Dans la partie gauche du panneau d’administration web, allez dans **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -349,6 +371,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     Pour plus de détails, consultez [Tor](../../interface_guide/tor.md).
 
 ## Système {#system}
+
+Dans la partie gauche du panneau d’administration web, allez dans **SYSTEM**.
 
 === "Overview"
 

@@ -127,9 +127,19 @@ Web ブラウザを起動し、アドレスバーに `192.168.8.1` と入力す�
 
 ---
 
-以下では、Spitz Plus の Web 管理パネルの機能を概説します。
+以下のセクションでは、Spitz PlusのWeb管理パネルの左側ナビゲーションバーにある各メニューを説明します。
+
+## インターネット {#internet}
+
+Web管理パネルの左側で、**INTERNET**に移動します。
+
+このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。Setup Wizardを使用すると、案内に従ってインターネット接続を設定できます。
+
+設定方法は、[Internet](../../interface_guide/internet.md)を参照してください。
 
 ## Wireless {#wireless}
+
+Web管理パネルの左側で、**WIRELESS**に移動します。
 
 Wireless ページでは、5 GHz と 2.4 GHz の Wi-Fi ネットワークの設定を行えます。Wi-Fi の有効化/無効化、送信出力（TX power）の設定、Wi-Fi 名（SSID）の指定、ランダム化 BSSID の有効化/無効化、Wi-Fi セキュリティモードの選択、Wi-Fi パスワードの設定、SSID の表示設定、Wi-Fi モード、帯域幅、チャンネルの選択が含まれます。
 
@@ -137,11 +147,15 @@ Wireless ページでは、5 GHz と 2.4 GHz の Wi-Fi ネットワークの設�
 
 ## Clients {#clients}
 
+Web管理パネルの左側で、**CLIENTS**に移動します。
+
 Clients ページには、接続中のデバイス情報が表示されます。各クライアントについて、デバイス名、接続タイプ（Ethernet 経由か Wi-Fi 経由か）、IP アドレス、MAC アドレス、ダウンロード/アップロード速度、総トラフィックが表示され、IP の予約、クライアントのブロック、その他の操作も行えます。
 
 Clients の設定については、[Clients](../../interface_guide/clients.md)を参照してください。
 
 ## クラウドサービス {#cloud-services}
+
+Web管理パネルの左側で、**CLOUD SERVICES**に移動します。
 
 === "GoodCloud"
 
@@ -158,6 +172,8 @@ Clients の設定については、[Clients](../../interface_guide/clients.md)�
     **注：** AstroWarp を使用するには、Spitz Plus のファームウェアを v4.8 以降にアップグレードしてください。
 
 ## VPN {#vpn}
+
+Web管理パネルの左側で、**VPN**に移動します。
 
 VPN（仮想プライベートネットワーク）は、デバイスと VPN サーバー間に安全で暗号化された通信を作成します。プライバシーとセキュリティを強化し（VPN クライアント）、リモートネットワークへのアクセス（VPN サーバー）も可能にします。Spitz Plus は OpenVPN と WireGuard に対応しています。
 
@@ -176,6 +192,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     * [WireGuard サーバーの設定方法](../../interface_guide/wireguard_server.md)
 
 ## アプリケーション {#applications}
+
+Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
 === "Plug-ins"
 
@@ -224,6 +242,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     <iframe width="560" height="315" src="https://www.youtube.com/embed/hyHh8pAxgVw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## ネットワーク {#network}
+
+Web管理パネルの左側で、**NETWORK**に移動します。
 
 === "Port forwarding"
 
@@ -299,6 +319,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     NAT 設定については、[NAT Settings](../../interface_guide/nat_settings.md)を参照してください。
 
 ## システム {#system}
+
+Web管理パネルの左側で、**SYSTEM**に移動します。
 
 === "Overview"
 

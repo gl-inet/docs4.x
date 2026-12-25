@@ -391,6 +391,7 @@ nav:
   - Inicio: index.md
   - Guía del usuario:
     - Información general: user_guide/index.md
+    - HaLowLink 2: user_guide/gl-halowlink2/index.md
     - GL-VB7200BE (Velica 7 Hub): user_guide/gl-vb7200be/index.md
     - GL-VB3600BE (Velica 7 Node): user_guide/gl-vb3600be/index.md
     - GL-MT6000 (Fortify): user_guide/gl-mt6000ft/index.md
@@ -579,17 +580,6 @@ nav:
       - Cliente WireGuard: interface_guide/wireguard_client.md
       - Servidor WireGuard: interface_guide/wireguard_server.md
       - Activación de ExpressVPN: interface_guide/expressvpn_activation_guide.md
-    - Aplicaciones:
-      - Complementos: interface_guide/plugins.md
-      - DNS dinámico: interface_guide/ddns.md
-      - Almacenamiento en red: interface_guide/network_storage.md
-      - AdGuard Home: interface_guide/adguardhome.md
-      - Control parental: interface_guide/parental_control.md
-      - Bark: interface_guide/bark.md
-      - Tailscale: interface_guide/tailscale.md
-      - ZeroTier: interface_guide/zerotier.md
-      - Tor: interface_guide/tor.md
-      - Gestión de eSIM: interface_guide/esim_management.md
     - Red:
       - Firewall: interface_guide/firewall.md
       - Reenvío de puertos: interface_guide/port_forwarding.md
@@ -600,11 +590,11 @@ nav:
       - IoT Network: interface_guide/iot_network.md
       - DNS: interface_guide/dns.md
       - Puerto Ethernet: interface_guide/ethernet_port_v4.10.md
-      - Modo de red: interface_guide/network_mode.md
       - IPv6: interface_guide/ipv6.md
       - Dirección MAC: interface_guide/mac_address.md
-      - Drop-in Gateway: interface_guide/drop-in_gateway.md
       - IGMP Snooping: interface_guide/igmp_snooping.md
+      - Modo de red: interface_guide/network_mode.md
+      - Drop-in Gateway: interface_guide/drop-in_gateway.md
       - Aceleración de hardware: interface_guide/hardware_acceleration.md
       - Aceleración de red: interface_guide/network_acceleration.md
       - Configuración de NAT: interface_guide/nat_settings.md
@@ -623,18 +613,29 @@ nav:
       - ACL: interface_guide/acl.md
       - Acceso de administrador: interface_guide/admin_access.md
       - Modo NAT: interface_guide/nat_settings.md
+    - Aplicaciones:
+      - Complementos: interface_guide/plugins.md
+      - DNS dinámico: interface_guide/ddns.md
+      - Almacenamiento en red: interface_guide/network_storage.md
+      - AdGuard Home: interface_guide/adguardhome.md
+      - Control parental: interface_guide/parental_control.md
+      - Bark: interface_guide/bark.md
+      - Tailscale: interface_guide/tailscale.md
+      - ZeroTier: interface_guide/zerotier.md
+      - Tor: interface_guide/tor.md
+      - Gestión de eSIM: interface_guide/esim_management.md
     - Sistema:
       - Información general: interface_guide/system_overview.md
+      - Contraseña de administrador: interface_guide/admin_password.md
       - Actualización: interface_guide/upgrade.md
       - Tareas programadas: interface_guide/scheduled_tasks.md
-      - Contraseña de administrador: interface_guide/admin_password.md
       - Gestión de pantalla: interface_guide/display_management.md
       - USB y alimentación: interface_guide/usb_power.md
       - Zona horaria: interface_guide/time_zone.md
       - Configuración del botón de alternancia: interface_guide/toggle_button_settings.md
-      - Registro: interface_guide/log.md
       - Seguridad: interface_guide/security.md
       - Restablecer firmware: interface_guide/reset_firmware.md
+      - Registro: interface_guide/log.md
       - Configuración avanzada: interface_guide/advanced_settings.md
       - Idioma: interface_guide/ui_languages.md
       - Ayuda: interface_guide/help.md

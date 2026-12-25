@@ -106,15 +106,43 @@ Configura il tuo Fortify utilizzando uno dei metodi di connessione Internet supp
 
 ---
 
-Di seguito è riportata una panoramica delle funzionalità del pannello di amministrazione web di Fortify.
+Le sezioni seguenti descrivono ogni menu nella barra di navigazione sinistra del pannello di amministrazione web di Fortify.
+
+## Internet {#internet}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **INTERNET**.
+
+Questa pagina mostra lo stato della connessione Internet del router, lo stato del Wi-Fi e il numero di dispositivi collegati. Consente inoltre di configurare fino a quattro metodi di accesso a Internet: Ethernet, Repeater, Tethering e Cellular, a seconda del modello di router. Puoi utilizzare Setup Wizard per farti guidare nella configurazione dell’accesso a Internet.
+
+Per configurare Internet, consulta [Internet](../../interface_guide/internet.md).
+
+## DNS {#dns}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **DNS**.
+
+Le impostazioni DNS del router controllano la risoluzione dei nomi di dominio in indirizzi IP. Questa pagina consente di utilizzare i server DNS ottenuti automaticamente dai dispositivi a monte o di impostarne di personalizzati. Puoi anche configurare le opzioni DNS e modificare le regole degli host statici.
+
+Per configurare DNS, consulta [DNS](../../interface_guide/dns_v4.11.md).
 
 ## Senza fili {#wireless}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **WIRELESS**.
 
 La pagina Wireless ti consente di configurare le reti Wi-Fi di Fortify, tra cui Rete principale, Rete ospite e Rete IoT. Ciascuna rete supporta entrambe le bande da 2,4 GHz e 5 GHz.
 
 Per impostare la modalità wireless, fare riferimento a [Wireless](../../interface_guide/wireless.md).
 
+## Mesh {#mesh}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **MESH**.
+
+Mesh è una funzionalità basata sullo standard Wi-Fi EasyMesh™ che estende la copertura Wi-Fi a tutta la casa e consente il roaming senza interruzioni. Se disponi di più router GL.iNet, configurane uno come router principale e gli altri come nodi Mesh per il roaming Wi-Fi senza interruzioni in tutta la casa.
+
+Per configurare Mesh, consulta [Mesh](../../interface_guide/mesh.md).
+
 ## Clienti {#clients}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLIENTS**.
 
 La pagina Client visualizza informazioni sui dispositivi connessi, inclusi nome del dispositivo, tipo di connessione, indirizzi IP e MAC, velocità di download e upload, traffico e offre la possibilità di bloccare client specifici con un clic o eseguire altre azioni.
 
@@ -122,19 +150,31 @@ Per i dettagli fare riferimento a [Clienti](../../interface_guide/clients.md).
 
 ## Servizi cloud {#cloud-services}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLOUD SERVICES**.
+
+=== "GL.iNet Account"
+
+    GL.iNet Account consente di collegare e gestire i dispositivi e i servizi cloud. Puoi accedere agevolmente sia a GoodCloud sia alla glinet App, con un’esperienza sicura e migliorata. In questo modo puoi gestire la rete più comodamente, ovunque e in qualsiasi momento.
+
+    Per ulteriori informazioni, consulta [GL.iNet Account](../../interface_guide/glinet_account.md).
+
 === "GoodCloud"
 
-    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} fornisce un modo facile e semplice per accedere e gestire in remoto i router GL.iNet.
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} offre un modo semplice per accedere da remoto e gestire i router GL.iNet.
 
-    Per i dettagli fare riferimento a [GoodCloud](../../interface_guide/cloud.md).
+    Per configurare GoodCloud, consulta [GoodCloud](../../interface_guide/cloud.md).
 
-=== "AstroWarp"
+=== "GoodPAS"
 
-    AstroWarp è una funzionalità creata per la rete remota senza interruzioni sui router GL.iNet. Adotta il protocollo AmneziaWG con offuscamento del traffico integrato, offrendo un accesso remoto stabile e sicuro sempre e ovunque.
+    GoodPAS è una funzione di rete avanzata progettata per semplificare l’accesso remoto e la gestione dei dispositivi. La funzione GoodPAS integrata nei router GL.iNet utilizza il protocollo AmneziaWG con offuscamento del traffico integrato per fornire connessioni sicure e stabili.
 
-    Fare riferimento a [AstroWarp](../../interface_guide/astrowarp.md) per i dettagli.
+    GoodPAS stabilisce connessioni sicure tra un Main Node e uno o più Client Nodes. Consente a Fortify di funzionare come Main Node nella rete domestica. I Client Nodes collegati possono accedere da remoto alla rete domestica e instradare il traffico Internet attraverso di essa.
+
+    Per configurare GoodPAS, consulta [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
 ## VPN {#vpn}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **VPN**.
 
 Una VPN (virtual private network) stabilisce tunnel di traffico sicuri e crittografati tra il tuo dispositivo locale e il server VPN. Aggiunge un ulteriore livello di privacy e sicurezza al client VPN e consente l'accesso alla rete di server VPN remota.
 
@@ -148,6 +188,8 @@ Per configurare un server WireGuard, fare riferimento a [WireGuard Server](../..
 
 ## Rete {#network}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **NETWORK**.
+
 === "Multi-WAN"
 
     Multi-WAN è una funzionalità di rete che consente di configurare il router con più connessioni Internet (ad esempio cellulare, ripetitore ed Ethernet) contemporaneamente. Se la tua attuale connessione Internet non funziona, il router passerà automaticamente a un'altra connessione Internet. Ciò garantisce un accesso a Internet fluido e ininterrotto.
@@ -156,35 +198,15 @@ Per configurare un server WireGuard, fare riferimento a [WireGuard Server](../..
 
 === "LAN"
 
-    Una LAN, o Local Area Network, è una rete che collega computer e dispositivi all'interno di un'area geografica limitata, come una casa o un ufficio. Questa è la rete locale a cui si collega il dispositivo quando è connesso alla rete Wi-Fi principale o tramite un cavo Ethernet. La pagina LAN copre le Impostazioni di base, le Impostazioni del server DHCP e la Prenotazione degli indirizzi.
+    La pagina LAN centralizza la configurazione e la gestione di Main Network, Guest Network, IoT Network e delle reti VLAN personalizzate. Puoi creare e gestire più sottoreti per isolare diversi tipi di dispositivi o traffico.
 
-    Fare riferimento a [LAN](../../interface_guide/lan.md) per i dettagli.
-
-=== "Guest Network"
-
-    La pagina Rete ospite ti consente di creare una rete Wi-Fi dedicata per i visitatori. Isolato dalla rete primaria, migliora la sicurezza fornendo al contempo un comodo accesso a Internet. È possibile impostare una sottorete ospite all'interno degli intervalli di indirizzi privati ​​IPv4 `192.168.0.0/16`, `172.16.0.0/12` o `10.0.0.0/8`, specificare il gateway e gli indirizzi IP della maschera di rete.
-
-    Per i dettagli fare riferimento a [Rete ospite](../../interface_guide/guest_network.md).
-
-=== "IoT Network"
-
-    La pagina Rete IoT consente di creare una rete Wi-Fi dedicata per i dispositivi IoT. Isolato dalla rete primaria, offre migliore compatibilità e maggiore sicurezza.
-
-    Per i dettagli fare riferimento a [Rete IoT](../../interface_guide/iot_network.md).
-
-<br>
-
-=== "DNS"
-
-    Le impostazioni DNS sul router controllano il modo in cui i nomi di dominio vengono tradotti in indirizzi IP. Questa pagina consente di utilizzare il server DNS(s) ottenuto automaticamente dai dispositivi upstream o di impostarne di personalizzati e di configurare le priorità DNS.
-
-    Per i dettagli fare riferimento a [DNS](../../interface_guide/dns.md).
+    Per ulteriori informazioni, consulta [LAN](../../interface_guide/lan_4.11.md).
 
 === "Ethernet Port"
 
-    La pagina Porta Ethernet consente di gestire i ruoli della porta Ethernet (WAN/LAN) e visualizzare i dettagli della porta come l'indirizzo MAC e la velocità negoziata.
+    La pagina Ethernet Port consente di visualizzare lo stato di connessione di ogni porta, gestire i ruoli delle porte Ethernet (WAN/LAN) e consultare dettagli come indirizzo MAC e velocità negoziata. Puoi anche assegnare le porte fisiche a qualsiasi sottorete che hai creato.
 
-    Fare riferimento a [Porta Ethernet](../../interface_guide/ethernet_port.md) per i dettagli.
+    Per ulteriori informazioni, consulta [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
 
 === "IPv6"
 
@@ -192,13 +214,13 @@ Per configurare un server WireGuard, fare riferimento a [WireGuard Server](../..
 
     Per i dettagli fare riferimento a [IPV6](../../interface_guide/ipv6.md).
 
+<br>
+
 === "IGMP Snooping"
 
     Lo snooping IGMP è una tecnica di ottimizzazione della rete utilizzata negli switch Ethernet per gestire e controllare il traffico multicast.
 
     Fare riferimento a [Snooping IGMP](../../interface_guide/igmp_snooping.md) per i dettagli.
-
-<br>
 
 === "Network Mode"
 
@@ -220,13 +242,13 @@ Per configurare un server WireGuard, fare riferimento a [WireGuard Server](../..
 
 ## Controllo del flusso {#flow-control}
 
-=== "DPI Engine"
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **FLOW CONTROL**.
 
-    DPI (Deep Packet Inspection) è una funzionalità fondamentale della gestione della rete intelligente. Può superare le limitazioni dei router tradizionali (che identificano solo gli indirizzi di origine o destinazione), analizzare in profondità i carichi utili dei pacchetti di dati e identificare con precisione le applicazioni e i siti Web a cui hanno avuto accesso gli utenti attraverso il confronto delle librerie di funzionalità, consentendo una classificazione e un controllo raffinati del traffico.
+=== "Network Quality"
 
-    Integrata con [Netify](https://www.netify.ai/){target="_blank"}, la funzionalità GL.iNet DPI adotta un plug-in incorporato leggero per un'implementazione efficiente. Con il database delle firme aggiornato online Netify, consente una gestione affidabile, rendendo il controllo della rete più accurato ed efficiente.
+    La dashboard Network Quality monitora la qualità della connessione Internet in tempo reale. Valuta la reattività, la latenza e le prestazioni DNS, rilevando interruzioni della connessione e perdite di pacchetti. Queste metriche aiutano a identificare instabilità della rete e problemi di connettività che i soli test della larghezza di banda potrebbero non rilevare.
 
-    Fare riferimento a [Motore DPI](../../interface_guide/dpi_engine.md) per i dettagli.
+    Per ulteriori informazioni, consulta [Network Quality](../../interface_guide/network_quality.md).
 
 === "Data Statistics"
 
@@ -256,11 +278,25 @@ Per configurare un server WireGuard, fare riferimento a [WireGuard Server](../..
 
 === "Parental Control"
 
-    Parental Control è progettato per aiutarti a gestire e controllare i dispositivi dei tuoi figli. Include la limitazione del tempo di visualizzazione e la restrizione dell'accesso a determinati contenuti.
+    Parental Control consente di gestire le attività online dei tuoi figli tramite orari flessibili e restrizioni dei contenuti. Puoi bloccare app e siti web inappropriati con un clic oppure inserire manualmente i domini in base alle necessità.
 
     Per i dettagli fare riferimento a [Controllo genitoriale](../../interface_guide/parental_control_v4.9.md).
 
 ## Sicurezza {#security}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SECURITY**.
+
+=== "Security Scan"
+
+    Security Scan esegue un controllo di sicurezza del router. Valuta le impostazioni di sicurezza e genera un punteggio di sicurezza, insieme ad avvisi sui rischi e suggerimenti di ottimizzazione. Puoi modificare la configurazione in base ai risultati della scansione per migliorare la sicurezza del router.
+
+    Per ulteriori informazioni, consulta [Security Scan](../../interface_guide/security_scan.md).
+
+=== "ACL"
+
+    ACL, abbreviazione di Access Control List, consente di creare regole per gestire il traffico di rete in base a protocolli di connessione, indirizzi di dispositivi e porte. Controlla se consentire o bloccare l'accesso alla rete. Se più regole ACL sono in conflitto, il sistema applica quella con priorità più alta.
+
+    Per i dettagli fare riferimento a [ACL](../../interface_guide/acl.md).
 
 === "Port forwarding"
 
@@ -268,11 +304,13 @@ Per configurare un server WireGuard, fare riferimento a [WireGuard Server](../..
 
     Fare riferimento a [Port Forwarding](../../interface_guide/port_forwarding.md) per i dettagli.
 
-=== "ACL"
+---
 
-    ACL, abbreviazione di Access Control List, consente di creare regole per gestire il traffico di rete in base a protocolli di connessione, indirizzi di dispositivi e porte. Controlla se consentire o bloccare l'accesso alla rete. Se più regole ACL sono in conflitto, il sistema applica quella con priorità più alta.
+=== "UPnP"
 
-    Per i dettagli fare riferimento a [ACL](../../interface_guide/acl.md).
+    UPnP (Universal Plug and Play) consente ai dispositivi e alle applicazioni LAN compatibili di richiedere automaticamente mappature delle porte sui router GL.iNet. Queste mappature inoltrano il traffico WAN in entrata a indirizzi IP e porte LAN specifici, consentendo ai client esterni di connettersi ai servizi locali senza configurare manualmente regole di port forwarding.
+
+    Per ulteriori informazioni, consulta [UPnP](../../interface_guide/upnp.md).
 
 === "Admin Access"
 
@@ -291,6 +329,8 @@ Per configurare un server WireGuard, fare riferimento a [WireGuard Server](../..
     Fare riferimento a [Modalità NAT](../../interface_guide/nat_settings.md) per i dettagli.
 
 ## Applicazioni {#applications}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -345,6 +385,8 @@ Per configurare un server WireGuard, fare riferimento a [WireGuard Server](../..
     Fare riferimento a [Tor](../../interface_guide/tor.md) per i dettagli.
 
 ## Sistema {#system}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM**.
 
 === "Overview"
 

@@ -79,7 +79,19 @@ Konfigurera Marble med någon av de internetanslutningsmetoder som stöds: Ether
 
 ---
 
+Följande avsnitt beskriver varje meny i navigeringsfältet till vänster i webbadministrationspanelen för Marble.
+
+## Internet {#internet}
+
+Gå till **INTERNET** till vänster i webbadministrationspanelen.
+
+Den här sidan visar routerns internetanslutningsstatus, Wi-Fi-status och antalet anslutna enheter. Du kan också konfigurera upp till två metoder för internetåtkomst: Ethernet och Repeater, beroende på routermodell.
+
+Läs [Internet](../../interface_guide/internet.md).
+
 ## Wireless {#wireless}
+
+Gå till **WIRELESS** till vänster i webbadministrationspanelen.
 
 På sidan Wireless kan du konfigurera inställningar för Wi-Fi-nätverken på 5 GHz och 2.4 GHz, bland annat aktivering/inaktivering av Wi-Fi, sändareffekt, Wi-Fi-namn (SSID), säkerhetsläge och lösenord för Wi-Fi, SSID-synlighet, Wi-Fi-läge, bandbredd och kanal.
 
@@ -87,11 +99,15 @@ Information om hur du konfigurerar Wireless finns i [Wireless](../../interface_g
 
 ## Clients {#clients}
 
+Gå till **CLIENTS** till vänster i webbadministrationspanelen.
+
 På sidan Clients visas information om anslutna enheter. För varje klient visas enhetsnamn, anslutningstyp (Ethernet eller Wi-Fi), IP- och MAC-adresser, nedladdnings- och uppladdningshastighet samt total trafik. Du kan även blockera klienten eller utföra andra åtgärder.
 
 Information om hur du konfigurerar Clients finns i [Clients](../../interface_guide/clients.md).
 
 ## VPN {#vpn}
+
+Gå till **VPN** till vänster i webbadministrationspanelen.
 
 Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindelse mellan din enhet och VPN-servern. Det ger ett extra lager av integritet och säkerhet (VPN-klient) och låter dig få åtkomst till ett fjärrnätverk (VPN-server). Marble och andra GL.iNet-routrar stöder OpenVPN och WireGuard. Marble stöder även Tor.
 
@@ -116,6 +132,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     * [How to set up Tor](../../interface_guide/tor.md)
 
 ## Program {#applications}
+
+Gå till **APPLICATIONS** till vänster i webbadministrationspanelen.
 
 === "Plug-ins"
 
@@ -154,6 +172,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     Tailscale är en VPN-tjänst som ger åtkomst till dina enheter och program var som helst. Information om konfiguration finns i [Tailscale](../../interface_guide/tailscale.md).
 
 ## Network {#network}
+
+Gå till **NETWORK** till vänster i webbadministrationspanelen.
 
 === "Firewall"
 
@@ -275,6 +295,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     Detaljerade konfigurationsanvisningar och mer information finns i [NAT Settings](../../interface_guide/nat_settings.md).
 
 ## System {#system}
+
+Gå till **SYSTEM** till vänster i webbadministrationspanelen.
 
 === "Overview"
 

@@ -106,15 +106,43 @@ Configurez votre Fortify à l'aide de l'une des méthodes de connexion Internet 
 
 ---
 
-Vous trouverez ci-dessous un aperçu des fonctionnalités du panneau d'administration Web Fortify.
+Les sections suivantes décrivent chaque menu de la barre de navigation gauche du panneau d’administration web de Fortify.
+
+## Internet {#internet}
+
+Dans la partie gauche du panneau d’administration web, allez dans **INTERNET**.
+
+Cette page affiche l’état de la connexion Internet de votre routeur, l’état du Wi-Fi et le nombre d’appareils connectés. Selon le modèle de votre routeur, elle permet également de configurer jusqu’à quatre méthodes d’accès à Internet : Ethernet, Repeater, Tethering et Cellular. Le Setup Wizard vous guide dans la configuration de l’accès à Internet.
+
+Pour les instructions de configuration, consultez [Internet](../../interface_guide/internet.md).
+
+## DNS {#dns}
+
+Dans la partie gauche du panneau d’administration web, allez dans **DNS**.
+
+Les paramètres DNS de votre routeur déterminent la traduction des noms de domaine en adresses IP. Cette page vous permet d’utiliser les serveurs DNS obtenus automatiquement auprès des appareils en amont ou d’en définir d’autres. Vous pouvez également configurer les options DNS et modifier les règles d’hôtes statiques.
+
+Pour les instructions de configuration, consultez [DNS](../../interface_guide/dns_v4.11.md).
 
 ## Sans fil {#wireless}
+
+Dans la partie gauche du panneau d’administration web, allez dans **WIRELESS**.
 
 La page Sans fil vous permet de configurer les réseaux Wi-Fi de Fortify, y compris le réseau principal, le réseau invité et le réseau IoT. Chaque réseau prend en charge les bandes 2,4 GHz et 5 GHz.
 
 Pour configurer le sans fil, reportez-vous à [Sans fil](../../interface_guide/wireless.md).
 
+## Mesh {#mesh}
+
+Dans la partie gauche du panneau d’administration web, allez dans **MESH**.
+
+Mesh est une fonctionnalité basée sur la norme Wi-Fi EasyMesh™ qui étend la couverture Wi-Fi à tout le domicile et permet une itinérance transparente. Si vous disposez de plusieurs routeurs GL.iNet, configurez-en un comme routeur principal et les autres comme nœuds mesh pour bénéficier d’une itinérance Wi-Fi transparente dans votre domicile.
+
+Pour plus d’informations, consultez [Mesh](../../interface_guide/mesh.md).
+
 ## Clients {#clients}
+
+Dans la partie gauche du panneau d’administration web, allez dans **CLIENTS**.
 
 La page Clients affiche des informations sur les appareils connectés, notamment le nom de l'appareil, le type de connexion, les adresses IP et MAC, les vitesses de téléchargement et de téléchargement, le trafic, et offre la possibilité de bloquer un client spécifique en un seul clic ou d'effectuer d'autres actions.
 
@@ -122,19 +150,31 @@ Veuillez vous référer à [Clients](../../interface_guide/clients.md) pour plus
 
 ## Services cloud {#cloud-services}
 
+Dans la partie gauche du panneau d’administration web, allez dans **CLOUD SERVICES**.
+
+=== "GL.iNet Account"
+
+    GL.iNet Account permet de connecter et de gérer vos appareils et services Cloud. Vous pouvez accéder facilement à GoodCloud et à la glinet App afin de gérer votre réseau de façon sécurisée et pratique, où que vous soyez et à tout moment.
+
+    Pour configurer GL.iNet Account, consultez [GL.iNet Account](../../interface_guide/glinet_account.md).
+
 === "GoodCloud"
 
     GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} fournit un moyen simple et facile d'accéder et de gérer à distance vos routeurs GL.iNet.
 
     Veuillez vous référer à [GoodCloud](../../interface_guide/cloud.md) pour plus de détails.
 
-=== "AstroWarp"
+=== "GoodPAS"
 
-    AstroWarp est une fonctionnalité conçue pour une mise en réseau à distance transparente sur les routeurs GL.iNet. Il adopte le protocole AmneziaWG avec obscurcissement du trafic intégré, offrant un accès à distance stable et sécurisé à tout moment et en tout lieu.
+    GoodPAS est une fonctionnalité réseau avancée conçue pour faciliter l’accès à distance et la gestion des appareils. La fonction GoodPAS intégrée aux routeurs GL.iNet utilise le protocole AmneziaWG avec obfuscation du trafic intégrée pour assurer des connexions sécurisées et stables.
 
-    Veuillez vous référer à [AstroWarp](../../interface_guide/astrowarp.md) pour plus de détails.
+    GoodPAS établit des connexions sécurisées entre un Main Node et un ou plusieurs Client Nodes. Fortify peut agir comme Main Node sur votre réseau domestique. Les Client Nodes connectés peuvent accéder à distance à ce réseau et y acheminer leur trafic Internet.
+
+    Pour les instructions de configuration, consultez [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
 ## VPN {#vpn}
+
+Dans la partie gauche du panneau d’administration web, allez dans **VPN**.
 
 Un VPN (réseau privé virtuel) établit des tunnels de trafic sécurisés et cryptés entre votre appareil local et le serveur VPN. Il ajoute une couche supplémentaire de confidentialité et de sécurité au client VPN et permet d'accéder au réseau du serveur VPN distant.
 
@@ -148,43 +188,25 @@ Pour configurer un serveur WireGuard, reportez-vous à [WireGuard Server](../../
 
 ## Réseau {#network}
 
+Dans la partie gauche du panneau d’administration web, allez dans **NETWORK**.
+
 === "Multi-WAN"
 
     Multi-WAN est une fonctionnalité réseau qui vous permet de configurer votre routeur avec plusieurs connexions Internet (par exemple, cellulaire, répéteur et Ethernet) en même temps. Si votre connexion Internet actuelle échoue, le routeur passera automatiquement à une autre connexion Internet. Cela garantit un accès Internet fluide et ininterrompu.
 
-Veuillez vous référer à [Multi-WAN](../../interface_guide/multi-wan.md) pour plus de détails.
+    Veuillez vous référer à [Multi-WAN](../../interface_guide/multi-wan.md) pour plus de détails.
 
 === "LAN"
 
-    Un LAN, ou Local Area Network, est un réseau qui connecte des ordinateurs et des appareils dans une zone géographique limitée, comme une maison ou un bureau. Il s'agit du réseau local auquel votre appareil rejoint lorsqu'il est connecté au Wi-Fi principal ou via un câble Ethernet. La page LAN couvre les paramètres de base, les paramètres du serveur DHCP et la réservation d'adresse.
+    La page LAN permet de configurer et de gérer de manière centralisée les réseaux Main Network, Guest Network, IoT Network et les réseaux VLAN personnalisés. Vous pouvez créer et gérer plusieurs sous-réseaux afin d’isoler différents types d’appareils ou de trafic.
 
-    Veuillez vous référer à [LAN](../../interface_guide/lan.md) pour plus de détails.
-
-=== "Guest Network"
-
-    La page Réseau invité vous permet de créer un réseau Wi-Fi dédié aux visiteurs. Isolé du réseau principal, il renforce la sécurité tout en offrant un accès Internet pratique. Vous pouvez définir un sous-réseau invité dans les plages d'adresses privées IPv4 `192.168.0.0/16`, `172.16.0.0/12` ou `10.0.0.0/8`, spécifier les adresses IP de la passerelle et du masque de réseau.
-
-    Veuillez vous référer à [Réseau invité](../../interface_guide/guest_network.md) pour plus de détails.
-
-=== "IoT Network"
-
-    La page Réseau IoT vous permet de créer un réseau Wi-Fi dédié aux appareils IoT. Isolé du réseau principal, il offre une meilleure compatibilité et une sécurité améliorée.
-
-    Veuillez vous référer à [Réseau IoT](../../interface_guide/iot_network.md) pour plus de détails.
-
-<br>
-
-=== "DNS"
-
-    Les paramètres DNS de votre routeur contrôlent la manière dont les noms de domaine sont traduits en adresses IP. Cette page vous permet d'utiliser le(s) serveur(s) DNS automatiquement obtenus à partir des appareils en amont, ou d'en définir des personnalisés, et de configurer les priorités DNS.
-
-    Veuillez vous référer à [DNS](../../interface_guide/dns.md) pour plus de détails.
+    Pour plus d’informations, consultez [LAN](../../interface_guide/lan_4.11.md).
 
 === "Ethernet Port"
 
-    La page Port Ethernet vous permet de gérer les rôles de port Ethernet (WAN/LAN) et d'afficher les détails du port tels que l'adresse MAC et la vitesse négociée.
+    La page Ethernet Port permet de consulter l’état de connexion de chaque port, de gérer le rôle des ports Ethernet (WAN/LAN) et d’afficher des détails comme l’adresse MAC et la vitesse négociée. Vous pouvez également affecter des ports physiques aux sous-réseaux que vous avez créés.
 
-    Veuillez vous référer à [Port Ethernet](../../interface_guide/ethernet_port.md) pour plus de détails.
+    Veuillez vous référer à [Port Ethernet](../../interface_guide/ethernet_port_v4.10.md) pour plus de détails.
 
 === "IPv6"
 
@@ -192,13 +214,13 @@ Veuillez vous référer à [Multi-WAN](../../interface_guide/multi-wan.md) pour 
 
     Veuillez vous référer à [IPV6](../../interface_guide/ipv6.md) pour plus de détails.
 
+<br>
+
 === "IGMP Snooping"
 
     La surveillance IGMP est une technique d'optimisation du réseau utilisée dans les commutateurs Ethernet pour gérer et contrôler le trafic de multidiffusion.
 
     Veuillez vous référer à [IGMP Snooping](../../interface_guide/igmp_snooping.md) pour plus de détails.
-
-<br>
 
 === "Network Mode"
 
@@ -220,13 +242,13 @@ Veuillez vous référer à [Multi-WAN](../../interface_guide/multi-wan.md) pour 
 
 ## Contrôle de flux {#flow-control}
 
-=== "DPI Engine"
+Dans la partie gauche du panneau d’administration web, allez dans **FLOW CONTROL**.
 
-DPI (Deep Packet Inspection) est une fonctionnalité essentielle de la gestion intelligente des réseaux. Il peut surmonter les limites des routeurs traditionnels (qui identifient uniquement les adresses source ou de destination), analyser en profondeur les charges utiles des paquets de données et identifier avec précision les applications et les sites Web accessibles par les utilisateurs grâce à une comparaison de bibliothèques de fonctionnalités, permettant une classification et un contrôle affinés du trafic.
+=== "Network Quality"
 
-    Intégrée à [Netify](https://www.netify.ai/){target="_blank"}, la fonctionnalité GL.iNet DPI adopte un plug-in intégré léger pour un déploiement efficace. Avec la base de données de signatures mise à jour en ligne de Netify, il permet une gestion fiable, rendant le contrôle du réseau plus précis et efficace.
+    Le tableau de bord Network Quality surveille la qualité de votre connexion Internet en temps réel. Il évalue la réactivité, la latence et les performances DNS tout en détectant les coupures de connexion et les pertes de paquets. Ces indicateurs vous aident à identifier les instabilités du réseau et les problèmes de connectivité que les seuls tests de bande passante peuvent ne pas révéler.
 
-    Veuillez vous référer à [Moteur DPI](../../interface_guide/dpi_engine.md) pour plus de détails.
+    Pour plus d’informations, consultez [Network Quality](../../interface_guide/network_quality.md).
 
 === "Data Statistics"
 
@@ -256,11 +278,25 @@ DPI (Deep Packet Inspection) est une fonctionnalité essentielle de la gestion i
 
 === "Parental Control"
 
-    Le contrôle parental est conçu pour vous aider à gérer et contrôler les appareils de vos enfants. Cela inclut la limitation de leur temps d’écran et la restriction de leur accès à certains contenus.
+    Parental Control vous permet de gérer les activités en ligne de vos enfants grâce à des horaires flexibles et à des restrictions de contenu. Vous pouvez bloquer les applications et sites web inappropriés en un clic ou saisir manuellement des domaines selon vos besoins.
 
     Veuillez vous référer à [Contrôle parental](../../interface_guide/parental_control_v4.9.md) pour plus de détails.
 
 ## Sécurité {#security}
+
+Dans la partie gauche du panneau d’administration web, allez dans **SECURITY**.
+
+=== "Security Scan"
+
+    Security Scan effectue un contrôle de sécurité de votre routeur. Cette fonctionnalité évalue ses paramètres de sécurité et fournit un score de sécurité, des alertes de risque et des suggestions d’optimisation. Vous pouvez ajuster votre configuration en fonction des résultats de l’analyse pour améliorer la sécurité du routeur.
+
+    Pour plus d’informations, consultez [Security Scan](../../interface_guide/security_scan.md).
+
+=== "ACL"
+
+    ACL, abréviation de Access Control List, vous permet de créer des règles pour gérer le trafic réseau en fonction des protocoles de connexion, des adresses des appareils et des ports. Il contrôle s’il faut autoriser ou bloquer l’accès au réseau. Si plusieurs règles ACL entrent en conflit, le système applique celle ayant la priorité la plus élevée.
+
+    Veuillez vous référer à [ACL](../../interface_guide/acl.md) pour plus de détails.
 
 === "Port forwarding"
 
@@ -268,11 +304,13 @@ DPI (Deep Packet Inspection) est une fonctionnalité essentielle de la gestion i
 
     Veuillez vous référer à [Redirection de port](../../interface_guide/port_forwarding.md) pour plus de détails.
 
-=== "ACL"
+---
 
-    ACL, abréviation de Access Control List, vous permet de créer des règles pour gérer le trafic réseau en fonction des protocoles de connexion, des adresses des appareils et des ports. Il contrôle s’il faut autoriser ou bloquer l’accès au réseau. Si plusieurs règles ACL entrent en conflit, le système applique celle ayant la priorité la plus élevée.
+=== "UPnP"
 
-    Veuillez vous référer à [ACL](../../interface_guide/acl.md) pour plus de détails.
+    UPnP (Universal Plug and Play) permet aux appareils et applications LAN compatibles de demander automatiquement des mappages de ports sur les routeurs GL.iNet. Ces mappages acheminent le trafic WAN entrant vers des adresses IP et des ports LAN spécifiques, permettant aux clients externes de se connecter aux services locaux sans règles de redirection de ports configurées manuellement.
+
+    Pour plus d’informations, consultez [UPnP](../../interface_guide/upnp.md).
 
 === "Admin Access"
 
@@ -291,6 +329,8 @@ DPI (Deep Packet Inspection) est une fonctionnalité essentielle de la gestion i
     Veuillez vous référer à [Mode NAT](../../interface_guide/nat_settings.md) pour plus de détails.
 
 ## Applications {#applications}
+
+Dans la partie gauche du panneau d’administration web, allez dans **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -345,6 +385,8 @@ DPI (Deep Packet Inspection) est une fonctionnalité essentielle de la gestion i
     Veuillez vous référer à [Tor](../../interface_guide/tor.md) pour plus de détails.
 
 ## Système {#system}
+
+Dans la partie gauche du panneau d’administration web, allez dans **SYSTEM**.
 
 === "Overview"
 

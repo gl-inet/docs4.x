@@ -15,6 +15,7 @@ Weet je niet welke modus je moet kiezen? Raadpleeg [Mesh versus Extender versus 
 ## Ondersteunde modellen {#supported-models}
 
 ??? "Ondersteunde modellen"
+    - GL-MT6000 (Fortify)
     - GL-BE9300 (Flint 3)
     - GL-BE3600 (Slate 7)
     - GL-MT6000 (Flint 2)
@@ -34,7 +35,6 @@ Weet je niet welke modus je moet kiezen? Raadpleeg [Mesh versus Extender versus 
     2. GL-MT5000 (Brume 3) kan alleen als hoofdrouter dienen. Dit model heeft geen ingebouwde Wi-Fi, dus Mesh-nodes moeten er via Ethernet-kabels op worden aangesloten.
 
 ??? "Niet-ondersteunde modellen"
-    - GL-MT6000 (Fortify)
     - GL-MG1300 (Mango 2)
     - GL-E5800 (Mudi 7)
     - GL-X2000 (Spitz Plus)

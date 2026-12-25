@@ -79,7 +79,19 @@ Configurez votre Marble à l'aide des méthodes de connexion Internet prises en 
 
 ---
 
+Les sections suivantes décrivent chaque menu de la barre de navigation gauche du panneau d’administration web de Marble.
+
+## Internet {#internet}
+
+Dans la partie gauche du panneau d’administration web, allez dans **INTERNET**.
+
+Cette page affiche l’état de la connexion Internet de votre routeur, l’état du Wi-Fi et le nombre d’appareils connectés. Selon le modèle de votre routeur, elle permet également de configurer jusqu’à deux méthodes d’accès à Internet : Ethernet et Repeater.
+
+Pour les instructions de configuration, consultez [Internet](../../interface_guide/internet.md).
+
 ## Sans fil {#wireless}
+
+Dans la partie gauche du panneau d’administration web, allez dans **WIRELESS**.
 
 La page Wireless permet de configurer les paramètres des réseaux Wi-Fi 5 GHz et 2.4 GHz, notamment l’activation et la désactivation du Wi-Fi, la puissance d’émission, le nom Wi-Fi (SSID), le mode de sécurité et le mot de passe Wi-Fi, la visibilité du SSID, le mode Wi-Fi, la bande passante et le canal.
 
@@ -87,11 +99,15 @@ Pour configurer le réseau sans fil, consultez [Wireless](../../interface_guide/
 
 ## Clients {#clients}
 
+Dans la partie gauche du panneau d’administration web, allez dans **CLIENTS**.
+
 La page Clients affiche les informations sur les appareils connectés. Pour chaque client, elle indique le nom de l'appareil, le type de connexion (c'est-à-dire via Ethernet ou Wi‑Fi), les adresses IP et MAC, les vitesses de téléchargement et d'envoi, le trafic total, et permet de bloquer le client ou d'effectuer d'autres actions.
 
 Pour configurer les clients, consultez [Clients](../../interface_guide/clients.md).
 
 ## VPN {#vpn}
+
+Dans la partie gauche du panneau d’administration web, allez dans **VPN**.
 
 Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre votre appareil et le serveur VPN. Il ajoute une couche supplémentaire de confidentialité et de sécurité (client VPN) et permet d'accéder à un réseau distant (serveur VPN). Marble, comme les autres routeurs GL.iNet, prend en charge OpenVPN et WireGuard. Il prend également en charge Tor.
 
@@ -116,6 +132,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     * [Comment configurer Tor](../../interface_guide/tor.md)
 
 ## Applications {#applications}
+
+Dans la partie gauche du panneau d’administration web, allez dans **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -154,6 +172,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     Tailscale est un service VPN qui vous permet d'accéder à vos appareils et à vos applications où que vous soyez. Pour configurer Tailscale, consultez [Tailscale](../../interface_guide/tailscale.md).
 
 ## Réseau {#network}
+
+Dans la partie gauche du panneau d’administration web, allez dans **NETWORK**.
 
 === "Firewall"
 
@@ -275,6 +295,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     Pour des instructions détaillées et plus d'informations, consultez [NAT Settings](../../interface_guide/nat_settings.md).
 
 ## Système {#system}
+
+Dans la partie gauche du panneau d’administration web, allez dans **SYSTEM**.
 
 === "Overview"
 

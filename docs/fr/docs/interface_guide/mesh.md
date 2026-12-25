@@ -15,6 +15,7 @@ Vous ne savez pas quel mode choisir ? Consultez la [comparaison des modes Mesh, 
 ## Modèles pris en charge {#supported-models}
 
 ??? "Modèles pris en charge"
+    - GL-MT6000 (Fortify)
     - GL-BE9300 (Flint 3)
     - GL-BE3600 (Slate 7)
     - GL-MT6000 (Flint 2)
@@ -34,7 +35,6 @@ Vous ne savez pas quel mode choisir ? Consultez la [comparaison des modes Mesh, 
     2. GL-MT5000 (Brume 3) peut uniquement servir de routeur principal. Il ne dispose pas de Wi-Fi intégré ; les nœuds Mesh doivent donc y être reliés par des câbles Ethernet.
 
 ??? "Modèles non pris en charge"
-    - GL-MT6000 (Fortify)
     - GL-MG1300 (Mango 2)
     - GL-E5800 (Mudi 7)
     - GL-X2000 (Spitz Plus)

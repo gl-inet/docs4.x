@@ -99,7 +99,19 @@ Configureer je Flint met een van de ondersteunde methoden voor internetverbindin
 
 ---
 
+De volgende gedeelten beschrijven elk menu in de linkernavigatiebalk van het webbeheerpaneel van Flint.
+
+## Internet {#internet}
+
+Ga links in het webbeheerpaneel naar **INTERNET**.
+
+Deze pagina toont de status van de internetverbinding van je router, de Wi-Fi-status en het aantal verbonden apparaten. Je kunt ook maximaal vier methoden voor internettoegang configureren: Ethernet, Repeater, Tethering en Cellular, afhankelijk van je routermodel. Je kunt de Setup Wizard gebruiken om je te begeleiden bij het instellen van internettoegang.
+
+Raadpleeg [Internet](../../interface_guide/internet.md).
+
 ## Wireless {#wireless}
+
+Ga links in het webbeheerpaneel naar **WIRELESS**.
 
 Op de pagina Wireless kun je instellingen voor zowel het 5 GHz- als het 2.4 GHz-Wi-Fi-netwerk configureren. Je kunt Wi-Fi inschakelen, het TX-vermogen instellen, de Wi-Fi-naam (SSID) opgeven, een willekeurige BSSID inschakelen, de Wi-Fi-beveiligingsmodus en het wachtwoord selecteren, de zichtbaarheid van de SSID configureren en de Wi-Fi-modus, bandbreedte en het kanaal kiezen.
 
@@ -107,11 +119,15 @@ Raadpleeg [Wireless](../../interface_guide/wireless_v4.8.md) om Wireless in te s
 
 ## Clients {#clients}
 
+Ga links in het webbeheerpaneel naar **CLIENTS**.
+
 De pagina Clients toont informatie over verbonden apparaten. Voor elke client worden de naam, het IP- en MAC-adres, de download- en uploadsnelheid en het totale verkeer weergegeven. Je kunt de client ook blokkeren en andere handelingen uitvoeren.
 
 Raadpleeg [Clients](../../interface_guide/clients.md) om Clients in te stellen.
 
 ## Clouddiensten {#cloud-services}
+
+Ga links in het webbeheerpaneel naar **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -126,6 +142,8 @@ Raadpleeg [Clients](../../interface_guide/clients.md) om Clients in te stellen.
     Raadpleeg [AstroWarp](../../interface_guide/astrowarp.md) om AstroWarp in te stellen.
 
 ## VPN {#vpn}
+
+Ga links in het webbeheerpaneel naar **VPN**.
 
 Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding voor verkeer tussen je apparaat en de VPN-server. Een VPN biedt extra privacy en beveiliging via een VPN-client en geeft je via een VPN-server toegang tot een extern netwerk. Flint ondersteunt OpenVPN en WireGuard.
 
@@ -144,6 +162,8 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
     * [Een WireGuard-server instellen](../../interface_guide/wireguard_server.md)
 
 ## Netwerk {#network}
+
+Ga links in het webbeheerpaneel naar **NETWORK**.
 
 === "Multi-WAN"
 
@@ -205,11 +225,15 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
 
 ## Flow Control {#flow-control}
 
+Ga links in het webbeheerpaneel naar **FLOW CONTROL**.
+
 Parental Control is bedoeld om je te helpen de apparaten van je kinderen te beheren. Je kunt onder meer de schermtijd beperken en toegang tot bepaalde inhoud blokkeren.
 
 Raadpleeg [Parental Control](../../interface_guide/parental_control.md) om ouderlijk toezicht in te stellen.
 
 ## Security {#security}
+
+Ga links in het webbeheerpaneel naar **SECURITY**.
 
 === "Port Forwarding"
 
@@ -234,6 +258,8 @@ Raadpleeg [Parental Control](../../interface_guide/parental_control.md) om ouder
     Raadpleeg [NAT Mode](../../interface_guide/nat_settings.md) om de NAT-instellingen te configureren.
 
 ## Toepassingen {#applications}
+
+Ga links in het webbeheerpaneel naar **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -280,6 +306,8 @@ Raadpleeg [Parental Control](../../interface_guide/parental_control.md) om ouder
     * [Tor instellen](../../interface_guide/tor.md).
 
 ## Systeem {#system}
+
+Ga links in het webbeheerpaneel naar **SYSTEM**.
 
 === "Overview"
 

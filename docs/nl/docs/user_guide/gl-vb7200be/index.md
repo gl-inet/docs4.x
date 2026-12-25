@@ -321,7 +321,7 @@ Ga links in het webbeheerpaneel naar **FLOW CONTROL**.
 
 === "Parental Control"
 
-    Parental Control is bedoeld om je te helpen de apparaten van je kinderen te beheren. Je kunt onder meer de schermtijd beperken en toegang tot bepaalde inhoud blokkeren. Zie voor meer informatie [Parental Control](../../interface_guide/parental_control_v4.9.md).
+    Met Parental Control kun je de onlineactiviteiten van je kinderen beheren met flexibele schema’s en inhoudsbeperkingen. Je kunt ongepaste apps en websites met één klik blokkeren of zo nodig handmatig domeinen invoeren. Raadpleeg [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Security {#security}
 

@@ -86,7 +86,19 @@ Configureer je Shadow met een van de ondersteunde methoden voor internetverbindi
 
 ---
 
+De volgende gedeelten beschrijven elk menu in de linkernavigatiebalk van het webbeheerpaneel van Shadow.
+
+## Internet {#internet}
+
+Ga links in het webbeheerpaneel naar **INTERNET**.
+
+Deze pagina toont de status van de internetverbinding van je router, de Wi-Fi-status en het aantal verbonden apparaten. Je kunt ook maximaal vier methoden voor internettoegang configureren: Ethernet, Repeater, Tethering en Cellular, afhankelijk van je routermodel.
+
+Raadpleeg [Internet](../../interface_guide/internet.md).
+
 ## Wireless {#wireless}
+
+Ga links in het webbeheerpaneel naar **WIRELESS**.
 
 Op de pagina Wireless kun je instellingen voor de Wi-Fi-netwerken op 2.4 GHz configureren, waaronder het inschakelen van Wi-Fi, het zendvermogen, de Wi-Fi-naam (SSID), de Wi-Fi-beveiligingsmodus en het wachtwoord, de zichtbaarheid van de SSID, de Wi-Fi-modus, bandbreedte en het kanaal.
 
@@ -94,11 +106,15 @@ Raadpleeg [Wireless](../../interface_guide/wireless_v4.8.md) om Wireless in te s
 
 ## Clients {#clients}
 
+Ga links in het webbeheerpaneel naar **CLIENTS**.
+
 De pagina Clients toont informatie over verbonden apparaten. Voor elke client worden de naam, het IP- en MAC-adres, de download- en uploadsnelheid en het totale verkeer weergegeven. Je kunt de client ook blokkeren en andere handelingen uitvoeren.
 
 Raadpleeg [Clients](../../interface_guide/clients.md) om Clients in te stellen.
 
 ## VPN {#vpn}
+
+Ga links in het webbeheerpaneel naar **VPN**.
 
 Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding voor verkeer tussen je apparaat en de VPN-server. Een VPN biedt extra privacy en beveiliging via een VPN-client en geeft je via een VPN-server toegang tot een extern netwerk. Shadow en andere GL.iNet-routers ondersteunen OpenVPN en WireGuard.
 
@@ -117,6 +133,8 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
     * [Een WireGuard-server instellen](../../interface_guide/wireguard_server.md)
 
 ## Toepassingen {#applications}
+
+Ga links in het webbeheerpaneel naar **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -232,6 +250,8 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
     Raadpleeg [IGMP Snooping](../../interface_guide/igmp_snooping.md) om IGMP snooping in te stellen.
 
 ## Systeem {#system}
+
+Ga links in het webbeheerpaneel naar **SYSTEM**.
 
 === "Overview"
 

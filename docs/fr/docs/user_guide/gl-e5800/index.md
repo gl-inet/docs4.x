@@ -365,9 +365,13 @@ Commencez par connecter un appareil (par exemple un ordinateur, un ordinateur po
 
 Ouvrez ensuite un navigateur web et saisissez `192.168.8.1` dans la barre d'adresse pour accéder à la page de connexion. Sélectionnez votre langue, définissez votre mot de passe administrateur, puis cliquez sur **Apply**. Vous serez alors connecté au panneau d'administration web du Mudi 7.
 
-Les sections suivantes décrivent les éléments de la barre latérale gauche du panneau d’administration web du Mudi 7.
+---
+
+Les sections suivantes décrivent chaque menu de la barre de navigation gauche du panneau d’administration web de Mudi 7.
 
 ## Internet {#internet}
+
+Dans la partie gauche du panneau d’administration web, allez dans **INTERNET**.
 
 La page Internet indique l’état de la connexion Internet et du Wi-Fi, ainsi que le nombre d’appareils connectés. Sur le Mudi 7, vous pouvez configurer Ethernet, Repeater, Tethering, Cellular et USB Ethernet. L’assistant vous guide dans la configuration de l’accès à Internet.
 
@@ -375,23 +379,29 @@ Consultez [Configuration Internet](#4-internet-setup).
 
 ## Réseau sans fil {#wireless}
 
-La page Wireless permet de configurer les paramètres des réseaux Wi‑Fi 6 GHz, 5 GHz et 2,4 GHz, notamment l'activation du Wi‑Fi, le réglage de la puissance TX, la définition du nom du réseau Wi‑Fi (SSID), l'activation d'un BSSID aléatoire, le choix du mode de sécurité Wi‑Fi et du mot de passe, la configuration de la visibilité du SSID, ainsi que le mode Wi‑Fi, la bande passante et le canal.
+Dans la partie gauche du panneau d’administration web, allez dans **WIRELESS**.
+
+La page Wireless permet de configurer les réseaux Main Network, Guest Network et IoT Network du Mudi 7. Le Mudi 7 prend en charge les bandes 2.4 GHz, 5 GHz et 6 GHz ; les bandes disponibles peuvent varier selon le réseau Wi-Fi.
 
 Pour configurer le réseau sans fil, consultez [Wireless](../../interface_guide/wireless.md).
 
 **Remarque** : les paramètres sans fil du Mudi 7 présentent quelques différences par rapport à ceux des autres routeurs GL.iNet Wi‑Fi 7.
 
-1. En raison des contraintes matérielles du chipset, les réseaux Wi‑Fi 5 GHz et 6 GHz ne peuvent pas être activés simultanément.
+1. En raison des contraintes matérielles du chipset, les réseaux Wi‑Fi 5 GHz et 6 GHz ne peuvent pas être activés simultanément. Le réseau IoT Network ne prend pas en charge la bande 6 GHz.
 2. Lorsque Repeater est activé, le réseau invité sera désactivé automatiquement.
 3. Conformément à la réglementation, passez le Wi‑Fi en mode Outdoor lors d'une utilisation en extérieur. Cela peut réduire la zone de couverture. Vous pouvez modifier le Usage Environment (Indoor ou Outdoor) en haut de la page Wireless.
 
 ## Clients {#clients}
+
+Dans la partie gauche du panneau d’administration web, allez dans **CLIENTS**.
 
 La page Clients affiche les informations sur les appareils connectés. Pour chaque client, elle indique le nom, les adresses IP et MAC, les vitesses de téléchargement et d'envoi, le trafic total, et permet de bloquer le client ou d'effectuer d'autres actions.
 
 Pour configurer les clients, consultez [Clients](../../interface_guide/clients.md).
 
 ## Services cloud {#cloud-services}
+
+Dans la partie gauche du panneau d’administration web, allez dans **CLOUD SERVICES**.
 
 === "GL.iNet Account"
 
@@ -405,13 +415,15 @@ Pour configurer les clients, consultez [Clients](../../interface_guide/clients.m
     
     Pour configurer GoodCloud, consultez [GoodCloud](../../interface_guide/cloud.md).
 
-=== "AstroWarp"
+=== "GoodPAS"
 
-    AstroWarp est une plateforme réseau avancée conçue pour offrir une mise en réseau à distance fluide et une gestion à distance des appareils. Spécialement conçue pour l'intégration avec les routeurs GL.iNet, AstroWarp prend en charge une gestion complète des appareils à l'échelle de réseaux entiers, permettant le contrôle des équipements en amont comme en aval. En mettant l'accent sur la gestion réseau globale et sur une future prise en charge du contrôle au niveau matériel, AstroWarp offre une solution plus robuste et plus fiable pour gérer les appareils et maintenir des réseaux sûrs et stables.
-    
-    Pour configurer AstroWarp, consultez [AstroWarp](../../interface_guide/astrowarp.md).
+    GoodPAS est une fonctionnalité réseau avancée conçue pour faciliter l’accès à distance et la gestion des appareils. Spécialement intégrée aux routeurs GL.iNet, elle utilise le protocole AmneziaWG avec obfuscation du trafic intégrée pour assurer des connexions sécurisées et stables. GoodPAS vous permet d’accéder à distance à votre réseau domestique. Lorsque votre routeur domestique sert de nœud de sortie GoodPAS, le trafic Internet acheminé via GoodPAS utilise l’adresse IP publique WAN de ce routeur.
+
+    Pour les instructions de configuration, consultez [GoodPAS](../../interface_guide/goodpas.md).
 
 ## VPN {#vpn}
+
+Dans la partie gauche du panneau d’administration web, allez dans **VPN**.
 
 Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre votre appareil et le serveur VPN. Il ajoute une couche supplémentaire de confidentialité et de sécurité (client VPN) et vous permet d'accéder à un réseau distant (serveur VPN). Le Mudi 7 prend en charge OpenVPN et WireGuard.
 
@@ -430,6 +442,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     * [Configurer un serveur WireGuard](../../interface_guide/wireguard_server.md)
 
 ## Réseau {#network}
+
+Dans la partie gauche du panneau d’administration web, allez dans **NETWORK**.
 
 === "Multi-WAN"
 
@@ -498,6 +512,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
 
 ## Contrôle du flux {#flow-control}
 
+Dans la partie gauche du panneau d’administration web, allez dans **FLOW CONTROL**.
+
 === "DPI Engine"
 
     DPI (Deep Packet Inspection) est une fonction essentielle de la gestion intelligente des réseaux. Elle dépasse les limites des routeurs traditionnels, qui identifient uniquement les adresses source ou de destination, en analysant en profondeur le contenu des paquets. La comparaison avec une bibliothèque de signatures identifie avec précision les applications et sites Web consultés afin d’affiner la classification et le contrôle du trafic.
@@ -534,11 +550,13 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
 
 === "Parental Control"
 
-    Parental Control est conçu pour vous aider à gérer et contrôler les appareils de vos enfants. Il permet notamment de limiter leur temps d'écran et de restreindre leur accès à certains contenus.
+    Parental Control vous permet de gérer les activités en ligne de vos enfants grâce à des horaires flexibles et à des restrictions de contenu. Vous pouvez bloquer les applications et sites web inappropriés en un clic ou saisir manuellement des domaines selon vos besoins.
 
     Pour configurer le contrôle parental, consultez [contrôle parental](../../interface_guide/parental_control_v4.9.md).
 
 ## Sécurité {#security}
+
+Dans la partie gauche du panneau d’administration web, allez dans **SECURITY**.
 
 === "Port Forwarding"
 
@@ -569,6 +587,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     Pour configurer les paramètres NAT, consultez [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Applications {#applications}
+
+Dans la partie gauche du panneau d’administration web, allez dans **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -615,6 +635,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     Pour configurer Tor, consultez [Tor](../../interface_guide/tor.md).
 
 ## Système {#system}
+
+Dans la partie gauche du panneau d’administration web, allez dans **SYSTEM**.
 
 === "Overview"
 

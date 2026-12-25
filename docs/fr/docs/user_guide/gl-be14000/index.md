@@ -108,9 +108,19 @@ Configurez votre Flint 4 à l’aide de l’une des méthodes de connexion Inter
 
 ---
 
-Vous trouverez ci-dessous une présentation des fonctions du panneau d’administration Web de Flint 4.
+Les sections suivantes décrivent chaque menu de la barre de navigation gauche du panneau d’administration web de Flint 4.
+
+## Internet {#internet}
+
+Dans la partie gauche du panneau d’administration web, allez dans **INTERNET**.
+
+Cette page affiche l’état de la connexion Internet de votre routeur, l’état du Wi-Fi et le nombre d’appareils connectés. Selon le modèle de votre routeur, elle permet également de configurer jusqu’à quatre méthodes d’accès à Internet : Ethernet, Repeater, Tethering et Cellular. Le Setup Wizard vous guide dans la configuration de l’accès à Internet.
+
+Pour les instructions de configuration, consultez [Internet](../../interface_guide/internet.md).
 
 ## Sans fil {#wireless}
+
+Dans la partie gauche du panneau d’administration web, allez dans **WIRELESS**.
 
 La page Wireless permet de configurer les différents réseaux Wi-Fi de Flint 4, notamment MLO Wi-Fi, Main Network, Guest Network et IoT Network.
 
@@ -118,11 +128,15 @@ Pour plus de détails, consultez [Sans fil](../../interface_guide/wireless.md).
 
 ## Clients {#clients}
 
+Dans la partie gauche du panneau d’administration web, allez dans **CLIENTS**.
+
 La page Clients affiche des informations sur les appareils connectés. Pour chaque client, elle indique le nom, les adresses IP et MAC, les débits de téléchargement et de téléversement ainsi que le trafic total. Elle permet également de bloquer le client ou d’effectuer d’autres actions.
 
 Pour plus de détails, consultez [Clients](../../interface_guide/clients.md).
 
 ## Services cloud {#cloud-services}
+
+Dans la partie gauche du panneau d’administration web, allez dans **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -137,6 +151,8 @@ Pour plus de détails, consultez [Clients](../../interface_guide/clients.md).
     Pour plus de détails, consultez [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
+
+Dans la partie gauche du panneau d’administration web, allez dans **VPN**.
 
 Un VPN (réseau privé virtuel) crée un canal sécurisé et chiffré entre votre appareil et le serveur VPN. Il renforce la confidentialité et la sécurité avec un client VPN et permet d’accéder à un réseau distant avec un serveur VPN. Flint 4 prend en charge les protocoles OpenVPN et WireGuard.
 
@@ -155,6 +171,8 @@ Un VPN (réseau privé virtuel) crée un canal sécurisé et chiffré entre votr
     * [Configuration d’un serveur WireGuard](../../interface_guide/wireguard_server.md)
 
 ## Réseau {#network}
+
+Dans la partie gauche du panneau d’administration web, allez dans **NETWORK**.
 
 === "Multi-WAN"
 
@@ -219,6 +237,8 @@ Un VPN (réseau privé virtuel) crée un canal sécurisé et chiffré entre votr
 
 ## Contrôle du trafic {#flow-control}
 
+Dans la partie gauche du panneau d’administration web, allez dans **FLOW CONTROL**.
+
 === "DPI Engine"
 
     DPI (Deep Packet Inspection) est une fonction essentielle de la gestion intelligente des réseaux. Elle dépasse les limites des routeurs traditionnels, qui identifient uniquement les adresses source ou de destination, en analysant en profondeur le contenu des paquets. La comparaison avec une bibliothèque de signatures identifie avec précision les applications et sites Web consultés afin d’affiner la classification et le contrôle du trafic.
@@ -255,11 +275,13 @@ Un VPN (réseau privé virtuel) crée un canal sécurisé et chiffré entre votr
 
 === "Parental Control"
 
-    Parental Control aide à gérer et à contrôler les appareils de vos enfants, notamment en limitant leur temps d’écran et l’accès à certains contenus.
+    Parental Control vous permet de gérer les activités en ligne de vos enfants grâce à des horaires flexibles et à des restrictions de contenu. Vous pouvez bloquer les applications et sites web inappropriés en un clic ou saisir manuellement des domaines selon vos besoins.
 
     Pour plus de détails, consultez [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Sécurité {#security}
+
+Dans la partie gauche du panneau d’administration web, allez dans **SECURITY**.
 
 === "Port Forwarding"
 
@@ -290,6 +312,8 @@ Un VPN (réseau privé virtuel) crée un canal sécurisé et chiffré entre votr
     Pour plus de détails, consultez [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Applications {#applications}
+
+Dans la partie gauche du panneau d’administration web, allez dans **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -342,6 +366,8 @@ Un VPN (réseau privé virtuel) crée un canal sécurisé et chiffré entre votr
     Pour plus de détails, consultez [Tor](../../interface_guide/tor.md).
 
 ## Système {#system}
+
+Dans la partie gauche du panneau d’administration web, allez dans **SYSTEM**.
 
 === "Overview"
 

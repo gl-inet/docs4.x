@@ -96,7 +96,21 @@ Configura Beryl AX usando uno dei metodi di connessione Internet supportati: Eth
 
     Per istruzioni dettagliate, fai riferimento a [Collegarsi a Internet tramite rete cellulare](../../interface_guide/internet_cellular.md).
 
+---
+
+Le sezioni seguenti descrivono ogni menu nella barra di navigazione sinistra del pannello di amministrazione web di Beryl AX.
+
+## Internet {#internet}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **INTERNET**.
+
+Questa pagina mostra lo stato della connessione Internet del router, lo stato del Wi-Fi e il numero di dispositivi collegati. Consente inoltre di configurare fino a quattro metodi di accesso a Internet: Ethernet, Repeater, Tethering e Cellular, a seconda del modello di router. Puoi utilizzare Setup Wizard per farti guidare nella configurazione dell’accesso a Internet.
+
+Per configurare Internet, consulta [Internet](../../interface_guide/internet.md).
+
 ## DNS {#dns}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **DNS**.
 
 Le impostazioni DNS del router controllano la risoluzione dei nomi di dominio in indirizzi IP. Questa pagina consente di utilizzare i server DNS ottenuti automaticamente dai dispositivi a monte o di impostarne di personalizzati. Puoi anche configurare le opzioni DNS e modificare le regole degli host statici.
 
@@ -104,11 +118,15 @@ Per ulteriori informazioni, consulta [DNS](../../interface_guide/dns_v4.11.md).
 
 ## Wireless {#wireless}
 
-La pagina Wireless consente di configurare le impostazioni delle reti Wi-Fi a 5 GHz e 2,4 GHz, tra cui attivazione e disattivazione del Wi-Fi, potenza TX, nome della rete Wi-Fi (SSID), BSSID casuale, modalità di sicurezza Wi-Fi, password Wi-Fi, visibilità dell'SSID, modalità Wi-Fi, larghezza di banda e canale.
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **WIRELESS**.
+
+La pagina Wireless consente di configurare le reti Wi-Fi di Beryl AX, incluse Main Network, Guest Network e IoT Network. Ogni rete supporta le bande a 2.4 GHz e 5 GHz, che puoi configurare separatamente.
 
 Per configurarla, fai riferimento a [Wireless](../../interface_guide/wireless.md).
 
 ## Mesh {#mesh}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **MESH**.
 
 Mesh è una funzionalità basata sullo standard Wi-Fi EasyMesh™ che estende la copertura Wi-Fi a tutta la casa e consente il roaming senza interruzioni. Se disponi di più router GL.iNet, configurane uno come router principale e gli altri come nodi mesh per il roaming Wi-Fi senza interruzioni in tutta la casa.
 
@@ -116,11 +134,15 @@ Per ulteriori informazioni, consulta [Mesh](../../interface_guide/mesh.md).
 
 ## Client {#clients}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLIENTS**.
+
 La pagina Clients mostra informazioni sui dispositivi collegati. Per ogni client visualizza nome del dispositivo, tipo di connessione, via Ethernet o Wi-Fi, indirizzi IP e MAC, velocità di download e upload, traffico totale e offre la possibilità di riservare un IP, bloccare il client o eseguire altre azioni.
 
 Per configurarla, fai riferimento a [Clients](../../interface_guide/clients.md).
 
 ## Servizi cloud {#cloud-services}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLOUD SERVICES**.
 
 === "GL.iNet Account"
 
@@ -136,11 +158,15 @@ Per configurarla, fai riferimento a [Clients](../../interface_guide/clients.md).
 
 === "GoodPAS"
 
-    GoodPAS è una funzione di rete avanzata progettata per offrire accesso remoto e gestione dei dispositivi senza interruzioni. Sviluppato appositamente per l'integrazione con i router GL.iNet, GoodPAS utilizza il protocollo AmneziaWG con offuscamento del traffico integrato per garantire connessioni sicure e stabili. GoodPAS consente di accedere da remoto alla rete domestica. Quando il router di casa funge da nodo di uscita GoodPAS, il traffico Internet inviato tramite GoodPAS utilizza l’indirizzo IP pubblico WAN di quel router.
+    GoodPAS è una funzione di rete avanzata progettata per semplificare l’accesso remoto e la gestione dei dispositivi. La funzione GoodPAS integrata nei router GL.iNet utilizza il protocollo AmneziaWG con offuscamento del traffico integrato per fornire connessioni sicure e stabili.
 
-    Per configurare GoodPAS, consulta [GoodPAS](../../interface_guide/goodpas.md).
+    GoodPAS stabilisce connessioni sicure tra un Main Node e uno o più Client Nodes. Consente a Beryl AX di funzionare come Client Node e connettersi a un Main Node. Quando configuri un Main Node nella rete domestica, i dispositivi collegati a Beryl AX possono accedere da remoto alla rete domestica e instradare il traffico Internet attraverso di essa.
+
+    Per configurare GoodPAS, consulta [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
 ## VPN {#vpn}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **VPN**.
 
 Una VPN (rete privata virtuale) crea traffico sicuro e crittografato tra il dispositivo e il server VPN. Offre un ulteriore livello di privacy e sicurezza come client VPN e consente di accedere a una rete remota come server VPN. Beryl AX, come gli altri router GL.iNet, supporta OpenVPN e WireGuard.
 
@@ -160,6 +186,8 @@ Una VPN (rete privata virtuale) crea traffico sicuro e crittografato tra il disp
 
 ## Rete {#network}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **NETWORK**.
+
 === "Multi-WAN"
 
     Multi-WAN e una funzione di rete che consente di configurare il router con più connessioni Internet, ad esempio cellular, repeater ed ethernet, contemporaneamente. Se la connessione Internet attuale si interrompe, il router passera automaticamente a un'altra connessione Internet. In questo modo l'accesso a Internet rimane fluido e ininterrotto.
@@ -170,9 +198,11 @@ Una VPN (rete privata virtuale) crea traffico sicuro e crittografato tra il disp
 
     La pagina LAN centralizza la configurazione e la gestione della rete principale, della rete ospite, della rete IoT e delle reti VLAN personalizzate. Puoi creare e gestire più sottoreti per isolare diversi tipi di dispositivi o traffico.
 
+    Per configurare LAN, consulta [LAN](../../interface_guide/lan_4.11.md).
+
 === "Ethernet Port"
 
-    La pagina Ethernet Port consente di configurare le porte WAN e LAN, impostare l'interfaccia WAN/LAN su Ethernet, specificare la modalità MAC e l'indirizzo MAC per l'interfaccia WAN e visualizzare la velocità negoziata della porta di rete.
+    La pagina Ethernet Port consente di visualizzare lo stato di connessione di ogni porta, gestire i ruoli delle porte Ethernet (WAN/LAN) e consultare dettagli come indirizzo MAC e velocità negoziata. Puoi anche assegnare le porte fisiche a qualsiasi sottorete che hai creato.
 
     Per gestire le porte Ethernet, fai riferimento a [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
 
@@ -213,6 +243,8 @@ Una VPN (rete privata virtuale) crea traffico sicuro e crittografato tra il disp
 
 ## Controllo del traffico {#flow-control}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **FLOW CONTROL**.
+
 === "Network Quality"
 
     La dashboard Network Quality monitora la qualità della connessione Internet in tempo reale. Valuta la reattività, la latenza e le prestazioni DNS, rilevando interruzioni della connessione e perdite di pacchetti. Queste metriche aiutano a identificare instabilità della rete e problemi di connettività che i soli test della larghezza di banda potrebbero non rilevare.
@@ -247,11 +279,13 @@ Una VPN (rete privata virtuale) crea traffico sicuro e crittografato tra il disp
 
 === "Parental Control"
 
-    Parental Control e progettato per aiutarti a gestire e controllare i dispositivi dei tuoi figli. Include la limitazione del tempo di utilizzo dello schermo e la restrizione dell'accesso a determinati contenuti.
+    Parental Control consente di gestire le attività online dei tuoi figli tramite orari flessibili e restrizioni dei contenuti. Puoi bloccare app e siti web inappropriati con un clic oppure inserire manualmente i domini in base alle necessità.
 
     Per configurarlo, fai riferimento a [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Sicurezza {#security}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SECURITY**.
 
 === "Security Scan"
 
@@ -296,6 +330,8 @@ Una VPN (rete privata virtuale) crea traffico sicuro e crittografato tra il disp
     Per configurarla, fai riferimento a [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Applicazioni {#applications}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -342,6 +378,8 @@ Una VPN (rete privata virtuale) crea traffico sicuro e crittografato tra il disp
     Per configurare Tor, consultare [Tor](../../interface_guide/tor.md).
 
 ## Sistema {#system}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM**.
 
 === "Overview"
 

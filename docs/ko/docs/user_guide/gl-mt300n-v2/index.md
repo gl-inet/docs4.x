@@ -86,7 +86,19 @@ Wi-Fi 정보를 변경하면 변경된 인증 정보로 장치를 라우터의 W
 
 ---
 
+다음 섹션에서는 Mango 웹 관리 패널의 왼쪽 탐색 모음에 있는 각 메뉴를 설명합니다.
+
+## 인터넷 {#internet}
+
+웹 관리 패널 왼쪽에서 **INTERNET** 메뉴로 이동하세요.
+
+이 페이지에는 라우터의 인터넷 연결 상태, Wi-Fi 상태 및 연결된 장치 수가 표시됩니다. 라우터 모델에 따라 최대 4가지 인터넷 액세스 방식(Ethernet, Repeater, Tethering, Cellular)을 구성할 수 있습니다.
+
+인터넷을 설정하려면 [인터넷](../../interface_guide/internet.md)을 참조하세요.
+
 ## 무선 {#wireless}
+
+웹 관리 패널 왼쪽에서 **WIRELESS** 메뉴로 이동하세요.
 
 Wireless 페이지에서는 2.4 GHz Wi-Fi 네트워크 설정을 구성할 수 있습니다. Wi-Fi 활성화, 송신(TX) 출력 설정, Wi-Fi 이름(SSID) 지정, Wi-Fi 보안 모드 및 비밀번호 선택, SSID 표시 여부 설정, Wi-Fi 모드, 대역폭, 채널 선택 등이 가능합니다.
 
@@ -94,11 +106,15 @@ Wireless 페이지에서는 2.4 GHz Wi-Fi 네트워크 설정을 구성할 수 �
 
 ## 클라이언트 {#clients}
 
+웹 관리 패널 왼쪽에서 **CLIENTS** 메뉴로 이동하세요.
+
 Clients 페이지에는 연결된 장치의 정보가 표시됩니다. 각 클라이언트의 이름, IP 주소와 MAC 주소, 다운로드 및 업로드 속도, 총 트래픽을 확인할 수 있으며, 클라이언트를 차단하거나 다른 작업을 수행할 수 있습니다.
 
 클라이언트 설정 방법은 [클라이언트](../../interface_guide/clients.md)를 참조하세요.
 
 ## VPN {#vpn}
+
+웹 관리 패널 왼쪽에서 **VPN** 메뉴로 이동하세요.
 
 VPN(가상 사설망)은 장치와 VPN 서버 간에 안전한 암호화 트래픽을 생성합니다. 개인정보 보호와 보안을 강화하고(VPN 클라이언트), 원격 네트워크에 액세스할 수 있게 합니다(VPN 서버). Mango 및 다른 GL.iNet 라우터는 OpenVPN과 WireGuard를 지원합니다.
 
@@ -117,6 +133,8 @@ VPN(가상 사설망)은 장치와 VPN 서버 간에 안전한 암호화 트래�
     * [WireGuard 서버 설정 방법](../../interface_guide/wireguard_server.md)
 
 ## 애플리케이션 {#applications}
+
+웹 관리 패널 왼쪽에서 **APPLICATIONS** 메뉴로 이동하세요.
 
 === "플러그인"
 
@@ -137,6 +155,8 @@ VPN(가상 사설망)은 장치와 VPN 서버 간에 안전한 암호화 트래�
     GoodCloud 설정 방법은 [GoodCloud](../../interface_guide/cloud.md)를 참조하세요.
 
 ## 네트워크 {#network}
+
+웹 관리 패널 왼쪽에서 **NETWORK** 메뉴로 이동하세요.
 
 === "방화벽"
 
@@ -232,6 +252,8 @@ VPN(가상 사설망)은 장치와 VPN 서버 간에 안전한 암호화 트래�
     IGMP 스누핑 설정 방법은 [IGMP 스누핑](../../interface_guide/igmp_snooping.md)을 참조하세요.
 
 ## 시스템 {#system}
+
+웹 관리 패널 왼쪽에서 **SYSTEM** 메뉴로 이동하세요.
 
 === "개요"
 

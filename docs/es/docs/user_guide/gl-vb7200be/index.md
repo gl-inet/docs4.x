@@ -321,7 +321,7 @@ En el lado izquierdo del panel de administración web, vaya a **FLOW CONTROL**.
 
 === "Parental Control"
 
-    El control parental está diseñado para ayudarlo a administrar y controlar los dispositivos de sus hijos. Incluye limitar su tiempo frente a la pantalla y restringir su acceso a cierto contenido. Para obtener más información, consulte [Parental Control](../../interface_guide/parental_control_v4.9.md).
+    Parental Control está diseñado para ayudarle a gestionar la actividad en línea de sus hijos mediante horarios flexibles y restricciones de contenido. Puede bloquear aplicaciones y sitios web inapropiados con un solo clic o introducir dominios manualmente según sea necesario. Para obtener más información, consulte [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Seguridad {#security}
 

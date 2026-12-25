@@ -27,7 +27,7 @@ Selecteer de stappen voor je apparaatmodel.
 2. Download het cfg-configuratiebestand en pas de buffergrootte aan.
 
     ```
-    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/4G_5G_2.cfg
+    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/Qaul_default.cfg
     ```
 
     ```
@@ -37,7 +37,7 @@ Selecteer de stappen voor je apparaatmodel.
 3. Voer de volgende opdracht uit om het vastleggen van modemlogboeken te starten. Vervang `/tmp/mountd/disk1_part1` door het werkelijke koppelpad van je USB-stick.
 
     ```
-    diag_mdlog -u -i -f /etc/4G_5G_2.cfg -o /tmp/mountd/disk1_part1/diag_$(date +%Y%m%d%H%M) &
+    diag_mdlog -u -i -f /etc/Qaul_default.cfg -o /tmp/mountd/disk1_part1/diag_$(date +%Y%m%d%H%M) &
     ```
 
 4. Start de modem opnieuw op. Vervang `<sim_slot>` door het nummer van de momenteel actieve simkaartsleuf (`1` of `2`).

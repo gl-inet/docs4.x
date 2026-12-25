@@ -127,7 +127,19 @@ Configure su Puli AX usando uno de los métodos de conexión a Internet admitido
 
 ---
 
+Las siguientes secciones describen cada menú de la barra de navegación izquierda del panel de administración web de Puli AX.
+
+## Internet {#internet}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **INTERNET**.
+
+Esta página muestra el estado de la conexión a Internet del router, el estado de Wi-Fi y el número de dispositivos conectados. También permite configurar hasta cuatro métodos de acceso a Internet: Ethernet, Repeater, Tethering y Cellular, según el modelo de router. Puede utilizar Setup Wizard para guiarle en la configuración del acceso a Internet.
+
+Para configurar Internet, consulte [Internet](../../interface_guide/internet.md).
+
 ## Wireless {#wireless}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **WIRELESS**.
 
 La página Wireless le permite configurar ajustes para las redes Wi-Fi de 5 GHz y 2,4 GHz, lo que incluye activar Wi-Fi, ajustar la potencia TX, especificar el nombre de la red Wi-Fi (SSID), activar el BSSID aleatorio, seleccionar el modo de seguridad Wi-Fi y la contraseña, configurar la visibilidad del SSID, y elegir el modo Wi-Fi, el ancho de banda y el canal.
 
@@ -135,11 +147,15 @@ Para obtener más información, consulte [Wireless](../../interface_guide/wirele
 
 ## Clients {#clients}
 
+En el menú lateral izquierdo del panel de administración web, vaya a **CLIENTS**.
+
 La página Clients muestra información sobre los dispositivos conectados. Para cada cliente, muestra el nombre, las direcciones IP y MAC, las velocidades de descarga y carga, el tráfico total, y ofrece la posibilidad de bloquear el cliente o realizar otras acciones.
 
 Para configurar Clients, consulte [Clients](../../interface_guide/clients.md).
 
 ## Servicios en la nube {#cloud-services}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -154,6 +170,8 @@ Para configurar Clients, consulte [Clients](../../interface_guide/clients.md).
     Para configurar AstroWarp, consulte [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **VPN**.
 
 Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositivo y el servidor VPN. Proporciona una capa adicional de privacidad y seguridad (cliente VPN) y le permite acceder a una red remota (servidor VPN). Puli AX (y otros routers GL.iNet) es compatible con OpenVPN y WireGuard. Además, también admite Tor.
 
@@ -178,6 +196,8 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
     * [Cómo configurar Tor](../../interface_guide/tor.md).
 
 ## Aplicaciones {#applications}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -230,6 +250,8 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
     <iframe width="560" height="315" src="https://www.youtube.com/embed/hyHh8pAxgVw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Configuración de red {#network-settings}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **NETWORK SETTINGS**.
 
 === "Port forwarding"
 
@@ -308,6 +330,8 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
     Para configurar los ajustes NAT, consulte [NAT Settings](../../interface_guide/nat_settings.md).
 
 ## Sistema {#system}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **SYSTEM**.
 
 === "Overview"
 

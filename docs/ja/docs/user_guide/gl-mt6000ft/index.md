@@ -106,15 +106,43 @@ Wi-Fi を設定します。Wi-Fi 情報を変更した場合は、更新後の�
 
 ---
 
-以下は、Fortify の Web 管理パネルで利用できる機能の概要です。
+以下のセクションでは、FortifyのWeb管理パネルの左側ナビゲーションバーにある各メニューを説明します。
+
+## インターネット {#internet}
+
+Web管理パネルの左側で、**INTERNET**に移動します。
+
+このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。Setup Wizardを使用すると、案内に従ってインターネット接続を設定できます。
+
+設定方法は、[Internet](../../interface_guide/internet.md)を参照してください。
+
+## DNS {#dns}
+
+Web管理パネルの左側で、**DNS**に移動します。
+
+ルーターのDNS設定は、ドメイン名をIPアドレスに変換する方法を制御します。このページでは、上流デバイスから自動取得したDNSサーバーを使用するか、独自のDNSサーバーを設定できます。また、DNSオプションの設定や静的ホストルールの編集も行えます。
+
+設定方法は、[DNS](../../interface_guide/dns_v4.11.md)を参照してください。
 
 ## Wireless {#wireless}
+
+Web管理パネルの左側で、**WIRELESS**に移動します。
 
 Wireless ページでは、メインネットワーク、ゲストネットワーク、IoT ネットワークなど、Fortify の Wi-Fi ネットワークを設定できます。各ネットワークは 2.4 GHz と 5 GHz の両方の帯域に対応しています。
 
 Wireless の設定については、[Wireless](../../interface_guide/wireless.md)を参照してください。
 
+## Mesh {#mesh}
+
+Web管理パネルの左側で、**MESH**に移動します。
+
+Meshは、Wi-Fi EasyMesh™規格に基づいて家全体のWi-Fiカバレッジを拡張し、シームレスなローミングを実現する機能です。複数のGL.iNetルーターがある場合は、1台をメインルーター、残りをメッシュノードとして設定すると、家の中を移動してもシームレスにWi-Fiを利用できます。
+
+詳細については、[Mesh](../../interface_guide/mesh.md)を参照してください。
+
 ## Clients {#clients}
+
+Web管理パネルの左側で、**CLIENTS**に移動します。
 
 Clients ページには、デバイス名、接続タイプ、IP アドレス、MAC アドレス、ダウンロード/アップロード速度、トラフィックなど、接続中のデバイスの情報が表示されます。また、ワンクリックで特定のクライアントをブロックしたり、その他の操作を行ったりできます。
 
@@ -122,19 +150,31 @@ Clients ページには、デバイス名、接続タイプ、IP アドレス、
 
 ## クラウドサービス {#cloud-services}
 
+Web管理パネルの左側で、**CLOUD SERVICES**に移動します。
+
+=== "GL.iNet Account"
+
+    GL.iNet Accountを使用すると、デバイスとクラウドサービスを接続して管理できます。GoodCloudとglinet Appの両方にシームレスにアクセスでき、安全で快適に利用できます。これにより、いつでもどこからでも、より便利にネットワークを管理できます。
+
+    GL.iNet Accountの設定については、[GL.iNet Account](../../interface_guide/glinet_account.md)を参照してください。
+
 === "GoodCloud"
 
     GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} は、GL.iNet ルーターへリモートアクセスして管理するための簡単な方法を提供します。
 
     詳細については、[GoodCloud](../../interface_guide/cloud.md)を参照してください。
 
-=== "AstroWarp"
+=== "GoodPAS"
 
-    AstroWarp は、GL.iNet ルーターでシームレスなリモートネットワーキングを実現するために構築された機能です。トラフィック難読化機能を内蔵した AmneziaWG プロトコルを採用し、いつでもどこからでも安定した安全なリモートアクセスを提供します。
+    GoodPASは、シームレスなリモートアクセスとデバイス管理のための高度なネットワーク機能です。GL.iNetルーターに内蔵されたGoodPAS機能は、トラフィック難読化を内蔵したAmneziaWGプロトコルを使用して、安全で安定した接続を提供します。
 
-    詳細については、[AstroWarp](../../interface_guide/astrowarp.md)を参照してください。
+    GoodPASは、Main Nodeと1つ以上のClient Nodeの間に安全な接続を確立します。Fortifyは自宅のネットワークのMain Nodeとして動作できます。接続したClient Nodeから、自宅のネットワークにリモートアクセスし、そのネットワーク経由でインターネットトラフィックを送信できます。
+
+    設定方法は、[GoodPAS](../../interface_guide/goodpas_4.11.md)を参照してください。
 
 ## VPN {#vpn}
+
+Web管理パネルの左側で、**VPN**に移動します。
 
 VPN（仮想プライベートネットワーク）は、ローカルデバイスと VPN サーバーの間に、安全で暗号化されたトラフィックトンネルを確立します。VPN クライアントとしてはプライバシーとセキュリティをさらに強化し、リモートの VPN サーバー側ネットワークへのアクセスも可能にします。
 
@@ -148,6 +188,8 @@ WireGuard サーバーの設定については、[WireGuard サーバー](../../
 
 ## ネットワーク {#network}
 
+Web管理パネルの左側で、**NETWORK**に移動します。
+
 === "Multi-WAN"
 
     Multi-WAN は、Cellular、Repeater、Ethernet など複数のインターネット接続を同時に設定できるネットワーク機能です。現在のインターネット接続に障害が発生した場合、ルーターは自動的に別のインターネット接続へ切り替えます。これにより、スムーズで途切れにくいインターネットアクセスを維持できます。
@@ -156,35 +198,15 @@ WireGuard サーバーの設定については、[WireGuard サーバー](../../
 
 === "LAN"
 
-    LAN（Local Area Network）は、自宅やオフィスなど限られた範囲内でコンピューターやデバイスを接続するネットワークです。メイン Wi-Fi または Ethernet ケーブルで接続したデバイスが参加するローカルネットワークがこれにあたります。LAN ページには、基本設定、DHCP サーバー設定、アドレス予約があります。
+    LANページでは、Main Network、Guest Network、IoT Network、カスタムVLANネットワークを一元的に設定・管理できます。複数のサブネットを作成・管理して、異なる種類のデバイスやトラフィックを分離できます。
 
-    詳細については、[LAN](../../interface_guide/lan.md)を参照してください。
-
-=== "Guest Network"
-
-    Guest Network ページでは、訪問者専用の Wi-Fi ネットワークを作成できます。メインネットワークから分離されているため、セキュリティを強化しつつ、便利なインターネットアクセスを提供できます。IPv4 プライベートアドレス範囲 `192.168.0.0/16`、`172.16.0.0/12`、`10.0.0.0/8` 内でゲスト用サブネットを設定し、ゲートウェイとネットマスクの IP アドレスを指定できます。
-
-    詳細については、[ゲストネットワーク](../../interface_guide/guest_network.md)を参照してください。
-
-=== "IoT Network"
-
-    IoT Network ページでは、IoT デバイス専用の Wi-Fi ネットワークを作成できます。メインネットワークから分離されているため、互換性とセキュリティが向上します。
-
-    詳細については、[IoT ネットワーク](../../interface_guide/iot_network.md)を参照してください。
-
-<br>
-
-=== "DNS"
-
-    ルーターの DNS 設定は、ドメイン名を IP アドレスに変換する方法を制御します。このページでは、上位機器から自動的に取得した DNS サーバーを使用するか、カスタム DNS サーバーを設定するかを選択でき、DNS の優先順位も設定できます。
-
-    詳細については、[DNS](../../interface_guide/dns.md)を参照してください。
+    詳細は、[LAN](../../interface_guide/lan_4.11.md)を参照してください。
 
 === "Ethernet Port"
 
-    Ethernet Port ページでは、Ethernet ポートの役割（WAN/LAN）を管理し、MAC アドレスやネゴシエート速度などのポートの詳細を確認できます。
+    Ethernet Portページでは、各ポートの接続状態の確認、Ethernetポートの役割（WAN/LAN）の管理、MACアドレスやネゴシエート速度などの詳細の確認ができます。また、作成済みの任意のサブネットに物理ポートを割り当てることもできます。
 
-    詳細については、[Ethernet ポート](../../interface_guide/ethernet_port.md)を参照してください。
+    詳細については、[Ethernet ポート](../../interface_guide/ethernet_port_v4.10.md)を参照してください。
 
 === "IPv6"
 
@@ -192,13 +214,13 @@ WireGuard サーバーの設定については、[WireGuard サーバー](../../
 
     詳細については、[IPV6](../../interface_guide/ipv6.md)を参照してください。
 
+<br>
+
 === "IGMP Snooping"
 
     IGMP スヌーピングは、Ethernet スイッチでマルチキャストトラフィックを管理・制御するためのネットワーク最適化技術です。
 
     詳細については、[IGMP Snooping](../../interface_guide/igmp_snooping.md)を参照してください。
-
-<br>
 
 === "Network Mode"
 
@@ -220,13 +242,13 @@ WireGuard サーバーの設定については、[WireGuard サーバー](../../
 
 ## フロー制御 {#flow-control}
 
-=== "DPI Engine"
+Web管理パネルの左側で、**FLOW CONTROL**に移動します。
 
-    DPI（Deep Packet Inspection）は、インテリジェントなネットワーク管理の中核となる機能です。送信元または宛先アドレスしか識別できない従来のルーターの制約を克服し、データパケットのペイロードを詳細に分析します。特徴ライブラリとの照合により、ユーザーがアクセスしたアプリケーションや Web サイトを正確に識別し、きめ細かなトラフィック分類と制御を可能にします。
+=== "Network Quality"
 
-    GL.iNet の DPI 機能は [Netify](https://www.netify.ai/){target="_blank"} と統合されており、効率的に導入できる軽量な組み込みプラグインを採用しています。オンラインで更新される Netify のシグネチャデータベースにより、信頼性の高い管理を実現し、ネットワーク制御をより正確かつ効率的にします。
+    Network Qualityダッシュボードは、インターネット接続の品質をリアルタイムで監視します。応答性、遅延、DNSのパフォーマンスを評価し、接続の切断やパケット損失を検出します。これらの指標により、帯域幅のテストだけでは分からないネットワークの不安定さや接続の問題を特定できます。
 
-    詳細については、[DPI エンジン](../../interface_guide/dpi_engine.md)を参照してください。
+    詳細については、[Network Quality](../../interface_guide/network_quality.md)を参照してください。
 
 === "Data Statistics"
 
@@ -256,11 +278,25 @@ WireGuard サーバーの設定については、[WireGuard サーバー](../../
 
 === "Parental Control"
 
-    ペアレンタルコントロールは、お子様のデバイスを管理・制御するための機能です。画面使用時間の制限や、特定コンテンツへのアクセス制限などが含まれます。
+    Parental Controlでは、柔軟なスケジュール設定とコンテンツ制限により、お子様のオンライン活動を管理できます。不適切なアプリやWebサイトをワンクリックでブロックしたり、必要に応じてドメインを手動で入力したりできます。
 
     詳細については、[ペアレンタルコントロール](../../interface_guide/parental_control_v4.9.md)を参照してください。
 
 ## セキュリティ {#security}
+
+Web管理パネルの左側で、**SECURITY**に移動します。
+
+=== "Security Scan"
+
+    Security Scanは、ルーターのセキュリティチェックを実行します。ルーターのセキュリティ設定を評価し、セキュリティスコア、リスクの警告、最適化の提案を表示します。スキャン結果に基づいて設定を調整し、ルーターのセキュリティを向上させることができます。
+
+    詳細については、[Security Scan](../../interface_guide/security_scan.md)を参照してください。
+
+=== "ACL"
+
+    ACL（Access Control List）では、接続プロトコル、デバイスのアドレス、ポートに基づいてネットワークトラフィックを管理するルールを作成し、ネットワークアクセスを許可するかブロックするかを制御できます。複数の ACL ルールが競合する場合は、優先度の高いルールが適用されます。
+
+    詳細については、[ACL](../../interface_guide/acl.md)を参照してください。
 
 === "Port forwarding"
 
@@ -268,11 +304,13 @@ WireGuard サーバーの設定については、[WireGuard サーバー](../../
 
     詳細については、[ポートフォワーディング](../../interface_guide/port_forwarding.md)を参照してください。
 
-=== "ACL"
+---
 
-    ACL（Access Control List）では、接続プロトコル、デバイスのアドレス、ポートに基づいてネットワークトラフィックを管理するルールを作成し、ネットワークアクセスを許可するかブロックするかを制御できます。複数の ACL ルールが競合する場合は、優先度の高いルールが適用されます。
+=== "UPnP"
 
-    詳細については、[ACL](../../interface_guide/acl.md)を参照してください。
+    UPnP（Universal Plug and Play）に対応したLANデバイスやアプリケーションは、GL.iNetルーターにポートマッピングを自動的に要求できます。このマッピングは、受信したWANトラフィックを指定のLAN IPアドレスとポートに転送します。これにより、ポートフォワーディングルールを手動で設定せずに、外部クライアントからローカルサービスに接続できます。
+
+    詳細は、[UPnP](../../interface_guide/upnp.md)を参照してください。
 
 === "Admin Access"
 
@@ -291,6 +329,8 @@ WireGuard サーバーの設定については、[WireGuard サーバー](../../
     詳細については、[NAT モード](../../interface_guide/nat_settings.md)を参照してください。
 
 ## アプリケーション {#applications}
+
+Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
 === "Plug-ins"
 
@@ -345,6 +385,8 @@ WireGuard サーバーの設定については、[WireGuard サーバー](../../
     詳細については、[Tor](../../interface_guide/tor.md)を参照してください。
 
 ## システム {#system}
+
+Web管理パネルの左側で、**SYSTEM**に移動します。
 
 === "Overview"
 

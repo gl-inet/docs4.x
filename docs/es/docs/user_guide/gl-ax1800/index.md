@@ -99,7 +99,19 @@ Configure su Flint utilizando uno de los métodos de conexión a Internet compat
 
 ---
 
+Las siguientes secciones describen cada menú de la barra de navegación izquierda del panel de administración web de Flint.
+
+## Internet {#internet}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **INTERNET**.
+
+Esta página muestra el estado de la conexión a Internet del router, el estado de Wi-Fi y el número de dispositivos conectados. También permite configurar hasta cuatro métodos de acceso a Internet: Ethernet, Repeater, Tethering y Cellular, según el modelo de router. Puede utilizar Setup Wizard para guiarle en la configuración del acceso a Internet.
+
+Para configurar Internet, consulte [Internet](../../interface_guide/internet.md).
+
 ## Wireless {#wireless}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **WIRELESS**.
 
 La página Wireless le permite configurar los ajustes de las redes Wi-Fi de 5 GHz y 2,4 GHz, incluidos la activación del Wi-Fi, la potencia de transmisión (TX), el nombre de la red Wi-Fi (SSID), la activación del BSSID aleatorio, la selección del modo de seguridad y contraseña, la visibilidad del SSID, el modo Wi-Fi, el ancho de banda y el canal.
 
@@ -107,11 +119,15 @@ Para configurar Wireless, consulte [Wireless](../../interface_guide/wireless_v4.
 
 ## Clients {#clients}
 
+En el menú lateral izquierdo del panel de administración web, vaya a **CLIENTS**.
+
 La página Clients muestra información sobre los dispositivos conectados. Para cada cliente, muestra el nombre, las direcciones IP y MAC, las velocidades de descarga y carga, el tráfico total, y permite bloquear el cliente o realizar otras acciones.
 
 Para configurar Clients, consulte [Clients](../../interface_guide/clients.md).
 
 ## Servicios en la nube {#cloud-services}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -126,6 +142,8 @@ Para configurar Clients, consulte [Clients](../../interface_guide/clients.md).
     Para configurar AstroWarp, consulte [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **VPN**.
 
 Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositivo y el servidor VPN. Proporciona una capa adicional de privacidad y seguridad (cliente VPN) y le permite acceder a una red remota (servidor VPN). Flint es compatible con OpenVPN y WireGuard.
 
@@ -144,6 +162,8 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
     * [Cómo configurar un servidor WireGuard](../../interface_guide/wireguard_server.md)
 
 ## Network {#network}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **NETWORK**.
 
 === "Multi-WAN"
 
@@ -205,11 +225,15 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
 
 ## Control de flujo {#flow-control}
 
+En el menú lateral izquierdo del panel de administración web, vaya a **FLOW CONTROL**.
+
 Parental Control está diseñado para ayudarle a administrar y controlar los dispositivos de sus hijos. Incluye limitar el tiempo de pantalla y restringir el acceso a determinados contenidos.
 
 Para configurar el control parental, consulte [Parental Control](../../interface_guide/parental_control.md).
 
 ## Seguridad {#security}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **SECURITY**.
 
 === "Port Forwarding"
 
@@ -234,6 +258,8 @@ Para configurar el control parental, consulte [Parental Control](../../interface
     Para configurar los ajustes NAT, consulte [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Aplicaciones {#applications}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -280,6 +306,8 @@ Para configurar el control parental, consulte [Parental Control](../../interface
     * [Cómo configurar Tor](../../interface_guide/tor.md).
 
 ## Sistema {#system}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **SYSTEM**.
 
 === "Overview"
 

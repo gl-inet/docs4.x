@@ -101,21 +101,43 @@ Configura Mango 2 utilizzando uno dei metodi di connessione Internet supportati:
 
 ---
 
-Di seguito è riportata una panoramica delle funzioni del pannello di amministrazione web di Mango 2.
+Le sezioni seguenti descrivono ogni menu nella barra di navigazione sinistra del pannello di amministrazione web di Mango 2.
+
+## Internet {#internet}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **INTERNET**.
+
+Questa pagina mostra lo stato della connessione Internet del router, lo stato del Wi-Fi e il numero di dispositivi collegati. Consente inoltre di configurare fino a quattro metodi di accesso a Internet: Ethernet, Repeater, Tethering e Cellular, a seconda del modello di router. Puoi utilizzare Setup Wizard per farti guidare nella configurazione dell’accesso a Internet.
+
+Per configurare Internet, consulta [Internet](../../interface_guide/internet.md).
+
+## DNS {#dns}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **DNS**.
+
+Le impostazioni DNS del router controllano la risoluzione dei nomi di dominio in indirizzi IP. Questa pagina consente di utilizzare i server DNS ottenuti automaticamente dai dispositivi a monte o di impostarne di personalizzati. Puoi anche configurare le opzioni DNS e modificare le regole degli host statici.
+
+Per configurare DNS, consulta [DNS](../../interface_guide/dns_v4.11.md).
 
 ## Wireless {#wireless}
 
-La pagina Wireless consente di configurare Main Network, Guest Network e IoT Network. Per ogni tipo di rete Wi-Fi è possibile configurare separatamente le bande a 5 GHz e 2,4 GHz. È inoltre possibile abilitare e definire le impostazioni di base di ciascuna banda, tra cui SSID Wi-Fi, modalità di sicurezza, password e BSSID casuale.
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **WIRELESS**.
+
+La pagina Wireless consente di configurare le reti Wi-Fi di Mango 2, incluse Main Network, Guest Network e IoT Network. Ogni rete supporta le bande a 2.4 GHz e 5 GHz, che puoi configurare separatamente.
 
 Per configurarla, fai riferimento a [Wireless](../../interface_guide/wireless.md).
 
 ## Client {#clients}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLIENTS**.
 
 La pagina Clients mostra informazioni sui dispositivi collegati. Per ogni client visualizza nome, indirizzi IP e MAC, velocità di download e upload, traffico totale e offre la possibilità di bloccare il client o eseguire altre azioni.
 
 Per configurarla, fai riferimento a [Clients](../../interface_guide/clients.md).
 
 ## Servizi cloud {#cloud-services}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLOUD SERVICES**.
 
 === "GL.iNet Account"
 
@@ -127,13 +149,19 @@ Per configurarla, fai riferimento a [Clients](../../interface_guide/clients.md).
 
     GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} consente di accedere e gestire da remoto i router GL.iNet in modo semplice.
 
+    Per configurare GoodCloud, consulta [GoodCloud](../../interface_guide/cloud.md).
+
 === "GoodPAS"
 
-    GoodPAS è una funzione di rete avanzata progettata per offrire accesso remoto e gestione dei dispositivi senza interruzioni. Sviluppato appositamente per l'integrazione con i router GL.iNet, GoodPAS utilizza il protocollo AmneziaWG con offuscamento del traffico integrato per garantire connessioni sicure e stabili. GoodPAS consente di accedere da remoto alla rete domestica. Quando il router di casa funge da nodo di uscita GoodPAS, il traffico Internet inviato tramite GoodPAS utilizza l’indirizzo IP pubblico WAN di quel router.
+    GoodPAS è una funzione di rete avanzata progettata per semplificare l’accesso remoto e la gestione dei dispositivi. La funzione GoodPAS integrata nei router GL.iNet utilizza il protocollo AmneziaWG con offuscamento del traffico integrato per fornire connessioni sicure e stabili.
 
-    Per configurare GoodPAS, consulta [GoodPAS](../../interface_guide/goodpas.md).
+    GoodPAS stabilisce connessioni sicure tra un Main Node e uno o più Client Nodes. Consente a Mango 2 di funzionare come Client Node e connettersi a un Main Node. Quando configuri un Main Node nella rete domestica, i dispositivi collegati a Mango 2 possono accedere da remoto alla rete domestica e instradare il traffico Internet attraverso di essa.
+
+    Per configurare GoodPAS, consulta [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
 ## VPN {#vpn}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **VPN**.
 
 Una VPN (rete privata virtuale) crea una connessione sicura e crittografata tra il dispositivo e il server VPN. Offre un ulteriore livello di privacy e sicurezza (client VPN) e consente di accedere a una rete remota (server VPN). Mango 2 supporta OpenVPN e WireGuard.
 
@@ -153,29 +181,25 @@ Una VPN (rete privata virtuale) crea una connessione sicura e crittografata tra 
 
 ## Rete {#network}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **NETWORK**.
+
 === "Multi-WAN"
 
     Multi-WAN e una funzione di rete che consente di configurare il router con più connessioni Internet, ad esempio cellular, repeater ed ethernet, contemporaneamente. Se la connessione Internet attuale si interrompe, il router passera automaticamente a un'altra connessione Internet. In questo modo l'accesso a Internet rimane fluido e ininterrotto.
 
     Per configurarlo, fai riferimento a [Multi-WAN](../../interface_guide/multi-wan.md).
 
-=== "Subnet"
+=== "LAN"
 
-    Questa pagina consente di configurare e gestire in modo centralizzato **Main Network**, **Guest Network**, **IoT Network** e le **VLAN Networks** personalizzate. È possibile creare e gestire più sottoreti per isolare diversi tipi di dispositivi o traffico.
+    La pagina LAN centralizza la configurazione e la gestione di Main Network, Guest Network, IoT Network e delle reti VLAN personalizzate. Puoi creare e gestire più sottoreti per isolare diversi tipi di dispositivi o traffico.
 
-    Per configurare questa funzione, consulta [Subnet](../../interface_guide/subnet.md).
+    Per configurare LAN, consulta [LAN](../../interface_guide/lan_4.11.md).
 
 === "Ethernet Port"
 
-    La pagina Ethernet Port consente di configurare le porte WAN e LAN, impostare l'interfaccia WAN/LAN su Ethernet, specificare la modalità MAC e l'indirizzo MAC per l'interfaccia WAN e visualizzare la velocità negoziata della porta di rete.
+    La pagina Ethernet Port consente di visualizzare lo stato di connessione di ogni porta, gestire i ruoli delle porte Ethernet (WAN/LAN) e consultare dettagli come indirizzo MAC e velocità negoziata. Puoi anche assegnare le porte fisiche a qualsiasi sottorete che hai creato.
 
     Per gestire le porte Ethernet, fai riferimento a [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
-
-=== "DNS"
-
-    La pagina DNS consente di impostare server DNS personalizzati, abilitare la protezione dagli attacchi DNS rebinding, sovrascrivere le impostazioni DNS di tutti i client e consentire ai DNS personalizzati di sovrascrivere i DNS della VPN. Puoi utilizzare i server DNS ottenuti automaticamente dai dispositivi a monte oppure specificare manualmente server DNS personalizzati.
-
-    Per configurarla, fai riferimento a [DNS](../../interface_guide/dns.md).
 
 ---
 
@@ -205,11 +229,15 @@ Una VPN (rete privata virtuale) crea una connessione sicura e crittografata tra 
 
 ## Controllo del flusso {#flow-control}
 
-Parental Control e progettato per aiutarti a gestire e controllare i dispositivi dei tuoi figli. Include la limitazione del tempo di utilizzo dello schermo e la restrizione dell'accesso a determinati contenuti.
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **FLOW CONTROL**.
+
+Parental Control consente di gestire le attività online dei tuoi figli tramite orari flessibili e restrizioni dei contenuti. Puoi bloccare app e siti web inappropriati con un clic oppure inserire manualmente i domini in base alle necessità.
 
 Per configurarlo, fai riferimento a [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Sicurezza {#security}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SECURITY**.
 
 === "Port Forwarding"
 
@@ -230,6 +258,8 @@ Per configurarlo, fai riferimento a [Parental Control](../../interface_guide/par
     Per configurarla, fai riferimento a [NAT Settings](../../interface_guide/nat_settings.md).
 
 ## Applicazioni {#applications}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -256,6 +286,8 @@ Per configurarlo, fai riferimento a [Parental Control](../../interface_guide/par
     Per configurarlo, fai riferimento a [Tailscale](../../interface_guide/tailscale.md).
 
 ## Sistema {#system}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM**.
 
 === "Overview"
 

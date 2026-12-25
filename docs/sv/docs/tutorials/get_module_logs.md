@@ -27,7 +27,7 @@ Välj stegen för din enhetsmodell.
 2. Ladda ner cfg-konfigurationsfilen och justera buffertstorleken.
 
     ```
-    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/4G_5G_2.cfg
+    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/Qaul_default.cfg
     ```
 
     ```
@@ -37,7 +37,7 @@ Välj stegen för din enhetsmodell.
 3. Kör följande kommando för att börja registrera modemloggen. Ersätt `/tmp/mountd/disk1_part1` med USB-minnets faktiska monteringssökväg.
 
     ```
-    diag_mdlog -u -i -f /etc/4G_5G_2.cfg -o /tmp/mountd/disk1_part1/diag_$(date +%Y%m%d%H%M) &
+    diag_mdlog -u -i -f /etc/Qaul_default.cfg -o /tmp/mountd/disk1_part1/diag_$(date +%Y%m%d%H%M) &
     ```
 
 4. Starta om modemet. Ersätt `<sim_slot>` med numret på den SIM-kortplats som är aktiv (`1` eller `2`).

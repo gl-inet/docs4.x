@@ -27,7 +27,7 @@ Wählen Sie die für Ihr Gerätemodell geeigneten Schritte aus.
 2. Laden Sie die cfg-Konfigurationsdatei herunter und passen Sie die Puffergröße an.
 
     ```
-    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/4G_5G_2.cfg
+    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/Qaul_default.cfg
     ```
 
     ```
@@ -37,7 +37,7 @@ Wählen Sie die für Ihr Gerätemodell geeigneten Schritte aus.
 3. Führen Sie den folgenden Befehl aus, um die Modemprotokollerfassung zu starten. Ersetzen Sie `/tmp/mountd/disk1_part1` durch den tatsächlichen Einhängepfad Ihres USB-Sticks.
 
     ```
-    diag_mdlog -u -i -f /etc/4G_5G_2.cfg -o /tmp/mountd/disk1_part1/diag_$(date +%Y%m%d%H%M) &
+    diag_mdlog -u -i -f /etc/Qaul_default.cfg -o /tmp/mountd/disk1_part1/diag_$(date +%Y%m%d%H%M) &
     ```
 
 4. Starten Sie das Modem neu. Ersetzen Sie `<sim_slot>` durch die Nummer des aktuell aktiven SIM-Kartensteckplatzes (`1` oder `2`).

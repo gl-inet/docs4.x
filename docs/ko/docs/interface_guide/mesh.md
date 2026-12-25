@@ -15,6 +15,7 @@ Mango 2 (GL-MG1300)와 Mudi 7 (GL-E5800)은 펌웨어 v4.10 이상에서도 메�
 ## 지원 모델 {#supported-models}
 
 ??? "지원 모델"
+    - GL-MT6000 (Fortify)
     - GL-BE9300 (Flint 3)
     - GL-BE3600 (Slate 7)
     - GL-MT6000 (Flint 2)
@@ -34,7 +35,6 @@ Mango 2 (GL-MG1300)와 Mudi 7 (GL-E5800)은 펌웨어 v4.10 이상에서도 메�
     2. GL-MT5000 (Brume 3)는 메인 라우터로만 사용할 수 있습니다. Wi-Fi가 내장되어 있지 않으므로 메시 노드를 이더넷 케이블로 연결해야 합니다.
 
 ??? "지원하지 않는 모델"
-    - GL-MT6000 (Fortify)
     - GL-MG1300 (Mango 2)
     - GL-E5800 (Mudi 7)
     - GL-X2000 (Spitz Plus)

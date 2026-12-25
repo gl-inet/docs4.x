@@ -321,7 +321,7 @@ Po lewej stronie internetowego panelu administracyjnego przejdź do **FLOW CONTR
 
 === "Parental Control"
 
-    Kontrola rodzicielska pomaga zarządzać urządzeniami dzieci. Umożliwia ograniczenie czasu spędzanego przed ekranem i dostępu do wybranych treści. Więcej informacji znajdziesz w artykule [Kontrola rodzicielska](../../interface_guide/parental_control_v4.9.md).
+    Parental Control umożliwia zarządzanie aktywnością dzieci w Internecie za pomocą elastycznych harmonogramów i ograniczeń treści. Możesz jednym kliknięciem blokować nieodpowiednie aplikacje i witryny lub w razie potrzeby ręcznie wprowadzać domeny. Więcej informacji znajdziesz w artykule [Kontrola rodzicielska](../../interface_guide/parental_control_v4.9.md).
 
 ## Bezpieczeństwo {#security}
 

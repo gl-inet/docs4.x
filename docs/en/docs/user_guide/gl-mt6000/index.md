@@ -13,7 +13,7 @@ Flint 2 (GL-MT6000) is a Wi-Fi 6 home and office router ideally suited for heavy
 - 1 x Thank you card
 - 1 x Ethernet cable
 - 1 x Power adapter
-- 1 x Converter (Base on your shipping country)
+- 1 x Converter (Based on your shipping country)
 
 ![gl-mt6000 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-mt6000/first_time_setup/gl-mt6000_unboxing.jpg){class="glboxshadow"}
 

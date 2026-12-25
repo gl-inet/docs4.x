@@ -135,6 +135,9 @@ jobs:
           openai-api-key: ${{ secrets.OPENAI_API_KEY }}
           responses-api-endpoint: ${{ secrets.CODEX_RESPONSES_API_ENDPOINT }}
           model: gpt-6.1-sol
+          # Long multi-language edits need an explicit reasoning budget.
+          # Verify endpoint acceptance and translation quality in a live pilot.
+          effort: high
           prompt-file: .github/codex/prompts/translation.md
           output-file: codex-output.json
           output-schema-file: .github/codex/translation-output.schema.json

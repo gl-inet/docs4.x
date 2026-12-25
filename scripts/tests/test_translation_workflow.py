@@ -1,4 +1,8 @@
-"""Offline regression coverage for reporting blocked syncs without checkout."""
+"""Offline contracts for translation execution, safety, and publication.
+
+Prompt assertions protect instructions, not model compliance. A live pilot and
+full workflow are still required to verify translation behavior and endpoint support.
+"""
 from pathlib import Path
 import unittest
 
@@ -23,6 +27,86 @@ class TranslationWorkflowTests(unittest.TestCase):
         steps = self.workflow()['jobs']['translate']['steps']
         action = next(s for s in steps if s.get('uses', '').startswith('openai/codex-action@'))
         self.assertEqual(action['with']['model'], 'gpt-6.1-sol')
+
+    def test_translation_effort_and_workspace_boundary_are_explicit(self):
+        job = self.workflow()['jobs']['translate']
+        self.assertEqual(job['permissions'], {'contents': 'read'})
+        action = next(s for s in job['steps'] if s.get('uses', '').startswith('openai/codex-action@'))
+        self.assertEqual(action['with']['effort'], 'high')
+        self.assertEqual(action['with']['permission-profile'], ':workspace')
+        self.assertNotIn('sandbox', action['with'])
+        self.assertNotIn('safety-strategy', action['with'])
+        self.assertEqual(action['with']['codex-args'], '["--ephemeral"]')
+
+    def test_prompt_keeps_git_writes_outside_the_model_step(self):
+        prompt = (ROOT / '.github/codex/prompts/translation.md').read_text(encoding='utf-8')
+        for rule in (
+            'Do not write the Git index, objects, refs, or configuration',
+            'Do not run `git add`, `git restore`, `git reset`',
+            "overrides the skill's staging instruction",
+            'restore only that unit\'s specific file',
+            'write them only after that command succeeds',
+            'Do not restore whole language trees',
+            '`translation_delta.py diff` and `mark` do not require a writable Git index',
+        ):
+            with self.subTest(rule=rule):
+                self.assertIn(rule, prompt)
+        steps = self.workflow()['jobs']['translate']['steps']
+        codex = next(i for i, s in enumerate(steps) if s.get('uses', '').startswith('openai/codex-action@'))
+        capture = next(i for i, s in enumerate(steps) if s.get('id') == 'diff')
+        self.assertLess(codex, capture)
+        self.assertIn('git add -N .', steps[capture]['run'])
+
+    def test_prompt_requires_semantic_edits_and_observed_changes(self):
+        prompt = (ROOT / '.github/codex/prompts/translation.md').read_text(encoding='utf-8')
+        for rule in (
+            'Do not run `git merge-file` or a three-way text merge',
+            'Never resolve conflicts by deleting conflict markers with a regex',
+            'Locate sections using their shared heading IDs and the actual localized text',
+            'verify the intended match count',
+            'inspect `git diff -- <target-path>`',
+            'the full content of new, untracked files',
+            'Do not report an update unless the resulting content proves it',
+        ):
+            with self.subTest(rule=rule):
+                self.assertIn(rule, prompt)
+
+    def test_prompt_requires_complete_units_and_real_new_page_translations(self):
+        prompt = (ROOT / '.github/codex/prompts/translation.md').read_text(encoding='utf-8')
+        for rule in (
+            'at most about 600 changed lines',
+            'Run at most two subagents at a time',
+            'Keep a per-unit checklist',
+            'translate, inspect the actual diff',
+            'python scripts/i18n_check.py <pages> --lang <lang>',
+            'mark only that reviewed unit',
+            'only the parent marks cache entries',
+            'translate its full in-scope content for each target language',
+            'An English copy may be temporary working material, never a finished translation',
+            'translation work, not English `source_issues`',
+            'Reserve `source_issues` for specific defects in English source material',
+            'python scripts/translation_delta.py --fail-on-delta --json',
+            'Set `validation.passed` to true only when all final checks and builds actually pass',
+        ):
+            with self.subTest(rule=rule):
+                self.assertIn(rule, prompt)
+
+    def test_prompt_distinguishes_pages_from_deletions_and_non_page_units(self):
+        prompt = (ROOT / '.github/codex/prompts/translation.md').read_text(encoding='utf-8')
+        for rule in (
+            "mark only that reviewed unit's existing in-scope sources",
+            'For surviving Markdown pages under `docs/<lang>/docs/`',
+            'Do not pass deleted pages, `mkdocs.yml`, overrides, or assets to this page-only command',
+            'verify removal of the old localized path',
+            'updated inbound links and redirects',
+            '`mark` applies its file checks where supported',
+            'unrelated pending work does not block that slot',
+            'Downloads and deleted sources are not `mark` inputs',
+            'report an unsupported cleanup explicitly rather than editing the cache directly',
+            'Every remaining diagnostic and cache delta must be resolved before final completion',
+        ):
+            with self.subTest(rule=rule):
+                self.assertIn(rule, prompt)
 
     def test_all_translation_stages_use_the_prepared_revision(self):
         jobs = self.workflow()['jobs']

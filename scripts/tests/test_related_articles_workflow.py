@@ -23,13 +23,14 @@ class WorkflowTests(unittest.TestCase):
             if name != 'publish':
                 self.assertNotEqual(job.get('permissions', {}).get('contents'), 'write')
 
-    def test_model_steps_use_high_effort_and_stay_read_only(self):
+    def test_model_steps_use_explicit_model_high_effort_and_stay_read_only(self):
         for job_name in ('analyze', 'final_review'):
             with self.subTest(job=job_name):
                 action = next(
                     step for step in self.workflow['jobs'][job_name]['steps']
                     if step.get('uses', '').startswith('openai/codex-action@')
                 )
+                self.assertEqual(action['with']['model'], 'gpt-6.1-sol')
                 self.assertEqual(action['with']['effort'], 'high')
                 self.assertEqual(action['with']['permission-profile'], ':read-only')
 

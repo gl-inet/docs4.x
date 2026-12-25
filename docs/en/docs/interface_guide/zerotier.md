@@ -6,7 +6,7 @@ The ZeroTier feature on GL.iNet routers, available since firmware v4.2, allows t
 
 **Note**: 
 
-1. It is not recommended to use the ZeroTier simultaneously with any of the following features or services, as this may cause routing conflicts: OpenVPN Client, WireGuard Client, GoodCloud Site to Site, Tailscale, AstroWarp.
+1. It is not recommended to use the ZeroTier simultaneously with any of the following features or services, as this may cause routing conflicts: OpenVPN Client, WireGuard Client, GoodCloud Site to Site, Tailscale, AstroWarp, GoodPAS.
 
 2. This feature is currently in beta, and may have some bugs.
 

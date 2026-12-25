@@ -69,6 +69,7 @@ jobs:
         with:
           openai-api-key: ${{ secrets.OPENAI_API_KEY }}
           responses-api-endpoint: ${{ secrets.CODEX_RESPONSES_API_ENDPOINT }}
+          effort: high
           working-directory: ${{ github.workspace }}/trusted
           prompt-file: ${{ github.workspace }}/trusted/.github/codex/prompts/related-articles.md
           output-schema-file: ${{ github.workspace }}/trusted/.github/codex/related-articles.schema.json
@@ -339,6 +340,7 @@ jobs:
         with:
           openai-api-key: ${{ secrets.OPENAI_API_KEY }}
           responses-api-endpoint: ${{ secrets.CODEX_RESPONSES_API_ENDPOINT }}
+          effort: high
           working-directory: ${{ github.workspace }}/trusted
           prompt-file: ${{ github.workspace }}/trusted/.github/codex/prompts/pr-review.md
           output-schema-file: ${{ github.workspace }}/trusted/.github/codex/pr-review.schema.json

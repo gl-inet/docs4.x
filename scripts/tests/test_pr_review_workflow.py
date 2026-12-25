@@ -50,6 +50,7 @@ class ReviewWorkflowTests(unittest.TestCase):
                     self.assertIn('python3 -I trusted/scripts/codex_review.py', command)
         action = next(s for s in review['steps'] if s.get('uses', '').startswith('openai/codex-action@'))
         self.assertEqual(action['with']['model'], 'gpt-6.1-sol')
+        self.assertEqual(action['with']['effort'], 'high')
         self.assertEqual(action['with']['codex-args'], '["--ephemeral"]')
         self.assertEqual(action['with']['permission-profile'], ':read-only')
         self.assertEqual(action['with']['working-directory'], '${{ github.workspace }}/trusted')

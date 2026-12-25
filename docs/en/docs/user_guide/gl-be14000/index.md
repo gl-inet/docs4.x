@@ -154,7 +154,7 @@ Click the following tabs to learn VPN features on GL.iNet routers.
 
 === "VPN Client Profile"
 
-    The VPN Client Profile page provides a more streamlined management for VPN client connection. It allows you to log in to some integrated VPN services and download their profiles easily for VPN connection, or manually upload your configuration files exported from other VPN provider's website. See [VPN Client Profile](../../interface_guide/vpn_client_profile.md) for details.
+    The VPN Client Profile page provides more streamlined management for VPN client connections. It allows you to log in to some integrated VPN services and download their profiles easily for VPN connection, or manually upload your configuration files exported from another VPN provider's website. See [VPN Client Profile](../../interface_guide/vpn_client_profile.md) for details.
 
     - To set your router as an OpenVPN client, see [OpenVPN Client](../../interface_guide/openvpn_client.md).
     - To set your router as a WireGuard client, see [WireGuard Client](../../interface_guide/wireguard_client.md).

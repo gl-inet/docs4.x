@@ -16,6 +16,32 @@ passes, it opens a PR with the commit message `translation, from en to other`.
 English source issues are included in the PR report; when no PR can be opened,
 the workflow creates a GitHub issue with the same report.
 
+Translation requests `effort: high` explicitly, while retaining the workspace
+sandbox and read-only job token. Endpoint support for this setting and model
+compliance with the prompt require a live pilot; offline tests do not establish
+that the complete translation run will succeed. The prompt keeps the existing
+600-line unit guidance, requires semantic edits rather than cross-language text
+merges, checks replacement matches and actual diffs, and requires real
+translations instead of English placeholders. Only the parent marks reviewed,
+validated units. Missing translations are pending work, not English source defects.
+Git metadata writes and staging remain outside the model step; `mark` can update
+the working-tree cache without writing the Git index.
+
+Offline regression commands:
+
+- `python -m unittest discover -s scripts/tests -p 'test_translation_workflow.py'`
+- `python -m unittest discover -s scripts/tests -p 'test_translation_execution_regressions.py'`
+- `python -m unittest discover -s scripts/tests -p 'test_translation_guard.py'`
+
+The execution fixtures exercise Mesh list moves, LuCI title/ID changes, English
+placeholder rejection, rename/configuration checks, and cache marking with an
+occupied Git index lock. They
+use prepared edits and real validators, not model-generated translations or a
+Linux sandbox. Before accepting the change operationally, run a live pilot for
+these translation cases, then the full pending delta with all ten strict builds,
+anchor/structure/cache checks, and successful translation PR creation. Do not
+relax validation to make an incomplete run pass.
+
 The prepare job records the exact source SHA. Translation, validation and PR
 creation all check out that same revision; translation restores the `master`
 branch there without pulling newer changes. Before applying the patch for

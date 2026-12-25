@@ -8,21 +8,29 @@ GL.iNet [GoodCloud](https://www.goodcloud.xyz/){target="_blank"} надає зр
 - Мережа: стабільне з’єднання з належним доступом до інтернету.
 - Прив’язування: [прив’яжіть маршрутизатор GL.iNet до облікового запису GoodCloud](../interface_guide/cloud.md#bind-devices-to-cloud). Якщо облікового запису немає, [зареєструйте його](https://www.goodcloud.xyz/){target="_blank"}.
 
-## Дії для доступу до LuCI через GoodCloud {#steps-to-access-the-luci-interface-via-goodcloud}
+**Примітка**: Перш ніж продовжити, переконайтеся, що на маршрутизаторі встановлено LuCI. Якщо ні, перейдіть до **SYSTEM** -> **Advanced Settings**, щоб установити його.
 
-### Для прошивки 4.7 і новіших версій {#for-firmware-version-47-or-above}
+## Кроки доступу {#access-steps}
+
+### Для прошивки v4.7 і новіших версій {#for-firmware-v47-and-later}
 
 Починаючи з v4.7, LuCI можна відкрити безпосередньо через GoodCloud, без переходу до вебпанелі адміністрування маршрутизатора.
 
 1. Увійдіть у GoodCloud за [цим посиланням](https://www.goodcloud.xyz/){target="_blank"}.
 
-2. У лівому меню відкрийте **Devices** -> **Bound Devices** і натисніть назву потрібного пристрою. Відобразяться піктограми Remote Web Access.
+2. На лівій бічній панелі виберіть **Devices** -> **Bound Devices**. Натисніть назву пристрою, до якого потрібно отримати доступ. У верхньому правому куті з’явиться кнопка **Remote GUI**.
 
-    ![Віддалений вебдоступ](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/remote_gui_mt6000.png){class="glboxshadow"}
+    ![Віддалений вебдоступ](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/remote_gui_mg1300.png){class="glboxshadow"}
 
-    У спливному вікні вказано порт 80. Змініть його на **8080** та натисніть Apply.
+    Натисніть **Remote GUI**, виберіть **HTTP** або **HTTPS** і введіть відповідний порт.
 
-    ![Зміна порту](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/change_port.png){class="glboxshadow"}
+    - **HTTP**: Установіть порт `8080` і натисніть **Apply**.
+
+        ![Зміна порту HTTP](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/change_port_1.png){class="glboxshadow" width=500}
+
+    - **HTTPS** (прошивка v4.8 і новіші версії): Установіть порт `8443` і натисніть **Apply**.
+
+        ![Зміна порту HTTPS](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/change_port_2.png){class="glboxshadow" width=500}
 
 3. Відкриється сторінка входу LuCI. Введіть пароль адміністратора.
 
@@ -30,17 +38,17 @@ GL.iNet [GoodCloud](https://www.goodcloud.xyz/){target="_blank"} надає зр
 
 4. Вхід до LuCI виконано успішно.
 
-    ![Інтерфейс LuCI](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/log_in_luci_mt6000.png){class="glboxshadow"}
+    ![Інтерфейс LuCI](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/log_in_luci_mg1300.png){class="glboxshadow" width=600}
 
-### Для прошивки 4.6 і попередніх версій {#for-firmware-version-46-or-below}
+### Для прошивки v4.6 і попередніх версій {#for-firmware-v46-and-earlier}
 
 1. Увійдіть у GoodCloud за [цим посиланням](https://www.goodcloud.xyz/){target="_blank"}.
 
-2. У лівому меню відкрийте **Devices** -> **Bound Devices** і натисніть назву потрібного пристрою. Відобразяться піктограми Remote Web Access.
+2. На лівій бічній панелі виберіть **Devices** -> **Bound Devices**. Натисніть назву пристрою, до якого потрібно отримати доступ. У верхньому правому куті з’явиться кнопка **Remote Web Access**.
 
     ![Віддалений вебдоступ](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/remote_gui_of_bound_device.png){class="glboxshadow"}
 
-    У спливному вікні вказано порт 80. Натисніть Apply.
+    Натисніть **Remote Web Access**. У спливному вікні вказано порт `80`. Натисніть **Apply**.
 
     ![Підтвердження вебдоступу](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/visit_web_apply.png){class="glboxshadow"}
 
@@ -48,7 +56,7 @@ GL.iNet [GoodCloud](https://www.goodcloud.xyz/){target="_blank"} надає зр
 
     ![Вхід до вебпанелі адміністрування](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/admin_panel_login.png){class="glboxshadow"}
 
-4. Після входу відкрийте SYSTEM -> Advanced Settings у лівому меню та натисніть посилання для переходу до LuCI.
+4. Після входу на лівій бічній панелі виберіть **SYSTEM** -> **Advanced Settings**. Натисніть посилання для переходу до інтерфейсу LuCI.
 
     ![Додаткові налаштування](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/advanced_settings.png){class="glboxshadow"}
 

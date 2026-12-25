@@ -365,9 +365,13 @@ Anslut först en enhet (t.ex. en stationär eller bärbar dator eller en smartph
 
 Öppna sedan en webbläsare och ange `192.168.8.1` i adressfältet för att öppna inloggningssidan. Välj språk, ange administratörslösenordet och klicka på **Apply**. Du loggas sedan in på webbadministrationspanelen för Mudi 7.
 
-Följande avsnitt beskriver alternativen i det vänstra sidofältet i webbadministrationspanelen på Mudi 7.
+---
+
+Följande avsnitt beskriver varje meny i navigeringsfältet till vänster i webbadministrationspanelen för Mudi 7.
 
 ## Internet {#internet}
+
+Gå till **INTERNET** till vänster i webbadministrationspanelen.
 
 Sidan Internet visar status för internetanslutningen och Wi-Fi samt antalet anslutna enheter. På Mudi 7 kan du konfigurera Ethernet, Repeater, Tethering, Cellular och USB Ethernet. Installationsguiden hjälper dig att konfigurera internetåtkomsten.
 
@@ -375,23 +379,29 @@ Se [Konfigurera internet](#4-internet-setup).
 
 ## Wireless {#wireless}
 
-På sidan Wireless kan du konfigurera inställningarna för Wi-Fi-nätverk på 6 GHz, 5 GHz och 2.4 GHz. Du kan bland annat aktivera Wi-Fi, ange sändningseffekt och Wi-Fi-namn (SSID), aktivera slumpmässig BSSID, välja Wi-Fi-säkerhetsläge och lösenord, konfigurera SSID-synlighet samt välja Wi-Fi-läge, bandbredd och kanal.
+Gå till **WIRELESS** till vänster i webbadministrationspanelen.
+
+På sidan Wireless kan du konfigurera Main Network, Guest Network och IoT Network på Mudi 7. Mudi 7 stöder banden 2.4 GHz, 5 GHz och 6 GHz; de tillgängliga frekvensbanden kan variera mellan olika Wi-Fi-nätverk.
 
 Information om hur du konfigurerar Wireless finns i [Wireless](../../interface_guide/wireless.md).
 
 **Obs!** De trådlösa inställningarna för Mudi 7 skiljer sig på vissa punkter från andra GL.iNet Wi-Fi 7-routrar.
 
-1. På grund av maskinvarubegränsningar i chipsetet kan Wi-Fi på 5 GHz och 6 GHz inte aktiveras samtidigt.
+1. På grund av maskinvarubegränsningar i chipsetet kan Wi-Fi på 5 GHz och 6 GHz inte aktiveras samtidigt. IoT Network stöder inte 6 GHz-bandet.
 2. När Repeater är aktiverat inaktiveras Guest Network automatiskt.
 3. Enligt gällande bestämmelser ska Wi-Fi ställas in på Outdoor-läge när det används utomhus. Det kan minska täckningsområdet. Du kan växla Usage Environment (Indoor eller Outdoor) högst upp på sidan Wireless.
 
 ## Clients {#clients}
+
+Gå till **CLIENTS** till vänster i webbadministrationspanelen.
 
 På sidan Clients visas information om anslutna enheter. För varje klient visas namn, IP- och MAC-adresser, nedladdnings- och uppladdningshastighet samt total trafik. Du kan även blockera klienten eller utföra andra åtgärder.
 
 Information om hur du konfigurerar Clients finns i [Clients](../../interface_guide/clients.md).
 
 ## Molntjänster {#cloud-services}
+
+Gå till **CLOUD SERVICES** till vänster i webbadministrationspanelen.
 
 === "GL.iNet Account"
 
@@ -405,13 +415,15 @@ Information om hur du konfigurerar Clients finns i [Clients](../../interface_gui
     
     Information om hur du konfigurerar GoodCloud finns i [GoodCloud](../../interface_guide/cloud.md).
 
-=== "AstroWarp"
+=== "GoodPAS"
 
-    AstroWarp är en avancerad nätverksplattform för smidiga fjärrnätverk och fjärrhantering av enheter. AstroWarp är särskilt utvecklat för integrering med GL.iNet-routrar och stöder heltäckande enhetshantering i hela nätverk, med styrning av både överordnade och underordnade enheter. Genom att fokusera på nätverksomfattande hantering och framtida stöd för styrning på maskinvarunivå erbjuder AstroWarp en robust och tillförlitlig lösning för enhetshantering och säkra, stabila nätverk.
+    GoodPAS är en avancerad nätverksfunktion för smidig fjärråtkomst och enhetshantering. GoodPAS är särskilt utvecklat för integrering med GL.iNet-routrar och använder AmneziaWG-protokollet med inbyggd trafikobfuskering för säkra och stabila anslutningar. Med GoodPAS kan du fjärransluta till hemnätverket. När hemroutern fungerar som GoodPAS-utgångsnod använder internettrafik som skickas via GoodPAS routerns offentliga WAN-IP-adress.
 
-    Information om hur du konfigurerar AstroWarp finns i [AstroWarp](../../interface_guide/astrowarp.md).
+    Läs [GoodPAS](../../interface_guide/goodpas.md).
 
 ## VPN {#vpn}
+
+Gå till **VPN** till vänster i webbadministrationspanelen.
 
     Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindelse mellan din enhet och VPN-servern. Det ger ett extra lager av integritet och säkerhet (VPN-klient) och låter dig få åtkomst till ett fjärrnätverk (VPN-server). Mudi 7 stöder OpenVPN och WireGuard.
 
@@ -430,6 +442,8 @@ Information om hur du konfigurerar Clients finns i [Clients](../../interface_gui
     * [Konfigurera en WireGuard-server](../../interface_guide/wireguard_server.md)
 
 ## Network {#network}
+
+Gå till **NETWORK** till vänster i webbadministrationspanelen.
 
 === "Multi-WAN"
 
@@ -498,6 +512,8 @@ Information om hur du konfigurerar Clients finns i [Clients](../../interface_gui
 
 ## Flow Control {#flow-control}
 
+Gå till **FLOW CONTROL** till vänster i webbadministrationspanelen.
+
 === "DPI Engine"
 
     DPI (Deep Packet Inspection) är en central funktion för intelligent nätverkshantering. Den övervinner begränsningen hos traditionella routrar, som endast identifierar käll- eller destinationsadresser, genom att analysera datapaketens nyttolast på djupet och exakt identifiera program och webbplatser som användaren öppnar genom jämförelse med ett funktionsbibliotek. Det möjliggör detaljerad klassificering och styrning av trafiken.
@@ -534,11 +550,13 @@ Information om hur du konfigurerar Clients finns i [Clients](../../interface_gui
 
 === "Parental Control"
 
-    Parental Control hjälper dig att hantera och styra dina barns enheter. Funktionen kan bland annat begränsa deras skärmtid och åtkomst till visst innehåll.
+    Parental Control hjälper dig att hantera dina barns aktiviteter på nätet med flexibla scheman och innehållsbegränsningar. Du kan blockera olämpliga appar och webbplatser med ett klick eller ange domäner manuellt efter behov.
 
     Information om hur du konfigurerar parental control finns i [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Security {#security}
+
+Gå till **SECURITY** till vänster i webbadministrationspanelen.
 
 === "Port Forwarding"
 
@@ -569,6 +587,8 @@ Information om hur du konfigurerar Clients finns i [Clients](../../interface_gui
     Information om hur du konfigurerar NAT settings finns i [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Program {#applications}
+
+Gå till **APPLICATIONS** till vänster i webbadministrationspanelen.
 
 === "Plug-ins"
 
@@ -615,6 +635,8 @@ Information om hur du konfigurerar Clients finns i [Clients](../../interface_gui
     Information om hur du konfigurerar Tor finns i [Tor](../../interface_guide/tor.md).
 
 ## System {#system}
+
+Gå till **SYSTEM** till vänster i webbadministrationspanelen.
 
 === "Overview"
 

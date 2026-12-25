@@ -101,21 +101,43 @@ Ethernet、Repeater、Tethering、Cellularのいずれかを使用してMango 2�
 
 ---
 
-以下では、Mango 2のWeb管理パネルの機能について説明します。
+以下のセクションでは、Mango 2のWeb管理パネルの左側ナビゲーションバーにある各メニューを説明します。
+
+## インターネット {#internet}
+
+Web管理パネルの左側で、**INTERNET**に移動します。
+
+このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。Setup Wizardを使用すると、案内に従ってインターネット接続を設定できます。
+
+設定方法は、[Internet](../../interface_guide/internet.md)を参照してください。
+
+## DNS {#dns}
+
+Web管理パネルの左側で、**DNS**に移動します。
+
+ルーターのDNS設定は、ドメイン名をIPアドレスに変換する方法を制御します。このページでは、上流デバイスから自動取得したDNSサーバーを使用するか、独自のDNSサーバーを設定できます。また、DNSオプションの設定や静的ホストルールの編集も行えます。
+
+設定方法は、[DNS](../../interface_guide/dns_v4.11.md)を参照してください。
 
 ## Wireless {#wireless}
 
-Wirelessページでは、Main Network、Guest Network、IoT Networkを設定できます。各Wi-Fiネットワークで5 GHz帯と2.4 GHz帯を個別に設定でき、Wi-Fi SSID、セキュリティモード、パスワード、ランダムBSSIDなど、各帯域の基本設定も有効化および変更できます。
+Web管理パネルの左側で、**WIRELESS**に移動します。
+
+Wirelessページでは、Mango 2のWi-Fiネットワーク（Main Network、Guest Network、IoT Network）を設定できます。各ネットワークは2.4 GHzと5 GHzの帯域に対応しており、それぞれ個別に設定できます。
 
 Wirelessの設定については、[Wireless](../../interface_guide/wireless.md)を参照してください。
 
 ## Clients {#clients}
+
+Web管理パネルの左側で、**CLIENTS**に移動します。
 
 Clients ページには、接続中のデバイスに関する情報が表示されます。各クライアントについて、名前、IPアドレス、MACアドレス、ダウンロード速度、アップロード速度、合計トラフィックを確認でき、クライアントをブロックしたり、その他の操作を実行したりできます。
 
 Clientsの設定については、[Clients](../../interface_guide/clients.md)を参照してください。
 
 ## クラウドサービス {#cloud-services}
+
+Web管理パネルの左側で、**CLOUD SERVICES**に移動します。
 
 === "GL.iNet Account"
 
@@ -127,13 +149,19 @@ Clientsの設定については、[Clients](../../interface_guide/clients.md)を
 
     GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"}を使用すると、GL.iNetルーターに簡単にリモートアクセスして管理できます。
 
+    設定方法は、[GoodCloud](../../interface_guide/cloud.md)を参照してください。
+
 === "GoodPAS"
 
-    GoodPASは、シームレスなリモートアクセスとデバイス管理を実現する高度なネットワーク機能です。GL.iNetルーターとの統合専用に設計されており、トラフィック難読化機能を備えたAmneziaWGプロトコルを使用して、安全で安定した接続を確保します。GoodPASを使用すると、ホームネットワークにリモートアクセスできます。自宅のルーターがGoodPASの出口ノードとして機能している場合、GoodPAS経由で送信されるインターネットトラフィックには、そのルーターのWANパブリックIPアドレスが使用されます。
+    GoodPASは、シームレスなリモートアクセスとデバイス管理のための高度なネットワーク機能です。GL.iNetルーターに内蔵されたGoodPAS機能は、トラフィック難読化を内蔵したAmneziaWGプロトコルを使用して、安全で安定した接続を提供します。
 
-    GoodPAS の設定については、[GoodPAS](../../interface_guide/goodpas.md) を参照してください。
+    GoodPASは、Main Nodeと1つ以上のClient Nodeの間に安全な接続を確立します。Mango 2はClient Nodeとして動作し、Main Nodeに接続できます。自宅のネットワークにMain Nodeを設定すると、Mango 2に接続したデバイスから自宅のネットワークにリモートアクセスし、そのネットワーク経由でインターネットトラフィックを送信できます。
+
+    設定方法は、[GoodPAS](../../interface_guide/goodpas_4.11.md)を参照してください。
 
 ## VPN {#vpn}
+
+Web管理パネルの左側で、**VPN**に移動します。
 
 VPN（仮想プライベートネットワーク）は、デバイスとVPNサーバー間に安全な暗号化接続を確立します。プライバシーとセキュリティを強化し（VPNクライアント）、リモートネットワークへのアクセスを可能にします（VPNサーバー）。Mango 2はOpenVPNとWireGuardに対応しています。
 
@@ -153,29 +181,25 @@ VPN（仮想プライベートネットワーク）は、デバイスとVPNサ�
 
 ## ネットワーク {#network}
 
+Web管理パネルの左側で、**NETWORK**に移動します。
+
 === "Multi-WAN"
 
     Multi-WANは、ルーターに複数のインターネット接続（セルラー、リピーター、イーサネットなど）を同時に設定できるネットワーク機能です。現在のインターネット接続に障害が発生すると、ルーターは自動的に別のインターネット接続に切り替えます。これにより、スムーズで途切れないインターネットアクセスが確保されます。
 
     Multi-WANの設定については、[Multi-WAN](../../interface_guide/multi-wan.md)を参照してください。
 
-=== "Subnet"
+=== "LAN"
 
     このページでは、**Main Network**、**Guest Network**、**IoT Network**、カスタムの**VLAN Networks**を一元的に設定・管理できます。複数のサブネットを作成・管理して、異なる種類のデバイスやトラフィックを分離できます。
 
-    設定方法については、[Subnet](../../interface_guide/subnet.md)を参照してください。
+    設定方法については、[LAN](../../interface_guide/lan_4.11.md)を参照してください。
 
 === "Ethernet Port"
 
-    Ethernet Portページでは、WAN/LANポートの設定、WAN/LANインターフェースのEthernetへの設定、WANインターフェースのMACモードとMACアドレスの指定、ネットワークポートのネゴシエート速度の確認を行うことができます。
+    Ethernet Portページでは、各ポートの接続状態の確認、Ethernetポートの役割（WAN/LAN）の管理、MACアドレスやネゴシエート速度などの詳細の確認ができます。また、作成済みの任意のサブネットに物理ポートを割り当てることもできます。
 
     Ethernet Portの設定については、[Ethernet Port](../../interface_guide/ethernet_port_v4.10.md)を参照してください。
-
-=== "DNS"
-
-    DNSページでは、カスタムDNSサーバーの設定、DNSリバインディング攻撃対策の有効化、すべてのクライアントのDNS設定の上書き、およびカスタムDNSによるVPN DNSの上書きの許可を設定できます。上流デバイスから自動的に取得したDNSサーバーを使用するか、カスタムDNSサーバーを手動で指定できます。
-
-    DNSの設定については、[DNS](../../interface_guide/dns.md)を参照してください。
 
 ---
 
@@ -205,11 +229,15 @@ VPN（仮想プライベートネットワーク）は、デバイスとVPNサ�
 
 ## フロー制御 {#flow-control}
 
-Parental Controlは、子どものデバイスを管理および制御するために設計されています。スクリーン時間の制限や特定コンテンツへのアクセス制限が含まれます。
+Web管理パネルの左側で、**FLOW CONTROL**に移動します。
+
+Parental Controlでは、柔軟なスケジュール設定とコンテンツ制限により、お子様のオンライン活動を管理できます。不適切なアプリやWebサイトをワンクリックでブロックしたり、必要に応じてドメインを手動で入力したりできます。
 
 ペアレンタルコントロールの設定については、[Parental Control](../../interface_guide/parental_control_v4.9.md)を参照してください。
 
 ## セキュリティ {#security}
+
+Web管理パネルの左側で、**SECURITY**に移動します。
 
 === "Port Forwarding"
 
@@ -230,6 +258,8 @@ Parental Controlは、子どものデバイスを管理および制御するた�
     NAT設定については、[NAT Mode](../../interface_guide/nat_settings.md)を参照してください。
 
 ## アプリケーション {#applications}
+
+Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
 === "Plug-ins"
 
@@ -256,6 +286,8 @@ Parental Controlは、子どものデバイスを管理および制御するた�
     Tailscaleの設定については、[Tailscale](../../interface_guide/tailscale.md)を参照してください。
 
 ## システム {#system}
+
+Web管理パネルの左側で、**SYSTEM**に移動します。
 
 === "Overview"
 

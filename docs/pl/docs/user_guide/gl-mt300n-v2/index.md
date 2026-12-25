@@ -86,7 +86,19 @@ Skonfiguruj Mango, korzystając z jednej z obsługiwanych metod połączenia z I
 
 ---
 
+Poniższe sekcje opisują poszczególne menu na lewym pasku nawigacyjnym panelu administracyjnego routera Mango.
+
+## Internet {#internet}
+
+Po lewej stronie panelu administracyjnego przejdź do **INTERNET**.
+
+Ta strona wyświetla stan połączenia routera z Internetem, stan Wi-Fi oraz liczbę podłączonych urządzeń. W zależności od modelu routera pozwala również skonfigurować maksymalnie cztery metody dostępu do Internetu: Ethernet, Repeater, Tethering i Cellular.
+
+Instrukcje konfiguracji znajdziesz w artykule [Internet](../../interface_guide/internet.md).
+
 ## Wireless {#wireless}
+
+Po lewej stronie panelu administracyjnego przejdź do **WIRELESS**.
 
 Strona Wireless umożliwia konfigurację ustawień sieci Wi-Fi 2.4 GHz, w tym włączanie Wi-Fi, ustawianie mocy nadawania, nazwy Wi-Fi (SSID), trybu zabezpieczeń i hasła Wi-Fi, widoczności SSID, trybu Wi-Fi, szerokości pasma i kanału.
 
@@ -94,11 +106,15 @@ Więcej informacji znajdziesz w sekcji [Wireless](../../interface_guide/wireless
 
 ## CLIENTS {#clients}
 
+Po lewej stronie panelu administracyjnego przejdź do **CLIENTS**.
+
 Strona Clients wyświetla informacje o podłączonych urządzeniach. Dla każdego klienta pokazuje nazwę, adresy IP i MAC, prędkości pobierania i wysyłania, całkowity ruch oraz umożliwia blokowanie klienta i wykonywanie innych działań.
 
 Aby skonfigurować Clients, zapoznaj się z [Clients](../../interface_guide/clients.md).
 
 ## VPN {#vpn}
+
+Po lewej stronie panelu administracyjnego przejdź do **VPN**.
 
 VPN (wirtualna sieć prywatna) tworzy bezpieczne, szyfrowane połączenie między urządzeniem a serwerem VPN. Zapewnia dodatkową warstwę prywatności i bezpieczeństwa (klient VPN) oraz umożliwia dostęp do sieci zdalnej (serwer VPN). Mango (i inne routery GL.iNet) obsługuje OpenVPN i WireGuard.
 
@@ -117,6 +133,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczne, szyfrowane połączenie międz
     * [Jak skonfigurować serwer WireGuard](../../interface_guide/wireguard_server.md)
 
 ## Aplikacje {#applications}
+
+Po lewej stronie panelu administracyjnego przejdź do **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -137,6 +155,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczne, szyfrowane połączenie międz
     Zapoznaj się z poradnikiem [GoodCloud](../../interface_guide/cloud.md).
 
 ## Sieć {#network}
+
+Po lewej stronie panelu administracyjnego przejdź do **NETWORK**.
 
 === "Firewall"
 
@@ -232,6 +252,8 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczne, szyfrowane połączenie międz
     Zapoznaj się z poradnikiem [IGMP Snooping](../../interface_guide/igmp_snooping.md).
 
 ## System {#system}
+
+Po lewej stronie panelu administracyjnego przejdź do **SYSTEM**.
 
 === "Overview"
 

@@ -125,7 +125,21 @@ Configurez votre Spitz AX en utilisant l'une des méthodes de connexion Internet
 
     Veuillez consulter [Connexion à Internet via le partage de connexion USB](../../interface_guide/internet_tethering.md) pour des instructions détaillées.
 
+---
+
+Les sections suivantes décrivent chaque menu de la barre de navigation gauche du panneau d’administration web de Spitz AX.
+
+## Internet {#internet}
+
+Dans la partie gauche du panneau d’administration web, allez dans **INTERNET**.
+
+Cette page affiche l’état de la connexion Internet de votre routeur, l’état du Wi-Fi et le nombre d’appareils connectés. Selon le modèle de votre routeur, elle permet également de configurer jusqu’à quatre méthodes d’accès à Internet : Ethernet, Repeater, Tethering et Cellular. Le Setup Wizard vous guide dans la configuration de l’accès à Internet.
+
+Pour les instructions de configuration, consultez [Internet](../../interface_guide/internet.md).
+
 ## Sans fil {#wireless}
+
+Dans la partie gauche du panneau d’administration web, allez dans **WIRELESS**.
 
 La page Wireless vous permet de configurer les paramètres des réseaux Wi‑Fi 5GHz et 2.4GHz, notamment l'activation du Wi‑Fi, le réglage de la puissance TX, la définition du nom du réseau Wi‑Fi (SSID), l'activation d'un BSSID aléatoire, le choix du mode de sécurité Wi‑Fi et du mot de passe, la configuration de la visibilité du SSID, ainsi que le mode Wi‑Fi, la bande passante et le canal.
 
@@ -133,11 +147,15 @@ Pour plus d’informations, consultez [Wireless](../../interface_guide/wireless_
 
 ## Clients {#clients}
 
+Dans la partie gauche du panneau d’administration web, allez dans **CLIENTS**.
+
 La page Clients affiche des informations sur les appareils connectés. Pour chaque client, elle indique le nom, les adresses IP et MAC, les vitesses de téléchargement et d'envoi, le trafic total, et permet de bloquer le client ou d'effectuer d'autres actions.
 
 Pour configurer les clients, consultez [Clients](../../interface_guide/clients.md).
 
 ## Services cloud {#cloud-services}
+
+Dans la partie gauche du panneau d’administration web, allez dans **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -152,6 +170,8 @@ Pour configurer les clients, consultez [Clients](../../interface_guide/clients.m
     Pour configurer AstroWarp, consultez [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
+
+Dans la partie gauche du panneau d’administration web, allez dans **VPN**.
 
 Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre votre appareil et le serveur VPN. Il ajoute une couche supplémentaire de confidentialité et de sécurité (client VPN) et vous permet d'accéder à un réseau distant (serveur VPN). Spitz AX (comme les autres routeurs GL.iNet) prend en charge OpenVPN et WireGuard. Il prend également en charge Tor.
 
@@ -176,6 +196,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     * [Comment configurer Tor](../../interface_guide/tor.md).
 
 ## Applications {#applications}
+
+Dans la partie gauche du panneau d’administration web, allez dans **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -228,6 +250,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     <iframe width="560" height="315" src="https://www.youtube.com/embed/hyHh8pAxgVw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Paramètres réseau {#network-settings}
+
+Dans la partie gauche du panneau d’administration web, allez dans **NETWORK SETTINGS**.
 
 === "Redirection de ports"
 
@@ -304,6 +328,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     Pour configurer les paramètres NAT, consultez [Paramètres NAT](../../interface_guide/nat_settings.md).
 
 ## Système {#system}
+
+Dans la partie gauche du panneau d’administration web, allez dans **SYSTEM**.
 
 === "Aperçu"
 

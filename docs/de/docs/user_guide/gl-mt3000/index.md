@@ -126,7 +126,21 @@ Richten Sie Beryl AX mit einer der unterstützten Internetverbindungsmethoden ei
 
     Detaillierte Anweisungen finden Sie unter [Über Cellular eine Verbindung zum Internet herstellen](../../interface_guide/internet_cellular.md).
 
+---
+
+Die folgenden Abschnitte beschreiben die einzelnen Menüs in der linken Navigationsleiste des Web-Admin-Panels von Beryl AX.
+
+## Internet {#internet}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **INTERNET**.
+
+Diese Seite zeigt den Status der Internetverbindung Ihres Routers, den Wi-Fi-Status und die Anzahl der verbundenen Geräte an. Außerdem können Sie je nach Routermodell bis zu vier Internetzugangsmethoden konfigurieren: Ethernet, Repeater, Tethering und Cellular. Der Setup Wizard führt Sie durch die Einrichtung des Internetzugangs.
+
+Informationen zur Einrichtung finden Sie unter [Internet](../../interface_guide/internet.md).
+
 ## DNS {#dns}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **DNS**.
 
 Die DNS-Einstellungen Ihres Routers bestimmen, wie Domainnamen in IP-Adressen aufgelöst werden. Auf dieser Seite können Sie die automatisch von vorgelagerten Geräten bezogenen DNS-Server verwenden oder eigene festlegen. Außerdem können Sie DNS-Optionen konfigurieren und statische Hostregeln bearbeiten.
 
@@ -134,11 +148,15 @@ Weitere Informationen finden Sie unter [DNS](../../interface_guide/dns_v4.11.md)
 
 ## WLAN {#wireless}
 
-Auf der Seite Wireless können Sie Einstellungen für die 5-GHz- und 2.4-GHz-Wi-Fi-Netzwerke konfigurieren, darunter das Aktivieren oder Deaktivieren von Wi-Fi, das Festlegen der TX-Leistung, das Definieren des Wi-Fi-Namens (SSID), das Aktivieren oder Deaktivieren randomisierter BSSID, die Auswahl des Wi-Fi-Sicherheitsmodus, das Festlegen des Wi-Fi-Passworts sowie die Konfiguration von SSID-Sichtbarkeit, Wi-Fi-Modus, Bandbreite und Kanal.
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **WIRELESS**.
+
+Auf der Seite Wireless können Sie die Wi-Fi-Netzwerke von Beryl AX konfigurieren, darunter Main Network, Guest Network und IoT Network. Jedes Netzwerk unterstützt die Bänder 2.4 GHz und 5 GHz, die Sie separat konfigurieren können.
 
 Zum Einrichten von Wireless lesen Sie bitte [Wireless](../../interface_guide/wireless.md).
 
 ## Mesh {#mesh}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **MESH**.
 
 Mesh basiert auf dem Standard Wi-Fi EasyMesh™ und erweitert die Wi-Fi-Abdeckung im gesamten Zuhause mit nahtlosem Roaming. Wenn Sie mehrere GL.iNet-Router haben, richten Sie einen als Hauptrouter und die übrigen als Mesh-Knoten ein, um nahtloses Wi-Fi-Roaming in Ihrem Zuhause zu ermöglichen.
 
@@ -146,11 +164,15 @@ Weitere Informationen finden Sie unter [Mesh](../../interface_guide/mesh.md).
 
 ## Clients {#clients}
 
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **CLIENTS**.
+
 Auf der Seite Clients werden Informationen zu verbundenen Geräten angezeigt. Für jeden Client sehen Sie den Gerätenamen, den Verbindungstyp (also über Ethernet oder Wi-Fi), IP- und MAC-Adressen, Download- und Upload-Geschwindigkeiten, das gesamte Datenvolumen sowie die Möglichkeit, eine IP zu reservieren, den Client zu blockieren oder weitere Aktionen auszuführen.
 
 Zum Einrichten von Clients lesen Sie bitte [Clients](../../interface_guide/clients.md).
 
 ## Cloud-Dienste {#cloud-services}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **CLOUD SERVICES**.
 
 === "GL.iNet Account"
 
@@ -166,11 +188,15 @@ Zum Einrichten von Clients lesen Sie bitte [Clients](../../interface_guide/clien
 
 === "GoodPAS"
 
-    GoodPAS ist eine erweiterte Netzwerkfunktion für nahtlosen Fernzugriff und die Geräteverwaltung. GoodPAS wurde speziell für die Integration mit GL.iNet-Routern entwickelt und verwendet das AmneziaWG-Protokoll mit integrierter Datenverkehrsverschleierung, um sichere und stabile Verbindungen bereitzustellen. GoodPAS ermöglicht Ihnen den Fernzugriff auf Ihr Heimnetzwerk. Wenn Ihr Heimrouter als GoodPAS-Ausgangsknoten dient, verwendet der über GoodPAS gesendete Internetverkehr die öffentliche WAN-IP-Adresse dieses Routers.
+    GoodPAS ist eine erweiterte Netzwerkfunktion für nahtlosen Fernzugriff und Geräteverwaltung. Die in GL.iNet-Routern integrierte GoodPAS-Funktion nutzt das AmneziaWG-Protokoll mit integrierter Datenverkehrsverschleierung für sichere und stabile Verbindungen.
 
-    Informationen zur Einrichtung von GoodPAS finden Sie unter [GoodPAS](../../interface_guide/goodpas.md).
+    GoodPAS stellt sichere Verbindungen zwischen einem Main Node und einem oder mehreren Client Nodes her. Beryl AX kann dabei als Client Node eine Verbindung zu einem Main Node herstellen. Wenn Sie einen Main Node in Ihrem Heimnetzwerk einrichten, können mit Beryl AX verbundene Geräte aus der Ferne auf Ihr Heimnetzwerk zugreifen und Internetdatenverkehr darüber leiten.
+
+    Informationen zur Einrichtung finden Sie unter [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
 ## VPN {#vpn}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **VPN**.
 
 Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten Datenverkehr zwischen Ihrem Gerät und dem VPN-Server. Es bietet eine zusätzliche Ebene für Datenschutz und Sicherheit (VPN-Client) und ermöglicht Ihnen den Zugriff auf ein entferntes Netzwerk (VPN-Server). Beryl AX und andere GL.iNet-Router unterstützen OpenVPN und WireGuard.
 
@@ -190,6 +216,8 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
 
 ## Netzwerk {#network}
 
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **NETWORK**.
+
 === "Multi-WAN"
 
     Multi-WAN ist eine Netzwerkfunktion, mit der Sie Ihren Router gleichzeitig mit mehreren Internetverbindungen einrichten können, z. B. Cellular, Repeater und Ethernet. Wenn Ihre aktuelle Internetverbindung ausfällt, wechselt der Router automatisch zu einer anderen Internetverbindung. So bleibt der Internetzugang stabil und unterbrechungsfrei.
@@ -200,9 +228,11 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
 
     Die LAN-Seite bietet eine zentrale Konfiguration und Verwaltung des Hauptnetzwerks, Gastnetzwerks, IoT-Netzwerks und benutzerdefinierter VLAN-Netzwerke. Sie können mehrere Subnetze erstellen und verwalten, um verschiedene Gerätetypen oder Datenverkehrsarten voneinander zu isolieren.
 
+    Informationen zur Einrichtung finden Sie unter [LAN](../../interface_guide/lan_4.11.md).
+
 === "Ethernet Port"
 
-    Auf der Seite Ethernet Port können Sie die WAN- und LAN-Ports konfigurieren, die WAN/LAN-Schnittstelle auf Ethernet setzen, den MAC-Modus und die MAC-Adresse für die WAN-Schnittstelle festlegen und die ausgehandelte Portgeschwindigkeit anzeigen.
+    Auf der Seite Ethernet Port können Sie den Verbindungsstatus jedes Ports anzeigen, die Rollen der Ethernet-Ports (WAN/LAN) verwalten und Details wie MAC-Adresse und ausgehandelte Geschwindigkeit anzeigen. Außerdem können Sie physische Ports beliebigen von Ihnen erstellten Subnetzen zuweisen.
 
     Informationen zur Verwaltung der Ethernet-Ports finden Sie unter [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
 
@@ -243,6 +273,8 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
 
 ## Durchflusskontrolle {#flow-control}
 
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **FLOW CONTROL**.
+
 === "Network Quality"
 
     Das Dashboard Network Quality überwacht die Qualität Ihrer Internetverbindung in Echtzeit. Es bewertet Reaktionsfähigkeit, Latenz und DNS-Leistung und erkennt Verbindungsabbrüche und Paketverluste. Diese Messwerte helfen Ihnen, Netzwerkinstabilitäten und Verbindungsprobleme zu erkennen, die reine Bandbreitentests möglicherweise nicht aufzeigen.
@@ -277,11 +309,13 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
 
 === "Parental Control"
 
-    Parental Control hilft Ihnen dabei, die Geräte Ihrer Kinder zu verwalten und zu steuern. Dazu gehören die Begrenzung der Bildschirmzeit und die Einschränkung des Zugriffs auf bestimmte Inhalte.
+    Parental Control hilft Ihnen, die Onlineaktivitäten Ihrer Kinder durch flexible Zeitpläne und Inhaltsbeschränkungen zu verwalten. Sie können ungeeignete Apps und Websites mit einem Klick sperren oder bei Bedarf Domains manuell eingeben.
 
     Informationen zur Einrichtung von Parental Control finden Sie unter [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Sicherheit {#security}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **SECURITY**.
 
 === "Security Scan"
 
@@ -326,6 +360,8 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     Zum Einrichten der NAT-Einstellungen lesen Sie bitte [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Anwendungen {#applications}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -372,6 +408,8 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     Informationen zur Einrichtung finden Sie unter [Tor](../../interface_guide/tor.md).
 
 ## System {#system}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **SYSTEM**.
 
 === "Overview"
 

@@ -127,7 +127,21 @@ Richten Sie Opal mit einer der unterstützten Internetverbindungsmethoden ein: E
 
     Detaillierte Anweisungen finden Sie unter [Über Mobilfunk eine Verbindung zum Internet herstellen](../../interface_guide/internet_cellular.md).
 
+---
+
+Die folgenden Abschnitte beschreiben die einzelnen Menüs in der linken Navigationsleiste des Web-Admin-Panels von Opal.
+
+## Internet {#internet}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **INTERNET**.
+
+Diese Seite zeigt den Status der Internetverbindung Ihres Routers, den Wi-Fi-Status und die Anzahl der verbundenen Geräte an. Außerdem können Sie je nach Routermodell bis zu vier Internetzugangsmethoden konfigurieren: Ethernet, Repeater, Tethering und Cellular. Der Setup Wizard führt Sie durch die Einrichtung des Internetzugangs.
+
+Informationen zur Einrichtung finden Sie unter [Internet](../../interface_guide/internet.md).
+
 ## WLAN {#wireless}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **WIRELESS**.
 
 Auf der Seite Wireless können Sie Einstellungen für die 5-GHz- und 2,4-GHz-Wi-Fi-Netzwerke konfigurieren, darunter das Aktivieren von Wi-Fi, das Festlegen der TX-Leistung, das Angeben des Wi-Fi-Namens (SSID), das Aktivieren zufälliger BSSID, die Auswahl von Wi-Fi-Sicherheitsmodus und Passwort, die Konfiguration der SSID-Sichtbarkeit sowie die Wahl von Wi-Fi-Modus, Bandbreite und Kanal.
 
@@ -135,11 +149,15 @@ Weitere Informationen finden Sie unter [Wireless](../../interface_guide/wireless
 
 ## Clients {#clients}
 
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **CLIENTS**.
+
 Die Seite Clients zeigt Informationen zu verbundenen Geräten an. Für jeden Client werden Name, IP- und MAC-Adressen, Download- und Upload-Geschwindigkeiten sowie das gesamte Datenvolumen angezeigt. Außerdem können Sie den Client blockieren oder weitere Aktionen ausführen.
 
 Informationen zur Einrichtung finden Sie unter [Clients](../../interface_guide/clients.md).
 
 ## Cloud-Dienste {#cloud-services}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -156,6 +174,8 @@ Informationen zur Einrichtung finden Sie unter [Clients](../../interface_guide/c
     **Hinweis:** Bitte aktualisieren Sie die Router-Firmware vor Verwendung dieser Funktion auf Version 4.8 oder höher.
 
 ## VPN {#vpn}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **VPN**.
 
 Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten Datenverkehr zwischen Ihrem Gerät und dem VPN-Server. Es bietet eine zusätzliche Ebene für Datenschutz und Sicherheit (VPN-Client) und ermöglicht Ihnen den Zugriff auf ein entferntes Netzwerk (VPN-Server). Opal unterstützt OpenVPN und WireGuard.
 
@@ -174,6 +194,8 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     * [So richten Sie einen WireGuard-Server ein](../../interface_guide/wireguard_server.md)
 
 ## Netzwerk {#network}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **NETWORK**.
 
 === "Multi-WAN"
 
@@ -242,6 +264,8 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
 
 ## Sicherheit {#security}
 
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **SECURITY**.
+
 === "Port Forwarding"
 
     Portweiterleitung ermöglicht es entfernten Servern und Geräten im Internet, auf Geräte in einem privaten Netzwerk zuzugreifen.
@@ -266,6 +290,8 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
 
 ## Anwendungen {#applications}
 
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **APPLICATIONS**.
+
 === "Plug-ins"
 
     Ein Plug-in ist eine Softwarekomponente, die einem bestehenden Computerprogramm bestimmte Funktionen oder Erweiterungen hinzufügt und so eine Anpassung und Erweiterung seiner Möglichkeiten erlaubt.
@@ -287,6 +313,8 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     **Hinweis:** Bitte aktualisieren Sie die Router-Firmware vor Verwendung dieser Funktion auf Version 4.8 oder höher.
 
 ## System {#system}
+
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **SYSTEM**.
 
 === "Overview"
 

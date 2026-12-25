@@ -321,7 +321,7 @@ Web管理パネルの左側で、**FLOW CONTROL** を選択します。
 
 === "Parental Control"
 
-    ペアレンタルコントロールは、お子様のデバイスを管理・制御するための機能です。画面使用時間の制限や、特定コンテンツへのアクセス制限などが含まれます。詳しくは、[Parental Control](../../interface_guide/parental_control_v4.9.md)を参照してください。
+    Parental Controlでは、柔軟なスケジュール設定とコンテンツ制限により、お子様のオンライン活動を管理できます。不適切なアプリやWebサイトをワンクリックでブロックしたり、必要に応じてドメインを手動で入力したりできます。詳細は、[Parental Control](../../interface_guide/parental_control_v4.9.md)を参照してください。
 
 ## セキュリティ {#security}
 

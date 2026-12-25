@@ -27,7 +27,7 @@ Sélectionnez les étapes correspondant au modèle de votre appareil.
 2. Téléchargez le fichier de configuration cfg et ajustez la taille de la mémoire tampon.
 
     ```
-    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/4G_5G_2.cfg
+    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/Qaul_default.cfg
     ```
 
     ```
@@ -37,7 +37,7 @@ Sélectionnez les étapes correspondant au modèle de votre appareil.
 3. Exécutez la commande suivante pour démarrer la capture des journaux du modem. Remplacez `/tmp/mountd/disk1_part1` par le chemin de montage réel de votre clé USB.
 
     ```
-    diag_mdlog -u -i -f /etc/4G_5G_2.cfg -o /tmp/mountd/disk1_part1/diag_$(date +%Y%m%d%H%M) &
+    diag_mdlog -u -i -f /etc/Qaul_default.cfg -o /tmp/mountd/disk1_part1/diag_$(date +%Y%m%d%H%M) &
     ```
 
 4. Redémarrez le modem. Remplacez `<sim_slot>` par le numéro de l’emplacement de la carte SIM actuellement active (`1` ou `2`).

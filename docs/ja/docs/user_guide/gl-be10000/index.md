@@ -96,9 +96,19 @@ Web ブラウザーを開き、アドレスバーに `192.168.8.1` を入力し�
 
 ---
 
-以下は、Slate 7 Pro Web 管理パネルの主な機能の概要です。
+以下のセクションでは、Slate 7 ProのWeb管理パネルの左側ナビゲーションバーにある各メニューを説明します。
+
+## インターネット {#internet}
+
+Web管理パネルの左側で、**INTERNET**に移動します。
+
+このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。Setup Wizardを使用すると、案内に従ってインターネット接続を設定できます。
+
+設定方法は、[Internet](../../interface_guide/internet.md)を参照してください。
 
 ## Wireless {#wireless}
+
+Web管理パネルの左側で、**WIRELESS**に移動します。
 
 Wireless ページでは、6GHz、5GHz、2.4GHz Wi-Fi ネットワークの設定を構成できます。Wi-Fi の有効化、TX 電力の設定、Wi-Fi 名（SSID）の指定、ランダム BSSID の有効化、Wi-Fi セキュリティモードとパスワードの選択、SSID 表示設定、Wi-Fi モード、帯域幅、チャネルの選択などが含まれます。
 
@@ -108,11 +118,15 @@ Wireless の設定については、[Wireless](../../interface_guide/wireless.md
 
 ## Clients {#clients}
 
+Web管理パネルの左側で、**CLIENTS**に移動します。
+
 Clients ページには、接続中のデバイスに関する情報が表示されます。各クライアントについて、名前、IP アドレス、MAC アドレス、ダウンロード速度、アップロード速度、合計トラフィックを確認でき、クライアントをブロックしたり、その他の操作を実行したりできます。
 
 Clients の設定については、[Clients](../../interface_guide/clients.md) を参照してください。
 
 ## クラウドサービス {#cloud-services}
+
+Web管理パネルの左側で、**CLOUD SERVICES**に移動します。
 
 === "GoodCloud"
 
@@ -127,6 +141,8 @@ Clients の設定については、[Clients](../../interface_guide/clients.md) �
     AstroWarp の設定については、[AstroWarp](../../interface_guide/astrowarp.md) を参照してください。
 
 ## VPN {#vpn}
+
+Web管理パネルの左側で、**VPN**に移動します。
 
 VPN（仮想プライベートネットワーク）は、デバイスと VPN サーバー間に安全な暗号化トラフィックを作成します。VPN クライアントとしてプライバシーとセキュリティを強化できるほか、VPN サーバーとしてリモートネットワークへアクセスすることもできます。Slate 7 Pro は OpenVPN と WireGuard をサポートしています。
 
@@ -145,6 +161,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     * [WireGuard サーバーの設定方法](../../interface_guide/wireguard_server.md)
 
 ## ネットワーク {#network}
+
+Web管理パネルの左側で、**NETWORK**に移動します。
 
 === "Multi-WAN"
 
@@ -215,6 +233,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
 
 ## フロー制御 {#flow-control}
 
+Web管理パネルの左側で、**FLOW CONTROL**に移動します。
+
 === "DPI Engine"
 
     DPI（Deep Packet Inspection）は、インテリジェントなネットワーク管理を支える中核機能です。従来のルーターが送信元または宛先アドレスの識別にとどまるのに対し、パケットペイロードを詳細に解析し、シグネチャライブラリとの照合によってユーザーがアクセスしているアプリケーションや Web サイトを正確に識別できます。これにより、より細かなトラフィック分類と制御が可能になります。
@@ -257,6 +277,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
 
 ## セキュリティ {#security}
 
+Web管理パネルの左側で、**SECURITY**に移動します。
+
 === "Port Forwarding"
 
     ポートフォワーディングにより、インターネット上のリモートサーバーやデバイスが、プライベートネットワーク内のデバイスへアクセスできるようになります。
@@ -280,6 +302,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     詳細は[NAT Mode](../../interface_guide/nat_settings.md)を参照してください。
 
 ## アプリケーション {#applications}
+
+Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
 === "Plug-ins"
 
@@ -326,6 +350,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     Torの設定方法は[Tor](../../interface_guide/tor.md)を参照してください。
 
 ## システム {#system}
+
+Web管理パネルの左側で、**SYSTEM**に移動します。
 
 === "Overview"
 

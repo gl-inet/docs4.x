@@ -108,9 +108,19 @@ Wi-Fi 또는 이더넷을 사용하여 장치(예: 컴퓨터, 노트북 또는 �
 
 ---
 
-아래는 Flint 4 웹 관리 패널의 기능 개요입니다.
+다음 섹션에서는 Flint 4 웹 관리 패널의 왼쪽 탐색 모음에 있는 각 메뉴를 설명합니다.
+
+## 인터넷 {#internet}
+
+웹 관리 패널 왼쪽에서 **INTERNET** 메뉴로 이동하세요.
+
+이 페이지에는 라우터의 인터넷 연결 상태, Wi-Fi 상태 및 연결된 장치 수가 표시됩니다. 라우터 모델에 따라 최대 4가지 인터넷 액세스 방식(Ethernet, Repeater, Tethering, Cellular)을 구성할 수 있습니다. Setup Wizard를 사용하여 인터넷 액세스 설정에 대한 안내를 받을 수 있습니다.
+
+인터넷을 설정하려면 [인터넷](../../interface_guide/internet.md)을 참조하세요.
 
 ## 무선 {#wireless}
+
+웹 관리 패널 왼쪽에서 **WIRELESS** 메뉴로 이동하세요.
 
 Wireless 페이지에서는 MLO Wi-Fi, Main Network, Guest Network, IoT Network 등 Flint 4의 다양한 Wi-Fi 네트워크를 설정할 수 있습니다.
 
@@ -118,11 +128,15 @@ Wireless 페이지에서는 MLO Wi-Fi, Main Network, Guest Network, IoT Network 
 
 ## 클라이언트 {#clients}
 
+웹 관리 패널 왼쪽에서 **CLIENTS** 메뉴로 이동하세요.
+
 Clients 페이지에는 연결된 장치의 정보가 표시됩니다. 각 클라이언트의 이름, IP 주소와 MAC 주소, 다운로드 및 업로드 속도, 총 트래픽이 표시되며, 클라이언트를 차단하거나 다른 작업을 수행할 수 있습니다.
 
 자세한 내용은 [클라이언트](../../interface_guide/clients.md) 문서를 참고하세요.
 
 ## 클라우드 서비스 {#cloud-services}
+
+웹 관리 패널 왼쪽에서 **CLOUD SERVICES** 메뉴로 이동하세요.
 
 === "GoodCloud"
 
@@ -137,6 +151,8 @@ Clients 페이지에는 연결된 장치의 정보가 표시됩니다. 각 클�
     자세한 내용은 [AstroWarp](../../interface_guide/astrowarp.md) 문서를 참고하세요.
 
 ## VPN {#vpn}
+
+웹 관리 패널 왼쪽에서 **VPN** 메뉴로 이동하세요.
 
 VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하게 암호화된 트래픽을 생성합니다. VPN 클라이언트로 사용하면 개인정보 보호와 보안을 한층 강화하고, VPN 서버로 사용하면 원격 네트워크에 액세스할 수 있습니다. Flint 4는 OpenVPN 및 WireGuard 프로토콜을 지원합니다.
 
@@ -155,6 +171,8 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하게 암호화�
     * [WireGuard 서버 설정 방법](../../interface_guide/wireguard_server.md)
 
 ## 네트워크 {#network}
+
+웹 관리 패널 왼쪽에서 **NETWORK** 메뉴로 이동하세요.
 
 === "Multi-WAN"
 
@@ -219,6 +237,8 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하게 암호화�
 
 ## 트래픽 제어 {#flow-control}
 
+웹 관리 패널 왼쪽에서 **FLOW CONTROL** 메뉴로 이동하세요.
+
 === "DPI 엔진"
 
     DPI(Deep Packet Inspection, 심층 패킷 검사)는 지능형 네트워크 관리의 핵심 기능입니다. 출발지 또는 목적지 주소만 식별하는 기존 라우터의 한계를 넘어 데이터 패킷의 페이로드를 심층 분석하고, 특성 라이브러리와 비교하여 사용자가 액세스하는 애플리케이션과 웹사이트를 정확하게 식별함으로써 세밀한 트래픽 분류와 제어를 지원합니다.
@@ -255,11 +275,13 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하게 암호화�
 
 === "자녀 보호"
 
-    Parental Control은 자녀의 장치를 관리하고 제어할 수 있도록 설계된 기능입니다. 화면 사용 시간을 제한하고 특정 콘텐츠에 대한 액세스를 제한하는 기능이 포함되어 있습니다.
+    자녀 보호 기능은 유연한 일정과 콘텐츠 제한을 통해 자녀의 온라인 활동을 관리하도록 설계되었습니다. 부적절한 앱과 웹사이트를 한 번의 클릭으로 차단하거나 필요에 따라 도메인을 직접 입력할 수 있습니다.
 
     자세한 내용은 [자녀 보호](../../interface_guide/parental_control_v4.9.md) 문서를 참고하세요.
 
 ## 보안 {#security}
+
+웹 관리 패널 왼쪽에서 **SECURITY** 메뉴로 이동하세요.
 
 === "포트 포워딩"
 
@@ -290,6 +312,8 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하게 암호화�
     자세한 내용은 [NAT 모드](../../interface_guide/nat_settings.md) 문서를 참고하세요.
 
 ## 애플리케이션 {#applications}
+
+웹 관리 패널 왼쪽에서 **APPLICATIONS** 메뉴로 이동하세요.
 
 === "플러그인"
 
@@ -342,6 +366,8 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하게 암호화�
     자세한 내용은 [Tor](../../interface_guide/tor.md) 문서를 참고하세요.
 
 ## 시스템 {#system}
+
+웹 관리 패널 왼쪽에서 **SYSTEM** 메뉴로 이동하세요.
 
 === "개요"
 

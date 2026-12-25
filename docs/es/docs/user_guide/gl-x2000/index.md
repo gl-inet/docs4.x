@@ -127,9 +127,19 @@ Configure su Spitz Plus usando uno de los métodos de conexión a Internet admit
 
 ---
 
-A continuación se muestra un resumen de las funciones del panel de administración web de Spitz Plus.
+Las siguientes secciones describen cada menú de la barra de navegación izquierda del panel de administración web de Spitz Plus.
+
+## Internet {#internet}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **INTERNET**.
+
+Esta página muestra el estado de la conexión a Internet del router, el estado de Wi-Fi y el número de dispositivos conectados. También permite configurar hasta cuatro métodos de acceso a Internet: Ethernet, Repeater, Tethering y Cellular, según el modelo de router. Puede utilizar Setup Wizard para guiarle en la configuración del acceso a Internet.
+
+Para configurar Internet, consulte [Internet](../../interface_guide/internet.md).
 
 ## Wireless {#wireless}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **WIRELESS**.
 
 La página Wireless le permite configurar ajustes para las redes Wi-Fi de 5 GHz y 2,4 GHz, incluida la activación o desactivación del Wi-Fi, el ajuste de la potencia TX, la especificación del nombre de la red Wi-Fi (SSID), la activación o desactivación del BSSID aleatorio, la selección del modo de seguridad Wi-Fi, la configuración de la contraseña Wi-Fi, la visibilidad del SSID, el modo Wi-Fi, el ancho de banda y el canal.
 
@@ -137,11 +147,15 @@ Para obtener más información, consulte [Wireless](../../interface_guide/wirele
 
 ## Clients {#clients}
 
+En el menú lateral izquierdo del panel de administración web, vaya a **CLIENTS**.
+
 La página Clients muestra información sobre los dispositivos conectados. Para cada cliente, muestra el nombre del dispositivo, el tipo de conexión (es decir, mediante ethernet o Wi-Fi), las direcciones IP y MAC, las velocidades de descarga y carga, el tráfico total, y ofrece la posibilidad de reservar IP, bloquear el cliente o realizar otras acciones.
 
 Para configurar Clients, consulte [Clients](../../interface_guide/clients.md).
 
 ## Servicios en la nube {#cloud-services}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -158,6 +172,8 @@ Para configurar Clients, consulte [Clients](../../interface_guide/clients.md).
     **Nota**: Actualice su Spitz Plus al firmware v4.8 o superior para usar AstroWarp.
 
 ## VPN {#vpn}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **VPN**.
 
 Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositivo y el servidor VPN. Proporciona una capa adicional de privacidad y seguridad (cliente VPN) y le permite acceder a una red remota (servidor VPN). Spitz Plus es compatible con OpenVPN y WireGuard.
 
@@ -176,6 +192,8 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
     * [Cómo configurar un servidor WireGuard](../../interface_guide/wireguard_server.md)
 
 ## Aplicaciones {#applications}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -224,6 +242,8 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
     <iframe width="560" height="315" src="https://www.youtube.com/embed/hyHh8pAxgVw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Red {#network}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **NETWORK**.
 
 === "Port forwarding"
 
@@ -299,6 +319,8 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
     Para configurar los ajustes NAT, consulte [NAT Settings](../../interface_guide/nat_settings.md).
 
 ## Sistema {#system}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **SYSTEM**.
 
 === "Overview"
 

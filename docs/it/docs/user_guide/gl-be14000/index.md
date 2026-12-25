@@ -108,9 +108,19 @@ Configurare Flint 4 mediante uno dei metodi di connessione supportati: Ethernet 
 
 ---
 
-Di seguito viene fornita una panoramica delle funzioni disponibili nel pannello di amministrazione web di Flint 4.
+Le sezioni seguenti descrivono ogni menu nella barra di navigazione sinistra del pannello di amministrazione web di Flint 4.
+
+## Internet {#internet}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **INTERNET**.
+
+Questa pagina mostra lo stato della connessione Internet del router, lo stato del Wi-Fi e il numero di dispositivi collegati. Consente inoltre di configurare fino a quattro metodi di accesso a Internet: Ethernet, Repeater, Tethering e Cellular, a seconda del modello di router. Puoi utilizzare Setup Wizard per farti guidare nella configurazione dell’accesso a Internet.
+
+Per configurare Internet, consulta [Internet](../../interface_guide/internet.md).
 
 ## Wireless {#wireless}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **WIRELESS**.
 
 La pagina Wireless consente di configurare le diverse reti Wi-Fi di Flint 4, tra cui MLO Wi-Fi, Main Network, Guest Network e IoT Network.
 
@@ -118,11 +128,15 @@ Per maggiori dettagli, consultare [Wireless](../../interface_guide/wireless.md).
 
 ## Client {#clients}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLIENTS**.
+
 La pagina Clients mostra le informazioni sui dispositivi connessi. Per ogni client sono disponibili nome, indirizzi IP e MAC, velocità di download e upload, traffico totale e le azioni per bloccarlo o gestirlo.
 
 Per maggiori dettagli, consultare [Clients](../../interface_guide/clients.md).
 
 ## Servizi cloud {#cloud-services}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -137,6 +151,8 @@ Per maggiori dettagli, consultare [Clients](../../interface_guide/clients.md).
     Per maggiori dettagli, consultare [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **VPN**.
 
 Una VPN (rete privata virtuale) crea un canale di traffico sicuro e crittografato tra il dispositivo e il server VPN. Aggiunge un livello di privacy e sicurezza (client VPN) e consente l'accesso a una rete remota (server VPN). Flint 4 supporta i protocolli OpenVPN e WireGuard.
 
@@ -155,6 +171,8 @@ Una VPN (rete privata virtuale) crea un canale di traffico sicuro e crittografat
     * [Configurare un server WireGuard](../../interface_guide/wireguard_server.md)
 
 ## Rete {#network}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **NETWORK**.
 
 === "Multi-WAN"
 
@@ -219,6 +237,8 @@ Una VPN (rete privata virtuale) crea un canale di traffico sicuro e crittografat
 
 ## Controllo del traffico {#flow-control}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **FLOW CONTROL**.
+
 === "DPI Engine"
 
     DPI (Deep Packet Inspection) è una funzione fondamentale per la gestione intelligente della rete. Supera il limite dei router tradizionali, che identificano solo gli indirizzi di origine o destinazione, analizzando in profondità il payload dei pacchetti. Mediante il confronto con una libreria di firme, identifica con precisione applicazioni e siti web utilizzati e consente una classificazione e un controllo dettagliati del traffico.
@@ -255,11 +275,13 @@ Una VPN (rete privata virtuale) crea un canale di traffico sicuro e crittografat
 
 === "Parental Control"
 
-    Parental Control consente di gestire e controllare i dispositivi dei bambini, limitandone il tempo di utilizzo e l'accesso a determinati contenuti.
+    Parental Control consente di gestire le attività online dei tuoi figli tramite orari flessibili e restrizioni dei contenuti. Puoi bloccare app e siti web inappropriati con un clic oppure inserire manualmente i domini in base alle necessità.
 
     Per maggiori dettagli, consultare [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Sicurezza {#security}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SECURITY**.
 
 === "Port Forwarding"
 
@@ -290,6 +312,8 @@ Una VPN (rete privata virtuale) crea un canale di traffico sicuro e crittografat
     Per maggiori dettagli, consultare [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Applicazioni {#applications}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -342,6 +366,8 @@ Una VPN (rete privata virtuale) crea un canale di traffico sicuro e crittografat
     Per maggiori dettagli, consultare [Tor](../../interface_guide/tor.md).
 
 ## Sistema {#system}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM**.
 
 === "Overview"
 

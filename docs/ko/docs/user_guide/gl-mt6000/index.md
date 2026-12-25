@@ -102,7 +102,19 @@ Ethernet, Repeater, Tethering, Cellular 중 지원되는 인터넷 연결 방법
 
 ---
 
+다음 섹션에서는 Flint 2 웹 관리 패널의 왼쪽 탐색 모음에 있는 각 메뉴를 설명합니다.
+
+## 인터넷 {#internet}
+
+웹 관리 패널 왼쪽에서 **INTERNET** 메뉴로 이동하세요.
+
+이 페이지에는 라우터의 인터넷 연결 상태, Wi-Fi 상태 및 연결된 장치 수가 표시됩니다. 라우터 모델에 따라 최대 4가지 인터넷 액세스 방식(Ethernet, Repeater, Tethering, Cellular)을 구성할 수 있습니다. Setup Wizard를 사용하여 인터넷 액세스 설정에 대한 안내를 받을 수 있습니다.
+
+인터넷을 설정하려면 [인터넷](../../interface_guide/internet.md)을 참조하세요.
+
 ## DNS {#dns}
+
+웹 관리 패널 왼쪽에서 **DNS** 메뉴로 이동하세요.
 
 라우터의 DNS 설정은 도메인 이름이 IP 주소로 변환되는 방식을 제어합니다. 이 페이지에서 업스트림 장치에서 자동으로 가져온 DNS 서버를 사용하거나 사용자 지정 DNS 서버를 설정할 수 있습니다. DNS 옵션을 구성하고 정적 호스트 규칙을 편집할 수도 있습니다.
 
@@ -110,11 +122,15 @@ DNS를 설정하려면 [DNS](../../interface_guide/dns_v4.11.md)를 참조하세
 
 ## 무선 {#wireless}
 
-Wireless 페이지에서는 5 GHz 및 2.4 GHz Wi-Fi 네트워크의 설정을 구성할 수 있습니다. Wi-Fi 활성화/비활성화, 송신 출력 설정, Wi-Fi 이름(SSID) 지정, 무작위 BSSID 활성화/비활성화, Wi-Fi 보안 모드 선택, Wi-Fi 비밀번호 설정, SSID 표시 여부 구성, Wi-Fi 모드·대역폭·채널 선택이 포함됩니다.
+웹 관리 패널 왼쪽에서 **WIRELESS** 메뉴로 이동하세요.
+
+Wireless 페이지에서는 Main Network, Guest Network 및 IoT Network를 포함한 Flint 2의 Wi-Fi 네트워크를 구성할 수 있습니다. 각 네트워크는 2.4 GHz 및 5 GHz 대역을 지원하며 대역별로 구성할 수 있습니다.
 
 Wireless를 설정하려면 [무선](../../interface_guide/wireless.md)을 참조하세요.
 
 ## Mesh {#mesh}
+
+웹 관리 패널 왼쪽에서 **MESH** 메뉴로 이동하세요.
 
 Mesh는 Wi-Fi EasyMesh™ 표준을 기반으로 집 전체의 Wi-Fi 범위를 확장하고 원활한 로밍을 제공하는 기능입니다. GL.iNet 라우터가 여러 대 있는 경우 한 대를 메인 라우터로 설정하고 나머지를 Mesh 노드로 설정하여 집 안에서 원활하게 Wi-Fi를 로밍할 수 있습니다.
 
@@ -122,11 +138,15 @@ Mesh를 설정하려면 [Mesh](../../interface_guide/mesh.md)를 참조하세요
 
 ## 클라이언트 {#clients}
 
+웹 관리 패널 왼쪽에서 **CLIENTS** 메뉴로 이동하세요.
+
 Clients 페이지에는 연결된 장치 정보가 표시됩니다. 각 클라이언트의 장치 이름, 연결 유형(이더넷 또는 Wi-Fi), IP 및 MAC 주소, 다운로드 및 업로드 속도, 전체 트래픽을 확인할 수 있으며 IP 예약, 클라이언트 차단 등의 작업을 수행할 수 있습니다.
 
 Clients를 설정하려면 [클라이언트](../../interface_guide/clients.md)를 참조하세요.
 
 ## 클라우드 서비스 {#cloud-services}
+
+웹 관리 패널 왼쪽에서 **CLOUD SERVICES** 메뉴로 이동하세요.
 
 === "GL.iNet 계정"
 
@@ -142,11 +162,15 @@ Clients를 설정하려면 [클라이언트](../../interface_guide/clients.md)�
 
 === "GoodPAS"
 
-    GoodPAS는 원활한 원격 액세스와 장치 관리를 위해 설계된 고급 네트워킹 기능입니다. GL.iNet 라우터 통합을 위해 제작된 GoodPAS는 트래픽 난독화가 내장된 AmneziaWG 프로토콜을 사용하여 안전하고 안정적인 연결을 제공합니다. GoodPAS를 사용하면 홈 네트워크에 원격으로 액세스할 수 있습니다. 홈 라우터가 GoodPAS 종료 노드로 작동하면 GoodPAS를 통해 전송되는 인터넷 트래픽은 해당 라우터의 WAN 공인 IP 주소를 사용합니다.
+    GoodPAS는 원활한 원격 액세스와 장치 관리를 위해 설계된 고급 네트워킹 기능입니다. GL.iNet 라우터에 내장된 GoodPAS 기능은 트래픽 난독화가 내장된 AmneziaWG 프로토콜을 사용하여 안전하고 안정적인 연결을 제공합니다.
 
-    GoodPAS를 설정하려면 [GoodPAS](../../interface_guide/goodpas.md)를 참조하세요.
+    GoodPAS는 Main Node와 하나 이상의 Client Node 사이에 안전한 연결을 설정합니다. Flint 2는 홈 네트워크에서 Main Node로 작동할 수 있습니다. 연결된 Client Node는 홈 네트워크에 원격으로 액세스하고 해당 네트워크를 통해 인터넷 트래픽을 라우팅할 수 있습니다.
+
+    GoodPAS를 설정하려면 [GoodPAS](../../interface_guide/goodpas_4.11.md)를 참조하세요.
 
 ## VPN {#vpn}
+
+웹 관리 패널 왼쪽에서 **VPN** 메뉴로 이동하세요.
 
 VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화된 트래픽을 생성합니다. VPN 클라이언트는 개인정보 보호 및 보안을 추가로 제공하고, VPN 서버는 원격 네트워크에 액세스할 수 있도록 합니다. Flint 2(및 다른 GL.iNet 라우터)는 OpenVPN과 WireGuard를 지원합니다.
 
@@ -166,6 +190,8 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
 ## 네트워크 {#network}
 
+웹 관리 패널 왼쪽에서 **NETWORK** 메뉴로 이동하세요.
+
 === "Multi-WAN"
 
     Multi-WAN은 셀룰러, 리피터, 이더넷 등 여러 인터넷 연결을 동시에 설정할 수 있는 네트워킹 기능입니다. 현재 인터넷 연결에 장애가 발생하면 라우터가 다른 인터넷 연결로 자동 전환합니다. 이를 통해 원활하고 중단 없는 인터넷 액세스를 보장합니다.
@@ -176,9 +202,11 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
     LAN 페이지에서는 Main Network, Guest Network, IoT Network 및 사용자 지정 VLAN 네트워크를 중앙에서 구성하고 관리할 수 있습니다. 다양한 유형의 장치 또는 트래픽을 격리하기 위해 여러 서브넷을 만들고 관리할 수 있습니다.
 
+    LAN을 설정하려면 [LAN](../../interface_guide/lan_4.11.md)을 참조하세요.
+
 === "이더넷 포트"
 
-    Ethernet Port 페이지에서는 WAN 및 LAN 포트를 구성하고, WAN/LAN 인터페이스를 Ethernet으로 설정하고, WAN 인터페이스의 MAC 모드와 MAC 주소를 지정하고, 협상된 네트워크 포트 속도를 표시할 수 있습니다.
+    Ethernet Port 페이지에서는 각 포트의 연결 상태를 확인하고, 이더넷 포트 역할(WAN/LAN)을 관리하고, MAC 주소와 협상된 속도 등의 정보를 확인할 수 있습니다. 물리적 포트를 생성한 서브넷에 할당할 수도 있습니다.
 
     Ethernet Port를 설정하려면 [이더넷 포트](../../interface_guide/ethernet_port_v4.10.md)를 참조하세요.
 
@@ -219,6 +247,8 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
 ## 트래픽 제어 {#flow-control}
 
+웹 관리 패널 왼쪽에서 **FLOW CONTROL** 메뉴로 이동하세요.
+
 === "네트워크 품질"
 
     Network Quality 대시보드는 인터넷 연결 품질을 실시간으로 모니터링합니다. 응답성, 지연 시간 및 DNS 성능을 평가하고 연결 끊김과 패킷 손실을 감지합니다. 이러한 지표를 통해 대역폭 테스트만으로는 확인하기 어려운 네트워크 불안정 및 연결 문제를 파악할 수 있습니다.
@@ -253,11 +283,13 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
 === "자녀 보호"
 
-    Parental Control은 자녀의 장치를 관리하고 제어하도록 설계되었습니다. 화면 사용 시간을 제한하고 특정 콘텐츠에 대한 액세스를 제한할 수 있습니다.
+    자녀 보호 기능은 유연한 일정과 콘텐츠 제한을 통해 자녀의 온라인 활동을 관리하도록 설계되었습니다. 부적절한 앱과 웹사이트를 한 번의 클릭으로 차단하거나 필요에 따라 도메인을 직접 입력할 수 있습니다.
 
     Parental Control을 설정하려면 [자녀 보호](../../interface_guide/parental_control_v4.9.md)를 참조하세요.
 
 ## 보안 {#security}
+
+웹 관리 패널 왼쪽에서 **SECURITY** 메뉴로 이동하세요.
 
 === "보안 검사"
 
@@ -303,6 +335,8 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
 ## 애플리케이션 {#applications}
 
+웹 관리 패널 왼쪽에서 **APPLICATIONS** 메뉴로 이동하세요.
+
 === "플러그인"
 
     플러그인은 기존 컴퓨터 프로그램에 특정 기능을 추가하여 기능을 사용자 지정하고 확장하는 소프트웨어 구성 요소입니다. 
@@ -321,13 +355,19 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
     
     Network Storage를 설정하려면 [네트워크 저장소](../../interface_guide/network_storage.md)를 참조하세요.
 
-<br>
-
 === "AdGuard Home"
 
     AdGuard Home은 DNS 서버로 작동하여 홈 네트워크에 연결된 모든 장치에서 원치 않는 콘텐츠를 필터링하는 네트워크 전체 광고 및 추적기 차단 솔루션입니다.
     
     AdGuard Home을 설정하려면 [AdGuard Home](../../interface_guide/adguardhome.md)를 참조하세요.
+
+<br>
+
+=== "Bark"
+
+    [Bark](https://www.bark.us/){target="_blank"} 서비스는 자녀의 디지털 환경을 보호하고 포괄적인 온라인 보호 기능을 제공하는 데 도움이 됩니다. 일반적으로 유료 구독이 필요합니다. 다만 GL.iNet과 Bark의 파트너십에 따라 GL.iNet은 Flint 2 (GL-MT6000)에서 Bark Home 요금제를 무료로 제공하여 추가 비용 없이 고급 모니터링 및 알림 기능을 사용할 수 있게 합니다.
+
+    자세한 내용은 [Bark](../../interface_guide/bark.md)를 참조하세요.
 
 === "Tailscale"
 
@@ -348,6 +388,8 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
     자세한 내용은 [Tor](../../interface_guide/tor.md)를 참조하세요.
 
 ## 시스템 {#system}
+
+웹 관리 패널 왼쪽에서 **SYSTEM** 메뉴로 이동하세요.
 
 === "개요"
 
@@ -393,6 +435,8 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
     자세한 지침은 [예약 작업](../../interface_guide/scheduled_tasks.md)을 참조하세요.
 
+<br>
+
 === "시간대"
 
     Time Zone 페이지에서는 라우터의 올바른 시간대를 설정할 수 있습니다. 모든 예약 작업, 로그 및 시스템 이벤트에 현지 시간에 따른 정확한 타임스탬프가 표시됩니다. 이 설정은 정확한 기록을 유지하고 시간 기반 구성의 올바른 실행을 위해 중요합니다.
@@ -404,8 +448,6 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
     Reset Firmware 페이지에서는 라우터의 현재 펌웨어 버전을 기본 설정으로 재설정하여 모든 사용자 지정 구성을 삭제할 수 있습니다. 이 과정에서 현재 설치된 펌웨어 버전의 기본 설정으로 복원됩니다. 현재 펌웨어의 기본 구성으로 새로 시작하거나 지속적인 문제를 해결할 때 유용할 수 있습니다.
 
     자세한 지침은 [펌웨어 초기화](../../interface_guide/reset_firmware.md)를 참조하세요.
-
-<br>
 
 === "로그"
 

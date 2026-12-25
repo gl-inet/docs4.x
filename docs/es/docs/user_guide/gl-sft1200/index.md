@@ -97,7 +97,21 @@ Configure su Opal usando uno de los métodos de conexión a Internet admitidos: 
 
     Consulte [Conectarse a Internet mediante cellular](../../interface_guide/internet_cellular.md) para ver instrucciones detalladas.
 
+---
+
+Las siguientes secciones describen cada menú de la barra de navegación izquierda del panel de administración web de Opal.
+
+## Internet {#internet}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **INTERNET**.
+
+Esta página muestra el estado de la conexión a Internet del router, el estado de Wi-Fi y el número de dispositivos conectados. También permite configurar hasta cuatro métodos de acceso a Internet: Ethernet, Repeater, Tethering y Cellular, según el modelo de router. Puede utilizar Setup Wizard para guiarle en la configuración del acceso a Internet.
+
+Para configurar Internet, consulte [Internet](../../interface_guide/internet.md).
+
 ## Wireless {#wireless}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **WIRELESS**.
 
 La página Wireless le permite configurar ajustes para las redes Wi-Fi de 5 GHz y 2,4 GHz, lo que incluye activar el Wi-Fi, ajustar la potencia TX, especificar el nombre de la red Wi-Fi (SSID), activar el BSSID aleatorio, seleccionar el modo de seguridad Wi-Fi y la contraseña, configurar la visibilidad del SSID, y elegir el modo Wi-Fi, el ancho de banda y el canal.
 
@@ -105,11 +119,15 @@ Para obtener más información, consulte [Wireless](../../interface_guide/wirele
 
 ## Clients {#clients}
 
+En el menú lateral izquierdo del panel de administración web, vaya a **CLIENTS**.
+
 La página Clients muestra información sobre los dispositivos conectados. Para cada cliente, muestra el nombre, las direcciones IP y MAC, las velocidades de descarga y carga, el tráfico total, y ofrece la posibilidad de bloquear el cliente o realizar otras acciones.
 
 Para configurar Clients, consulte [Clients](../../interface_guide/clients.md).
 
 ## Servicios en la nube {#cloud-services}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -126,6 +144,8 @@ Para configurar Clients, consulte [Clients](../../interface_guide/clients.md).
     **Nota:** Actualice el firmware del router a la versión 4.8 o superior antes de utilizar esta función.
 
 ## VPN {#vpn}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **VPN**.
 
 Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositivo y el servidor VPN. Proporciona una capa adicional de privacidad y seguridad (cliente VPN) y le permite acceder a una red remota (servidor VPN). Opal es compatible con OpenVPN y WireGuard.
 
@@ -144,6 +164,8 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
     * [Cómo configurar un servidor WireGuard](../../interface_guide/wireguard_server.md)
 
 ## Network {#network}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **NETWORK**.
 
 === "Multi-WAN"
 
@@ -212,6 +234,8 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
 
 ## Seguridad {#security}
 
+En el menú lateral izquierdo del panel de administración web, vaya a **SECURITY**.
+
 === "Port Forwarding"
 
     El reenvío de puertos permite que servidores y dispositivos remotos en Internet accedan a dispositivos dentro de una red privada.
@@ -236,6 +260,8 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
 
 ## Aplicaciones {#applications}
 
+En el menú lateral izquierdo del panel de administración web, vaya a **APPLICATIONS**.
+
 === "Plug-ins"
 
     Un complemento es un componente de software que añade funciones o características específicas a un programa existente, lo que permite personalizarlo y ampliar sus capacidades.
@@ -257,6 +283,8 @@ Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositiv
     **Nota:** Actualice el firmware del router a la versión 4.8 o superior antes de utilizar esta función.
 
 ## Sistema {#system}
+
+En el menú lateral izquierdo del panel de administración web, vaya a **SYSTEM**.
 
 === "Overview"
 

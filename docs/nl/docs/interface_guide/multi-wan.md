@@ -73,7 +73,13 @@ Failover is de standaardmodus bij meerdere WAN-verbindingen. Als de actieve link
 
 ![multi-wan failover](https://static.gl-inet.com/docs/router/en/4/interface_guide/multi-wan/failover.png){class="glboxshadow"}
 
-Je kunt de prioriteit van elke interface instellen. Als de gebruikte interface uitvalt, schakelt de router naar de beschikbare interface met de hoogste prioriteit. Zodra een verbinding met hogere prioriteit is hersteld, schakelt de router automatisch terug.
+Je kunt de prioriteit van elke interface instellen. Als de actieve interface uitvalt, verstuurt de router nieuwe verbindingen via de volgende beschikbare interface met de hoogste prioriteit. Wanneer een interface met hogere prioriteit weer beschikbaar is, gebruiken nieuwe verbindingen die interface.
+
+Bijvoorbeeld als **WAN 1** de interface met hogere prioriteit is en **WAN 2** de back-up:
+
+1. Als WAN 1 uitvalt, gebruiken nieuwe verbindingen WAN 2.
+2. Wanneer WAN 1 weer beschikbaar is, gebruiken nieuwe verbindingen WAN 1.
+3. Verbindingen die al via WAN 2 tot stand zijn gebracht, blijven WAN 2 gebruiken totdat ze eindigen. Ze worden niet naar WAN 1 verplaatst, omdat dit de verbindingen zou onderbreken.
 
 ### Load Balance {#load-balance}
 

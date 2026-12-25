@@ -321,7 +321,7 @@ Wählen Sie links im Web-Admin-Panel **FLOW CONTROL** aus.
 
 === "Parental Control"
 
-    Mit der Kindersicherung können Sie die Geräte Ihrer Kinder verwalten, ihre Bildschirmzeit begrenzen und den Zugriff auf bestimmte Inhalte einschränken. Weitere Informationen finden Sie unter [Parental Control](../../interface_guide/parental_control_v4.9.md).
+    Parental Control hilft Ihnen, die Onlineaktivitäten Ihrer Kinder durch flexible Zeitpläne und Inhaltsbeschränkungen zu verwalten. Sie können ungeeignete Apps und Websites mit einem Klick sperren oder bei Bedarf Domains manuell eingeben. Weitere Informationen finden Sie unter [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Sicherheit {#security}
 

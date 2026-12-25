@@ -73,7 +73,13 @@ Failover ist der Standardmodus, wenn mehrere WAN-Verbindungen vorhanden sind. F�
 
 ![multi-wan failover](https://static.gl-inet.com/docs/router/de/4/interface_guide/multi-wan/failover.png){class="glboxshadow"}
 
-Sie können die Priorität jeder Schnittstelle festlegen. Fällt die aktuell verwendete Schnittstelle aus, wechselt der Router zur nächsten verfügbaren Schnittstelle mit der höchsten Priorität. Sobald eine Verbindung mit höherer Priorität wiederhergestellt ist, schaltet der Router automatisch zu ihr zurück.
+Sie können die Priorität jeder Schnittstelle festlegen. Fällt die aktive Schnittstelle aus, leitet der Router neue Verbindungen über die nächste verfügbare Schnittstelle mit der höchsten Priorität. Sobald eine Schnittstelle mit höherer Priorität wieder verfügbar ist, verwenden neue Verbindungen diese Schnittstelle.
+
+Wenn beispielsweise **WAN 1** die Schnittstelle mit höherer Priorität und **WAN 2** die Ersatzverbindung ist:
+
+1. Fällt WAN 1 aus, verwenden neue Verbindungen WAN 2.
+2. Sobald WAN 1 wieder verfügbar ist, verwenden neue Verbindungen WAN 1.
+3. Bereits über WAN 2 aufgebaute Verbindungen bleiben bis zu ihrem Ende auf WAN 2. Sie werden nicht auf WAN 1 verschoben, da dies die Verbindungen unterbrechen würde.
 
 ### Load Balance {#load-balance}
 

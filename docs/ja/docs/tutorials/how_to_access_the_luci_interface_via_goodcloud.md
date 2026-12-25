@@ -8,21 +8,29 @@ GL.iNet [GoodCloud](https://www.goodcloud.xyz/){target="_blank"} は地理的な
 - ネットワーク環境: ルーターが接続されているネットワークが安定しており、正常にインターネットへアクセスできること
 - デバイスのバインド: [GL.iNet ルーターを GoodCloud アカウントにバインド](../interface_guide/cloud.md#bind-devices-to-cloud)しておく必要があります。GoodCloud アカウントをお持ちでない場合は、[登録](https://www.goodcloud.xyz/){target="_blank"}してください。
 
-## GoodCloud経由でLuCIインターフェースにアクセスする手順 {#steps-to-access-the-luci-interface-via-goodcloud}
+**注意**: 続行する前に、ルーターにLuCIがインストールされていることを確認してください。未インストールの場合は、**SYSTEM** -> **Advanced Settings**からインストールしてください。
 
-### ファームウェアバージョン 4.7 以降 {#for-firmware-version-47-or-above}
+## アクセス手順 {#access-steps}
+
+### ファームウェアv4.7以降 {#for-firmware-v47-and-later}
 
 v4.7 以降では、ルーターの Web 管理パネルを経由せずに、GoodCloud プラットフォームから直接 LuCI ページへアクセスできます。
 
 1. [こちら](https://www.goodcloud.xyz/){target="_blank"} から GoodCloud アカウントにログインします。
 
-2. 左側で **Devices** -> **Bound Devices** に移動し、アクセスしたいデバイス名をクリックします。すると、Remote Web Access のアイコンが表示されます。
+2. 左側のサイドバーで**Devices** -> **Bound Devices**を選択します。アクセスしたいデバイス名をクリックすると、右上に**Remote GUI**ボタンが表示されます。
 
-    ![remote gui](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/remote_gui_mt6000.png){class="glboxshadow"}
+    ![remote gui](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/remote_gui_mg1300.png){class="glboxshadow"}
 
-    ポップアップウィンドウにはポート 80 が表示されます。これを **8080** に変更し、**Apply** をクリックします。
+    **Remote GUI**をクリックし、**HTTP**または**HTTPS**を選択して、対応するポートを入力します。
 
-    ![change port](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/change_port.png){class="glboxshadow"}
+    - **HTTP**: ポートを`8080`に設定し、**Apply**をクリックします。
+
+        ![HTTPポートの変更](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/change_port_1.png){class="glboxshadow" width=500}
+
+    - **HTTPS**（ファームウェアv4.8以降）: ポートを`8443`に設定し、**Apply**をクリックします。
+
+        ![HTTPSポートの変更](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/change_port_2.png){class="glboxshadow" width=500}
 
 3. LuCI のログインページへリダイレクトされます。管理者パスワードを入力してログインします。
 
@@ -30,17 +38,17 @@ v4.7 以降では、ルーターの Web 管理パネルを経由せずに、Good
 
 4. LuCI へのログインが完了しました。
 
-    ![luci interface](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/log_in_luci_mt6000.png){class="glboxshadow"}
+    ![luci interface](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/log_in_luci_mg1300.png){class="glboxshadow" width=600}
 
-### ファームウェアバージョン 4.6 以前 {#for-firmware-version-46-or-below}
+### ファームウェアv4.6以前 {#for-firmware-v46-and-earlier}
 
 1. [こちら](https://www.goodcloud.xyz/){target="_blank"} から GoodCloud アカウントにログインします。
 
-2. 左側で **Devices** -> **Bound Devices** に移動し、アクセスしたいデバイス名をクリックします。すると、Remote Web Access のアイコンが表示されます。
+2. 左側のサイドバーで**Devices** -> **Bound Devices**を選択します。アクセスしたいデバイス名をクリックすると、右上に**Remote Web Access**ボタンが表示されます。
 
     ![remote gui](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/remote_gui_of_bound_device.png){class="glboxshadow"}
 
-    ポップアップウィンドウにはポート 80 が表示されます。そのまま **Apply** をクリックします。
+    **Remote Web Access**をクリックします。ポップアップウィンドウにポート`80`が表示されるので、**Apply**をクリックします。
 
     ![visit web apply](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/visit_web_apply.png){class="glboxshadow"}
 
@@ -48,7 +56,7 @@ v4.7 以降では、ルーターの Web 管理パネルを経由せずに、Good
 
     ![admin panel login](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/admin_panel_login.png){class="glboxshadow"}
 
-4. ログイン後、左側で SYSTEM -> Advanced Settings に移動し、ハイパーリンクをクリックして LuCI インターフェースへ移動します。
+4. ログイン後、左側のサイドバーで**SYSTEM** -> **Advanced Settings**を選択します。ハイパーリンクをクリックしてLuCIインターフェースへ移動します。
 
     ![advanced settings](https://static.gl-inet.com/docs/router/en/4/tutorials/access_luci_via_goodcloud/advanced_settings.png){class="glboxshadow"}
 

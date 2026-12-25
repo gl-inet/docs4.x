@@ -16,10 +16,9 @@ The package includes:
 - 1 x GL-S200
 - 1 x Ethernet cable
 - 1 x Thank you card
-- 1 x Warranty card
 - 1 x Power adapter (Selected plug type)
 
-![gl-s200 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-s200/first_time_setup/s200_unboxing.jpg){class="glboxshadow"}
+![gl-s200 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-s200/first_time_setup/s200_unboxing.png){class="glboxshadow"}
 
 Check out GL-S200's [unboxing video](../../video_library/unboxing_first_set_up.md#gl-s200).
 

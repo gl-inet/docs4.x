@@ -15,6 +15,7 @@ Se [Mesh kontra Extender kontra Access Point](#mesh-vs-extender-vs-access-point-
 ## Modeller som stöds {#supported-models}
 
 ??? "Modeller som stöds"
+    - GL-MT6000 (Fortify)
     - GL-BE9300 (Flint 3)
     - GL-BE3600 (Slate 7)
     - GL-MT6000 (Flint 2)
@@ -34,7 +35,6 @@ Se [Mesh kontra Extender kontra Access Point](#mesh-vs-extender-vs-access-point-
     2. GL-MT5000 (Brume 3) kan endast fungera som huvudrouter. Den har inte inbyggt Wi-Fi, så Mesh-noder måste anslutas till den via Ethernet-kablar.
 
 ??? "Modeller som inte stöds"
-    - GL-MT6000 (Fortify)
     - GL-MG1300 (Mango 2)
     - GL-E5800 (Mudi 7)
     - GL-X2000 (Spitz Plus)

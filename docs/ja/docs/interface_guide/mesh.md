@@ -15,6 +15,7 @@ MeshはWi-Fi EasyMesh™規格に基づく機能で、家全体のWi‑Fiカバ�
 ## 対応モデル {#supported-models}
 
 ??? "対応モデル"
+    - GL-MT6000 (Fortify)
     - GL-BE9300 (Flint 3)
     - GL-BE3600 (Slate 7)
     - GL-MT6000 (Flint 2)
@@ -34,7 +35,6 @@ MeshはWi-Fi EasyMesh™規格に基づく機能で、家全体のWi‑Fiカバ�
     2. GL-MT5000 (Brume 3) はメインルーターとしてのみ使用できます。Wi-Fiを内蔵していないため、MeshノードはEthernetケーブルで接続する必要があります。
 
 ??? "非対応モデル"
-    - GL-MT6000 (Fortify)
     - GL-MG1300 (Mango 2)
     - GL-E5800 (Mudi 7)
     - GL-X2000 (Spitz Plus)

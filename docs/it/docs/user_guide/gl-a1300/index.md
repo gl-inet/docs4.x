@@ -104,7 +104,19 @@ Configura Slate Plus usando uno dei metodi di connessione Internet supportati: E
 
 ---
 
+Le sezioni seguenti descrivono ogni menu nella barra di navigazione sinistra del pannello di amministrazione web di Slate Plus.
+
+## Internet {#internet}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **INTERNET**.
+
+Questa pagina mostra lo stato della connessione Internet del router, lo stato del Wi-Fi e il numero di dispositivi collegati. Consente inoltre di configurare fino a quattro metodi di accesso a Internet: Ethernet, Repeater, Tethering e Cellular, a seconda del modello di router.
+
+Per configurare Internet, consulta [Internet](../../interface_guide/internet.md).
+
 ## Wireless {#wireless}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **WIRELESS**.
 
 La pagina Wireless consente di configurare le impostazioni delle reti Wi-Fi a 5 GHz e 2.4 GHz, tra cui l’attivazione del Wi-Fi, la potenza di trasmissione, il nome Wi-Fi (SSID), la modalità di sicurezza e la password Wi-Fi, la visibilità dell’SSID, la modalità Wi-Fi, la larghezza di banda e il canale.
 
@@ -112,11 +124,15 @@ Per configurarla, fai riferimento a [Wireless](../../interface_guide/wireless_v4
 
 ## Client {#clients}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLIENTS**.
+
 La pagina Clients mostra informazioni sui dispositivi collegati. Per ogni client visualizza nome, indirizzi IP e MAC, velocità di download e upload, traffico totale e offre la possibilità di bloccare il client o eseguire altre azioni.
 
 Per configurarla, fai riferimento a [Clients](../../interface_guide/clients.md).
 
 ## VPN {#vpn}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **VPN**.
 
 Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il tuo dispositivo e il server VPN. Offre un ulteriore livello di privacy e sicurezza, nel caso del client VPN, e permette di accedere a una rete remota, nel caso del server VPN. Slate Plus, come gli altri router GL.iNet, supporta OpenVPN e WireGuard. Inoltre supporta Tor.
 
@@ -141,6 +157,8 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
     * [Come configurare Tor](../../interface_guide/tor.md).
 
 ## Applicazioni {#applications}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -193,6 +211,8 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
     Per configurarlo, fai riferimento a [Tailscale](../../interface_guide/tailscale.md).
 
 ## Rete {#network}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **NETWORK**.
 
 === "Firewall"
 
@@ -278,6 +298,8 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
     Per configurarla, fai riferimento a [NAT Settings](../../interface_guide/nat_settings.md).
 
 ## Sistema {#system}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM**.
 
 === "Overview"
 

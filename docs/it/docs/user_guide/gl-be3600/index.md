@@ -122,17 +122,27 @@ Configura Slate 7 usando uno dei metodi di connessione Internet supportati: Ethe
 
 ---
 
-Di seguito trovi una panoramica delle funzioni presenti nel pannello di amministrazione web di Slate 7.
+Le sezioni seguenti descrivono ogni menu nella barra di navigazione sinistra del pannello di amministrazione web di Slate 7.
+
+## Internet {#internet}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **INTERNET**.
+
+Questa pagina mostra lo stato della connessione Internet del router, lo stato del Wi-Fi e il numero di dispositivi collegati. Consente inoltre di configurare fino a quattro metodi di accesso a Internet: Ethernet, Repeater, Tethering e Cellular, a seconda del modello di router. Puoi utilizzare Setup Wizard per farti guidare nella configurazione dell’accesso a Internet.
+
+Per configurare Internet, consulta [Internet](../../interface_guide/internet.md).
 
 ## Wireless {#wireless}
 
-La pagina Wireless consente di configurare le impostazioni delle reti Wi-Fi a 5 GHz e 2.4 GHz, tra cui attivazione del Wi-Fi, potenza TX, nome della rete Wi-Fi (SSID), BSSID casuale, modalità di sicurezza Wi-Fi e password, visibilità dell'SSID, modalità Wi-Fi, larghezza di banda e canale.
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **WIRELESS**.
 
-Inoltre, Slate 7 supporta il Wi-Fi MLO, cioe Multi-Link Operation, che combina simultaneamente più reti wireless per ottenere maggiore larghezza di banda e connessioni più affidabili.
+La pagina Wireless consente di configurare MLO Wi-Fi, Main Network, Guest Network e IoT Network. Seleziona sia 2.4 GHz sia 5 GHz quando crei una rete MLO Wi-Fi. Per le reti Main, Guest e IoT, puoi configurare ogni banda separatamente.
 
 Per configurarla, fai riferimento a [Wireless](../../interface_guide/wireless.md).
 
 ## Mesh {#mesh}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **MESH**.
 
 Mesh è una funzionalità basata sullo standard Wi-Fi EasyMesh™ che estende la copertura Wi-Fi a tutta la casa e consente il roaming senza interruzioni. Se disponi di più router GL.iNet, configurane uno come router principale e gli altri come nodi mesh per il roaming Wi-Fi senza interruzioni in tutta la casa.
 
@@ -140,11 +150,15 @@ Per configurare Mesh, fai riferimento a [Mesh](../../interface_guide/mesh.md).
 
 ## Client {#clients}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLIENTS**.
+
 La pagina Clients mostra informazioni sui dispositivi collegati. Per ogni client visualizza nome, indirizzi IP e MAC, velocità di download e upload, traffico totale e offre la possibilità di bloccare il client o eseguire altre azioni.
 
 Per configurarla, fai riferimento a [Clients](../../interface_guide/clients.md).
 
 ## Servizi cloud {#cloud-services}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLOUD SERVICES**.
 
 === "GL.iNet Account"
 
@@ -166,6 +180,8 @@ Per configurarla, fai riferimento a [Clients](../../interface_guide/clients.md).
 
 ## VPN {#vpn}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **VPN**.
+
 Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il tuo dispositivo e il server VPN. Offre un ulteriore livello di privacy e sicurezza (client VPN) e consente di accedere a una rete remota (server VPN). Slate 7 supporta OpenVPN e WireGuard.
 
 === "OpenVPN"
@@ -184,6 +200,8 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
 
 ## Rete {#network}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **NETWORK**.
+
 === "Multi-WAN"
 
     Multi-WAN e una funzione di rete che consente di configurare il router con più connessioni Internet, ad esempio cellular, repeater ed ethernet, contemporaneamente. Se la connessione Internet attuale si interrompe, il router passera automaticamente a un'altra connessione Internet. In questo modo l'accesso a Internet rimane fluido e ininterrotto.
@@ -198,7 +216,7 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
 
 === "Ethernet Port"
 
-    La pagina Ethernet Port consente di configurare le porte WAN e LAN, impostare l'interfaccia WAN/LAN su Ethernet, specificare modalità MAC e indirizzo MAC per l'interfaccia WAN e visualizzare la velocità negoziata della porta di rete.
+    La pagina Ethernet Port consente di visualizzare lo stato di connessione di ogni porta, gestire i ruoli delle porte Ethernet (WAN/LAN) e consultare dettagli come indirizzo MAC e velocità negoziata. Puoi anche assegnare le porte fisiche a qualsiasi sottorete che hai creato.
 
     Per gestire le porte Ethernet, fai riferimento a [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
 
@@ -247,6 +265,8 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
 
 ## Controllo del traffico {#flow-control}
 
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **FLOW CONTROL**.
+
 === "DPI Engine"
 
     DPI (Deep Packet Inspection) è una funzione fondamentale per la gestione intelligente della rete. Supera il limite dei router tradizionali, che identificano solo gli indirizzi di origine o destinazione, analizzando in profondità il payload dei pacchetti. Mediante il confronto con una libreria di firme, identifica con precisione applicazioni e siti web utilizzati e consente una classificazione e un controllo dettagliati del traffico.
@@ -283,11 +303,13 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
 
 === "Parental Control"
 
-    Parental Control consente di gestire e controllare i dispositivi dei bambini, limitandone il tempo di utilizzo e l'accesso a determinati contenuti.
+    Parental Control consente di gestire le attività online dei tuoi figli tramite orari flessibili e restrizioni dei contenuti. Puoi bloccare app e siti web inappropriati con un clic oppure inserire manualmente i domini in base alle necessità.
 
     Per configurarlo, fai riferimento a [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Sicurezza {#security}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SECURITY**.
 
 === "Port Forwarding"
 
@@ -318,6 +340,8 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
     Per configurarla, fai riferimento a [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Applicazioni {#applications}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -364,6 +388,8 @@ Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il t
     Per maggiori dettagli, consultare [Tor](../../interface_guide/tor.md).
 
 ## Sistema {#system}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM**.
 
 === "Overview"
 

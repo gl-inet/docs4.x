@@ -73,7 +73,13 @@ Failover är standard med flera WAN-anslutningar. Om den aktiva länken slutar f
 
 ![multi-wan failover](https://static.gl-inet.com/docs/router/en/4/interface_guide/multi-wan/failover.png){class="glboxshadow"}
 
-Ange prioritet för varje gränssnitt. Vid fel används nästa tillgängliga med högst prioritet, och routern växlar tillbaka när en högre prioritet återställs.
+Du kan ange prioriteten för varje gränssnitt. Om det aktiva gränssnittet slutar fungera skickar routern nya anslutningar via nästa tillgängliga gränssnitt med högst prioritet. När ett gränssnitt med högre prioritet blir tillgängligt igen använder nya anslutningar det gränssnittet.
+
+Om exempelvis **WAN 1** är gränssnittet med högre prioritet och **WAN 2** är reserv:
+
+1. Om WAN 1 slutar fungera använder nya anslutningar WAN 2.
+2. När WAN 1 blir tillgängligt igen använder nya anslutningar WAN 1.
+3. Anslutningar som redan har upprättats via WAN 2 fortsätter att använda WAN 2 tills de avslutas. De flyttas inte till WAN 1, eftersom det skulle avbryta anslutningarna.
 
 ### Load Balance {#load-balance}
 

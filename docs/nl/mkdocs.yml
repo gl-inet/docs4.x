@@ -392,6 +392,7 @@ nav:
   - Start: index.md
   - Gebruikershandleiding:
     - Overzicht: user_guide/index.md
+    - HaLowLink 2: user_guide/gl-halowlink2/index.md
     - GL-VB7200BE (Velica 7 Hub): user_guide/gl-vb7200be/index.md
     - GL-VB3600BE (Velica 7 Node): user_guide/gl-vb3600be/index.md
     - GL-MT6000 (Fortify): user_guide/gl-mt6000ft/index.md

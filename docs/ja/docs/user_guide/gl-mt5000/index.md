@@ -79,15 +79,27 @@ Web ブラウザを開き、アドレスバーに `192.168.8.1` と入力して�
 
 ---
 
-以下は、Brume 3 の Web 管理パネルで利用できる機能の概要です。
+以下のセクションでは、Brume 3のWeb管理パネルの左側ナビゲーションバーにある各メニューを説明します。
+
+## インターネット {#internet}
+
+Web管理パネルの左側で、**INTERNET**に移動します。
+
+このページには、ルーターのインターネット接続状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大3種類のインターネット接続方法（Ethernet、Tethering、Cellular）を設定できます。Setup Wizardを使用すると、案内に従ってインターネット接続を設定できます。
+
+設定方法は、[Internet](../../interface_guide/internet.md)を参照してください。
 
 ## Clients {#clients}
+
+Web管理パネルの左側で、**CLIENTS**に移動します。
 
 Clients ページには、接続中のデバイス情報が表示されます。各クライアントについて、名前、IP アドレス、MAC アドレス、ダウンロード/アップロード速度、総トラフィックが表示され、クライアントのブロックやその他の操作も行えます。
 
 Clients の設定については、[Clients](../../interface_guide/clients.md)を参照してください。
 
 ## クラウドサービス {#cloud-services}
+
+Web管理パネルの左側で、**CLOUD SERVICES**に移動します。
 
 === "GoodCloud"
 
@@ -102,6 +114,8 @@ Clients の設定については、[Clients](../../interface_guide/clients.md)�
     AstroWarp の設定については、[AstroWarp](../../interface_guide/astrowarp.md)を参照してください。
 
 ## VPN {#vpn}
+
+Web管理パネルの左側で、**VPN**に移動します。
 
 VPN（仮想プライベートネットワーク）は、デバイスと VPN サーバー間に安全で暗号化された通信を作成します。プライバシーとセキュリティを強化し（VPN クライアント）、リモートネットワークへのアクセス（VPN サーバー）も可能にします。Brume 3 は OpenVPN と WireGuard に対応しています。
 
@@ -120,6 +134,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     * [WireGuard サーバーの設定方法](../../interface_guide/wireguard_server.md)
 
 ## ネットワーク {#network}
+
+Web管理パネルの左側で、**NETWORK**に移動します。
 
 === "Multi-WAN"
 
@@ -184,6 +200,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
 
 ## フロー制御 {#flow-control}
 
+Web管理パネルの左側で、**FLOW CONTROL**に移動します。
+
 === "DPI Engine"
 
     DPI（Deep Packet Inspection）は、インテリジェントなネットワーク管理の中核となる機能です。送信元または宛先アドレスしか識別できない従来のルーターの制約を克服し、データパケットのペイロードを詳細に分析します。特徴ライブラリとの照合により、ユーザーがアクセスしたアプリケーションや Web サイトを正確に識別し、きめ細かなトラフィック分類と制御を可能にします。
@@ -220,11 +238,13 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
 
 === "Parental Control"
 
-    ペアレンタルコントロールは、お子様のデバイスを管理・制御するための機能です。画面使用時間の制限や、特定コンテンツへのアクセス制限などが含まれます。
+    Parental Controlでは、柔軟なスケジュール設定とコンテンツ制限により、お子様のオンライン活動を管理できます。不適切なアプリやWebサイトをワンクリックでブロックしたり、必要に応じてドメインを手動で入力したりできます。
 
     ペアレンタルコントロールの設定については、[Parental Control](../../interface_guide/parental_control_v4.9.md)を参照してください。
 
 ## セキュリティ {#security}
+
+Web管理パネルの左側で、**SECURITY**に移動します。
 
 === "Port Forwarding"
 
@@ -255,6 +275,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     NAT 設定については、[NAT Mode](../../interface_guide/nat_settings.md)を参照してください。
 
 ## アプリケーション {#applications}
+
+Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
 === "Plug-ins"
 
@@ -301,6 +323,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     * [Tor の設定方法](../../interface_guide/tor.md)
 
 ## システム {#system}
+
+Web管理パネルの左側で、**SYSTEM**に移動します。
 
 === "Overview"
 

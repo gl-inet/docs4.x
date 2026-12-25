@@ -127,9 +127,19 @@ Configurez votre Spitz Plus en utilisant l'une des méthodes de connexion Intern
 
 ---
 
-Vous trouverez ci-dessous un aperçu des fonctionnalités disponibles dans le panneau d'administration web du Spitz Plus.
+Les sections suivantes décrivent chaque menu de la barre de navigation gauche du panneau d’administration web de Spitz Plus.
+
+## Internet {#internet}
+
+Dans la partie gauche du panneau d’administration web, allez dans **INTERNET**.
+
+Cette page affiche l’état de la connexion Internet de votre routeur, l’état du Wi-Fi et le nombre d’appareils connectés. Selon le modèle de votre routeur, elle permet également de configurer jusqu’à quatre méthodes d’accès à Internet : Ethernet, Repeater, Tethering et Cellular. Le Setup Wizard vous guide dans la configuration de l’accès à Internet.
+
+Pour les instructions de configuration, consultez [Internet](../../interface_guide/internet.md).
 
 ## Réseau sans fil {#wireless}
+
+Dans la partie gauche du panneau d’administration web, allez dans **WIRELESS**.
 
 La page Réseau sans fil vous permet de configurer les paramètres des réseaux Wi‑Fi 5 GHz et 2,4 GHz, notamment l'activation/la désactivation du Wi‑Fi, le réglage de la puissance TX, la définition du nom du réseau Wi‑Fi (SSID), l'activation/la désactivation du BSSID aléatoire, le choix du mode de sécurité Wi‑Fi, la définition du mot de passe Wi‑Fi, la configuration de la visibilité du SSID, ainsi que le choix du mode Wi‑Fi, de la bande passante et du canal.
 
@@ -137,11 +147,15 @@ Pour plus d’informations, consultez [Wireless](../../interface_guide/wireless_
 
 ## Clients {#clients}
 
+Dans la partie gauche du panneau d’administration web, allez dans **CLIENTS**.
+
 La page Clients affiche des informations sur les appareils connectés. Pour chaque client, elle indique le nom de l'appareil, le type de connexion (Ethernet ou Wi‑Fi), les adresses IP et MAC, les vitesses de téléchargement et d'envoi, le trafic total, et permet de réserver une IP, de bloquer le client ou d'effectuer d'autres actions.
 
 Pour configurer les clients, consultez [Clients](../../interface_guide/clients.md).
 
 ## Services cloud {#cloud-services}
+
+Dans la partie gauche du panneau d’administration web, allez dans **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -158,6 +172,8 @@ Pour configurer les clients, consultez [Clients](../../interface_guide/clients.m
     **Remarque** : veuillez mettre à niveau votre Spitz Plus vers le firmware v4.8 ou supérieur pour utiliser AstroWarp.
 
 ## VPN {#vpn}
+
+Dans la partie gauche du panneau d’administration web, allez dans **VPN**.
 
 Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre votre appareil et le serveur VPN. Il ajoute une couche supplémentaire de confidentialité et de sécurité (client VPN) et vous permet d'accéder à un réseau distant (serveur VPN). Spitz Plus prend en charge OpenVPN et WireGuard. 
 
@@ -176,6 +192,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     * [Comment configurer un serveur WireGuard](../../interface_guide/wireguard_server.md)
 
 ## Applications {#applications}
+
+Dans la partie gauche du panneau d’administration web, allez dans **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -224,6 +242,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     <iframe width="560" height="315" src="https://www.youtube.com/embed/hyHh8pAxgVw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     
 ## Réseau {#network}
+
+Dans la partie gauche du panneau d’administration web, allez dans **NETWORK**.
 
 === "Redirection de ports"
 
@@ -299,6 +319,8 @@ Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre vot
     Pour configurer les paramètres NAT, consultez [Paramètres NAT](../../interface_guide/nat_settings.md).
 
 ## Système {#system}
+
+Dans la partie gauche du panneau d’administration web, allez dans **SYSTEM**.
 
 === "Aperçu"
 

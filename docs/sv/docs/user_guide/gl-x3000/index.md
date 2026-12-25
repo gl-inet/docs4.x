@@ -125,7 +125,21 @@ Konfigurera Spitz AX med någon av de internetanslutningsmetoder som stöds: Cel
 
     Detaljerade anvisningar finns i [Anslut till internet via internetdelning med USB](../../interface_guide/internet_tethering.md).
 
+---
+
+Följande avsnitt beskriver varje meny i navigeringsfältet till vänster i webbadministrationspanelen för Spitz AX.
+
+## Internet {#internet}
+
+Gå till **INTERNET** till vänster i webbadministrationspanelen.
+
+Den här sidan visar routerns internetanslutningsstatus, Wi-Fi-status och antalet anslutna enheter. Du kan också konfigurera upp till fyra metoder för internetåtkomst: Ethernet, Repeater, Tethering och Cellular, beroende på routermodell. Du kan använda Setup Wizard för att få hjälp med att konfigurera internetåtkomsten.
+
+Läs [Internet](../../interface_guide/internet.md).
+
 ## Wireless {#wireless}
+
+Gå till **WIRELESS** till vänster i webbadministrationspanelen.
 
 På sidan Wireless kan du konfigurera inställningarna för Wi-Fi-nätverk på 5 GHz och 2.4 GHz. Du kan bland annat aktivera Wi-Fi, ange sändningseffekt och Wi-Fi-namn (SSID), aktivera slumpmässig BSSID, välja Wi-Fi-säkerhetsläge och lösenord, konfigurera SSID-synlighet samt välja Wi-Fi-läge, bandbredd och kanal.
 
@@ -133,11 +147,15 @@ Mer information finns i [Wireless](../../interface_guide/wireless_v4.8.md).
 
 ## Clients {#clients}
 
+Gå till **CLIENTS** till vänster i webbadministrationspanelen.
+
 På sidan Clients visas information om anslutna enheter. För varje klient visas namn, IP- och MAC-adresser, nedladdnings- och uppladdningshastighet samt total trafik. Du kan även blockera klienten eller utföra andra åtgärder.
 
 Information om hur du konfigurerar Clients finns i [Clients](../../interface_guide/clients.md).
 
 ## Molntjänster {#cloud-services}
+
+Gå till **CLOUD SERVICES** till vänster i webbadministrationspanelen.
 
 === "GoodCloud"
 
@@ -152,6 +170,8 @@ Information om hur du konfigurerar Clients finns i [Clients](../../interface_gui
     Information om hur du konfigurerar AstroWarp finns i [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
+
+Gå till **VPN** till vänster i webbadministrationspanelen.
 
 Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindelse mellan din enhet och VPN-servern. Det ger ett extra lager av integritet och säkerhet (VPN-klient) och låter dig få åtkomst till ett fjärrnätverk (VPN-server). Spitz AX och andra GL.iNet-routrar stöder OpenVPN och WireGuard. Spitz AX stöder även Tor.
 
@@ -176,6 +196,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     * [Konfigurera Tor](../../interface_guide/tor.md).
 
 ## Program {#applications}
+
+Gå till **APPLICATIONS** till vänster i webbadministrationspanelen.
 
 === "Plug-ins"
 
@@ -228,6 +250,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     <iframe width="560" height="315" src="https://www.youtube.com/embed/hyHh8pAxgVw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Nätverksinställningar {#network-settings}
+
+Gå till **NETWORK SETTINGS** till vänster i webbadministrationspanelen.
 
 === "Port forwarding"
 
@@ -304,6 +328,8 @@ Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindel
     Information om hur du konfigurerar NAT-inställningar finns i [NAT Settings](../../interface_guide/nat_settings.md).
 
 ## System {#system}
+
+Gå till **SYSTEM** till vänster i webbadministrationspanelen.
 
 === "Overview"
 

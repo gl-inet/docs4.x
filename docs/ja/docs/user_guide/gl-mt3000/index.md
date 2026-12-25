@@ -96,7 +96,21 @@ Wi-Fi 情報を確認する際、Wi-Fi 情報を変更した場合は、更新�
 
     詳細な手順については、[Cellular 経由でインターネットに接続する](../../interface_guide/internet_cellular.md)を参照してください。
 
+---
+
+以下のセクションでは、Beryl AXのWeb管理パネルの左側ナビゲーションバーにある各メニューを説明します。
+
+## インターネット {#internet}
+
+Web管理パネルの左側で、**INTERNET**に移動します。
+
+このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。Setup Wizardを使用すると、案内に従ってインターネット接続を設定できます。
+
+設定方法は、[Internet](../../interface_guide/internet.md)を参照してください。
+
 ## DNS {#dns}
+
+Web管理パネルの左側で、**DNS**に移動します。
 
 ルーターのDNS設定は、ドメイン名をIPアドレスに変換する方法を制御します。このページでは、上流デバイスから自動取得したDNSサーバーを使用するか、カスタムDNSサーバーを設定できます。DNSオプションの設定や静的ホストルールの編集もできます。
 
@@ -104,11 +118,15 @@ Wi-Fi 情報を確認する際、Wi-Fi 情報を変更した場合は、更新�
 
 ## Wireless {#wireless}
 
-Wireless ページでは、5 GHz と 2.4 GHz の Wi-Fi ネットワークの設定を行えます。Wi-Fi の有効化/無効化、送信出力（TX power）の設定、Wi-Fi 名（SSID）の指定、ランダム化 BSSID の有効化/無効化、Wi-Fi セキュリティモードの選択、Wi-Fi パスワードの設定、SSID の表示設定、Wi-Fi モード、帯域幅、チャンネルの選択が含まれます。
+Web管理パネルの左側で、**WIRELESS**に移動します。
+
+Wirelessページでは、Beryl AXのWi-Fiネットワーク（Main Network、Guest Network、IoT Network）を設定できます。各ネットワークは2.4 GHzと5 GHzの帯域に対応しており、それぞれ個別に設定できます。
 
 Wireless の設定については、[Wireless](../../interface_guide/wireless.md)を参照してください。
 
 ## Mesh {#mesh}
+
+Web管理パネルの左側で、**MESH**に移動します。
 
 Meshは、Wi-Fi EasyMesh™規格に基づいて家全体のWi-Fiカバレッジを拡張し、シームレスなローミングを実現する機能です。複数のGL.iNetルーターがある場合は、1台をメインルーター、残りをメッシュノードとして設定すると、家の中を移動してもシームレスにWi-Fiを利用できます。
 
@@ -116,11 +134,15 @@ Meshは、Wi-Fi EasyMesh™規格に基づいて家全体のWi-Fiカバレッジ
 
 ## Clients {#clients}
 
+Web管理パネルの左側で、**CLIENTS**に移動します。
+
 Clients ページには、接続中のデバイス情報が表示されます。各クライアントについて、デバイス名、接続タイプ（Ethernet 経由か Wi-Fi 経由か）、IP アドレス、MAC アドレス、ダウンロード/アップロード速度、総トラフィックが表示され、IP の予約、クライアントのブロック、その他の操作も行えます。
 
 Clients の設定については、[Clients](../../interface_guide/clients.md)を参照してください。
 
 ## クラウドサービス {#cloud-services}
+
+Web管理パネルの左側で、**CLOUD SERVICES**に移動します。
 
 === "GL.iNet Account"
 
@@ -136,11 +158,15 @@ Clients の設定については、[Clients](../../interface_guide/clients.md)�
 
 === "GoodPAS"
 
-    GoodPASは、シームレスなリモートアクセスとデバイス管理を実現する高度なネットワーク機能です。GL.iNetルーターとの統合専用に設計されており、トラフィック難読化機能を備えたAmneziaWGプロトコルを使用して、安全で安定した接続を確保します。GoodPASを使用すると、ホームネットワークにリモートアクセスできます。自宅のルーターがGoodPASの出口ノードとして機能している場合、GoodPAS経由で送信されるインターネットトラフィックには、そのルーターのWANパブリックIPアドレスが使用されます。
+    GoodPASは、シームレスなリモートアクセスとデバイス管理のための高度なネットワーク機能です。GL.iNetルーターに内蔵されたGoodPAS機能は、トラフィック難読化を内蔵したAmneziaWGプロトコルを使用して、安全で安定した接続を提供します。
 
-    GoodPAS の設定については、[GoodPAS](../../interface_guide/goodpas.md) を参照してください。
+    GoodPASは、Main Nodeと1つ以上のClient Nodeの間に安全な接続を確立します。Beryl AXはClient Nodeとして動作し、Main Nodeに接続できます。自宅のネットワークにMain Nodeを設定すると、Beryl AXに接続したデバイスから自宅のネットワークにリモートアクセスし、そのネットワーク経由でインターネットトラフィックを送信できます。
+
+    設定方法は、[GoodPAS](../../interface_guide/goodpas_4.11.md)を参照してください。
 
 ## VPN {#vpn}
+
+Web管理パネルの左側で、**VPN**に移動します。
 
 VPN（仮想プライベートネットワーク）は、デバイスと VPN サーバーの間に安全で暗号化された通信を作成します。プライバシーとセキュリティを強化し（VPN クライアント）、リモートネットワークへのアクセスも可能にします（VPN サーバー）。Beryl AX（およびその他の GL.iNet ルーター）は、OpenVPN と WireGuard に対応しています。
 
@@ -160,6 +186,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
 
 ## ネットワーク {#network}
 
+Web管理パネルの左側で、**NETWORK**に移動します。
+
 === "Multi-WAN"
 
     Multi-WAN は、Cellular、Repeater、Ethernet など複数のインターネット接続を同時に設定できるネットワーク機能です。現在のインターネット接続に障害が発生した場合、ルーターは自動的に別のインターネット接続へ切り替えます。これにより、スムーズで途切れにくいインターネットアクセスを維持できます。
@@ -170,9 +198,11 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
 
     LANページでは、メインネットワーク、ゲストネットワーク、IoTネットワーク、カスタムVLANネットワークの設定と管理を一元的に行えます。複数のサブネットを作成・管理して、異なる種類のデバイスやトラフィックを分離できます。
 
+    設定方法は、[LAN](../../interface_guide/lan_4.11.md)を参照してください。
+
 === "Ethernet Port"
 
-    Ethernet Port ページでは、WAN/LAN ポートの設定、WAN/LAN インターフェースの Ethernet への設定、WAN インターフェースの MAC モードと MAC アドレスの指定、ネットワークポートのネゴシエート速度の確認を行えます。
+    Ethernet Portページでは、各ポートの接続状態の確認、Ethernetポートの役割（WAN/LAN）の管理、MACアドレスやネゴシエート速度などの詳細の確認ができます。また、作成済みの任意のサブネットに物理ポートを割り当てることもできます。
 
     Ethernet Portの設定については、[Ethernet Port](../../interface_guide/ethernet_port_v4.10.md)を参照してください。
 
@@ -213,6 +243,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
 
 ## フロー制御 {#flow-control}
 
+Web管理パネルの左側で、**FLOW CONTROL**に移動します。
+
 === "Network Quality"
 
     Network Qualityダッシュボードは、インターネット接続の品質をリアルタイムで監視します。応答性、遅延、DNSのパフォーマンスを評価し、接続の切断やパケット損失を検出します。これらの指標により、帯域幅のテストだけでは分からないネットワークの不安定さや接続の問題を特定できます。
@@ -247,11 +279,13 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
 
 === "Parental Control"
 
-    Parental Control は、お子様のデバイスを管理・制御するための機能です。画面使用時間の制限や、特定コンテンツへのアクセス制限などが含まれます。
+    Parental Controlでは、柔軟なスケジュール設定とコンテンツ制限により、お子様のオンライン活動を管理できます。不適切なアプリやWebサイトをワンクリックでブロックしたり、必要に応じてドメインを手動で入力したりできます。
 
     ペアレンタルコントロールの設定については、[Parental Control](../../interface_guide/parental_control_v4.9.md)を参照してください。
 
 ## セキュリティ {#security}
+
+Web管理パネルの左側で、**SECURITY**に移動します。
 
 === "Security Scan"
 
@@ -296,6 +330,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     NAT設定については、[NAT Mode](../../interface_guide/nat_settings.md)を参照してください。
 
 ## アプリケーション {#applications}
+
+Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
 === "Plug-ins"
 
@@ -342,6 +378,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     Torの設定方法は[Tor](../../interface_guide/tor.md)を参照してください。
 
 ## システム {#system}
+
+Web管理パネルの左側で、**SYSTEM**に移動します。
 
 === "Overview"
 

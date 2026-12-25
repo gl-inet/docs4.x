@@ -76,13 +76,27 @@ Apri un browser web, inserisci `192.168.8.1` nella barra degli indirizzi ed effe
 
 ---
 
+Le sezioni seguenti descrivono ogni menu nella barra di navigazione sinistra del pannello di amministrazione web di Brume 2.
+
+## Internet {#internet}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **INTERNET**.
+
+Questa pagina mostra lo stato della connessione Internet del router e il numero di dispositivi collegati. Consente inoltre di configurare fino a tre metodi di accesso a Internet: Ethernet, Tethering e Cellular, a seconda del modello di router. Puoi utilizzare Setup Wizard per farti guidare nella configurazione dell’accesso a Internet.
+
+Per configurare Internet, consulta [Internet](../../interface_guide/internet.md).
+
 ## Client {#clients}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLIENTS**.
 
 La pagina Clients mostra informazioni sui dispositivi collegati. Per ogni client visualizza il nome del dispositivo, indirizzi IP e MAC, velocità di download e upload, traffico totale e offre la possibilità di riservare un IP, bloccare il client o eseguire altre azioni.
 
 Per configurarla, fai riferimento a [Clients](../../interface_guide/clients.md).
 
 ## Servizi cloud {#cloud-services}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLOUD SERVICES**.
 
 === "GoodCloud"
 
@@ -97,6 +111,8 @@ Per configurarla, fai riferimento a [Clients](../../interface_guide/clients.md).
     Per configurarla, fai riferimento a [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **VPN**.
 
 Una VPN crea traffico sicuro e crittografato tra il dispositivo e il server VPN. Offre un ulteriore livello di privacy e sicurezza come client VPN e consente di accedere a una rete remota come server VPN. Brume 2, come gli altri router GL.iNet, supporta OpenVPN e WireGuard. Inoltre supporta anche Tor.
 
@@ -121,6 +137,8 @@ Una VPN crea traffico sicuro e crittografato tra il dispositivo e il server VPN.
     * [Come configurare Tor](../../interface_guide/tor.md).
 
 ## Applicazioni {#applications}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -167,6 +185,8 @@ Una VPN crea traffico sicuro e crittografato tra il dispositivo e il server VPN.
     Per configurarlo, fai riferimento a [Tailscale](../../interface_guide/tailscale.md).
 
 ## Rete {#network}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **NETWORK**.
 
 === "Port forwarding"
 
@@ -235,6 +255,8 @@ Una VPN crea traffico sicuro e crittografato tra il dispositivo e il server VPN.
     Per configurarla, fai riferimento a [NAT Settings](../../interface_guide/nat_settings.md).
 
 ## Sistema {#system}
+
+Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM**.
 
 === "Overview"
 

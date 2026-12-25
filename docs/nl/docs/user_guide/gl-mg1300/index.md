@@ -101,21 +101,43 @@ Configureer je Mango 2 met een van de ondersteunde methoden voor internetverbind
 
 ---
 
-Hieronder vind je een overzicht van de functies in het webbeheerpaneel van Mango 2.
+De volgende gedeelten beschrijven elk menu in de linkernavigatiebalk van het webbeheerpaneel van Mango 2.
+
+## Internet {#internet}
+
+Ga links in het webbeheerpaneel naar **INTERNET**.
+
+Deze pagina toont de status van de internetverbinding van je router, de Wi-Fi-status en het aantal verbonden apparaten. Je kunt ook maximaal vier methoden voor internettoegang configureren: Ethernet, Repeater, Tethering en Cellular, afhankelijk van je routermodel. Je kunt de Setup Wizard gebruiken om je te begeleiden bij het instellen van internettoegang.
+
+Raadpleeg [Internet](../../interface_guide/internet.md).
+
+## DNS {#dns}
+
+Ga links in het webbeheerpaneel naar **DNS**.
+
+De DNS-instellingen op je router bepalen hoe domeinnamen naar IP-adressen worden vertaald. Op deze pagina kun je DNS-servers gebruiken die automatisch van upstreamapparaten zijn verkregen of aangepaste servers instellen. Je kunt ook DNS-opties configureren en statische hostregels bewerken.
+
+Raadpleeg [DNS](../../interface_guide/dns_v4.11.md).
 
 ## Wireless {#wireless}
 
-Op de pagina Wireless kun je verschillende Wi-Fi-netwerken configureren, waaronder Main Network, Guest Network en IoT Network. Voor elk type Wi-Fi-netwerk kun je de 5 GHz- en 2.4 GHz-band afzonderlijk configureren. Je kunt elke band inschakelen en basisinstellingen configureren, zoals de Wi-Fi-SSID, beveiligingsmodus en het wachtwoord, en een willekeurige BSSID inschakelen.
+Ga links in het webbeheerpaneel naar **WIRELESS**.
+
+Op de pagina Wireless kun je de Wi-Fi-netwerken van Mango 2 configureren, waaronder Main Network, Guest Network en IoT Network. Elk netwerk ondersteunt de 2.4 GHz- en 5 GHz-band, die je afzonderlijk kunt configureren.
 
 Raadpleeg [Wireless](../../interface_guide/wireless.md) om Wireless in te stellen.
 
 ## Clients {#clients}
+
+Ga links in het webbeheerpaneel naar **CLIENTS**.
 
 De pagina Clients toont informatie over verbonden apparaten. Voor elke client worden de naam, het IP- en MAC-adres, de download- en uploadsnelheid en het totale verkeer weergegeven. Je kunt de client ook blokkeren en andere handelingen uitvoeren.
 
 Raadpleeg [Clients](../../interface_guide/clients.md) om Clients in te stellen.
 
 ## Clouddiensten {#cloud-services}
+
+Ga links in het webbeheerpaneel naar **CLOUD SERVICES**.
 
 === "GL.iNet Account"
 
@@ -127,13 +149,19 @@ Raadpleeg [Clients](../../interface_guide/clients.md) om Clients in te stellen.
 
     GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} biedt een eenvoudige manier om GL.iNet-routers op afstand te openen en beheren.
 
+    Raadpleeg [GoodCloud](../../interface_guide/cloud.md).
+
 === "GoodPAS"
 
-    GoodPAS is een geavanceerde netwerkfunctie voor naadloze externe toegang en apparaatbeheer. GoodPAS is speciaal ontwikkeld voor integratie met GL.iNet-routers en gebruikt het AmneziaWG-protocol met ingebouwde verkeersobfuscatie voor veilige en stabiele verbindingen. Met GoodPAS heb je op afstand toegang tot je thuisnetwerk. Wanneer je thuisrouter als GoodPAS exit node werkt, gebruikt internetverkeer dat via GoodPAS wordt verzonden het openbare WAN-IP-adres van die router.
+    GoodPAS is een geavanceerde netwerkfunctie voor naadloze externe toegang en apparaatbeheer. De ingebouwde GoodPAS-functie op GL.iNet-routers gebruikt het AmneziaWG-protocol met ingebouwde verkeersobfuscatie voor veilige en stabiele verbindingen.
 
-    Raadpleeg [GoodPAS](../../interface_guide/goodpas.md) om GoodPAS in te stellen.
+    GoodPAS brengt veilige verbindingen tot stand tussen een Main Node en een of meer Client Nodes. Hiermee kan Mango 2 als Client Node verbinding maken met een Main Node. Als je een Main Node in je thuisnetwerk instelt, kunnen apparaten die met Mango 2 zijn verbonden op afstand toegang krijgen tot je thuisnetwerk en internetverkeer via dat netwerk routeren.
+
+    Raadpleeg [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
 ## VPN {#vpn}
+
+Ga links in het webbeheerpaneel naar **VPN**.
 
 Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding voor verkeer tussen je apparaat en de VPN-server. Een VPN biedt extra privacy en beveiliging via een VPN-client en geeft je via een VPN-server toegang tot een extern netwerk. Mango 2 ondersteunt OpenVPN en WireGuard.
 
@@ -153,6 +181,8 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
 
 ## Netwerk {#network}
 
+Ga links in het webbeheerpaneel naar **NETWORK**.
+
 === "Multi-WAN"
 
     Multi-WAN is een netwerkfunctie waarmee je op je router meerdere internetverbindingen tegelijk kunt instellen, zoals Cellular, Repeater en Ethernet. Als de huidige internetverbinding uitvalt, schakelt de router automatisch over naar een andere internetverbinding. Dit zorgt voor soepele en ononderbroken internettoegang.
@@ -160,23 +190,17 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
     Raadpleeg [Multi-WAN](../../interface_guide/multi-wan.md) om Multi-WAN in te stellen.
 
 
-=== "Subnet"
+=== "LAN"
 
-    Op deze pagina kun je **Main Network**, **Guest Network**, **IoT Network** en aangepaste **VLAN Networks** centraal configureren en beheren. Je kunt meerdere subnetten maken en beheren om verschillende soorten apparaten of verkeer te isoleren.
+    Op de pagina LAN kun je Main Network, Guest Network, IoT Network en aangepaste VLAN-netwerken centraal configureren en beheren. Je kunt meerdere subnetten maken en beheren om verschillende soorten apparaten of verkeer te isoleren.
 
-    Raadpleeg [Subnet](../../interface_guide/subnet.md) om het subnet in te stellen.
+    Raadpleeg [LAN](../../interface_guide/lan_4.11.md).
 
 === "Ethernet Port"
 
-    Op de pagina Ethernet Port kun je de WAN- en LAN-poorten configureren, de WAN/LAN-interface op Ethernet instellen, de MAC-modus en het MAC-adres voor de WAN-interface opgeven en de onderhandelde snelheid van de netwerkpoort weergeven.
+    Op de pagina Ethernet Port kun je de verbindingsstatus van elke poort bekijken, Ethernet-poortrollen (WAN/LAN) beheren en details zoals het MAC-adres en de onderhandelde snelheid bekijken. Je kunt ook fysieke poorten toewijzen aan subnetten die je hebt gemaakt.
 
     Raadpleeg [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md) om de Ethernet-poort in te stellen.
-
-=== "DNS"
-
-    Op de pagina DNS kun je aangepaste DNS-servers instellen, bescherming tegen DNS-rebindingaanvallen inschakelen, de DNS-instellingen van alle clients overschrijven en toestaan dat aangepaste DNS de VPN-DNS overschrijft. Je kunt DNS-servers gebruiken die automatisch van upstreamapparaten zijn verkregen of handmatig aangepaste DNS-servers opgeven.
-
-    Raadpleeg [DNS](../../interface_guide/dns.md) om DNS in te stellen.
 
 ---
 
@@ -206,11 +230,15 @@ Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding 
 
 ## Flow Control {#flow-control}
 
-Parental Control is bedoeld om je te helpen de apparaten van je kinderen te beheren. Je kunt onder meer de schermtijd beperken en toegang tot bepaalde inhoud blokkeren.
+Ga links in het webbeheerpaneel naar **FLOW CONTROL**.
+
+Met Parental Control kun je de onlineactiviteiten van je kinderen beheren met flexibele schema’s en inhoudsbeperkingen. Je kunt ongepaste apps en websites met één klik blokkeren of zo nodig handmatig domeinen invoeren.
 
 Raadpleeg [Parental Control](../../interface_guide/parental_control_v4.9.md) om ouderlijk toezicht in te stellen.
 
 ## Security {#security}
+
+Ga links in het webbeheerpaneel naar **SECURITY**.
 
 === "Port Forwarding"
 
@@ -231,6 +259,8 @@ Raadpleeg [Parental Control](../../interface_guide/parental_control_v4.9.md) om 
     Raadpleeg [NAT Mode](../../interface_guide/nat_settings.md) om de NAT-instellingen te configureren.
 
 ## Toepassingen {#applications}
+
+Ga links in het webbeheerpaneel naar **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -257,6 +287,8 @@ Raadpleeg [Parental Control](../../interface_guide/parental_control_v4.9.md) om 
     Raadpleeg [Tailscale](../../interface_guide/tailscale.md) om Tailscale in te stellen.
 
 ## Systeem {#system}
+
+Ga links in het webbeheerpaneel naar **SYSTEM**.
 
 === "Overview"
 

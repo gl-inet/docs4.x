@@ -27,7 +27,7 @@ Seleccione los pasos adecuados para el modelo de su dispositivo.
 2. Descargue el archivo de configuración cfg y ajuste el tamaño del búfer.
 
     ```
-    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/4G_5G_2.cfg
+    cd /etc/ && wget https://fw.gl-inet.com/tools/quectel_tool/Qaul_default.cfg
     ```
 
     ```
@@ -37,7 +37,7 @@ Seleccione los pasos adecuados para el modelo de su dispositivo.
 3. Ejecute el siguiente comando para iniciar la captura de registros del módem. Sustituya `/tmp/mountd/disk1_part1` por la ruta de montaje real de su memoria USB.
 
     ```
-    diag_mdlog -u -i -f /etc/4G_5G_2.cfg -o /tmp/mountd/disk1_part1/diag_$(date +%Y%m%d%H%M) &
+    diag_mdlog -u -i -f /etc/Qaul_default.cfg -o /tmp/mountd/disk1_part1/diag_$(date +%Y%m%d%H%M) &
     ```
 
 4. Reinicie el módem. Sustituya `<sim_slot>` por el número de la ranura de la tarjeta SIM activa (`1` o `2`).

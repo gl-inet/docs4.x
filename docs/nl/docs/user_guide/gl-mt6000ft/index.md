@@ -106,15 +106,43 @@ Configureer je Fortify met een van de ondersteunde methoden voor internetverbind
 
 ---
 
-Hieronder vind je een overzicht van de functies in het webbeheerpaneel van Fortify.
+De volgende gedeelten beschrijven elk menu in de linkernavigatiebalk van het webbeheerpaneel van Fortify.
+
+## Internet {#internet}
+
+Ga links in het webbeheerpaneel naar **INTERNET**.
+
+Deze pagina toont de status van de internetverbinding van je router, de Wi-Fi-status en het aantal verbonden apparaten. Je kunt ook maximaal vier methoden voor internettoegang configureren: Ethernet, Repeater, Tethering en Cellular, afhankelijk van je routermodel. Je kunt de Setup Wizard gebruiken om je te begeleiden bij het instellen van internettoegang.
+
+Raadpleeg [Internet](../../interface_guide/internet.md).
+
+## DNS {#dns}
+
+Ga links in het webbeheerpaneel naar **DNS**.
+
+De DNS-instellingen op je router bepalen hoe domeinnamen naar IP-adressen worden vertaald. Op deze pagina kun je DNS-servers gebruiken die automatisch van upstreamapparaten zijn verkregen of aangepaste servers instellen. Je kunt ook DNS-opties configureren en statische hostregels bewerken.
+
+Raadpleeg [DNS](../../interface_guide/dns_v4.11.md).
 
 ## Wireless {#wireless}
+
+Ga links in het webbeheerpaneel naar **WIRELESS**.
 
 Op de pagina Wireless kun je de Wi-Fi-netwerken van Fortify configureren, waaronder Main Network, Guest Network en IoT Network. Elk netwerk ondersteunt zowel de 2.4 GHz- als de 5 GHz-band.
 
 Raadpleeg [Wireless](../../interface_guide/wireless.md) om Wireless in te stellen.
 
+## Mesh {#mesh}
+
+Ga links in het webbeheerpaneel naar **MESH**.
+
+Mesh is een functie op basis van de Wi-Fi EasyMesh™-standaard die de Wi-Fi-dekking in het hele huis uitbreidt en naadloos roamen mogelijk maakt. Als je meerdere GL.iNet-routers hebt, stel je er één in als hoofdrouter en de overige als mesh-nodes voor naadloos Wi-Fi-roamen in huis.
+
+Raadpleeg [Mesh](../../interface_guide/mesh.md).
+
 ## Clients {#clients}
+
+Ga links in het webbeheerpaneel naar **CLIENTS**.
 
 De pagina Clients toont informatie over verbonden apparaten, waaronder de apparaatnaam, het verbindingstype, de IP- en MAC-adressen, de download- en uploadsnelheid en het verkeer. Je kunt een bepaalde client ook met één klik blokkeren en andere handelingen uitvoeren.
 
@@ -122,19 +150,31 @@ Raadpleeg [Clients](../../interface_guide/clients.md) voor meer informatie.
 
 ## Clouddiensten {#cloud-services}
 
+Ga links in het webbeheerpaneel naar **CLOUD SERVICES**.
+
+=== "GL.iNet Account"
+
+    Met GL.iNet Account kun je je apparaten en clouddiensten verbinden en beheren. Je hebt naadloos toegang tot GoodCloud en de glinet App, voor een veilige en verbeterde ervaring. Zo kun je je netwerk altijd en overal eenvoudiger beheren.
+
+    Raadpleeg [GL.iNet Account](../../interface_guide/glinet_account.md).
+
 === "GoodCloud"
 
-    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} biedt een eenvoudige manier om je GL.iNet-routers op afstand te openen en beheren.
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} biedt een eenvoudige manier om GL.iNet-routers op afstand te openen en beheren.
 
-    Raadpleeg [GoodCloud](../../interface_guide/cloud.md) voor meer informatie.
+    Raadpleeg [GoodCloud](../../interface_guide/cloud.md).
 
-=== "AstroWarp"
+=== "GoodPAS"
 
-    AstroWarp is een functie voor naadloze externe netwerken op GL.iNet-routers. De functie gebruikt het AmneziaWG-protocol met ingebouwde verkeersobfuscatie en biedt altijd en overal stabiele en veilige externe toegang.
+    GoodPAS is een geavanceerde netwerkfunctie voor naadloze externe toegang en apparaatbeheer. De ingebouwde GoodPAS-functie op GL.iNet-routers gebruikt het AmneziaWG-protocol met ingebouwde verkeersobfuscatie voor veilige en stabiele verbindingen.
 
-    Raadpleeg [AstroWarp](../../interface_guide/astrowarp.md) voor meer informatie.
+    GoodPAS brengt veilige verbindingen tot stand tussen een Main Node en een of meer Client Nodes. Hiermee kan Fortify als Main Node in je thuisnetwerk werken. Verbonden Client Nodes kunnen op afstand toegang krijgen tot je thuisnetwerk en internetverkeer via dat netwerk routeren.
+
+    Raadpleeg [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
 ## VPN {#vpn}
+
+Ga links in het webbeheerpaneel naar **VPN**.
 
 Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding voor verkeer tussen je apparaat en de VPN-server. Een VPN biedt extra privacy en beveiliging via een VPN-client en geeft je via een VPN-server toegang tot een extern netwerk.
 
@@ -148,6 +188,8 @@ Raadpleeg [WireGuard Server](../../interface_guide/wireguard_server.md) om een W
 
 ## Netwerk {#network}
 
+Ga links in het webbeheerpaneel naar **NETWORK**.
+
 === "Multi-WAN"
 
     Multi-WAN is een netwerkfunctie waarmee je op je router meerdere internetverbindingen tegelijk kunt instellen, zoals Cellular, Repeater en Ethernet. Als de huidige internetverbinding uitvalt, schakelt de router automatisch over naar een andere internetverbinding. Dit zorgt voor soepele en ononderbroken internettoegang.
@@ -156,35 +198,15 @@ Raadpleeg [WireGuard Server](../../interface_guide/wireguard_server.md) om een W
 
 === "LAN"
 
-    Een LAN (Local Area Network) is een netwerk dat computers en apparaten binnen een beperkt geografisch gebied, zoals een huis of kantoor, met elkaar verbindt. Dit is het lokale netwerk waarmee je apparaat verbinding maakt via de hoofd-Wi-Fi of een Ethernet-kabel. De pagina LAN bevat Basic Settings, DHCP Server Settings en Address Reservation.
+    Op de pagina LAN kun je Main Network, Guest Network, IoT Network en aangepaste VLAN-netwerken centraal configureren en beheren. Je kunt meerdere subnetten maken en beheren om verschillende soorten apparaten of verkeer te isoleren.
 
-    Raadpleeg [LAN](../../interface_guide/lan.md) voor meer informatie.
-
-=== "Guest Network"
-
-    Op de pagina Guest Network kun je een speciaal Wi-Fi-netwerk voor bezoekers maken. Dit netwerk is van het primaire netwerk gescheiden en biedt daardoor betere beveiliging en eenvoudige internettoegang. Je kunt een gastsubnet instellen binnen de privé-IPv4-adresbereiken `192.168.0.0/16`, `172.16.0.0/12` of `10.0.0.0/8` en de IP-adressen van de gateway en het subnetmasker opgeven.
-
-    Raadpleeg [Guest Network](../../interface_guide/guest_network.md) voor meer informatie.
-
-=== "IoT Network"
-
-    Op de pagina IoT Network kun je een speciaal Wi-Fi-netwerk voor IoT-apparaten maken. Dit netwerk is van het primaire netwerk gescheiden en biedt daardoor betere compatibiliteit en beveiliging.
-
-    Raadpleeg [IoT Network](../../interface_guide/iot_network.md) voor meer informatie.
-
-<br>
-
-=== "DNS"
-
-    De DNS-instellingen van je router bepalen hoe domeinnamen in IP-adressen worden omgezet. Op deze pagina kun je automatisch verkregen DNS-server(s) van upstream apparaten gebruiken, aangepaste DNS-servers instellen en DNS-prioriteiten configureren.
-
-    Raadpleeg [DNS](../../interface_guide/dns.md) voor meer informatie.
+    Raadpleeg [LAN](../../interface_guide/lan_4.11.md).
 
 === "Ethernet Port"
 
-    Op de pagina Ethernet Port kun je de rollen van Ethernet-poorten (WAN/LAN) beheren en poortgegevens, zoals het MAC-adres en de onderhandelde snelheid, bekijken.
+    Op de pagina Ethernet Port kun je de verbindingsstatus van elke poort bekijken, Ethernet-poortrollen (WAN/LAN) beheren en details zoals het MAC-adres en de onderhandelde snelheid bekijken. Je kunt ook fysieke poorten toewijzen aan subnetten die je hebt gemaakt.
 
-    Raadpleeg [Ethernet Port](../../interface_guide/ethernet_port.md) voor meer informatie.
+    Raadpleeg [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
 
 === "IPv6"
 
@@ -192,13 +214,13 @@ Raadpleeg [WireGuard Server](../../interface_guide/wireguard_server.md) om een W
 
     Raadpleeg [IPV6](../../interface_guide/ipv6.md) voor meer informatie.
 
+<br>
+
 === "IGMP Snooping"
 
     IGMP snooping is een techniek voor netwerkoptimalisatie die in Ethernet-switches wordt gebruikt om multicastverkeer te beheren en regelen.
 
     Raadpleeg [IGMP Snooping](../../interface_guide/igmp_snooping.md) voor meer informatie.
-
-<br>
 
 === "Network Mode"
 
@@ -220,13 +242,13 @@ Raadpleeg [WireGuard Server](../../interface_guide/wireguard_server.md) om een W
 
 ## Flow Control {#flow-control}
 
-=== "DPI Engine"
+Ga links in het webbeheerpaneel naar **FLOW CONTROL**.
 
-    DPI (Deep Packet Inspection) is een kernfunctie voor intelligent netwerkbeheer. DPI omzeilt de beperking van traditionele routers, die alleen bron- of bestemmingsadressen identificeren, analyseert de inhoud van gegevenspakketten grondig en identificeert door vergelijking met een kenmerkenbibliotheek nauwkeurig welke toepassingen en websites gebruikers openen. Hierdoor zijn fijnmazige verkeersclassificatie en -regeling mogelijk.
+=== "Network Quality"
 
-    De DPI-functie van GL.iNet is geïntegreerd met [Netify](https://www.netify.ai/){target="_blank"} en gebruikt een lichte ingebouwde plug-in voor efficiënte implementatie. Dankzij de online bijgewerkte kenmerkendatabase van Netify biedt de functie betrouwbaar beheer, waardoor netwerkregeling nauwkeuriger en efficiënter wordt.
+    Het dashboard Network Quality bewaakt de kwaliteit van je internetverbinding in realtime. Het beoordeelt het reactievermogen, de latentie en de DNS-prestaties en detecteert verbroken verbindingen en pakketverlies. Deze gegevens helpen je netwerkinstabiliteit en verbindingsproblemen te herkennen die alleen met bandbreedtetests mogelijk niet zichtbaar worden.
 
-    Raadpleeg [DPI Engine](../../interface_guide/dpi_engine.md) voor meer informatie.
+    Raadpleeg [Network Quality](../../interface_guide/network_quality.md).
 
 === "Data Statistics"
 
@@ -256,11 +278,25 @@ Raadpleeg [WireGuard Server](../../interface_guide/wireguard_server.md) om een W
 
 === "Parental Control"
 
-    Parental Control is bedoeld om je te helpen de apparaten van je kinderen te beheren. Je kunt onder meer de schermtijd beperken en toegang tot bepaalde inhoud blokkeren.
+    Met Parental Control kun je de onlineactiviteiten van je kinderen beheren met flexibele schema’s en inhoudsbeperkingen. Je kunt ongepaste apps en websites met één klik blokkeren of zo nodig handmatig domeinen invoeren.
 
     Raadpleeg [Parental Control](../../interface_guide/parental_control_v4.9.md) voor meer informatie.
 
 ## Security {#security}
+
+Ga links in het webbeheerpaneel naar **SECURITY**.
+
+=== "Security Scan"
+
+    Security Scan voert een beveiligingscontrole op je router uit. De functie beoordeelt de beveiligingsinstellingen en geeft een beveiligingsscore, risicowaarschuwingen en suggesties voor optimalisatie. Je kunt de configuratie aanpassen op basis van de scanresultaten om de beveiliging van je router te verbeteren.
+
+    Raadpleeg [Security Scan](../../interface_guide/security_scan.md).
+
+=== "ACL"
+
+    Met ACL, een afkorting van Access Control List, kun je regels maken om netwerkverkeer te beheren op basis van verbindingsprotocollen, apparaatadressen en poorten. De regels bepalen of netwerktoegang wordt toegestaan of geblokkeerd. Als meerdere ACL-regels conflicteren, past het systeem de regel met de hoogste prioriteit toe.
+
+    Raadpleeg [ACL](../../interface_guide/acl.md) voor meer informatie.
 
 === "Port forwarding"
 
@@ -268,11 +304,13 @@ Raadpleeg [WireGuard Server](../../interface_guide/wireguard_server.md) om een W
 
     Raadpleeg [Port Forwarding](../../interface_guide/port_forwarding.md) voor meer informatie.
 
-=== "ACL"
+---
 
-    Met ACL, een afkorting van Access Control List, kun je regels maken om netwerkverkeer te beheren op basis van verbindingsprotocollen, apparaatadressen en poorten. De regels bepalen of netwerktoegang wordt toegestaan of geblokkeerd. Als meerdere ACL-regels conflicteren, past het systeem de regel met de hoogste prioriteit toe.
+=== "UPnP"
 
-    Raadpleeg [ACL](../../interface_guide/acl.md) voor meer informatie.
+    Met UPnP (Universal Plug and Play) kunnen compatibele LAN-apparaten en toepassingen automatisch poorttoewijzingen op GL.iNet-routers aanvragen. Deze toewijzingen sturen inkomend WAN-verkeer door naar specifieke LAN-IP-adressen en poorten, zodat externe clients verbinding kunnen maken met lokale diensten zonder handmatig geconfigureerde regels voor port forwarding.
+
+    Raadpleeg [UPnP](../../interface_guide/upnp.md).
 
 === "Admin Access"
 
@@ -291,6 +329,8 @@ Raadpleeg [WireGuard Server](../../interface_guide/wireguard_server.md) om een W
     Raadpleeg [NAT Mode](../../interface_guide/nat_settings.md) voor meer informatie.
 
 ## Toepassingen {#applications}
+
+Ga links in het webbeheerpaneel naar **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -345,6 +385,8 @@ Raadpleeg [WireGuard Server](../../interface_guide/wireguard_server.md) om een W
     Raadpleeg [Tor](../../interface_guide/tor.md) voor meer informatie.
 
 ## Systeem {#system}
+
+Ga links in het webbeheerpaneel naar **SYSTEM**.
 
 === "Overview"
 

@@ -15,6 +15,7 @@ Mesh es una función basada en el estándar Wi-Fi EasyMesh™ que amplía la cob
 ## Modelos compatibles {#supported-models}
 
 ??? "Modelos compatibles"
+    - GL-MT6000 (Fortify)
     - GL-BE9300 (Flint 3)
     - GL-BE3600 (Slate 7)
     - GL-MT6000 (Flint 2)
@@ -34,7 +35,6 @@ Mesh es una función basada en el estándar Wi-Fi EasyMesh™ que amplía la cob
     2. GL-MT5000 (Brume 3) solo puede funcionar como router principal. No tiene Wi-Fi integrado, por lo que los nodos Mesh deben conectarse a él mediante cables Ethernet.
 
 ??? "Modelos no compatibles"
-    - GL-MT6000 (Fortify)
     - GL-MG1300 (Mango 2)
     - GL-E5800 (Mudi 7)
     - GL-X2000 (Spitz Plus)

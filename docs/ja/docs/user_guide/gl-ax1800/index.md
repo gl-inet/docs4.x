@@ -99,7 +99,19 @@ Wi-Fi 情報を確認する際、Wi-Fi 情報を変更した場合は、更新�
 
 ---
 
+以下のセクションでは、FlintのWeb管理パネルの左側ナビゲーションバーにある各メニューを説明します。
+
+## インターネット {#internet}
+
+Web管理パネルの左側で、**INTERNET**に移動します。
+
+このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。Setup Wizardを使用すると、案内に従ってインターネット接続を設定できます。
+
+設定方法は、[Internet](../../interface_guide/internet.md)を参照してください。
+
 ## Wireless {#wireless}
+
+Web管理パネルの左側で、**WIRELESS**に移動します。
 
 Wireless ページでは、5 GHz と 2.4 GHz の Wi-Fi ネットワークの設定を行えます。Wi-Fi の有効化、送信出力（TX power）の設定、Wi-Fi 名（SSID）の指定、ランダム化 BSSID の有効化、Wi-Fi セキュリティモードとパスワードの選択、SSID の表示設定、Wi-Fi モード、帯域幅、チャンネルの選択が含まれます。
 
@@ -107,11 +119,15 @@ Wireless の設定については、[Wireless](../../interface_guide/wireless_v4
 
 ## Clients {#clients}
 
+Web管理パネルの左側で、**CLIENTS**に移動します。
+
 Clients ページには、接続中のデバイス情報が表示されます。各クライアントについて、名前、IP アドレス、MAC アドレス、ダウンロード/アップロード速度、総トラフィックが表示され、クライアントのブロックやその他の操作も行えます。
 
 Clients の設定については、[Clients](../../interface_guide/clients.md)を参照してください。
 
 ## クラウドサービス {#cloud-services}
+
+Web管理パネルの左側で、**CLOUD SERVICES**に移動します。
 
 === "GoodCloud"
 
@@ -126,6 +142,8 @@ Clients の設定については、[Clients](../../interface_guide/clients.md)�
     AstroWarp の設定については、[AstroWarp](../../interface_guide/astrowarp.md)を参照してください。
 
 ## VPN {#vpn}
+
+Web管理パネルの左側で、**VPN**に移動します。
 
 VPN（仮想プライベートネットワーク）は、デバイスと VPN サーバー間に安全で暗号化された通信を作成します。プライバシーとセキュリティを強化し（VPN クライアント）、リモートネットワークへのアクセス（VPN サーバー）も可能にします。Flint は OpenVPN と WireGuard に対応しています。
 
@@ -144,6 +162,8 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
     * [WireGuard サーバーの設定方法](../../interface_guide/wireguard_server.md)
 
 ## ネットワーク {#network}
+
+Web管理パネルの左側で、**NETWORK**に移動します。
 
 === "Multi-WAN"
 
@@ -205,11 +225,15 @@ VPN（仮想プライベートネットワーク）は、デバイスと VPN サ
 
 ## フロー制御 {#flow-control}
 
+Web管理パネルの左側で、**FLOW CONTROL**に移動します。
+
 Parental Controlは、子どものデバイスを管理および制御するための機能です。画面の使用時間を制限し、特定のコンテンツへのアクセスを制限できます。
 
 Parental Controlの設定については、[Parental Control](../../interface_guide/parental_control.md)を参照してください。
 
 ## セキュリティ {#security}
+
+Web管理パネルの左側で、**SECURITY**に移動します。
 
 === "Port Forwarding"
 
@@ -234,6 +258,8 @@ Parental Controlの設定については、[Parental Control](../../interface_gu
     NAT設定については、[NAT Mode](../../interface_guide/nat_settings.md)を参照してください。
 
 ## アプリケーション {#applications}
+
+Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
 === "Plug-ins"
 
@@ -280,6 +306,8 @@ Parental Controlの設定については、[Parental Control](../../interface_gu
     * [Tor の設定方法](../../interface_guide/tor.md)
 
 ## システム {#system}
+
+Web管理パネルの左側で、**SYSTEM**に移動します。
 
 === "Overview"
 

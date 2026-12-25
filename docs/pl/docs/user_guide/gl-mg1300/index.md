@@ -101,21 +101,43 @@ Skonfiguruj Mango 2 za pomocą jednej z obsługiwanych metod połączenia z Inte
 
 ---
 
-Poniżej przedstawiono funkcje panelu administracyjnego Mango 2.
+Poniższe sekcje opisują poszczególne menu na lewym pasku nawigacyjnym panelu administracyjnego routera Mango 2.
+
+## Internet {#internet}
+
+Po lewej stronie panelu administracyjnego przejdź do **INTERNET**.
+
+Ta strona wyświetla stan połączenia routera z Internetem, stan Wi-Fi oraz liczbę podłączonych urządzeń. W zależności od modelu routera pozwala również skonfigurować maksymalnie cztery metody dostępu do Internetu: Ethernet, Repeater, Tethering i Cellular. Kreator Setup Wizard prowadzi przez konfigurację dostępu do Internetu.
+
+Instrukcje konfiguracji znajdziesz w artykule [Internet](../../interface_guide/internet.md).
+
+## DNS {#dns}
+
+Po lewej stronie panelu administracyjnego przejdź do **DNS**.
+
+Ustawienia DNS routera określają sposób tłumaczenia nazw domen na adresy IP. Na tej stronie możesz używać serwerów DNS pobranych automatycznie z urządzeń nadrzędnych lub ustawić własne. Możesz również konfigurować opcje DNS i edytować statyczne reguły hostów.
+
+Instrukcje konfiguracji znajdziesz w artykule [DNS](../../interface_guide/dns_v4.11.md).
 
 ## Wireless {#wireless}
 
-Strona Wireless umożliwia konfigurację sieci Main Network, Guest Network i IoT Network. Dla każdego typu sieci Wi-Fi można niezależnie skonfigurować pasma 5 GHz i 2,4 GHz. Można też włączyć i określić podstawowe ustawienia każdego pasma, takie jak SSID Wi-Fi, tryb zabezpieczeń, hasło i losowy BSSID.
+Po lewej stronie panelu administracyjnego przejdź do **WIRELESS**.
+
+Strona Wireless umożliwia konfigurację sieci Wi-Fi routera Mango 2, w tym Main Network, Guest Network i IoT Network. Każda sieć obsługuje pasma 2.4 GHz i 5 GHz, które można konfigurować osobno.
 
 Zapoznaj się z poradnikiem [Wireless](../../interface_guide/wireless.md).
 
 ## Clients {#clients}
+
+Po lewej stronie panelu administracyjnego przejdź do **CLIENTS**.
 
 Strona Clients wyświetla informacje o podłączonych urządzeniach. Dla każdego klienta pokazuje nazwę, adresy IP i MAC, prędkości pobierania i wysyłania, całkowity transfer oraz umożliwia zablokowanie klienta lub wykonanie innych działań.
 
 Zapoznaj się z poradnikiem [Clients](../../interface_guide/clients.md).
 
 ## Usługi chmurowe {#cloud-services}
+
+Po lewej stronie panelu administracyjnego przejdź do **CLOUD SERVICES**.
 
 === "GL.iNet Account"
 
@@ -127,13 +149,19 @@ Zapoznaj się z poradnikiem [Clients](../../interface_guide/clients.md).
 
     GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} umożliwia łatwy zdalny dostęp do routerów GL.iNet i zarządzanie nimi.
 
+    Instrukcje konfiguracji znajdziesz w artykule [GoodCloud](../../interface_guide/cloud.md).
+
 === "GoodPAS"
 
-    GoodPAS to zaawansowana funkcja sieciowa zapewniająca płynny zdalny dostęp i zarządzanie urządzeniami. Rozwiązanie zaprojektowano specjalnie do integracji z routerami GL.iNet i wykorzystuje ono protokół AmneziaWG z wbudowanym maskowaniem ruchu, aby zapewnić bezpieczne i stabilne połączenia. GoodPAS umożliwia zdalny dostęp do sieci domowej. Gdy router domowy pełni funkcję węzła wyjściowego GoodPAS, ruch internetowy wysyłany przez GoodPAS korzysta z publicznego adresu IP WAN tego routera.
+    GoodPAS to zaawansowana funkcja sieciowa zaprojektowana z myślą o płynnym zdalnym dostępie i zarządzaniu urządzeniami. Funkcja GoodPAS wbudowana w routery GL.iNet korzysta z protokołu AmneziaWG z wbudowanym zaciemnianiem ruchu, aby zapewnić bezpieczne i stabilne połączenia.
 
-    Instrukcje konfiguracji zawiera strona [GoodPAS](../../interface_guide/goodpas.md).
+    GoodPAS ustanawia bezpieczne połączenia między Main Node a co najmniej jednym Client Node. Router Mango 2 może działać jako Client Node i łączyć się z Main Node. Po skonfigurowaniu Main Node w sieci domowej urządzenia podłączone do routera Mango 2 mogą uzyskiwać zdalny dostęp do tej sieci i kierować przez nią ruch internetowy.
+
+    Instrukcje konfiguracji znajdziesz w artykule [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
 ## VPN {#vpn}
+
+Po lewej stronie panelu administracyjnego przejdź do **VPN**.
 
 VPN (wirtualna sieć prywatna) tworzy bezpieczne, szyfrowane połączenie między urządzeniem a serwerem VPN. Zapewnia dodatkową warstwę prywatności i bezpieczeństwa (klient VPN) oraz umożliwia dostęp do sieci zdalnej (serwer VPN). Mango 2 obsługuje OpenVPN i WireGuard.
 
@@ -153,29 +181,25 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczne, szyfrowane połączenie międz
 
 ## Sieć {#network}
 
+Po lewej stronie panelu administracyjnego przejdź do **NETWORK**.
+
 === "Multi-WAN"
 
     Multi-WAN to funkcja sieciowa, która umożliwia skonfigurowanie routera z wieloma połączeniami internetowymi (np. cellular, repeater i ethernet) jednocześnie. Jeśli bieżące połączenie internetowe przestanie działać, router automatycznie przełączy się na inne połączenie internetowe. Zapewnia to płynny i nieprzerwany dostęp do Internetu.
 
     Zapoznaj się z poradnikiem [Multi-WAN](../../interface_guide/multi-wan.md).
 
-=== "Subnet"
+=== "LAN"
 
     Ta strona umożliwia centralną konfigurację i zarządzanie sieciami **Main Network**, **Guest Network**, **IoT Network** oraz niestandardowymi **VLAN Networks**. Możesz tworzyć wiele podsieci i zarządzać nimi, aby izolować różne typy urządzeń lub ruchu.
 
-    Instrukcje konfiguracji zawiera strona [Subnet](../../interface_guide/subnet.md).
+    Instrukcje konfiguracji zawiera strona [LAN](../../interface_guide/lan_4.11.md).
 
 === "Ethernet Port"
 
-    Strona Ethernet Port umożliwia konfigurację portów WAN i LAN, ustawienie interfejsu WAN/LAN jako Ethernet, określenie trybu MAC i adresu MAC dla interfejsu WAN oraz wyświetlenie wynegocjowanej prędkości portu sieciowego.
+    Strona Ethernet Port umożliwia sprawdzanie stanu połączenia każdego portu, zarządzanie rolami portów Ethernet (WAN/LAN) oraz wyświetlanie szczegółów, takich jak adres MAC i wynegocjowana prędkość. Możesz również przypisywać porty fizyczne do dowolnych utworzonych podsieci.
 
     Zapoznaj się z poradnikiem [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
-
-=== "DNS"
-
-    Strona DNS umożliwia ustawienie niestandardowych serwerów DNS, włączenie ochrony przed atakami DNS rebinding, nadpisanie ustawień DNS wszystkich klientów oraz zezwolenie niestandardowym serwerom DNS na zastąpienie DNS VPN. Możesz korzystać z serwerów DNS automatycznie uzyskanych z urządzeń nadrzędnych lub ręcznie wskazać niestandardowe serwery DNS.
-
-    Zapoznaj się z poradnikiem [DNS](../../interface_guide/dns.md).
 
 ---
 
@@ -205,11 +229,15 @@ VPN (wirtualna sieć prywatna) tworzy bezpieczne, szyfrowane połączenie międz
 
 ## Kontrola przepływu {#flow-control}
 
-Parental Control pomaga zarządzać urządzeniami dzieci i kontrolować ich użycie. Obejmuje to ograniczanie czasu korzystania z ekranu oraz blokowanie dostępu do określonych treści.
+Po lewej stronie panelu administracyjnego przejdź do **FLOW CONTROL**.
+
+Parental Control umożliwia zarządzanie aktywnością dzieci w Internecie za pomocą elastycznych harmonogramów i ograniczeń treści. Możesz jednym kliknięciem blokować nieodpowiednie aplikacje i witryny lub w razie potrzeby ręcznie wprowadzać domeny.
 
 Aby skonfigurować kontrolę rodzicielską, zapoznaj się z sekcją [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Bezpieczeństwo {#security}
+
+Po lewej stronie panelu administracyjnego przejdź do **SECURITY**.
 
 === "Port Forwarding"
 
@@ -230,6 +258,8 @@ Aby skonfigurować kontrolę rodzicielską, zapoznaj się z sekcją [Parental Co
     Zapoznaj się z poradnikiem [NAT Settings](../../interface_guide/nat_settings.md).
 
 ## Aplikacje {#applications}
+
+Po lewej stronie panelu administracyjnego przejdź do **APPLICATIONS**.
 
 === "Plug-ins"
 
@@ -256,6 +286,8 @@ Aby skonfigurować kontrolę rodzicielską, zapoznaj się z sekcją [Parental Co
     Zapoznaj się z poradnikiem [Tailscale](../../interface_guide/tailscale.md).
 
 ## System {#system}
+
+Po lewej stronie panelu administracyjnego przejdź do **SYSTEM**.
 
 === "Overview"
 

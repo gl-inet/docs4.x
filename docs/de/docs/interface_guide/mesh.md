@@ -15,6 +15,7 @@ Sie wissen nicht, welchen Modus Sie wählen sollen? Weitere Informationen finden
 ## Unterstützte Modelle {#supported-models}
 
 ??? "Unterstützte Modelle"
+    - GL-MT6000 (Fortify)
     - GL-BE9300 (Flint 3)
     - GL-BE3600 (Slate 7)
     - GL-MT6000 (Flint 2)
@@ -34,7 +35,6 @@ Sie wissen nicht, welchen Modus Sie wählen sollen? Weitere Informationen finden
     2. GL-MT5000 (Brume 3) kann nur als Hauptrouter dienen. Er verfügt nicht über integriertes WLAN, daher müssen Mesh-Knoten über Ethernet-Kabel mit ihm verbunden werden.
 
 ??? "Nicht unterstützte Modelle"
-    - GL-MT6000 (Fortify)
     - GL-MG1300 (Mango 2)
     - GL-E5800 (Mudi 7)
     - GL-X2000 (Spitz Plus)

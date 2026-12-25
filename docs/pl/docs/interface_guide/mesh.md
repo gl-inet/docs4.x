@@ -15,6 +15,7 @@ Nie wiesz, który tryb wybrać? Zobacz [Porównanie trybów Mesh, Extender i Acc
 ## Obsługiwane modele {#supported-models}
 
 ??? "Obsługiwane modele"
+    - GL-MT6000 (Fortify)
     - GL-BE9300 (Flint 3)
     - GL-BE3600 (Slate 7)
     - GL-MT6000 (Flint 2)
@@ -34,7 +35,6 @@ Nie wiesz, który tryb wybrać? Zobacz [Porównanie trybów Mesh, Extender i Acc
     2. GL-MT5000 (Brume 3) może pełnić wyłącznie funkcję routera głównego. Nie ma wbudowanego Wi-Fi, więc węzły Mesh muszą być połączone z nim kablami Ethernet.
 
 ??? "Nieobsługiwane modele"
-    - GL-MT6000 (Fortify)
     - GL-MG1300 (Mango 2)
     - GL-E5800 (Mudi 7)
     - GL-X2000 (Spitz Plus)

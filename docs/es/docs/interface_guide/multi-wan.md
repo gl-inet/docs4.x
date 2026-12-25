@@ -73,7 +73,13 @@ Failover es el modo predeterminado cuando existen varias conexiones WAN. Si fall
 
 ![multi-wan failover](https://static.gl-inet.com/docs/router/en/4/interface_guide/multi-wan/failover.png){class="glboxshadow"}
 
-Puede establecer la prioridad de cada interfaz. Si falla la interfaz en uso, el router cambia a la siguiente interfaz disponible con la prioridad más alta. Cuando se restablece una conexión con mayor prioridad, el router vuelve automáticamente a ella.
+Puede establecer la prioridad de cada interfaz. Si falla la interfaz activa, el router envía las conexiones nuevas a través de la siguiente interfaz disponible con la prioridad más alta. Cuando vuelve a estar disponible una interfaz con mayor prioridad, las conexiones nuevas utilizan esa interfaz.
+
+Por ejemplo, si **WAN 1** es la interfaz de mayor prioridad y **WAN 2** es la de respaldo:
+
+1. Si falla WAN 1, las conexiones nuevas utilizan WAN 2.
+2. Cuando WAN 1 vuelve a estar disponible, las conexiones nuevas utilizan WAN 1.
+3. Las conexiones que ya se habían establecido a través de WAN 2 permanecen en WAN 2 hasta que finalizan. No se trasladan a WAN 1, ya que hacerlo interrumpiría esas conexiones.
 
 ### Load Balance {#load-balance}
 

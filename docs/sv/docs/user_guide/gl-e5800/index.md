@@ -60,7 +60,7 @@ Håll Power-knappen intryckt i **3 sekunder** eller anslut en nätadapter.
 
 Rulla eller svep i sidled för att se pekskärmens olika vyer. Följ anvisningarna på skärmen för att konfigurera grundläggande inställningar, däribland **screen passcode**, **admin password**, **Wi-Fi name**, **Wi-Fi password** och **frequency bands**.
 
-!!! Tip
+!!! Tips
 
     1. Standardlösenordet för administratören är de sista 9 tecknen i enhetens S/N följt av tecknet #. Du kan använda standardlösenordet eller ange ett eget.
 
@@ -73,13 +73,6 @@ Rulla eller svep i sidled för att se pekskärmens olika vyer. Följ anvisningar
 ![booting](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/booting.png){width="200"}
 
 <figcaption>Startar</figcaption>
-</figure>
-
-<figure markdown="1">
-
-![language](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/language.png){width="200"}
-
-<figcaption>Välj språk</figcaption>
 </figure>
 
 <figure markdown="1">

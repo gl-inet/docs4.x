@@ -60,7 +60,7 @@ Press and hold the Power button for **3 seconds**, or plug in a power adapter.
 
 Scroll or swipe horizontally to explore the touchscreen displays. Follow the on-screen prompts to set your **screen passcode**, **admin password**, and **Wi-Fi details**.
 
-!!! Tip
+!!! Tips
 
     1. The default admin password is the last 9 characters of the device's S/N, followed by a # character. You may use the default password or set a custom one.
 
@@ -73,13 +73,6 @@ Scroll or swipe horizontally to explore the touchscreen displays. Follow the on-
 ![booting](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/booting.png){width="200"}
 
 <figcaption>Starting up</figcaption>
-</figure>
-
-<figure markdown="1">
-
-![language](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/language.png){width="200"}
-
-<figcaption>Select your language</figcaption>
 </figure>
 
 <figure markdown="1">

@@ -4,7 +4,7 @@
 
 ## Panoramica del prodotto {#product-overview}
 
-Mudi V2 (GL-E750V2) e un router da viaggio 4G LTE portatile compatibile con operatori globali. E completamente open source su OpenWrt e sullo SDK 4.0 di GL.iNet, offrendo ampie possibilità di personalizzazione e numerose funzioni. Mudi V2 supporta velocità Wi-Fi di 300 Mbps (2,4 GHz) e 433 Mbps (5 GHz), una scheda MicroSD fino a 1 TB e integra una batteria da 7000 mAh. Supporta inoltre il multi-WAN, con failover e load balance, per garantire una connessione fluida a tutti i tuoi dispositivi.
+Mudi V2 (GL-E750V2) è un router da viaggio 4G LTE portatile compatibile con operatori globali. E completamente open source su OpenWrt e sullo SDK 4.0 di GL.iNet, offrendo ampie possibilità di personalizzazione e numerose funzioni. Mudi V2 supporta velocità Wi-Fi di 300 Mbps (2,4 GHz) e 433 Mbps (5 GHz), una scheda MicroSD fino a 1 TB e integra una batteria da 7000 mAh. Supporta inoltre il multi-WAN, con failover e load balance, per garantire una connessione fluida a tutti i tuoi dispositivi.
 
 ![gl-e750v2 interface](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/hardware_info/e750_interface.jpg){class="glboxshadow"}
 
@@ -26,13 +26,12 @@ Per attivare o disattivare la Standby Mode, premi il pulsante di accensione per 
 
 ## Contenuto della confezione {#package-contents}
 
-![gl-e750v2 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/first_time_setup/e750v2_unboxing.jpg){class="glboxshadow"}
+![gl-e750v2 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/first_time_setup/e750v2_unboxing.png){class="glboxshadow"}
 
 - 1 x Router portatile 4G LTE Mudi V2 (GL-E750V2)
 - 1 x Alimentatore
 - 4 x Convertitori (spine US, EU, UK e AU)
 - 1 x Manuale utente
-- 1 x Scheda di garanzia
 - 1 x Cavo Ethernet
 - 1 x Replicatore di porta USB-C
 - 1 x Cavo USB-C to USB-C
@@ -48,34 +47,29 @@ Guarda questo video oppure segui i passaggi riportati di seguito per configurare
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/4FzEgmYyy7k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-### 1. Inserisci una scheda SIM {#1-insert-a-sim-card}
+1. Rimuovi il coperchio posteriore.
 
-Inserisci una scheda SIM e, facoltativamente, una scheda MicroSD in Mudi V2.
+    Usa la tacca sul retro di Mudi V2 come punto di leva per aprire il piccolo coperchio posteriore. Quando il coperchio si solleva leggermente, con un angolo di circa 25–30 gradi, tiralo verso l'alto per aprirlo.
 
-Nota: se usi una scheda SIM, devi inserirla nel dispositivo prima di accenderlo.
+2. Inserisci una scheda SIM nello slot come indicato dal simbolo vicino all'angolo.
 
-1. Gira Mudi V2 sul lato posteriore.
-2. Inserisci un dito nel foro vicino al bordo del coperchio.
-3. Fai scorrere lungo il bordo.
-4. Quando il coperchio si solleva leggermente, da circa 25 a 30 gradi, tiralo verso l'alto per aprirlo.
-5. Inserisci la scheda nello slot come indicato dal simbolo vicino all'angolo.
-6. Premi il coperchio verso il basso per richiuderlo.
+3. Rimetti il coperchio posteriore al suo posto.
 
-### 2. Accensione {#2-power-on}
+4. Premi il pulsante di accensione per accendere Mudi V2.
 
-Premi il pulsante di accensione per accendere il dispositivo.
+    ![gl-e750v2 poweron](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_power-on.png){class="glboxshadow"}
 
-![gl-e750v2 poweron](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_power-on.png){class="glboxshadow"}
+**Suggerimenti**:
 
-Quando Mudi V2 e spento, puoi comunque controllare lo stato della batteria premendo il pulsante di accensione. Lo schermo OLED mostrera lo stato della batteria quando premi il pulsante.
+- Inserisci una scheda SIM e, facoltativamente, una scheda MicroSD in Mudi V2 prima di accenderlo.
 
-![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_battery.png){class="glboxshadow"}
+- Quando Mudi V2 è spento, puoi comunque controllare lo stato della batteria premendo una volta il pulsante di accensione. Lo schermo OLED mostrerà lo stato della batteria.
 
-Assicurati di usare un alimentatore standard da 5V/2A. In caso contrario, il dispositivo potrebbe non funzionare correttamente.
+    ![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_battery.png){class="glboxshadow"}
 
-![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_charge.png){class="glboxshadow"}
+- Per caricare il dispositivo, usa un alimentatore standard da 5V/2A. In caso contrario, il dispositivo potrebbe non funzionare correttamente.
 
----
+    ![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_charge.png){class="glboxshadow"}
 
 ## INTERNET {#internet}
 
@@ -93,7 +87,7 @@ Collega il router a un modem attivo o a un dispositivo di rete attivo tramite un
 
 ### Repeater {#repeater}
 
-Configura il router come repeater per estendere la copertura Wi-Fi di una rete Wi-Fi esistente. Come repeater, riceve e ritrasmette i segnali wireless all'interno del proprio raggio d'azione, estendendone così la copertura. Questo metodo e utile quando un solo router non riesce a coprire l'intera area di utilizzo.
+Configura il router come repeater per estendere la copertura Wi-Fi di una rete Wi-Fi esistente. Come repeater, riceve e ritrasmette i segnali wireless all'interno del proprio raggio d'azione, estendendone così la copertura. Questo metodo è utile quando un solo router non riesce a coprire l'intera area di utilizzo.
 
 [Fai clic qui per scoprire come collegarti a Internet tramite una rete Wi-Fi esistente](../../interface_guide/internet_repeater.md)
 
@@ -109,7 +103,7 @@ Collega la porta USB del router a uno smartphone con dati mobili attivi tramite 
 
 ### Cellular {#cellular}
 
-Rimuovi il coperchio posteriore di Mudi V2 e inserisci una scheda SIM nello slot per collegarti a Internet. Questo metodo e utile per condividere l'accesso a Internet di una singola scheda SIM con tutti i dispositivi collegati.
+Rimuovi il coperchio posteriore di Mudi V2 e inserisci una scheda SIM nello slot per collegarti a Internet. Questo metodo è utile per condividere l'accesso a Internet di una singola scheda SIM con tutti i dispositivi collegati.
 
 [Fai clic qui per scoprire come collegarti a Internet tramite rete cellulare](../../interface_guide/internet_cellular.md)
 

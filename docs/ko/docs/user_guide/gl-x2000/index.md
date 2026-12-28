@@ -83,9 +83,7 @@ Wi-Fi 또는 이더넷을 사용하여 컴퓨터, 노트북, 스마트폰 등의
 
     라우터에 SIM 카드를 삽입했다면 인터넷에 자동으로 연결될 것으로 예상됩니다. 이 경우 **Cellular** 섹션에 SIM 카드의 이동통신사 이름과 녹색 점이 표시될 것으로 예상됩니다.
 
-    표시되지 않으면 라우터의 전원을 끄고 SIM 카드를 다시 삽입한 다음 전원을 켜세요.
-
-    자세한 내용은 [셀룰러를 통해 인터넷에 연결](../../interface_guide/internet_cellular.md#setup-for-dual-sim-models)을 참조하세요.
+    표시되지 않으면 라우터의 전원을 끄고 SIM 카드를 다시 삽입한 다음 전원을 켜세요. 자세한 내용은 [셀룰러를 통해 인터넷에 연결](../../interface_guide/internet_cellular.md#setup-for-dual-sim-models) 문서를 참조하세요.
 
     **참고:** Spitz Plus의 eSIM 기능은 펌웨어 v4.7 이상에서 사용할 수 있습니다. GL.iNet 라우터에서 물리형 eSIM 카드를 사용하는 방법은 [여기](../../tutorials/how_to_use_esim_physical_card_with_glinet_routers.md)를 참조하세요.
 
@@ -97,9 +95,7 @@ Wi-Fi 또는 이더넷을 사용하여 컴퓨터, 노트북, 스마트폰 등의
 
     이더넷 케이블로 Spitz Plus의 WAN 포트를 업스트림 장치(예: 모뎀)에 연결하세요.
 
-    인터넷에 연결되면 **INTERNET** 페이지의 **Ethernet** 섹션에 녹색 점이 표시됩니다.
-
-    자세한 내용은 [이더넷 케이블을 통해 인터넷에 연결](../../interface_guide/internet_ethernet.md)을 참조하세요.
+    인터넷에 연결되면 **INTERNET** 페이지의 **Ethernet** 섹션에 녹색 점이 표시됩니다. 자세한 내용은 [이더넷 케이블을 통해 인터넷에 연결](../../interface_guide/internet_ethernet.md) 문서를 참조하세요.
 
 === "리피터"
 
@@ -109,9 +105,7 @@ Wi-Fi 또는 이더넷을 사용하여 컴퓨터, 노트북, 스마트폰 등의
     2. 사용 가능한 네트워크에서 Wi-Fi 네트워크를 선택하세요.
     3. 비밀번호를 입력한 다음 **Apply**를 클릭하세요.
 
-    인터넷에 연결되면 **INTERNET** 페이지의 **Repeater** 섹션에 녹색 점이 표시됩니다.
-
-    자세한 내용은 [기존 Wi-Fi 네트워크를 통해 인터넷에 연결](../../interface_guide/internet_repeater.md)을 참조하세요.
+    인터넷에 연결되면 **INTERNET** 페이지의 **Repeater** 섹션에 녹색 점이 표시됩니다. 자세한 내용은 [기존 Wi-Fi 네트워크를 통해 인터넷에 연결](../../interface_guide/internet_repeater.md) 문서를 참조하세요.
 
 === "테더링"
 
@@ -121,9 +115,7 @@ Wi-Fi 또는 이더넷을 사용하여 컴퓨터, 노트북, 스마트폰 등의
     2. 모바일 장치에서 **Settings**로 이동하여 **USB Tethering**을 활성화하세요.
     3. 웹 관리 패널의 **INTERNET** 화면에서 **Tethering** 섹션의 **Connect**를 클릭하세요.
 
-    인터넷에 연결되면 **INTERNET** 페이지의 **Tethering** 섹션에 녹색 점이 표시됩니다.
-
-    자세한 내용은 [USB 테더링을 통해 인터넷에 연결](../../interface_guide/internet_tethering.md)을 참조하세요.
+    인터넷에 연결되면 **INTERNET** 페이지의 **Tethering** 섹션에 녹색 점이 표시됩니다. 자세한 내용은 [USB 테더링을 통해 인터넷에 연결](../../interface_guide/internet_tethering.md) 문서를 참조하세요.
 
 ---
 
@@ -143,7 +135,7 @@ Wi-Fi 또는 이더넷을 사용하여 컴퓨터, 노트북, 스마트폰 등의
 
 **Wireless** 페이지에서는 5GHz 및 2.4GHz Wi-Fi 네트워크의 활성화/비활성화, 송신 전력 설정, Wi-Fi 이름(SSID) 지정, 무작위 BSSID 활성화/비활성화, Wi-Fi 보안 모드 선택, Wi-Fi 비밀번호 설정, SSID 표시 여부, Wi-Fi 모드, 대역폭 및 채널을 구성할 수 있습니다.
 
-설정 방법은 [무선](../../interface_guide/wireless_v4.8.md)을 참조하세요.
+자세한 내용은 [무선](../../interface_guide/wireless_v4.8.md) 문서를 참조하세요.
 
 ## 클라이언트 {#clients}
 
@@ -151,7 +143,7 @@ Wi-Fi 또는 이더넷을 사용하여 컴퓨터, 노트북, 스마트폰 등의
 
 **Clients** 페이지에는 연결된 장치 정보가 표시됩니다. 장치 이름, 연결 유형(이더넷 또는 Wi-Fi), IP 및 MAC 주소, 다운로드 및 업로드 속도, 전체 트래픽을 확인하고 IP 예약, 클라이언트 차단 등의 작업을 수행할 수 있습니다.
 
-설정 방법은 [클라이언트](../../interface_guide/clients.md)를 참조하세요.
+자세한 내용은 [클라이언트](../../interface_guide/clients.md) 문서를 참조하세요.
 
 ## 클라우드 서비스 {#cloud-services}
 
@@ -159,15 +151,11 @@ Wi-Fi 또는 이더넷을 사용하여 컴퓨터, 노트북, 스마트폰 등의
 
 === "GoodCloud"
 
-    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"}는 GL.iNet 라우터에 원격으로 액세스하고 관리하는 쉽고 간편한 방법을 제공합니다.
-
-    설정 방법은 [GoodCloud](../../interface_guide/cloud.md)를 참조하세요.
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"}는 GL.iNet 라우터에 원격으로 액세스하고 관리하는 쉽고 간편한 방법을 제공합니다. 자세한 내용은 [GoodCloud](../../interface_guide/cloud.md) 문서를 참조하세요.
 
 === "AstroWarp"
 
-    AstroWarp는 원활한 원격 네트워킹과 원격 장치 관리를 제공하도록 설계된 고급 네트워킹 플랫폼입니다. GL.iNet 라우터 통합을 위해 제작되었으며 전체 네트워크에서 포괄적인 장치 관리를 지원하고 상위 및 하위 장치를 모두 제어할 수 있습니다. 네트워크 전체 관리와 향후 하드웨어 수준 제어 지원을 중심으로 장치를 관리하고 안전하고 안정적인 네트워크를 유지하기 위한 더욱 강력하고 신뢰할 수 있는 솔루션을 제공합니다.
-
-    설정 방법은 [AstroWarp](../../interface_guide/astrowarp.md)를 참조하세요.
+    AstroWarp는 원활한 원격 네트워킹과 원격 장치 관리를 제공하도록 설계된 고급 네트워킹 플랫폼입니다. GL.iNet 라우터 통합을 위해 제작되었으며 전체 네트워크에서 포괄적인 장치 관리를 지원하고 상위 및 하위 장치를 모두 제어할 수 있습니다. 네트워크 전체 관리와 향후 하드웨어 수준 제어 지원을 중심으로 장치를 관리하고 안전하고 안정적인 네트워크를 유지하기 위한 더욱 강력하고 신뢰할 수 있는 솔루션을 제공합니다. 자세한 내용은 [AstroWarp](../../interface_guide/astrowarp.md) 문서를 참조하세요.
 
     **참고:** AstroWarp를 사용하려면 Spitz Plus를 펌웨어 v4.8 이상으로 업그레이드하세요.
 
@@ -175,21 +163,33 @@ Wi-Fi 또는 이더넷을 사용하여 컴퓨터, 노트북, 스마트폰 등의
 
 웹 관리 패널 왼쪽에서 **VPN** 메뉴로 이동하세요.
 
-VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화된 트래픽을 생성합니다. VPN 클라이언트는 개인정보 보호와 보안을 추가로 제공하고, VPN 서버는 원격 네트워크에 액세스할 수 있게 합니다. Spitz Plus는 OpenVPN과 WireGuard를 지원합니다.
+VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전한 암호화 터널을 생성합니다. VPN 클라이언트의 개인정보 보호와 보안을 강화하고 VPN 서버 측의 원격 네트워크에 액세스할 수 있도록 합니다.
 
-=== "OpenVPN"
+OpenVPN은 가상 사설망 기술을 사용하여 안전한 사이트 간 연결(site-to-site) 또는 지점 간 연결(point-to-point)을 설정하는 오픈 소스 VPN 프로토콜입니다.
 
-    Spitz Plus 및 다른 GL.iNet 라우터는 강력한 보안을 제공하는 OpenVPN 프로토콜을 지원합니다. OpenVPN을 설정하려면 다음 튜토리얼을 따르세요.
+WireGuard®는 최신 암호화 기술을 사용하는 간단하고 빠른 현대적인 VPN입니다. IPSec보다 빠르고 간단하며 가볍고 유용하면서도 복잡한 설정의 부담을 줄이는 것을 목표로 합니다.
 
-    * [OpenVPN 클라이언트 설정 방법](../../interface_guide/openvpn_client.md)
-    * [OpenVPN 서버 설정 방법](../../interface_guide/openvpn_server.md)
+아래 탭을 클릭하여 GL.iNet 라우터의 VPN 기능을 확인하세요.
 
-=== "WireGuard"
+=== "VPN Dashboard"
 
-    Spitz Plus 및 다른 GL.iNet 라우터는 뛰어난 속도와 편의성을 제공하는 WireGuard 프로토콜을 지원합니다. WireGuard를 설정하려면 다음 튜토리얼을 따르세요.
+    VPN Dashboard에는 라우팅 규칙, 연결된 서버, 트래픽 통계, 클라이언트 가상 IP, 연결 로그 등 VPN 연결 세부 정보가 표시됩니다. 또한 VPN 킬 스위치, IP 마스커레이딩, MTU 등의 고급 설정을 구성할 수 있습니다. 자세한 내용은 [VPN Dashboard](../../interface_guide/vpn_dashboard.md)를 참조하세요.
 
-    * [WireGuard 클라이언트 설정 방법](../../interface_guide/wireguard_client.md)
-    * [WireGuard 서버 설정 방법](../../interface_guide/wireguard_server.md)
+=== "OpenVPN Client"
+
+    OpenVPN Client 페이지에서는 통합된 VPN 서비스인 NordVPN에 로그인하고 VPN 연결에 사용할 프로필을 간편하게 다운로드할 수 있습니다. 다른 VPN 서비스에 가입한 경우 구성 파일을 수동으로 업로드할 수도 있습니다. 자세한 내용은 [OpenVPN 클라이언트](../../interface_guide/openvpn_client.md)를 참조하세요.
+
+=== "OpenVPN Server"
+
+    OpenVPN Server 페이지에서는 라우터를 OpenVPN 서버로 설정할 수 있습니다. 터널 IP, 전송 프로토콜, 수신 대기 포트, 인증 방법 등의 매개변수를 변경하려면 클라이언트 연결에 사용할 구성 파일을 내보내기 전에 이 페이지에서 직접 설정할 수 있습니다. 자세한 내용은 [OpenVPN 서버](../../interface_guide/openvpn_server.md)를 참조하세요.
+
+=== "WireGuard Client"
+
+    WireGuard Client 페이지에서는 일부 통합 VPN 서비스에 로그인하고 VPN 연결에 사용할 프로필을 간편하게 다운로드할 수 있습니다. 다른 VPN 서비스에 가입한 경우 구성 파일을 수동으로 업로드할 수도 있습니다. 자세한 내용은 [WireGuard 클라이언트](../../interface_guide/wireguard_client.md)를 참조하세요.
+
+=== "WireGuard Server"
+
+    WireGuard Server 페이지에서는 라우터를 WireGuard 서버로 설정할 수 있습니다. Tunnel IP, Listen Port, PrivateKey&PublicKey 등의 매개변수를 변경하려면 클라이언트 연결에 사용할 구성 파일을 내보내기 전에 이 페이지에서 직접 설정할 수 있습니다. 자세한 내용은 [WireGuard 서버](../../interface_guide/wireguard_server.md)를 참조하세요.
 
 ## 애플리케이션 {#applications}
 
@@ -197,23 +197,17 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
 === "플러그인"
 
-    플러그인은 기존 프로그램에 특정 기능을 추가하여 기능을 사용자 지정하고 확장하는 소프트웨어 구성 요소입니다.
-
-    설정 방법은 [플러그인](../../interface_guide/plugins.md)을 참조하세요.
+    플러그인은 기존 프로그램에 특정 기능을 추가하여 기능을 사용자 지정하고 확장하는 소프트웨어 구성 요소입니다. 자세한 내용은 [플러그인](../../interface_guide/plugins.md) 문서를 참조하세요.
 
 === "동적 DNS"
 
-    동적 DNS(DDNS)는 도메인과 연결된 IP 주소를 실시간으로 자동 감지하고 업데이트합니다. 도메인 이름을 라우터의 동적 공인 IP 주소에 매핑하므로 고정 IP 주소 없이도 원격으로 네트워크에 액세스할 수 있습니다.
-
-    설정 방법은 [동적 DNS](../../interface_guide/ddns.md)를 참조하세요.
+    동적 DNS(DDNS)는 도메인과 연결된 IP 주소를 실시간으로 자동 감지하고 업데이트합니다. 도메인 이름을 라우터의 동적 공인 IP 주소에 매핑하므로 고정 IP 주소 없이도 원격으로 네트워크에 액세스할 수 있습니다. 자세한 내용은 [동적 DNS](../../interface_guide/ddns.md) 문서를 참조하세요.
 
 === "네트워크 저장소"
 
-    네트워크 저장소는 여러 사용자와 장치가 네트워크를 통해 파일에 액세스하고 공유할 수 있는 중앙 집중식 데이터 저장 솔루션입니다.
+    네트워크 저장소는 여러 사용자와 장치가 네트워크를 통해 파일에 액세스하고 공유할 수 있는 중앙 집중식 데이터 저장 솔루션입니다. 자세한 내용은 [네트워크 저장소](../../interface_guide/network_storage.md) 문서를 참조하세요.
 
-    설정 방법은 [네트워크 저장소](../../interface_guide/network_storage.md)를 참조하세요.
-
----
+<br>
 
 === "AdGuard Home"
 
@@ -221,23 +215,17 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
 === "자녀 보호"
 
-    자녀 보호는 자녀의 장치를 관리하고 제어하는 설정 모음입니다. 화면 사용 시간을 제한하고 특정 콘텐츠에 대한 액세스를 제한할 수 있습니다.
-
-    설정 방법은 [자녀 보호](../../interface_guide/parental_control.md)를 참조하세요.
+    자녀 보호는 자녀의 장치를 관리하고 제어하는 설정 모음입니다. 화면 사용 시간을 제한하고 특정 콘텐츠에 대한 액세스를 제한할 수 있습니다. 자세한 내용은 [자녀 보호](../../interface_guide/parental_control.md) 문서를 참조하세요.
 
 === "Tailscale"
 
     Spitz Plus는 펌웨어 v4.7 이상에서 Tailscale을 지원합니다.
 
-    Tailscale은 어디서나 장치와 애플리케이션에 액세스할 수 있도록 하는 VPN 서비스입니다.
+    Tailscale은 어디서나 장치와 애플리케이션에 액세스할 수 있도록 하는 VPN 서비스입니다. 자세한 내용은 [Tailscale](../../interface_guide/tailscale.md) 문서를 참조하세요.
 
-    설정 방법은 [Tailscale](../../interface_guide/tailscale.md)을 참조하세요.
+=== "eSIM Management"
 
-=== "eSIM"
-
-    Spitz Plus는 펌웨어 v4.7 이상에서 eSIM 기능을 지원합니다.
-
-    eSIM 설정 및 관리 방법은 [이 튜토리얼](../../tutorials/how_to_use_esim_physical_card_with_glinet_routers.md)을 참조하세요.
+    eSIM Management에서는 물리 eSIM 카드 상태를 확인하고 eSIM 프로필을 관리할 수 있습니다. Current eSIM Status와 eSIM Profile List의 두 부분으로 구성됩니다. 자세한 내용은 [eSIM Management](../../interface_guide/esim_management.md) 문서를 참조하세요.
 
     <iframe width="560" height="315" src="https://www.youtube.com/embed/hyHh8pAxgVw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
@@ -251,29 +239,23 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
 === "Multi-WAN"
 
-    Multi-WAN은 셀룰러, 리피터, 이더넷 등 여러 인터넷 연결을 동시에 설정할 수 있는 기능입니다. 현재 연결에 장애가 발생하면 라우터가 다른 연결로 자동 전환하여 원활하고 중단 없는 인터넷 액세스를 보장합니다.
-
-    설정 방법은 [Multi-WAN](../../interface_guide/multi-wan.md)을 참조하세요.
+    Multi-WAN은 셀룰러, 리피터, 이더넷 등 여러 인터넷 연결을 동시에 설정할 수 있는 기능입니다. 현재 연결에 장애가 발생하면 라우터가 다른 연결로 자동 전환하여 원활하고 중단 없는 인터넷 액세스를 보장합니다. 자세한 내용은 [Multi-WAN](../../interface_guide/multi-wan.md) 문서를 참조하세요.
 
 === "LAN"
 
-    LAN(Local Area Network, 근거리 통신망)은 제한된 지리적 영역(예: 가정이나 사무실) 안에서 컴퓨터와 장치를 연결하는 네트워크입니다. 고속 데이터 전송과 리소스 공유를 제공하여 장치가 효율적으로 통신하도록 합니다.
-
-    설정 방법은 [LAN 튜토리얼](../../interface_guide/lan.md)을 참조하세요.
+    LAN(Local Area Network, 근거리 통신망)은 제한된 지리적 영역(예: 가정이나 사무실) 안에서 컴퓨터와 장치를 연결하는 네트워크입니다. 고속 데이터 전송과 리소스 공유를 제공하여 장치가 효율적으로 통신하도록 합니다. 자세한 내용은 [LAN 튜토리얼](../../interface_guide/lan.md) 문서를 참조하세요.
 
 === "게스트 네트워크"
 
-    IPv4 사설 주소 범위 192.168.0.0/16, 172.16.0.0/12 또는 10.0.0.0/8 내에서 서브넷을 설정하고 게이트웨이 및 넷마스크 IP 주소를 지정하며 AP 격리와 같은 게스트 네트워크 보안 설정을 구성할 수 있습니다.
+    IPv4 사설 주소 범위 192.168.0.0/16, 172.16.0.0/12 또는 10.0.0.0/8 내에서 서브넷을 설정하고 게이트웨이 및 넷마스크 IP 주소를 지정하며 AP 격리와 같은 게스트 네트워크 보안 설정을 구성할 수 있습니다. 자세한 내용은 [게스트 네트워크](../../interface_guide/guest_network.md) 문서를 참조하세요.
 
-    설정 방법은 [게스트 네트워크](../../interface_guide/guest_network.md)를 참조하세요.
-
----
+<br>
 
 === "DNS"
 
     **DNS** 페이지에서는 사용자 지정 DNS 서버 설정, DNS 리바인딩 공격 보호 활성화, 모든 클라이언트의 DNS 설정 재정의, 사용자 지정 DNS가 VPN DNS를 재정의하도록 허용하는 설정을 구성할 수 있습니다. 업스트림 장치에서 자동으로 가져온 DNS 서버를 사용하거나 사용자 지정 DNS 서버를 수동으로 지정할 수 있습니다.
 
-    설정 방법은 [DNS](../../interface_guide/dns.md)를 참조하세요.
+    자세한 내용은 [DNS](../../interface_guide/dns.md) 문서를 참조하세요.
 
 === "포트 관리"
 
@@ -283,39 +265,31 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
 === "네트워크 모드"
 
-    네트워크 모드는 장치가 네트워크에 연결되고 다른 장치와 통신하는 방식을 결정하는 구성 설정입니다.
-
-    설정 방법은 [네트워크 모드](../../interface_guide/network_mode.md)를 참조하세요.
+    네트워크 모드는 장치가 네트워크에 연결되고 다른 장치와 통신하는 방식을 결정하는 구성 설정입니다. 자세한 내용은 [네트워크 모드](../../interface_guide/network_mode.md) 문서를 참조하세요.
 
 === "IPv6"
 
-    IPv6(Internet Protocol version 6)는 IPv4를 대체하도록 설계된 최신 Internet Protocol 버전입니다. 훨씬 더 큰 주소 공간을 제공하여 고유 IP 주소를 거의 무제한으로 사용할 수 있으며, 이는 인터넷에 연결되는 장치 수의 증가에 대응하는 데 필수적입니다.
+    IPv6(Internet Protocol version 6)는 IPv4를 대체하도록 설계된 최신 Internet Protocol 버전입니다. 훨씬 더 큰 주소 공간을 제공하여 고유 IP 주소를 거의 무제한으로 사용할 수 있으며, 이는 인터넷에 연결되는 장치 수의 증가에 대응하는 데 필수적입니다. 자세한 내용은 [IPv6](../../interface_guide/ipv6.md) 문서를 참조하세요.
 
-    설정 방법은 [IPv6](../../interface_guide/ipv6.md)를 참조하세요.
-
----
+<br>
 
 === "드롭인 게이트웨이"
 
-    드롭인 게이트웨이는 AdGuard Home, 암호화된 DNS, VPN 등 기본 라우터에 없을 수 있는 기능을 추가합니다. 설정 방법은 [드롭인 게이트웨이 설정 방법](../../tutorials/how_to_set_up_drop_in_gateway.md)을 참조하세요.
+    드롭인 게이트웨이는 AdGuard Home, 암호화된 DNS, VPN 등 기본 라우터에 없을 수 있는 기능을 추가합니다. 자세한 내용은 [Drop-in Gateway](../../interface_guide/drop-in_gateway.md) 문서를 참조하세요.
 
 === "IGMP 스누핑"
 
-    IGMP 스누핑은 이더넷 스위치에서 멀티캐스트 트래픽을 관리하고 제어하는 네트워크 최적화 기술입니다.
-
-    설정 방법은 [IGMP 스누핑](../../interface_guide/igmp_snooping.md)을 참조하세요.
+    IGMP 스누핑은 이더넷 스위치에서 멀티캐스트 트래픽을 관리하고 제어하는 네트워크 최적화 기술입니다. 자세한 내용은 [IGMP 스누핑](../../interface_guide/igmp_snooping.md) 문서를 참조하세요.
 
 === "네트워크 가속"
 
-    하드웨어 가속은 범용 CPU보다 특정 작업을 효율적으로 수행하도록 특수 하드웨어 구성 요소를 사용하는 방식입니다.
-
-    설정 방법은 [네트워크 가속](../../interface_guide/network_acceleration.md)을 참조하세요.
+    하드웨어 가속은 범용 CPU보다 특정 작업을 효율적으로 수행하도록 특수 하드웨어 구성 요소를 사용하는 방식입니다. 자세한 내용은 [네트워크 가속](../../interface_guide/network_acceleration.md) 문서를 참조하세요.
 
 === "NAT 설정"
 
     **NAT Settings** 페이지에서는 Full Cone NAT 및 SIP ALG(Application Layer Gateway) 기능을 활성화하거나 비활성화할 수 있습니다.
 
-    설정 방법은 [NAT 설정](../../interface_guide/nat_settings.md)을 참조하세요.
+    자세한 내용은 [NAT 설정](../../interface_guide/nat_settings.md) 문서를 참조하세요.
 
 ## 시스템 {#system}
 
@@ -332,9 +306,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
     * Device Info: 가동 시간, 호스트 이름, 모델, 아키텍처, OpenWrt 버전, 커널 버전, 장치 ID, 장치 MAC 및 장치 S/N 등 라우터 시스템의 세부 정보를 확인할 수 있습니다.
     * External Storage: USB 드라이브나 TF 카드 등 라우터에 연결된 외부 저장 장치의 상태를 확인할 수 있습니다.
 
-    이러한 기능은 필수 정보와 제어 수단을 제공하여 라우터의 작동을 효과적으로 관리하고 모니터링하는 데 도움이 됩니다.
-
-    자세한 지침은 [개요](../../interface_guide/system_overview.md){target="_blank"}를 참조하세요.
+    이러한 기능은 필수 정보와 제어 수단을 제공하여 라우터의 작동을 효과적으로 관리하고 모니터링하는 데 도움이 됩니다. 자세한 내용은 [개요](../../interface_guide/system_overview.md){target="_blank"} 문서를 참조하세요.
 
 === "업그레이드"
 
@@ -345,9 +317,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
     * Module Online Upgrade: 제조업체 서버에서 최신 4G/5G 모듈 버전을 자동으로 확인하며, 온라인에서 사용할 수 있으면 최신 버전을 설치할 수 있습니다.
     * Module Local Upgrade: 컴퓨터에서 모듈 파일을 수동으로 업로드하여 4G/5G 모듈을 업데이트할 수 있습니다.
 
-    이러한 옵션을 통해 최신 개선 사항과 수정 사항을 적용하여 라우터를 최신 상태로 유지할 수 있습니다.
-
-    자세한 지침은 [업그레이드](../../interface_guide/upgrade.md){target="_blank"}를 참조하세요.
+    이러한 옵션을 통해 최신 개선 사항과 수정 사항을 적용하여 라우터를 최신 상태로 유지할 수 있습니다. 자세한 내용은 [업그레이드](../../interface_guide/upgrade.md){target="_blank"} 문서를 참조하세요.
 
 === "예약 작업"
 
@@ -357,17 +327,15 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
     * Schedule Reboot: 지정된 간격으로 라우터가 자동으로 재부팅되도록 구성하여 최적의 성능과 안정성을 유지하는 데 도움이 됩니다.
     * Wi-Fi Status Schedule: 5GHz / 2.4GHz Wi-Fi 대역을 제어하는 일정을 설정하여 네트워크 가용성과 전력 소비를 더 효과적으로 관리할 수 있습니다.
 
-    이러한 예약 옵션을 통해 라우터의 작동을 더욱 세밀하게 제어하여 특정 요구 사항과 선호도에 맞게 설정할 수 있습니다.
-
-    자세한 지침은 [예약 작업](../../interface_guide/scheduled_tasks.md){target="_blank"}을 참조하세요.
+    이러한 예약 옵션을 통해 라우터의 작동을 더욱 세밀하게 제어하여 특정 요구 사항과 선호도에 맞게 설정할 수 있습니다. 자세한 내용은 [예약 작업](../../interface_guide/scheduled_tasks.md){target="_blank"} 문서를 참조하세요.
 
 === "시간대"
 
     **Time Zone** 페이지에서는 라우터의 올바른 시간대를 설정하여 모든 예약 작업, 로그 및 시스템 이벤트에 현지 시간 기준의 정확한 타임스탬프가 표시되도록 합니다. 이 설정은 정확한 기록을 유지하고 시간 기반 구성이 올바르게 실행되도록 하는 데 중요합니다.
 
-    자세한 지침은 [시간대](../../interface_guide/time_zone.md){target="_blank"}를 참조하세요.
+    자세한 내용은 [시간대](../../interface_guide/time_zone.md){target="_blank"} 문서를 참조하세요.
 
----
+<br>
 
 === "로그"
 
@@ -379,9 +347,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
     * Cloud Log: 라우터에 통합된 GoodCloud 서비스와 관련된 상호 작용 및 활동 로그입니다.
     * Nginx Log: 라우터에서 Nginx 웹 서버를 사용하는 경우, 웹 트래픽과 서버 작동을 상세히 기록하는 로그입니다.
 
-    또한 이 페이지의 **Export Log** 버튼을 사용하면 수집된 모든 로그를 기술 지원 분석용으로 내보낼 수 있습니다. 이 기능은 복잡한 문제를 진단하고 전문적인 지원을 받는 데 매우 유용합니다.
-
-    자세한 지침은 [로그](../../interface_guide/log.md){target="_blank"}를 참조하세요.
+    또한 이 페이지의 **Export Log** 버튼을 사용하면 수집된 모든 로그를 기술 지원 분석용으로 내보낼 수 있습니다. 이 기능은 복잡한 문제를 진단하고 전문적인 지원을 받는 데 매우 유용합니다. 자세한 내용은 [로그](../../interface_guide/log.md){target="_blank"} 문서를 참조하세요.
 
 === "보안"
 
@@ -392,18 +358,16 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
     * Remote Access Control: 인터넷을 통해 원격 위치에서 라우터 인터페이스에 액세스하는 것을 구성하고 제한하여 외부 위협에 대한 보안을 강화합니다.
     * Open Ports on Router: 라우터에서 열려 있는 포트를 제어하여 잠재적인 취약점과 무단 액세스를 줄입니다.
 
-    이러한 설정은 안전한 네트워크 환경을 유지하고 라우터와 연결된 장치를 모두 보호하는 데 도움이 됩니다.
-
-    자세한 지침은 [보안](../../interface_guide/security.md)을 참조하세요.
+    이러한 설정은 안전한 네트워크 환경을 유지하고 라우터와 연결된 장치를 모두 보호하는 데 도움이 됩니다. 자세한 내용은 [보안](../../interface_guide/security.md) 문서를 참조하세요.
 
 === "펌웨어 초기화"
 
     **Reset Firmware** 페이지에서는 라우터의 현재 펌웨어 버전을 기본 설정으로 재설정하여 모든 사용자 지정 구성을 삭제할 수 있습니다. 이 과정에서 라우터는 현재 설치된 펌웨어 버전의 기본 설정으로 복원됩니다. 지속적으로 발생하는 문제를 해결하거나 현재 펌웨어의 기본 구성으로 새로 시작할 때 유용합니다.
 
-    자세한 지침은 [펌웨어 초기화](../../interface_guide/reset_firmware.md){target="_blank"}를 참조하세요.
+    자세한 내용은 [펌웨어 초기화](../../interface_guide/reset_firmware.md){target="_blank"} 문서를 참조하세요.
 
 === "고급 설정"
 
     **Advanced Settings** 페이지에서는 OpenWrt LuCI 인터페이스를 통해 고급 구성 옵션에 액세스할 수 있습니다. 숙련된 사용자는 기본 인터페이스를 넘어 네트워크, 방화벽 및 기타 시스템 설정을 세밀하게 조정할 수 있습니다.
 
-    자세한 지침은 [고급 설정](../../interface_guide/advanced_settings.md){target="_blank"}을 참조하세요.
+    자세한 내용은 [고급 설정](../../interface_guide/advanced_settings.md){target="_blank"} 문서를 참조하세요.

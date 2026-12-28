@@ -62,7 +62,7 @@ Vérifiez que les appareils connectés peuvent accéder au réseau. Si la liaiso
 
 *La portée du Wi-Fi HaLow peut atteindre 1 km (0.6 miles), selon les obstacles, les interférences et l’environnement d’installation.*
 
-## Cas d’utilisation 1. Étendre la couverture avec une seule unité {#use-case-1-using-a-single-unit-to-extend-coverage}
+## Étendre la couverture avec une seule unité {#using-a-single-unit-to-extend-coverage}
 
 Si votre routeur principal actuel ne prend pas en charge le Wi-Fi inférieur à 1 GHz, sa portée peut être insuffisante pour atteindre des appareils IoT éloignés. Ajoutez un routeur HaLowLink 2 pour étendre la couverture sur de longues distances grâce à sa radio HaLow inférieure à 1 GHz, dont la portée peut atteindre 1 km (0.6 miles). Les caméras, capteurs et autres appareils intelligents distants restent ainsi connectés.
 
@@ -70,7 +70,7 @@ Si votre routeur principal actuel ne prend pas en charge le Wi-Fi inférieur à 
 
 Comme illustré ci-dessus, **HaLowLink 2** `192.168.20.0/24` se connecte au routeur principal en amont **GL-BE9300 Flint 3** `192.168.8.0/24` par câble Ethernet ou Wi-Fi. Pour la liaison Wi-Fi, configurez-le comme répéteur. Les appareils tels que les caméras et les capteurs peuvent ainsi rester connectés au Wi-Fi via la bande 2.4 GHz ou inférieure à 1 GHz, même à grande distance.
 
-## Cas d’utilisation 2. Couvrir une plus grande distance avec deux unités {#use-case-2-using-two-units-for-further-distance}
+## Couvrir une plus grande distance avec deux unités {#using-two-units-for-further-distance}
 
 Si vos caméras, capteurs et autres appareils IoT sont trop éloignés de votre bâtiment principal, vous pouvez déployer deux unités HaLowLink 2. L’unité principale se connecte à Internet par Ethernet. L’unité distante se relie à l’unité principale par une connexion Wi-Fi HaLow longue portée inférieure à 1 GHz, jusqu’à 1 km*, et fournit du Wi-Fi 2.4 GHz sur le site distant.
 
@@ -196,6 +196,9 @@ Cliquez sur les onglets suivants pour découvrir les fonctions VPN des routeurs 
 
     La page VPN Client Profile simplifie la gestion des connexions du client VPN. Vous pouvez vous connecter à certains services VPN intégrés et télécharger facilement leurs profils de connexion, ou importer manuellement des fichiers de configuration exportés depuis le site d’un autre fournisseur VPN. Pour plus d’informations, consultez [VPN Client Profile](../../interface_guide/vpn_client_profile.md).
 
+    - Pour configurer le routeur comme client OpenVPN, consultez [OpenVPN Client](../../interface_guide/openvpn_client.md).
+    - Pour configurer le routeur comme client WireGuard, consultez [WireGuard Client](../../interface_guide/wireguard_client.md).
+
 === "OpenVPN Server"
 
     OpenVPN est un protocole VPN open source qui utilise des techniques de réseau privé virtuel pour établir des connexions sécurisées de site à site ou de point à point.
@@ -228,7 +231,7 @@ Dans la partie gauche du panneau d’administration web, allez dans **NETWORK**.
 
     La page DNS permet de définir des serveurs DNS personnalisés, d’activer la protection contre les attaques de rebinding DNS, de remplacer les paramètres DNS de tous les clients et d’autoriser les DNS personnalisés à remplacer les DNS VPN. Vous pouvez utiliser les serveurs DNS obtenus automatiquement auprès des appareils en amont ou définir manuellement des serveurs personnalisés. Pour plus d’informations, consultez [DNS](../../interface_guide/dns.md).
 
----
+<br>
 
 === "IPv6"
 
@@ -268,7 +271,7 @@ Dans la partie gauche du panneau d’administration web, allez dans **SECURITY**
     * Remote Access Control : configurez et restreignez l’accès à l’interface du routeur depuis des sites distants via Internet pour renforcer la sécurité contre les menaces externes.
     * Open Ports on Router : contrôlez les ports ouverts sur le routeur pour limiter les vulnérabilités potentielles et les accès non autorisés.
 
-    Pour plus d’informations, consultez [Admin Access](../../interface_guide/admin_access.md).
+    Consultez [Admin Access](../../interface_guide/admin_access.md) pour plus de détails.
 
 === "NAT Mode"
 
@@ -326,7 +329,7 @@ Dans la partie gauche du panneau d’administration web, allez dans **SYSTEM**.
 
     Ces options de planification vous donnent davantage de contrôle sur le fonctionnement du routeur pour l’adapter à vos besoins et préférences. Pour plus d’informations, consultez [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
 
----
+<br>
 
 === "Time Zone"
 

@@ -16,10 +16,9 @@ El paquete incluye:
 - 1 x Beryl (GL-MT1300)
 - 1 x Cable Ethernet
 - 1 x Tarjeta de agradecimiento
-- 1 x Tarjeta de garantía
 - 1 x Adaptador de corriente (tipo de enchufe seleccionado)
 
-![gl-mt1300 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-mt1300/first_time_setup/mt1300_unboxing.jpg){class="glboxshadow"}
+![gl-mt1300 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-mt1300/first_time_setup/mt1300_unboxing.png){class="glboxshadow"}
 
 Vea el [video de unboxing](../../video_library/unboxing_first_set_up.md#gl-mt1300-beryl) de Beryl.
 

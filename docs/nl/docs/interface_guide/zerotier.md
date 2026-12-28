@@ -4,9 +4,9 @@ ZeroTier is een softwarematig virtueel privénetwerk (VPN) voor veilige, versleu
 
 De ZeroTier-functie op GL.iNet-routers is beschikbaar sinds firmware v4.2 en laat de router deelnemen aan een virtueel ZeroTier-netwerk. Daarna kun je op afstand de router en zijn WAN- en LAN-bronnen openen.
 
-**Note**:
+**Opmerking**:
 
-1. Gelijktijdig gebruik van ZeroTier met OpenVPN Client, WireGuard Client, GoodCloud Site to Site, Tailscale of AstroWarp wordt wegens mogelijke routeringsconflicten afgeraden.
+1. Gelijktijdig gebruik van ZeroTier met OpenVPN Client, WireGuard Client, GoodCloud Site to Site, Tailscale, AstroWarp of GoodPAS wordt wegens mogelijke routeringsconflicten afgeraden.
 
 2. Deze functie is momenteel in bèta en kan fouten bevatten.
 

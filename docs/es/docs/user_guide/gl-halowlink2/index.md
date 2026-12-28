@@ -62,7 +62,7 @@ Compruebe que los dispositivos conectados puedan acceder a la red. Si el enlace 
 
 *El alcance de Wi-Fi HaLow puede llegar hasta 1 km (0.6 millas), dependiendo de los obstáculos, las interferencias y el entorno de instalación.*
 
-## Caso de uso 1. Ampliar la cobertura con una sola unidad {#use-case-1-using-a-single-unit-to-extend-coverage}
+## Ampliar la cobertura con una sola unidad {#using-a-single-unit-to-extend-coverage}
 
 Si su router principal no admite Wi-Fi Sub-1 GHz, su alcance puede ser insuficiente para llegar a dispositivos IoT lejanos. Añada un router HaLowLink 2 para ampliar la cobertura a largas distancias mediante su radio Sub-1 GHz (HaLow), que alcanza hasta 1 km (0.6 millas), y mantener conectados cámaras remotas, sensores y otros dispositivos inteligentes.
 
@@ -70,7 +70,7 @@ Si su router principal no admite Wi-Fi Sub-1 GHz, su alcance puede ser insuficie
 
 Como se muestra arriba, **HaLowLink 2** `192.168.20.0/24` se conecta al router principal **GL-BE9300 Flint 3** `192.168.8.0/24` de la red superior mediante un cable Ethernet o Wi-Fi, es decir, configurándolo como repetidor. Así, dispositivos como cámaras y sensores pueden seguir conectándose a Wi-Fi mediante 2.4 GHz o Sub-1 GHz, incluso si están lejos.
 
-## Caso de uso 2. Cubrir mayores distancias con dos unidades {#use-case-2-using-two-units-for-further-distance}
+## Cubrir mayores distancias con dos unidades {#using-two-units-for-further-distance}
 
 Si sus cámaras, sensores y otros dispositivos IoT se encuentran demasiado lejos de su edificio principal, puede instalar un par de unidades HaLowLink 2. La unidad principal se conecta a Internet mediante Ethernet, mientras que la unidad remota se enlaza con ella mediante una conexión Wi-Fi Sub-1 GHz (HaLow) de largo alcance, de hasta 1 km*, y proporciona Wi-Fi de 2.4 GHz en la ubicación remota.
 
@@ -184,7 +184,7 @@ En el menú lateral izquierdo del panel de administración web, vaya a **CLOUD S
 
 En el menú lateral izquierdo del panel de administración web, vaya a **VPN**.
 
-Una VPN (red privada virtual) crea un túnel de tráfico seguro y cifrado entre su dispositivo y el servidor VPN. Proporciona una capa adicional de privacidad y seguridad al cliente VPN y permite acceder a una red remota del lado del servidor VPN.
+Una VPN (red privada virtual) crea un túnel seguro y cifrado entre su dispositivo y el servidor VPN. Proporciona una capa adicional de privacidad y seguridad al cliente VPN y permite acceder a una red remota del lado del servidor VPN.
 
 Haga clic en las siguientes pestañas para conocer las funciones VPN de los routers GL.iNet.
 
@@ -195,6 +195,9 @@ Haga clic en las siguientes pestañas para conocer las funciones VPN de los rout
 === "VPN Client Profile"
 
     La página VPN Client Profile simplifica la gestión de las conexiones del cliente VPN. Permite iniciar sesión en algunos servicios VPN integrados y descargar fácilmente sus perfiles para establecer la conexión VPN, o cargar manualmente los archivos de configuración exportados del sitio web de otro proveedor VPN. Para obtener más información, consulte [VPN Client Profile](../../interface_guide/vpn_client_profile.md).
+
+    - Para configurar el router como cliente OpenVPN, consulte [OpenVPN Client](../../interface_guide/openvpn_client.md).
+    - Para configurar el router como cliente WireGuard, consulte [WireGuard Client](../../interface_guide/wireguard_client.md).
 
 === "OpenVPN Server"
 
@@ -228,7 +231,7 @@ En el menú lateral izquierdo del panel de administración web, vaya a **NETWORK
 
     La página DNS permite establecer servidores DNS personalizados, activar la protección contra ataques de reenlace DNS, anular la configuración DNS de todos los clientes y permitir que el DNS personalizado anule el DNS de la VPN. Puede utilizar servidores DNS obtenidos automáticamente de los dispositivos de la red superior o especificar manualmente servidores DNS personalizados. Para obtener más información, consulte [DNS](../../interface_guide/dns.md).
 
----
+<br>
 
 === "IPv6"
 
@@ -268,7 +271,7 @@ En el menú lateral izquierdo del panel de administración web, vaya a **SECURIT
     * Remote Access Control: configurar y restringir el acceso a la interfaz del router desde ubicaciones remotas a través de Internet, reforzando la seguridad frente a amenazas externas.
     * Open Ports on Router: controlar qué puertos están abiertos en el router, limitando posibles vulnerabilidades y accesos no autorizados.
 
-    Para obtener más información, consulte [Admin Access](../../interface_guide/admin_access.md).
+    Consulte [Admin Access](../../interface_guide/admin_access.md) para obtener más información.
 
 === "NAT Mode"
 
@@ -326,7 +329,7 @@ En el menú lateral izquierdo del panel de administración web, vaya a **SYSTEM*
 
     Estas opciones de programación proporcionan un mayor control sobre el funcionamiento del router para adaptarlo a sus necesidades y preferencias. Para obtener más información, consulte [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
 
----
+<br>
 
 === "Time Zone"
 

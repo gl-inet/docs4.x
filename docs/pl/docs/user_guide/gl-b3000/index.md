@@ -61,9 +61,7 @@ Skonfiguruj Marble, korzystając z jednej z obsługiwanych metod połączenia z 
     
     Podłącz kabel Ethernet między portem WAN routera a urządzeniem nadrzędnym, takim jak modem.
     
-    Po prawidłowym połączeniu z internetem w sekcji Ethernet na stronie INTERNET pojawi się zielona kropka.
-
-    Aby uzyskać szczegółowe instrukcje, zapoznaj się z [Połącz z internetem przez kabel Ethernet](../../interface_guide/internet_ethernet.md).
+    Po prawidłowym połączeniu z internetem w sekcji Ethernet na stronie INTERNET pojawi się zielona kropka. Więcej informacji znajdziesz w artykule [Połącz z internetem przez kabel Ethernet](../../interface_guide/internet_ethernet.md).
 
 === "Repeater"
 
@@ -73,9 +71,7 @@ Skonfiguruj Marble, korzystając z jednej z obsługiwanych metod połączenia z 
     2. Wybierz sieć Wi-Fi z listy dostępnych sieci.
     3. Wpisz hasło sieci, a następnie kliknij **Apply**.
     
-    Po prawidłowym połączeniu z internetem w sekcji Repeater na stronie INTERNET pojawi się zielona kropka.
-
-    Aby uzyskać szczegółowe instrukcje, zapoznaj się z [Połącz z internetem przez istniejącą sieć Wi-Fi](../../interface_guide/internet_repeater.md).
+    Po prawidłowym połączeniu z internetem w sekcji Repeater na stronie INTERNET pojawi się zielona kropka. Więcej informacji znajdziesz w artykule [Połącz z internetem przez istniejącą sieć Wi-Fi](../../interface_guide/internet_repeater.md).
 
 
 Poniższe sekcje opisują poszczególne menu na lewym pasku nawigacyjnym panelu administracyjnego routera Marble.
@@ -84,45 +80,51 @@ Poniższe sekcje opisują poszczególne menu na lewym pasku nawigacyjnym panelu 
 
 Po lewej stronie panelu administracyjnego przejdź do **INTERNET**.
 
-Ta strona wyświetla stan połączenia routera z Internetem, stan Wi-Fi oraz liczbę podłączonych urządzeń. W zależności od modelu routera pozwala również skonfigurować maksymalnie dwie metody dostępu do Internetu: Ethernet i Repeater.
-
-Instrukcje konfiguracji znajdziesz w artykule [Internet](../../interface_guide/internet.md).
+Ta strona wyświetla stan połączenia routera z Internetem, stan Wi-Fi oraz liczbę podłączonych urządzeń. W zależności od modelu routera pozwala również skonfigurować maksymalnie dwie metody dostępu do Internetu: Ethernet i Repeater. Więcej informacji znajdziesz w artykule [Internet](../../interface_guide/internet.md).
 
 ## Wireless {#wireless}
 
 Po lewej stronie panelu administracyjnego przejdź do **WIRELESS**.
 
-Strona Wireless umożliwia konfigurację ustawień sieci Wi-Fi 5 GHz i 2.4 GHz, w tym włączanie i wyłączanie Wi-Fi, ustawianie mocy nadawania, nazwy Wi-Fi (SSID), trybu zabezpieczeń i hasła Wi-Fi, widoczności SSID, trybu Wi-Fi, szerokości pasma i kanału.
-
-Aby skonfigurować Wireless, zapoznaj się z [Wireless](../../interface_guide/wireless_v4.8.md).
+Strona Wireless umożliwia konfigurację ustawień sieci Wi-Fi 5 GHz i 2.4 GHz, w tym włączanie i wyłączanie Wi-Fi, ustawianie mocy nadawania, nazwy Wi-Fi (SSID), trybu zabezpieczeń i hasła Wi-Fi, widoczności SSID, trybu Wi-Fi, szerokości pasma i kanału. Więcej informacji znajdziesz w artykule [Wireless](../../interface_guide/wireless_v4.8.md).
 
 ## CLIENTS {#clients}
 
 Po lewej stronie panelu administracyjnego przejdź do **CLIENTS**.
 
-Strona Clients wyświetla informacje o podłączonych urządzeniach. Dla każdego klienta pokazuje nazwę urządzenia, typ połączenia (np. Ethernet lub Wi-Fi), adresy IP i MAC, prędkości pobierania i wysyłania, całkowity ruch oraz umożliwia zablokowanie klienta lub wykonanie innych działań.
-
-Aby skonfigurować Clients, zapoznaj się z [Clients](../../interface_guide/clients.md).
+Strona Clients wyświetla informacje o podłączonych urządzeniach. Dla każdego klienta pokazuje nazwę urządzenia, typ połączenia (np. Ethernet lub Wi-Fi), adresy IP i MAC, prędkości pobierania i wysyłania, całkowity ruch oraz umożliwia zablokowanie klienta lub wykonanie innych działań. Więcej informacji znajdziesz w artykule [Clients](../../interface_guide/clients.md).
 
 ## VPN {#vpn}
 
 Po lewej stronie panelu administracyjnego przejdź do **VPN**.
 
-VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany ruch między Twoim urządzeniem a serwerem VPN. Zapewnia dodatkową warstwę prywatności i bezpieczeństwa jako klient VPN oraz umożliwia dostęp do zdalnej sieci jako serwer VPN. Marble (i inne routery GL.iNet) obsługuje OpenVPN i WireGuard. Dodatkowo obsługuje również Tor.
+VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany tunel między Twoim urządzeniem a serwerem VPN. Zapewnia dodatkową warstwę prywatności i bezpieczeństwa klientowi VPN oraz umożliwia dostęp do sieci zdalnej po stronie serwera VPN.
 
-=== "OpenVPN"
+OpenVPN to protokół VPN o otwartym kodzie źródłowym, który wykorzystuje techniki wirtualnych sieci prywatnych do nawiązywania bezpiecznych połączeń site-to-site lub punkt-punkt.
 
-    Marble (i inne routery GL.iNet) obsługuje protokół OpenVPN, który zapewnia silne zabezpieczenia. Aby skonfigurować OpenVPN, skorzystaj z poniższych poradników:
+WireGuard® to prosty, szybki i nowoczesny VPN wykorzystujący najnowsze rozwiązania kryptograficzne. Jego celem jest zapewnienie większej szybkości, prostoty i użyteczności oraz mniejszego zapotrzebowania na zasoby niż IPSec, bez zbędnych komplikacji.
 
-    * [Jak skonfigurować klienta OpenVPN](../../interface_guide/openvpn_client.md)
-    * [Jak skonfigurować serwer OpenVPN](../../interface_guide/openvpn_server.md)
+Kliknij poniższe karty, aby poznać funkcje VPN dostępne na routerach GL.iNet.
 
-=== "WireGuard"
+=== "VPN Dashboard"
 
-    Marble (i inne routery GL.iNet) obsługuje protokół WireGuard, który zapewnia dużą szybkość i wygodę. Aby skonfigurować WireGuard, skorzystaj z poniższych poradników:
+    VPN Dashboard wyświetla szczegóły połączenia VPN, takie jak reguły routingu, połączony serwer, statystyki ruchu, wirtualny adres IP klienta i dziennik połączenia. Umożliwia też konfigurację ustawień zaawansowanych, takich jak wyłącznik awaryjny VPN, maskowanie IP i MTU. Więcej informacji znajdziesz w artykule [VPN Dashboard](../../interface_guide/vpn_dashboard.md).
 
-    * [Jak skonfigurować klienta WireGuard](../../interface_guide/wireguard_client.md)
-    * [Jak skonfigurować serwer WireGuard](../../interface_guide/wireguard_server.md)
+=== "OpenVPN Client"
+
+    Strona OpenVPN Client umożliwia zalogowanie się do zintegrowanej usługi VPN NordVPN i łatwe pobieranie profili do połączenia VPN. Jeśli korzystasz z innych usług VPN, możesz również ręcznie przesłać pliki konfiguracyjne. Więcej informacji znajdziesz w artykule [OpenVPN Client](../../interface_guide/openvpn_client.md).
+
+=== "OpenVPN Server"
+
+    Strona OpenVPN Server umożliwia skonfigurowanie routera jako serwera OpenVPN. Parametry, takie jak adres IP tunelu, protokół transmisji, port nasłuchu czy metoda uwierzytelniania, możesz zmienić bezpośrednio na tej stronie przed wyeksportowaniem pliku konfiguracyjnego, którego klient użyje do połączenia. Więcej informacji znajdziesz w artykule [OpenVPN Server](../../interface_guide/openvpn_server.md).
+
+=== "WireGuard Client"
+
+    Strona WireGuard Client umożliwia zalogowanie się do niektórych zintegrowanych usług VPN i łatwe pobieranie profili do połączenia VPN. Jeśli korzystasz z innych usług VPN, możesz również ręcznie przesłać pliki konfiguracyjne. Więcej informacji znajdziesz w artykule [WireGuard Client](../../interface_guide/wireguard_client.md).
+
+=== "WireGuard Server"
+
+    Strona WireGuard Server umożliwia skonfigurowanie routera jako serwera WireGuard. Parametry, takie jak Tunnel IP, Listen Port czy PrivateKey&PublicKey, możesz zmienić bezpośrednio na tej stronie przed wyeksportowaniem pliku konfiguracyjnego, którego klient użyje do połączenia. Więcej informacji znajdziesz w artykule [WireGuard Server](../../interface_guide/wireguard_server.md).
 
 === "Tor"
 
@@ -144,22 +146,16 @@ Po lewej stronie panelu administracyjnego przejdź do **APPLICATIONS**.
 
 === "GoodCloud"
 
-    Usługa GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} zapewnia łatwy i wygodny sposób zdalnego dostępu do routerów GL.iNet oraz zarządzania nimi.
-    
-    Aby skonfigurować GoodCloud, zapoznaj się z [GoodCloud](../../interface_guide/cloud.md).
+    Usługa GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} zapewnia łatwy i wygodny sposób zdalnego dostępu do routerów GL.iNet oraz zarządzania nimi. Więcej informacji znajdziesz w artykule [GoodCloud](../../interface_guide/cloud.md).
 
 === "AdGuard Home"
 
-    AdGuard Home to zewnętrzne narzędzie blokujące reklamy i mechanizmy śledzące, co pomaga zwiększyć bezpieczeństwo.
-    
-    Aby uzyskać szczegółowe instrukcje, zapoznaj się z [AdGuard Home](../../interface_guide/adguardhome.md).
+    AdGuard Home to zewnętrzne narzędzie blokujące reklamy i mechanizmy śledzące, co pomaga zwiększyć bezpieczeństwo. Więcej informacji znajdziesz w artykule [AdGuard Home](../../interface_guide/adguardhome.md).
 
 
 === "Parental Control"
 
-    Parental Control to zestaw ustawień pomagających zarządzać urządzeniami dzieci i kontrolować sposób ich używania. Obejmuje ograniczanie czasu przed ekranem oraz blokowanie dostępu do określonych treści. Marble oferuje dwie opcje kontroli rodzicielskiej: lokalną wersję opracowaną przez GL.iNet oraz zintegrowaną wersję aplikacji Bark.
-
-    Aby skonfigurować Parental Control, zapoznaj się z [Parental controls](../../interface_guide/parental_control.md).
+    Parental Control to zestaw ustawień pomagających zarządzać urządzeniami dzieci i kontrolować sposób ich używania. Obejmuje ograniczanie czasu przed ekranem oraz blokowanie dostępu do określonych treści. Marble oferuje dwie opcje kontroli rodzicielskiej: lokalną wersję opracowaną przez GL.iNet oraz zintegrowaną wersję aplikacji Bark. Więcej informacji znajdziesz w artykule [Parental controls](../../interface_guide/parental_control.md).
 
 === "ZeroTier"
 
@@ -181,13 +177,11 @@ Po lewej stronie panelu administracyjnego przejdź do **NETWORK**.
     * Open Ports: pozwala monitorować i kontrolować, które porty routera są otwarte, pomagając zapobiegać nieautoryzowanemu dostępowi i potencjalnym zagrożeniom.
     * DMZ (Demilitarized Zone): udostępnia jedno urządzenie w Internecie, przekierowując do niego cały ruch przychodzący.
 
-    Aby uzyskać szczegółowe instrukcje konfiguracji, zapoznaj się z [Firewall](../../interface_guide/firewall.md).
+    Więcej informacji znajdziesz w artykule [Firewall](../../interface_guide/firewall.md).
 
 === "Multi-WAN"
 
-    Multi-WAN to funkcja sieciowa pozwalająca skonfigurować router z wieloma połączeniami internetowymi jednocześnie (np. Ethernet i Repeater). Jeśli bieżące połączenie internetowe przestanie działać, router automatycznie przełączy się na inne połączenie. Zapewnia to płynny i nieprzerwany dostęp do internetu.
-
-    Aby skonfigurować Multi-WAN, zapoznaj się z [Multi-WAN](../../interface_guide/multi-wan.md).
+    Multi-WAN to funkcja sieciowa pozwalająca skonfigurować router z wieloma połączeniami internetowymi jednocześnie (np. Ethernet i Repeater). Jeśli bieżące połączenie internetowe przestanie działać, router automatycznie przełączy się na inne połączenie. Zapewnia to płynny i nieprzerwany dostęp do internetu. Więcej informacji znajdziesz w artykule [Multi-WAN](../../interface_guide/multi-wan.md).
 
 === "LAN"
 
@@ -198,7 +192,7 @@ Po lewej stronie panelu administracyjnego przejdź do **NETWORK**.
     * DHCP: włączenie lub konfiguracja protokołu Dynamic Host Configuration Protocol, który automatycznie przypisuje adresy IP urządzeniom w sieci.
     * Address Reservation: rezerwacja określonych adresów IP dla wybranych urządzeń, aby zawsze otrzymywały ten sam adres z serwera DHCP.
 
-    Aby uzyskać szczegółowe instrukcje konfiguracji, zapoznaj się z [LAN](../../interface_guide/lan.md).
+    Więcej informacji znajdziesz w artykule [LAN](../../interface_guide/lan.md).
 
 === "Guest Network"
 
@@ -207,9 +201,7 @@ Po lewej stronie panelu administracyjnego przejdź do **NETWORK**.
     * Gateway: ustaw adres IP bramy sieci gościnnej.
     * DHCP: konfigurację protokołu Dynamic Host Configuration Protocol dla sieci gościnnej, który automatycznie przypisuje adresy IP urządzeniom łączącym się z tą siecią.
 
-    Sieć gościnna zapewnia gościom dostęp do internetu i izoluje ich ruch od sieci głównej, aby ograniczyć potencjalny wpływ na jej bezpieczeństwo i wydajność.
-    
-    Aby uzyskać szczegółowe instrukcje konfiguracji, zapoznaj się z [Guest Network](../../interface_guide/guest_network.md).
+    Sieć gościnna zapewnia gościom dostęp do internetu i izoluje ich ruch od sieci głównej, aby ograniczyć potencjalny wpływ na jej bezpieczeństwo i wydajność. Więcej informacji znajdziesz w artykule [Guest Network](../../interface_guide/guest_network.md).
 
 
 === "DNS"
@@ -220,9 +212,7 @@ Po lewej stronie panelu administracyjnego przejdź do **NETWORK**.
     * Manual DNS: ręczne ustawienie wybranych serwerów DNS, zapewniające większą kontrolę nad zapytaniami DNS i potencjalnie szybsze rozwiązywanie nazw.
     * DNS Proxy: włączenie proxy DNS do kierowania żądań DNS z urządzeń przez wskazany serwer DNS, zapewniającego dodatkową warstwę kontroli nad ruchem DNS.
 
-    Ustawienia te pozwalają zoptymalizować wydajność i bezpieczeństwo DNS zgodnie z własnymi potrzebami.
-
-    Aby uzyskać szczegółowe instrukcje konfiguracji, zapoznaj się z [DNS](../../interface_guide/dns.md).
+    Ustawienia te pozwalają zoptymalizować wydajność i bezpieczeństwo DNS zgodnie z własnymi potrzebami. Więcej informacji znajdziesz w artykule [DNS](../../interface_guide/dns.md).
 
 === "Network Mode"
 
@@ -233,7 +223,7 @@ Po lewej stronie panelu administracyjnego przejdź do **NETWORK**.
     * Extender: praca jako wzmacniacz zasięgu, który zwiększa zasięg istniejącej sieci bezprzewodowej i eliminuje martwe strefy.
     * WDS (Wireless Distribution System): podobnie jak Extender; wybierz WDS, jeśli główny router obsługuje tryb WDS.
 
-    Aby uzyskać szczegółowe instrukcje konfiguracji, zapoznaj się z [Network Mode](../../interface_guide/network_mode.md).
+    Więcej informacji znajdziesz w artykule [Network Mode](../../interface_guide/network_mode.md).
 
 === "IPv6"
 
@@ -244,9 +234,7 @@ Po lewej stronie panelu administracyjnego przejdź do **NETWORK**.
     * NAT6: wykorzystanie translacji adresów sieciowych dla IPv6 (NAT6) do translacji między wewnętrznymi i zewnętrznymi adresami IPv6, podobnie jak NAT działa w IPv4.
     * Static IPv6: ręczna konfiguracja statycznego adresu IPv6 routera, zapewniająca stały adres dla stabilnej łączności i łatwiejszego zarządzania usługami sieciowymi.
 
-    Tryby te zapewniają elastyczne opcje konfiguracji IPv6 dostosowane do różnych środowisk sieciowych.
-
-    Aby uzyskać szczegółowe instrukcje konfiguracji, zapoznaj się z [IPv6](../../interface_guide/ipv6.md).
+    Tryby te zapewniają elastyczne opcje konfiguracji IPv6 dostosowane do różnych środowisk sieciowych. Więcej informacji znajdziesz w artykule [IPv6](../../interface_guide/ipv6.md).
 
 === "MAC Address"
 
@@ -256,9 +244,7 @@ Po lewej stronie panelu administracyjnego przejdź do **NETWORK**.
     * Clone: sklonowanie adresu MAC konkretnego urządzenia klienckiego. Jest to szczególnie przydatne w sytuacjach, gdy dostęp do sieci jest ograniczony do wybranych urządzeń.
     * Manual: ręczne podanie niestandardowego adresu MAC routera. Dodatkowo możesz użyć przycisku Random, aby wygenerować losowy adres MAC, co zapewnia większą elastyczność i prywatność.
 
-    Funkcje te umożliwiają skuteczne zarządzanie adresami MAC routera, zapewniając zgodność i elastyczność w różnych środowiskach sieciowych.
-
-    Aby uzyskać szczegółowe instrukcje konfiguracji, zapoznaj się z [MAC Address](../../interface_guide/mac_address.md).
+    Funkcje te umożliwiają skuteczne zarządzanie adresami MAC routera, zapewniając zgodność i elastyczność w różnych środowiskach sieciowych. Więcej informacji znajdziesz w artykule [MAC Address](../../interface_guide/mac_address.md).
 
 
 === "Drop-in Gateway"
@@ -269,26 +255,15 @@ Po lewej stronie panelu administracyjnego przejdź do **NETWORK**.
 
     IGMP Snooping to technika optymalizacji sieci stosowana do zarządzania i kontrolowania ruchu multicast. Strona IGMP Snooping umożliwia konfigurację ustawień optymalizujących zarządzanie ruchem multicast w sieci. IGMP Snooping nasłuchuje pakietów protokołu IGMP i wyodrębnia z nich informacje, tworząc oraz utrzymując tablice przekazywania multicast w warstwie 2. Dzięki temu dane grup multicast są przekazywane tylko do hostów, które dołączyły do danej grupy, co zapobiega kierowaniu niechcianego ruchu multicast do innych hostów.
 
-    Ustawienia te pomagają zoptymalizować wydajność i efektywność sieci, szczególnie w środowiskach z dużą ilością ruchu multicast, takich jak strumieniowanie wideo lub gry online.
-
-    Aby uzyskać szczegółowe instrukcje konfiguracji, zapoznaj się z [IGMP Snooping](../../interface_guide/igmp_snooping.md).
+    Ustawienia te pomagają zoptymalizować wydajność i efektywność sieci, szczególnie w środowiskach z dużą ilością ruchu multicast, takich jak strumieniowanie wideo lub gry online. Więcej informacji znajdziesz w artykule [IGMP Snooping](../../interface_guide/igmp_snooping.md).
 
 === "Network Acceleration"
 
-    Akceleracja sieci pozwala zmniejszyć obciążenie procesora i przyspieszyć przekazywanie pakietów. Strona Network Acceleration umożliwia włączenie tej funkcji w celu poprawy ogólnej wydajności sieci. Należy jednak pamiętać, że włączenie akceleracji sieci może powodować konflikty z niektórymi funkcjami.
-
-    Aby uzyskać szczegółowe instrukcje konfiguracji, zapoznaj się z [Network Acceleration](../../interface_guide/network_acceleration.md).
+    Akceleracja sieci pozwala zmniejszyć obciążenie procesora i przyspieszyć przekazywanie pakietów. Strona Network Acceleration umożliwia włączenie tej funkcji w celu poprawy ogólnej wydajności sieci. Należy jednak pamiętać, że włączenie akceleracji sieci może powodować konflikty z niektórymi funkcjami. Więcej informacji znajdziesz w artykule [Network Acceleration](../../interface_guide/network_acceleration.md).
 
 === "NAT Settings"
 
-    Strona NAT Settings umożliwia konfigurację opcji Network Address Translation (NAT) w celu optymalizacji działania wybranych aplikacji i poprawy wydajności sieci. Dostępne ustawienia obejmują:
-
-    * Enable Full Cone NAT: Full Cone NAT może pomóc zmniejszyć opóźnienia w grach, oferując bardziej bezpośrednią i mniej restrykcyjną ścieżkę dla ruchu sieciowego. Jednak włączenie Full Cone NAT może obniżyć poziom bezpieczeństwa, ponieważ ułatwia hostom zewnętrznym inicjowanie połączeń z urządzeniami wewnętrznymi.
-    * Enable SIP ALG: Session Initiation Protocol Application Layer Gateway (SIP ALG) może pomóc ograniczyć problemy spowodowane przez wielokrotny NAT, które mogą wpływać na usługi VoIP. Jednak w większości przypadków SIP ALG nie przynosi korzyści i może powodować problemy, takie jak dźwięk tylko w jedną stronę, brak dzwonienia telefonów, rozłączanie połączeń lub przekierowywanie rozmów bezpośrednio do poczty głosowej.
-
-    Ustawienia te pozwalają dostosować zachowanie NAT routera do potrzeb sieci, równoważąc poprawę wydajności z możliwymi konsekwencjami dla bezpieczeństwa i funkcjonalności.
-
-    Aby uzyskać szczegółowe instrukcje konfiguracji, zapoznaj się z [NAT Settings](../../interface_guide/nat_settings.md).
+    Strona NAT Settings umożliwia konfigurację ustawień translacji adresów sieciowych (NAT) w celu optymalizacji określonych aplikacji i poprawy wydajności sieci. Więcej informacji znajdziesz w artykule [NAT Settings](../../interface_guide/nat_settings.md).
 
 ## System {#system}
 
@@ -304,9 +279,7 @@ Po lewej stronie panelu administracyjnego przejdź do **SYSTEM**.
     * System Info: szczegółowe informacje o systemie routera, w tym wersję firmware, czas pracy i stan sieci.
     * LED Control: włączanie i wyłączanie diod LED routera, co pozwala dostosować wizualne wskaźniki urządzenia.
     
-    Funkcje te zapewniają istotne informacje i narzędzia, które pomagają skutecznie zarządzać pracą routera i ją monitorować.
-
-    Aby uzyskać szczegółowe instrukcje konfiguracji, zapoznaj się z [Overview](../../interface_guide/system_overview.md).
+    Funkcje te zapewniają istotne informacje i narzędzia, które pomagają skutecznie zarządzać pracą routera i ją monitorować. Więcej informacji znajdziesz w artykule [Overview](../../interface_guide/system_overview.md).
 
 === "Upgrade"
 
@@ -315,9 +288,7 @@ Po lewej stronie panelu administracyjnego przejdź do **SYSTEM**.
     * Online Upgrade: automatyczne sprawdzanie dostępności najnowszej wersji firmware na serwerze producenta. Jeśli jest dostępna online, możesz ją zainstalować.
     * Local Upgrade: ręczne wgranie pliku firmware z komputera, co daje większą kontrolę nad wersją i momentem aktualizacji.
 
-    Opcje te pozwalają utrzymywać router w aktualnym stanie, korzystając z najnowszych usprawnień i poprawek.
-
-    Aby uzyskać szczegółowe instrukcje konfiguracji, zapoznaj się z [Upgrade](../../interface_guide/upgrade.md).
+    Opcje te pozwalają utrzymywać router w aktualnym stanie, korzystając z najnowszych usprawnień i poprawek. Więcej informacji znajdziesz w artykule [Upgrade](../../interface_guide/upgrade.md).
 
 === "Scheduled Tasks"
 
@@ -328,15 +299,11 @@ Po lewej stronie panelu administracyjnego przejdź do **SYSTEM**.
     * 5GHz Wi-Fi Status Schedule: Utwórz harmonogram włączania lub wyłączania pasma Wi-Fi 5GHz o określonych porach, aby zoptymalizować wykorzystanie sieci i efektywność energetyczną.
     * Harmonogram stanu Wi-Fi 2.4GHz: ustaw harmonogram sterowania pasmem Wi-Fi 2.4GHz, aby lepiej zarządzać dostępnością sieci i zużyciem energii.
     
-    Te opcje harmonogramu zapewniają większą kontrolę nad działaniem routera, dzięki czemu może on lepiej odpowiadać Twoim potrzebom i preferencjom.
-
-    Szczegółowe instrukcje i więcej informacji znajdziesz w [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
+    Te opcje harmonogramu zapewniają większą kontrolę nad działaniem routera, dzięki czemu może on lepiej odpowiadać Twoim potrzebom i preferencjom. Więcej informacji znajdziesz w artykule [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
 
 === "Time Zone"
 
-    Strona Time Zone umożliwia ustawienie właściwej strefy czasowej routera, dzięki czemu wszystkie zaplanowane zadania, logi i zdarzenia systemowe mają poprawne znaczniki czasu zgodne z Twoim czasem lokalnym. Jest to istotne dla zachowania dokładnych rejestrów i prawidłowego działania konfiguracji zależnych od czasu.
-
-    Aby uzyskać szczegółowe instrukcje konfiguracji, zapoznaj się z [Time Zone](../../interface_guide/time_zone.md).
+    Strona Time Zone umożliwia ustawienie właściwej strefy czasowej routera, dzięki czemu wszystkie zaplanowane zadania, logi i zdarzenia systemowe mają poprawne znaczniki czasu zgodne z Twoim czasem lokalnym. Jest to istotne dla zachowania dokładnych rejestrów i prawidłowego działania konfiguracji zależnych od czasu. Więcej informacji znajdziesz w artykule [Time Zone](../../interface_guide/time_zone.md).
 
 
 === "Log"
@@ -349,9 +316,7 @@ Po lewej stronie panelu administracyjnego przejdź do **SYSTEM**.
     * Cloud Log: logi interakcji i działań związanych z usługami GoodCloud zintegrowanymi z routerem.
     * Nginx Log: logi serwera WWW Nginx, jeśli jest używany przez router, zawierające informacje o ruchu WWW i działaniu serwera.
     
-    Dodatkowo strona zawiera przycisk Export Log, który pozwala wyeksportować wszystkie zebrane logi do analizy przez wsparcie techniczne. Funkcja ta jest bardzo przydatna przy diagnozowaniu złożonych problemów i uzyskiwaniu profesjonalnej pomocy.
-
-    Aby uzyskać szczegółowe instrukcje konfiguracji, zapoznaj się z [Log](../../interface_guide/log.md).
+    Dodatkowo strona zawiera przycisk Export Log, który pozwala wyeksportować wszystkie zebrane logi do analizy przez wsparcie techniczne. Funkcja ta jest bardzo przydatna przy diagnozowaniu złożonych problemów i uzyskiwaniu profesjonalnej pomocy. Więcej informacji znajdziesz w artykule [Log](../../interface_guide/log.md).
 
 ---
 
@@ -363,18 +328,12 @@ Po lewej stronie panelu administracyjnego przejdź do **SYSTEM**.
     * Local Access Control: zarządzanie dostępem do interfejsu routera z urządzeń podłączonych do sieci lokalnej i jego ograniczanie.
     * Remote Access Control: konfiguracja i ograniczanie dostępu do interfejsu routera z lokalizacji zdalnych przez internet, co zwiększa ochronę przed zagrożeniami zewnętrznymi.
 
-    Ustawienia te pomagają utrzymać bezpieczne środowisko sieciowe, chroniąc zarówno router, jak i podłączone urządzenia.
-
-    Szczegółowe instrukcje konfiguracji i dodatkowe informacje znajdziesz w sekcji [Security](../../interface_guide/security.md).
+    Ustawienia te pomagają utrzymać bezpieczne środowisko sieciowe, chroniąc zarówno router, jak i podłączone urządzenia. Więcej informacji znajdziesz w artykule [Security](../../interface_guide/security.md).
 
 === "Reset Firmware"
 
-    Strona Reset Firmware umożliwia przywrócenie bieżącej wersji firmware routera do ustawień domyślnych, usuwając wszystkie niestandardowe konfiguracje. Proces ten przywraca ustawienia domyślne aktualnie zainstalowanej wersji firmware. Może to być przydatne przy rozwiązywaniu uporczywych problemów lub gdy chcesz rozpocząć konfigurację od nowa z domyślnymi ustawieniami bieżącej wersji firmware.
-
-    Aby uzyskać szczegółowe instrukcje konfiguracji, zapoznaj się z [Reset Firmware](../../interface_guide/reset_firmware.md).
+    Strona Reset Firmware umożliwia przywrócenie bieżącej wersji firmware routera do ustawień domyślnych, usuwając wszystkie niestandardowe konfiguracje. Proces ten przywraca ustawienia domyślne aktualnie zainstalowanej wersji firmware. Może to być przydatne przy rozwiązywaniu uporczywych problemów lub gdy chcesz rozpocząć konfigurację od nowa z domyślnymi ustawieniami bieżącej wersji firmware. Więcej informacji znajdziesz w artykule [Reset Firmware](../../interface_guide/reset_firmware.md).
 
 === "Advanced Settings"
 
-    Strona Advanced Settings zapewnia dostęp do zaawansowanych opcji konfiguracji przez interfejs OpenWrt LuCI, umożliwiając doświadczonym użytkownikom precyzyjne dostrojenie ustawień i funkcji routera poza podstawowymi opcjami interfejsu. Obejmuje to szczegółową konfigurację sieci, ustawienia zapory i inne zaawansowane dostosowania systemowe.
-
-    Aby uzyskać szczegółowe instrukcje konfiguracji, zapoznaj się z [Advanced Settings](../../interface_guide/advanced_settings.md).
+    Strona Advanced Settings zapewnia dostęp do zaawansowanych opcji konfiguracji przez interfejs OpenWrt LuCI, umożliwiając doświadczonym użytkownikom precyzyjne dostrojenie ustawień i funkcji routera poza podstawowymi opcjami interfejsu. Obejmuje to szczegółową konfigurację sieci, ustawienia zapory i inne zaawansowane dostosowania systemowe. Więcej informacji znajdziesz w artykule [Advanced Settings](../../interface_guide/advanced_settings.md).

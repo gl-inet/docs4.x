@@ -6,7 +6,7 @@ Creta (GL-AR750) は、デュアルバンド対応のトラベル向け AC ル�
 
 ![ar750 overview](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750/product_info/ar750_overview.png){class="glboxshadow"}
 
-### 仕様 {#specifications}
+## 仕様 {#specifications}
 
 [GL-AR750 仕様](https://www.gl-inet.com/products/gl-ar750/#specs){target="_blank"}
 
@@ -37,15 +37,13 @@ Wi-Fi またはイーサネットを使用して、パソコンまたはモバ�
 
     イーサネットケーブルでデバイスをルーターの LAN ポートに接続します。
 
-### 3. Creta をインターネットに接続する {#3-connect-creta-to-the-internet}
+### 3. Web管理パネルにログインする {#3-log-in-to-web-admin-panel}
+
+Webブラウザーを開き、アドレスバーに`192.168.8.1`と入力します。言語を選択し、管理者パスワードを設定して、**Apply**をクリックします。
+
+### 4. Cretaをインターネットに接続する {#4-connect-creta-to-the-internet}
 
 **注：** 以下の説明は、Web 管理パネルからルーターをインターネットへ接続する場合の手順です。Web 管理パネルの代わりに GL.iNet アプリを使う場合は、[アプリをダウンロード](https://www.gl-inet.com/app/){target="_blank"}して、画面の案内に従ってください。
-
-#### 1. ルーターの Web 管理パネルにログインする {#1-log-in-to-the-router-web-admin-panel}
-
-Web ブラウザのアドレスバーに `192.168.8.1` を入力します。言語を選択して **Next** をクリックします。管理者パスワードを設定してから **Apply** をクリックします。
-
-#### 2. インターネット接続方法を設定する {#2-set-up-your-internet-connection-methods}
 
 === "イーサネット"
 

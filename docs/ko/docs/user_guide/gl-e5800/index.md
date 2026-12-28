@@ -208,7 +208,7 @@ Power 버튼을 **3초** 동안 길게 누르거나 전원 어댑터를 연결�
     2. 라우터가 이 Nano-SIM 카드를 통해 자동으로 연결을 시작합니다. 잠시 기다린 후 연결이 성공했는지 확인하세요.
     3. Mudi 7이 인터넷에 성공적으로 연결되면 터치스크린 오른쪽 위에 신호 막대와 셀룰러 상태가 표시됩니다. 웹 관리 패널에서도 연결 세부 정보를 확인할 수 있습니다.
 
-    자세한 내용은 [셀룰러를 통해 인터넷에 연결](../../interface_guide/internet_cellular_v4.10.md#network-setup)을 참조하세요.
+    자세한 내용은 [셀룰러를 통해 인터넷에 연결](../../interface_guide/internet_cellular_v4.10.md#network-setup) 문서를 참조하세요.
 
     **참고**:
 
@@ -226,7 +226,7 @@ Power 버튼을 **3초** 동안 길게 누르거나 전원 어댑터를 연결�
 
     3. Mudi 7이 인터넷에 성공적으로 연결되면 터치스크린 오른쪽 위에 이더넷 포트 아이콘이 표시됩니다. 웹 관리 패널에서도 연결 세부 정보를 확인할 수 있습니다.
 
-    자세한 내용은 [이더넷 케이블을 통해 인터넷에 연결](../../interface_guide/internet_ethernet.md)을 참조하세요.
+    자세한 내용은 [이더넷 케이블을 통해 인터넷에 연결](../../interface_guide/internet_ethernet.md) 문서를 참조하세요.
 
 ??? note "리피터"
     
@@ -237,7 +237,7 @@ Power 버튼을 **3초** 동안 길게 누르거나 전원 어댑터를 연결�
     3. 비밀번호를 입력하고 **Apply**를 클릭하세요.
     4. Mudi 7이 인터넷에 성공적으로 연결되면 터치스크린 오른쪽 위에 Wi-Fi 아이콘이 표시됩니다. 웹 관리 패널에서도 연결 세부 정보를 확인할 수 있습니다.
 
-    자세한 내용은 [기존 Wi-Fi 네트워크를 통해 인터넷에 연결](../../interface_guide/internet_repeater.md)을 참조하세요.
+    자세한 내용은 [기존 Wi-Fi 네트워크를 통해 인터넷에 연결](../../interface_guide/internet_repeater.md) 문서를 참조하세요.
 
 ??? note "테더링"
 
@@ -250,7 +250,7 @@ Power 버튼을 **3초** 동안 길게 누르거나 전원 어댑터를 연결�
         USB 모드의 차이를 자세히 알아보려면 [여기](../../tutorials/what_is_usb-c_otg_and_how_to_share_your_network_via_usb-c_otg.md)를 클릭하세요.
     4. Mudi 7이 인터넷에 성공적으로 연결되면 터치스크린 오른쪽 위에 체인 링크 아이콘이 표시됩니다. 웹 관리 패널에서도 연결 세부 정보를 확인할 수 있습니다.
 
-    자세한 내용은 [USB 테더링을 통해 인터넷에 연결](../../interface_guide/internet_tethering.md)을 참조하세요.
+    자세한 내용은 [USB 테더링을 통해 인터넷에 연결](../../interface_guide/internet_tethering.md) 문서를 참조하세요.
 
 ??? note "USB 이더넷"
 
@@ -366,17 +366,13 @@ Mudi 7 웹 관리 패널에 로그인하여 더 많은 설정을 구성하거나
 
 웹 관리 패널 왼쪽에서 **INTERNET** 메뉴로 이동하세요.
 
-Internet 페이지에는 라우터의 인터넷 연결 상태, Wi-Fi 상태 및 연결된 장치 수가 표시됩니다. Mudi 7에서는 이더넷, 리피터, 테더링, 셀룰러 및 USB 이더넷을 구성할 수 있습니다. Setup Wizard를 사용하여 인터넷 액세스 구성을 안내받을 수 있습니다.
-
-인터넷을 설정하려면 [인터넷 설정](#4-internet-setup)을 참조하세요.
+Internet 페이지에는 라우터의 인터넷 연결 상태, Wi-Fi 상태 및 연결된 장치 수가 표시됩니다. Mudi 7에서는 이더넷, 리피터, 테더링, 셀룰러 및 USB 이더넷을 구성할 수 있습니다. Setup Wizard를 사용하여 인터넷 액세스 구성을 안내받을 수 있습니다. 자세한 내용은 [인터넷 설정](#4-internet-setup) 문서를 참조하세요.
 
 ## 무선 {#wireless}
 
 웹 관리 패널 왼쪽에서 **WIRELESS** 메뉴로 이동하세요.
 
-Wireless 페이지에서는 Mudi 7의 Main Network, Guest Network 및 IoT Network를 구성할 수 있습니다. Mudi 7은 2.4 GHz, 5 GHz 및 6 GHz 대역을 지원하며 Wi-Fi 네트워크에 따라 사용 가능한 주파수 대역이 다를 수 있습니다.
-
-무선 설정은 [무선](../../interface_guide/wireless.md)을 참조하세요.
+Wireless 페이지에서는 Mudi 7의 Main Network, Guest Network 및 IoT Network를 구성할 수 있습니다. Mudi 7은 2.4 GHz, 5 GHz 및 6 GHz 대역을 지원하며 Wi-Fi 네트워크에 따라 사용 가능한 주파수 대역이 다를 수 있습니다. 자세한 내용은 [무선](../../interface_guide/wireless.md) 문서를 참조하세요.
 
 **참고**: Mudi 7의 무선 설정에는 다른 GL.iNet Wi-Fi 7 라우터와 차이점이 있습니다.
 
@@ -388,9 +384,7 @@ Wireless 페이지에서는 Mudi 7의 Main Network, Guest Network 및 IoT Networ
 
 웹 관리 패널 왼쪽에서 **CLIENTS** 메뉴로 이동하세요.
 
-Clients 페이지에는 연결된 장치 정보가 표시됩니다. 각 클라이언트에 대해 이름, IP 및 MAC 주소, 다운로드 및 업로드 속도, 총 트래픽이 표시되며 클라이언트를 차단하거나 기타 작업을 수행할 수 있습니다.
-
-클라이언트를 설정하려면 [클라이언트](../../interface_guide/clients.md)를 참조하세요.
+Clients 페이지에는 연결된 장치 정보가 표시됩니다. 각 클라이언트에 대해 이름, IP 및 MAC 주소, 다운로드 및 업로드 속도, 총 트래픽이 표시되며 클라이언트를 차단하거나 기타 작업을 수행할 수 있습니다. 자세한 내용은 [클라이언트](../../interface_guide/clients.md) 문서를 참조하세요.
 
 ## 클라우드 서비스 {#cloud-services}
 
@@ -398,41 +392,42 @@ Clients 페이지에는 연결된 장치 정보가 표시됩니다. 각 클라�
 
 === "GL.iNet 계정"
 
-    GL.iNet 계정을 사용하면 장치와 클라우드 서비스를 연결하고 관리할 수 있습니다. 하나의 GL.iNet 계정으로 GoodCloud와 glinet App에 모두 원활하게 액세스할 수 있어 안전성과 사용 환경이 향상됩니다. 이를 통해 언제 어디서나 네트워크를 더 편리하게 관리할 수 있습니다.
-
-    GL.iNet 계정을 설정하려면 [GL.iNet 계정](../../interface_guide/glinet_account.md)을 참조하세요.
+    GL.iNet 계정을 사용하면 장치와 클라우드 서비스를 연결하고 관리할 수 있습니다. 하나의 GL.iNet 계정으로 GoodCloud와 glinet App에 모두 원활하게 액세스할 수 있어 안전성과 사용 환경이 향상됩니다. 이를 통해 언제 어디서나 네트워크를 더 편리하게 관리할 수 있습니다. 자세한 내용은 [GL.iNet 계정](../../interface_guide/glinet_account.md) 문서를 참조하세요.
 
 === "GoodCloud"
 
-    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} 클라우드 관리 서비스는 GL.iNet 라우터에 원격으로 액세스하고 관리하는 간단하고 편리한 방법을 제공합니다.
-
-    GoodCloud를 설정하려면 [GoodCloud](../../interface_guide/cloud.md)를 참조하세요.
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} 클라우드 관리 서비스는 GL.iNet 라우터에 원격으로 액세스하고 관리하는 간단하고 편리한 방법을 제공합니다. 자세한 내용은 [GoodCloud](../../interface_guide/cloud.md) 문서를 참조하세요.
 
 === "GoodPAS"
 
-    GoodPAS는 원활한 원격 액세스와 장치 관리를 위해 설계된 고급 네트워킹 기능입니다. GL.iNet 라우터 통합을 위해 제작된 GoodPAS는 트래픽 난독화가 내장된 AmneziaWG 프로토콜을 사용하여 안전하고 안정적인 연결을 제공합니다. GoodPAS를 사용하면 홈 네트워크에 원격으로 액세스할 수 있습니다. 홈 라우터가 GoodPAS 출구 노드로 작동하면 GoodPAS를 통해 전송되는 인터넷 트래픽은 해당 라우터의 WAN 공인 IP 주소를 사용합니다.
-
-    GoodPAS를 설정하려면 [GoodPAS](../../interface_guide/goodpas.md)를 참조하세요.
+    GoodPAS는 원활한 원격 액세스와 장치 관리를 위한 네트워크 기능입니다. 트래픽 난독화 기능이 있는 AmneziaWG 프로토콜을 사용하여 VPN 연결이 탐지되거나 가로채질 가능성을 줄입니다. GoodPAS를 사용하면 Main Node와 하나 이상의 Client Node 사이에 안전한 연결을 설정할 수 있습니다. Mudi 7 라우터는 Client Node로 작동하여 Main Node에 연결할 수 있습니다. 홈 네트워크에 Main Node를 설정하면 Mudi 7에 연결된 장치가 홈 네트워크에 원격으로 액세스하고 인터넷 트래픽을 해당 네트워크를 통해 라우팅할 수 있습니다. 자세한 내용은 [GoodPAS](../../interface_guide/goodpas.md) 문서를 참조하세요.
 
 ## VPN {#vpn}
 
 웹 관리 패널 왼쪽에서 **VPN** 메뉴로 이동하세요.
 
-VPN(가상 사설망)은 장치와 VPN 서버 사이의 트래픽을 안전하게 암호화합니다. VPN 클라이언트는 개인정보 보호와 보안을 강화하고, VPN 서버는 원격 네트워크에 액세스할 수 있게 합니다. Mudi 7은 OpenVPN 및 WireGuard를 지원합니다.
+VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화된 터널을 생성합니다. VPN 클라이언트에 추가적인 개인정보 보호와 보안을 제공하고 VPN 서버 측의 원격 네트워크에 액세스할 수 있도록 합니다.
 
-=== "OpenVPN"
+아래 탭을 클릭하여 GL.iNet 라우터의 VPN 기능을 알아보세요.
 
-    Mudi 7 및 다른 GL.iNet 라우터는 강력한 보안을 제공하는 OpenVPN 프로토콜을 지원합니다. OpenVPN을 설정하려면 다음 튜토리얼을 따르세요.
+=== "VPN Dashboard"
 
-    * [OpenVPN 클라이언트 설정 방법](../../interface_guide/openvpn_client.md)
-    * [OpenVPN 서버 설정 방법](../../interface_guide/openvpn_server.md)
+    VPN 대시보드에는 라우팅 규칙, 연결된 서버, 트래픽 통계, 클라이언트 가상 IP 및 연결 로그 등의 VPN 연결 정보가 표시됩니다. 또한 VPN 킬 스위치, IP 마스커레이딩 및 MTU 등의 고급 설정을 구성할 수 있습니다. 자세한 내용은 [VPN 대시보드](../../interface_guide/vpn_dashboard.md)를 참조하세요.
 
-=== "WireGuard"
+=== "VPN Client Profile"
 
-    Mudi 7 및 다른 GL.iNet 라우터는 빠른 속도와 편리함을 제공하는 WireGuard 프로토콜을 지원합니다. WireGuard를 설정하려면 다음 튜토리얼을 따르세요.
+    VPN Client Profile 페이지에서는 VPN 클라이언트 연결을 더 간편하게 관리할 수 있습니다. 일부 통합 VPN 서비스에 로그인하여 연결용 프로필을 쉽게 다운로드하거나 다른 VPN 제공업체 웹사이트에서 내보낸 구성 파일을 수동으로 업로드할 수 있습니다. 자세한 내용은 [VPN 클라이언트 프로필](../../interface_guide/vpn_client_profile.md)을 참조하세요.
 
-    * [WireGuard 클라이언트 설정 방법](../../interface_guide/wireguard_client.md)
-    * [WireGuard 서버 설정 방법](../../interface_guide/wireguard_server.md)
+    - 라우터를 OpenVPN 클라이언트로 설정하려면 [OpenVPN Client](../../interface_guide/openvpn_client.md)를 참조하세요.
+    - 라우터를 WireGuard 클라이언트로 설정하려면 [WireGuard Client](../../interface_guide/wireguard_client.md)를 참조하세요.
+
+=== "OpenVPN Server"
+
+    OpenVPN은 가상 사설망 기술을 사용하여 안전한 사이트 간 연결 또는 지점 간 연결을 설정하는 오픈 소스 VPN 프로토콜입니다. 라우터를 OpenVPN 서버로 설정할 수 있습니다. 자세한 내용은 [OpenVPN 서버](../../interface_guide/openvpn_server.md) 문서를 참조하세요.
+
+=== "WireGuard Server"
+
+    WireGuard®는 최신 암호화 기술을 사용하는 매우 단순하면서도 빠르고 현대적인 VPN입니다. IPSec보다 더 빠르고, 단순하고, 가볍고, 유용하면서 복잡한 설정 부담을 줄이는 것을 목표로 합니다. 라우터를 WireGuard 서버로 설정할 수 있습니다. 자세한 내용은 [WireGuard 서버](../../interface_guide/wireguard_server.md) 문서를 참조하세요.
 
 ## 네트워크 {#network}
 
@@ -440,68 +435,47 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이의 트래픽을 안전하�
 
 === "Multi-WAN"
 
-    Multi-WAN은 이더넷, 리피터, 테더링, 셀룰러 및 USB 이더넷과 같은 여러 인터넷 연결을 동시에 사용하도록 라우터를 설정할 수 있는 네트워킹 기능입니다. 현재 인터넷 연결에 장애가 발생하면 라우터가 자동으로 다른 인터넷 연결로 전환합니다. 이를 통해 원활하고 중단 없는 인터넷 액세스를 보장합니다.
-
-    Multi-WAN을 설정하려면 [Multi-WAN](../../interface_guide/multi-wan.md)을 참조하세요.
+    Multi-WAN은 이더넷, 리피터, 테더링, 셀룰러 및 USB 이더넷과 같은 여러 인터넷 연결을 동시에 사용하도록 라우터를 설정할 수 있는 네트워킹 기능입니다. 현재 인터넷 연결에 장애가 발생하면 라우터가 자동으로 다른 인터넷 연결로 전환합니다. 이를 통해 원활하고 중단 없는 인터넷 액세스를 보장합니다. 자세한 내용은 [Multi-WAN](../../interface_guide/multi-wan.md) 문서를 참조하세요.
 
 === "서브넷"
 
-    Subnet 페이지에서는 Main Network, Guest Network, IoT Network 및 사용자 지정 VLAN 네트워크를 중앙에서 구성하고 관리할 수 있습니다. 여러 서브넷을 생성하고 관리하여 서로 다른 장치 유형 또는 트래픽을 격리할 수 있습니다.
-
-    서브넷을 설정하려면 [서브넷](../../interface_guide/subnet.md)을 참조하세요.
+    Subnet 페이지에서는 Main Network, Guest Network, IoT Network 및 사용자 지정 VLAN 네트워크를 중앙에서 구성하고 관리할 수 있습니다. 여러 서브넷을 생성하고 관리하여 서로 다른 장치 유형 또는 트래픽을 격리할 수 있습니다. 자세한 내용은 [서브넷](../../interface_guide/subnet.md) 문서를 참조하세요.
 
 === "이더넷 포트"
 
     Ethernet Port 페이지에서는 이더넷 포트 역할(WAN/LAN으로 사용)을 설정하고, WAN 인터페이스의 MAC 모드와 MAC 주소를 전환하며, 협상된 포트 속도를 표시할 수 있습니다.
 
-    Mudi 7에는 기본적으로 LAN으로 설정된 이더넷 포트가 하나 있습니다. 터치스크린 또는 웹 관리 패널에서 WAN으로 전환할 수 있습니다.
+    Mudi 7에는 기본적으로 LAN으로 설정된 이더넷 포트가 하나 있습니다. 터치스크린 또는 웹 관리 패널에서 WAN으로 전환할 수 있습니다. 자세한 내용은 [이더넷 포트](../../interface_guide/ethernet_port_v4.10.md) 문서를 참조하세요.
 
-    이더넷 포트를 설정하려면 [이더넷 포트](../../interface_guide/ethernet_port_v4.10.md)를 참조하세요.
-
----
+<br>
 
 === "DNS"
 
-    DNS 페이지에서는 사용자 지정 DNS 서버 설정, DNS 리바인딩 공격 보호 활성화, 모든 클라이언트의 DNS 설정 재정의, 사용자 지정 DNS가 VPN DNS를 재정의하도록 허용할 수 있습니다. 업스트림 장치에서 자동으로 가져온 DNS 서버를 사용하거나 사용자 지정 DNS 서버를 수동으로 지정할 수 있습니다.
-
-    DNS를 설정하려면 [DNS](../../interface_guide/dns.md)를 참조하세요.
+    DNS 페이지에서는 사용자 지정 DNS 서버 설정, DNS 리바인딩 공격 보호 활성화, 모든 클라이언트의 DNS 설정 재정의, 사용자 지정 DNS가 VPN DNS를 재정의하도록 허용할 수 있습니다. 업스트림 장치에서 자동으로 가져온 DNS 서버를 사용하거나 사용자 지정 DNS 서버를 수동으로 지정할 수 있습니다. 자세한 내용은 [DNS](../../interface_guide/dns.md) 문서를 참조하세요.
 
 === "IPv6"
 
-    IPv6(Internet Protocol version 6)는 IPv4를 대체하도록 설계된 최신 인터넷 프로토콜입니다. 훨씬 더 큰 주소 공간을 제공하여 사실상 제한 없이 고유 IP 주소를 사용할 수 있으며, 이는 인터넷에 연결되는 장치 수 증가에 대응하는 데 필수적입니다.
-
-    IPV6을 설정하려면 [IPV6](../../interface_guide/ipv6.md)을 참조하세요.
+    IPv6(Internet Protocol version 6)는 IPv4를 대체하도록 설계된 최신 인터넷 프로토콜입니다. 훨씬 더 큰 주소 공간을 제공하여 사실상 제한 없이 고유 IP 주소를 사용할 수 있으며, 이는 인터넷에 연결되는 장치 수 증가에 대응하는 데 필수적입니다. 자세한 내용은 [IPV6](../../interface_guide/ipv6.md) 문서를 참조하세요.
 
 === "IGMP 스누핑"
 
-    IGMP 스누핑은 이더넷 스위치에서 멀티캐스트 트래픽을 관리하고 제어하는 네트워크 최적화 기술입니다.
+    IGMP 스누핑은 이더넷 스위치에서 멀티캐스트 트래픽을 관리하고 제어하는 네트워크 최적화 기술입니다. 자세한 내용은 [IGMP 스누핑](../../interface_guide/igmp_snooping.md) 문서를 참조하세요.
 
-    IGMP 스누핑을 설정하려면 [IGMP 스누핑](../../interface_guide/igmp_snooping.md)을 참조하세요.
-
----
+<br>
 
 === "네트워크 모드"
 
-    네트워크 모드는 장치가 네트워크에 연결되고 다른 장치와 통신하는 방식을 결정하는 구성입니다.
-
-    네트워크 모드를 설정하려면 [네트워크 모드](../../interface_guide/network_mode.md)를 참조하세요.
+    네트워크 모드는 장치가 네트워크에 연결되고 다른 장치와 통신하는 방식을 결정하는 구성입니다. 자세한 내용은 [네트워크 모드](../../interface_guide/network_mode.md) 문서를 참조하세요.
 
     **참고**: Mudi 7은 Router, Access Point 및 Extender 모드를 지원합니다. WDS 모드는 지원하지 않습니다.
 
 === "드롭인 게이트웨이"
 
-    드롭인 게이트웨이는 AdGuard Home, 암호화된 DNS 및 VPN 클라이언트를 포함하여 기본 라우터의 기능을 확장합니다.
-
-    드롭인 게이트웨이를 설정하려면 다음 링크를 참조하세요.
-
-    - [드롭인 게이트웨이](../../interface_guide/drop-in_gateway.md)
-    - [드롭인 게이트웨이 설정 방법](../../tutorials/how_to_set_up_drop_in_gateway.md)
+    드롭인 게이트웨이는 AdGuard Home, 암호화된 DNS 및 VPN 클라이언트를 포함하여 기본 라우터의 기능을 확장합니다. 자세한 내용은 [Drop-in Gateway](../../interface_guide/drop-in_gateway.md) 문서를 참조하세요.
 
 === "네트워크 가속"
 
-    네트워크 가속은 CPU 부하를 줄이고 트래픽 패킷 전달 속도를 높일 수 있습니다.
-
-    네트워크 가속을 설정하려면 [네트워크 가속](../../interface_guide/network_acceleration.md)을 참조하세요.
+    네트워크 가속은 CPU 부하를 줄이고 트래픽 패킷 전달 속도를 높일 수 있습니다. 자세한 내용은 [네트워크 가속](../../interface_guide/network_acceleration.md) 문서를 참조하세요.
 
 ## 트래픽 제어 {#flow-control}
 
@@ -511,41 +485,29 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이의 트래픽을 안전하�
 
     DPI(Deep Packet Inspection)는 지능형 네트워크 관리의 핵심 기능입니다. 기존 라우터의 한계(출발지 또는 목적지 주소만 식별)를 극복하고 데이터 패킷 페이로드를 심층 분석하며, 특성 라이브러리 비교를 통해 사용자가 액세스한 애플리케이션과 웹사이트를 정확하게 식별하여 세분화된 트래픽 분류 및 제어를 가능하게 합니다.
 
-    [Netify](https://www.netify.ai/){target="_blank"}와 통합된 GL.iNet DPI 기능은 효율적인 배포를 위해 경량 임베디드 플러그인을 사용합니다. Netify의 온라인 업데이트 서명 데이터베이스를 통해 안정적인 관리를 제공하므로 네트워크 제어가 더욱 정확하고 효율적입니다.
-
-    자세한 내용은 [DPI 엔진](../../interface_guide/dpi_engine.md)을 참조하세요.
+    [Netify](https://www.netify.ai/){target="_blank"}와 통합된 GL.iNet DPI 기능은 효율적인 배포를 위해 경량 임베디드 플러그인을 사용합니다. Netify의 온라인 업데이트 서명 데이터베이스를 통해 안정적인 관리를 제공하므로 네트워크 제어가 더욱 정확하고 효율적입니다. 자세한 내용은 [DPI 엔진](../../interface_guide/dpi_engine.md) 문서를 참조하세요.
 
 === "데이터 통계"
 
-    데이터 통계는 애플리케이션별 네트워크 사용량을 분류하고 시각화하는 지능형 트래픽 인사이트 대시보드를 제공합니다. 이를 통해 실시간 및 과거 트래픽을 모니터링하여 네트워크 인식과 제어를 향상할 수 있습니다.
-
-    자세한 내용은 [데이터 통계](../../interface_guide/data_statistics.md)를 참조하세요.
+    데이터 통계는 애플리케이션별 네트워크 사용량을 분류하고 시각화하는 지능형 트래픽 인사이트 대시보드를 제공합니다. 이를 통해 실시간 및 과거 트래픽을 모니터링하여 네트워크 인식과 제어를 향상할 수 있습니다. 자세한 내용은 [데이터 통계](../../interface_guide/data_statistics.md) 문서를 참조하세요.
 
 === "콘텐츠 필터"
 
-    콘텐츠 필터는 DPI 기반 분류를 통해 스마트한 온라인 안전 기능을 제공하며, 유해하거나 악성인 웹사이트를 자동으로 차단하여 네트워크를 깨끗하고 안전하게 유지합니다.
+    콘텐츠 필터는 DPI 기반 분류를 통해 스마트한 온라인 안전 기능을 제공하며, 유해하거나 악성인 웹사이트를 자동으로 차단하여 네트워크를 깨끗하고 안전하게 유지합니다. 자세한 내용은 [콘텐츠 필터](../../interface_guide/content_filter.md) 문서를 참조하세요.
 
-    자세한 내용은 [콘텐츠 필터](../../interface_guide/content_filter.md)를 참조하세요.
-
----
+<br>
 
 === "QoS"
 
-    QoS(Quality of Service)는 네트워크가 혼잡할 때 중요한 활동(예: 화상 통화, 게임)의 우선순위를 지정하여 대역폭 할당을 최적화하고 지연 시간을 줄이며 전반적인 네트워크 성능을 향상합니다. 이는 로컬 클라이언트 트래픽과 VPN 클라이언트 터널 트래픽에 적용되지만, 라우터가 VPN 서버로 작동할 때 수신되는 트래픽에는 적용되지 않습니다.
-
-    자세한 내용은 [QoS](../../interface_guide/qos.md)를 참조하세요.
+    QoS(Quality of Service)는 네트워크가 혼잡할 때 중요한 활동(예: 화상 통화, 게임)의 우선순위를 지정하여 대역폭 할당을 최적화하고 지연 시간을 줄이며 전반적인 네트워크 성능을 향상합니다. 이는 로컬 클라이언트 트래픽과 VPN 클라이언트 터널 트래픽에 적용되지만, 라우터가 VPN 서버로 작동할 때 수신되는 트래픽에는 적용되지 않습니다. 자세한 내용은 [QoS](../../interface_guide/qos.md) 문서를 참조하세요.
 
 === "SQM"
 
-    SQM(Smart Queue Management)은 라우터의 네트워크 트래픽을 지능적으로 관리하여 지연 시간과 "bufferbloat"를 최소화하고 더욱 원활한 게임과 음성 통화를 지원합니다.
-
-    자세한 내용은 [SQM](../../interface_guide/sqm.md)을 참조하세요.
+    SQM(Smart Queue Management)은 라우터의 네트워크 트래픽을 지능적으로 관리하여 지연 시간과 "bufferbloat"를 최소화하고 더욱 원활한 게임과 음성 통화를 지원합니다. 자세한 내용은 [SQM](../../interface_guide/sqm.md) 문서를 참조하세요.
 
 === "자녀 보호 기능"
 
-    자녀 보호 기능은 유연한 일정과 콘텐츠 제한을 통해 자녀의 온라인 활동을 관리하도록 설계되었습니다. 부적절한 앱과 웹사이트를 한 번의 클릭으로 차단하거나 필요에 따라 도메인을 직접 입력할 수 있습니다.
-
-    자녀 보호 기능을 설정하려면 [자녀 보호 기능](../../interface_guide/parental_control_v4.9.md)을 참조하세요.
+    자녀 보호 기능은 유연한 일정과 콘텐츠 제한을 통해 자녀의 온라인 활동을 관리하도록 설계되었습니다. 부적절한 앱과 웹사이트를 한 번의 클릭으로 차단하거나 필요에 따라 도메인을 직접 입력할 수 있습니다. 자세한 내용은 [자녀 보호 기능](../../interface_guide/parental_control_v4.9.md) 문서를 참조하세요.
 
 ## 보안 {#security}
 
@@ -553,15 +515,11 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이의 트래픽을 안전하�
 
 === "포트 포워딩"
 
-    포트 포워딩을 사용하면 인터넷의 원격 서버와 장치가 사설 네트워크의 장치에 액세스할 수 있습니다.
-
-    포트 포워딩을 설정하려면 [포트 포워딩](../../interface_guide/port_forwarding.md)을 참조하세요.
+    포트 포워딩을 사용하면 인터넷의 원격 서버와 장치가 사설 네트워크의 장치에 액세스할 수 있습니다. 자세한 내용은 [포트 포워딩](../../interface_guide/port_forwarding.md) 문서를 참조하세요.
 
 === "ACL"
 
-    ACL(Access Control List)을 사용하면 연결 프로토콜, 장치 주소 및 포트를 기준으로 네트워크 트래픽을 관리하는 규칙을 만들 수 있습니다. 네트워크 액세스를 허용할지 차단할지 제어합니다. 여러 ACL 규칙이 충돌하면 시스템은 우선순위가 더 높은 규칙을 적용합니다.
-
-    자세한 내용은 [ACL](../../interface_guide/acl.md)을 참조하세요.
+    ACL(Access Control List)을 사용하면 연결 프로토콜, 장치 주소 및 포트를 기준으로 네트워크 트래픽을 관리하는 규칙을 만들 수 있습니다. 네트워크 액세스를 허용할지 차단할지 제어합니다. 여러 ACL 규칙이 충돌하면 시스템은 우선순위가 더 높은 규칙을 적용합니다. 자세한 내용은 [ACL](../../interface_guide/acl.md) 문서를 참조하세요.
 
 === "관리자 액세스"
 
@@ -571,13 +529,11 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이의 트래픽을 안전하�
     * Remote Access Control: 인터넷을 통한 원격 위치에서 라우터 인터페이스에 액세스하는 것을 구성하고 제한하여 외부 위협에 대한 보안을 강화합니다.
     * Open Ports on Router: 라우터에서 열려 있는 포트를 제어하여 잠재적인 취약점과 무단 액세스를 제한합니다.
 
-    자세한 내용은 [관리자 액세스](../../interface_guide/admin_access.md)를 참조하세요.
+    자세한 내용은 [관리자 액세스](../../interface_guide/admin_access.md) 문서를 참조하세요.
 
 === "NAT 모드"
 
-    NAT Mode 페이지에서는 Full Cone NAT 및 SIP ALG 기능을 활성화하거나 비활성화할 수 있습니다.
-
-    NAT 설정을 구성하려면 [NAT 모드](../../interface_guide/nat_settings.md)를 참조하세요.
+    NAT Mode 페이지에서는 Full Cone NAT 및 SIP ALG 기능을 활성화하거나 비활성화할 수 있습니다. 자세한 내용은 [NAT 모드](../../interface_guide/nat_settings.md) 문서를 참조하세요.
 
 ## 애플리케이션 {#applications}
 
@@ -585,47 +541,33 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이의 트래픽을 안전하�
 
 === "플러그인"
 
-    플러그인은 기존 컴퓨터 프로그램에 특정 기능을 추가하여 사용자 지정 및 기능 향상을 가능하게 하는 소프트웨어 구성 요소입니다.
-
-    플러그인을 설정하려면 [플러그인](../../interface_guide/plugins.md)을 참조하세요.
+    플러그인은 기존 컴퓨터 프로그램에 특정 기능을 추가하여 사용자 지정 및 기능 향상을 가능하게 하는 소프트웨어 구성 요소입니다. 자세한 내용은 [플러그인](../../interface_guide/plugins.md) 문서를 참조하세요.
 
 === "동적 DNS"
 
-    동적 DNS(DDNS)는 도메인에 연결된 IP 주소를 실시간으로 자동 감지하고 업데이트합니다. 도메인 이름을 라우터의 동적 공인 IP 주소에 매핑하므로 고정 IP 주소 없이도 원격으로 네트워크에 액세스할 수 있습니다.
-
-    동적 DNS를 설정하려면 [동적 DNS](../../interface_guide/ddns.md)를 참조하세요.
+    동적 DNS(DDNS)는 도메인에 연결된 IP 주소를 실시간으로 자동 감지하고 업데이트합니다. 도메인 이름을 라우터의 동적 공인 IP 주소에 매핑하므로 고정 IP 주소 없이도 원격으로 네트워크에 액세스할 수 있습니다. 자세한 내용은 [동적 DNS](../../interface_guide/ddns.md) 문서를 참조하세요.
 
 === "네트워크 저장소"
 
-    네트워크 저장소는 여러 사용자와 장치가 네트워크를 통해 파일에 액세스하고 공유할 수 있는 중앙 집중식 데이터 저장 솔루션입니다.
+    네트워크 저장소는 여러 사용자와 장치가 네트워크를 통해 파일에 액세스하고 공유할 수 있는 중앙 집중식 데이터 저장 솔루션입니다. 자세한 내용은 [네트워크 저장소](../../interface_guide/network_storage.md) 문서를 참조하세요.
 
-    네트워크 저장소를 설정하려면 [네트워크 저장소](../../interface_guide/network_storage.md)를 참조하세요.
-
----
+<br>
 
 === "AdGuard Home"
 
-    AdGuard Home은 DNS 서버로 작동하여 홈 네트워크에 연결된 모든 장치에서 원치 않는 콘텐츠를 필터링하는 네트워크 전체 광고 및 추적기 차단 솔루션입니다.
-
-    AdGuard Home을 설정하려면 [AdGuard Home](../../interface_guide/adguardhome.md)을 참조하세요.
+    AdGuard Home은 DNS 서버로 작동하여 홈 네트워크에 연결된 모든 장치에서 원치 않는 콘텐츠를 필터링하는 네트워크 전체 광고 및 추적기 차단 솔루션입니다. 자세한 내용은 [AdGuard Home](../../interface_guide/adguardhome.md) 문서를 참조하세요.
 
 === "Tailscale"
 
-    Tailscale은 어디서나 장치와 애플리케이션에 액세스할 수 있게 하는 VPN 서비스입니다.
-
-    Tailscale을 설정하려면 [Tailscale](../../interface_guide/tailscale.md)을 참조하세요.
+    Tailscale은 어디서나 장치와 애플리케이션에 액세스할 수 있게 하는 VPN 서비스입니다. 자세한 내용은 [Tailscale](../../interface_guide/tailscale.md) 문서를 참조하세요.
 
 === "ZeroTier"
 
-    ZeroTier는 인터넷을 통해 안전한 가상 네트워크를 만들고 장치를 동일한 로컬 네트워크에 있는 것처럼 연결할 수 있게 하는 소프트웨어 정의 네트워킹 솔루션입니다.
-
-    ZeroTier를 설정하려면 [ZeroTier](../../interface_guide/zerotier.md)를 참조하세요.
+    ZeroTier는 인터넷을 통해 안전한 가상 네트워크를 만들고 장치를 동일한 로컬 네트워크에 있는 것처럼 연결할 수 있게 하는 소프트웨어 정의 네트워킹 솔루션입니다. 자세한 내용은 [ZeroTier](../../interface_guide/zerotier.md) 문서를 참조하세요.
 
 === "Tor"
 
-    Tor(The Onion Router)는 인터넷에서 익명 통신을 가능하게 하는 개인정보 보호 중심 네트워크입니다. 자원봉사자가 운영하는 일련의 서버(노드)를 통해 인터넷 트래픽을 라우팅하여 사용자의 위치와 사용 정보를 숨기므로 온라인 활동을 추적하기 어렵게 합니다.
-
-    Tor를 설정하려면 [Tor](../../interface_guide/tor.md)를 참조하세요.
+    Tor(The Onion Router)는 인터넷에서 익명 통신을 가능하게 하는 개인정보 보호 중심 네트워크입니다. 자원봉사자가 운영하는 일련의 서버(노드)를 통해 인터넷 트래픽을 라우팅하여 사용자의 위치와 사용 정보를 숨기므로 온라인 활동을 추적하기 어렵게 합니다. 자세한 내용은 [Tor](../../interface_guide/tor.md) 문서를 참조하세요.
 
 ## 시스템 {#system}
 
@@ -642,19 +584,17 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이의 트래픽을 안전하�
     * Device Info: 가동 시간, 호스트 이름, 모델, 아키텍처, OpenWrt 버전, 커널 버전, 장치 ID, 장치 MAC 및 장치 S/N을 포함한 시스템 세부 정보를 확인합니다.
     * External Storage: USB 드라이브 또는 TF 카드와 같이 라우터에 연결된 외부 저장 장치의 상태를 확인합니다.
 
-    이러한 기능은 라우터의 작동을 효과적으로 관리하고 모니터링하는 데 필요한 정보와 제어 기능을 제공합니다.
-
-    자세한 지침은 [개요](../../interface_guide/system_overview.md)를 참조하세요.
+    이러한 기능은 라우터의 작동을 효과적으로 관리하고 모니터링하는 데 필요한 정보와 제어 기능을 제공합니다. 자세한 내용은 [개요](../../interface_guide/system_overview.md) 문서를 참조하세요.
 
 === "관리자 비밀번호"
 
-    Admin Password 페이지에서는 라우터 관리 인터페이스의 비밀번호를 설정하거나 변경할 수 있습니다.
-
-    관리자 비밀번호는 다음 요구 사항을 충족해야 합니다.
+    Admin Password 페이지에서는 라우터 관리 인터페이스의 비밀번호를 설정하거나 변경할 수 있습니다. 비밀번호는 다음 요구 사항을 충족해야 합니다.
 
     * 최소 10자, 최대 63자입니다.
     * 문자(대소문자 구분), 숫자 및 기호 `` ! @ # $ % ^ & * ( ) _ + - = , . > < | ? / \ [ ] { } : ; " ' ` ~ ``를 사용할 수 있습니다.
     * 대문자, 소문자, 숫자 및 기호 중 최소 두 가지 유형을 포함해야 합니다.
+
+    자세한 내용은 [Admin Password](../../interface_guide/admin_password.md) 문서를 참조하세요.
 
 === "업그레이드"
 
@@ -663,17 +603,13 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이의 트래픽을 안전하�
     * Firmware Online Upgrade: 제조업체 서버에서 최신 펌웨어 버전을 자동으로 확인합니다. 온라인에서 사용할 수 있으면 최신 버전을 설치할 수 있습니다.
     * Firmware Local Upgrade: 컴퓨터에서 펌웨어 파일을 수동으로 업로드하여 라우터를 업데이트하므로 업그레이드 버전과 시점을 직접 제어할 수 있습니다.
 
-    이러한 옵션을 사용하면 라우터를 최신 개선 사항과 수정 사항으로 최신 상태로 유지할 수 있습니다.
+    이러한 옵션을 사용하면 라우터를 최신 개선 사항과 수정 사항으로 최신 상태로 유지할 수 있습니다. 자세한 내용은 [업그레이드](../../interface_guide/upgrade.md) 문서를 참조하세요.
 
-    자세한 지침은 [업그레이드](../../interface_guide/upgrade.md)를 참조하세요.
-
----
+<br>
 
 === "예약 작업"
 
-    Scheduled Tasks 페이지에서는 지정한 간격으로 라우터가 자동으로 재부팅되도록 구성하여 최적의 성능과 안정성을 유지할 수 있습니다.
-
-    자세한 지침은 [예약 작업](../../interface_guide/scheduled_tasks.md)을 참조하세요.
+    Scheduled Tasks 페이지에서는 지정한 간격으로 라우터가 자동으로 재부팅되도록 구성하여 최적의 성능과 안정성을 유지할 수 있습니다. 자세한 내용은 [예약 작업](../../interface_guide/scheduled_tasks.md) 문서를 참조하세요.
 
     **참고**: Mudi 7은 LED 표시 일정과 Wi-Fi 상태 일정을 지원하지 않습니다.
 
@@ -687,27 +623,21 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이의 트래픽을 안전하�
     - Auto Lock: 활동이 없을 때 화면이 자동으로 잠길 때까지의 지연 시간을 설정합니다. 범위는 15초에서 5분입니다.
     - Passcode: 추가 보안을 위해 터치스크린 암호를 설정합니다.
 
-    자세한 지침은 [디스플레이 관리](../../interface_guide/display_management.md)를 참조하세요.
+    자세한 내용은 [디스플레이 관리](../../interface_guide/display_management.md) 문서를 참조하세요.
 
 === "USB 및 전원"
 
-    USB & Power 페이지에서는 USB 프로토콜, 전원 방향, 유휴 시간 초과 및 대기 동작과 같은 USB 관련 설정과 라우터 전원 관리를 구성할 수 있습니다.
+    USB & Power 페이지에서는 USB 프로토콜, 전원 방향, 유휴 시간 초과 및 대기 동작과 같은 USB 관련 설정과 라우터 전원 관리를 구성할 수 있습니다. 자세한 내용은 [USB 및 전원](../../interface_guide/usb_power.md) 문서를 참조하세요.
 
-    자세한 지침은 [USB 및 전원](../../interface_guide/usb_power.md)을 참조하세요.
-
----
+<br>
 
 === "시간대"
 
-    Time Zone 페이지에서는 라우터의 올바른 시간대를 설정하여 모든 예약 작업, 로그 및 시스템 이벤트에 현지 시간에 따른 정확한 타임스탬프가 기록되도록 합니다. 이 설정은 정확한 기록을 유지하고 시간 기반 구성을 올바르게 실행하는 데 중요합니다.
-
-    자세한 지침은 [시간대](../../interface_guide/time_zone.md)를 참조하세요.
+    Time Zone 페이지에서는 라우터의 올바른 시간대를 설정하여 모든 예약 작업, 로그 및 시스템 이벤트에 현지 시간에 따른 정확한 타임스탬프가 기록되도록 합니다. 이 설정은 정확한 기록을 유지하고 시간 기반 구성을 올바르게 실행하는 데 중요합니다. 자세한 내용은 [시간대](../../interface_guide/time_zone.md) 문서를 참조하세요.
 
 === "펌웨어 초기화"
 
-    Reset Firmware 페이지에서는 라우터의 현재 펌웨어 버전을 기본 설정으로 초기화하여 모든 사용자 지정 구성을 삭제할 수 있습니다. 이 과정에서 현재 설치된 펌웨어 버전의 기본 설정으로 복원됩니다. 현재 펌웨어의 기본 구성으로 새로 시작하거나 지속적인 문제를 해결할 때 유용할 수 있습니다.
-
-    자세한 지침은 [펌웨어 초기화](../../interface_guide/reset_firmware.md)를 참조하세요.
+    Reset Firmware 페이지에서는 라우터의 현재 펌웨어 버전을 기본 설정으로 초기화하여 모든 사용자 지정 구성을 삭제할 수 있습니다. 이 과정에서 현재 설치된 펌웨어 버전의 기본 설정으로 복원됩니다. 현재 펌웨어의 기본 구성으로 새로 시작하거나 지속적인 문제를 해결할 때 유용할 수 있습니다. 자세한 내용은 [펌웨어 초기화](../../interface_guide/reset_firmware.md) 문서를 참조하세요.
 
 === "로그"
 
@@ -719,15 +649,11 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이의 트래픽을 안전하�
     * Cloud Log: 라우터에 통합된 GoodCloud 서비스와 관련된 상호 작용 및 활동 로그입니다.
     * Nginx Log: 라우터에서 사용하는 경우 Nginx 웹 서버의 로그로, 웹 트래픽과 서버 작업을 자세히 기록합니다.
 
-    또한 이 페이지에는 Export Log 버튼이 있어 기술 지원 분석을 위해 수집된 모든 로그를 내보낼 수 있습니다. 이 기능은 복잡한 문제를 진단하고 전문적인 지원을 받는 데 매우 유용합니다.
-
-    자세한 지침은 [로그](../../interface_guide/log.md)를 참조하세요.
+    또한 이 페이지에는 Export Log 버튼이 있어 기술 지원 분석을 위해 수집된 모든 로그를 내보낼 수 있습니다. 이 기능은 복잡한 문제를 진단하고 전문적인 지원을 받는 데 매우 유용합니다. 자세한 내용은 [로그](../../interface_guide/log.md) 문서를 참조하세요.
 
 === "고급 설정"
 
-    Advanced Settings 페이지에서는 OpenWrt LuCI 인터페이스를 통해 고급 구성 옵션에 액세스할 수 있으므로 숙련된 사용자가 기본 인터페이스 옵션을 넘어 라우터 설정과 기능을 세부 조정할 수 있습니다. 여기에는 상세한 네트워크 구성, 방화벽 설정 및 기타 고급 시스템 사용자 지정이 포함됩니다.
-
-    자세한 지침은 [고급 설정](../../interface_guide/advanced_settings.md)을 참조하세요.
+    Advanced Settings 페이지에서는 OpenWrt LuCI 인터페이스를 통해 고급 구성 옵션에 액세스할 수 있으므로 숙련된 사용자가 기본 인터페이스 옵션을 넘어 라우터 설정과 기능을 세부 조정할 수 있습니다. 여기에는 상세한 네트워크 구성, 방화벽 설정 및 기타 고급 시스템 사용자 지정이 포함됩니다. 자세한 내용은 [고급 설정](../../interface_guide/advanced_settings.md) 문서를 참조하세요.
 
 ## 배터리 안전 {#battery-safety}
 

@@ -16,10 +16,9 @@ Slate（GL-AR750S）は、GL.iNet 初のデュアルバンド・ギガビット 
 - 1 x Slate (GL-AR750S)
 - 1 x イーサネットケーブル
 - 1 x サンキューカード
-- 1 x 保証書
 - 1 x 電源アダプター（選択したプラグタイプ）
 
-![gl-ar750s unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750s/first_time_setup/ar750s_unboxing.jpg){class="glboxshadow"}
+![gl-ar750s unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750s/first_time_setup/ar750s_unboxing.png){class="glboxshadow"}
 
 ## 仕様 {#specifications}
 

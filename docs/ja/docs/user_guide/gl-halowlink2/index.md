@@ -62,7 +62,7 @@ HaLowLink 2をEthernetまたはRepeaterでインターネットに接続しま�
 
 *Wi-Fi HaLowの通信距離は、障害物、干渉、設置環境に応じて最大1 km（0.6マイル）に達する場合があります。*
 
-## 使用例1. 1台で通信範囲を拡張する {#use-case-1-using-a-single-unit-to-extend-coverage}
+## 1台で通信範囲を拡張する {#using-a-single-unit-to-extend-coverage}
 
 既存のメインルーターが1 GHz未満のWi-Fiに対応していない場合、離れたIoTデバイスまで電波が届かないことがあります。HaLowLink 2を追加すると、1 GHz未満のHaLow無線で最大1 km（0.6マイル）まで通信範囲を拡張し、離れたカメラ、センサーなどのスマートデバイスとの接続を維持できます。
 
@@ -70,7 +70,7 @@ HaLowLink 2をEthernetまたはRepeaterでインターネットに接続しま�
 
 上図のように、**HaLowLink 2** `192.168.20.0/24`は、EthernetケーブルまたはWi-Fiで上流のメインルーター**GL-BE9300 Flint 3** `192.168.8.0/24`に接続します。Wi-Fiで接続する場合は、リピーターとして設定します。これにより、離れた場所にあるカメラやセンサーなどのデバイスも、2.4 GHzまたは1 GHz未満の帯域でWi-Fiに接続できます。
 
-## 使用例2. 2台でさらに遠くまで接続する {#use-case-2-using-two-units-for-further-distance}
+## 2台でさらに遠くまで接続する {#using-two-units-for-further-distance}
 
 カメラ、センサーなどのIoTデバイスがメインの建物から離れすぎている場合は、2台のHaLowLink 2をペアで使用できます。メイン側のユニットはEthernetでインターネットに接続します。リモート側のユニットは、最大1 km*の長距離に対応する1 GHz未満のHaLow Wi-Fiでメイン側に接続し、リモート拠点に2.4 GHz Wi-Fiを提供します。
 
@@ -196,6 +196,9 @@ VPN（仮想プライベートネットワーク）は、デバイスとVPNサ�
 
     VPN Client Profileページでは、VPNクライアント接続をより簡単に管理できます。統合されている一部のVPNサービスにログインして接続プロファイルをダウンロードしたり、他のVPNプロバイダーのWebサイトからエクスポートした設定ファイルを手動でアップロードしたりできます。詳細は、[VPN Client Profile](../../interface_guide/vpn_client_profile.md)を参照してください。
 
+    - ルーターをOpenVPNクライアントとして設定するには、[OpenVPN Client](../../interface_guide/openvpn_client.md)を参照してください。
+    - ルーターをWireGuardクライアントとして設定するには、[WireGuard Client](../../interface_guide/wireguard_client.md)を参照してください。
+
 === "OpenVPN Server"
 
     OpenVPNは、仮想プライベートネットワークの技術を使用して、安全なサイトツーサイト接続またはポイントツーポイント接続を確立するオープンソースのVPNプロトコルです。
@@ -228,7 +231,7 @@ Web管理パネルの左側で、**NETWORK**に移動します。
 
     DNSページでは、カスタムDNSサーバーの設定、DNSリバインディング攻撃対策の有効化、すべてのクライアントのDNS設定の上書き、カスタムDNSによるVPN DNSの上書きの許可を設定できます。上流デバイスから自動取得したDNSサーバーを使用するか、カスタムDNSサーバーを手動で指定できます。詳細は、[DNS](../../interface_guide/dns.md)を参照してください。
 
----
+<br>
 
 === "IPv6"
 
@@ -326,7 +329,7 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
 
     これらのスケジュール設定により、ルーターの動作をニーズや好みに合わせて細かく制御できます。詳細は、[Scheduled Tasks](../../interface_guide/scheduled_tasks.md)を参照してください。
 
----
+<br>
 
 === "Time Zone"
 

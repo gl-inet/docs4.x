@@ -16,11 +16,10 @@ Slate Plus（GL-A1300）は、ネットワークの安定性と VPN 暗号化の
 - 1 x Slate Plus (GL-A1300)
 - 1 x イーサネットケーブル
 - 1 x サンキューカード
-- 1 x 保証書
 - 1 x 電源アダプター
 - 1 x 変換プラグ（配送先の国に応じた仕様）
 
-![gl-a1300 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-a1300/first_time_setup/gl-a1300_unboxing.jpg){class="glboxshadow"}
+![gl-a1300 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-a1300/first_time_setup/gl-a1300_unboxing.png){class="glboxshadow"}
 
 ## Slate Plusの設定方法 {#how-to-set-up-slate-plus}
 
@@ -64,9 +63,7 @@ Wi-Fi 情報を確認する際、Wi-Fi 情報を変更した場合は、更新�
 
     ルーターの WAN ポートと、モデムなどの上位機器を Ethernet ケーブルで接続します。
     
-    インターネットへの接続に成功すると、INTERNET ページの Ethernet セクションに緑のドットが表示されます。
-
-    詳細な手順については、[Ethernet ケーブル経由でインターネットに接続する](../../interface_guide/internet_ethernet.md)を参照してください。
+    インターネットへの接続に成功すると、INTERNET ページの Ethernet セクションに緑のドットが表示されます。詳細は、[Ethernet ケーブル経由でインターネットに接続する](../../interface_guide/internet_ethernet.md)を参照してください。
 
 === "Repeater"
 
@@ -76,9 +73,7 @@ Wi-Fi 情報を確認する際、Wi-Fi 情報を変更した場合は、更新�
     2. 利用可能なネットワークから Wi-Fi ネットワークを選択します。
     3. パスワードを入力し、**Apply** をクリックします。
     
-    インターネットへの接続に成功すると、INTERNET ページの Repeater セクションに緑のドットが表示されます。
-
-    詳細な手順については、[既存の Wi-Fi ネットワーク経由でインターネットに接続する](../../interface_guide/internet_repeater.md)を参照してください。
+    インターネットへの接続に成功すると、INTERNET ページの Repeater セクションに緑のドットが表示されます。詳細は、[既存の Wi-Fi ネットワーク経由でインターネットに接続する](../../interface_guide/internet_repeater.md)を参照してください。
 
 === "Tethering"
 
@@ -88,9 +83,7 @@ Wi-Fi 情報を確認する際、Wi-Fi 情報を変更した場合は、更新�
     2. モバイルデバイスで Settings に移動し、USB Tethering を有効にします。
     3. Web 管理パネルの INTERNET ページで、Tethering セクションの **Connect** をクリックします。
     
-    インターネットへの接続に成功すると、INTERNET ページの Tethering セクションに緑のドットが表示されます。
-
-    詳細な手順については、[USB テザリング経由でインターネットに接続する](../../interface_guide/internet_tethering.md)を参照してください。
+    インターネットへの接続に成功すると、INTERNET ページの Tethering セクションに緑のドットが表示されます。詳細は、[USB テザリング経由でインターネットに接続する](../../interface_guide/internet_tethering.md)を参照してください。
 
 === "Cellular"
 
@@ -98,9 +91,7 @@ Wi-Fi 情報を確認する際、Wi-Fi 情報を変更した場合は、更新�
 
     セルラー対応の USB モデムをルーターの USB ポートに挿入します。USB モデムのインターネット接続を、接続中のすべてのデバイスで共有する場合に便利です。
 
-    インターネットへの接続に成功すると、INTERNET ページの Cellular セクションに緑のドットが表示されます。
-
-    詳細な手順については、[Cellular 経由でインターネットに接続する](../../interface_guide/internet_cellular.md)を参照してください。
+    インターネットへの接続に成功すると、INTERNET ページの Cellular セクションに緑のドットが表示されます。詳細は、[Cellular 経由でインターネットに接続する](../../interface_guide/internet_cellular.md)を参照してください。
 
 ---
 
@@ -110,51 +101,55 @@ Wi-Fi 情報を確認する際、Wi-Fi 情報を変更した場合は、更新�
 
 Web管理パネルの左側で、**INTERNET**に移動します。
 
-このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。
-
-設定方法は、[Internet](../../interface_guide/internet.md)を参照してください。
+このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。詳細は、[Internet](../../interface_guide/internet.md)を参照してください。
 
 ## Wireless {#wireless}
 
 Web管理パネルの左側で、**WIRELESS**に移動します。
 
-Wirelessページでは、5 GHzおよび2.4 GHzのWi-Fiネットワークの設定を行えます。Wi-Fiの有効化、送信電力、Wi-Fi名（SSID）、Wi-Fiセキュリティモードとパスワード、SSIDの表示、Wi-Fiモード、帯域幅、チャネルなどを設定できます。
-
-Wireless の設定については、[Wireless](../../interface_guide/wireless_v4.8.md)を参照してください。
+Wirelessページでは、5 GHzおよび2.4 GHzのWi-Fiネットワークの設定を行えます。Wi-Fiの有効化、送信電力、Wi-Fi名（SSID）、Wi-Fiセキュリティモードとパスワード、SSIDの表示、Wi-Fiモード、帯域幅、チャネルなどを設定できます。詳細は、[Wireless](../../interface_guide/wireless_v4.8.md)を参照してください。
 
 ## Clients {#clients}
 
 Web管理パネルの左側で、**CLIENTS**に移動します。
 
-Clients ページには、接続中のデバイス情報が表示されます。各クライアントについて、名前、IP アドレス、MAC アドレス、ダウンロード/アップロード速度、総トラフィックが表示され、クライアントのブロックやその他の操作も行えます。
-
-Clients の設定については、[Clients](../../interface_guide/clients.md)を参照してください。
+Clients ページには、接続中のデバイス情報が表示されます。各クライアントについて、名前、IP アドレス、MAC アドレス、ダウンロード/アップロード速度、総トラフィックが表示され、クライアントのブロックやその他の操作も行えます。詳細は、[Clients](../../interface_guide/clients.md)を参照してください。
 
 ## VPN {#vpn}
 
 Web管理パネルの左側で、**VPN**に移動します。
 
-VPN（仮想プライベートネットワーク）は、デバイスと VPN サーバー間に安全で暗号化された通信を作成します。プライバシーとセキュリティを強化し（VPN クライアント）、リモートネットワークへのアクセス（VPN サーバー）も可能にします。Slate Plus（およびその他の GL.iNet ルーター）は OpenVPN と WireGuard に対応しています。さらに Tor にも対応しています。
+VPN（仮想プライベートネットワーク）は、デバイスとVPNサーバーの間に安全な暗号化トンネルを作成します。VPNクライアントのプライバシーとセキュリティを強化し、VPNサーバー側のリモートネットワークへのアクセスを可能にします。
 
-=== "OpenVPN"
+OpenVPN は、仮想プライベートネットワークの技術を使用して、安全なサイトツーサイト接続やポイントツーポイント接続を確立するオープンソースのVPNプロトコルです。
 
-    Slate Plus（およびその他の GL.iNet ルーター）は、強力なセキュリティを提供する OpenVPN プロトコルに対応しています。OpenVPN の設定については、次のチュートリアルを参照してください。
+WireGuard® は、最先端の暗号技術を使用する、シンプルで高速な最新のVPNです。IPSec よりも高速で、シンプルかつ軽量で使いやすく、複雑な設定の手間を減らすことを目指しています。
 
-    * [OpenVPN クライアントの設定方法](../../interface_guide/openvpn_client.md)
-    * [OpenVPN サーバーの設定方法](../../interface_guide/openvpn_server.md)
+以下のタブをクリックすると、GL.iNetルーターのVPN機能を確認できます。
 
-=== "WireGuard"
+=== "VPN Dashboard"
 
-    Slate Plus（およびその他の GL.iNet ルーター）は、高速で使いやすい WireGuard プロトコルに対応しています。WireGuard の設定については、次のチュートリアルを参照してください。
+    VPN Dashboard には、ルーティングルール、接続先サーバー、トラフィック統計、クライアント仮想IP、接続ログなどのVPN接続情報が表示されます。また、VPNキルスイッチ、IPマスカレーディング、MTUなどの詳細設定も行えます。詳細は、[VPN Dashboard](../../interface_guide/vpn_dashboard.md)を参照してください。
 
-    * [WireGuard クライアントの設定方法](../../interface_guide/wireguard_client.md)
-    * [WireGuard サーバーの設定方法](../../interface_guide/wireguard_server.md)
+=== "OpenVPN Client"
+
+    OpenVPN Client ページでは、統合されているVPNサービス NordVPN にログインし、VPN接続に使用するプロファイルを簡単にダウンロードできます。他のVPNサービスを契約している場合は、設定ファイルを手動でアップロードすることもできます。詳細は、[OpenVPN Client](../../interface_guide/openvpn_client.md)を参照してください。
+
+=== "OpenVPN Server"
+
+    OpenVPN Server ページでは、ルーターをOpenVPNサーバーとして設定できます。トンネルIP、通信プロトコル、待受ポート、認証方法などのパラメーターを変更する場合は、クライアントの接続に使用する設定ファイルをエクスポートする前に、このページで直接設定できます。詳細は、[OpenVPN Server](../../interface_guide/openvpn_server.md)を参照してください。
+
+=== "WireGuard Client"
+
+    WireGuard Client ページでは、統合されている一部のVPNサービスにログインし、VPN接続に使用するプロファイルを簡単にダウンロードできます。他のVPNサービスを契約している場合は、設定ファイルを手動でアップロードすることもできます。詳細は、[WireGuard Client](../../interface_guide/wireguard_client.md)を参照してください。
+
+=== "WireGuard Server"
+
+    WireGuard Server ページでは、ルーターをWireGuardサーバーとして設定できます。Tunnel IP、Listen Port、PrivateKey&PublicKeyなどのパラメーターを変更する場合は、クライアントの接続に使用する設定ファイルをエクスポートする前に、このページで直接設定できます。詳細は、[WireGuard Server](../../interface_guide/wireguard_server.md)を参照してください。
 
 === "Tor"
 
-    Tor は The Onion Router の略で、インターネット上で匿名通信を可能にするプライバシー重視のネットワークです。インターネットトラフィックを複数のボランティア運営サーバー（ノード）経由でルーティングし、ユーザーの場所や利用状況を分かりにくくすることで、オンライン活動の追跡を困難にします。
-    
-    * [Tor の設定方法](../../interface_guide/tor.md)
+    Tor は The Onion Router の略で、インターネット上で匿名通信を可能にするプライバシー重視のネットワークです。インターネットトラフィックを複数のボランティア運営サーバー（ノード）経由でルーティングし、ユーザーの場所や利用状況を分かりにくくすることで、オンライン活動の追跡を困難にします。詳細は、[Tor の設定方法](../../interface_guide/tor.md)を参照してください。
 
 ## アプリケーション {#applications}
 
@@ -162,53 +157,37 @@ Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
 === "Plug-ins"
 
-    プラグインは、既存のコンピュータープログラムに特定の機能を追加するソフトウェアコンポーネントで、機能のカスタマイズや拡張を可能にします。
-    
-    Plug-ins の設定については、[Plug-ins](../../interface_guide/plugins.md)を参照してください。
+    プラグインは、既存のコンピュータープログラムに特定の機能を追加するソフトウェアコンポーネントで、機能のカスタマイズや拡張を可能にします。詳細は、[Plug-ins](../../interface_guide/plugins.md)を参照してください。
 
 === "Dynamic DNS"
 
-    Dynamic DNS（DDNS）は、ドメインに関連付けられた IP アドレスをリアルタイムで自動検出し、更新します。ドメイン名をルーターの動的なパブリックIPアドレスに対応付けるため、固定IPアドレスがなくてもネットワークにリモートアクセスできます。
-    
-    Dynamic DNS の設定については、[Dynamic DNS](../../interface_guide/ddns.md)を参照してください。
+    Dynamic DNS（DDNS）は、ドメインに関連付けられた IP アドレスをリアルタイムで自動検出し、更新します。ドメイン名をルーターの動的なパブリックIPアドレスに対応付けるため、固定IPアドレスがなくてもネットワークにリモートアクセスできます。詳細は、[Dynamic DNS](../../interface_guide/ddns.md)を参照してください。
 
 === "GoodCloud"
 
-    GL.iNet の [GoodCloud](https://www.goodcloud.xyz){target="_blank"} クラウド管理サービスを使うと、GL.iNet ルーターへ簡単にリモートアクセスして管理できます。
-    
-    GoodCloud の設定については、[GoodCloud](../../interface_guide/cloud.md)を参照してください。
+    GL.iNet の [GoodCloud](https://www.goodcloud.xyz){target="_blank"} クラウド管理サービスを使うと、GL.iNet ルーターへ簡単にリモートアクセスして管理できます。詳細は、[GoodCloud](../../interface_guide/cloud.md)を参照してください。
 
 === "Network Storage"
 
-    ネットワークストレージは、複数のユーザーやデバイスがネットワーク経由でファイルへアクセスし共有できる、集中型のデータストレージソリューションです。
-    
-    Network Storage の設定については、[Network Storage](../../interface_guide/network_storage.md)を参照してください。
+    ネットワークストレージは、複数のユーザーやデバイスがネットワーク経由でファイルへアクセスし共有できる、集中型のデータストレージソリューションです。詳細は、[Network Storage](../../interface_guide/network_storage.md)を参照してください。
 
----
+<br>
 
 === "AdGuard Home"
 
-    AdGuard Home は、ホームネットワークに接続されたすべてのデバイスで不要なコンテンツをフィルタリングする DNS サーバーとして動作する、ネットワーク全体の広告・トラッカーブロックソリューションです。
-    
-    AdGuard Home の設定については、[AdGuard Home](../../interface_guide/adguardhome.md)を参照してください。
+    AdGuard Home は、ホームネットワークに接続されたすべてのデバイスで不要なコンテンツをフィルタリングする DNS サーバーとして動作する、ネットワーク全体の広告・トラッカーブロックソリューションです。詳細は、[AdGuard Home](../../interface_guide/adguardhome.md)を参照してください。
 
 === "Parental Control"
 
-    Parental Controlは、子どものデバイスを管理および制御するための機能です。画面の使用時間を制限し、特定のコンテンツへのアクセスを制限できます。
-
-    Parental Controlの設定については、[Parental Control](../../interface_guide/parental_control.md)を参照してください。
+    Parental Controlは、子どものデバイスを管理および制御するための機能です。画面の使用時間を制限し、特定のコンテンツへのアクセスを制限できます。詳細は、[Parental Control](../../interface_guide/parental_control.md)を参照してください。
 
 === "ZeroTier"
 
-    ZeroTier は、インターネット上に安全な仮想ネットワークを作成し、デバイス同士を同じローカルネットワーク上にあるかのように接続できるソフトウェア定義ネットワーキングソリューションです。
-    
-    ZeroTier の設定については、[ZeroTier](../../interface_guide/zerotier.md)を参照してください。
+    ZeroTier は、インターネット上に安全な仮想ネットワークを作成し、デバイス同士を同じローカルネットワーク上にあるかのように接続できるソフトウェア定義ネットワーキングソリューションです。詳細は、[ZeroTier](../../interface_guide/zerotier.md)を参照してください。
 
 === "Tailscale"
 
-    Tailscale は、どこからでもデバイスやアプリケーションにアクセスできる VPN サービスです。
-    
-    Tailscale の設定については、[Tailscale](../../interface_guide/tailscale.md)を参照してください。
+    Tailscale は、どこからでもデバイスやアプリケーションにアクセスできる VPN サービスです。詳細は、[Tailscale](../../interface_guide/tailscale.md)を参照してください。
 
 ## ネットワーク {#network}
 
@@ -222,45 +201,33 @@ Web管理パネルの左側で、**NETWORK**に移動します。
     * Open Ports: ルーターで開放されているポートを監視・制御し、不正アクセスや潜在的なセキュリティ上の脅威を防ぎます。
     * DMZ (Demilitarized Zone): すべての着信トラフィックを1台のデバイスに転送して、そのデバイスをインターネットに公開します。
 
-    ファイアウォール関連の設定については、[Firewall](../../interface_guide/firewall.md)を参照してください。
+    詳細は、[Firewall](../../interface_guide/firewall.md)を参照してください。
 
 === "Multi-WAN"
 
-    Multi-WAN は、Ethernet、Repeater、Tethering など複数のインターネット接続を同時に設定できるネットワーク機能です。現在のインターネット接続に障害が発生した場合、ルーターは自動的に別のインターネット接続へ切り替えます。これにより、スムーズで途切れにくいインターネットアクセスを維持できます。
-
-    Multi-WAN の設定については、[Multi-WAN](../../interface_guide/multi-wan.md)を参照してください。
+    Multi-WAN は、Ethernet、Repeater、Tethering など複数のインターネット接続を同時に設定できるネットワーク機能です。現在のインターネット接続に障害が発生した場合、ルーターは自動的に別のインターネット接続へ切り替えます。これにより、スムーズで途切れにくいインターネットアクセスを維持できます。詳細は、[Multi-WAN](../../interface_guide/multi-wan.md)を参照してください。
 
 === "LAN"
 
-    LAN（Local Area Network）は、自宅やオフィスなど限られた範囲内でコンピューターやデバイスを接続するネットワークです。高速なデータ転送とリソース共有を可能にし、デバイス同士が効率的に通信できます。
-    
-    LANの設定については、[LAN](../../interface_guide/lan.md)を参照してください。
+    LAN（Local Area Network）は、自宅やオフィスなど限られた範囲内でコンピューターやデバイスを接続するネットワークです。高速なデータ転送とリソース共有を可能にし、デバイス同士が効率的に通信できます。詳細は、[LAN](../../interface_guide/lan.md)を参照してください。
 
 === "Guest Network"
 
-    IPv4 プライベートアドレス範囲 192.168.0.0/16、172.16.0.0/12、10.0.0.0/8 内でサブネットを設定し、ゲートウェイとネットマスク IP アドレスを指定し、ゲストネットワーク向けに AP isolation などのセキュリティ設定を構成できます。
+    IPv4 プライベートアドレス範囲 192.168.0.0/16、172.16.0.0/12、10.0.0.0/8 内でサブネットを設定し、ゲートウェイとネットマスク IP アドレスを指定し、ゲストネットワーク向けに AP isolation などのセキュリティ設定を構成できます。詳細は、[ゲストネットワーク](../../interface_guide/guest_network.md)を参照してください。
 
-    ゲストネットワークの設定については、[ゲストネットワーク](../../interface_guide/guest_network.md)を参照してください。
-
----
+<br>
 
 === "DNS"
 
-    DNSページでは、カスタムDNSサーバーの設定、DNSリバインディング攻撃対策の有効化、すべてのクライアントのDNS設定の上書き、およびカスタムDNSによるVPN DNSの上書きの許可を設定できます。上流デバイスから自動的に取得したDNSサーバーを使用するか、カスタムDNSサーバーを手動で指定できます。
-
-    DNS の設定については、[DNS](../../interface_guide/dns.md)を参照してください。
+    DNSページでは、カスタムDNSサーバーの設定、DNSリバインディング攻撃対策の有効化、すべてのクライアントのDNS設定の上書き、およびカスタムDNSによるVPN DNSの上書きの許可を設定できます。上流デバイスから自動的に取得したDNSサーバーを使用するか、カスタムDNSサーバーを手動で指定できます。詳細は、[DNS](../../interface_guide/dns.md)を参照してください。
 
 === "Network Mode"
 
-    ネットワークモードは、デバイスがネットワークへ接続し、他のデバイスと通信する方法を決定する設定です。
-    
-    Network Mode の設定については、[Network Mode](../../interface_guide/network_mode.md)を参照してください。
+    ネットワークモードは、デバイスがネットワークへ接続し、他のデバイスと通信する方法を決定する設定です。詳細は、[Network Mode](../../interface_guide/network_mode.md)を参照してください。
 
 === "IPv6"
 
-    IPv6（Internet Protocol version 6）は、IPv4 を置き換えるために設計された最新のインターネットプロトコルです。非常に大きなアドレス空間を提供し、インターネットに接続されるデバイス数の増加に対応するために必要な、ほぼ無制限の一意な IP アドレスを利用できます。
-    
-    IPv6 の設定については、[IPV6](../../interface_guide/ipv6.md)を参照してください。
+    IPv6（Internet Protocol version 6）は、IPv4 を置き換えるために設計された最新のインターネットプロトコルです。非常に大きなアドレス空間を提供し、インターネットに接続されるデバイス数の増加に対応するために必要な、ほぼ無制限の一意な IP アドレスを利用できます。詳細は、[IPV6](../../interface_guide/ipv6.md)を参照してください。
 
 === "MAC Address"
 
@@ -270,32 +237,21 @@ Web管理パネルの左側で、**NETWORK**に移動します。
     * Clone: 特定のクライアントデバイスのMACアドレスを複製します。特定のデバイスにのみネットワークアクセスが許可されている場合に便利です。
     * Manual: ルーターのカスタムMACアドレスを手動で指定します。また、RandomボタンでランダムなMACアドレスを生成し、柔軟性とプライバシーを高めることもできます。
 
-    これらの機能でルーターのMACアドレスを効果的に管理し、さまざまなネットワーク環境で互換性と柔軟性を確保できます。
+    これらの機能でルーターのMACアドレスを効果的に管理し、さまざまなネットワーク環境で互換性と柔軟性を確保できます。詳細は、[MAC Address](../../interface_guide/mac_address.md)を参照してください。
 
-    MACアドレスの管理については、[MAC Address](../../interface_guide/mac_address.md)を参照してください。
-
----
+<br>
 
 === "Drop-in Gateway"
 
-    ドロップインゲートウェイは、AdGuard Home、暗号化DNS、VPNクライアントを含むメインルーターの機能を拡張します。
-    
-    ドロップインゲートウェイの設定については、以下のリンクを参照してください：
-    
-    - [Drop-in Gateway](../../interface_guide/drop-in_gateway.md)
-    - [Drop-in Gatewayを設定する](../../tutorials/how_to_set_up_drop_in_gateway.md)
+    ドロップインゲートウェイは、AdGuard Home、暗号化DNS、VPNクライアントを含むメインルーターの機能を拡張します。詳細は、[Drop-in Gateway](../../interface_guide/drop-in_gateway.md)を参照してください。
 
 === "IGMP Snooping"
 
-    IGMP スヌーピングは、Ethernet スイッチでマルチキャストトラフィックを管理・制御するためのネットワーク最適化技術です。
-    
-    IGMP Snooping の設定については、[IGMP Snooping](../../interface_guide/igmp_snooping.md)を参照してください。
+    IGMP スヌーピングは、Ethernet スイッチでマルチキャストトラフィックを管理・制御するためのネットワーク最適化技術です。詳細は、[IGMP Snooping](../../interface_guide/igmp_snooping.md)を参照してください。
 
 === "NAT Settings"
 
-    NAT Settings ページでは、Full Cone NAT と SIP ALG（Application Layer Gateway）機能の有効化または無効化を設定できます。
-
-    NAT 設定については、[NAT Settings](../../interface_guide/nat_settings.md)を参照してください。
+    NAT Settings ページでは、Full Cone NAT と SIP ALG（Application Layer Gateway）機能の有効化または無効化を設定できます。詳細は、[NAT Settings](../../interface_guide/nat_settings.md)を参照してください。
 
 ## システム {#system}
 
@@ -312,9 +268,7 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * Device Info: 稼働時間、ホスト名、モデル、アーキテクチャ、OpenWrt バージョン、カーネルバージョン、デバイス ID、デバイス MAC、デバイス S/N など、ルーターのシステム情報にアクセスできます。
     * External Storage: USB ドライブや TF カードなど、ルーターに接続された外部ストレージデバイスの状態を確認できます。
     
-    これらの機能により、ルーターの動作を効果的に管理・監視するための重要な情報と制御を利用できます。
-
-    詳細な手順については、[Overview](../../interface_guide/system_overview.md)を参照してください。
+    これらの機能により、ルーターの動作を効果的に管理・監視するための重要な情報と制御を利用できます。詳細は、[Overview](../../interface_guide/system_overview.md)を参照してください。
 
 === "Upgrade"
 
@@ -323,9 +277,7 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * Firmware Online Upgrade: メーカーのサーバーで最新のファームウェアバージョンを自動的に確認します。オンラインで利用できる場合はインストールできます。
     * Firmware Local Upgrade: コンピューターからファームウェアファイルを手動でアップロードしてルーターを更新し、アップグレードバージョンとタイミングを制御できます。
 
-    これらのオプションにより、ルーターを最新の改善や修正が含まれた状態に保てます。
-
-    詳細な手順については、[Upgrade](../../interface_guide/upgrade.md)を参照してください。
+    これらのオプションにより、ルーターを最新の改善や修正が含まれた状態に保てます。詳細は、[Upgrade](../../interface_guide/upgrade.md)を参照してください。
 
 === "Scheduled Tasks"
 
@@ -335,23 +287,17 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * Schedule Reboot: 指定した間隔でルーターを自動再起動するよう設定し、最適なパフォーマンスと安定性の維持に役立ちます。
     * Wi-Fi Status Schedule: 5GHz / 2.4GHz Wi-Fi バンドを制御するスケジュールを設定し、ネットワーク利用可能時間と消費電力をより適切に管理できます。
     
-    これらのスケジュール機能により、ルーターの動作をより細かく制御し、特定のニーズや好みに合わせられます。
+    これらのスケジュール機能により、ルーターの動作をより細かく制御し、特定のニーズや好みに合わせられます。詳細は、[Scheduled Tasks](../../interface_guide/scheduled_tasks.md)を参照してください。
 
-    詳細な手順については、[Scheduled Tasks](../../interface_guide/scheduled_tasks.md)を参照してください。
-
----
+<br>
 
 === "Time Zone"
 
-    Time Zone ページでは、ルーターに正しいタイムゾーンを設定し、すべてのスケジュールタスク、ログ、システムイベントが現地時間に基づいて正確に記録されるようにします。この設定は、正確な記録の維持と時間ベース設定の適切な実行に重要です。
-
-    詳細な手順については、[Time Zone](../../interface_guide/time_zone.md)を参照してください。
+    Time Zone ページでは、ルーターに正しいタイムゾーンを設定し、すべてのスケジュールタスク、ログ、システムイベントが現地時間に基づいて正確に記録されるようにします。この設定は、正確な記録の維持と時間ベース設定の適切な実行に重要です。詳細は、[Time Zone](../../interface_guide/time_zone.md)を参照してください。
 
 === "Toggle Button Settings"
 
-    Toggle Button Settings ページでは、ルーターの物理トグルボタンを設定し、特定の機能をボタンに割り当てて素早くアクセスおよび制御できます。この機能は一般的な操作や設定への便利なショートカットを提供し、ユーザー体験を向上させ、ルーター管理を簡素化します。
-
-    詳細な手順については、[Toggle Button Settings](../../interface_guide/toggle_button_settings.md) を参照してください。
+    Toggle Button Settings ページでは、ルーターの物理トグルボタンを設定し、特定の機能をボタンに割り当てて素早くアクセスおよび制御できます。この機能は一般的な操作や設定への便利なショートカットを提供し、ユーザー体験を向上させ、ルーター管理を簡素化します。詳細は、[Toggle Button Settings](../../interface_guide/toggle_button_settings.md)を参照してください。
 
 === "Log"
 
@@ -363,11 +309,9 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * Cloud Log: ルーターに統合された GoodCloud サービスに関連する操作や通信のログ。
     * Nginx Log: ルーターで Nginx Web サーバーを使用している場合のログ。Web トラフィックやサーバー動作の詳細を記録します。
     
-    さらに、このページには Export Log ボタンがあり、収集されたすべてのログをテクニカルサポート分析用にエクスポートできます。この機能は、複雑な問題の診断や専門的な支援を受ける際に役立ちます。
+    さらに、このページには Export Log ボタンがあり、収集されたすべてのログをテクニカルサポート分析用にエクスポートできます。この機能は、複雑な問題の診断や専門的な支援を受ける際に役立ちます。詳細は、[Log](../../interface_guide/log.md)を参照してください。
 
-    詳細な手順については、[Log](../../interface_guide/log.md)を参照してください。
-
----
+<br>
 
 === "Security"
 
@@ -379,18 +323,12 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * Local Access Control: ローカルネットワークに接続されたデバイスからルーターインターフェースへのアクセスを管理・制限します。
     * Remote Access Control: インターネット経由のリモートロケーションからルーターインターフェースへのアクセスを設定・制限し、外部脅威に対するセキュリティを強化します。
 
-    これらの設定は、安全なネットワーク環境を維持し、ルーターと接続デバイスの両方を保護するのに役立ちます。
-    
-    詳細な手順については、[Security](../../interface_guide/security.md)を参照してください。
+    これらの設定は、安全なネットワーク環境を維持し、ルーターと接続デバイスの両方を保護するのに役立ちます。詳細は、[Security](../../interface_guide/security.md)を参照してください。
 
 === "Reset Firmware"
 
-    Reset Firmware ページでは、現在のファームウェアバージョンをデフォルト設定へリセットし、すべてのカスタム設定を消去できます。この処理により、ルーターは現在インストールされているファームウェアバージョンのデフォルト設定に戻ります。継続的な問題のトラブルシューティングや、現在のファームウェアのデフォルト設定からやり直す場合に便利です。
-
-    詳細な手順については、[Reset Firmware](../../interface_guide/reset_firmware.md)を参照してください。
+    Reset Firmware ページでは、現在のファームウェアバージョンをデフォルト設定へリセットし、すべてのカスタム設定を消去できます。この処理により、ルーターは現在インストールされているファームウェアバージョンのデフォルト設定に戻ります。継続的な問題のトラブルシューティングや、現在のファームウェアのデフォルト設定からやり直す場合に便利です。詳細は、[Reset Firmware](../../interface_guide/reset_firmware.md)を参照してください。
 
 === "Advanced Settings"
 
-    Advanced Settings ページでは、OpenWrt LuCI インターフェースを通じて高度な設定オプションへアクセスできます。経験豊富なユーザーは、基本インターフェースの範囲を超えてルーターの設定や機能を細かく調整できます。詳細なネットワーク設定、ファイアウォール設定、その他の高度なシステムカスタマイズが含まれます。
-
-    詳細な手順については、[Advanced Settings](../../interface_guide/advanced_settings.md)を参照してください。
+    Advanced Settings ページでは、OpenWrt LuCI インターフェースを通じて高度な設定オプションへアクセスできます。経験豊富なユーザーは、基本インターフェースの範囲を超えてルーターの設定や機能を細かく調整できます。詳細なネットワーク設定、ファイアウォール設定、その他の高度なシステムカスタマイズが含まれます。詳細は、[Advanced Settings](../../interface_guide/advanced_settings.md)を参照してください。

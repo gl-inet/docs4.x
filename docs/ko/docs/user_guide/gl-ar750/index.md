@@ -6,7 +6,7 @@ Creta (GL-AR750)는 듀얼 밴드 여행용 AC 라우터입니다. 동시 듀얼
 
 ![ar750 개요](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750/product_info/ar750_overview.png){class="glboxshadow"}
 
-### 사양 {#specifications}
+## 사양 {#specifications}
 
 [GL-AR750 사양](https://www.gl-inet.com/products/gl-ar750/#specs){target="_blank"}
 
@@ -37,15 +37,13 @@ Wi-Fi 또는 이더넷을 사용하여 컴퓨터나 모바일 장치를 라우�
 
     이더넷 케이블을 사용하여 장치를 라우터의 LAN 포트에 연결하세요.
 
-### 3. Creta를 인터넷에 연결하기 {#3-connect-creta-to-the-internet}
+### 3. 웹 관리 패널에 로그인 {#3-log-in-to-web-admin-panel}
+
+웹 브라우저를 열고 주소 표시줄에 `192.168.8.1`을 입력하세요. 언어를 선택하고 관리자 비밀번호를 설정한 다음 **Apply**를 클릭하세요.
+
+### 4. Creta를 인터넷에 연결 {#4-connect-creta-to-the-internet}
 
 **참고:** 다음 지침은 웹 관리 패널을 통해 라우터를 인터넷에 연결하는 경우를 기준으로 작성되었습니다. 웹 관리 패널 대신 GL.iNet 앱을 사용하려면 [앱을 다운로드](https://www.gl-inet.com/app/){target="_blank"}하고 화면의 지침을 따르세요.
-
-#### 1. 라우터 웹 관리 패널에 로그인하기 {#1-log-in-to-the-router-web-admin-panel}
-
-웹 브라우저의 주소 표시줄에 `192.168.8.1`을 입력하세요. 언어를 선택한 다음 **Next**를 클릭하세요. 관리자 비밀번호를 설정한 다음 **Apply**를 클릭하세요.
-
-#### 2. 인터넷 연결 방법 설정하기 {#2-set-up-your-internet-connection-methods}
 
 === "이더넷"
 

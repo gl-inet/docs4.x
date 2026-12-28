@@ -232,21 +232,32 @@ Gå till **CLOUD SERVICES** till vänster i webbadministrationspanelen.
 
 Gå till **VPN** till vänster i webbadministrationspanelen.
 
-Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad tunnel mellan enheten och VPN-servern. Det ger extra integritet och säkerhet (VPN-klient) och gör att du kan komma åt ett fjärrnätverk (VPN-server). Velica 7 Mesh Hub stöder protokollen OpenVPN och WireGuard.
+Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafiktunnel mellan din enhet och VPN-servern. Det ger VPN-klienten ett extra lager av integritet och säkerhet och låter dig få åtkomst till ett fjärrnätverk på VPN-serverns sida.
 
-=== "OpenVPN"
+Klicka på flikarna nedan för att läsa om VPN-funktionerna på GL.iNet-routrar.
 
-    Velica 7 Mesh Hub och andra GL.iNet-routrar stöder OpenVPN-protokollet, som erbjuder hög säkerhet. Följ guiderna nedan för att konfigurera OpenVPN.
+=== "VPN Dashboard"
 
-    * [Konfigurera en OpenVPN-klient](../../interface_guide/openvpn_client.md)
-    * [Konfigurera en OpenVPN-server](../../interface_guide/openvpn_server.md)
+    VPN-instrumentpanelen visar anslutningsuppgifter som routningsregler, ansluten server, trafikstatistik, klientens virtuella IP-adress och anslutningslogg. Du kan också konfigurera avancerade inställningar som VPN Kill Switch, IP-maskering och MTU. Mer information finns i [VPN Dashboard](../../interface_guide/vpn_dashboard.md).
 
-=== "WireGuard"
+=== "VPN Client Profile"
 
-    Velica 7 Mesh Hub och andra GL.iNet-routrar stöder WireGuard-protokollet, som erbjuder hög hastighet och är enkelt att använda. Följ guiderna nedan för att konfigurera WireGuard.
+    På sidan VPN Client Profile kan du hantera VPN-klientanslutningar enklare. Du kan logga in på vissa integrerade VPN-tjänster och enkelt hämta deras profiler för VPN-anslutningen, eller manuellt ladda upp konfigurationsfiler som du har exporterat från en annan VPN-leverantörs webbplats. Mer information finns i [VPN Client Profile](../../interface_guide/vpn_client_profile.md).
 
-    * [Konfigurera en WireGuard-klient](../../interface_guide/wireguard_client.md)
-    * [Konfigurera en WireGuard-server](../../interface_guide/wireguard_server.md)
+    - Om du vill konfigurera routern som OpenVPN-klient, se [OpenVPN Client](../../interface_guide/openvpn_client.md).
+    - Om du vill konfigurera routern som WireGuard-klient, se [WireGuard Client](../../interface_guide/wireguard_client.md).
+
+=== "OpenVPN Server"
+
+    OpenVPN är ett VPN-protokoll med öppen källkod som använder tekniker för virtuella privata nätverk för att upprätta säkra plats-till-plats- eller punkt-till-punkt-anslutningar.
+
+    Velica 7 Mesh Hub och andra GL.iNet-routrar stöder OpenVPN-protokollet och kan konfigureras som OpenVPN-server. Mer information finns i [OpenVPN Server](../../interface_guide/openvpn_server.md).
+
+=== "WireGuard Server"
+
+    WireGuard® är ett enkelt, snabbt och modernt VPN som använder avancerad kryptografi. Målet är att vara snabbare, enklare, resurssnålare och mer användbart än IPSec, utan dess komplexitet.
+
+    Velica 7 Mesh Hub och andra GL.iNet-routrar stöder WireGuard-protokollet och kan konfigureras som WireGuard-server. Mer information finns i [WireGuard Server](../../interface_guide/wireguard_server.md).
 
 ## Nätverk {#network}
 

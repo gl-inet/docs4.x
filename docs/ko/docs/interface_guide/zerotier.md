@@ -6,7 +6,7 @@ GL.iNet 라우터의 ZeroTier 기능은 펌웨어 v4.2부터 제공되며, 라�
 
 **참고**:
 
-1. 다음 기능 또는 서비스와 ZeroTier를 동시에 사용하면 라우팅 충돌이 발생할 수 있으므로 권장하지 않습니다: OpenVPN Client, WireGuard Client, GoodCloud Site to Site, Tailscale, AstroWarp.
+1. 다음 기능 또는 서비스와 ZeroTier를 동시에 사용하면 라우팅 충돌이 발생할 수 있으므로 권장하지 않습니다: OpenVPN Client, WireGuard Client, GoodCloud Site to Site, Tailscale, AstroWarp, GoodPAS.
 
 2. 이 기능은 현재 베타 버전이므로 일부 버그가 있을 수 있습니다.
 

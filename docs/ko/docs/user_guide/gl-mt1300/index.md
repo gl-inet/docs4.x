@@ -16,10 +16,9 @@ Beryl (GL-MT1300)은 독특하고 현대적인 디자인에 강력한 하드웨�
 - Beryl (GL-MT1300) 1개
 - 이더넷 케이블 1개
 - 감사 카드 1개
-- 보증서 1개
 - 전원 어댑터 1개 (선택한 플러그 유형)
 
-![gl-mt1300 개봉](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-mt1300/first_time_setup/mt1300_unboxing.jpg){class="glboxshadow"}
+![gl-mt1300 개봉](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-mt1300/first_time_setup/mt1300_unboxing.png){class="glboxshadow"}
 
 Beryl의 [개봉 동영상](../../video_library/unboxing_first_set_up.md#gl-mt1300-beryl)을 확인하세요.
 

@@ -103,9 +103,7 @@ De volgende gedeelten beschrijven elk menu in de linkernavigatiebalk van het web
 
 Ga links in het webbeheerpaneel naar **INTERNET**.
 
-Deze pagina toont de status van de internetverbinding van je router, de Wi-Fi-status en het aantal verbonden apparaten. Je kunt ook maximaal vier methoden voor internettoegang configureren: Ethernet, Repeater, Tethering en Cellular, afhankelijk van je routermodel. Je kunt de Setup Wizard gebruiken om je te begeleiden bij het instellen van internettoegang.
-
-Raadpleeg [Internet](../../interface_guide/internet.md).
+Deze pagina toont de status van de internetverbinding van je router, de Wi-Fi-status en het aantal verbonden apparaten. Je kunt ook maximaal vier methoden voor internettoegang configureren: Ethernet, Repeater, Tethering en Cellular, afhankelijk van je routermodel. Je kunt de Setup Wizard gebruiken om je te begeleiden bij het instellen van internettoegang. Raadpleeg [Internet](../../interface_guide/internet.md) voor meer informatie.
 
 ## Wireless {#wireless}
 
@@ -113,17 +111,13 @@ Ga links in het webbeheerpaneel naar **WIRELESS**.
 
 Op de pagina Wireless kun je instellingen voor de 6GHz-, 5 GHz- en 2.4 GHz-Wi-Fi-netwerken configureren. Je kunt Wi-Fi inschakelen, het TX-vermogen instellen, de Wi-Fi-naam (SSID) opgeven, een willekeurige BSSID inschakelen, de Wi-Fi-beveiligingsmodus en het wachtwoord selecteren, de zichtbaarheid van de SSID configureren en de Wi-Fi-modus, bandbreedte en het kanaal kiezen.
 
-Daarnaast ondersteunt Slate 7 Pro MLO Wi-Fi (Multi-Link Operation), waarmee meerdere draadloze netwerken tegelijk worden gecombineerd voor meer bandbreedte en betrouwbaardere verbindingen.
-
-Raadpleeg [Wireless](../../interface_guide/wireless.md) om Wireless in te stellen.
+Daarnaast ondersteunt Slate 7 Pro MLO Wi-Fi (Multi-Link Operation), waarmee meerdere draadloze netwerken tegelijk worden gecombineerd voor meer bandbreedte en betrouwbaardere verbindingen. Raadpleeg [Wireless](../../interface_guide/wireless.md) voor meer informatie.
 
 ## Clients {#clients}
 
 Ga links in het webbeheerpaneel naar **CLIENTS**.
 
-De pagina Clients toont informatie over verbonden apparaten. Voor elke client worden de naam, het IP- en MAC-adres, de download- en uploadsnelheid en het totale verkeer weergegeven. Je kunt de client ook blokkeren en andere handelingen uitvoeren.
-
-Raadpleeg [Clients](../../interface_guide/clients.md) om Clients in te stellen.
+De pagina Clients toont informatie over verbonden apparaten. Voor elke client worden de naam, het IP- en MAC-adres, de download- en uploadsnelheid en het totale verkeer weergegeven. Je kunt de client ook blokkeren en andere handelingen uitvoeren. Raadpleeg [Clients](../../interface_guide/clients.md) voor meer informatie.
 
 ## Clouddiensten {#cloud-services}
 
@@ -131,35 +125,43 @@ Ga links in het webbeheerpaneel naar **CLOUD SERVICES**.
 
 === "GoodCloud"
 
-    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} biedt een eenvoudige manier om GL.iNet-routers op afstand te openen en beheren.
-
-    Raadpleeg [GoodCloud](../../interface_guide/cloud.md) om GoodCloud in te stellen.
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} biedt een eenvoudige manier om GL.iNet-routers op afstand te openen en beheren. Raadpleeg [GoodCloud](../../interface_guide/cloud.md) voor meer informatie.
 
 === "AstroWarp"
 
-    AstroWarp is een geavanceerde netwerkfunctie die in GL.iNet-routers is geïntegreerd. De functie biedt naadloze externe toegang tot je thuisnetwerk zonder registratie of aanmelding. Het AmneziaWG-protocol met ingebouwde verkeersobfuscatie houdt je verbinding stabiel en veilig en is daardoor ideaal voor betrouwbare externe toegang, waar je ook bent. Je kunt rechtstreeks via het beheerpaneel van de GL.iNet-router een AstroWarp-netwerk instellen. Koppel je routers met een toegangscode om je reisrouter binnen enkele seconden veilig met je thuisnetwerk te verbinden.
-
-    Raadpleeg [AstroWarp](../../interface_guide/astrowarp.md) om AstroWarp in te stellen.
+    AstroWarp is een geavanceerde netwerkfunctie die in GL.iNet-routers is geïntegreerd. De functie biedt naadloze externe toegang tot je thuisnetwerk zonder registratie of aanmelding. Het AmneziaWG-protocol met ingebouwde verkeersobfuscatie houdt je verbinding stabiel en veilig en is daardoor ideaal voor betrouwbare externe toegang, waar je ook bent. Je kunt rechtstreeks via het beheerpaneel van de GL.iNet-router een AstroWarp-netwerk instellen. Koppel je routers met een toegangscode om je reisrouter binnen enkele seconden veilig met je thuisnetwerk te verbinden. Raadpleeg [AstroWarp](../../interface_guide/astrowarp.md) voor meer informatie.
 
 ## VPN {#vpn}
 
 Ga links in het webbeheerpaneel naar **VPN**.
 
-Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding voor verkeer tussen je apparaat en de VPN-server. Een VPN biedt extra privacy en beveiliging via een VPN-client en geeft je via een VPN-server toegang tot een extern netwerk. Slate 7 Pro ondersteunt OpenVPN- en WireGuard-protocollen.
+Een VPN (virtual private network) maakt een beveiligde, versleutelde tunnel tussen je apparaat en de VPN-server. Het biedt extra privacy en beveiliging voor de VPN-client en geeft je toegang tot een extern netwerk aan de kant van de VPN-server.
 
-=== "OpenVPN"
+OpenVPN is een opensource-VPN-protocol dat technieken voor virtuele privénetwerken gebruikt om beveiligde site-to-site- of punt-tot-puntverbindingen tot stand te brengen.
 
-    Slate 7 Pro en andere GL.iNet-routers ondersteunen het OpenVPN-protocol, dat een sterke beveiliging biedt. Volg deze tutorials om OpenVPN in te stellen:
+WireGuard® is een eenvoudige, snelle en moderne VPN die geavanceerde cryptografie gebruikt. Het is bedoeld om sneller, eenvoudiger, compacter en nuttiger dan IPSec te zijn, zonder de bijbehorende complexiteit.
 
-    * [Een OpenVPN-client instellen](../../interface_guide/openvpn_client.md)
-    * [Een OpenVPN-server instellen](../../interface_guide/openvpn_server.md)
+Klik op de onderstaande tabbladen voor meer informatie over VPN-functies op GL.iNet-routers.
 
-=== "WireGuard"
+=== "VPN Dashboard"
 
-    Slate 7 Pro en andere GL.iNet-routers ondersteunen het WireGuard-protocol, dat hoge snelheden en gebruiksgemak biedt. Volg deze tutorials om WireGuard in te stellen:
+    Het VPN Dashboard toont gegevens over de VPN-verbinding, zoals routeringsregels, de verbonden server, verkeersstatistieken, het virtuele IP-adres van de client en het verbindingslogboek. Je kunt ook geavanceerde instellingen configureren, zoals de VPN Kill Switch, IP-masquerading en MTU. Raadpleeg [VPN Dashboard](../../interface_guide/vpn_dashboard.md) voor meer informatie.
 
-    * [Een WireGuard-client instellen](../../interface_guide/wireguard_client.md)
-    * [Een WireGuard-server instellen](../../interface_guide/wireguard_server.md)
+=== "OpenVPN Client"
+
+    Op de pagina OpenVPN Client kun je je aanmelden bij de geïntegreerde VPN-dienst NordVPN en de profielen voor een VPN-verbinding downloaden. Als je een abonnement op andere VPN-diensten hebt, kun je ook handmatig je configuratiebestanden uploaden. Raadpleeg [OpenVPN Client](../../interface_guide/openvpn_client.md) voor meer informatie.
+
+=== "OpenVPN Server"
+
+    Op de pagina OpenVPN Server kun je je router als OpenVPN-server instellen. Je kunt parameters zoals het tunnel-IP-adres, het overdrachtsprotocol, de luisterpoort en de verificatiemethode rechtstreeks op de pagina wijzigen voordat je het configuratiebestand exporteert waarmee je client verbinding maakt. Raadpleeg [OpenVPN Server](../../interface_guide/openvpn_server.md) voor meer informatie.
+
+=== "WireGuard Client"
+
+    Op de pagina WireGuard Client kun je je aanmelden bij geïntegreerde VPN-diensten en de profielen voor een VPN-verbinding downloaden. Als je een abonnement op andere VPN-diensten hebt, kun je ook handmatig je configuratiebestanden uploaden. Raadpleeg [WireGuard Client](../../interface_guide/wireguard_client.md) voor meer informatie.
+
+=== "WireGuard Server"
+
+    Op de pagina WireGuard Server kun je je router als WireGuard-server instellen. Je kunt parameters zoals Tunnel IP, Listen Port en PrivateKey&PublicKey rechtstreeks op de pagina wijzigen voordat je het configuratiebestand exporteert waarmee je client verbinding maakt. Raadpleeg [WireGuard Server](../../interface_guide/wireguard_server.md) voor meer informatie.
 
 ## Netwerk {#network}
 
@@ -167,70 +169,47 @@ Ga links in het webbeheerpaneel naar **NETWORK**.
 
 === "Multi-WAN"
 
-    Multi-WAN is een netwerkfunctie waarmee je op je router meerdere internetverbindingen tegelijk kunt instellen, zoals Cellular, Repeater en Ethernet. Als de huidige internetverbinding uitvalt, schakelt de router automatisch over naar een andere internetverbinding. Dit zorgt voor soepele en ononderbroken internettoegang.
-
-    Raadpleeg [Multi-WAN](../../interface_guide/multi-wan.md) om Multi-WAN in te stellen.
+    Multi-WAN is een netwerkfunctie waarmee je op je router meerdere internetverbindingen tegelijk kunt instellen, zoals Cellular, Repeater en Ethernet. Als de huidige internetverbinding uitvalt, schakelt de router automatisch over naar een andere internetverbinding. Dit zorgt voor soepele en ononderbroken internettoegang. Raadpleeg [Multi-WAN](../../interface_guide/multi-wan.md) voor meer informatie.
 
 === "LAN"
 
-    Een LAN (Local Area Network) is een netwerk dat computers en apparaten binnen een beperkt geografisch gebied, zoals een huis of kantoor, met elkaar verbindt. Het maakt snelle gegevensoverdracht en het delen van bronnen mogelijk, zodat apparaten efficiënt met elkaar kunnen communiceren.
-
-    Raadpleeg [LAN](../../interface_guide/lan.md) om het LAN in te stellen.
+    Een LAN (Local Area Network) is een netwerk dat computers en apparaten binnen een beperkt geografisch gebied, zoals een huis of kantoor, met elkaar verbindt. Het maakt snelle gegevensoverdracht en het delen van bronnen mogelijk, zodat apparaten efficiënt met elkaar kunnen communiceren. Raadpleeg [LAN](../../interface_guide/lan.md) voor meer informatie.
 
 === "Guest Network"
 
-    Je kunt een subnet instellen binnen de privé-IPv4-adresbereiken 192.168.0.0/16, 172.16.0.0/12 of 10.0.0.0/8. Ook kun je de IP-adressen van de gateway en het subnetmasker opgeven en beveiligingsinstellingen, zoals AP-isolatie, voor het gastnetwerk configureren.
+    Je kunt een subnet instellen binnen de privé-IPv4-adresbereiken 192.168.0.0/16, 172.16.0.0/12 of 10.0.0.0/8. Ook kun je de IP-adressen van de gateway en het subnetmasker opgeven en beveiligingsinstellingen, zoals AP-isolatie, voor het gastnetwerk configureren. Raadpleeg [Guest Network](../../interface_guide/guest_network.md) voor meer informatie.
 
-    Raadpleeg [Guest Network](../../interface_guide/guest_network.md) om het gastnetwerk in te stellen.
-
----
+<br>
 
 === "DNS"
 
-    Op de pagina DNS kun je aangepaste DNS-servers instellen, bescherming tegen DNS-rebindingaanvallen inschakelen, de DNS-instellingen van alle clients overschrijven en toestaan dat aangepaste DNS de VPN-DNS overschrijft. Je kunt DNS-servers gebruiken die automatisch van upstreamapparaten zijn verkregen of handmatig aangepaste DNS-servers opgeven.
-
-    Raadpleeg [DNS](../../interface_guide/dns.md) om DNS in te stellen.
+    Op de pagina DNS kun je aangepaste DNS-servers instellen, bescherming tegen DNS-rebindingaanvallen inschakelen, de DNS-instellingen van alle clients overschrijven en toestaan dat aangepaste DNS de VPN-DNS overschrijft. Je kunt DNS-servers gebruiken die automatisch van upstreamapparaten zijn verkregen of handmatig aangepaste DNS-servers opgeven. Raadpleeg [DNS](../../interface_guide/dns.md) voor meer informatie.
 
 === "Ethernet Port"
 
-    Op de pagina Ethernet Port kun je de rol van Ethernet-poorten (WAN/LAN) beheren, de MAC-modus en het MAC-adres voor de WAN-interface opgeven en de onderhandelde snelheid van de netwerkpoort bekijken.
-
-    Raadpleeg [Ethernet Port](../../interface_guide/ethernet_port.md) om Ethernet-poorten te beheren.
+    Op de pagina Ethernet Port kun je de rol van Ethernet-poorten (WAN/LAN) beheren, de MAC-modus en het MAC-adres voor de WAN-interface opgeven en de onderhandelde snelheid van de netwerkpoort bekijken. Raadpleeg [Ethernet Port](../../interface_guide/ethernet_port.md) voor meer informatie.
 
 === "IPv6"
 
-    IPv6 (Internet Protocol version 6) is de nieuwste versie van het Internet Protocol en is ontwikkeld als opvolger van IPv4. Het biedt een veel grotere adresruimte en maakt daardoor een vrijwel onbeperkt aantal unieke IP-adressen mogelijk. Dit is noodzakelijk om het groeiende aantal apparaten met een internetverbinding te ondersteunen.
+    IPv6 (Internet Protocol version 6) is de nieuwste versie van het Internet Protocol en is ontwikkeld als opvolger van IPv4. Het biedt een veel grotere adresruimte en maakt daardoor een vrijwel onbeperkt aantal unieke IP-adressen mogelijk. Dit is noodzakelijk om het groeiende aantal apparaten met een internetverbinding te ondersteunen. Raadpleeg [IPV6](../../interface_guide/ipv6.md) voor meer informatie.
 
-    Raadpleeg [IPV6](../../interface_guide/ipv6.md) om IPV6 in te stellen.
-
----
+<br>
 
 === "IGMP Snooping"
 
-    IGMP snooping is een techniek voor netwerkoptimalisatie die in Ethernet-switches wordt gebruikt om multicastverkeer te beheren en regelen.
-
-    Raadpleeg [IGMP Snooping](../../interface_guide/igmp_snooping.md) om IGMP snooping in te stellen.
+    IGMP snooping is een techniek voor netwerkoptimalisatie die in Ethernet-switches wordt gebruikt om multicastverkeer te beheren en regelen. Raadpleeg [IGMP Snooping](../../interface_guide/igmp_snooping.md) voor meer informatie.
 
 === "Network Mode"
 
-    De netwerkmodus bepaalt de verschillende rollen en functies die een router kan vervullen voor uiteenlopende netwerkimplementaties. Veelgebruikte modi zijn Router, Extender en Access Point.
-
-    Raadpleeg [Network Mode](../../interface_guide/network_mode.md) om de netwerkmodus in te stellen.
+    De netwerkmodus bepaalt de verschillende rollen en functies die een router kan vervullen voor uiteenlopende netwerkimplementaties. Veelgebruikte modi zijn Router, Extender en Access Point. Raadpleeg [Network Mode](../../interface_guide/network_mode.md) voor meer informatie.
 
 === "Drop-in Gateway"
 
-    Drop-in Gateway is een flexibele functie waarmee je de mogelijkheden van een bestaande hoofdrouter kunt uitbreiden zonder deze te vervangen of opnieuw te configureren. Door een GL.iNet-router als Drop-in Gateway in te stellen, kun je geavanceerde functies aan de bestaande netwerkinfrastructuur toevoegen, zoals AdGuard Home, VPN en versleutelde DNS.
-
-    Raadpleeg de volgende links om een drop-in gateway in te stellen:
-
-    - [Drop-in Gateway](../../interface_guide/drop-in_gateway.md)
-    - [Een drop-in gateway instellen](../../tutorials/how_to_set_up_drop_in_gateway.md)
+    Drop-in Gateway is een flexibele functie waarmee je de mogelijkheden van een bestaande hoofdrouter kunt uitbreiden zonder deze te vervangen of opnieuw te configureren. Door een GL.iNet-router als Drop-in Gateway in te stellen, kun je geavanceerde functies aan de bestaande netwerkinfrastructuur toevoegen, zoals AdGuard Home, VPN en versleutelde DNS. Raadpleeg [Drop-in Gateway](../../interface_guide/drop-in_gateway.md) voor meer informatie.
 
 === "Network Acceleration"
 
-    Netwerkversnelling kan de CPU-belasting verlagen en het doorsturen van verkeerspakketten versnellen.
-
-    Raadpleeg [Network Acceleration](../../interface_guide/network_acceleration.md) om netwerkversnelling in te stellen.
+    Netwerkversnelling kan de CPU-belasting verlagen en het doorsturen van verkeerspakketten versnellen. Raadpleeg [Network Acceleration](../../interface_guide/network_acceleration.md) voor meer informatie.
 
 ## Flow Control {#flow-control}
 
@@ -240,41 +219,29 @@ Ga links in het webbeheerpaneel naar **FLOW CONTROL**.
 
     DPI (Deep Packet Inspection) is een kernfunctie voor intelligent netwerkbeheer. DPI omzeilt de beperking van traditionele routers, die alleen bron- of bestemmingsadressen identificeren, analyseert de inhoud van gegevenspakketten grondig en identificeert door vergelijking met een kenmerkenbibliotheek nauwkeurig welke toepassingen en websites gebruikers openen. Hierdoor zijn fijnmazige verkeersclassificatie en -regeling mogelijk.
 
-    De DPI-functie van GL.iNet is geïntegreerd met [Netify](https://www.netify.ai/){target="_blank"} en gebruikt een lichte ingebouwde plug-in voor efficiënte implementatie. Dankzij de online bijgewerkte kenmerkendatabase van Netify biedt de functie betrouwbaar beheer, waardoor netwerkregeling nauwkeuriger en efficiënter wordt.
-
-    Raadpleeg [DPI Engine](../../interface_guide/dpi_engine.md) voor meer informatie.
+    De DPI-functie van GL.iNet is geïntegreerd met [Netify](https://www.netify.ai/){target="_blank"} en gebruikt een lichte ingebouwde plug-in voor efficiënte implementatie. Dankzij de online bijgewerkte kenmerkendatabase van Netify biedt de functie betrouwbaar beheer, waardoor netwerkregeling nauwkeuriger en efficiënter wordt. Raadpleeg [DPI Engine](../../interface_guide/dpi_engine.md) voor meer informatie.
 
 === "Data Statistics"
 
-    Data Statistics biedt een intelligent verkeersdashboard dat netwerkgebruik per toepassing categoriseert en visualiseert. Hiermee kun je realtime en historisch verkeer bewaken voor beter inzicht in en beheer van het netwerk.
-
-    Raadpleeg [Data Statistics](../../interface_guide/data_statistics.md) voor meer informatie.
+    Data Statistics biedt een intelligent verkeersdashboard dat netwerkgebruik per toepassing categoriseert en visualiseert. Hiermee kun je realtime en historisch verkeer bewaken voor beter inzicht in en beheer van het netwerk. Raadpleeg [Data Statistics](../../interface_guide/data_statistics.md) voor meer informatie.
 
 === "Content Filter"
 
-    Content Filter biedt intelligente online beveiliging op basis van DPI-classificatie en blokkeert automatisch schadelijke of kwaadaardige websites om je netwerk schoon en veilig te houden.
+    Content Filter biedt intelligente online beveiliging op basis van DPI-classificatie en blokkeert automatisch schadelijke of kwaadaardige websites om je netwerk schoon en veilig te houden. Raadpleeg [Content Filter](../../interface_guide/content_filter.md) voor meer informatie.
 
-    Raadpleeg [Content Filter](../../interface_guide/content_filter.md) voor meer informatie.
-
----
+<br>
 
 === "Parental Control"
 
-    Parental Control is bedoeld om je te helpen de apparaten van je kinderen te beheren. Je kunt onder meer de schermtijd beperken en toegang tot bepaalde inhoud blokkeren.
-
-    Raadpleeg [Parental Control](../../interface_guide/parental_control.md) voor meer informatie.
+    Parental Control is bedoeld om je te helpen de apparaten van je kinderen te beheren. Je kunt onder meer de schermtijd beperken en toegang tot bepaalde inhoud blokkeren. Raadpleeg [Parental Control](../../interface_guide/parental_control.md) voor meer informatie.
 
 === "QoS"
 
-    QoS (Quality of Service) optimaliseert de bandbreedtetoewijzing door tijdens netwerkcongestie prioriteit te geven aan belangrijke activiteiten, zoals videogesprekken en gaming. Hierdoor neemt de latentie af en verbeteren de algemene netwerkprestaties. Dit geldt voor lokaal clientverkeer en verkeer in de VPN Client-tunnel, maar niet voor verkeer dat wordt ontvangen wanneer de router als VPN Server werkt.
-
-    Raadpleeg [QoS](../../interface_guide/qos.md) voor meer informatie.
+    QoS (Quality of Service) optimaliseert de bandbreedtetoewijzing door tijdens netwerkcongestie prioriteit te geven aan belangrijke activiteiten, zoals videogesprekken en gaming. Hierdoor neemt de latentie af en verbeteren de algemene netwerkprestaties. Dit geldt voor lokaal clientverkeer en verkeer in de VPN Client-tunnel, maar niet voor verkeer dat wordt ontvangen wanneer de router als VPN Server werkt. Raadpleeg [QoS](../../interface_guide/qos.md) voor meer informatie.
 
 === "SQM"
 
-    SQM (Smart Queue Management) beheert het netwerkverkeer van je router op intelligente wijze om de latentie en 'bufferbloat' te beperken. Zo verlopen games en spraakoproepen soepeler.
-
-    Raadpleeg [SQM](../../interface_guide/sqm.md) voor meer informatie.
+    SQM (Smart Queue Management) beheert het netwerkverkeer van je router op intelligente wijze om de latentie en 'bufferbloat' te beperken. Zo verlopen games en spraakoproepen soepeler. Raadpleeg [SQM](../../interface_guide/sqm.md) voor meer informatie.
 
 ## Security {#security}
 
@@ -282,9 +249,7 @@ Ga links in het webbeheerpaneel naar **SECURITY**.
 
 === "Port Forwarding"
 
-    Met port forwarding kunnen externe servers en apparaten op internet toegang krijgen tot apparaten in een privénetwerk.
-
-    Raadpleeg [Port Forwarding](../../interface_guide/port_forwarding.md) voor meer informatie.
+    Met port forwarding kunnen externe servers en apparaten op internet toegang krijgen tot apparaten in een privénetwerk. Raadpleeg [Port Forwarding](../../interface_guide/port_forwarding.md) voor meer informatie.
 
 === "Admin Access"
 
@@ -298,9 +263,7 @@ Ga links in het webbeheerpaneel naar **SECURITY**.
 
 === "NAT Mode"
 
-    Op de pagina NAT Mode kun je de functies Full Cone NAT en SIP ALG (Application Layer Gateway) in- of uitschakelen.
-
-    Raadpleeg [NAT Mode](../../interface_guide/nat_settings.md) voor meer informatie.
+    Op de pagina NAT Mode kun je de functies Full Cone NAT en SIP ALG (Application Layer Gateway) in- of uitschakelen. Raadpleeg [NAT Mode](../../interface_guide/nat_settings.md) voor meer informatie.
 
 ## Toepassingen {#applications}
 
@@ -308,47 +271,33 @@ Ga links in het webbeheerpaneel naar **APPLICATIONS**.
 
 === "Plug-ins"
 
-    Een plug-in is een softwareonderdeel dat specifieke functies of mogelijkheden aan een bestaand computerprogramma toevoegt, zodat de mogelijkheden van het programma kunnen worden aangepast en uitgebreid.
-
-    Raadpleeg [Plug-ins](../../interface_guide/plugins.md) om plug-ins in te stellen.
+    Een plug-in is een softwareonderdeel dat specifieke functies of mogelijkheden aan een bestaand computerprogramma toevoegt, zodat de mogelijkheden van het programma kunnen worden aangepast en uitgebreid. Raadpleeg [Plug-ins](../../interface_guide/plugins.md) voor meer informatie.
 
 === "Dynamic DNS"
 
-    Dynamic DNS (DDNS) detecteert en actualiseert automatisch en in realtime het IP-adres dat aan een domein is gekoppeld. Het koppelt een domeinnaam aan het dynamische openbare IP-adres van je router, zodat je zonder statisch IP-adres op afstand toegang hebt tot je netwerk.
-
-    Raadpleeg [Dynamic DNS](../../interface_guide/ddns.md) om Dynamic DNS in te stellen.
+    Dynamic DNS (DDNS) detecteert en actualiseert automatisch en in realtime het IP-adres dat aan een domein is gekoppeld. Het koppelt een domeinnaam aan het dynamische openbare IP-adres van je router, zodat je zonder statisch IP-adres op afstand toegang hebt tot je netwerk. Raadpleeg [Dynamic DNS](../../interface_guide/ddns.md) voor meer informatie.
 
 === "Network Storage"
 
-    Netwerkopslag is een centrale oplossing voor gegevensopslag waarmee meerdere gebruikers en apparaten via een netwerk bestanden kunnen openen en delen.
+    Netwerkopslag is een centrale oplossing voor gegevensopslag waarmee meerdere gebruikers en apparaten via een netwerk bestanden kunnen openen en delen. Raadpleeg [Network Storage](../../interface_guide/network_storage.md) voor meer informatie.
 
-    Raadpleeg [Network Storage](../../interface_guide/network_storage.md) om netwerkopslag in te stellen.
-
----
+<br>
 
 === "AdGuard Home"
 
-    AdGuard Home blokkeert advertenties en trackers in het hele netwerk. De toepassing werkt als DNS-server en filtert ongewenste inhoud op alle apparaten die met een thuisnetwerk zijn verbonden.
-
-    Raadpleeg [AdGuard Home](../../interface_guide/adguardhome.md) om AdGuard Home in te stellen.
+    AdGuard Home blokkeert advertenties en trackers in het hele netwerk. De toepassing werkt als DNS-server en filtert ongewenste inhoud op alle apparaten die met een thuisnetwerk zijn verbonden. Raadpleeg [AdGuard Home](../../interface_guide/adguardhome.md) voor meer informatie.
 
 === "Tailscale"
 
-    Tailscale is een VPN-dienst waarmee je overal toegang hebt tot je apparaten en toepassingen.
-
-    Raadpleeg [Tailscale](../../interface_guide/tailscale.md) om Tailscale in te stellen.
+    Tailscale is een VPN-dienst waarmee je overal toegang hebt tot je apparaten en toepassingen. Raadpleeg [Tailscale](../../interface_guide/tailscale.md) voor meer informatie.
 
 === "ZeroTier"
 
-    ZeroTier is een softwaregedefinieerde netwerkoplossing waarmee gebruikers via internet beveiligde virtuele netwerken kunnen maken en apparaten kunnen verbinden alsof ze zich in hetzelfde lokale netwerk bevinden.
-
-    Raadpleeg [ZeroTier](../../interface_guide/zerotier.md) om ZeroTier in te stellen.
+    ZeroTier is een softwaregedefinieerde netwerkoplossing waarmee gebruikers via internet beveiligde virtuele netwerken kunnen maken en apparaten kunnen verbinden alsof ze zich in hetzelfde lokale netwerk bevinden. Raadpleeg [ZeroTier](../../interface_guide/zerotier.md) voor meer informatie.
 
 === "Tor"
 
-    Tor, een afkorting van The Onion Router, is een privacygericht netwerk dat anonieme communicatie via internet mogelijk maakt. Internetverkeer wordt via een reeks door vrijwilligers beheerde servers (nodes) geleid om de locatie en het gebruik van de gebruiker te verhullen. Hierdoor zijn online activiteiten moeilijk te traceren.
-
-    Raadpleeg [Tor](../../interface_guide/tor.md) om Tor in te stellen.
+    Tor, een afkorting van The Onion Router, is een privacygericht netwerk dat anonieme communicatie via internet mogelijk maakt. Internetverkeer wordt via een reeks door vrijwilligers beheerde servers (nodes) geleid om de locatie en het gebruik van de gebruiker te verhullen. Hierdoor zijn online activiteiten moeilijk te traceren. Raadpleeg [Tor](../../interface_guide/tor.md) voor meer informatie.
 
 ## Systeem {#system}
 
@@ -364,15 +313,11 @@ Ga links in het webbeheerpaneel naar **SYSTEM**.
     * Device Info: bekijk uitgebreide systeeminformatie over je router, waaronder uptime, hostnaam, model, architectuur, OpenWrt-versie, kernelversie, apparaat-ID, MAC-adres van het apparaat en serienummer van het apparaat.
     * External Storage: controleer de status van externe opslagapparaten die op de router zijn aangesloten, zoals USB-stations of TF-kaarten.
 
-    Deze functies bieden essentiële informatie en bedieningselementen om de werking van je router effectief te beheren en bewaken.
-
-    Raadpleeg [Overview](../../interface_guide/system_overview.md) voor meer informatie.
+    Deze functies bieden essentiële informatie en bedieningselementen om de werking van je router effectief te beheren en bewaken. Raadpleeg [Overview](../../interface_guide/system_overview.md) voor meer informatie.
 
 === "Admin Password"
 
-    Op de pagina Admin Password kun je het wachtwoord voor de beheerinterface van de router beheren, zodat alleen bevoegde gebruikers instellingen kunnen wijzigen.
-
-    Raadpleeg [Admin Password](../../interface_guide/admin_password.md) voor meer informatie.
+    Op de pagina Admin Password kun je het wachtwoord voor de beheerinterface van de router beheren, zodat alleen bevoegde gebruikers instellingen kunnen wijzigen. Raadpleeg [Admin Password](../../interface_guide/admin_password.md) voor meer informatie.
 
 === "Upgrade"
 
@@ -383,7 +328,7 @@ Ga links in het webbeheerpaneel naar **SYSTEM**.
 
     Raadpleeg [Upgrade](../../interface_guide/upgrade.md) voor meer informatie.
 
----
+<br>
 
 === "Scheduled Tasks"
 
@@ -393,9 +338,7 @@ Ga links in het webbeheerpaneel naar **SYSTEM**.
     * Schedule Reboot: configureer de router om met ingestelde intervallen automatisch opnieuw op te starten. Dit helpt optimale prestaties en stabiliteit te behouden.
     * Wi-Fi Status Schedule: stel een schema in om de 6GHz / 5GHz / 2.4GHz / MLO-Wi-Fi-band te beheren, de beschikbaarheid van het netwerk te regelen en het energieverbruik te verminderen.
 
-    Met deze planningsopties heb je meer controle over de werking van je router en kun je deze afstemmen op je specifieke behoeften en voorkeuren.
-
-    Raadpleeg [Scheduled Tasks](../../interface_guide/scheduled_tasks.md) voor meer informatie.
+    Met deze planningsopties heb je meer controle over de werking van je router en kun je deze afstemmen op je specifieke behoeften en voorkeuren. Raadpleeg [Scheduled Tasks](../../interface_guide/scheduled_tasks.md) voor meer informatie.
 
 === "Display Management"
 
@@ -411,23 +354,17 @@ Ga links in het webbeheerpaneel naar **SYSTEM**.
 
 === "Time Zone"
 
-    Op de pagina Time Zone kun je de juiste tijdzone voor je router instellen. Hierdoor krijgen alle geplande taken, logboeken en systeemgebeurtenissen een nauwkeurig tijdstempel op basis van je lokale tijd. Deze instelling is essentieel voor nauwkeurige registraties en een correcte uitvoering van tijdgebonden configuraties.
+    Op de pagina Time Zone kun je de juiste tijdzone voor je router instellen. Hierdoor krijgen alle geplande taken, logboeken en systeemgebeurtenissen een nauwkeurig tijdstempel op basis van je lokale tijd. Deze instelling is essentieel voor nauwkeurige registraties en een correcte uitvoering van tijdgebonden configuraties. Raadpleeg [Time Zone](../../interface_guide/time_zone.md) voor meer informatie.
 
-    Raadpleeg [Time Zone](../../interface_guide/time_zone.md) voor meer informatie.
-
----
+<br>
 
 === "Toggle Button Settings"
 
-    Op de pagina Toggle Button Settings kun je de fysieke schakelaarknop van je router configureren en er specifieke functies aan toewijzen voor snelle toegang en bediening. De functie biedt handige snelkoppelingen voor veelvoorkomende taken en instellingen en vereenvoudigt het routerbeheer.
-
-    Raadpleeg [Toggle Button Settings](../../interface_guide/toggle_button_settings.md) voor meer informatie.
+    Op de pagina Toggle Button Settings kun je de fysieke schakelaarknop van je router configureren en er specifieke functies aan toewijzen voor snelle toegang en bediening. De functie biedt handige snelkoppelingen voor veelvoorkomende taken en instellingen en vereenvoudigt het routerbeheer. Raadpleeg [Toggle Button Settings](../../interface_guide/toggle_button_settings.md) voor meer informatie.
 
 === "Reset Firmware"
 
-    Op de pagina Reset Firmware kun je de huidige firmwareversie van je router terugzetten naar de standaardinstellingen. Alle aangepaste configuraties worden daarbij gewist. Dit proces herstelt de standaardinstellingen van de firmwareversie die momenteel is geïnstalleerd. Dit kan nuttig zijn om aanhoudende problemen op te lossen of opnieuw te beginnen met de standaardconfiguratie van de huidige firmware.
-
-    Raadpleeg [Reset Firmware](../../interface_guide/reset_firmware.md) voor meer informatie.
+    Op de pagina Reset Firmware kun je de huidige firmwareversie van je router terugzetten naar de standaardinstellingen. Alle aangepaste configuraties worden daarbij gewist. Dit proces herstelt de standaardinstellingen van de firmwareversie die momenteel is geïnstalleerd. Dit kan nuttig zijn om aanhoudende problemen op te lossen of opnieuw te beginnen met de standaardconfiguratie van de huidige firmware. Raadpleeg [Reset Firmware](../../interface_guide/reset_firmware.md) voor meer informatie.
 
 === "Log"
 
@@ -439,12 +376,8 @@ Ga links in het webbeheerpaneel naar **SYSTEM**.
     * Cloud Log: logboeken van interacties en activiteiten met betrekking tot de GoodCloud-diensten die in de router zijn geïntegreerd.
     * Nginx Log: logboeken van de Nginx-webserver, als deze door de router wordt gebruikt, met gegevens over webverkeer en serveractiviteiten.
 
-    Daarnaast bevat de pagina de knop Export Log, waarmee je alle verzamelde logboeken kunt exporteren voor analyse door technische ondersteuning. Deze functie is zeer waardevol voor het vaststellen van complexe problemen en het verkrijgen van professionele hulp.
-
-    Raadpleeg [Log](../../interface_guide/log.md) voor meer informatie.
+    Daarnaast bevat de pagina de knop Export Log, waarmee je alle verzamelde logboeken kunt exporteren voor analyse door technische ondersteuning. Deze functie is zeer waardevol voor het vaststellen van complexe problemen en het verkrijgen van professionele hulp. Raadpleeg [Log](../../interface_guide/log.md) voor meer informatie.
 
 === "Advanced Settings"
 
-    De pagina Advanced Settings biedt via de OpenWrt LuCI-interface toegang tot geavanceerde configuratieopties. Ervaren gebruikers kunnen hiermee de instellingen en functies van hun router nauwkeurig aanpassen buiten de mogelijkheden van de basisinterface. Dit omvat uitgebreide netwerkconfiguraties, firewallinstellingen en andere geavanceerde systeemaanpassingen.
-
-    Raadpleeg [Advanced Settings](../../interface_guide/advanced_settings.md) voor meer informatie.
+    De pagina Advanced Settings biedt via de OpenWrt LuCI-interface toegang tot geavanceerde configuratieopties. Ervaren gebruikers kunnen hiermee de instellingen en functies van hun router nauwkeurig aanpassen buiten de mogelijkheden van de basisinterface. Dit omvat uitgebreide netwerkconfiguraties, firewallinstellingen en andere geavanceerde systeemaanpassingen. Raadpleeg [Advanced Settings](../../interface_guide/advanced_settings.md) voor meer informatie.

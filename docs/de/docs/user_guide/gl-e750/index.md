@@ -56,14 +56,12 @@ Um den Standby-Modus ein- oder auszuschalten, drücken Sie die Einschalttaste 3 
 
 ## Lieferumfang {#package-contents}
 
-![gl-e750v2 unboxing](https://static.gl-inet.com/docs/router/de/4/user_guide/gl-e750/first_time_setup/e750v2_unboxing.jpg){class="glboxshadow"}
+![gl-e750v2 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/first_time_setup/e750v2_unboxing.png){class="glboxshadow"}
 
-- 1 x tragbarer 4G-LTE-Router Mudi V2 (GL-E750V2)
 - 1 x tragbarer 4G-LTE-Router Mudi V2 (GL-E750V2)
 - 1 x Netzadapter
 - 4 x Adapter (US-, EU-, UK- und AU-Stecker)
 - 1 x Benutzerhandbuch
-- 1 x Garantiekarte
 - 1 x Ethernet-Kabel
 - 1 x USB-C-Port-Replikator
 - 1 x USB-C-auf-USB-C-Kabel
@@ -75,38 +73,33 @@ Um den Standby-Modus ein- oder auszuschalten, drücken Sie die Einschalttaste 3 
 
 ## Ersteinrichtung {#first-time-setup}
 
-Sehen Sie sich dieses Video an oder folgen Sie den Schritten, um Mudi V2 einzurichten.
+Sehen Sie sich dieses Video an oder folgen Sie den untenstehenden Schritten, um Mudi V2 einzurichten.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/4FzEgmYyy7k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-### 1. SIM-Karte einsetzen {#1-insert-a-sim-card}
+1. Entfernen Sie die rückseitige Abdeckung.
 
-Setzen Sie eine SIM-Karte und optional eine MicroSD-Karte in Mudi V2 (GL-E750V2) ein.
+    Verwenden Sie die Aussparung auf der Rückseite des Mudi V2 als Hebelpunkt, um die kleine Abdeckung anzuheben. Wenn die Abdeckung leicht angehoben ist (auf etwa 25 bis 30 Grad), ziehen Sie sie zum Öffnen nach oben.
 
-Hinweis: Wenn Sie eine SIM-Karte verwenden, müssen Sie diese vor dem Einschalten in das Gerät einsetzen.
+2. Setzen Sie eine SIM-Karte entsprechend dem Symbol nahe der Ecke in den Kartenslot ein.
 
-1. Drehen Sie Mudi V2 (GL-E750V2) auf die Rückseite.
-2. Stecken Sie Ihren Finger in die Öffnung nahe am Rand der Abdeckung.
-3. Fahren Sie entlang des Randes.
-4. Wenn sich die Abdeckung leicht anhebt (auf etwa 25 bis 30 Grad), ziehen Sie sie zum Öffnen nach oben.
-5. Setzen Sie die Karte entsprechend dem Symbol in der Ecke in den Kartenslot ein.
-6. Drücken Sie die Abdeckung nach unten, um sie wieder zu schließen.
+3. Bringen Sie die rückseitige Abdeckung wieder an.
 
-### 2. Einschalten {#2-power-on}
+4. Drücken Sie die Einschalttaste, um Ihren Mudi V2 einzuschalten.
 
-Drücken Sie die Einschalttaste, um das Gerät einzuschalten.
+    ![gl-e750v2 poweron](https://static.gl-inet.com/docs/router/de/4/user_guide/gl-e750/internet/e750v2_power-on.png){class="glboxshadow"}
 
-![gl-e750v2 poweron](https://static.gl-inet.com/docs/router/de/4/user_guide/gl-e750/internet/e750v2_power-on.png){class="glboxshadow"}
+**Tipps**:
 
-Wenn Mudi V2 (GL-E750V2) ausgeschaltet ist, können Sie den Akkustand trotzdem überprüfen, indem Sie die Einschalttaste drücken. Der OLED-Bildschirm zeigt den Akkustatus an, wenn Sie die Taste drücken.
+- Setzen Sie eine SIM-Karte und optional eine MicroSD-Karte in Mudi V2 ein, bevor Sie ihn einschalten.
 
-![gl-e750v2 battery](https://static.gl-inet.com/docs/router/de/4/user_guide/gl-e750/internet/e750v2_battery.png){class="glboxshadow"}
+- Wenn Mudi V2 ausgeschaltet ist, können Sie den Akkustand überprüfen, indem Sie die Einschalttaste einmal drücken. Der OLED-Bildschirm zeigt dann den Akkustatus an.
 
-Stellen Sie sicher, dass Sie einen Standard-5V/2A-Netzadapter verwenden. Andernfalls kann es zu Fehlfunktionen kommen.
+    ![gl-e750v2 battery](https://static.gl-inet.com/docs/router/de/4/user_guide/gl-e750/internet/e750v2_battery.png){class="glboxshadow"}
 
-![gl-e750v2 battery](https://static.gl-inet.com/docs/router/de/4/user_guide/gl-e750/internet/e750v2_charge.png){class="glboxshadow"}
+- Verwenden Sie zum Laden des Geräts einen Standard-5V/2A-Netzadapter. Andernfalls kann es zu Fehlfunktionen kommen.
 
----
+    ![gl-e750v2 battery](https://static.gl-inet.com/docs/router/de/4/user_guide/gl-e750/internet/e750v2_charge.png){class="glboxshadow"}
 
 ## INTERNET {#internet}
 

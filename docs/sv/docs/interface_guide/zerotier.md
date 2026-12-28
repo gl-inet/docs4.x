@@ -4,17 +4,17 @@ ZeroTier är ett programvarubaserat VPN för säker, krypterad kommunikation mel
 
 ZeroTier finns på GL.iNet-routrar från firmware v4.2 och låter routern ansluta till ett virtuellt ZeroTier-nätverk för fjärråtkomst till WAN- och LAN-resurser.
 
-**Note**:
+**Obs!**
 
-1. ZeroTier bör inte användas samtidigt med OpenVPN Client, WireGuard Client, GoodCloud Site to Site, Tailscale eller AstroWarp eftersom routningskonflikter kan uppstå.
+1. ZeroTier bör inte användas samtidigt med OpenVPN Client, WireGuard Client, GoodCloud Site to Site, Tailscale, AstroWarp eller GoodPAS eftersom routningskonflikter kan uppstå.
 
 2. Funktionen är i beta och kan innehålla fel.
 
-3. Some models, although running firmware v4.2 or higher, do not support ZeroTier due to insufficient memory.
+3. Vissa modeller stöder inte ZeroTier på grund av otillräckligt minne, även om de kör firmware v4.2 eller senare.
 
-## Supported Models {#supported-models}
+## Modeller som stöds {#supported-models}
 
-??? "Supported Models"
+??? "Modeller som stöds"
     - GL-MT6000 (Fortify)
     - GL-BE14000 (Flint 4)
     - GL-BE10000 (Slate 7 Pro)
@@ -34,7 +34,7 @@ ZeroTier finns på GL.iNet-routrar från firmware v4.2 och låter routern anslut
     - GL-AXT1800 (Slate AX)
     - GL-A1300 (Slate Plus)
 
-??? "Unsupported Models"
+??? "Modeller som inte stöds"
     - GL-MG1300 (Mango 2)
     - GL-X2000 (Spitz Plus)
     - GL-SFT1200 (Opal)
@@ -50,13 +50,13 @@ ZeroTier finns på GL.iNet-routrar från firmware v4.2 och låter routern anslut
     - GL-S1300 (Convexa-S)
     - GL-X300B (Collie)
 
-## Set up ZeroTier network {#set-up-zerotier-network}
+## Konfigurera ZeroTier-nätverket {#set-up-zerotier-network}
 
 ZeroTier Central finns som New Central och Legacy Central.
 
 - **New Central**: Ny version med förbättrad användning och nya funktioner, rekommenderad för nya användare.
 
-- **Legacy Central**: For accounts created before November 2025. Legacy Central continues to support existing users managing their networks.
+- **Legacy Central**: För konton som skapades före november 2025. Legacy Central stöder fortsatt befintliga användare som hanterar sina nätverk.
 
 Båda versionerna kan användas parallellt, men direkt migrering saknas.
 
@@ -64,13 +64,13 @@ Välj lämplig version.
 
 ### New Central {#new-central}
 
-The following is an example using the GL-MT3600BE.
+GL-MT3600BE används som exempel nedan.
 
 1. Besök [ZeroTiers webbplats](https://www.zerotier.com/){target="_blank"} och logga in.
 
     ![zerotier login](https://static.gl-inet.com/docs/router/en/4/interface_guide/zerotier/new_central/zerotier_login.jpg){class="glboxshadow"}
 
-2. Create an organization.
+2. Skapa en organisation.
 
     ![create organization](https://static.gl-inet.com/docs/router/en/4/interface_guide/zerotier/new_central/create_org.png){class="glboxshadow"}
 
@@ -82,7 +82,7 @@ The following is an example using the GL-MT3600BE.
 
     ![network id](https://static.gl-inet.com/docs/router/en/4/interface_guide/zerotier/new_central/zt_network_id.png){class="glboxshadow"}
 
-5. Enable ZeroTier on GL.iNet router.
+5. Aktivera ZeroTier på GL.iNet-routern.
 
     Logga in och öppna **APPLICATIONS** -> **ZeroTier**.
 
@@ -94,19 +94,19 @@ The following is an example using the GL-MT3600BE.
 
     ![authorize 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/zerotier/new_central/authorize1.png){class="glboxshadow"}
 
-6. Authorize your device on ZeroTier Central.
+6. Auktorisera din enhet i ZeroTier Central.
 
     Leta reda på Pending-enheten i ZeroTier Central och auktorisera den.
 
     ![authorize 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/zerotier/new_central/authorize2.png){class="glboxshadow"}
 
-    Once authorized, the page displays as follows.
+    Efter auktorisering visas sidan enligt nedan.
 
     ![authorized 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/zerotier/new_central/authorized1.png){class="glboxshadow"}
 
-7. Add another device (such as a computer or smartphone) to the same ZeroTier network by following [this guide](https://docs.zerotier.com/platforms/){target="_blank"}.
+7. Lägg till en annan enhet, till exempel en dator eller smartphone, i samma ZeroTier-nätverk genom att följa [den här guiden](https://docs.zerotier.com/platforms/){target="_blank"}.
 
-    Below is an example using a Windows 10 Pro laptop.
+    Exemplet nedan använder en bärbar dator med Windows 10 Pro.
 
     1. Installera ZeroTier på den bärbara datorn [härifrån](https://www.zerotier.com/download/){target="_blank"}.
 
@@ -130,7 +130,7 @@ The following is an example using the GL-MT3600BE.
 
     ![zerotier virtual ip](https://static.gl-inet.com/docs/router/en/4/interface_guide/zerotier/new_central/zerotier_virtual_ip.png){class="glboxshadow"}
 
-9. Test connectivity.
+9. Testa anslutningen.
 
     Öppna en webbläsare på datorn och ange routerns Managed IP.
 
@@ -144,15 +144,15 @@ The following is an example using the GL-MT3600BE.
 
 ### Legacy Central {#legacy-central}
 
-The following is an example using the GL-MT2500.
+GL-MT2500 används som exempel nedan.
 
-1. Create your first ZeroTier network.
+1. Skapa ditt första ZeroTier-nätverk.
 
     Följ ZeroTiers [Getting Started Guide](https://docs.zerotier.com/getting-started/getting-started/){target="_blank"} för konto och nätverk. Anteckna Network ID med 16 tecken.
 
     ![zerotier network id](https://static.gl-inet.com/docs/router/en/4/interface_guide/zerotier/zerotier_network_id.png){class="glboxshadow"}
 
-2. Enable ZeroTier on GL.iNet router.
+2. Aktivera ZeroTier på GL.iNet-routern.
 
     Logga in och öppna **APPLICATIONS** -> **ZeroTier**.
 
@@ -166,7 +166,7 @@ The following is an example using the GL-MT2500.
 
     ![zerotier central](https://static.gl-inet.com/docs/router/en/4/interface_guide/zerotier/zerotier_central.png){class="glboxshadow"}
 
-3. Authorize your device on ZeroTier Central.
+3. Auktorisera din enhet i ZeroTier Central.
 
     Öppna **Members** i ZeroTier Central, hitta enheten och markera **Auth**. Anpassa namnet vid behov.
 
@@ -176,9 +176,9 @@ The following is an example using the GL-MT2500.
 
     ![zerotier managed ip](https://static.gl-inet.com/docs/router/en/4/interface_guide/zerotier/managed_ip.png){class="glboxshadow"}
 
-4. Add another device (such as a computer or smartphone) to the same ZeroTier network by following [this guide](https://docs.zerotier.com/platforms/){target="_blank"}.
+4. Lägg till en annan enhet, till exempel en dator eller smartphone, i samma ZeroTier-nätverk genom att följa [den här guiden](https://docs.zerotier.com/platforms/){target="_blank"}.
 
-5. Test connectivity.
+5. Testa anslutningen.
 
     Öppna en webbläsare på en annan enhet i nätverket och ange routerns Managed IP.
 
@@ -198,11 +198,11 @@ I topologin kan `leo-phone` nå `GL-AXT1800` via `192.168.29.1` eftersom GL-AXT1
 
 **Obs!** Funktionen kräver routningsregler. Legacy Central tillåter en kostnadsfri egen rutt, medan New Central kräver Essential eller högre. Se [priser](https://www.zerotier.com/pricing/).
 
-The following steps use Legacy Central as an example.
+Följande steg använder Legacy Central som exempel.
 
 1. Logga in och öppna **APPLICATIONS** -> **ZeroTier**.
 
-    Enable **Allow Remote Access WAN**, and click **Apply**.
+    Aktivera **Allow Remote Access WAN** och klicka på **Apply**.
 
     ![enable allow remote access wan](https://static.gl-inet.com/docs/router/en/4/interface_guide/zerotier/enable_allow_remote_access_wan_1.png){class="glboxshadow"}
 
@@ -216,7 +216,7 @@ The following steps use Legacy Central as an example.
 
     ![add route](https://static.gl-inet.com/docs/router/en/4/interface_guide/zerotier/add_routes_1.png){class="glboxshadow"}
 
-    Once the route is added, the **Managed Routes** section will display as shown below.
+    När rutten har lagts till visas avsnittet **Managed Routes** enligt nedan.
 
     ![add route](https://static.gl-inet.com/docs/router/en/4/interface_guide/zerotier/add_routes_2.png){class="glboxshadow"}
 
@@ -234,11 +234,11 @@ I topologin kan `leo-phone` logga in via SSH på `Ubuntu` med `192.168.8.110`, e
 
 **Obs!** Funktionen kräver routningsregler. Legacy Central tillåter en kostnadsfri egen rutt, medan New Central kräver Essential eller högre. Se [priser](https://www.zerotier.com/pricing/).
 
-The following steps use Legacy Central as an example.
+Följande steg använder Legacy Central som exempel.
 
 1. Logga in och öppna **APPLICATIONS** -> **ZeroTier**.
 
-    Enable **Allow Remote Access LAN**, and click **Apply**.
+    Aktivera **Allow Remote Access LAN** och klicka på **Apply**.
 
     ![enable allow remote access lan](https://static.gl-inet.com/docs/router/en/4/interface_guide/zerotier/enable_allow_remote_access_lan_1.png){class="glboxshadow"}
 
@@ -252,7 +252,7 @@ The following steps use Legacy Central as an example.
 
     ![add route](https://static.gl-inet.com/docs/router/en/4/interface_guide/zerotier/add_routes_3.png){class="glboxshadow"}
 
-    Once the route is added, the **Managed Routes** section will display as shown below.
+    När rutten har lagts till visas avsnittet **Managed Routes** enligt nedan.
 
     ![add route](https://static.gl-inet.com/docs/router/en/4/interface_guide/zerotier/add_routes_4.png){class="glboxshadow"}
 

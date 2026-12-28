@@ -16,10 +16,9 @@ La confezione include:
 - 1 x GL-S200
 - 1 x Cavo Ethernet
 - 1 x Biglietto di ringraziamento
-- 1 x Scheda di garanzia
 - 1 x Alimentatore (tipo di spina selezionato)
 
-![gl-s200 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-s200/first_time_setup/s200_unboxing.jpg){class="glboxshadow"}
+![gl-s200 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-s200/first_time_setup/s200_unboxing.png){class="glboxshadow"}
 
 Guarda il [video di unboxing](../../video_library/unboxing_first_set_up.md#gl-s200) di GL-S200.
 

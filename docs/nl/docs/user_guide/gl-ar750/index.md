@@ -6,7 +6,7 @@ Creta (GL-AR750) is een dual-band AC-reisrouter. Gelijktijdig gebruik van beide 
 
 ![ar750 overview](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750/product_info/ar750_overview.png){class="glboxshadow"}
 
-### Specificaties {#specifications}
+## Specificaties {#specifications}
 
 [Specificaties van GL-AR750](https://www.gl-inet.com/products/gl-ar750/#specs){target="_blank"}
 
@@ -37,15 +37,13 @@ Verbind je computer of mobiele apparaat via Wi-Fi of Ethernet met de router.
 
     Sluit je apparaat met een Ethernet-kabel aan op de LAN-poort van de router.
 
-### 3. Creta met internet verbinden {#3-connect-creta-to-the-internet}
+### 3. Aanmelden bij het webbeheerpaneel {#3-log-in-to-web-admin-panel}
+
+Open een webbrowser en voer `192.168.8.1` in de adresbalk in. Kies je taal, stel je beheerderswachtwoord in en klik op **Apply**.
+
+### 4. Creta met internet verbinden {#4-connect-creta-to-the-internet}
 
 **Opmerking:** de volgende instructies zijn bedoeld voor gebruikers die de router via het webbeheerpaneel met internet verbinden. Als je liever de GL.iNet-app gebruikt, [download je de app](https://www.gl-inet.com/app/){target="_blank"} en volg je de instructies op het scherm.
-
-#### 1. Aanmelden bij het webbeheerpaneel van de router {#1-log-in-to-the-router-web-admin-panel}
-
-Voer in de adresbalk van een webbrowser `192.168.8.1` in. Kies je taal en klik op **Next**. Stel het beheerderswachtwoord in en klik op **Apply**.
-
-#### 2. De methode(n) voor de internetverbinding instellen {#2-set-up-your-internet-connection-methods}
 
 === "Ethernet"
 

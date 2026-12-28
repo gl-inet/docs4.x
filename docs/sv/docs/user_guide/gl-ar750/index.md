@@ -6,7 +6,7 @@ Creta (GL-AR750) är en AC-reserouter med dubbla band. Samtidig användning av b
 
 ![ar750 overview](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750/product_info/ar750_overview.png){class="glboxshadow"}
 
-### Specifikationer {#specifications}
+## Specifikationer {#specifications}
 
 [Specifikationer för GL-AR750](https://www.gl-inet.com/products/gl-ar750/#specs){target="_blank"}
 
@@ -37,15 +37,13 @@ Anslut datorn eller den mobila enheten till routern via Wi-Fi eller Ethernet.
 
     Anslut enheten till routerns LAN-port med en Ethernet-kabel.
 
-### 3. Anslut Creta till internet {#3-connect-creta-to-the-internet}
+### 3. Logga in på webbadministrationspanelen {#3-log-in-to-web-admin-panel}
+
+Öppna en webbläsare och ange `192.168.8.1` i adressfältet. Välj språk, ställ in administratörslösenordet och klicka på **Apply**.
+
+### 4. Anslut Creta till internet {#4-connect-creta-to-the-internet}
 
 **Obs!** Följande anvisningar gäller när du ansluter routern till internet via webbadministrationspanelen. Om du vill använda GL.iNet-appen i stället kan du [hämta appen](https://www.gl-inet.com/app/){target="_blank"} och följa anvisningarna på skärmen.
-
-#### 1. Logga in på routerns webbadministrationspanel {#1-log-in-to-the-router-web-admin-panel}
-
-Ange `192.168.8.1` i webbläsarens adressfält. Välj språk och klicka sedan på **Next**. Ange administratörslösenordet och klicka på **Apply**.
-
-#### 2. Konfigurera internetanslutningsmetoder {#2-set-up-your-internet-connection-methods}
 
 === "Ethernet"
 

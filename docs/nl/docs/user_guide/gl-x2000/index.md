@@ -83,9 +83,7 @@ Configureer je Spitz Plus met een van de ondersteunde methoden voor internetverb
 
     Als je de simkaart in de router hebt geplaatst, wordt de internetverbinding automatisch tot stand gebracht. In het gedeelte Cellular verschijnen de naam van je provider en een groene stip.
 
-    Als dit niet gebeurt, schakel je de router uit, plaats je de simkaart opnieuw en schakel je de router weer in.
-
-    Raadpleeg [Verbinding maken met internet via een mobiel netwerk](../../interface_guide/internet_cellular.md#setup-for-dual-sim-models) voor uitgebreide instructies.
+    Als dit niet gebeurt, schakel je de router uit, plaats je de simkaart opnieuw en schakel je de router weer in. Raadpleeg [Verbinding maken met internet via een mobiel netwerk](../../interface_guide/internet_cellular.md#setup-for-dual-sim-models) voor meer informatie.
 
     **Opmerking**: de eSIM-functie van Spitz Plus is beschikbaar in firmware v4.7 en hoger. Lees [hier](../../tutorials/how_to_use_esim_physical_card_with_glinet_routers.md) hoe je de fysieke eSIM-kaart met een GL.iNet-router gebruikt.
 
@@ -97,9 +95,7 @@ Configureer je Spitz Plus met een van de ondersteunde methoden voor internetverb
 
     Sluit de WAN-poort van Spitz Plus met een Ethernet-kabel aan op een upstream apparaat, zoals een modem.
 
-    Zodra de internetverbinding tot stand is gebracht, verschijnt in het gedeelte Ethernet op de pagina INTERNET een groene stip.
-
-    Raadpleeg [Verbinding maken met internet via een Ethernet-kabel](../../interface_guide/internet_ethernet.md) voor uitgebreide instructies.
+    Zodra de internetverbinding tot stand is gebracht, verschijnt in het gedeelte Ethernet op de pagina INTERNET een groene stip. Raadpleeg [Verbinding maken met internet via een Ethernet-kabel](../../interface_guide/internet_ethernet.md) voor meer informatie.
 
 === "Repeater"
 
@@ -109,9 +105,7 @@ Configureer je Spitz Plus met een van de ondersteunde methoden voor internetverb
     2. Selecteer een Wi-Fi-netwerk uit de beschikbare netwerken.
     3. Voer het wachtwoord in en klik op **Apply**.
 
-    Zodra de internetverbinding tot stand is gebracht, verschijnt in het gedeelte Repeater op de pagina INTERNET een groene stip.
-
-    Raadpleeg [Verbinding maken met internet via een bestaand Wi-Fi-netwerk](../../interface_guide/internet_repeater.md) voor uitgebreide instructies.
+    Zodra de internetverbinding tot stand is gebracht, verschijnt in het gedeelte Repeater op de pagina INTERNET een groene stip. Raadpleeg [Verbinding maken met internet via een bestaand Wi-Fi-netwerk](../../interface_guide/internet_repeater.md) voor meer informatie.
 
 === "Tethering"
 
@@ -121,9 +115,7 @@ Configureer je Spitz Plus met een van de ondersteunde methoden voor internetverb
     2. Ga op je mobiele apparaat naar Settings en schakel USB Tethering in.
     3. Klik op het scherm INTERNET van het webbeheerpaneel in het gedeelte Tethering op **Connect**.
 
-    Zodra de internetverbinding tot stand is gebracht, verschijnt in het gedeelte Tethering op de pagina INTERNET een groene stip.
-
-    Raadpleeg [Verbinding maken met internet via USB-tethering](../../interface_guide/internet_tethering.md) voor uitgebreide instructies.
+    Zodra de internetverbinding tot stand is gebracht, verschijnt in het gedeelte Tethering op de pagina INTERNET een groene stip. Raadpleeg [Verbinding maken met internet via USB-tethering](../../interface_guide/internet_tethering.md) voor meer informatie.
 
 ---
 
@@ -133,25 +125,19 @@ De volgende gedeelten beschrijven elk menu in de linkernavigatiebalk van het web
 
 Ga links in het webbeheerpaneel naar **INTERNET**.
 
-Deze pagina toont de status van de internetverbinding van je router, de Wi-Fi-status en het aantal verbonden apparaten. Je kunt ook maximaal vier methoden voor internettoegang configureren: Ethernet, Repeater, Tethering en Cellular, afhankelijk van je routermodel. Je kunt de Setup Wizard gebruiken om je te begeleiden bij het instellen van internettoegang.
-
-Raadpleeg [Internet](../../interface_guide/internet.md).
+Deze pagina toont de status van de internetverbinding van je router, de Wi-Fi-status en het aantal verbonden apparaten. Je kunt ook maximaal vier methoden voor internettoegang configureren: Ethernet, Repeater, Tethering en Cellular, afhankelijk van je routermodel. Je kunt de Setup Wizard gebruiken om je te begeleiden bij het instellen van internettoegang. Raadpleeg [Internet](../../interface_guide/internet.md) voor meer informatie.
 
 ## Wireless {#wireless}
 
 Ga links in het webbeheerpaneel naar **WIRELESS**.
 
-Op de pagina Wireless kun je instellingen voor zowel het 5 GHz- als het 2.4 GHz-Wi-Fi-netwerk configureren. Je kunt Wi-Fi in- of uitschakelen, het TX-vermogen instellen, de Wi-Fi-naam (SSID) opgeven, een willekeurige BSSID in- of uitschakelen, de Wi-Fi-beveiligingsmodus selecteren, het Wi-Fi-wachtwoord instellen, de zichtbaarheid van de SSID configureren en de Wi-Fi-modus, bandbreedte en het kanaal kiezen.
-
-Raadpleeg [Wireless](../../interface_guide/wireless_v4.8.md) voor meer informatie.
+Op de pagina Wireless kun je instellingen voor zowel het 5 GHz- als het 2.4 GHz-Wi-Fi-netwerk configureren. Je kunt Wi-Fi in- of uitschakelen, het TX-vermogen instellen, de Wi-Fi-naam (SSID) opgeven, een willekeurige BSSID in- of uitschakelen, de Wi-Fi-beveiligingsmodus selecteren, het Wi-Fi-wachtwoord instellen, de zichtbaarheid van de SSID configureren en de Wi-Fi-modus, bandbreedte en het kanaal kiezen. Raadpleeg [Wireless](../../interface_guide/wireless_v4.8.md) voor meer informatie.
 
 ## Clients {#clients}
 
 Ga links in het webbeheerpaneel naar **CLIENTS**.
 
-De pagina Clients toont informatie over verbonden apparaten. Voor elke client worden de apparaatnaam, het verbindingstype (via Ethernet of Wi-Fi), de IP- en MAC-adressen, de download- en uploadsnelheid en het totale verkeer weergegeven. Je kunt ook een IP-adres reserveren, de client blokkeren en andere handelingen uitvoeren.
-
-Raadpleeg [Clients](../../interface_guide/clients.md) om Clients in te stellen.
+De pagina Clients toont informatie over verbonden apparaten. Voor elke client worden de apparaatnaam, het verbindingstype (via Ethernet of Wi-Fi), de IP- en MAC-adressen, de download- en uploadsnelheid en het totale verkeer weergegeven. Je kunt ook een IP-adres reserveren, de client blokkeren en andere handelingen uitvoeren. Raadpleeg [Clients](../../interface_guide/clients.md) voor meer informatie.
 
 ## Clouddiensten {#cloud-services}
 
@@ -159,15 +145,11 @@ Ga links in het webbeheerpaneel naar **CLOUD SERVICES**.
 
 === "GoodCloud"
 
-    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} biedt een eenvoudige manier om GL.iNet-routers op afstand te openen en beheren.
-
-    Raadpleeg [GoodCloud](../../interface_guide/cloud.md) om GoodCloud in te stellen.
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} biedt een eenvoudige manier om GL.iNet-routers op afstand te openen en beheren. Raadpleeg [GoodCloud](../../interface_guide/cloud.md) voor meer informatie.
 
 === "AstroWarp"
 
-    AstroWarp is een geavanceerd netwerkplatform voor naadloze externe netwerken en extern apparaatbeheer. AstroWarp is speciaal ontwikkeld voor integratie met GL.iNet-routers en ondersteunt uitgebreid apparaatbeheer voor volledige netwerken, waaronder het beheer van boven- en onderliggende apparaten. Door zich te richten op netwerkbreed beheer en toekomstige ondersteuning voor beheer op hardwareniveau biedt AstroWarp een robuustere en betrouwbaardere oplossing voor apparaatbeheer en het onderhouden van veilige, stabiele netwerken.
-
-    Raadpleeg [AstroWarp](../../interface_guide/astrowarp.md) om AstroWarp in te stellen.
+    AstroWarp is een geavanceerd netwerkplatform voor naadloze externe netwerken en extern apparaatbeheer. AstroWarp is speciaal ontwikkeld voor integratie met GL.iNet-routers en ondersteunt uitgebreid apparaatbeheer voor volledige netwerken, waaronder het beheer van boven- en onderliggende apparaten. Door zich te richten op netwerkbreed beheer en toekomstige ondersteuning voor beheer op hardwareniveau biedt AstroWarp een robuustere en betrouwbaardere oplossing voor apparaatbeheer en het onderhouden van veilige, stabiele netwerken. Raadpleeg [AstroWarp](../../interface_guide/astrowarp.md) voor meer informatie.
 
     **Opmerking**: werk Spitz Plus bij naar firmware v4.8 of hoger om AstroWarp te gebruiken.
 
@@ -175,21 +157,33 @@ Ga links in het webbeheerpaneel naar **CLOUD SERVICES**.
 
 Ga links in het webbeheerpaneel naar **VPN**.
 
-Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding voor verkeer tussen je apparaat en de VPN-server. Een VPN biedt extra privacy en beveiliging via een VPN-client en geeft je via een VPN-server toegang tot een extern netwerk. Spitz Plus ondersteunt OpenVPN en WireGuard.
+Een VPN (virtual private network) maakt een beveiligde, versleutelde tunnel tussen je apparaat en de VPN-server. Het biedt extra privacy en beveiliging voor de VPN-client en geeft je toegang tot een extern netwerk aan de kant van de VPN-server.
 
-=== "OpenVPN"
+OpenVPN is een opensource-VPN-protocol dat technieken voor virtuele privénetwerken gebruikt om beveiligde site-to-site- of punt-tot-puntverbindingen tot stand te brengen.
 
-    Spitz Plus en andere GL.iNet-routers ondersteunen het OpenVPN-protocol, dat een sterke beveiliging biedt. Volg deze tutorials om OpenVPN in te stellen:
+WireGuard® is een eenvoudige, snelle en moderne VPN die geavanceerde cryptografie gebruikt. Het is bedoeld om sneller, eenvoudiger, compacter en nuttiger dan IPSec te zijn, zonder de bijbehorende complexiteit.
 
-    * [Een OpenVPN-client instellen](../../interface_guide/openvpn_client.md)
-    * [Een OpenVPN-server instellen](../../interface_guide/openvpn_server.md)
+Klik op de onderstaande tabbladen voor meer informatie over VPN-functies op GL.iNet-routers.
 
-=== "WireGuard"
+=== "VPN Dashboard"
 
-    Spitz Plus en andere GL.iNet-routers ondersteunen het WireGuard-protocol, dat hoge snelheden en gebruiksgemak biedt. Volg deze tutorials om WireGuard in te stellen:
+    Het VPN Dashboard toont gegevens over de VPN-verbinding, zoals routeringsregels, de verbonden server, verkeersstatistieken, het virtuele IP-adres van de client en het verbindingslogboek. Je kunt ook geavanceerde instellingen configureren, zoals de VPN Kill Switch, IP-masquerading en MTU. Raadpleeg [VPN Dashboard](../../interface_guide/vpn_dashboard.md) voor meer informatie.
 
-    * [Een WireGuard-client instellen](../../interface_guide/wireguard_client.md)
-    * [Een WireGuard-server instellen](../../interface_guide/wireguard_server.md)
+=== "OpenVPN Client"
+
+    Op de pagina OpenVPN Client kun je je aanmelden bij de geïntegreerde VPN-dienst NordVPN en de profielen voor een VPN-verbinding downloaden. Als je een abonnement op andere VPN-diensten hebt, kun je ook handmatig je configuratiebestanden uploaden. Raadpleeg [OpenVPN Client](../../interface_guide/openvpn_client.md) voor meer informatie.
+
+=== "OpenVPN Server"
+
+    Op de pagina OpenVPN Server kun je je router als OpenVPN-server instellen. Je kunt parameters zoals het tunnel-IP-adres, het overdrachtsprotocol, de luisterpoort en de verificatiemethode rechtstreeks op de pagina wijzigen voordat je het configuratiebestand exporteert waarmee je client verbinding maakt. Raadpleeg [OpenVPN Server](../../interface_guide/openvpn_server.md) voor meer informatie.
+
+=== "WireGuard Client"
+
+    Op de pagina WireGuard Client kun je je aanmelden bij geïntegreerde VPN-diensten en de profielen voor een VPN-verbinding downloaden. Als je een abonnement op andere VPN-diensten hebt, kun je ook handmatig je configuratiebestanden uploaden. Raadpleeg [WireGuard Client](../../interface_guide/wireguard_client.md) voor meer informatie.
+
+=== "WireGuard Server"
+
+    Op de pagina WireGuard Server kun je je router als WireGuard-server instellen. Je kunt parameters zoals Tunnel IP, Listen Port en PrivateKey&PublicKey rechtstreeks op de pagina wijzigen voordat je het configuratiebestand exporteert waarmee je client verbinding maakt. Raadpleeg [WireGuard Server](../../interface_guide/wireguard_server.md) voor meer informatie.
 
 ## Toepassingen {#applications}
 
@@ -197,23 +191,17 @@ Ga links in het webbeheerpaneel naar **APPLICATIONS**.
 
 === "Plug-ins"
 
-    Een plug-in is een softwareonderdeel dat specifieke functies of mogelijkheden aan een bestaand computerprogramma toevoegt, zodat de mogelijkheden van het programma kunnen worden aangepast en uitgebreid.
-
-    Raadpleeg [Plug-ins](../../interface_guide/plugins.md) om plug-ins in te stellen.
+    Een plug-in is een softwareonderdeel dat specifieke functies of mogelijkheden aan een bestaand computerprogramma toevoegt, zodat de mogelijkheden van het programma kunnen worden aangepast en uitgebreid. Raadpleeg [Plug-ins](../../interface_guide/plugins.md) voor meer informatie.
 
 === "Dynamic DNS"
 
-    Dynamic DNS (DDNS) detecteert en actualiseert automatisch en in realtime het IP-adres dat aan een domein is gekoppeld. Het koppelt een domeinnaam aan het dynamische openbare IP-adres van je router, zodat je zonder statisch IP-adres op afstand toegang hebt tot je netwerk.
-
-    Raadpleeg [Dynamic DNS](../../interface_guide/ddns.md) om Dynamic DNS in te stellen.
+    Dynamic DNS (DDNS) detecteert en actualiseert automatisch en in realtime het IP-adres dat aan een domein is gekoppeld. Het koppelt een domeinnaam aan het dynamische openbare IP-adres van je router, zodat je zonder statisch IP-adres op afstand toegang hebt tot je netwerk. Raadpleeg [Dynamic DNS](../../interface_guide/ddns.md) voor meer informatie.
 
 === "Network Storage"
 
-    Netwerkopslag is een centrale oplossing voor gegevensopslag waarmee meerdere gebruikers en apparaten via een netwerk bestanden kunnen openen en delen.
+    Netwerkopslag is een centrale oplossing voor gegevensopslag waarmee meerdere gebruikers en apparaten via een netwerk bestanden kunnen openen en delen. Raadpleeg [Network Storage](../../interface_guide/network_storage.md) voor meer informatie.
 
-    Raadpleeg [Network Storage](../../interface_guide/network_storage.md) om netwerkopslag in te stellen.
-
----
+<br>
 
 === "AdGuard Home"
 
@@ -221,23 +209,17 @@ Ga links in het webbeheerpaneel naar **APPLICATIONS**.
 
 === "Parental Control"
 
-    Ouderlijk toezicht is een groep instellingen waarmee je de apparaten van je kinderen kunt beheren. Je kunt onder meer de schermtijd beperken en toegang tot bepaalde inhoud blokkeren.
-
-    Raadpleeg [Parental controls](../../interface_guide/parental_control.md) om ouderlijk toezicht in te stellen.
+    Ouderlijk toezicht is een groep instellingen waarmee je de apparaten van je kinderen kunt beheren. Je kunt onder meer de schermtijd beperken en toegang tot bepaalde inhoud blokkeren. Raadpleeg [Parental controls](../../interface_guide/parental_control.md) voor meer informatie.
 
 === "Tailscale"
 
     Spitz Plus ondersteunt Tailscale in firmware v4.7 en hoger.
 
-    Tailscale is een VPN-dienst waarmee je overal toegang hebt tot je apparaten en toepassingen.
+    Tailscale is een VPN-dienst waarmee je overal toegang hebt tot je apparaten en toepassingen. Raadpleeg [Tailscale](../../interface_guide/tailscale.md) voor meer informatie.
 
-    Raadpleeg [Tailscale](../../interface_guide/tailscale.md) om Tailscale in te stellen.
+=== "eSIM Management"
 
-=== "eSIM"
-
-    Spitz Plus ondersteunt eSIM in firmware v4.7 en hoger.
-
-    Raadpleeg [deze tutorial](../../tutorials/how_to_use_esim_physical_card_with_glinet_routers.md) om te lezen hoe je eSIM op je apparaat instelt en beheert.
+    Met eSIM Management kun je de status van de fysieke eSIM-kaart controleren en eSIM-profielen beheren. Het bestaat uit twee onderdelen: Current eSIM Status en eSIM Profile List. Raadpleeg [eSIM Management](../../interface_guide/esim_management.md) voor meer informatie.
 
     <iframe width="560" height="315" src="https://www.youtube.com/embed/hyHh8pAxgVw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
@@ -245,78 +227,58 @@ Ga links in het webbeheerpaneel naar **APPLICATIONS**.
 
 Ga links in het webbeheerpaneel naar **NETWORK**.
 
-=== "Port forwarding"
+=== "Port Forwarding"
 
     Met port forwarding kunnen externe servers en apparaten op internet toegang krijgen tot apparaten in een privénetwerk. Raadpleeg [Port Forwarding](../../interface_guide/port_forwarding.md) om port forwarding in te stellen.
 
 === "Multi-WAN"
 
-    Multi-WAN is een netwerkfunctie waarmee je op je router meerdere internetverbindingen tegelijk kunt instellen, zoals Cellular, Repeater en Ethernet. Als de huidige internetverbinding uitvalt, schakelt de router automatisch over naar een andere internetverbinding. Dit zorgt voor soepele en ononderbroken internettoegang.
-
-    Raadpleeg [Multi-WAN](../../interface_guide/multi-wan.md) om Multi-WAN in te stellen.
+    Multi-WAN is een netwerkfunctie waarmee je op je router meerdere internetverbindingen tegelijk kunt instellen, zoals Cellular, Repeater en Ethernet. Als de huidige internetverbinding uitvalt, schakelt de router automatisch over naar een andere internetverbinding. Dit zorgt voor soepele en ononderbroken internettoegang. Raadpleeg [Multi-WAN](../../interface_guide/multi-wan.md) voor meer informatie.
 
 === "LAN"
 
-    Een LAN (Local Area Network) is een netwerk dat computers en apparaten binnen een beperkt geografisch gebied, zoals een huis of kantoor, met elkaar verbindt. Het maakt snelle gegevensoverdracht en het delen van bronnen mogelijk, zodat apparaten efficiënt met elkaar kunnen communiceren.
-
-    Raadpleeg [Lan Tutorial](../../interface_guide/lan.md) om het LAN in te stellen.
+    Een LAN (Local Area Network) is een netwerk dat computers en apparaten binnen een beperkt geografisch gebied, zoals een huis of kantoor, met elkaar verbindt. Het maakt snelle gegevensoverdracht en het delen van bronnen mogelijk, zodat apparaten efficiënt met elkaar kunnen communiceren. Raadpleeg [Lan Tutorial](../../interface_guide/lan.md) voor meer informatie.
 
 === "Guest Network"
 
-    Je kunt een subnet instellen binnen de privé-IPv4-adresbereiken 192.168.0.0/16, 172.16.0.0/12 of 10.0.0.0/8. Ook kun je de IP-adressen van de gateway en het subnetmasker opgeven en beveiligingsinstellingen, zoals AP-isolatie, voor het gastnetwerk configureren.
+    Je kunt een subnet instellen binnen de privé-IPv4-adresbereiken 192.168.0.0/16, 172.16.0.0/12 of 10.0.0.0/8. Ook kun je de IP-adressen van de gateway en het subnetmasker opgeven en beveiligingsinstellingen, zoals AP-isolatie, voor het gastnetwerk configureren. Raadpleeg [Guest Network](../../interface_guide/guest_network.md) voor meer informatie.
 
-    Raadpleeg [Guest Network](../../interface_guide/guest_network.md) om het gastnetwerk in te stellen.
-
----
+<br>
 
 === "DNS"
 
-    Op de pagina DNS kun je aangepaste DNS-servers instellen, bescherming tegen DNS-rebindingaanvallen inschakelen, de DNS-instellingen van alle clients overschrijven en toestaan dat aangepaste DNS de VPN-DNS overschrijft. Je kunt DNS-servers gebruiken die automatisch van upstreamapparaten zijn verkregen of handmatig aangepaste DNS-servers opgeven.
-
-    Raadpleeg [DNS](../../interface_guide/dns.md) om DNS in te stellen.
+    Op de pagina DNS kun je aangepaste DNS-servers instellen, bescherming tegen DNS-rebindingaanvallen inschakelen, de DNS-instellingen van alle clients overschrijven en toestaan dat aangepaste DNS de VPN-DNS overschrijft. Je kunt DNS-servers gebruiken die automatisch van upstreamapparaten zijn verkregen of handmatig aangepaste DNS-servers opgeven. Raadpleeg [DNS](../../interface_guide/dns.md) voor meer informatie.
 
 === "Port Management"
 
-    Op de pagina Port Management kun je de WAN- en LAN-poorten configureren, de WAN/LAN-interface op Ethernet instellen, de MAC-modus en het MAC-adres voor de WAN-interface opgeven en de onderhandelde snelheid van de netwerkpoort weergeven.
-
-    Raadpleeg [Port Management](../../interface_guide/ethernet_port.md) om Ethernet-poorten te beheren.
+    Op de pagina Port Management kun je de WAN- en LAN-poorten configureren, de WAN/LAN-interface op Ethernet instellen, de MAC-modus en het MAC-adres voor de WAN-interface opgeven en de onderhandelde snelheid van de netwerkpoort weergeven. Raadpleeg [Port Management](../../interface_guide/ethernet_port.md) voor meer informatie.
 
 
 === "Network Mode"
 
-    De netwerkmodus omvat de configuratie-instellingen die bepalen hoe een apparaat verbinding maakt met een netwerk en met andere apparaten communiceert.
-
-    Raadpleeg [Network Mode](../../interface_guide/network_mode.md) om de netwerkmodus in te stellen.
+    De netwerkmodus omvat de configuratie-instellingen die bepalen hoe een apparaat verbinding maakt met een netwerk en met andere apparaten communiceert. Raadpleeg [Network Mode](../../interface_guide/network_mode.md) voor meer informatie.
 
 === "IPv6"
 
-    IPv6 (Internet Protocol version 6) is de nieuwste versie van het Internet Protocol en is ontwikkeld als opvolger van IPv4. Het biedt een veel grotere adresruimte en maakt daardoor een vrijwel onbeperkt aantal unieke IP-adressen mogelijk. Dit is noodzakelijk om het groeiende aantal apparaten met een internetverbinding te ondersteunen.
+    IPv6 (Internet Protocol version 6) is de nieuwste versie van het Internet Protocol en is ontwikkeld als opvolger van IPv4. Het biedt een veel grotere adresruimte en maakt daardoor een vrijwel onbeperkt aantal unieke IP-adressen mogelijk. Dit is noodzakelijk om het groeiende aantal apparaten met een internetverbinding te ondersteunen. Raadpleeg [IPV6](../../interface_guide/ipv6.md) voor meer informatie.
 
-    Raadpleeg [IPV6](../../interface_guide/ipv6.md) om IPV6 in te stellen.
-
----
+<br>
 
 === "Drop-in Gateway"
 
-    Drop-in Gateway breidt de functies van je hoofdrouter uit met functies die deze mogelijk niet heeft, waaronder AdGuard Home, versleutelde DNS en VPN. Raadpleeg [Een drop-in gateway instellen](../../tutorials/how_to_set_up_drop_in_gateway.md) om een drop-in gateway in te stellen.
+    Drop-in Gateway breidt de functies van je hoofdrouter uit met functies die deze mogelijk niet heeft, waaronder AdGuard Home, versleutelde DNS en VPN. Raadpleeg [Drop-in Gateway](../../interface_guide/drop-in_gateway.md) voor meer informatie.
 
 === "IGMP Snooping"
 
-    IGMP snooping is een techniek voor netwerkoptimalisatie die in Ethernet-switches wordt gebruikt om multicastverkeer te beheren en regelen.
-
-    Raadpleeg [IGMP Snooping](../../interface_guide/igmp_snooping.md) om IGMP snooping in te stellen.
+    IGMP snooping is een techniek voor netwerkoptimalisatie die in Ethernet-switches wordt gebruikt om multicastverkeer te beheren en regelen. Raadpleeg [IGMP Snooping](../../interface_guide/igmp_snooping.md) voor meer informatie.
 
 === "Network Acceleration"
 
-    Hardwareversnelling gebruikt gespecialiseerde hardwareonderdelen om specifieke taken efficiënter uit te voeren dan algemene CPU's.
-
-    Raadpleeg [Network Acceleration](../../interface_guide/network_acceleration.md) om netwerkversnelling in te stellen.
+    Hardwareversnelling gebruikt gespecialiseerde hardwareonderdelen om specifieke taken efficiënter uit te voeren dan algemene CPU's. Raadpleeg [Network Acceleration](../../interface_guide/network_acceleration.md) voor meer informatie.
 
 === "NAT Settings"
 
-    Op de pagina NAT Settings kun je de functies Full Cone NAT en SIP ALG (Application Layer Gateway) in- of uitschakelen.
-
-    Raadpleeg [NAT Settings](../../interface_guide/nat_settings.md) om de NAT-instellingen te configureren.
+    Op de pagina NAT Settings kun je de functies Full Cone NAT en SIP ALG (Application Layer Gateway) in- of uitschakelen. Raadpleeg [NAT Settings](../../interface_guide/nat_settings.md) voor meer informatie.
 
 ## Systeem {#system}
 
@@ -333,9 +295,7 @@ Ga links in het webbeheerpaneel naar **SYSTEM**.
     * Device Info: bekijk uitgebreide systeeminformatie over je router, waaronder uptime, hostnaam, model, architectuur, OpenWrt-versie, kernelversie, apparaat-ID, MAC-adres van het apparaat en serienummer van het apparaat.
     * External Storage: controleer de status van externe opslagapparaten die op de router zijn aangesloten, zoals USB-stations of TF-kaarten.
 
-    Deze functies bieden essentiële informatie en bedieningselementen om de werking van je router effectief te beheren en bewaken.
-
-    Raadpleeg [Overview](../../interface_guide/system_overview.md){target="_blank"} voor uitgebreide installatie-instructies.
+    Deze functies bieden essentiële informatie en bedieningselementen om de werking van je router effectief te beheren en bewaken. Raadpleeg [Overview](../../interface_guide/system_overview.md){target="_blank"} voor meer informatie.
 
 === "Upgrade"
 
@@ -346,9 +306,7 @@ Ga links in het webbeheerpaneel naar **SYSTEM**.
     * Module Online Upgrade: controleer automatisch op de server van de fabrikant of de nieuwste versie van de 4G/5G-module beschikbaar is. Als deze online beschikbaar is, kun je de nieuwste versie installeren.
     * Module Local Upgrade: upload handmatig een modulebestand vanaf je computer om de 4G/5G-module bij te werken.
 
-    Met deze opties houd je je router bijgewerkt met de nieuwste verbeteringen en correcties.
-
-    Raadpleeg [Upgrade](../../interface_guide/upgrade.md){target="_blank"} voor uitgebreide instructies.
+    Met deze opties houd je je router bijgewerkt met de nieuwste verbeteringen en correcties. Raadpleeg [Upgrade](../../interface_guide/upgrade.md){target="_blank"} voor meer informatie.
 
 === "Scheduled Tasks"
 
@@ -358,17 +316,13 @@ Ga links in het webbeheerpaneel naar **SYSTEM**.
     * Schedule Reboot: configureer de router om met ingestelde intervallen automatisch opnieuw op te starten. Dit helpt optimale prestaties en stabiliteit te behouden.
     * Wi-Fi Status Schedule: stel een schema in om de 5GHz / 2.4GHz-Wi-Fi-band te beheren en zo de beschikbaarheid van het netwerk en het energieverbruik beter te regelen.
 
-    Met deze planningsopties heb je meer controle over de werking van je router en kun je deze afstemmen op je specifieke behoeften en voorkeuren.
-
-    Raadpleeg [Scheduled Tasks](../../interface_guide/scheduled_tasks.md){target="_blank"} voor uitgebreide instructies.
+    Met deze planningsopties heb je meer controle over de werking van je router en kun je deze afstemmen op je specifieke behoeften en voorkeuren. Raadpleeg [Scheduled Tasks](../../interface_guide/scheduled_tasks.md){target="_blank"} voor meer informatie.
 
 === "Time Zone"
 
-    Op de pagina Time Zone kun je de juiste tijdzone voor je router instellen. Hierdoor krijgen alle geplande taken, logboeken en systeemgebeurtenissen een nauwkeurig tijdstempel op basis van je lokale tijd. Deze instelling is essentieel voor nauwkeurige registraties en een correcte uitvoering van tijdgebonden configuraties.
+    Op de pagina Time Zone kun je de juiste tijdzone voor je router instellen. Hierdoor krijgen alle geplande taken, logboeken en systeemgebeurtenissen een nauwkeurig tijdstempel op basis van je lokale tijd. Deze instelling is essentieel voor nauwkeurige registraties en een correcte uitvoering van tijdgebonden configuraties. Raadpleeg [Time Zone](../../interface_guide/time_zone.md){target="_blank"} voor meer informatie.
 
-    Raadpleeg [Time Zone](../../interface_guide/time_zone.md){target="_blank"} voor uitgebreide instructies.
-
----
+<br>
 
 === "Log"
 
@@ -380,9 +334,7 @@ Ga links in het webbeheerpaneel naar **SYSTEM**.
     * Cloud Log: logboeken van interacties en activiteiten met betrekking tot de GoodCloud-diensten die in de router zijn geïntegreerd.
     * Nginx Log: logboeken van de Nginx-webserver, als deze door de router wordt gebruikt, met gegevens over webverkeer en serveractiviteiten.
 
-    Daarnaast bevat de pagina de knop Export Log, waarmee je alle verzamelde logboeken kunt exporteren voor analyse door technische ondersteuning. Deze functie is zeer waardevol voor het vaststellen van complexe problemen en het verkrijgen van professionele hulp.
-
-    Raadpleeg [Log](../../interface_guide/log.md){target="_blank"} voor uitgebreide instructies.
+    Daarnaast bevat de pagina de knop Export Log, waarmee je alle verzamelde logboeken kunt exporteren voor analyse door technische ondersteuning. Deze functie is zeer waardevol voor het vaststellen van complexe problemen en het verkrijgen van professionele hulp. Raadpleeg [Log](../../interface_guide/log.md){target="_blank"} voor meer informatie.
 
 === "Security"
 
@@ -393,18 +345,12 @@ Ga links in het webbeheerpaneel naar **SYSTEM**.
     * Remote Access Control: configureer en beperk toegang tot de routerinterface vanaf externe locaties via internet om de beveiliging tegen bedreigingen van buitenaf te verbeteren.
     * Open Ports on Router: bepaal welke poorten op de router geopend zijn om mogelijke kwetsbaarheden en onbevoegde toegang te beperken.
 
-    Met deze instellingen onderhoud je een veilige netwerkomgeving en bescherm je zowel de router als de verbonden apparaten.
-
-    Raadpleeg [Security](../../interface_guide/security.md) voor uitgebreide instructies.
+    Met deze instellingen onderhoud je een veilige netwerkomgeving en bescherm je zowel de router als de verbonden apparaten. Raadpleeg [Security](../../interface_guide/security.md) voor meer informatie.
 
 === "Reset Firmware"
 
-    Op de pagina Reset Firmware kun je de huidige firmwareversie van je router terugzetten naar de standaardinstellingen. Alle aangepaste configuraties worden daarbij gewist. Dit proces herstelt de standaardinstellingen van de firmwareversie die momenteel is geïnstalleerd. Dit kan nuttig zijn om aanhoudende problemen op te lossen of opnieuw te beginnen met de standaardconfiguratie van de huidige firmware.
-
-    Raadpleeg [Reset Firmware](../../interface_guide/reset_firmware.md){target="_blank"} voor uitgebreide instructies.
+    Op de pagina Reset Firmware kun je de huidige firmwareversie van je router terugzetten naar de standaardinstellingen. Alle aangepaste configuraties worden daarbij gewist. Dit proces herstelt de standaardinstellingen van de firmwareversie die momenteel is geïnstalleerd. Dit kan nuttig zijn om aanhoudende problemen op te lossen of opnieuw te beginnen met de standaardconfiguratie van de huidige firmware. Raadpleeg [Reset Firmware](../../interface_guide/reset_firmware.md){target="_blank"} voor meer informatie.
 
 === "Advanced Settings"
 
-    De pagina Advanced Settings biedt via de OpenWrt LuCI-interface toegang tot geavanceerde configuratieopties. Ervaren gebruikers kunnen hiermee de instellingen en functies van hun router nauwkeurig aanpassen buiten de mogelijkheden van de basisinterface. Dit omvat uitgebreide netwerkconfiguraties, firewallinstellingen en andere geavanceerde systeemaanpassingen.
-
-    Raadpleeg [Advanced Settings](../../interface_guide/advanced_settings.md){target="_blank"} voor uitgebreide installatie-instructies en meer informatie.
+    De pagina Advanced Settings biedt via de OpenWrt LuCI-interface toegang tot geavanceerde configuratieopties. Ervaren gebruikers kunnen hiermee de instellingen en functies van hun router nauwkeurig aanpassen buiten de mogelijkheden van de basisinterface. Dit omvat uitgebreide netwerkconfiguraties, firewallinstellingen en andere geavanceerde systeemaanpassingen. Raadpleeg [Advanced Settings](../../interface_guide/advanced_settings.md){target="_blank"} voor meer informatie.

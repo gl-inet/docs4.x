@@ -12,13 +12,12 @@ Brume 2 (GL-MT2500/GL-MT2500A)는 OpenWrt v21.02 운영 체제로 작동하는 �
 - 사용자 설명서 1개
 - 이더넷 케이블 1개
 - 감사 카드 1개
-- 보증 카드 1개
 - 전원 어댑터 1개
 - 변환기 1개(배송 국가에 따라 제공)
 
 다음 그림은 GL-MT2500A를 예로 보여 줍니다.
 
-![gl-mt2500 개봉](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-mt2500/first_time_setup/mt2500a_unboxing.jpg){class="glboxshadow"}
+![gl-mt2500 개봉](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-mt2500/first_time_setup/mt2500a_unboxing.png){class="glboxshadow"}
 
 ## Brume 2 설정 방법 {#how-to-set-up-brume-2}
 
@@ -46,9 +45,7 @@ Brume 2를 설정하려면 이더넷, 테더링, 셀룰러 중 지원되는 인�
 
     라우터의 WAN 포트와 업스트림 장치(예: 모뎀)를 이더넷 케이블로 연결하세요.
 
-    인터넷에 성공적으로 연결되면 INTERNET 페이지의 Ethernet 섹션에 녹색 점이 표시됩니다.
-
-    자세한 지침은 [이더넷 케이블을 통해 인터넷에 연결](../../interface_guide/internet_ethernet.md)을 참조하세요.
+    인터넷에 성공적으로 연결되면 INTERNET 페이지의 Ethernet 섹션에 녹색 점이 표시됩니다. 자세한 내용은 [이더넷 케이블을 통해 인터넷에 연결](../../interface_guide/internet_ethernet.md) 문서를 참조하세요.
 
 === "테더링"
 
@@ -58,9 +55,7 @@ Brume 2를 설정하려면 이더넷, 테더링, 셀룰러 중 지원되는 인�
     2. 모바일 장치에서 Settings로 이동하여 USB Tethering을 활성화하세요.
     3. 웹 관리 패널의 INTERNET 페이지에서 Tethering 섹션의 **Connect**를 클릭하세요.
 
-    인터넷에 성공적으로 연결되면 INTERNET 페이지의 Tethering 섹션에 녹색 점이 표시됩니다.
-
-    자세한 지침은 [USB 테더링을 통해 인터넷에 연결](../../interface_guide/internet_tethering.md)을 참조하세요.
+    인터넷에 성공적으로 연결되면 INTERNET 페이지의 Tethering 섹션에 녹색 점이 표시됩니다. 자세한 내용은 [USB 테더링을 통해 인터넷에 연결](../../interface_guide/internet_tethering.md) 문서를 참조하세요.
 
 === "셀룰러"
 
@@ -68,9 +63,7 @@ Brume 2를 설정하려면 이더넷, 테더링, 셀룰러 중 지원되는 인�
 
     셀룰러 USB 모뎀을 라우터의 USB 포트에 연결하세요. USB 모뎀의 인터넷을 연결된 모든 장치와 공유할 때 유용합니다.
 
-    인터넷에 성공적으로 연결되면 INTERNET 페이지의 Cellular 섹션에 녹색 점이 표시됩니다.
-
-    자세한 지침은 [셀룰러를 통해 인터넷에 연결](../../interface_guide/internet_cellular.md)을 참조하세요.
+    인터넷에 성공적으로 연결되면 INTERNET 페이지의 Cellular 섹션에 녹색 점이 표시됩니다. 자세한 내용은 [셀룰러를 통해 인터넷에 연결](../../interface_guide/internet_cellular.md) 문서를 참조하세요.
 
 **참고:** [Multi-WAN](../../interface_guide/multi-wan.md) 기능을 사용하려면 인터넷 연결 방법을 둘 이상 설정하세요.
 
@@ -106,7 +99,7 @@ Clients 페이지에는 연결된 장치 정보가 표시됩니다. 각 클라�
 
 === "AstroWarp"
 
-    AstroWarp는 원활한 원격 네트워킹과 원격 장치 관리를 제공하도록 설계된 고급 네트워킹 플랫폼입니다. GL.iNet 라우터 통합을 위해 특별히 제작된 AstroWarp는 전체 네트워크에 걸친 포괄적인 장치 관리를 지원하며 상위 및 하위 장치를 모두 제어할 수 있습니다. 네트워크 전체 관리와 향후 하드웨어 수준 제어 지원에 중점을 둔 AstroWarp는 장치를 관리하고 안전하고 안정적인 네트워크를 유지하기 위한 더욱 강력하고 신뢰할 수 있는 솔루션을 제공합니다.
+    AstroWarp는 원활한 원격 네트워킹과 원격 장치 관리를 위한 네트워크 플랫폼입니다. GL.iNet 라우터 통합을 위해 특별히 제작된 AstroWarp는 전체 네트워크에 걸친 포괄적인 장치 관리를 지원하며 상위 및 하위 장치를 모두 제어할 수 있습니다. 네트워크 전체 관리와 향후 하드웨어 수준 제어 지원에 중점을 둔 AstroWarp는 장치를 관리하고 안전하고 안정적인 네트워크를 유지하기 위한 더욱 강력하고 신뢰할 수 있는 솔루션을 제공합니다.
 
     AstroWarp를 설정하려면 [AstroWarp](../../interface_guide/astrowarp.md)를 참조하세요.
 
@@ -114,27 +107,37 @@ Clients 페이지에는 연결된 장치 정보가 표시됩니다. 각 클라�
 
 웹 관리 패널 왼쪽에서 **VPN** 메뉴로 이동하세요.
 
-VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화된 트래픽을 생성합니다. VPN 클라이언트는 개인정보 보호 및 보안을 추가로 제공하고, VPN 서버는 원격 네트워크에 액세스할 수 있도록 합니다. Brume 2(및 다른 GL.iNet 라우터)는 OpenVPN과 WireGuard를 지원합니다. 또한 Tor를 지원합니다.
+VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전한 암호화 터널을 생성합니다. VPN 클라이언트의 개인정보 보호와 보안을 강화하고 VPN 서버 측의 원격 네트워크에 액세스할 수 있도록 합니다.
 
-=== "OpenVPN"
+OpenVPN은 가상 사설망 기술을 사용하여 안전한 사이트 간 연결(site-to-site) 또는 지점 간 연결(point-to-point)을 설정하는 오픈 소스 VPN 프로토콜입니다.
 
-    Brume 2(및 다른 GL.iNet 라우터)는 강력한 보안을 제공하는 OpenVPN 프로토콜을 지원합니다. OpenVPN을 설정하려면 다음 튜토리얼을 따르세요.
+WireGuard®는 최신 암호화 기술을 사용하는 간단하고 빠른 현대적인 VPN입니다. IPSec보다 빠르고 간단하며 가볍고 유용하면서도 복잡한 설정의 부담을 줄이는 것을 목표로 합니다.
 
-    * [OpenVPN 클라이언트 설정 방법](../../interface_guide/openvpn_client.md)
-    * [OpenVPN 서버 설정 방법](../../interface_guide/openvpn_server.md)
+아래 탭을 클릭하여 GL.iNet 라우터의 VPN 기능을 확인하세요.
 
-=== "WireGuard"
+=== "VPN Dashboard"
 
-    Brume 2(및 다른 GL.iNet 라우터)는 뛰어난 속도와 편의성을 제공하는 WireGuard 프로토콜을 지원합니다. WireGuard를 설정하려면 다음 튜토리얼을 따르세요.
+    VPN Dashboard에는 라우팅 규칙, 연결된 서버, 트래픽 통계, 클라이언트 가상 IP, 연결 로그 등 VPN 연결 세부 정보가 표시됩니다. 또한 VPN 킬 스위치, IP 마스커레이딩, MTU 등의 고급 설정을 구성할 수 있습니다. 자세한 내용은 [VPN Dashboard](../../interface_guide/vpn_dashboard.md)를 참조하세요.
 
-    * [WireGuard 클라이언트 설정 방법](../../interface_guide/wireguard_client.md)
-    * [WireGuard 서버 설정 방법](../../interface_guide/wireguard_server.md)
+=== "OpenVPN Client"
+
+    OpenVPN Client 페이지에서는 통합된 VPN 서비스인 NordVPN에 로그인하고 VPN 연결에 사용할 프로필을 간편하게 다운로드할 수 있습니다. 다른 VPN 서비스에 가입한 경우 구성 파일을 수동으로 업로드할 수도 있습니다. 자세한 내용은 [OpenVPN 클라이언트](../../interface_guide/openvpn_client.md)를 참조하세요.
+
+=== "OpenVPN Server"
+
+    OpenVPN Server 페이지에서는 라우터를 OpenVPN 서버로 설정할 수 있습니다. 터널 IP, 전송 프로토콜, 수신 대기 포트, 인증 방법 등의 매개변수를 변경하려면 클라이언트 연결에 사용할 구성 파일을 내보내기 전에 이 페이지에서 직접 설정할 수 있습니다. 자세한 내용은 [OpenVPN 서버](../../interface_guide/openvpn_server.md)를 참조하세요.
+
+=== "WireGuard Client"
+
+    WireGuard Client 페이지에서는 일부 통합 VPN 서비스에 로그인하고 VPN 연결에 사용할 프로필을 간편하게 다운로드할 수 있습니다. 다른 VPN 서비스에 가입한 경우 구성 파일을 수동으로 업로드할 수도 있습니다. 자세한 내용은 [WireGuard 클라이언트](../../interface_guide/wireguard_client.md)를 참조하세요.
+
+=== "WireGuard Server"
+
+    WireGuard Server 페이지에서는 라우터를 WireGuard 서버로 설정할 수 있습니다. Tunnel IP, Listen Port, PrivateKey&PublicKey 등의 매개변수를 변경하려면 클라이언트 연결에 사용할 구성 파일을 내보내기 전에 이 페이지에서 직접 설정할 수 있습니다. 자세한 내용은 [WireGuard 서버](../../interface_guide/wireguard_server.md)를 참조하세요.
 
 === "Tor"
 
-    Tor는 The Onion Router의 약자로, 인터넷에서 익명 통신을 지원하는 개인정보 보호 중심 네트워크입니다. 자원봉사자가 운영하는 여러 서버(노드)를 통해 인터넷 트래픽을 라우팅하여 사용자의 위치와 인터넷 이용 활동을 숨기고 온라인 활동을 추적하기 어렵게 합니다.
-
-    * [Tor 설정 방법](../../interface_guide/tor.md).
+    Tor는 The Onion Router의 약자로, 인터넷에서 익명 통신을 지원하는 개인정보 보호 중심 네트워크입니다. 자원봉사자가 운영하는 여러 서버(노드)를 통해 인터넷 트래픽을 라우팅하여 사용자의 위치와 인터넷 이용 활동을 숨기고 온라인 활동을 추적하기 어렵게 합니다. 자세한 내용은 [Tor 설정 방법](../../interface_guide/tor.md)을 참조하세요.
 
 ## 애플리케이션 {#applications}
 
@@ -164,7 +167,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
     AdGuard Home을 설정하려면 [AdGuard Home](../../interface_guide/adguardhome.md)을 참조하세요.
 
----
+<br>
 
 === "자녀 보호"
 
@@ -210,11 +213,11 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
     DNS를 설정하려면 [DNS](../../interface_guide/dns.md)를 참조하세요.
 
----
+<br>
 
 === "포트 관리"
 
-    Port Management 페이지에서는 WAN 및 LAN 포트를 구성하고, WAN/LAN 인터페이스를 Ethernet으로 설정하고, WAN 인터페이스의 MAC 모드와 MAC 주소를 지정하고, 협상된 네트워크 포트 속도를 표시할 수 있습니다.
+    Port Management 페이지에서는 WAN 및 LAN 포트를 구성하고, WAN/LAN 인터페이스를 Ethernet으로 설정하고, WAN 인터페이스의 MAC 모드와 MAC 주소를 지정하고, 협상된 네트워크 포트 속도를 표시할 수 있습니다. 자세한 내용은 [Ethernet Port](../../interface_guide/ethernet_port.md) 문서를 참조하세요.
 
 === "네트워크 모드"
 
@@ -230,11 +233,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
 === "드롭인 게이트웨이"
 
-    드롭인 게이트웨이는 AdGuard Home, 암호화된 DNS 및 VPN 등 메인 라우터에 없을 수 있는 기능을 추가하여 메인 라우터의 기능을 확장합니다.
-
-    드롭인 게이트웨이를 설정하려면 [드롭인 게이트웨이 설정 방법](../../tutorials/how_to_set_up_drop_in_gateway.md)을 참조하세요.
-
----
+    드롭인 게이트웨이는 AdGuard Home, 암호화된 DNS 및 VPN 등 메인 라우터에 없을 수 있는 기능을 추가하여 메인 라우터의 기능을 확장합니다. 자세한 내용은 [Drop-in Gateway](../../interface_guide/drop-in_gateway.md) 문서를 참조하세요.
 
 === "IGMP 스누핑"
 
@@ -269,9 +268,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
     * Device Info: 가동 시간, 호스트 이름, 모델, 아키텍처, OpenWrt 버전, 커널 버전, 장치 ID, 장치 MAC 및 장치 S/N 등 라우터 시스템의 상세 정보를 확인합니다.
     * External Storage: USB 드라이브 또는 TF 카드와 같이 라우터에 연결된 외부 저장 장치의 상태를 확인합니다.
 
-    이러한 기능은 라우터 작동을 효과적으로 관리하고 모니터링하는 데 필요한 정보와 제어 기능을 제공합니다.
-
-    자세한 지침은 [개요](../../interface_guide/system_overview.md)를 참조하세요.
+    이러한 기능은 라우터 작동을 효과적으로 관리하고 모니터링하는 데 필요한 정보와 제어 기능을 제공합니다. 자세한 내용은 [개요](../../interface_guide/system_overview.md) 문서를 참조하세요.
 
 === "업그레이드"
 
@@ -280,9 +277,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
     * Firmware Online Upgrade: 제조업체 서버에서 최신 펌웨어 버전을 자동으로 확인합니다. 온라인에서 사용할 수 있으면 최신 버전을 설치할 수 있습니다.
     * Firmware Local Upgrade: 컴퓨터에서 펌웨어 파일을 수동으로 업로드하여 라우터를 업데이트하므로 업그레이드 버전과 시기를 직접 제어할 수 있습니다.
 
-    이러한 옵션을 통해 최신 개선 사항과 수정 사항을 적용하여 라우터를 최신 상태로 유지할 수 있습니다.
-
-    자세한 지침은 [업그레이드](../../interface_guide/upgrade.md)를 참조하세요.
+    이러한 옵션을 통해 최신 개선 사항과 수정 사항을 적용하여 라우터를 최신 상태로 유지할 수 있습니다. 자세한 내용은 [업그레이드](../../interface_guide/upgrade.md) 문서를 참조하세요.
 
 === "예약 작업"
 
@@ -291,17 +286,13 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
     * LED Display Schedule: 라우터 LED를 자동으로 켜거나 끄는 일정을 설정하여 특정 시간대의 빛 공해를 줄입니다.
     * Schedule Reboot: 지정한 간격으로 라우터가 자동으로 재부팅되도록 구성하여 최적의 성능과 안정성을 유지합니다.
 
-    이러한 일정 옵션을 통해 라우터 작동을 더욱 세밀하게 제어하고 특정 요구 사항과 선호에 맞게 조정할 수 있습니다.
-
-    자세한 지침은 [예약 작업](../../interface_guide/scheduled_tasks.md)을 참조하세요.
+    이러한 일정 옵션을 통해 라우터 작동을 더욱 세밀하게 제어하고 특정 요구 사항과 선호에 맞게 조정할 수 있습니다. 자세한 내용은 [예약 작업](../../interface_guide/scheduled_tasks.md) 문서를 참조하세요.
 
 === "시간대"
 
-    Time Zone 페이지에서는 라우터의 올바른 시간대를 설정하여 모든 예약 작업, 로그 및 시스템 이벤트에 현지 시간에 따른 정확한 타임스탬프가 표시되도록 할 수 있습니다. 이 설정은 정확한 기록을 유지하고 시간 기반 구성을 올바르게 실행하는 데 중요합니다.
+    Time Zone 페이지에서는 라우터의 올바른 시간대를 설정하여 모든 예약 작업, 로그 및 시스템 이벤트에 현지 시간에 따른 정확한 타임스탬프가 표시되도록 할 수 있습니다. 이 설정은 정확한 기록을 유지하고 시간 기반 구성을 올바르게 실행하는 데 중요합니다. 자세한 내용은 [시간대](../../interface_guide/time_zone.md) 문서를 참조하세요.
 
-    자세한 지침은 [시간대](../../interface_guide/time_zone.md)를 참조하세요.
-
----
+<br>
 
 === "로그"
 
@@ -313,9 +304,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
     * Cloud Log: 라우터에 통합된 GoodCloud 서비스와 관련된 상호 작용 및 활동 로그입니다.
     * Nginx Log: 라우터에서 사용하는 경우 Nginx 웹 서버의 로그로, 웹 트래픽과 서버 작업을 자세히 기록합니다.
 
-    또한 이 페이지에는 수집된 모든 로그를 기술 지원 분석용으로 내보낼 수 있는 Export Log 버튼이 있습니다. 이 기능은 복잡한 문제를 진단하고 전문적인 지원을 받는 데 매우 유용합니다.
-
-    자세한 지침은 [로그](../../interface_guide/log.md)를 참조하세요.
+    또한 이 페이지에는 수집된 모든 로그를 기술 지원 분석용으로 내보낼 수 있는 Export Log 버튼이 있습니다. 이 기능은 복잡한 문제를 진단하고 전문적인 지원을 받는 데 매우 유용합니다. 자세한 내용은 [로그](../../interface_guide/log.md) 문서를 참조하세요.
 
 === "보안"
 
@@ -326,18 +315,12 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
     * Remote Access Control: 인터넷을 통한 원격 위치에서 라우터 인터페이스에 액세스하는 것을 구성하고 제한하여 외부 위협에 대한 보안을 강화합니다.
     * Open Ports on Router: 라우터에서 열려 있는 포트를 제어하여 잠재적인 취약점과 무단 액세스를 제한합니다.
 
-    이러한 설정은 라우터와 연결된 장치를 모두 보호하고 안전한 네트워크 환경을 유지하는 데 도움이 됩니다.
-
-    자세한 지침은 [보안](../../interface_guide/security.md)을 참조하세요.
+    이러한 설정은 라우터와 연결된 장치를 모두 보호하고 안전한 네트워크 환경을 유지하는 데 도움이 됩니다. 자세한 내용은 [보안](../../interface_guide/security.md) 문서를 참조하세요.
 
 === "펌웨어 초기화"
 
-    Reset Firmware 페이지에서는 라우터의 현재 펌웨어 버전을 기본 설정으로 재설정하여 모든 사용자 지정 구성을 삭제할 수 있습니다. 이 과정에서 현재 설치된 펌웨어 버전의 기본 설정으로 복원됩니다. 지속적인 문제를 해결하거나 현재 펌웨어의 기본 구성으로 새로 시작할 때 유용할 수 있습니다.
-
-    자세한 지침은 [펌웨어 초기화](../../interface_guide/reset_firmware.md)를 참조하세요.
+    Reset Firmware 페이지에서는 라우터의 현재 펌웨어 버전을 기본 설정으로 재설정하여 모든 사용자 지정 구성을 삭제할 수 있습니다. 이 과정에서 현재 설치된 펌웨어 버전의 기본 설정으로 복원됩니다. 지속적인 문제를 해결하거나 현재 펌웨어의 기본 구성으로 새로 시작할 때 유용할 수 있습니다. 자세한 내용은 [펌웨어 초기화](../../interface_guide/reset_firmware.md) 문서를 참조하세요.
 
 === "고급 설정"
 
-    Advanced Settings 페이지에서는 OpenWrt LuCI 인터페이스를 통해 고급 구성 옵션에 액세스할 수 있습니다. 숙련된 사용자는 기본 인터페이스 옵션을 넘어 라우터 설정과 기능을 세밀하게 조정할 수 있으며, 상세한 네트워크 구성, 방화벽 설정 및 기타 고급 시스템 사용자 지정 기능이 포함됩니다.
-
-    자세한 지침은 [고급 설정](../../interface_guide/advanced_settings.md)을 참조하세요.
+    Advanced Settings 페이지에서는 OpenWrt LuCI 인터페이스를 통해 고급 구성 옵션에 액세스할 수 있습니다. 숙련된 사용자는 기본 인터페이스 옵션을 넘어 라우터 설정과 기능을 세밀하게 조정할 수 있으며, 상세한 네트워크 구성, 방화벽 설정 및 기타 고급 시스템 사용자 지정 기능이 포함됩니다. 자세한 내용은 [고급 설정](../../interface_guide/advanced_settings.md) 문서를 참조하세요.

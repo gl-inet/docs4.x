@@ -26,13 +26,12 @@ Mudi V2 (GL-E750V2) は、世界各国の通信事業者に対応したポータ
 
 ## パッケージ内容 {#package-contents}
 
-![gl-e750v2 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/first_time_setup/e750v2_unboxing.jpg){class="glboxshadow"}
+![gl-e750v2 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/first_time_setup/e750v2_unboxing.png){class="glboxshadow"}
 
 - 1 x Mudi V2 (GL-E750V2) 携帯式4G LTEルーター
 - 1 x 電源アダプター
 - 4 x 変換プラグ（US、EU、UK、AUプラグ）
 - 1 X ユーザーマニュアル
-- 1 x 保証書
 - 1 x Ethernetケーブル
 - 1 x USB-Cポートレプリケーター
 - 1 x USB-C to USB-Cケーブル
@@ -48,34 +47,29 @@ Mudi V2 (GL-E750V2) は、世界各国の通信事業者に対応したポータ
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/4FzEgmYyy7k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-### 1. SIMカードを挿入する {#1-insert-a-sim-card}
+1. 背面カバーを取り外します。
 
-SIMカードとオプションのMicroSDカードをMudi V2 (GL-E750V2) に挿入します。
+    Mudi V2の背面にある切り欠きを支点にして、小さな背面カバーを持ち上げます。カバーが少し（約25～30度）持ち上がったら、引き上げて開きます。
 
-注：SIMカードを使用する場合は、電源を入れる前にデバイスに挿入する必要があります。
+2. 角の近くにある記号の向きに従って、SIMカードをスロットに挿入します。
 
-1. Mudi V2 (GL-E750V2) を裏返します。
-2. カバーの縁の近くにある穴に指を入れます。
-3. 縁に沿って指をスライドさせます。
-4. カバーが少し（約25～30度）持ち上がったら、引き上げて開きます。
-5. 角の近くにある記号の向きに従って、カードをカードスロットに挿入します。
-6. カバーを押し下げて閉じます。
+3. 背面カバーを元に戻します。
 
-### 2. 電源を入れる {#2-power-on}
+4. 電源ボタンを押してMudi V2の電源を入れます。
 
-電源ボタンを押してデバイスの電源を入れます。
+    ![gl-e750v2 poweron](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_power-on.png){class="glboxshadow"}
 
-![gl-e750v2 poweron](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_power-on.png){class="glboxshadow"}
+**ヒント**:
 
-Mudi V2 (GL-E750V2) の電源が切れている場合でも、電源ボタンを押すとバッテリー状態を確認できます。電源ボタンを押すと、OLED画面にバッテリー状態が表示されます。
+- 電源を入れる前に、SIMカードと、必要に応じてMicroSDカードをMudi V2に挿入してください。
 
-![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_battery.png){class="glboxshadow"}
+- Mudi V2の電源が切れている場合でも、電源ボタンを1回押すとバッテリー状態を確認できます。OLED画面にバッテリー状態が表示されます。
 
-必ず標準の5V/2A電源アダプターを使用してください。それ以外のアダプターを使用すると、故障の原因となる場合があります。
+    ![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_battery.png){class="glboxshadow"}
 
-![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_charge.png){class="glboxshadow"}
+- 充電には、標準の5V/2A電源アダプターを使用してください。それ以外のアダプターを使用すると、故障の原因となる場合があります。
 
----
+    ![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_charge.png){class="glboxshadow"}
 
 ## インターネット {#internet}
 

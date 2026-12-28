@@ -232,21 +232,32 @@ Nel menu a sinistra del pannello di amministrazione web, vai a **CLOUD SERVICES*
 
 Nel menu a sinistra del pannello di amministrazione web, vai a **VPN**.
 
-Una VPN (rete privata virtuale) crea un tunnel sicuro e crittografato tra il dispositivo e il server VPN. Offre maggiore privacy e sicurezza (client VPN) e consente di accedere a una rete remota (server VPN). Velica 7 Mesh Hub supporta i protocolli OpenVPN e WireGuard.
+Una VPN (rete privata virtuale) crea un tunnel di traffico sicuro e crittografato tra il dispositivo e il server VPN. Offre un ulteriore livello di privacy e sicurezza al client VPN e consente di accedere a una rete remota sul lato del server VPN.
 
-=== "OpenVPN"
+Fai clic sulle schede seguenti per conoscere le funzioni VPN dei router GL.iNet.
 
-    Velica 7 Mesh Hub e altri router GL.iNet supportano il protocollo OpenVPN, che offre un elevato livello di sicurezza. Per configurare OpenVPN, segui queste guide.
+=== "VPN Dashboard"
 
-    * [Come configurare un client OpenVPN](../../interface_guide/openvpn_client.md)
-    * [Come configurare un server OpenVPN](../../interface_guide/openvpn_server.md)
+    La dashboard VPN mostra i dettagli della connessione VPN, come le regole di instradamento, il server connesso, le statistiche del traffico, l'IP virtuale del client e il registro di connessione, e consente di configurare impostazioni avanzate come il Kill Switch della VPN, il mascheramento IP e la MTU. Per ulteriori informazioni, consulta [VPN Dashboard](../../interface_guide/vpn_dashboard.md).
 
-=== "WireGuard"
+=== "VPN Client Profile"
 
-    Velica 7 Mesh Hub e altri router GL.iNet supportano il protocollo WireGuard, che offre velocità elevate e semplicità d'uso. Per configurare WireGuard, segui queste guide.
+    La pagina VPN Client Profile semplifica la gestione delle connessioni del client VPN. Consente di accedere ad alcuni servizi VPN integrati e scaricarne facilmente i profili per la connessione VPN, oppure caricare manualmente i file di configurazione esportati dal sito web di un altro provider VPN. Per ulteriori informazioni, consulta [VPN Client Profile](../../interface_guide/vpn_client_profile.md).
 
-    * [Come configurare un client WireGuard](../../interface_guide/wireguard_client.md)
-    * [Come configurare un server WireGuard](../../interface_guide/wireguard_server.md)
+    - Per configurare il router come client OpenVPN, consulta [OpenVPN Client](../../interface_guide/openvpn_client.md).
+    - Per configurare il router come client WireGuard, consulta [WireGuard Client](../../interface_guide/wireguard_client.md).
+
+=== "OpenVPN Server"
+
+    OpenVPN è un protocollo VPN open source che utilizza tecniche di rete privata virtuale per stabilire connessioni sicure site-to-site o punto a punto.
+
+    Velica 7 Mesh Hub, come gli altri router GL.iNet, supporta il protocollo OpenVPN e può essere configurato come server OpenVPN. Per ulteriori informazioni, consulta [OpenVPN Server](../../interface_guide/openvpn_server.md).
+
+=== "WireGuard Server"
+
+    WireGuard® è una VPN semplice, veloce e moderna che utilizza crittografia all'avanguardia. Mira a essere più veloce, semplice, leggera e utile di IPSec, evitandone la complessità.
+
+    Velica 7 Mesh Hub, come gli altri router GL.iNet, supporta il protocollo WireGuard e può essere configurato come server WireGuard. Per ulteriori informazioni, consulta [WireGuard Server](../../interface_guide/wireguard_server.md).
 
 ## Rete {#network}
 
@@ -353,7 +364,7 @@ Nel menu a sinistra del pannello di amministrazione web, vai a **SECURITY**.
     * Remote Access Control – Configura e limita l'accesso all'interfaccia del router da postazioni remote su Internet, migliorando la sicurezza contro le minacce esterne.
     * Open Ports on Router – Controlla quali porte sono aperte sul router, limitando potenziali vulnerabilità e accessi non autorizzati.
 
-    Per i dettagli, consulta [Admin Access](../../interface_guide/admin_access.md).
+    Per ulteriori informazioni, consulta [Admin Access](../../interface_guide/admin_access.md).
 
 === "NAT Mode"
 
@@ -421,7 +432,7 @@ Nel menu a sinistra del pannello di amministrazione web, vai a **SYSTEM**.
     * Firmware Local Upgrade – Carica manualmente un file del firmware dal computer per scegliere la versione da installare e il momento dell'aggiornamento.
     * DPI Online Upgrade – Verifica la disponibilità di aggiornamenti per il motore DPI e il relativo database delle firme e li aggiorna per garantire l'identificazione accurata del traffico in Data Statistics, Content Filter e altre funzioni basate su DPI.
 
-    Per i dettagli, consulta [Upgrade](../../interface_guide/upgrade.md).
+    Per ulteriori informazioni, consulta [Upgrade](../../interface_guide/upgrade.md).
 
 ---
 
@@ -446,13 +457,13 @@ Nel menu a sinistra del pannello di amministrazione web, vai a **SYSTEM**.
     - Screen Always On – Scegli se mantenere il touchscreen sempre acceso o spegnerlo dopo un periodo di inattività.
     - Enable Screen Passcode – Imposta un codice di accesso per proteggere ulteriormente il touchscreen.
 
-    Per i dettagli, consulta [Display Management](../../interface_guide/display_management.md).
+    Per ulteriori informazioni, consulta [Display Management](../../interface_guide/display_management.md).
 
 === "Time Zone"
 
     Nella pagina Time Zone puoi impostare il fuso orario corretto del router, in modo che tutte le attività pianificate, i registri e gli eventi di sistema riportino l'ora locale corretta. Questa impostazione è essenziale per mantenere registrazioni precise ed eseguire le operazioni pianificate all'ora prevista.
 
-    Per i dettagli, consulta [Time Zone](../../interface_guide/time_zone.md).
+    Per ulteriori informazioni, consulta [Time Zone](../../interface_guide/time_zone.md).
 
 ---
 
@@ -472,7 +483,7 @@ Nel menu a sinistra del pannello di amministrazione web, vai a **SYSTEM**.
 
     Il pulsante Export Log consente di esportare tutti i registri raccolti per l'analisi da parte del supporto tecnico. Questa funzione aiuta a diagnosticare problemi complessi e a ottenere assistenza professionale.
 
-    Per i dettagli, consulta [Log](../../interface_guide/log.md).
+    Per ulteriori informazioni, consulta [Log](../../interface_guide/log.md).
 
 === "Advanced Settings"
 

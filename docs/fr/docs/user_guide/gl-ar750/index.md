@@ -6,7 +6,7 @@ Creta (GL-AR750) est un routeur de voyage AC double bande. La double bande simul
 
 ![ar750 overview](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750/product_info/ar750_overview.png){class="glboxshadow"}
 
-### Spécifications {#specifications}
+## Spécifications {#specifications}
 
 [Spécifications du GL-AR750](https://www.gl-inet.com/products/gl-ar750/#specs){target="_blank"}
 
@@ -37,15 +37,13 @@ Connectez votre ordinateur ou votre appareil mobile au routeur via le Wi‑Fi ou
 
     Connectez votre appareil au port LAN du routeur à l'aide d'un câble Ethernet.
 
-### 3. Connecter Creta à Internet {#3-connect-creta-to-the-internet}
+### 3. Se connecter au panneau d’administration web {#3-log-in-to-web-admin-panel}
+
+Ouvrez un navigateur web et saisissez `192.168.8.1` dans la barre d’adresse. Choisissez votre langue, définissez votre mot de passe administrateur, puis cliquez sur **Apply**.
+
+### 4. Connecter Creta à Internet {#4-connect-creta-to-the-internet}
 
 **Note:** Les instructions ci-dessous s'adressent aux utilisateurs qui connectent le routeur à Internet via le panneau d'administration web. Si vous préférez utiliser l'application GL.iNet plutôt que le panneau d'administration web, [téléchargez l'application](https://www.gl-inet.com/app/){target="_blank"} et suivez les instructions à l'écran.
-
-#### 1. Se connecter au panneau d'administration web du routeur {#1-log-in-to-the-router-web-admin-panel}
-
-Dans la barre d'adresse d'un navigateur web, saisissez `192.168.8.1`. Choisissez votre langue, puis cliquez sur **Next**. Définissez votre mot de passe administrateur, puis cliquez sur **Apply**.
-
-#### 2. Configurer la ou les méthodes de connexion Internet {#2-set-up-your-internet-connection-methods}
 
 === "Ethernet"
 

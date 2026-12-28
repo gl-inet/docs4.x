@@ -16,10 +16,9 @@ De verpakking bevat:
 - 1 x Slate (GL-AR750S)
 - 1 x Ethernet-kabel
 - 1 x Bedankkaart
-- 1 x Garantiekaart
 - 1 x Voedingsadapter (geselecteerd stekkertype)
 
-![gl-ar750s unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750s/first_time_setup/ar750s_unboxing.jpg){class="glboxshadow"}
+![gl-ar750s unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750s/first_time_setup/ar750s_unboxing.png){class="glboxshadow"}
 
 ## Specificaties {#specifications}
 

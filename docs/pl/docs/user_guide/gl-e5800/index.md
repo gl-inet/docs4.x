@@ -210,7 +210,7 @@ Skonfiguruj Mudi 7, korzystając z jednej z obsługiwanych metod połączenia z 
 
     3. Po pomyślnym połączeniu z internetem paski siły sygnału i stan połączenia komórkowego pojawią się w prawym górnym rogu ekranu dotykowego. Szczegóły połączenia możesz też sprawdzić w web Admin Panel.
 
-    Szczegółowe instrukcje znajdziesz w artykule [Połącz z internetem przez sieć komórkową](../../interface_guide/internet_cellular_v4.10.md#network-setup).
+    Więcej informacji znajdziesz w artykule [Połącz z internetem przez sieć komórkową](../../interface_guide/internet_cellular_v4.10.md#network-setup).
 
     **Uwaga**:
 
@@ -229,7 +229,7 @@ Skonfiguruj Mudi 7, korzystając z jednej z obsługiwanych metod połączenia z 
 
     3. Po pomyślnym połączeniu z internetem w prawym górnym rogu ekranu dotykowego pojawi się ikona portu Ethernet. Szczegóły połączenia możesz też sprawdzić w web Admin Panel.
 
-    Szczegółowe instrukcje znajdziesz w artykule [Połącz z internetem przez kabel Ethernet](../../interface_guide/internet_ethernet.md).
+    Więcej informacji znajdziesz w artykule [Połącz z internetem przez kabel Ethernet](../../interface_guide/internet_ethernet.md).
 
 ??? note "Repeater"
 
@@ -240,7 +240,7 @@ Skonfiguruj Mudi 7, korzystając z jednej z obsługiwanych metod połączenia z 
     3. Wpisz hasło i kliknij **Apply**.
     4. Po pomyślnym połączeniu z internetem w prawym górnym rogu ekranu dotykowego pojawi się ikona Wi-Fi. Szczegóły połączenia możesz też sprawdzić w web Admin Panel.
 
-    Szczegółowe instrukcje znajdziesz w artykule [Połącz z internetem przez istniejącą sieć Wi-Fi](../../interface_guide/internet_repeater.md).
+    Więcej informacji znajdziesz w artykule [Połącz z internetem przez istniejącą sieć Wi-Fi](../../interface_guide/internet_repeater.md).
 
 ??? note "Tethering"
 
@@ -254,7 +254,7 @@ Skonfiguruj Mudi 7, korzystając z jednej z obsługiwanych metod połączenia z 
 
     4. Po pomyślnym połączeniu z internetem w prawym górnym rogu ekranu dotykowego pojawi się ikona łańcucha. Szczegóły połączenia możesz też sprawdzić w web Admin Panel.
 
-    Szczegółowe instrukcje znajdziesz w artykule [Połącz z internetem przez tethering USB](../../interface_guide/internet_tethering.md).
+    Więcej informacji znajdziesz w artykule [Połącz z internetem przez tethering USB](../../interface_guide/internet_tethering.md).
 
 ??? note "USB Ethernet"
 
@@ -373,17 +373,13 @@ Poniższe sekcje opisują poszczególne menu na lewym pasku nawigacyjnym panelu 
 
 Po lewej stronie panelu administracyjnego przejdź do **INTERNET**.
 
-Strona Internet pokazuje stan połączenia internetowego i sieci Wi-Fi oraz liczbę podłączonych urządzeń. Na Mudi 7 można skonfigurować Ethernet, Repeater, Tethering, Cellular i USB Ethernet. Kreator konfiguracji pomaga skonfigurować dostęp do internetu.
-
-Zobacz [Konfiguracja internetu](#4-internet-setup).
+Strona Internet pokazuje stan połączenia internetowego i sieci Wi-Fi oraz liczbę podłączonych urządzeń. Na Mudi 7 można skonfigurować Ethernet, Repeater, Tethering, Cellular i USB Ethernet. Kreator konfiguracji pomaga skonfigurować dostęp do internetu. Więcej informacji znajdziesz w artykule [Konfiguracja internetu](#4-internet-setup).
 
 ## Wireless {#wireless}
 
 Po lewej stronie panelu administracyjnego przejdź do **WIRELESS**.
 
-Strona Wireless umożliwia konfigurację sieci Main Network, Guest Network i IoT Network routera Mudi 7. Mudi 7 obsługuje pasma 2.4 GHz, 5 GHz i 6 GHz; pasma dostępne dla poszczególnych sieci Wi-Fi mogą się różnić.
-
-Aby skonfigurować Wireless, zapoznaj się z [Wireless](../../interface_guide/wireless.md).
+Strona Wireless umożliwia konfigurację sieci Main Network, Guest Network i IoT Network routera Mudi 7. Mudi 7 obsługuje pasma 2.4 GHz, 5 GHz i 6 GHz; pasma dostępne dla poszczególnych sieci Wi-Fi mogą się różnić. Więcej informacji znajdziesz w artykule [Wireless](../../interface_guide/wireless.md).
 
 **Uwaga**: Ustawienia sieci bezprzewodowej w Mudi 7 różnią się nieco od ustawień innych routerów GL.iNet Wi-Fi 7.
 
@@ -395,9 +391,7 @@ Aby skonfigurować Wireless, zapoznaj się z [Wireless](../../interface_guide/wi
 
 Po lewej stronie panelu administracyjnego przejdź do **CLIENTS**.
 
-Strona Clients wyświetla informacje o podłączonych urządzeniach. Dla każdego klienta pokazuje nazwę, adresy IP i MAC, prędkości pobierania i wysyłania, łączny ruch oraz umożliwia zablokowanie klienta lub wykonanie innych działań.
-
-Aby skonfigurować Clients, zapoznaj się z [Clients](../../interface_guide/clients.md).
+Strona Clients wyświetla informacje o podłączonych urządzeniach. Dla każdego klienta pokazuje nazwę, adresy IP i MAC, prędkości pobierania i wysyłania, łączny ruch oraz umożliwia zablokowanie klienta lub wykonanie innych działań. Więcej informacji znajdziesz w artykule [Clients](../../interface_guide/clients.md).
 
 ## Usługi chmurowe {#cloud-services}
 
@@ -405,41 +399,42 @@ Po lewej stronie panelu administracyjnego przejdź do **CLOUD SERVICES**.
 
 === "GL.iNet Account"
 
-    Konto GL.iNet umożliwia łączenie urządzeń i usług chmurowych oraz zarządzanie nimi. Za pomocą jednego konta GL.iNet można wygodnie korzystać zarówno z GoodCloud, jak i aplikacji glinet, w bezpieczny i usprawniony sposób. Ułatwia to zarządzanie siecią z dowolnego miejsca i w dowolnym czasie.
-
-    Instrukcje konfiguracji zawiera strona [GL.iNet Account](../../interface_guide/glinet_account.md).
+    Konto GL.iNet umożliwia łączenie urządzeń i usług chmurowych oraz zarządzanie nimi. Za pomocą jednego konta GL.iNet można wygodnie korzystać zarówno z GoodCloud, jak i aplikacji glinet, w bezpieczny i usprawniony sposób. Ułatwia to zarządzanie siecią z dowolnego miejsca i w dowolnym czasie. Więcej informacji znajdziesz w artykule [GL.iNet Account](../../interface_guide/glinet_account.md).
 
 === "GoodCloud"
 
-    Usługa zarządzania chmurowego GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} zapewnia prosty i wygodny sposób na zdalny dostęp do routerów GL.iNet oraz zarządzanie nimi.
-    
-    Aby skonfigurować GoodCloud, zapoznaj się z [GoodCloud](../../interface_guide/cloud.md).
+    Usługa zarządzania chmurowego GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} zapewnia prosty i wygodny sposób na zdalny dostęp do routerów GL.iNet oraz zarządzanie nimi. Więcej informacji znajdziesz w artykule [GoodCloud](../../interface_guide/cloud.md).
 
 === "GoodPAS"
 
-    GoodPAS to zaawansowana funkcja sieciowa zaprojektowana z myślą o płynnym zdalnym dostępie i zarządzaniu urządzeniami. Opracowana specjalnie dla routerów GL.iNet, korzysta z protokołu AmneziaWG z wbudowanym zaciemnianiem ruchu, aby zapewnić bezpieczne i stabilne połączenia. GoodPAS umożliwia zdalny dostęp do sieci domowej. Gdy router domowy pełni funkcję węzła wyjściowego GoodPAS, ruch internetowy przesyłany przez GoodPAS korzysta z publicznego adresu IP WAN tego routera.
-
-    Instrukcje konfiguracji znajdziesz w artykule [GoodPAS](../../interface_guide/goodpas.md).
+    GoodPAS to funkcja sieciowa przeznaczona do płynnego zdalnego dostępu i zarządzania urządzeniami. Wykorzystuje protokół AmneziaWG z zaciemnianiem ruchu, aby zmniejszyć prawdopodobieństwo wykrycia i przechwycenia połączeń VPN. GoodPAS umożliwia ustanowienie bezpiecznych połączeń między węzłem Main Node a co najmniej jednym węzłem Client Node. Mudi 7 może działać jako Client Node i łączyć się z węzłem Main Node. Po skonfigurowaniu węzła Main Node w sieci domowej urządzenia podłączone do Mudi 7 mogą zdalnie uzyskiwać dostęp do tej sieci i kierować przez nią ruch internetowy. Więcej informacji znajdziesz w artykule [GoodPAS](../../interface_guide/goodpas.md).
 
 ## VPN {#vpn}
 
 Po lewej stronie panelu administracyjnego przejdź do **VPN**.
 
-VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany tunel ruchu między Twoim urządzeniem a serwerem VPN. Zapewnia dodatkową warstwę prywatności i bezpieczeństwa (klient VPN) oraz umożliwia dostęp do sieci zdalnej (serwer VPN). Mudi 7 obsługuje OpenVPN i WireGuard.
+VPN (wirtualna sieć prywatna) tworzy bezpieczny, szyfrowany tunel ruchu między urządzeniem a serwerem VPN. Zapewnia dodatkową warstwę prywatności i bezpieczeństwa klientowi VPN oraz umożliwia dostęp do zdalnej sieci po stronie serwera VPN.
 
-=== "OpenVPN"
-    
-    Mudi 7 (podobnie jak inne routery GL.iNet) obsługuje protokół OpenVPN, który zapewnia wysoki poziom bezpieczeństwa. Aby skonfigurować OpenVPN, skorzystaj z tych instrukcji:
+Kliknij poniższe karty, aby poznać funkcje VPN w routerach GL.iNet.
 
-    * [Jak skonfigurować klienta OpenVPN](../../interface_guide/openvpn_client.md)
-    * [Jak skonfigurować serwer OpenVPN](../../interface_guide/openvpn_server.md)
+=== "VPN Dashboard"
 
-=== "WireGuard"
-    
-    Mudi 7 (podobnie jak inne routery GL.iNet) obsługuje protokół WireGuard, który zapewnia wysoką szybkość i wygodę użytkowania. Aby skonfigurować WireGuard, skorzystaj z tych instrukcji:
+    VPN Dashboard wyświetla szczegóły połączenia VPN, takie jak reguły routingu, podłączony serwer, statystyki ruchu, wirtualny adres IP klienta i dziennik połączeń. Umożliwia również konfigurację ustawień zaawansowanych, takich jak Kill Switch VPN, maskowanie IP i MTU. Więcej informacji znajdziesz w artykule [VPN Dashboard](../../interface_guide/vpn_dashboard.md).
 
-    * [Jak skonfigurować klienta WireGuard](../../interface_guide/wireguard_client.md)
-    * [Jak skonfigurować serwer WireGuard](../../interface_guide/wireguard_server.md)
+=== "VPN Client Profile"
+
+    Strona VPN Client Profile upraszcza zarządzanie połączeniami klienta VPN. Umożliwia logowanie do niektórych zintegrowanych usług VPN i łatwe pobieranie ich profili połączeń lub ręczne przesyłanie plików konfiguracyjnych wyeksportowanych z witryny innego dostawcy VPN. Więcej informacji znajdziesz w artykule [VPN Client Profile](../../interface_guide/vpn_client_profile.md).
+
+    - Aby skonfigurować router jako klienta OpenVPN, zobacz [OpenVPN Client](../../interface_guide/openvpn_client.md).
+    - Aby skonfigurować router jako klienta WireGuard, zobacz [WireGuard Client](../../interface_guide/wireguard_client.md).
+
+=== "OpenVPN Server"
+
+    OpenVPN to protokół VPN typu open source, który wykorzystuje techniki wirtualnej sieci prywatnej do ustanawiania bezpiecznych połączeń site-to-site lub punkt-punkt. Możesz skonfigurować router jako serwer OpenVPN. Więcej informacji znajdziesz w artykule [OpenVPN Server](../../interface_guide/openvpn_server.md).
+
+=== "WireGuard Server"
+
+    WireGuard® to prosty, szybki i nowoczesny VPN, który wykorzystuje najnowsze techniki kryptograficzne. Jego celem jest większa szybkość, prostota, lekkość i użyteczność niż IPSec, bez związanej z nim złożoności. Możesz skonfigurować router jako serwer WireGuard. Więcej informacji znajdziesz w artykule [WireGuard Server](../../interface_guide/wireguard_server.md).
 
 ## Network {#network}
 
@@ -447,68 +442,47 @@ Po lewej stronie panelu administracyjnego przejdź do **NETWORK**.
 
 === "Multi-WAN"
 
-    Multi-WAN to funkcja sieciowa, która umożliwia jednoczesne skonfigurowanie routera z wieloma połączeniami internetowymi (np. Ethernet, Repeater, Tethering, Cellular i USB Ethernet). Jeśli bieżące połączenie internetowe przestanie działać, router automatycznie przełączy się na inne połączenie internetowe. Zapewnia to płynny i nieprzerwany dostęp do internetu.
-
-    Aby skonfigurować Multi-WAN, zapoznaj się z [Multi-WAN](../../interface_guide/multi-wan.md).
+    Multi-WAN to funkcja sieciowa, która umożliwia jednoczesne skonfigurowanie routera z wieloma połączeniami internetowymi (np. Ethernet, Repeater, Tethering, Cellular i USB Ethernet). Jeśli bieżące połączenie internetowe przestanie działać, router automatycznie przełączy się na inne połączenie internetowe. Zapewnia to płynny i nieprzerwany dostęp do internetu. Więcej informacji znajdziesz w artykule [Multi-WAN](../../interface_guide/multi-wan.md).
 
 === "Subnet"
 
-    Ta strona umożliwia centralną konfigurację i zarządzanie sieciami **Main Network**, **Guest Network**, **IoT Network** oraz niestandardowymi **VLAN Networks**. Możesz tworzyć wiele podsieci i zarządzać nimi, aby izolować różne typy urządzeń lub ruchu.
-
-    Instrukcje konfiguracji zawiera strona [Subnet](../../interface_guide/subnet.md).
+    Ta strona umożliwia centralną konfigurację i zarządzanie sieciami **Main Network**, **Guest Network**, **IoT Network** oraz niestandardowymi **VLAN Networks**. Możesz tworzyć wiele podsieci i zarządzać nimi, aby izolować różne typy urządzeń lub ruchu. Więcej informacji znajdziesz w artykule [Subnet](../../interface_guide/subnet.md).
 
 === "Ethernet Port"
 
     Strona Ethernet Port umożliwia ustawienie roli portu Ethernet (czyli używanie go jako WAN lub LAN), przełączanie trybu MAC i adresu MAC dla interfejsu WAN oraz wyświetlanie wynegocjowanej prędkości portu.
 
-    Mudi 7 ma jeden port Ethernet, który domyślnie działa jako LAN. W razie potrzeby możesz przełączyć go na port WAN na ekranie dotykowym albo w web Admin Panel.
+    Mudi 7 ma jeden port Ethernet, który domyślnie działa jako LAN. W razie potrzeby możesz przełączyć go na port WAN na ekranie dotykowym albo w web Admin Panel. Więcej informacji znajdziesz w artykule [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
 
-    Zapoznaj się z poradnikiem [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
-
----
+<br>
 
 === "DNS"
 
-    Strona DNS umożliwia ustawienie niestandardowych serwerów DNS, włączenie ochrony przed atakami DNS rebinding, nadpisanie ustawień DNS wszystkich klientów oraz zezwolenie niestandardowym serwerom DNS na zastąpienie DNS VPN. Możesz korzystać z serwerów DNS automatycznie uzyskanych z urządzeń nadrzędnych lub ręcznie wskazać niestandardowe serwery DNS.
-
-    Aby skonfigurować DNS, zapoznaj się z [DNS](../../interface_guide/dns.md).
+    Strona DNS umożliwia ustawienie niestandardowych serwerów DNS, włączenie ochrony przed atakami DNS rebinding, nadpisanie ustawień DNS wszystkich klientów oraz zezwolenie niestandardowym serwerom DNS na zastąpienie DNS VPN. Możesz korzystać z serwerów DNS automatycznie uzyskanych z urządzeń nadrzędnych lub ręcznie wskazać niestandardowe serwery DNS. Więcej informacji znajdziesz w artykule [DNS](../../interface_guide/dns.md).
 
 === "IPv6"
 
-    IPv6, czyli Internet Protocol version 6, to najnowsza wersja protokołu internetowego zaprojektowana jako następca IPv4. Zapewnia znacznie większą przestrzeń adresową, umożliwiając praktycznie nieograniczoną liczbę unikalnych adresów IP, co jest niezbędne przy stale rosnącej liczbie urządzeń podłączonych do internetu.
-    
-    Aby skonfigurować IPV6, zapoznaj się z [IPV6](../../interface_guide/ipv6.md).
+    IPv6, czyli Internet Protocol version 6, to najnowsza wersja protokołu internetowego zaprojektowana jako następca IPv4. Zapewnia znacznie większą przestrzeń adresową, umożliwiając praktycznie nieograniczoną liczbę unikalnych adresów IP, co jest niezbędne przy stale rosnącej liczbie urządzeń podłączonych do internetu. Więcej informacji znajdziesz w artykule [IPV6](../../interface_guide/ipv6.md).
 
 === "IGMP Snooping"
 
-    IGMP snooping to technika optymalizacji sieci stosowana w przełącznikach Ethernet do zarządzania ruchem multicast i jego kontroli.
-    
-    Aby skonfigurować IGMP snooping, zapoznaj się z [IGMP Snooping](../../interface_guide/igmp_snooping.md).
+    IGMP snooping to technika optymalizacji sieci stosowana w przełącznikach Ethernet do zarządzania ruchem multicast i jego kontroli. Więcej informacji znajdziesz w artykule [IGMP Snooping](../../interface_guide/igmp_snooping.md).
 
----
+<br>
 
 === "Network Mode"
 
-    Network Mode to konfiguracja określająca, w jaki sposób urządzenie łączy się z siecią i komunikuje z innymi urządzeniami.
-    
-    Aby skonfigurować Network Mode, zapoznaj się z [Network Mode](../../interface_guide/network_mode.md).
+    Network Mode to konfiguracja określająca, w jaki sposób urządzenie łączy się z siecią i komunikuje z innymi urządzeniami. Więcej informacji znajdziesz w artykule [Network Mode](../../interface_guide/network_mode.md).
 
     **Uwaga**: Mudi 7 obsługuje tryby Router, Access Point oraz Extender. Nie obsługuje trybu WDS.
 
 === "Drop-in gateway"
 
-    Drop-in gateway rozszerza funkcjonalność głównego routera, w tym o AdGuard Home, szyfrowany DNS i klienta VPN.
-    
-    Aby skonfigurować drop-in gateway, zapoznaj się z tymi odnośnikami:
-    
-    - [Drop-in Gateway](../../interface_guide/drop-in_gateway.md)
-    - [Jak skonfigurować drop-in gateway](../../tutorials/how_to_set_up_drop_in_gateway.md)
+    Drop-in gateway rozszerza funkcjonalność głównego routera, w tym o AdGuard Home, szyfrowany DNS i klienta VPN. Więcej informacji znajdziesz w artykule [Drop-in Gateway](../../interface_guide/drop-in_gateway.md).
 
 === "Network Acceleration"
 
-    Network Acceleration może zmniejszyć obciążenie procesora i przyspieszyć przekazywanie pakietów ruchu.
-    
-    Aby skonfigurować Network Acceleration, zapoznaj się z [Network Acceleration](../../interface_guide/network_acceleration.md).
+    Network Acceleration może zmniejszyć obciążenie procesora i przyspieszyć przekazywanie pakietów ruchu. Więcej informacji znajdziesz w artykule [Network Acceleration](../../interface_guide/network_acceleration.md).
 
 ## Flow Control {#flow-control}
 
@@ -518,41 +492,29 @@ Po lewej stronie panelu administracyjnego przejdź do **FLOW CONTROL**.
 
     DPI (Deep Packet Inspection) jest podstawą inteligentnego zarządzania siecią. Eliminuje ograniczenie tradycyjnych routerów, które rozpoznają jedynie adres źródłowy lub docelowy, analizując szczegółowo zawartość pakietów. Porównanie z biblioteką sygnatur pozwala dokładnie identyfikować aplikacje i witryny używane przez użytkowników oraz precyzyjnie klasyfikować i kontrolować ruch.
     
-    Funkcja DPI GL.iNet jest zintegrowana z [Netify](https://www.netify.ai/){target="_blank"} i wykorzystuje lekki, wbudowany moduł umożliwiający wydajne wdrożenie. Aktualizowana online baza sygnatur Netify zapewnia niezawodne zarządzanie oraz dokładniejszą i wydajniejszą kontrolę sieci.
-
-    Szczegółowe informacje zawiera strona [DPI Engine](../../interface_guide/dpi_engine.md).
+    Funkcja DPI GL.iNet jest zintegrowana z [Netify](https://www.netify.ai/){target="_blank"} i wykorzystuje lekki, wbudowany moduł umożliwiający wydajne wdrożenie. Aktualizowana online baza sygnatur Netify zapewnia niezawodne zarządzanie oraz dokładniejszą i wydajniejszą kontrolę sieci. Więcej informacji znajdziesz w artykule [DPI Engine](../../interface_guide/dpi_engine.md).
 
 === "Data Statistics"
 
-    Data Statistics to inteligentny panel analizy ruchu, który klasyfikuje i przedstawia wykorzystanie sieci według aplikacji. Pomaga monitorować ruch bieżący i historyczny oraz lepiej kontrolować sieć.
-
-    Szczegółowe informacje zawiera strona [Data Statistics](../../interface_guide/data_statistics.md).
+    Data Statistics to inteligentny panel analizy ruchu, który klasyfikuje i przedstawia wykorzystanie sieci według aplikacji. Pomaga monitorować ruch bieżący i historyczny oraz lepiej kontrolować sieć. Więcej informacji znajdziesz w artykule [Data Statistics](../../interface_guide/data_statistics.md).
 
 === "Content Filter"
 
-    Content Filter zapewnia inteligentną ochronę online opartą na klasyfikacji DPI. Automatycznie blokuje szkodliwe lub złośliwe witryny, utrzymując sieć w bezpiecznym stanie.
+    Content Filter zapewnia inteligentną ochronę online opartą na klasyfikacji DPI. Automatycznie blokuje szkodliwe lub złośliwe witryny, utrzymując sieć w bezpiecznym stanie. Więcej informacji znajdziesz w artykule [Content Filter](../../interface_guide/content_filter.md).
 
-    Szczegółowe informacje zawiera strona [Content Filter](../../interface_guide/content_filter.md).
-
----
+<br>
 
 === "QoS"
 
-    QoS (Quality of Service) optymalizuje przydział pasma, nadając priorytet kluczowym działaniom, takim jak rozmowy wideo lub gry, podczas przeciążenia sieci. Zmniejsza opóźnienia i poprawia ogólną wydajność. Funkcja obejmuje ruch klientów lokalnych i ruch tunelu klienta VPN, ale nie ruch odbierany, gdy router działa jako serwer VPN.
-
-    Szczegółowe informacje zawiera strona [QoS](../../interface_guide/qos.md).
+    QoS (Quality of Service) optymalizuje przydział pasma, nadając priorytet kluczowym działaniom, takim jak rozmowy wideo lub gry, podczas przeciążenia sieci. Zmniejsza opóźnienia i poprawia ogólną wydajność. Funkcja obejmuje ruch klientów lokalnych i ruch tunelu klienta VPN, ale nie ruch odbierany, gdy router działa jako serwer VPN. Więcej informacji znajdziesz w artykule [QoS](../../interface_guide/qos.md).
 
 === "SQM"
 
-    SQM (Smart Queue Management) inteligentnie zarządza ruchem sieciowym routera, aby zminimalizować opóźnienia i „bufferbloat”, zapewniając płynniejsze działanie gier i połączeń głosowych.
-
-    Szczegółowe informacje zawiera strona [SQM](../../interface_guide/sqm.md).
+    SQM (Smart Queue Management) inteligentnie zarządza ruchem sieciowym routera, aby zminimalizować opóźnienia i „bufferbloat”, zapewniając płynniejsze działanie gier i połączeń głosowych. Więcej informacji znajdziesz w artykule [SQM](../../interface_guide/sqm.md).
 
 === "Parental Control"
 
-    Parental Control umożliwia zarządzanie aktywnością dzieci w Internecie za pomocą elastycznych harmonogramów i ograniczeń treści. Możesz jednym kliknięciem blokować nieodpowiednie aplikacje i witryny lub w razie potrzeby ręcznie wprowadzać domeny.
-
-    Aby skonfigurować kontrolę rodzicielską, zapoznaj się z sekcją [Parental Control](../../interface_guide/parental_control_v4.9.md).
+    Parental Control umożliwia zarządzanie aktywnością dzieci w Internecie za pomocą elastycznych harmonogramów i ograniczeń treści. Możesz jednym kliknięciem blokować nieodpowiednie aplikacje i witryny lub w razie potrzeby ręcznie wprowadzać domeny. Więcej informacji znajdziesz w artykule [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Security {#security}
 
@@ -560,15 +522,11 @@ Po lewej stronie panelu administracyjnego przejdź do **SECURITY**.
 
 === "Port Forwarding"
 
-    Port forwarding umożliwia zdalnym serwerom i urządzeniom w internecie dostęp do urządzeń w sieci prywatnej.
-    
-    Aby skonfigurować port forwarding, zapoznaj się z [Port Forwarding](../../interface_guide/port_forwarding.md).
+    Port forwarding umożliwia zdalnym serwerom i urządzeniom w internecie dostęp do urządzeń w sieci prywatnej. Więcej informacji znajdziesz w artykule [Port Forwarding](../../interface_guide/port_forwarding.md).
 
 === "ACL"
 
-    ACL (Access Control List) umożliwia tworzenie reguł zarządzania ruchem na podstawie protokołów połączeń, adresów urządzeń i portów. Reguły określają, czy zezwalać na dostęp do sieci, czy go blokować. Jeśli kilka reguł ACL jest ze sobą sprzecznych, system stosuje regułę o wyższym priorytecie.
-
-    Szczegółowe informacje zawiera strona [ACL](../../interface_guide/acl.md).
+    ACL (Access Control List) umożliwia tworzenie reguł zarządzania ruchem na podstawie protokołów połączeń, adresów urządzeń i portów. Reguły określają, czy zezwalać na dostęp do sieci, czy go blokować. Jeśli kilka reguł ACL jest ze sobą sprzecznych, system stosuje regułę o wyższym priorytecie. Więcej informacji znajdziesz w artykule [ACL](../../interface_guide/acl.md).
 
 === "Admin Access"
 
@@ -578,13 +536,11 @@ Po lewej stronie panelu administracyjnego przejdź do **SECURITY**.
     * Remote Access Control: konfiguracja i ograniczanie dostępu do interfejsu routera z lokalizacji zdalnych przez internet, co zwiększa ochronę przed zagrożeniami zewnętrznymi.
     * Open Ports on Router: kontrola tego, które porty są otwarte na routerze, aby ograniczyć potencjalne luki w zabezpieczeniach i nieautoryzowany dostęp.
 
-    Szczegółowe informacje zawiera strona [Admin Access](../../interface_guide/admin_access.md).
+    Więcej informacji znajdziesz w artykule [Admin Access](../../interface_guide/admin_access.md).
 
 === "NAT Mode"
 
-    Strona NAT Mode umożliwia włączenie albo wyłączenie funkcji Full Cone NAT i SIP ALG.
-
-    Aby skonfigurować ustawienia NAT, zapoznaj się z [NAT Mode](../../interface_guide/nat_settings.md).
+    Strona NAT Mode umożliwia włączenie albo wyłączenie funkcji Full Cone NAT i SIP ALG. Więcej informacji znajdziesz w artykule [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Applications {#applications}
 
@@ -592,47 +548,33 @@ Po lewej stronie panelu administracyjnego przejdź do **APPLICATIONS**.
 
 === "Plug-ins"
 
-    Wtyczka to komponent oprogramowania, który dodaje określone funkcje lub możliwości do istniejącego programu komputerowego, umożliwiając jego dostosowanie i rozszerzenie.
-    
-    Aby skonfigurować wtyczki, zapoznaj się z [Plug-ins](../../interface_guide/plugins.md).
+    Wtyczka to komponent oprogramowania, który dodaje określone funkcje lub możliwości do istniejącego programu komputerowego, umożliwiając jego dostosowanie i rozszerzenie. Więcej informacji znajdziesz w artykule [Plug-ins](../../interface_guide/plugins.md).
 
 === "Dynamic DNS"
 
-    Dynamic DNS (DDNS) automatycznie wykrywa i aktualizuje adres IP powiązany z domeną w czasie rzeczywistym. Mapuje nazwę domeny na dynamiczny publiczny adres IP routera, dzięki czemu możesz zdalnie uzyskiwać dostęp do swojej sieci bez statycznego adresu IP.
-    
-    Aby skonfigurować Dynamic DNS, zapoznaj się z [Dynamic DNS](../../interface_guide/ddns.md).
+    Dynamic DNS (DDNS) automatycznie wykrywa i aktualizuje adres IP powiązany z domeną w czasie rzeczywistym. Mapuje nazwę domeny na dynamiczny publiczny adres IP routera, dzięki czemu możesz zdalnie uzyskiwać dostęp do swojej sieci bez statycznego adresu IP. Więcej informacji znajdziesz w artykule [Dynamic DNS](../../interface_guide/ddns.md).
 
 === "Network Storage"
 
-    Network Storage to scentralizowane rozwiązanie do przechowywania danych, które umożliwia wielu użytkownikom i urządzeniom dostęp do plików oraz ich współdzielenie przez sieć.
-    
-    Aby skonfigurować Network Storage, zapoznaj się z [Network Storage](../../interface_guide/network_storage.md).
+    Network Storage to scentralizowane rozwiązanie do przechowywania danych, które umożliwia wielu użytkownikom i urządzeniom dostęp do plików oraz ich współdzielenie przez sieć. Więcej informacji znajdziesz w artykule [Network Storage](../../interface_guide/network_storage.md).
 
----
+<br>
 
 === "AdGuard Home"
 
-    AdGuard Home to działające w całej sieci rozwiązanie do blokowania reklam i trackerów, które pełni rolę serwera DNS filtrującego niepożądane treści na wszystkich urządzeniach podłączonych do sieci domowej.
-    
-    Aby skonfigurować AdGuard Home, zapoznaj się z [AdGuard Home](../../interface_guide/adguardhome.md).
+    AdGuard Home to działające w całej sieci rozwiązanie do blokowania reklam i trackerów, które pełni rolę serwera DNS filtrującego niepożądane treści na wszystkich urządzeniach podłączonych do sieci domowej. Więcej informacji znajdziesz w artykule [AdGuard Home](../../interface_guide/adguardhome.md).
 
 === "Tailscale"
 
-    Tailscale to usługa VPN, która umożliwia dostęp do urządzeń i aplikacji z dowolnego miejsca.
-    
-    Aby skonfigurować Tailscale, zapoznaj się z [Tailscale](../../interface_guide/tailscale.md).
+    Tailscale to usługa VPN, która umożliwia dostęp do urządzeń i aplikacji z dowolnego miejsca. Więcej informacji znajdziesz w artykule [Tailscale](../../interface_guide/tailscale.md).
 
 === "ZeroTier"
 
-    ZeroTier to rozwiązanie sieci definiowane programowo, które umożliwia użytkownikom tworzenie bezpiecznych, wirtualnych sieci przez internet i łączenie urządzeń tak, jakby znajdowały się w tej samej sieci lokalnej.
-    
-    Aby skonfigurować ZeroTier, zapoznaj się z [ZeroTier](../../interface_guide/zerotier.md).
+    ZeroTier to rozwiązanie sieci definiowane programowo, które umożliwia użytkownikom tworzenie bezpiecznych, wirtualnych sieci przez internet i łączenie urządzeń tak, jakby znajdowały się w tej samej sieci lokalnej. Więcej informacji znajdziesz w artykule [ZeroTier](../../interface_guide/zerotier.md).
 
 === "Tor"
 
-    Tor, czyli The Onion Router, to sieć skoncentrowana na prywatności, która umożliwia anonimową komunikację przez internet. Kieruje ruch internetowy przez serię serwerów (węzłów) obsługiwanych przez wolontariuszy, aby ukryć lokalizację użytkownika i sposób korzystania z sieci, co utrudnia śledzenie aktywności online.
-    
-    Aby skonfigurować Tor, zapoznaj się z [Tor](../../interface_guide/tor.md).
+    Tor, czyli The Onion Router, to sieć skoncentrowana na prywatności, która umożliwia anonimową komunikację przez internet. Kieruje ruch internetowy przez serię serwerów (węzłów) obsługiwanych przez wolontariuszy, aby ukryć lokalizację użytkownika i sposób korzystania z sieci, co utrudnia śledzenie aktywności online. Więcej informacji znajdziesz w artykule [Tor](../../interface_guide/tor.md).
 
 ## System {#system}
 
@@ -649,19 +591,17 @@ Po lewej stronie panelu administracyjnego przejdź do **SYSTEM**.
     * Device Info: dostęp do szczegółowych informacji o systemie routera, w tym czasu pracy, nazwy hosta, modelu, architektury, wersji OpenWrt, wersji jądra, identyfikatora urządzenia, adresu MAC urządzenia i numeru seryjnego urządzenia.
     * External Storage: sprawdzenie stanu wszystkich zewnętrznych nośników pamięci podłączonych do routera, takich jak dyski USB lub karty TF.
     
-    Funkcje te zapewniają niezbędny wgląd i kontrolę, pomagając skutecznie zarządzać działaniem routera i je monitorować.
-
-    Szczegółowe instrukcje znajdziesz w artykule [Overview](../../interface_guide/system_overview.md).
+    Funkcje te zapewniają niezbędny wgląd i kontrolę, pomagając skutecznie zarządzać działaniem routera i je monitorować. Więcej informacji znajdziesz w artykule [Overview](../../interface_guide/system_overview.md).
 
 === "Admin Password"
 
-    Strona Admin Password umożliwia ustawienie albo zmianę hasła do interfejsu administracyjnego routera.
-
-    Hasło administratora musi spełniać następujące wymagania:
+    Strona Admin Password umożliwia ustawienie albo zmianę hasła do interfejsu administracyjnego routera. Hasło administratora musi spełniać następujące wymagania:
 
     * Minimum 10 znaków i maksimum 63 znaki.
     * Dozwolone są litery (z rozróżnianiem wielkości liter), cyfry i symbole `` ! @ # $ % ^ & * ( ) _ + - = , . > < | ? / \ [ ] { } : ; " ' ` ~ ``.
     * Wymagane są co najmniej dwa z następujących elementów: wielkie litery, małe litery, cyfry i symbole.
+
+    Więcej informacji znajdziesz w artykule [Admin Password](../../interface_guide/admin_password.md).
 
 === "Upgrade"
 
@@ -670,17 +610,13 @@ Po lewej stronie panelu administracyjnego przejdź do **SYSTEM**.
     * Firmware Online Upgrade: automatyczne sprawdzanie dostępności najnowszej wersji firmware na serwerze producenta. Jeśli jest dostępna online, możesz ją zainstalować.
     * Firmware Local Upgrade: ręczne przesłanie pliku firmware z komputera w celu aktualizacji routera, co daje większą kontrolę nad wersją i terminem aktualizacji.
 
-    Dzięki tym opcjom możesz utrzymywać router w aktualnym stanie i korzystać z najnowszych poprawek oraz ulepszeń.
+    Dzięki tym opcjom możesz utrzymywać router w aktualnym stanie i korzystać z najnowszych poprawek oraz ulepszeń. Więcej informacji znajdziesz w artykule [Upgrade](../../interface_guide/upgrade.md).
 
-    Szczegółowe instrukcje znajdziesz w artykule [Upgrade](../../interface_guide/upgrade.md).
-
----
+<br>
 
 === "Scheduled Tasks"
 
-    Strona Scheduled Tasks umożliwia skonfigurowanie routera tak, aby automatycznie uruchamiał się ponownie w określonych odstępach czasu, co pomaga utrzymać optymalną wydajność i stabilność.
-
-    Szczegółowe instrukcje znajdziesz w artykule [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
+    Strona Scheduled Tasks umożliwia skonfigurowanie routera tak, aby automatycznie uruchamiał się ponownie w określonych odstępach czasu, co pomaga utrzymać optymalną wydajność i stabilność. Więcej informacji znajdziesz w artykule [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
 
     **Uwaga**: Mudi 7 nie obsługuje harmonogramu wyświetlania LED ani harmonogramu stanu Wi-Fi.
 
@@ -694,27 +630,21 @@ Po lewej stronie panelu administracyjnego przejdź do **SYSTEM**.
     - Auto Lock: ustawienie opóźnienia automatycznej blokady ekranu w przypadku braku aktywności. Zakres wynosi od 15 sekund do 5 minut.
     - Passcode: ustawienie kodu dostępu do ekranu dotykowego dla dodatkowej warstwy zabezpieczeń.
 
-    Szczegółowe instrukcje znajdziesz w artykule [Display Management](../../interface_guide/display_management.md).
+    Więcej informacji znajdziesz w artykule [Display Management](../../interface_guide/display_management.md).
 
 === "USB & Power"
 
-    Strona USB & Power umożliwia konfigurację ustawień związanych z USB i zarządzaniem zasilaniem routera, takich jak protokół USB, kierunek zasilania, limity czasu bezczynności i zachowanie w trybie gotowości.
+    Strona USB & Power umożliwia konfigurację ustawień związanych z USB i zarządzaniem zasilaniem routera, takich jak protokół USB, kierunek zasilania, limity czasu bezczynności i zachowanie w trybie gotowości. Więcej informacji znajdziesz w artykule [USB & Power](../../interface_guide/usb_power.md).
 
-    Szczegółowe instrukcje znajdziesz w artykule [USB & Power](../../interface_guide/usb_power.md).
-
----
+<br>
 
 === "Time Zone"
 
-    Strona Time Zone umożliwia ustawienie prawidłowej strefy czasowej dla routera, tak aby wszystkie zaplanowane zadania, logi i zdarzenia systemowe miały prawidłowe znaczniki czasu zgodne z czasem lokalnym. Ustawienie to ma kluczowe znaczenie dla zachowania dokładnych zapisów i prawidłowego działania konfiguracji opartych na czasie.
-
-    Szczegółowe instrukcje znajdziesz w artykule [Time Zone](../../interface_guide/time_zone.md).
+    Strona Time Zone umożliwia ustawienie prawidłowej strefy czasowej dla routera, tak aby wszystkie zaplanowane zadania, logi i zdarzenia systemowe miały prawidłowe znaczniki czasu zgodne z czasem lokalnym. Ustawienie to ma kluczowe znaczenie dla zachowania dokładnych zapisów i prawidłowego działania konfiguracji opartych na czasie. Więcej informacji znajdziesz w artykule [Time Zone](../../interface_guide/time_zone.md).
 
 === "Reset Firmware"
 
-    Strona Reset Firmware umożliwia przywrócenie bieżącej wersji firmware routera do ustawień domyślnych, co usuwa wszystkie własne konfiguracje. Proces ten przywróci router do ustawień domyślnych aktualnie zainstalowanej wersji firmware. Może to być przydatne przy rozwiązywaniu uporczywych problemów albo wtedy, gdy chcesz zacząć od nowa z domyślną konfiguracją bieżącego firmware.
-
-    Szczegółowe instrukcje znajdziesz w artykule [Reset Firmware](../../interface_guide/reset_firmware.md).
+    Strona Reset Firmware umożliwia przywrócenie bieżącej wersji firmware routera do ustawień domyślnych, co usuwa wszystkie własne konfiguracje. Proces ten przywróci router do ustawień domyślnych aktualnie zainstalowanej wersji firmware. Może to być przydatne przy rozwiązywaniu uporczywych problemów albo wtedy, gdy chcesz zacząć od nowa z domyślną konfiguracją bieżącego firmware. Więcej informacji znajdziesz w artykule [Reset Firmware](../../interface_guide/reset_firmware.md).
 
 === "Log"
 
@@ -726,15 +656,11 @@ Po lewej stronie panelu administracyjnego przejdź do **SYSTEM**.
     * Cloud Log: logi interakcji i działań związanych z usługami GoodCloud zintegrowanymi z routerem.
     * Nginx Log: logi serwera WWW Nginx, jeśli jest używany przez router, opisujące ruch WWW i operacje serwera.
     
-    Dodatkowo strona zawiera przycisk Export Log, który umożliwia wyeksportowanie wszystkich zebranych logów do analizy przez dział wsparcia technicznego. Funkcja ta jest bardzo przydatna przy diagnozowaniu złożonych problemów i uzyskiwaniu profesjonalnej pomocy.
-
-    Szczegółowe instrukcje znajdziesz w artykule [Log](../../interface_guide/log.md).
+    Dodatkowo strona zawiera przycisk Export Log, który umożliwia wyeksportowanie wszystkich zebranych logów do analizy przez dział wsparcia technicznego. Funkcja ta jest bardzo przydatna przy diagnozowaniu złożonych problemów i uzyskiwaniu profesjonalnej pomocy. Więcej informacji znajdziesz w artykule [Log](../../interface_guide/log.md).
 
 === "Advanced Settings"
 
-    Strona Advanced Settings zapewnia dostęp do zaawansowanych opcji konfiguracji przez interfejs OpenWrt LuCI, dzięki czemu bardziej zaawansowani użytkownicy mogą szczegółowo dostosować ustawienia i funkcje routera poza podstawowymi opcjami interfejsu. Obejmuje to szczegółowe konfiguracje sieciowe, ustawienia zapory i inne zaawansowane ustawienia systemowe.
-
-    Szczegółowe instrukcje znajdziesz w artykule [Advanced Settings](../../interface_guide/advanced_settings.md).
+    Strona Advanced Settings zapewnia dostęp do zaawansowanych opcji konfiguracji przez interfejs OpenWrt LuCI, dzięki czemu bardziej zaawansowani użytkownicy mogą szczegółowo dostosować ustawienia i funkcje routera poza podstawowymi opcjami interfejsu. Obejmuje to szczegółowe konfiguracje sieciowe, ustawienia zapory i inne zaawansowane ustawienia systemowe. Więcej informacji znajdziesz w artykule [Advanced Settings](../../interface_guide/advanced_settings.md).
 
 ## Bezpieczeństwo akumulatora {#battery-safety}
 

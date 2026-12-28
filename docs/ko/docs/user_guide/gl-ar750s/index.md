@@ -16,10 +16,9 @@ Slate (GL-AR750S)는 GL.iNet의 첫 번째 듀얼 밴드 기가비트 AC 여행�
 - Slate (GL-AR750S) 1개
 - 이더넷 케이블 1개
 - 감사 카드 1개
-- 보증서 1개
 - 전원 어댑터 1개 (선택한 플러그 유형)
 
-![gl-ar750s 개봉](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750s/first_time_setup/ar750s_unboxing.jpg){class="glboxshadow"}
+![gl-ar750s 개봉](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750s/first_time_setup/ar750s_unboxing.png){class="glboxshadow"}
 
 ## 사양 {#specifications}
 

@@ -6,7 +6,7 @@ ZeroTier — програмна віртуальна приватна мереж
 
 **Примітка**:
 
-1. Не рекомендовано використовувати ZeroTier одночасно з такими функціями або службами: OpenVPN Client, WireGuard Client, GoodCloud Site to Site, Tailscale, AstroWarp. Це може спричинити конфлікти маршрутизації.
+1. Не рекомендовано використовувати ZeroTier одночасно з такими функціями або службами: OpenVPN Client, WireGuard Client, GoodCloud Site to Site, Tailscale, AstroWarp, GoodPAS. Це може спричинити конфлікти маршрутизації.
 
 2. Ця функція наразі перебуває в бета-тестуванні та може містити помилки.
 

@@ -6,7 +6,7 @@ ZeroTier は、インターネットを介してデバイス間の安全な暗�
 
 **注意**:
 
-1. ZeroTier は、OpenVPN Client、WireGuard Client、GoodCloud Site to Site、Tailscale、AstroWarp と同時に使用すると、ルーティング競合が発生する可能性があるため推奨されません。
+1. ZeroTier は、OpenVPN Client、WireGuard Client、GoodCloud Site to Site、Tailscale、AstroWarp、GoodPAS と同時に使用すると、ルーティング競合が発生する可能性があるため推奨されません。
 
 2. この機能は現在ベータ版であり、不具合が含まれる可能性があります。
 

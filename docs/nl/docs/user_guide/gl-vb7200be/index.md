@@ -232,21 +232,32 @@ Ga links in het webbeheerpaneel naar **CLOUD SERVICES**.
 
 Ga links in het webbeheerpaneel naar **VPN**.
 
-Een VPN (virtueel privénetwerk) maakt een beveiligde, versleutelde tunnel tussen je apparaat en de VPN-server. Dit biedt extra privacy en beveiliging (VPN-client) en geeft je toegang tot een extern netwerk (VPN-server). De Velica 7 Mesh Hub ondersteunt de protocollen OpenVPN en WireGuard.
+Een VPN (virtual private network) maakt een beveiligde, versleutelde verkeerstunnel tussen je apparaat en de VPN-server. Een VPN biedt extra privacy en beveiliging voor de VPN-client en geeft je toegang tot een extern netwerk aan de kant van de VPN-server.
 
-=== "OpenVPN"
+Klik op de volgende tabbladen om meer te lezen over de VPN-functies op GL.iNet-routers.
 
-    De Velica 7 Mesh Hub en andere GL.iNet-routers ondersteunen het OpenVPN-protocol, dat sterke beveiliging biedt. Volg deze handleidingen om OpenVPN in te stellen.
+=== "VPN Dashboard"
 
-    * [Een OpenVPN-client instellen](../../interface_guide/openvpn_client.md)
-    * [Een OpenVPN-server instellen](../../interface_guide/openvpn_server.md)
+    Het VPN-dashboard toont verbindingsgegevens zoals routeringsregels, de verbonden server, verkeersstatistieken, het virtuele IP-adres van de client en het verbindingslogboek. Je kunt er ook geavanceerde instellingen configureren, zoals de VPN Kill Switch, IP-masquerading en MTU. Raadpleeg [VPN Dashboard](../../interface_guide/vpn_dashboard.md) voor meer informatie.
 
-=== "WireGuard"
+=== "VPN Client Profile"
 
-    De Velica 7 Mesh Hub en andere GL.iNet-routers ondersteunen het WireGuard-protocol, dat hoge snelheden en gebruiksgemak biedt. Volg deze handleidingen om WireGuard in te stellen.
+    De pagina VPN Client Profile vereenvoudigt het beheer van VPN-clientverbindingen. Je kunt je aanmelden bij bepaalde geïntegreerde VPN-diensten en eenvoudig hun profielen downloaden voor een VPN-verbinding, of handmatig configuratiebestanden uploaden die je van de website van een andere VPN-aanbieder hebt geëxporteerd. Raadpleeg [VPN Client Profile](../../interface_guide/vpn_client_profile.md) voor meer informatie.
 
-    * [Een WireGuard-client instellen](../../interface_guide/wireguard_client.md)
-    * [Een WireGuard-server instellen](../../interface_guide/wireguard_server.md)
+    - Raadpleeg [OpenVPN Client](../../interface_guide/openvpn_client.md) om je router als OpenVPN-client in te stellen.
+    - Raadpleeg [WireGuard Client](../../interface_guide/wireguard_client.md) om je router als WireGuard-client in te stellen.
+
+=== "OpenVPN Server"
+
+    OpenVPN is een opensource VPN-protocol dat technieken voor virtuele privénetwerken gebruikt om veilige site-to-site- of punt-tot-puntverbindingen tot stand te brengen.
+
+    Velica 7 Mesh Hub en andere GL.iNet-routers ondersteunen het OpenVPN-protocol en kunnen als OpenVPN-server worden ingesteld. Raadpleeg [OpenVPN Server](../../interface_guide/openvpn_server.md) voor meer informatie.
+
+=== "WireGuard Server"
+
+    WireGuard® is een eenvoudige, snelle en moderne VPN die geavanceerde cryptografie gebruikt. Het is bedoeld om sneller, eenvoudiger, lichter en nuttiger te zijn dan IPSec, zonder de complexiteit.
+
+    Velica 7 Mesh Hub en andere GL.iNet-routers ondersteunen het WireGuard-protocol en kunnen als WireGuard-server worden ingesteld. Raadpleeg [WireGuard Server](../../interface_guide/wireguard_server.md) voor meer informatie.
 
 ## Netwerk {#network}
 
@@ -353,7 +364,7 @@ Ga links in het webbeheerpaneel naar **SECURITY**.
     * Remote Access Control – Configureer en beperk toegang tot de routerinterface vanaf externe locaties via internet om de beveiliging tegen bedreigingen van buitenaf te verbeteren.
     * Open Ports on Router – Bepaal welke poorten op de router geopend zijn om mogelijke kwetsbaarheden en onbevoegde toegang te beperken.
 
-    Zie voor meer informatie [Admin Access](../../interface_guide/admin_access.md).
+    Raadpleeg [Admin Access](../../interface_guide/admin_access.md) voor meer informatie.
 
 === "NAT Mode"
 
@@ -421,7 +432,7 @@ Ga links in het webbeheerpaneel naar **SYSTEM**.
     * Firmware Local Upgrade – Upload handmatig een firmwarebestand vanaf je computer om de router bij te werken. Zo bepaal je zelf de versie en het moment van de upgrade.
     * DPI Online Upgrade – De router controleert op updates voor de DPI-engine en de bijbehorende handtekeningendatabase en werkt beide bij. Hierdoor kunnen Data Statistics, Content Filter en andere DPI-functies verkeer nauwkeurig herkennen.
 
-    Zie voor meer informatie [Upgrade](../../interface_guide/upgrade.md).
+    Raadpleeg [Upgrade](../../interface_guide/upgrade.md) voor meer informatie.
 
 ---
 
@@ -446,13 +457,13 @@ Ga links in het webbeheerpaneel naar **SYSTEM**.
     - Screen Always On – Kies of het touchscreen altijd ingeschakeld blijft of na een periode zonder activiteit wordt uitgeschakeld.
     - Enable Screen Passcode – Stel een toegangscode in voor extra beveiliging van het touchscreen.
 
-    Zie voor meer informatie [Display Management](../../interface_guide/display_management.md).
+    Raadpleeg [Display Management](../../interface_guide/display_management.md) voor meer informatie.
 
 === "Time Zone"
 
     Op de pagina Time Zone kun je de juiste tijdzone voor je router instellen. Hierdoor krijgen alle geplande taken, logboeken en systeemgebeurtenissen een nauwkeurig tijdstempel op basis van je lokale tijd. Deze instelling is essentieel voor nauwkeurige registraties en een correcte uitvoering van tijdgebonden configuraties.
 
-    Zie voor meer informatie [Time Zone](../../interface_guide/time_zone.md).
+    Raadpleeg [Time Zone](../../interface_guide/time_zone.md) voor meer informatie.
 
 ---
 
@@ -472,7 +483,7 @@ Ga links in het webbeheerpaneel naar **SYSTEM**.
 
     Met de knop Export Log kun je alle verzamelde logboeken exporteren voor analyse door de technische ondersteuning. Dit helpt bij het vaststellen van complexe problemen en het verkrijgen van professionele hulp.
 
-    Zie voor meer informatie [Log](../../interface_guide/log.md).
+    Raadpleeg [Log](../../interface_guide/log.md) voor meer informatie.
 
 === "Advanced Settings"
 

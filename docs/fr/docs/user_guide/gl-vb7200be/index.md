@@ -232,21 +232,32 @@ Dans le volet gauche du panneau d’administration web, accédez à **CLOUD SERV
 
 Dans le volet gauche du panneau d’administration web, accédez à **VPN**.
 
-Un VPN (réseau privé virtuel) crée un tunnel sécurisé et chiffré entre votre appareil et le serveur VPN. Il renforce la confidentialité et la sécurité (client VPN) et permet d’accéder à un réseau distant (serveur VPN). Le Velica 7 Mesh Hub prend en charge les protocoles OpenVPN et WireGuard.
+Un VPN (réseau privé virtuel) crée un tunnel de trafic sécurisé et chiffré entre votre appareil et le serveur VPN. Il renforce la confidentialité et la sécurité du client VPN et permet d’accéder à un réseau distant du côté du serveur VPN.
 
-=== "OpenVPN"
+Cliquez sur les onglets suivants pour découvrir les fonctions VPN des routeurs GL.iNet.
 
-    Le Velica 7 Mesh Hub, comme les autres routeurs GL.iNet, prend en charge le protocole OpenVPN, qui offre un niveau de sécurité élevé. Pour configurer OpenVPN, suivez ces tutoriels.
+=== "VPN Dashboard"
 
-    * [Comment configurer un client OpenVPN](../../interface_guide/openvpn_client.md)
-    * [Comment configurer un serveur OpenVPN](../../interface_guide/openvpn_server.md)
+    Le VPN Dashboard affiche les détails de la connexion VPN, notamment les règles de routage, le serveur connecté, les statistiques de trafic, l’IP virtuelle du client et le journal de connexion. Il permet aussi de configurer des paramètres avancés comme le Kill Switch VPN, le masquage IP et la MTU. Pour plus d’informations, consultez [VPN Dashboard](../../interface_guide/vpn_dashboard.md).
 
-=== "WireGuard"
+=== "VPN Client Profile"
 
-    Le Velica 7 Mesh Hub, comme les autres routeurs GL.iNet, prend en charge le protocole WireGuard, qui offre des débits élevés et une grande simplicité d’utilisation. Pour configurer WireGuard, suivez ces tutoriels.
+    La page VPN Client Profile simplifie la gestion des connexions du client VPN. Vous pouvez vous connecter à certains services VPN intégrés et télécharger facilement leurs profils de connexion, ou importer manuellement des fichiers de configuration exportés depuis le site d’un autre fournisseur VPN. Pour plus d’informations, consultez [VPN Client Profile](../../interface_guide/vpn_client_profile.md).
 
-    * [Comment configurer un client WireGuard](../../interface_guide/wireguard_client.md)
-    * [Comment configurer un serveur WireGuard](../../interface_guide/wireguard_server.md)
+    - Pour configurer le routeur comme client OpenVPN, consultez [OpenVPN Client](../../interface_guide/openvpn_client.md).
+    - Pour configurer le routeur comme client WireGuard, consultez [WireGuard Client](../../interface_guide/wireguard_client.md).
+
+=== "OpenVPN Server"
+
+    OpenVPN est un protocole VPN open source qui utilise des techniques de réseau privé virtuel pour établir des connexions sécurisées de site à site ou de point à point.
+
+    Velica 7 Mesh Hub et les autres routeurs GL.iNet prennent en charge OpenVPN et peuvent être configurés comme serveurs OpenVPN. Pour plus d’informations, consultez [OpenVPN Server](../../interface_guide/openvpn_server.md).
+
+=== "WireGuard Server"
+
+    WireGuard® est un VPN simple, rapide et moderne qui utilise des techniques cryptographiques de pointe. Il vise à être plus rapide, plus simple, plus léger et plus utile qu’IPSec, sans sa complexité.
+
+    Velica 7 Mesh Hub et les autres routeurs GL.iNet prennent en charge WireGuard et peuvent être configurés comme serveurs WireGuard. Pour plus d’informations, consultez [WireGuard Server](../../interface_guide/wireguard_server.md).
 
 ## Réseau {#network}
 
@@ -353,7 +364,7 @@ Dans le volet gauche du panneau d’administration web, accédez à **SECURITY**
     * Remote Access Control. Configurez et limitez l’accès à l’interface du routeur à partir d’emplacements distants via Internet, améliorant ainsi la sécurité contre les menaces externes.
     * Open Ports on Router. Contrôlez les ports ouverts sur le routeur, limitant ainsi les vulnérabilités potentielles et les accès non autorisés.
 
-    Pour en savoir plus, consultez [Admin Access](../../interface_guide/admin_access.md).
+    Consultez [Admin Access](../../interface_guide/admin_access.md) pour plus de détails.
 
 === "NAT Mode"
 
@@ -421,7 +432,7 @@ Dans le volet gauche du panneau d’administration web, accédez à **SYSTEM**.
     * Firmware Local Upgrade permet de téléverser manuellement un fichier firmware depuis votre ordinateur pour mettre à jour le routeur, ce qui vous laisse le contrôle sur la version et le moment de la mise à jour.
     * DPI Online Upgrade recherche et installe les mises à jour du moteur DPI et de sa base de signatures pour identifier précisément le trafic dans Data Statistics, Content Filter et les autres fonctions utilisant le DPI.
 
-    Pour en savoir plus, consultez [Upgrade](../../interface_guide/upgrade.md).
+    Consultez [Upgrade](../../interface_guide/upgrade.md) pour plus de détails.
 
 ---
 
@@ -446,13 +457,13 @@ Dans le volet gauche du panneau d’administration web, accédez à **SYSTEM**.
     - Screen Always On. Activez ou désactivez cette option pour décider si l’écran tactile reste allumé en continu ou s’éteint après une période d’inactivité.
     - Enable Screen Passcode permet de définir un code d’accès à l’écran tactile pour renforcer la sécurité.
 
-    Pour en savoir plus, consultez [Display Management](../../interface_guide/display_management.md).
+    Consultez [Display Management](../../interface_guide/display_management.md) pour plus de détails.
 
 === "Time Zone"
 
     La page Time Zone permet de définir le fuseau horaire correct pour le routeur, afin que toutes les tâches planifiées, tous les journaux et tous les événements système soient horodatés avec précision selon votre heure locale. Ce paramètre est essentiel pour conserver des enregistrements exacts et pour assurer l’exécution correcte des configurations basées sur le temps.
 
-    Pour en savoir plus, consultez [Time Zone](../../interface_guide/time_zone.md).
+    Consultez [Time Zone](../../interface_guide/time_zone.md) pour plus de détails.
 
 ---
 
@@ -472,7 +483,7 @@ Dans le volet gauche du panneau d’administration web, accédez à **SYSTEM**.
 
     En outre, cette page propose un bouton Export Log, qui permet d’exporter tous les journaux collectés pour analyse par le support technique. Cette fonction est précieuse pour diagnostiquer des problèmes complexes et obtenir une assistance professionnelle.
 
-    Pour en savoir plus, consultez [Log](../../interface_guide/log.md).
+    Consultez [Log](../../interface_guide/log.md) pour plus de détails.
 
 === "Advanced Settings"
 

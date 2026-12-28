@@ -210,7 +210,7 @@ Mudi 7 に Nano-SIM カードを挿入します。eSIM を使用する場合は�
 
     3. インターネットに正常に接続されると、タッチスクリーンの右上にシグナルバーとセルラーステータスが表示されます。Web管理パネルで接続の詳細を確認することもできます。
 
-    詳細な手順については、[Cellularでインターネットに接続する](../../interface_guide/internet_cellular_v4.10.md#network-setup)を参照してください。
+    詳細は、[Cellularでインターネットに接続する](../../interface_guide/internet_cellular_v4.10.md#network-setup)を参照してください。
 
     **注意**:
 
@@ -229,7 +229,7 @@ Mudi 7 に Nano-SIM カードを挿入します。eSIM を使用する場合は�
 
     3. インターネットに正常に接続されると、タッチスクリーンの右上にEthernetポートアイコンが表示されます。Web管理パネルで接続の詳細を確認することもできます。
 
-    詳細な手順については、[Ethernetケーブルでインターネットに接続する](../../interface_guide/internet_ethernet.md)を参照してください。
+    詳細は、[Ethernetケーブルでインターネットに接続する](../../interface_guide/internet_ethernet.md)を参照してください。
 
 ??? note "Repeater"
 
@@ -240,7 +240,7 @@ Mudi 7 に Nano-SIM カードを挿入します。eSIM を使用する場合は�
     3. パスワードを入力し、**Apply**をクリックします。
     4. インターネットに正常に接続されると、タッチスクリーンの右上にWi-Fiアイコンが表示されます。Web管理パネルで接続の詳細を確認することもできます。
 
-    詳細な手順については、[既存のWi-Fiネットワークでインターネットに接続する](../../interface_guide/internet_repeater.md)を参照してください。
+    詳細は、[既存のWi-Fiネットワークでインターネットに接続する](../../interface_guide/internet_repeater.md)を参照してください。
 
 ??? note "Tethering"
 
@@ -254,7 +254,7 @@ Mudi 7 に Nano-SIM カードを挿入します。eSIM を使用する場合は�
 
     4. インターネットに正常に接続されると、タッチスクリーンの右上にチェーンリンクアイコンが表示されます。Web管理パネルで接続の詳細を確認することもできます。
 
-    詳細な手順については、[USBテザリングでインターネットに接続する](../../interface_guide/internet_tethering.md)を参照してください。
+    詳細は、[USBテザリングでインターネットに接続する](../../interface_guide/internet_tethering.md)を参照してください。
 
 ??? note "USB Ethernet"
 
@@ -373,17 +373,13 @@ Mudi 7のWeb管理パネルにログインすると、より多くの設定を�
 
 Web管理パネルの左側で、**INTERNET**に移動します。
 
-インターネットページには、インターネットとWi-Fiの接続状態、接続中の端末数が表示されます。Mudi 7ではEthernet, Repeater, Tethering, Cellular、USB Ethernetを設定できます。セットアップウィザードに従ってインターネット接続を設定することもできます。
-
-設定方法は[インターネットの設定](#4-internet-setup)を参照してください。
+インターネットページには、インターネットとWi-Fiの接続状態、接続中の端末数が表示されます。Mudi 7ではEthernet, Repeater, Tethering, Cellular、USB Ethernetを設定できます。セットアップウィザードに従ってインターネット接続を設定することもできます。詳細は、[インターネットの設定](#4-internet-setup)を参照してください。
 
 ## Wireless {#wireless}
 
 Web管理パネルの左側で、**WIRELESS**に移動します。
 
-Wirelessページでは、Mudi 7のMain Network、Guest Network、IoT Networkを設定できます。Mudi 7は2.4 GHz、5 GHz、6 GHzの帯域に対応しています。利用可能な周波数帯域は、Wi-Fiネットワークによって異なる場合があります。
-
-Wirelessの設定については、[Wireless](../../interface_guide/wireless.md)を参照してください。
+Wirelessページでは、Mudi 7のMain Network、Guest Network、IoT Networkを設定できます。Mudi 7は2.4 GHz、5 GHz、6 GHzの帯域に対応しています。利用可能な周波数帯域は、Wi-Fiネットワークによって異なる場合があります。詳細は、[Wireless](../../interface_guide/wireless.md)を参照してください。
 
 **注意**: Mudi 7 の Wireless 設定には、他の GL.iNet Wi-Fi 7 ルーターと異なる点がいくつかあります。
 
@@ -395,9 +391,7 @@ Wirelessの設定については、[Wireless](../../interface_guide/wireless.md)
 
 Web管理パネルの左側で、**CLIENTS**に移動します。
 
-Clients ページには、接続中のデバイスに関する情報が表示されます。各クライアントについて、名前、IPアドレス、MACアドレス、ダウンロード速度、アップロード速度、合計トラフィックを確認でき、クライアントをブロックしたり、その他の操作を実行したりできます。
-
-Clientsの設定については、[Clients](../../interface_guide/clients.md)を参照してください。
+Clients ページには、接続中のデバイスに関する情報が表示されます。各クライアントについて、名前、IPアドレス、MACアドレス、ダウンロード速度、アップロード速度、合計トラフィックを確認でき、クライアントをブロックしたり、その他の操作を実行したりできます。詳細は、[Clients](../../interface_guide/clients.md)を参照してください。
 
 ## クラウドサービス {#cloud-services}
 
@@ -405,41 +399,42 @@ Web管理パネルの左側で、**CLOUD SERVICES**に移動します。
 
 === "GL.iNet Account"
 
-    GL.iNet Accountでは、デバイスやクラウドサービスを接続して管理できます。1つのGL.iNet AccountでGoodCloudとglinetアプリの両方にシームレスにアクセスでき、安全で快適に利用できます。いつでもどこからでも、より便利にネットワークを管理できます。
-
-    GL.iNet Accountの設定については、[GL.iNet Account](../../interface_guide/glinet_account.md)を参照してください。
+    GL.iNet Accountでは、デバイスやクラウドサービスを接続して管理できます。1つのGL.iNet AccountでGoodCloudとglinetアプリの両方にシームレスにアクセスでき、安全で快適に利用できます。いつでもどこからでも、より便利にネットワークを管理できます。詳細は、[GL.iNet Account](../../interface_guide/glinet_account.md)を参照してください。
 
 === "GoodCloud"
 
-    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"}クラウド管理サービスは、GL.iNetルーターへ簡単にリモートアクセスして管理する方法を提供します。
-    
-    GoodCloudの設定については、[GoodCloud](../../interface_guide/cloud.md)を参照してください。
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"}クラウド管理サービスは、GL.iNetルーターへ簡単にリモートアクセスして管理する方法を提供します。詳細は、[GoodCloud](../../interface_guide/cloud.md)を参照してください。
 
 === "GoodPAS"
 
-    GoodPASは、シームレスなリモートアクセスとデバイス管理のための高度なネットワーク機能です。GL.iNetルーター向けに開発されており、トラフィック難読化を内蔵したAmneziaWGプロトコルを使用して、安全で安定した接続を提供します。GoodPASを使用すると、自宅のネットワークにリモートアクセスできます。自宅のルーターをGoodPASの出口ノードとして使用する場合、GoodPAS経由のインターネットトラフィックには、そのルーターのWANパブリックIPアドレスが使用されます。
-
-    設定方法は、[GoodPAS](../../interface_guide/goodpas.md)を参照してください。
+    GoodPASは、シームレスなリモートアクセスとデバイス管理のためのネットワーク機能です。トラフィック難読化機能を備えたAmneziaWGプロトコルを使用し、VPN接続が検出・傍受される可能性を低減します。GoodPASでは、Main Nodeと1つ以上のClient Nodeの間に安全な接続を確立できます。Mudi 7はClient NodeとしてMain Nodeに接続できます。ホームネットワークにMain Nodeを設定すると、Mudi 7に接続されたデバイスからホームネットワークにリモートアクセスし、そのホームネットワーク経由でインターネットトラフィックを送信できます。詳細は、[GoodPAS](../../interface_guide/goodpas.md)を参照してください。
 
 ## VPN {#vpn}
 
 Web管理パネルの左側で、**VPN**に移動します。
 
-VPN（仮想プライベートネットワーク）は、デバイスとVPNサーバー間の安全で暗号化されたトラフィックを作成します。VPNクライアントとしてプライバシーとセキュリティの追加レイヤーを提供し、VPNサーバーとしてリモートネットワークにアクセスできます。Mudi 7はOpenVPNとWireGuardをサポートしています。
+VPN（仮想プライベートネットワーク）は、デバイスとVPNサーバーの間に、安全で暗号化されたトラフィックトンネルを作成します。VPNクライアントのプライバシーとセキュリティを強化し、VPNサーバー側のリモートネットワークへのアクセスを可能にします。
 
-=== "OpenVPN"
-    
-    Mudi 7（およびその他の GL.iNet ルーター）は、高いセキュリティを提供する OpenVPN プロトコルをサポートしています。OpenVPN を設定するには、以下のチュートリアルを参照してください。
+以下のタブをクリックすると、GL.iNetルーターのVPN機能を確認できます。
 
-    * [OpenVPNクライアントの設定方法](../../interface_guide/openvpn_client.md)
-    * [OpenVPNサーバーの設定方法](../../interface_guide/openvpn_server.md)
+=== "VPN Dashboard"
 
-=== "WireGuard"
-    
-    Mudi 7（およびその他の GL.iNet ルーター）は、高速で使いやすい WireGuard プロトコルをサポートしています。WireGuard を設定するには、以下のチュートリアルを参照してください。
+    VPN Dashboardには、ルーティングルール、接続中のサーバー、トラフィック統計、クライアント仮想IP、接続ログなどのVPN接続の詳細が表示されます。また、VPNキルスイッチ、IPマスカレーディング、MTUなどの詳細設定も行えます。詳細は、[VPN Dashboard](../../interface_guide/vpn_dashboard.md)を参照してください。
 
-    * [WireGuardクライアントの設定方法](../../interface_guide/wireguard_client.md)
-    * [WireGuardサーバーの設定方法](../../interface_guide/wireguard_server.md)
+=== "VPN Client Profile"
+
+    VPN Client Profileページでは、VPNクライアント接続をより簡単に管理できます。統合されている一部のVPNサービスにログインして接続プロファイルをダウンロードしたり、他のVPNプロバイダーのWebサイトからエクスポートした設定ファイルを手動でアップロードしたりできます。詳細は、[VPN Client Profile](../../interface_guide/vpn_client_profile.md)を参照してください。
+
+    - ルーターをOpenVPNクライアントとして設定するには、[OpenVPN Client](../../interface_guide/openvpn_client.md)を参照してください。
+    - ルーターをWireGuardクライアントとして設定するには、[WireGuard Client](../../interface_guide/wireguard_client.md)を参照してください。
+
+=== "OpenVPN Server"
+
+    OpenVPNは、仮想プライベートネットワークの技術を使用して、安全なサイトツーサイト接続またはポイントツーポイント接続を確立するオープンソースのVPNプロトコルです。ルーターをOpenVPNサーバーとして設定できます。詳細は、[OpenVPN Server](../../interface_guide/openvpn_server.md)を参照してください。
+
+=== "WireGuard Server"
+
+    WireGuard®は、最新の暗号技術を利用する、シンプルで高速な現代的なVPNです。IPSecより高速で、シンプルかつ軽量で、使いやすく、複雑さを回避することを目指しています。ルーターをWireGuardサーバーとして設定できます。詳細は、[WireGuard Server](../../interface_guide/wireguard_server.md)を参照してください。
 
 ## ネットワーク {#network}
 
@@ -447,68 +442,47 @@ Web管理パネルの左側で、**NETWORK**に移動します。
 
 === "Multi-WAN"
 
-    Multi-WANは、ルーターに複数のインターネット接続（Ethernet、Repeater、Tethering、Cellular、USB Ethernetなど）を同時に設定できるネットワーク機能です。現在のインターネット接続に障害が発生すると、ルーターは自動的に別のインターネット接続に切り替えます。これにより、スムーズで途切れないインターネットアクセスが確保されます。
-
-    Multi-WANの設定については、[Multi-WAN](../../interface_guide/multi-wan.md)を参照してください。
+    Multi-WANは、ルーターに複数のインターネット接続（Ethernet、Repeater、Tethering、Cellular、USB Ethernetなど）を同時に設定できるネットワーク機能です。現在のインターネット接続に障害が発生すると、ルーターは自動的に別のインターネット接続に切り替えます。これにより、スムーズで途切れないインターネットアクセスが確保されます。詳細は、[Multi-WAN](../../interface_guide/multi-wan.md)を参照してください。
 
 === "Subnet"
 
-    このページでは、**Main Network**、**Guest Network**、**IoT Network**、カスタムの**VLAN Networks**を一元的に設定・管理できます。複数のサブネットを作成・管理して、異なる種類のデバイスやトラフィックを分離できます。
-
-    設定方法については、[Subnet](../../interface_guide/subnet.md)を参照してください。
+    このページでは、**Main Network**、**Guest Network**、**IoT Network**、カスタムの**VLAN Networks**を一元的に設定・管理できます。複数のサブネットを作成・管理して、異なる種類のデバイスやトラフィックを分離できます。詳細は、[Subnet](../../interface_guide/subnet.md)を参照してください。
 
 === "Ethernet Port"
 
     Ethernet Portページでは、Ethernetポートの役割（WAN/LANとして使用）の設定、WANインターフェースのMACモードとMACアドレスの切り替え、ネゴシエート速度の表示を行えます。
 
-    Mudi 7には単一のEthernetポートが備わっており、デフォルトでLANです。必要に応じて、タッチスクリーンまたはWeb管理パネルでWANポートに切り替えられます。
+    Mudi 7には単一のEthernetポートが備わっており、デフォルトでLANです。必要に応じて、タッチスクリーンまたはWeb管理パネルでWANポートに切り替えられます。詳細は、[Ethernet Port](../../interface_guide/ethernet_port_v4.10.md)を参照してください。
 
-    Ethernet Portの設定については、[Ethernet Port](../../interface_guide/ethernet_port_v4.10.md)を参照してください。
-
----
+<br>
 
 === "DNS"
 
-    DNSページでは、カスタムDNSサーバーの設定、DNSリバインディング攻撃対策の有効化、すべてのクライアントのDNS設定の上書き、およびカスタムDNSによるVPN DNSの上書きの許可を設定できます。上流デバイスから自動的に取得したDNSサーバーを使用するか、カスタムDNSサーバーを手動で指定できます。
-
-    DNSの設定については、[DNS](../../interface_guide/dns.md)を参照してください。
+    DNSページでは、カスタムDNSサーバーの設定、DNSリバインディング攻撃対策の有効化、すべてのクライアントのDNS設定の上書き、およびカスタムDNSによるVPN DNSの上書きの許可を設定できます。上流デバイスから自動的に取得したDNSサーバーを使用するか、カスタムDNSサーバーを手動で指定できます。詳細は、[DNS](../../interface_guide/dns.md)を参照してください。
 
 === "IPv6"
 
-    IPv6（Internet Protocol version 6）は、IPv4 を置き換えるために設計された最新のインターネットプロトコルです。ほぼ無制限の固有IPアドレスを提供する広大なアドレス空間を備え、インターネット接続デバイスの増加に対応するうえで不可欠です。
-    
-    IPV6の設定については、[IPV6](../../interface_guide/ipv6.md)を参照してください。
+    IPv6（Internet Protocol version 6）は、IPv4 を置き換えるために設計された最新のインターネットプロトコルです。ほぼ無制限の固有IPアドレスを提供する広大なアドレス空間を備え、インターネット接続デバイスの増加に対応するうえで不可欠です。詳細は、[IPV6](../../interface_guide/ipv6.md)を参照してください。
 
 === "IGMP Snooping"
 
-    IGMPスヌーピングは、イーサネットスイッチでマルチキャストトラフィックを管理および制御するために使用されるネットワーク最適化技術です。
-    
-    IGMPスヌーピングの設定については、[IGMP Snooping](../../interface_guide/igmp_snooping.md)を参照してください。
+    IGMPスヌーピングは、イーサネットスイッチでマルチキャストトラフィックを管理および制御するために使用されるネットワーク最適化技術です。詳細は、[IGMP Snooping](../../interface_guide/igmp_snooping.md)を参照してください。
 
----
+<br>
 
 === "Network Mode"
 
-    ネットワークモードは、デバイスがネットワークへ接続し、他のデバイスと通信する方法を決定する構成です。
-    
-    ネットワークモードの設定については、[Network Mode](../../interface_guide/network_mode.md)を参照してください。
+    ネットワークモードは、デバイスがネットワークへ接続し、他のデバイスと通信する方法を決定する構成です。詳細は、[Network Mode](../../interface_guide/network_mode.md)を参照してください。
 
     **注意**: Mudi 7はRouter、Access Point、Extenderモードをサポートします。WDSモードはサポートされていません。
 
 === "Drop-in gateway"
 
-    ドロップインゲートウェイは、AdGuard Home、暗号化DNS、VPNクライアントを含むメインルーターの機能を拡張します。
-    
-    ドロップインゲートウェイの設定については、以下のリンクを参照してください：
-    
-    - [Drop-in Gateway](../../interface_guide/drop-in_gateway.md)
-    - [ドロップインゲートウェイの設定方法](../../tutorials/how_to_set_up_drop_in_gateway.md)
+    ドロップインゲートウェイは、AdGuard Home、暗号化DNS、VPNクライアントを含むメインルーターの機能を拡張します。詳細は、[Drop-in Gateway](../../interface_guide/drop-in_gateway.md)を参照してください。
 
 === "Network Acceleration"
 
-    ネットワークアクセラレーションは、CPU負荷を削減し、トラフィックパケットの転送を高速化できます。
-    
-    ネットワークアクセラレーションの設定については、[Network Acceleration](../../interface_guide/network_acceleration.md)を参照してください。
+    ネットワークアクセラレーションは、CPU負荷を削減し、トラフィックパケットの転送を高速化できます。詳細は、[Network Acceleration](../../interface_guide/network_acceleration.md)を参照してください。
 
 ## フロー制御 {#flow-control}
 
@@ -518,41 +492,29 @@ Web管理パネルの左側で、**FLOW CONTROL**に移動します。
 
     DPI（Deep Packet Inspection）は、インテリジェントなネットワーク管理の中核となる機能です。送信元または宛先アドレスのみを識別する従来のルーターの制約を超え、パケットのペイロードを詳細に分析します。シグネチャライブラリとの照合により、ユーザーが利用するアプリケーションやWebサイトを正確に識別し、きめ細かなトラフィックの分類と制御を実現します。
     
-    GL.iNetのDPI機能は[Netify](https://www.netify.ai/){target="_blank"}と統合され、効率的に導入できる軽量な組み込みプラグインを使用しています。Netifyのオンライン更新対応シグネチャデータベースにより、信頼性の高い管理と、より正確で効率的なネットワーク制御が可能になります。
-
-    詳細は[DPI Engine](../../interface_guide/dpi_engine.md)を参照してください。
+    GL.iNetのDPI機能は[Netify](https://www.netify.ai/){target="_blank"}と統合され、効率的に導入できる軽量な組み込みプラグインを使用しています。Netifyのオンライン更新対応シグネチャデータベースにより、信頼性の高い管理と、より正確で効率的なネットワーク制御が可能になります。詳細は、[DPI Engine](../../interface_guide/dpi_engine.md)を参照してください。
 
 === "Data Statistics"
 
-    Data Statisticsは、アプリケーション別にネットワーク使用量を分類して可視化するインテリジェントなトラフィック分析ダッシュボードです。リアルタイムと過去のトラフィックを監視し、ネットワークの状態を把握して管理できます。
-
-    詳細は[Data Statistics](../../interface_guide/data_statistics.md)を参照してください。
+    Data Statisticsは、アプリケーション別にネットワーク使用量を分類して可視化するインテリジェントなトラフィック分析ダッシュボードです。リアルタイムと過去のトラフィックを監視し、ネットワークの状態を把握して管理できます。詳細は、[Data Statistics](../../interface_guide/data_statistics.md)を参照してください。
 
 === "Content Filter"
 
-    Content Filterは、DPIベースの分類を利用したオンライン保護機能です。有害または悪意のあるWebサイトを自動的にブロックし、ネットワークを安全に保ちます。
+    Content Filterは、DPIベースの分類を利用したオンライン保護機能です。有害または悪意のあるWebサイトを自動的にブロックし、ネットワークを安全に保ちます。詳細は、[Content Filter](../../interface_guide/content_filter.md)を参照してください。
 
-    詳細は[Content Filter](../../interface_guide/content_filter.md)を参照してください。
-
----
+<br>
 
 === "QoS"
 
-    QoS（Quality of Service）は、ネットワークの混雑時にビデオ通話やゲームなどの重要な通信を優先し、帯域幅の割り当てを最適化します。これにより、遅延を軽減してネットワーク全体の性能を向上させます。この機能はローカルクライアントのトラフィックとVPNクライアントのトンネルトラフィックに適用されますが、ルーターがVPNサーバーとして受信するトラフィックには適用されません。
-
-    詳細は[QoS](../../interface_guide/qos.md)を参照してください。
+    QoS（Quality of Service）は、ネットワークの混雑時にビデオ通話やゲームなどの重要な通信を優先し、帯域幅の割り当てを最適化します。これにより、遅延を軽減してネットワーク全体の性能を向上させます。この機能はローカルクライアントのトラフィックとVPNクライアントのトンネルトラフィックに適用されますが、ルーターがVPNサーバーとして受信するトラフィックには適用されません。詳細は、[QoS](../../interface_guide/qos.md)を参照してください。
 
 === "SQM"
 
-    SQM（Smart Queue Management）は、ルーターのネットワークトラフィックをインテリジェントに管理して遅延と「バッファブロート」を抑え、ゲームや音声通話をより滑らかにします。
-
-    詳細は[SQM](../../interface_guide/sqm.md)を参照してください。
+    SQM（Smart Queue Management）は、ルーターのネットワークトラフィックをインテリジェントに管理して遅延と「バッファブロート」を抑え、ゲームや音声通話をより滑らかにします。詳細は、[SQM](../../interface_guide/sqm.md)を参照してください。
 
 === "Parental Control"
 
-    Parental Controlでは、柔軟なスケジュール設定とコンテンツ制限により、お子様のオンライン活動を管理できます。不適切なアプリやWebサイトをワンクリックでブロックしたり、必要に応じてドメインを手動で入力したりできます。
-
-    ペアレンタルコントロールの設定については、[Parental Control](../../interface_guide/parental_control_v4.9.md)を参照してください。
+    Parental Controlでは、柔軟なスケジュール設定とコンテンツ制限により、お子様のオンライン活動を管理できます。不適切なアプリやWebサイトをワンクリックでブロックしたり、必要に応じてドメインを手動で入力したりできます。詳細は、[Parental Control](../../interface_guide/parental_control_v4.9.md)を参照してください。
 
 ## セキュリティ {#security}
 
@@ -560,15 +522,11 @@ Web管理パネルの左側で、**SECURITY**に移動します。
 
 === "Port Forwarding"
 
-    ポートフォワーディングにより、リモートサーバーとインターネット上のデバイスがプライベートネットワーク上のデバイスにアクセスできます。
-    
-    ポートフォワーディングの設定については、[Port Forwarding](../../interface_guide/port_forwarding.md)を参照してください。
+    ポートフォワーディングにより、リモートサーバーとインターネット上のデバイスがプライベートネットワーク上のデバイスにアクセスできます。詳細は、[Port Forwarding](../../interface_guide/port_forwarding.md)を参照してください。
 
 === "ACL"
 
-    ACL（Access Control List）では、接続プロトコル、デバイスアドレス、ポートに基づくルールを作成し、ネットワークトラフィックを管理できます。ネットワークアクセスを許可するかブロックするかを制御します。複数のACLルールが競合する場合は、優先度の高いルールが適用されます。
-
-    詳細は[ACL](../../interface_guide/acl.md)を参照してください。
+    ACL（Access Control List）では、接続プロトコル、デバイスアドレス、ポートに基づくルールを作成し、ネットワークトラフィックを管理できます。ネットワークアクセスを許可するかブロックするかを制御します。複数のACLルールが競合する場合は、優先度の高いルールが適用されます。詳細は、[ACL](../../interface_guide/acl.md)を参照してください。
 
 === "Admin Access"
 
@@ -578,13 +536,11 @@ Web管理パネルの左側で、**SECURITY**に移動します。
     * リモートアクセス制御：インターネット経由のリモートの場所からルーターのインターフェースへのアクセスを構成および制限し、外部脅威に対するセキュリティを強化します。
     * ルーターで開いているポート：ルーター上で開いているポートを制御し、潜在的な脆弱性と不正アクセスを制限します。
 
-    詳細は[Admin Access](../../interface_guide/admin_access.md)を参照してください。
+    詳細は、[Admin Access](../../interface_guide/admin_access.md)を参照してください。
 
 === "NAT Mode"
 
-    NAT Modeページでは、Full Cone NATとSIP ALG機能を有効または無効にできます。
-
-    NAT設定については、[NAT Mode](../../interface_guide/nat_settings.md)を参照してください。
+    NAT Modeページでは、Full Cone NATとSIP ALG機能を有効または無効にできます。詳細は、[NAT Mode](../../interface_guide/nat_settings.md)を参照してください。
 
 ## アプリケーション {#applications}
 
@@ -592,47 +548,33 @@ Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
 === "Plug-ins"
 
-    プラグインは、既存のコンピュータープログラムに特定の機能を追加するソフトウェアコンポーネントであり、カスタマイズと機能拡張を可能にします。
-    
-    プラグインの設定については、[Plug-ins](../../interface_guide/plugins.md)を参照してください。
+    プラグインは、既存のコンピュータープログラムに特定の機能を追加するソフトウェアコンポーネントであり、カスタマイズと機能拡張を可能にします。詳細は、[Plug-ins](../../interface_guide/plugins.md)を参照してください。
 
 === "Dynamic DNS"
 
-    Dynamic DNS（DDNS）は、ドメインに関連付けられたIPアドレスをリアルタイムで自動的に検出およびアップデートします。ドメイン名をルーターの動的なパブリックIPアドレスに対応付けるため、固定IPアドレスがなくてもネットワークにリモートアクセスできます。
-    
-    Dynamic DNSの設定については、[Dynamic DNS](../../interface_guide/ddns.md)を参照してください。
+    Dynamic DNS（DDNS）は、ドメインに関連付けられたIPアドレスをリアルタイムで自動的に検出およびアップデートします。ドメイン名をルーターの動的なパブリックIPアドレスに対応付けるため、固定IPアドレスがなくてもネットワークにリモートアクセスできます。詳細は、[Dynamic DNS](../../interface_guide/ddns.md)を参照してください。
 
 === "Network Storage"
 
-    ネットワークストレージとは、複数のユーザーとデバイスがネットワーク上でファイルにアクセスして共有できる集中型データストレージソリューションを指します。
-    
-    ネットワークストレージの設定については、[Network Storage](../../interface_guide/network_storage.md)を参照してください。
+    ネットワークストレージとは、複数のユーザーとデバイスがネットワーク上でファイルにアクセスして共有できる集中型データストレージソリューションを指します。詳細は、[Network Storage](../../interface_guide/network_storage.md)を参照してください。
 
----
+<br>
 
 === "AdGuard Home"
 
-    AdGuard Homeは、ネットワーク全体の広告およびトラッカーブロッキングソリューションであり、家庭内ネットワークに接続されたすべてのデバイスで不要なコンテンツをフィルタリングするDNSサーバーとして機能します。
-    
-    AdGuard Homeの設定については、[AdGuard Home](../../interface_guide/adguardhome.md)を参照してください。
+    AdGuard Homeは、ネットワーク全体の広告およびトラッカーブロッキングソリューションであり、家庭内ネットワークに接続されたすべてのデバイスで不要なコンテンツをフィルタリングするDNSサーバーとして機能します。詳細は、[AdGuard Home](../../interface_guide/adguardhome.md)を参照してください。
 
 === "Tailscale"
 
-    Tailscaleは、どこからでもデバイスやアプリケーションにアクセスできるVPNサービスです。
-    
-    Tailscaleの設定については、[Tailscale](../../interface_guide/tailscale.md)を参照してください。
+    Tailscaleは、どこからでもデバイスやアプリケーションにアクセスできるVPNサービスです。詳細は、[Tailscale](../../interface_guide/tailscale.md)を参照してください。
 
 === "ZeroTier"
 
-    ZeroTierは、ソフトウェア定義ネットワーキングソリューションであり、インターネット上で安全に仮想ネットワークを作成し、デバイスが同一のローカルネットワーク上にあるかのように接続できます。
-    
-    ZeroTierの設定については、[ZeroTier](../../interface_guide/zerotier.md)を参照してください。
+    ZeroTierは、ソフトウェア定義ネットワーキングソリューションであり、インターネット上で安全に仮想ネットワークを作成し、デバイスが同一のローカルネットワーク上にあるかのように接続できます。詳細は、[ZeroTier](../../interface_guide/zerotier.md)を参照してください。
 
 === "Tor"
 
-    TorはThe Onion Routerの略で、インターネット上で匿名通信を可能にするプライバシー重視のネットワークです。インターネットトラフィックを複数のボランティア運営サーバー（ノード）経由でルーティングし、ユーザーの場所や利用状況を分かりにくくすることで、オンライン活動の追跡を困難にします。
-    
-    Torの設定については、[Tor](../../interface_guide/tor.md)を参照してください。
+    TorはThe Onion Routerの略で、インターネット上で匿名通信を可能にするプライバシー重視のネットワークです。インターネットトラフィックを複数のボランティア運営サーバー（ノード）経由でルーティングし、ユーザーの場所や利用状況を分かりにくくすることで、オンライン活動の追跡を困難にします。詳細は、[Tor](../../interface_guide/tor.md)を参照してください。
 
 ## システム {#system}
 
@@ -649,19 +591,17 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * デバイス情報：ルーターのシステムに関する詳細情報（稼働時間、ホスト名、モデル、アーキテクチャ、OpenWrtバージョン、カーネルバージョン、デバイスID、デバイスMAC、デバイスS/N）にアクセスします。
     * 外部ストレージ：ルーターに接続されたUSBドライブやTFカードなどの外部ストレージデバイスの状態を確認します。
     
-    これらの機能は、ルーターの操作を効果的に管理および監視するのに役立つ重要な洞察とコントロールを提供します。
-
-    詳細な手順については、[Overview](../../interface_guide/system_overview.md)を参照してください。
+    これらの機能は、ルーターの操作を効果的に管理および監視するのに役立つ重要な洞察とコントロールを提供します。詳細は、[Overview](../../interface_guide/system_overview.md)を参照してください。
 
 === "Admin Password"
 
-    Admin Passwordページでは、ルーターの管理インターフェースのパスワードを設定または変更できます。
-
-    管理者パスワードは、次の要件を満たす必要があります。
+    Admin Passwordページでは、ルーターの管理インターフェースのパスワードを設定または変更できます。管理者パスワードは、次の要件を満たす必要があります。
 
     * 10文字以上63文字以下。
     * 文字（大文字小文字を区別）、数字、記号`` ! @ # $ % ^ & * ( ) _ + - = , . > < | ? / \ [ ] { } : ; " ' ` ~ ``を使用できます。
     * 大文字、小文字、数字、記号のうち少なくとも2種類が必要です。
+
+    詳細は、[Admin Password](../../interface_guide/admin_password.md)を参照してください。
 
 === "Upgrade"
 
@@ -670,17 +610,13 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * ファームウェアオンラインアップグレード：メーカーのサーバーで最新のファームウェアバージョンを自動的に確認します。オンラインで利用できる場合はインストールできます。
     * ファームウェアローカルアップグレード：コンピューターからファームウェアファイルをアップロードしてルーターをアップデートし、アップグレードバージョンとタイミングを制御できます。
 
-    これらのオプションにより、最新の改善や修正を適用した状態にルーターを保てます。
+    これらのオプションにより、最新の改善や修正を適用した状態にルーターを保てます。詳細は、[Upgrade](../../interface_guide/upgrade.md)を参照してください。
 
-    詳細な手順については、[Upgrade](../../interface_guide/upgrade.md)を参照してください。
-
----
+<br>
 
 === "Scheduled Tasks"
 
-    Scheduled Tasksページでは、ルーターを指定した間隔で自動的に再起動するように設定でき、最適なパフォーマンスと安定性の維持に役立ちます。
-
-    詳細な手順については、[Scheduled Tasks](../../interface_guide/scheduled_tasks.md)を参照してください。
+    Scheduled Tasksページでは、ルーターを指定した間隔で自動的に再起動するように設定でき、最適なパフォーマンスと安定性の維持に役立ちます。詳細は、[Scheduled Tasks](../../interface_guide/scheduled_tasks.md)を参照してください。
 
     **注意**: Mudi 7はLED表示スケジュールとWi-Fiステータススケジュールをサポートしていません。
 
@@ -694,27 +630,21 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     - 自動ロック：アクティビティがない場合にスクリーンが自動的にロックされるまでの遅延時間を設定します。範囲は15秒から5分です。
     - パスコード：セキュリティのレイヤーを追加するために、タッチスクリーンにパスコードを設定します。
 
-    詳細な手順については、[Display Management](../../interface_guide/display_management.md)を参照してください。
+    詳細は、[Display Management](../../interface_guide/display_management.md)を参照してください。
 
 === "USB & Power"
 
-    USB & Powerページでは、USBプロトコル、給電方向、アイドルタイムアウト、スタンバイ動作など、ルーターのUSB関連設定と電源管理を設定できます。
+    USB & Powerページでは、USBプロトコル、給電方向、アイドルタイムアウト、スタンバイ動作など、ルーターのUSB関連設定と電源管理を設定できます。詳細は、[USB & Power](../../interface_guide/usb_power.md)を参照してください。
 
-    詳細な手順については、[USB & Power](../../interface_guide/usb_power.md)を参照してください。
-
----
+<br>
 
 === "Time Zone"
 
-    Time Zoneページでは、ルーターに正しいタイムゾーンを設定し、すべてのスケジュールタスク、ログ、システムイベントが現地時間に基づいて正確に記録されるようにします。この設定は、正確な記録の維持と、時間ベースの構成の適切な実行に不可欠です。
-
-    詳細な手順については、[Time Zone](../../interface_guide/time_zone.md)を参照してください。
+    Time Zoneページでは、ルーターに正しいタイムゾーンを設定し、すべてのスケジュールタスク、ログ、システムイベントが現地時間に基づいて正確に記録されるようにします。この設定は、正確な記録の維持と、時間ベースの構成の適切な実行に不可欠です。詳細は、[Time Zone](../../interface_guide/time_zone.md)を参照してください。
 
 === "Reset Firmware"
 
-    Reset Firmwareページでは、ルーターの現在のファームウェアバージョンをデフォルト設定にリセットし、すべてのカスタム設定を消去できます。この処理により、ルーターは現在インストールされているファームウェアバージョンのデフォルト設定に戻ります。継続的な問題のトラブルシューティングや、現在のファームウェアのデフォルト設定からやり直す場合に便利です。
-
-    詳細な手順については、[Reset Firmware](../../interface_guide/reset_firmware.md)を参照してください。
+    Reset Firmwareページでは、ルーターの現在のファームウェアバージョンをデフォルト設定にリセットし、すべてのカスタム設定を消去できます。この処理により、ルーターは現在インストールされているファームウェアバージョンのデフォルト設定に戻ります。継続的な問題のトラブルシューティングや、現在のファームウェアのデフォルト設定からやり直す場合に便利です。詳細は、[Reset Firmware](../../interface_guide/reset_firmware.md)を参照してください。
 
 === "Log"
 
@@ -726,15 +656,11 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * クラウドログ：ルーターに統合されたGoodCloudサービスに関連するインタラクションとアクティビティのログ。
     * Nginxログ：ルーターで使用されている場合は、Nginx Webサーバーからのログ。Webトラフィックとサーバー操作の詳細。
     
-    さらに、このページにはExport Logボタンがあり、収集されたすべてのログをテクニカルサポート分析用にエクスポートできます。この機能は、複雑な問題の診断や専門的な支援を受ける際に役立ちます。
-
-    詳細な手順については、[Log](../../interface_guide/log.md)を参照してください。
+    さらに、このページにはExport Logボタンがあり、収集されたすべてのログをテクニカルサポート分析用にエクスポートできます。この機能は、複雑な問題の診断や専門的な支援を受ける際に役立ちます。詳細は、[Log](../../interface_guide/log.md)を参照してください。
 
 === "Advanced Settings"
 
-    Advanced Settings ページでは、OpenWrt LuCI インターフェースを通じて高度な設定オプションにアクセスできます。経験豊富なユーザーは、基本インターフェースの範囲を超えてルーターの設定や機能を細かく調整できます。詳細なネットワーク設定、ファイアウォール設定、その他の高度なシステムカスタマイズが含まれます。
-
-    詳細な手順については、[Advanced Settings](../../interface_guide/advanced_settings.md)を参照してください。
+    Advanced Settings ページでは、OpenWrt LuCI インターフェースを通じて高度な設定オプションにアクセスできます。経験豊富なユーザーは、基本インターフェースの範囲を超えてルーターの設定や機能を細かく調整できます。詳細なネットワーク設定、ファイアウォール設定、その他の高度なシステムカスタマイズが含まれます。詳細は、[Advanced Settings](../../interface_guide/advanced_settings.md)を参照してください。
 
 ## バッテリーの安全性 {#battery-safety}
 

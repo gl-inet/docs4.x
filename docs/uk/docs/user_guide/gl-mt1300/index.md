@@ -16,10 +16,9 @@ Beryl (GL-MT1300) — продуктивний компактний маршру
 - 1 x Beryl (GL-MT1300)
 - 1 x кабель Ethernet
 - 1 x картка подяки
-- 1 x гарантійна картка
 - 1 x адаптер живлення (вибраний тип вилки)
 
-![Комплект постачання gl-mt1300](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-mt1300/first_time_setup/mt1300_unboxing.jpg){class="glboxshadow"}
+![Комплект постачання gl-mt1300](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-mt1300/first_time_setup/mt1300_unboxing.png){class="glboxshadow"}
 
 Перегляньте [відео розпакування](../../video_library/unboxing_first_set_up.md#gl-mt1300-beryl) Beryl.
 

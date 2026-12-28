@@ -379,11 +379,11 @@ Strona Internet pokazuje stan połączenia internetowego i sieci Wi-Fi oraz licz
 
 Po lewej stronie panelu administracyjnego przejdź do **WIRELESS**.
 
-Strona Wireless umożliwia konfigurację sieci Main Network, Guest Network i IoT Network routera Mudi 7. Mudi 7 obsługuje pasma 2.4 GHz, 5 GHz i 6 GHz; pasma dostępne dla poszczególnych sieci Wi-Fi mogą się różnić. Więcej informacji znajdziesz w artykule [Wireless](../../interface_guide/wireless.md).
+Strona Wireless umożliwia konfigurację sieci Main Network i Guest Network routera Mudi 7, w tym ustawień pasm 2.4 GHz, 5 GHz i 6 GHz. Więcej informacji znajdziesz w artykule [Wireless](../../interface_guide/wireless.md).
 
 **Uwaga**: Ustawienia sieci bezprzewodowej w Mudi 7 różnią się nieco od ustawień innych routerów GL.iNet Wi-Fi 7.
 
-1. Ze względu na ograniczenia sprzętowe chipsetu Wi-Fi 5 GHz i 6 GHz nie mogą być włączone jednocześnie. Sieć IoT Network nie obsługuje pasma 6 GHz.
+1. Ze względu na ograniczenia sprzętowe chipsetu Wi-Fi 5 GHz i 6 GHz nie mogą być włączone jednocześnie.
 2. Gdy Repeater jest włączony, Guest Network zostanie automatycznie wyłączona.
 3. Zgodnie z przepisami podczas korzystania z Wi-Fi na zewnątrz należy przełączyć je w tryb Outdoor. Może to zmniejszyć zasięg sygnału. Ustawienie Usage Environment (Indoor lub Outdoor) możesz zmienić u góry strony Wireless.
 
@@ -446,7 +446,7 @@ Po lewej stronie panelu administracyjnego przejdź do **NETWORK**.
 
 === "Subnet"
 
-    Ta strona umożliwia centralną konfigurację i zarządzanie sieciami **Main Network**, **Guest Network**, **IoT Network** oraz niestandardowymi **VLAN Networks**. Możesz tworzyć wiele podsieci i zarządzać nimi, aby izolować różne typy urządzeń lub ruchu. Więcej informacji znajdziesz w artykule [Subnet](../../interface_guide/subnet.md).
+    Strona Subnet umożliwia centralną konfigurację sieci Main Network i Guest Network oraz zarządzanie nimi. Więcej informacji znajdziesz w artykule [Subnet](../../interface_guide/subnet.md).
 
 === "Ethernet Port"
 

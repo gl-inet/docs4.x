@@ -1,6 +1,6 @@
 # IoT Network {#iot-network}
 
-**Note**: The IoT Network feature was introduced in firmware v4.9.
+**Obs!** Funktionen IoT Network introducerades i firmware v4.9.
 
 ---
 
@@ -8,9 +8,9 @@
 
 På sidan kan du skapa ett särskilt Wi-Fi-nätverk för IoT-enheter. Det är isolerat från det primära nätverket och ger bättre kompatibilitet och säkerhet.
 
-**Obs!** Vissa modeller, till exempel GL-MT5000 och GL-MT2500/GL-MT2500A, saknar Wi-Fi-funktion. Inställningarna för IoT Network är därför inte tillgängliga i deras webbadministrationspanel.
+**Obs!** Vissa modeller, till exempel GL-MT5000 och GL-MT2500/GL-MT2500A, saknar Wi-Fi-funktion. Inställningarna för IoT Network är därför inte tillgängliga i deras webbadministrationspanel. GL-E5800 stöder inte heller IoT Network.
 
-It includes two sections: Basic Settings and DHCP Server Settings.
+Sidan innehåller två avsnitt: grundinställningar och DHCP-serverinställningar.
 
 ## Basic Settings {#basic-settings}
 
@@ -42,7 +42,7 @@ Du kan ange ett subnät inom de privata IPv4-adressintervallen `192.168.0.0/16`,
 
 ## DHCP Server {#dhcp-server}
 
-If IoT Network is enabled, its DHCP server will be enabled accordingly.
+När IoT Network är aktiverat aktiveras även dess DHCP-server.
 
 DHCP-servern tilldelar automatiskt IP-adresser och andra kommunikationsparametrar till varje klientenhet som är ansluten till IoT Network. Om DHCP-servern är inaktiverad måste du konfigurera klientenheternas nätverksinställningar manuellt. Klicka [här](../tutorials/manually_configure_static_ip.md) för att läsa om manuell konfiguration av en statisk IP-adress.
 
@@ -50,7 +50,7 @@ Du kan ändra den första och sista IP-adressen efter behov, till exempel om nä
 
 ![iot network 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/iot_network/iot2.png){class="glboxshadow"}
 
-Click **Advanced** for further configuration as needed.
+Klicka på **Advanced** för ytterligare konfiguration vid behov.
 
 ![iot network 3](https://static.gl-inet.com/docs/router/en/4/interface_guide/iot_network/iot3.png){class="glboxshadow"}
 

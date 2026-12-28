@@ -379,11 +379,11 @@ Sidan Internet visar status för internetanslutningen och Wi-Fi samt antalet ans
 
 Gå till **WIRELESS** till vänster i webbadministrationspanelen.
 
-På sidan Wireless kan du konfigurera Main Network, Guest Network och IoT Network på Mudi 7. Mudi 7 stöder banden 2.4 GHz, 5 GHz och 6 GHz; de tillgängliga frekvensbanden kan variera mellan olika Wi-Fi-nätverk. Mer information finns i [Wireless](../../interface_guide/wireless.md).
+På sidan Wireless kan du konfigurera Main Network och Guest Network på Mudi 7, inklusive inställningar för banden 2.4 GHz, 5 GHz och 6 GHz. Mer information finns i [Wireless](../../interface_guide/wireless.md).
 
 **Obs!** De trådlösa inställningarna för Mudi 7 skiljer sig på vissa punkter från andra GL.iNet Wi-Fi 7-routrar.
 
-1. På grund av maskinvarubegränsningar i chipsetet kan Wi-Fi på 5 GHz och 6 GHz inte aktiveras samtidigt. IoT Network stöder inte 6 GHz-bandet.
+1. På grund av maskinvarubegränsningar i chipsetet kan Wi-Fi på 5 GHz och 6 GHz inte aktiveras samtidigt.
 2. När Repeater är aktiverat inaktiveras Guest Network automatiskt.
 3. Enligt gällande bestämmelser ska Wi-Fi ställas in på Outdoor-läge när det används utomhus. Det kan minska täckningsområdet. Du kan växla Usage Environment (Indoor eller Outdoor) högst upp på sidan Wireless.
 
@@ -446,7 +446,7 @@ Gå till **NETWORK** till vänster i webbadministrationspanelen.
 
 === "Subnet"
 
-    På den här sidan kan du konfigurera och hantera **Main Network**, **Guest Network**, **IoT Network** och egna **VLAN Networks** centralt. Du kan skapa och hantera flera subnät för att isolera olika typer av enheter eller trafik. Mer information finns i [Subnet](../../interface_guide/subnet.md).
+    På sidan Subnet kan du konfigurera och hantera Main Network och Guest Network centralt. Mer information finns i [Subnet](../../interface_guide/subnet.md).
 
 === "Ethernet Port"
 

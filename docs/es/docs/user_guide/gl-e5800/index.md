@@ -378,11 +378,11 @@ La página Internet muestra el estado de la conexión a Internet y de la red Wi-
 
 En el menú lateral izquierdo del panel de administración web, vaya a **WIRELESS**.
 
-La página Wireless permite configurar Main Network, Guest Network e IoT Network de Mudi 7. Mudi 7 admite las bandas de 2.4 GHz, 5 GHz y 6 GHz; las bandas de frecuencia disponibles pueden variar entre las distintas redes Wi-Fi. Consulte [Wireless](../../interface_guide/wireless.md) para obtener más información.
+La página Wireless permite configurar Main Network y Guest Network de Mudi 7, incluidos los ajustes de las bandas de 2.4 GHz, 5 GHz y 6 GHz. Consulte [Wireless](../../interface_guide/wireless.md) para obtener más información.
 
 **Nota**: existen algunas diferencias en los ajustes inalámbricos de Mudi 7 en comparación con otros routers GL.iNet Wi-Fi 7.
 
-1. Debido a limitaciones del hardware del chipset, el Wi-Fi de 5 GHz y el de 6 GHz no pueden activarse simultáneamente. IoT Network no admite la banda de 6 GHz.
+1. Debido a limitaciones del hardware del chipset, el Wi-Fi de 5 GHz y el de 6 GHz no pueden activarse simultáneamente.
 2. Cuando Repeater está activado, Guest Network se desactiva automáticamente.
 3. Tal y como exigen las normativas, cambie el Wi-Fi al modo Outdoor cuando lo utilice en exteriores. Esto puede reducir el alcance de cobertura. Puede cambiar Usage Environment (Indoor o Outdoor) en la parte superior de la página Wireless.
 
@@ -445,7 +445,7 @@ En el menú lateral izquierdo del panel de administración web, vaya a **NETWORK
 
 === "Subnet"
 
-    Esta página permite configurar y administrar de forma centralizada **Main Network**, **Guest Network**, **IoT Network** y las **VLAN Networks** personalizadas. Puede crear y administrar varias subredes para aislar distintos tipos de dispositivos o tráfico. Consulte [Subnet](../../interface_guide/subnet.md) para obtener más información.
+    La página Subnet permite configurar y administrar de forma centralizada Main Network y Guest Network. Consulte [Subnet](../../interface_guide/subnet.md) para obtener más información.
 
 === "Ethernet Port"
 

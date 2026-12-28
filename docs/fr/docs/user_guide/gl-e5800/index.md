@@ -379,11 +379,11 @@ La page Internet indique l’état de la connexion Internet et du Wi-Fi, ainsi q
 
 Dans la partie gauche du panneau d’administration web, allez dans **WIRELESS**.
 
-La page Wireless permet de configurer les réseaux Main Network, Guest Network et IoT Network du Mudi 7. Le Mudi 7 prend en charge les bandes 2.4 GHz, 5 GHz et 6 GHz ; les bandes disponibles peuvent varier selon le réseau Wi-Fi. Consultez [Wireless](../../interface_guide/wireless.md) pour plus de détails.
+La page Wireless permet de configurer les réseaux Main Network et Guest Network du Mudi 7, y compris les paramètres des bandes 2.4 GHz, 5 GHz et 6 GHz. Consultez [Wireless](../../interface_guide/wireless.md) pour plus de détails.
 
 **Remarque** : les paramètres sans fil du Mudi 7 présentent quelques différences par rapport à ceux des autres routeurs GL.iNet Wi‑Fi 7.
 
-1. En raison des contraintes matérielles du chipset, les réseaux Wi‑Fi 5 GHz et 6 GHz ne peuvent pas être activés simultanément. Le réseau IoT Network ne prend pas en charge la bande 6 GHz.
+1. En raison des contraintes matérielles du chipset, les réseaux Wi‑Fi 5 GHz et 6 GHz ne peuvent pas être activés simultanément.
 2. Lorsque Repeater est activé, le réseau invité sera désactivé automatiquement.
 3. Conformément à la réglementation, passez le Wi‑Fi en mode Outdoor lors d'une utilisation en extérieur. Cela peut réduire la zone de couverture. Vous pouvez modifier le Usage Environment (Indoor ou Outdoor) en haut de la page Wireless.
 
@@ -446,7 +446,7 @@ Dans la partie gauche du panneau d’administration web, allez dans **NETWORK**.
 
 === "Subnet"
 
-    Cette page permet de configurer et de gérer de manière centralisée **Main Network**, **Guest Network**, **IoT Network** et les **VLAN Networks** personnalisés. Vous pouvez créer et gérer plusieurs sous-réseaux afin d’isoler différents types d’appareils ou de trafic. Consultez [Subnet](../../interface_guide/subnet.md) pour plus de détails.
+    La page Subnet permet de configurer et de gérer de manière centralisée les réseaux Main Network et Guest Network. Consultez [Subnet](../../interface_guide/subnet.md) pour plus de détails.
 
 === "Ethernet Port"
 

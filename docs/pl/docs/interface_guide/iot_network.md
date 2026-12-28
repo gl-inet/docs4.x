@@ -6,7 +6,7 @@ Po lewej stronie webowego panelu administracyjnego przejdź do **NETWORK** -> **
 
 Ta strona umożliwia utworzenie dedykowanej sieci Wi‑Fi dla urządzeń IoT. Odizolowana od sieci głównej zapewnia lepszą kompatybilność i wyższy poziom bezpieczeństwa.
 
-**Uwaga**: Niektóre modele (np. GL-MT5000, GL-MT2500/GL-MT2500A) nie mają funkcji Wi‑Fi, dlatego ustawienia **IoT Network** nie są dostępne w ich webowym panelu administracyjnym.
+**Uwaga**: Niektóre modele (np. GL-MT5000, GL-MT2500/GL-MT2500A) nie mają funkcji Wi‑Fi, dlatego ustawienia **IoT Network** nie są dostępne w ich webowym panelu administracyjnym. GL-E5800 również nie obsługuje IoT Network.
 
 Strona obejmuje dwie sekcje: ustawienia podstawowe i ustawienia serwera DHCP.
 

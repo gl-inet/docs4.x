@@ -372,11 +372,11 @@ Internet 페이지에는 라우터의 인터넷 연결 상태, Wi-Fi 상태 및 
 
 웹 관리 패널 왼쪽에서 **WIRELESS** 메뉴로 이동하세요.
 
-Wireless 페이지에서는 Mudi 7의 Main Network, Guest Network 및 IoT Network를 구성할 수 있습니다. Mudi 7은 2.4 GHz, 5 GHz 및 6 GHz 대역을 지원하며 Wi-Fi 네트워크에 따라 사용 가능한 주파수 대역이 다를 수 있습니다. 자세한 내용은 [무선](../../interface_guide/wireless.md) 문서를 참조하세요.
+Wireless 페이지에서는 2.4 GHz, 5 GHz 및 6 GHz 대역 설정을 포함하여 Mudi 7의 Main Network와 Guest Network를 구성할 수 있습니다. 자세한 내용은 [무선](../../interface_guide/wireless.md) 문서를 참조하세요.
 
 **참고**: Mudi 7의 무선 설정에는 다른 GL.iNet Wi-Fi 7 라우터와 차이점이 있습니다.
 
-1. 칩셋 하드웨어 제약으로 인해 5 GHz와 6 GHz Wi-Fi를 동시에 활성화할 수 없습니다. IoT Network는 6 GHz 대역을 지원하지 않습니다.
+1. 칩셋 하드웨어 제약으로 인해 5 GHz와 6 GHz Wi-Fi를 동시에 활성화할 수 없습니다.
 2. Repeater가 활성화되면 Guest Network가 자동으로 비활성화됩니다.
 3. 규정에 따라 실외에서 사용할 때는 Wi-Fi를 Outdoor 모드로 전환하세요. 이 경우 커버리지 범위가 줄어들 수 있습니다. Wireless 페이지 상단에서 Usage Environment(Indoor 또는 Outdoor)를 전환할 수 있습니다.
 
@@ -439,7 +439,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
 === "서브넷"
 
-    Subnet 페이지에서는 Main Network, Guest Network, IoT Network 및 사용자 지정 VLAN 네트워크를 중앙에서 구성하고 관리할 수 있습니다. 여러 서브넷을 생성하고 관리하여 서로 다른 장치 유형 또는 트래픽을 격리할 수 있습니다. 자세한 내용은 [서브넷](../../interface_guide/subnet.md) 문서를 참조하세요.
+    Subnet 페이지에서는 Main Network와 Guest Network를 중앙에서 구성하고 관리할 수 있습니다. 자세한 내용은 [서브넷](../../interface_guide/subnet.md) 문서를 참조하세요.
 
 === "이더넷 포트"
 

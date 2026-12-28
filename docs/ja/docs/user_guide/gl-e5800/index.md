@@ -379,11 +379,11 @@ Web管理パネルの左側で、**INTERNET**に移動します。
 
 Web管理パネルの左側で、**WIRELESS**に移動します。
 
-Wirelessページでは、Mudi 7のMain Network、Guest Network、IoT Networkを設定できます。Mudi 7は2.4 GHz、5 GHz、6 GHzの帯域に対応しています。利用可能な周波数帯域は、Wi-Fiネットワークによって異なる場合があります。詳細は、[Wireless](../../interface_guide/wireless.md)を参照してください。
+Wirelessページでは、Mudi 7のMain NetworkとGuest Networkを設定でき、2.4 GHz、5 GHz、6 GHz帯の設定を行えます。詳細は、[Wireless](../../interface_guide/wireless.md)を参照してください。
 
 **注意**: Mudi 7 の Wireless 設定には、他の GL.iNet Wi-Fi 7 ルーターと異なる点がいくつかあります。
 
-1. チップセットのハードウェア制約により、5 GHzと6 GHz Wi-Fiを同時に有効にできません。IoT Networkは6 GHz帯に対応していません。
+1. チップセットのハードウェア制約により、5 GHzと6 GHz Wi-Fiを同時に有効にできません。
 2. Repeaterが有効になっている場合、Guest Networkは自動的に無効になります。
 3. 規制により、屋外で使用する場合はWi-FiをOutdoorモードに切り替える必要があります。これにより、通信範囲が狭くなる可能性があります。Wirelessページの上部で、使用環境（IndoorまたはOutdoor）を切り替えることができます。
 
@@ -446,7 +446,7 @@ Web管理パネルの左側で、**NETWORK**に移動します。
 
 === "Subnet"
 
-    このページでは、**Main Network**、**Guest Network**、**IoT Network**、カスタムの**VLAN Networks**を一元的に設定・管理できます。複数のサブネットを作成・管理して、異なる種類のデバイスやトラフィックを分離できます。詳細は、[Subnet](../../interface_guide/subnet.md)を参照してください。
+    Subnetページでは、Main NetworkとGuest Networkを一元的に設定・管理できます。詳細は、[Subnet](../../interface_guide/subnet.md)を参照してください。
 
 === "Ethernet Port"
 

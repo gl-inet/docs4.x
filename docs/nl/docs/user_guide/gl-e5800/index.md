@@ -379,11 +379,11 @@ De pagina Internet toont de status van de internetverbinding en Wi-Fi en het aan
 
 Ga links in het webbeheerpaneel naar **WIRELESS**.
 
-Op de pagina Wireless kun je Main Network, Guest Network en IoT Network van Mudi 7 configureren. Mudi 7 ondersteunt de 2.4 GHz-, 5 GHz- en 6 GHz-band; de beschikbare frequentiebanden kunnen per Wi-Fi-netwerk verschillen. Raadpleeg [Wireless](../../interface_guide/wireless.md) voor meer informatie.
+Op de pagina Wireless kun je Main Network en Guest Network van Mudi 7 configureren, inclusief de instellingen voor de 2.4 GHz-, 5 GHz- en 6 GHz-band. Raadpleeg [Wireless](../../interface_guide/wireless.md) voor meer informatie.
 
 **Opmerking**: de instellingen voor het draadloze netwerk van Mudi 7 verschillen op enkele punten van die van andere GL.iNet Wi-Fi 7-routers.
 
-1. Door hardwarebeperkingen van de chipset kunnen 5 GHz- en 6 GHz-Wi-Fi niet tegelijk worden ingeschakeld. IoT Network ondersteunt de 6 GHz-band niet.
+1. Door hardwarebeperkingen van de chipset kunnen 5 GHz- en 6 GHz-Wi-Fi niet tegelijk worden ingeschakeld.
 2. Wanneer Repeater is ingeschakeld, wordt Guest Network automatisch uitgeschakeld.
 3. Schakel Wi-Fi volgens de regelgeving naar de modus Outdoor wanneer je het buiten gebruikt. Hierdoor kan het bereik afnemen. Je kunt Usage Environment (Indoor of Outdoor) bovenaan de pagina Wireless wijzigen.
 
@@ -446,7 +446,7 @@ Ga links in het webbeheerpaneel naar **NETWORK**.
 
 === "Subnet"
 
-    Op deze pagina kun je **Main Network**, **Guest Network**, **IoT Network** en aangepaste **VLAN Networks** centraal configureren en beheren. Je kunt meerdere subnetten maken en beheren om verschillende soorten apparaten of verkeer te isoleren. Raadpleeg [Subnet](../../interface_guide/subnet.md) voor meer informatie.
+    Op de pagina Subnet kun je Main Network en Guest Network centraal configureren en beheren. Raadpleeg [Subnet](../../interface_guide/subnet.md) voor meer informatie.
 
 === "Ethernet Port"
 

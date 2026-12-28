@@ -55,17 +55,20 @@ GL-M2는 라우터와 모뎀을 직접 만들고자 하는 DIY 사용자를 위�
 
 GL-M2(5G 모듈 RM520N-GL이 설치된 경우)는 다음 모델과 호환됩니다.
 
-- Slate 7 Pro (GL-BE10000)
-- Brume 3 (GL-MT5000)
-- Beryl 7 (GL-MT3600BE)
-- Flint 3e (GL-BE6500)
-- Flint 3 (GL-BE9300)
-- Slate 7 (GL-BE3600)
-- Flint 2 (GL-MT6000)
-- Flint (GL-AX1800)
-- Beryl AX (GL-MT3000)
-- Slate AX (GL-AXT1800)
-- Brume 2 (GL-MT2500)
+- GL-MT6000 (Fortify)
+- GL-MG1300 (Mango 2)
+- GL-BE14000 (Flint 4)
+- GL-BE10000 (Slate 7 Pro)
+- GL-MT5000 (Brume 3)
+- GL-MT3600BE (Beryl 7)
+- GL-BE6500 (Flint 3e)
+- GL-BE9300 (Flint 3)
+- GL-BE3600 (Slate 7)
+- GL-MT6000 (Flint 2)
+- GL-AX1800 (Flint)
+- GL-MT3000 (Beryl AX)
+- GL-AXT1800 (Slate AX)
+- GL-MT2500 (Brume 2)
 
 **참고**: 위의 호환 라우터 목록은 **RM520N‑GL** 5G 모듈로 검증되었습니다. 다른 모듈과의 호환성은 보장되지 않습니다.
 

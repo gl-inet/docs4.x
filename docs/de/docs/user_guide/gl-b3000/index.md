@@ -91,9 +91,7 @@ Richten Sie Marble mit einer der unterstützten Internetverbindungsmethoden ein:
 
     Verbinden Sie den WAN-Port Ihres Routers per Ethernet-Kabel mit einem vorgelagerten Gerät, z. B. einem Modem.
 
-    Sobald die Internetverbindung erfolgreich hergestellt wurde, erscheint im Ethernet-Bereich auf der Seite INTERNET ein grüner Punkt.
-
-    Detaillierte Anweisungen finden Sie unter [Über ein Ethernet-Kabel eine Verbindung zum Internet herstellen](../../interface_guide/internet_ethernet.md).
+    Sobald die Internetverbindung erfolgreich hergestellt wurde, erscheint im Ethernet-Bereich auf der Seite INTERNET ein grüner Punkt. Weitere Informationen finden Sie unter [Über ein Ethernet-Kabel eine Verbindung zum Internet herstellen](../../interface_guide/internet_ethernet.md).
 
 === "Repeater"
 
@@ -103,9 +101,7 @@ Richten Sie Marble mit einer der unterstützten Internetverbindungsmethoden ein:
     2. Wählen Sie ein Wi-Fi-Netzwerk aus den verfügbaren Netzwerken aus.
     3. Geben Sie das Netzwerkpasswort ein und klicken Sie dann auf **Apply**.
 
-    Sobald die Internetverbindung erfolgreich hergestellt wurde, erscheint im Repeater-Bereich auf der Seite INTERNET ein grüner Punkt.
-
-    Detaillierte Anweisungen finden Sie unter [Über ein vorhandenes Wi-Fi-Netzwerk eine Verbindung zum Internet herstellen](../../interface_guide/internet_repeater.md).
+    Sobald die Internetverbindung erfolgreich hergestellt wurde, erscheint im Repeater-Bereich auf der Seite INTERNET ein grüner Punkt. Weitere Informationen finden Sie unter [Über ein vorhandenes Wi-Fi-Netzwerk eine Verbindung zum Internet herstellen](../../interface_guide/internet_repeater.md).
 
 ---
 
@@ -115,45 +111,51 @@ Die folgenden Abschnitte beschreiben die einzelnen Menüs in der linken Navigati
 
 Öffnen Sie auf der linken Seite des Web-Admin-Panels **INTERNET**.
 
-Diese Seite zeigt den Status der Internetverbindung Ihres Routers, den Wi-Fi-Status und die Anzahl der verbundenen Geräte an. Außerdem können Sie je nach Routermodell bis zu zwei Internetzugangsmethoden konfigurieren: Ethernet und Repeater.
-
-Informationen zur Einrichtung finden Sie unter [Internet](../../interface_guide/internet.md).
+Diese Seite zeigt den Status der Internetverbindung Ihres Routers, den Wi-Fi-Status und die Anzahl der verbundenen Geräte an. Außerdem können Sie je nach Routermodell bis zu zwei Internetzugangsmethoden konfigurieren: Ethernet und Repeater. Weitere Informationen finden Sie unter [Internet](../../interface_guide/internet.md).
 
 ## WLAN {#wireless}
 
 Öffnen Sie auf der linken Seite des Web-Admin-Panels **WIRELESS**.
 
-Die Wireless-Seite ermöglicht die Konfiguration der Einstellungen für die 5 GHz und 2.4 GHz-Wi-Fi-Netzwerke, darunter die Aktivierung/Deaktivierung von Wi-Fi, die Sendeleistung, der Wi-Fi-Name (SSID), der Wi-Fi-Sicherheitsmodus und das Passwort, die Sichtbarkeit der SSID sowie Wi-Fi-Modus, Bandbreite und Kanal.
-
-Zum Einrichten von Wireless lesen Sie bitte [Wireless](../../interface_guide/wireless_v4.8.md).
+Die Wireless-Seite ermöglicht die Konfiguration der Einstellungen für die 5 GHz und 2.4 GHz-Wi-Fi-Netzwerke, darunter die Aktivierung/Deaktivierung von Wi-Fi, die Sendeleistung, der Wi-Fi-Name (SSID), der Wi-Fi-Sicherheitsmodus und das Passwort, die Sichtbarkeit der SSID sowie Wi-Fi-Modus, Bandbreite und Kanal. Weitere Informationen finden Sie unter [Wireless](../../interface_guide/wireless_v4.8.md).
 
 ## Clients {#clients}
 
 Öffnen Sie auf der linken Seite des Web-Admin-Panels **CLIENTS**.
 
-Auf der Seite Clients werden Informationen zu verbundenen Geräten angezeigt. Für jeden Client sehen Sie den Gerätenamen, den Verbindungstyp (also per Ethernet oder Wi-Fi), IP- und MAC-Adressen, Download- und Upload-Geschwindigkeiten, das gesamte Datenvolumen sowie die Möglichkeit, den Client zu blockieren oder weitere Aktionen auszuführen.
-
-Zum Einrichten von Clients lesen Sie bitte [Clients](../../interface_guide/clients.md).
+Auf der Seite Clients werden Informationen zu verbundenen Geräten angezeigt. Für jeden Client sehen Sie den Gerätenamen, den Verbindungstyp (also per Ethernet oder Wi-Fi), IP- und MAC-Adressen, Download- und Upload-Geschwindigkeiten, das gesamte Datenvolumen sowie die Möglichkeit, den Client zu blockieren oder weitere Aktionen auszuführen. Weitere Informationen finden Sie unter [Clients](../../interface_guide/clients.md).
 
 ## VPN {#vpn}
 
 Öffnen Sie auf der linken Seite des Web-Admin-Panels **VPN**.
 
-Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten Datenverkehr zwischen Ihrem Gerät und dem VPN-Server. Es bietet eine zusätzliche Ebene für Datenschutz und Sicherheit (VPN-Client) und ermöglicht Ihnen den Zugriff auf ein entferntes Netzwerk (VPN-Server). Marble und andere GL.iNet-Router unterstützen OpenVPN, WireGuard und zusätzlich auch Tor.
+Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten Tunnel zwischen Ihrem Gerät und dem VPN-Server. Es bietet dem VPN-Client zusätzlichen Datenschutz und zusätzliche Sicherheit und ermöglicht Ihnen den Zugriff auf ein entferntes Netzwerk auf der VPN-Serverseite.
 
-=== "OpenVPN"
+OpenVPN ist ein quelloffenes VPN-Protokoll, das mithilfe virtueller privater Netzwerke sichere Site-to-Site- oder Punkt-zu-Punkt-Verbindungen herstellt.
 
-    Marble und andere GL.iNet-Router unterstützen das OpenVPN-Protokoll, das hohe Sicherheit bietet. Folgen Sie zum Einrichten von OpenVPN diesen Anleitungen:
+WireGuard® ist ein einfaches, schnelles und modernes VPN, das modernste Kryptografie verwendet. Es soll schneller, einfacher, schlanker und nützlicher als IPSec sein und dabei die damit verbundene Komplexität vermeiden.
 
-    * [So richten Sie einen OpenVPN-Client ein](../../interface_guide/openvpn_client.md)
-    * [So richten Sie einen OpenVPN-Server ein](../../interface_guide/openvpn_server.md)
+Klicken Sie auf die folgenden Registerkarten, um mehr über die VPN-Funktionen auf GL.iNet-Routern zu erfahren.
 
-=== "WireGuard"
+=== "VPN Dashboard"
 
-    Marble und andere GL.iNet-Router unterstützen das WireGuard-Protokoll, das hohe Geschwindigkeiten und eine komfortable Nutzung bietet. Folgen Sie zum Einrichten von WireGuard diesen Anleitungen:
+    Das VPN Dashboard zeigt Details zur VPN-Verbindung an, darunter Routing-Regeln, den verbundenen Server, Datenverkehrsstatistiken, die virtuelle Client-IP und das Verbindungsprotokoll. Außerdem können Sie erweiterte Einstellungen wie VPN Kill Switch, IP-Maskierung und MTU konfigurieren. Weitere Informationen finden Sie unter [VPN Dashboard](../../interface_guide/vpn_dashboard.md).
 
-    * [So richten Sie einen WireGuard-Client ein](../../interface_guide/wireguard_client.md)
-    * [So richten Sie einen WireGuard-Server ein](../../interface_guide/wireguard_server.md)
+=== "OpenVPN Client"
+
+    Auf der Seite OpenVPN Client können Sie sich beim integrierten VPN-Dienst NordVPN anmelden und dessen Profile für eine VPN-Verbindung herunterladen. Wenn Sie andere VPN-Dienste abonniert haben, können Sie Ihre Konfigurationsdateien auch manuell hochladen. Weitere Informationen finden Sie unter [OpenVPN Client](../../interface_guide/openvpn_client.md).
+
+=== "OpenVPN Server"
+
+    Auf der Seite OpenVPN Server können Sie Ihren Router als OpenVPN-Server einrichten. Parameter wie Tunnel-IP, Übertragungsprotokoll, Listening-Port und Authentifizierungsmethode können Sie direkt auf der Seite anpassen, bevor Sie die Konfigurationsdatei exportieren, mit der Ihr Client die Verbindung herstellt. Weitere Informationen finden Sie unter [OpenVPN Server](../../interface_guide/openvpn_server.md).
+
+=== "WireGuard Client"
+
+    Auf der Seite WireGuard Client können Sie sich bei integrierten VPN-Diensten anmelden und deren Profile für eine VPN-Verbindung herunterladen. Wenn Sie andere VPN-Dienste abonniert haben, können Sie Ihre Konfigurationsdateien auch manuell hochladen. Weitere Informationen finden Sie unter [WireGuard Client](../../interface_guide/wireguard_client.md).
+
+=== "WireGuard Server"
+
+    Auf der Seite WireGuard Server können Sie Ihren Router als WireGuard-Server einrichten. Parameter wie Tunnel IP, Listen Port und PrivateKey&PublicKey können Sie direkt auf der Seite anpassen, bevor Sie die Konfigurationsdatei exportieren, mit der Ihr Client die Verbindung herstellt. Weitere Informationen finden Sie unter [WireGuard Server](../../interface_guide/wireguard_server.md).
 
 === "Tor"
 
@@ -175,23 +177,17 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
 
 === "GoodCloud"
 
-    Der Dienst GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} bietet eine einfache Möglichkeit, aus der Ferne auf GL.iNet-Router zuzugreifen und sie zu verwalten.
-    
-    Zum Einrichten von GoodCloud lesen Sie bitte [GoodCloud](../../interface_guide/cloud.md).
+    Der Dienst GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} bietet eine einfache Möglichkeit, aus der Ferne auf GL.iNet-Router zuzugreifen und sie zu verwalten. Weitere Informationen finden Sie unter [GoodCloud](../../interface_guide/cloud.md).
 
 === "AdGuard Home"
 
-    AdGuard Home ist ein Drittanbieter-Tool, das Werbung und Tracking blockiert, um Sie besser zu schützen.
-    
-    Informationen zum Aktivieren von AdGuard Home finden Sie unter [AdGuard Home](../../interface_guide/adguardhome.md).
+    AdGuard Home ist ein Drittanbieter-Tool, das Werbung und Tracking blockiert, um Sie besser zu schützen. Weitere Informationen finden Sie unter [AdGuard Home](../../interface_guide/adguardhome.md).
 
----
+<br>
 
 === "Parental Control"
 
-    Parental Control ist eine Gruppe von Einstellungen, mit denen Sie die Geräte Ihrer Kinder verwalten und steuern können. Dazu gehören die Begrenzung der Bildschirmzeit und die Einschränkung des Zugriffs auf bestimmte Inhalte. Marble bietet zwei Optionen für Parental Control: die lokal von GL.iNet entwickelte Version und die integrierte Version von Bark, einer App für Kindersicherung.
-
-    Zum Einrichten von Parental Control lesen Sie bitte [Parental controls](../../interface_guide/parental_control.md).
+    Parental Control ist eine Gruppe von Einstellungen, mit denen Sie die Geräte Ihrer Kinder verwalten und steuern können. Dazu gehören die Begrenzung der Bildschirmzeit und die Einschränkung des Zugriffs auf bestimmte Inhalte. Marble bietet zwei Optionen für Parental Control: die lokal von GL.iNet entwickelte Version und die integrierte Version von Bark, einer App für Kindersicherung. Weitere Informationen finden Sie unter [Parental controls](../../interface_guide/parental_control.md).
 
 === "ZeroTier"
 
@@ -213,13 +209,11 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     * Open Ports: Überwachen und steuern Sie, welche Ports auf Ihrem Router offen sind, um unbefugten Zugriff und potenzielle Sicherheitsbedrohungen zu vermeiden.
     * DMZ (Demilitarized Zone): Machen Sie ein Gerät aus dem Internet erreichbar, indem Sie den gesamten eingehenden Datenverkehr an dieses Gerät weiterleiten.
 
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Firewall](../../interface_guide/firewall.md).
+    Weitere Informationen finden Sie unter [Firewall](../../interface_guide/firewall.md).
 
 === "Multi-WAN"
 
-    Multi-WAN ist eine Netzwerkfunktion, mit der Sie Ihren Router gleichzeitig mit mehreren Internetverbindungen, z. B. Ethernet und Repeater, konfigurieren können. Fällt Ihre aktuelle Internetverbindung aus, wechselt der Router automatisch zu einer anderen Internetverbindung. So bleibt Ihr Internetzugang stabil und unterbrechungsfrei.
-
-    Zum Einrichten von Multi-WAN lesen Sie bitte [Multi-WAN](../../interface_guide/multi-wan.md).
+    Multi-WAN ist eine Netzwerkfunktion, mit der Sie Ihren Router gleichzeitig mit mehreren Internetverbindungen, z. B. Ethernet und Repeater, konfigurieren können. Fällt Ihre aktuelle Internetverbindung aus, wechselt der Router automatisch zu einer anderen Internetverbindung. So bleibt Ihr Internetzugang stabil und unterbrechungsfrei. Weitere Informationen finden Sie unter [Multi-WAN](../../interface_guide/multi-wan.md).
 
 === "LAN"
 
@@ -230,7 +224,7 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     * DHCP: Aktivieren oder konfigurieren Sie das Dynamic Host Configuration Protocol, das Geräten in Ihrem Netzwerk automatisch IP-Adressen zuweist.
     * Address Reservation: Reservieren Sie bestimmte IP-Adressen für einzelne Geräte, damit diese vom DHCP-Server immer dieselbe IP-Adresse erhalten.
 
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [LAN](../../interface_guide/lan.md).
+    Weitere Informationen finden Sie unter [LAN](../../interface_guide/lan.md).
 
 === "Gastnetzwerk"
 
@@ -239,11 +233,9 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     * Gateway: Legen Sie die Gateway-IP-Adresse für das Gastnetzwerk fest.
     * DHCP: Konfigurieren Sie das Dynamic Host Configuration Protocol für das Gastnetzwerk, damit verbundenen Geräten automatisch IP-Adressen zugewiesen werden.
 
-    Das Gastnetzwerk bietet Gästen Internetzugang und isoliert ihren Datenverkehr vom Hauptnetzwerk, um mögliche Auswirkungen auf dessen Sicherheit und Leistung zu verringern.
-    
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Guest Network](../../interface_guide/guest_network.md).
+    Das Gastnetzwerk bietet Gästen Internetzugang und isoliert ihren Datenverkehr vom Hauptnetzwerk, um mögliche Auswirkungen auf dessen Sicherheit und Leistung zu verringern. Weitere Informationen finden Sie unter [Guest Network](../../interface_guide/guest_network.md).
 
----
+<br>
 
 === "DNS"
 
@@ -253,9 +245,7 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     * Manual DNS: Legen Sie DNS-Server Ihrer Wahl manuell fest, um DNS-Abfragen gezielt zu steuern und möglicherweise schnellere Auflösungszeiten zu erreichen.
     * DNS Proxy: Aktivieren Sie DNS Proxy, um DNS-Anfragen Ihrer Geräte über einen bestimmten DNS-Server zu leiten und so eine zusätzliche Kontrolle über den DNS-Datenverkehr zu erhalten.
 
-    Mit diesen Einstellungen können Sie die DNS-Leistung und Sicherheit Ihres Netzwerks an Ihre Anforderungen anpassen.
-
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [DNS](../../interface_guide/dns.md).
+    Mit diesen Einstellungen können Sie die DNS-Leistung und Sicherheit Ihres Netzwerks an Ihre Anforderungen anpassen. Weitere Informationen finden Sie unter [DNS](../../interface_guide/dns.md).
 
 === "Network Mode"
 
@@ -266,7 +256,7 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     * Extender: Verwenden Sie den Router als Reichweitenverlängerer, um das Signal Ihres bestehenden drahtlosen Netzwerks zu verstärken, größere Bereiche abzudecken und Funklöcher zu vermeiden.
     * WDS (Wireless Distribution System): Ähnlich wie Extender; wählen Sie WDS, wenn Ihr Hauptrouter den WDS-Modus unterstützt.
 
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Network Mode](../../interface_guide/network_mode.md).
+    Weitere Informationen finden Sie unter [Network Mode](../../interface_guide/network_mode.md).
 
 === "IPv6"
 
@@ -277,9 +267,7 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     * NAT6: Verwenden Sie Network Address Translation für IPv6 (NAT6), um zwischen internen und externen IPv6-Adressen zu übersetzen, ähnlich wie NAT bei IPv4 funktioniert.
     * Static IPv6: Konfigurieren Sie manuell eine statische IPv6-Adresse für Ihren Router, um eine feste Adresse für stabile Konnektivität und einfachere Verwaltung von Netzwerkdiensten bereitzustellen.
 
-    Diese Modi bieten flexible IPv6-Konfigurationsoptionen für unterschiedliche Netzwerkumgebungen.
-
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [IPv6](../../interface_guide/ipv6.md).
+    Diese Modi bieten flexible IPv6-Konfigurationsoptionen für unterschiedliche Netzwerkumgebungen. Weitere Informationen finden Sie unter [IPv6](../../interface_guide/ipv6.md).
 
 === "MAC Address"
 
@@ -289,11 +277,9 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     * Clone: Klonen Sie die MAC-Adresse eines bestimmten Client-Geräts. Dies ist besonders nützlich, wenn der Netzwerkzugang auf bestimmte Geräte beschränkt ist.
     * Manual: Legen Sie manuell eine benutzerdefinierte MAC-Adresse für Ihren Router fest. Zusätzlich können Sie mit der Schaltfläche Random eine zufällige MAC-Adresse erzeugen, was mehr Flexibilität und Privatsphäre bietet.
 
-    Mit diesen Funktionen können Sie die MAC-Adressen Ihres Routers effektiv verwalten und so Kompatibilität und Flexibilität in unterschiedlichen Netzwerkumgebungen sicherstellen.
+    Mit diesen Funktionen können Sie die MAC-Adressen Ihres Routers effektiv verwalten und so Kompatibilität und Flexibilität in unterschiedlichen Netzwerkumgebungen sicherstellen. Weitere Informationen finden Sie unter [MAC Address](../../interface_guide/mac_address.md).
 
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [MAC Address](../../interface_guide/mac_address.md).
-
----
+<br>
 
 === "Drop-in Gateway"
 
@@ -303,26 +289,15 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
 
     Auf der Seite IGMP Snooping können Sie Einstellungen konfigurieren, die das Multicast-Verkehrsmanagement in Ihrem Netzwerk optimieren. IGMP Snooping überwacht IGMP-Protokollpakete und extrahiert Informationen daraus, um Multicast-Weiterleitungstabellen auf Layer 2 aufzubauen und zu pflegen. So wird sichergestellt, dass Multicast-Gruppendaten nur an Hosts weitergeleitet werden, die der Multicast-Gruppe beigetreten sind, und unerwünschter Multicast-Verkehr andere Hosts nicht erreicht.
 
-    Diese Einstellungen helfen, Netzwerkleistung und Effizienz zu optimieren, insbesondere in Umgebungen mit hohem Multicast-Aufkommen, etwa bei Video-Streaming oder Online-Gaming.
-
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [IGMP Snooping](../../interface_guide/igmp_snooping.md).
+    Diese Einstellungen helfen, Netzwerkleistung und Effizienz zu optimieren, insbesondere in Umgebungen mit hohem Multicast-Aufkommen, etwa bei Video-Streaming oder Online-Gaming. Weitere Informationen finden Sie unter [IGMP Snooping](../../interface_guide/igmp_snooping.md).
 
 === "Netzwerkbeschleunigung"
 
-    Auf der Seite Network Acceleration können Sie Funktionen aktivieren, die die CPU-Last verringern und die Weiterleitung von Datenpaketen beschleunigen, wodurch die allgemeine Netzwerkleistung verbessert wird. Allerdings kann die Aktivierung der Netzwerkbeschleunigung mit bestimmten Funktionen in Konflikt geraten.
-
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Network Acceleration](../../interface_guide/network_acceleration.md).
+    Auf der Seite Network Acceleration können Sie Funktionen aktivieren, die die CPU-Last verringern und die Weiterleitung von Datenpaketen beschleunigen, wodurch die allgemeine Netzwerkleistung verbessert wird. Allerdings kann die Aktivierung der Netzwerkbeschleunigung mit bestimmten Funktionen in Konflikt geraten. Weitere Informationen finden Sie unter [Network Acceleration](../../interface_guide/network_acceleration.md).
 
 === "NAT-Einstellungen"
 
-    Auf der Seite NAT Settings können Sie Optionen für Network Address Translation (NAT) konfigurieren, um bestimmte Anwendungen zu optimieren und die Netzwerkleistung zu verbessern. Zu den wichtigsten Einstellungen auf dieser Seite gehören:
-
-    * Enable Full Cone NAT: Full Cone NAT kann verwendet werden, um die Spiel-Latenz zu verringern, indem es einen direkteren und weniger restriktiven Pfad für den Netzwerkverkehr bereitstellt. Allerdings kann aktiviertes Full Cone NAT weniger sicher sein, da externe Hosts einfacher Verbindungen zu internen Geräten initiieren können.
-    * Enable SIP ALG: Das Session Initiation Protocol Application Layer Gateway (SIP ALG) kann helfen, Probleme durch mehrere NAT-Instanzen zu mindern, die VoIP-Dienste beeinträchtigen können. In den meisten Fällen ist SIP ALG jedoch nicht vorteilhaft und kann Probleme wie einseitiges Audio, nicht klingelnde Telefone während eines Anrufs, Verbindungsabbrüche oder direkt auf die Mailbox geleitete Anrufe verursachen.
-
-    Mit diesen Einstellungen können Sie das NAT-Verhalten Ihres Routers besser an die Anforderungen Ihres Netzwerks anpassen und dabei Leistungsverbesserungen gegen mögliche Auswirkungen auf Sicherheit und Funktionalität abwägen.
-
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [NAT Settings](../../interface_guide/nat_settings.md).
+    Auf der Seite NAT Settings können Sie die Einstellungen für Network Address Translation (NAT) konfigurieren, um bestimmte Anwendungen zu optimieren und die Netzwerkleistung zu verbessern. Weitere Informationen finden Sie unter [NAT Settings](../../interface_guide/nat_settings.md).
 
 ## System {#system}
 
@@ -338,9 +313,7 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     * System Info: Greifen Sie auf detaillierte Informationen zum System Ihres Routers zu, einschließlich Firmware-Version, Uptime und Netzwerkstatus.
     * LED Control: Schalten Sie die LED-Leuchten des Routers ein oder aus, um die visuellen Anzeigen des Geräts anzupassen.
 
-    Diese Funktionen liefern wichtige Einblicke und Steuerungsmöglichkeiten, damit Sie den Betrieb Ihres Routers effektiv verwalten und überwachen können.
-
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Overview](../../interface_guide/system_overview.md).
+    Diese Funktionen liefern wichtige Einblicke und Steuerungsmöglichkeiten, damit Sie den Betrieb Ihres Routers effektiv verwalten und überwachen können. Weitere Informationen finden Sie unter [Overview](../../interface_guide/system_overview.md).
 
 === "Upgrade"
 
@@ -349,9 +322,7 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     * Online Upgrade: Prüft automatisch auf dem Server des Herstellers, ob die neueste Firmware-Version verfügbar ist. Wenn eine neuere Version online verfügbar ist, können Sie sie installieren.
     * Local Upgrade: Laden Sie manuell eine Firmware-Datei von Ihrem Computer hoch, um den Router zu aktualisieren und dabei Version und Zeitpunkt des Upgrades selbst zu bestimmen.
 
-    Mit diesen Optionen halten Sie Ihren Router mit den neuesten Verbesserungen und Fehlerbehebungen aktuell.
-
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Upgrade](../../interface_guide/upgrade.md).
+    Mit diesen Optionen halten Sie Ihren Router mit den neuesten Verbesserungen und Fehlerbehebungen aktuell. Weitere Informationen finden Sie unter [Upgrade](../../interface_guide/upgrade.md).
 
 === "Scheduled Tasks"
 
@@ -362,17 +333,13 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     * 5GHz Wi-Fi Status Schedule: Erstellen Sie einen Zeitplan, um das 5GHz-Wi-Fi-Band zu bestimmten Zeiten zu aktivieren oder zu deaktivieren und so Netzwerknutzung und Energieeffizienz zu optimieren.
     * 2.4GHz Wi-Fi Status Schedule: Legen Sie einen Zeitplan zur Steuerung des 2.4GHz-Wi-Fi-Bands fest, um Netzwerkverfügbarkeit und Stromverbrauch besser zu verwalten.
     
-    Diese Planungsoptionen geben Ihnen mehr Kontrolle über den Betrieb Ihres Routers, damit er Ihren Anforderungen und Vorlieben besser entspricht.
-
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
+    Diese Planungsoptionen geben Ihnen mehr Kontrolle über den Betrieb Ihres Routers, damit er Ihren Anforderungen und Vorlieben besser entspricht. Weitere Informationen finden Sie unter [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
 
 === "Time Zone"
 
-    Auf der Seite Time Zone können Sie die korrekte Zeitzone für Ihren Router festlegen, damit alle geplanten Aufgaben, Protokolle und Systemereignisse gemäß Ihrer Ortszeit korrekt mit Zeitstempeln versehen werden. Diese Einstellung ist wichtig für eine präzise Protokollierung und die ordnungsgemäße Ausführung zeitbasierter Konfigurationen.
+    Auf der Seite Time Zone können Sie die korrekte Zeitzone für Ihren Router festlegen, damit alle geplanten Aufgaben, Protokolle und Systemereignisse gemäß Ihrer Ortszeit korrekt mit Zeitstempeln versehen werden. Diese Einstellung ist wichtig für eine präzise Protokollierung und die ordnungsgemäße Ausführung zeitbasierter Konfigurationen. Weitere Informationen finden Sie unter [Time Zone](../../interface_guide/time_zone.md).
 
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Time Zone](../../interface_guide/time_zone.md).
-
----
+<br>
 
 === "Log"
 
@@ -384,9 +351,7 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     * Cloud Log: Protokolle über Interaktionen und Aktivitäten im Zusammenhang mit den in den Router integrierten GoodCloud-Diensten.
     * Nginx Log: Protokolle des Nginx-Webservers, falls dieser auf dem Router verwendet wird, mit Details zu Webverkehr und Serveroperationen.
 
-    Zusätzlich verfügt die Seite über eine Schaltfläche Export Log, mit der Sie alle gesammelten Protokolle zur Analyse durch den technischen Support exportieren können. Diese Funktion ist besonders wertvoll bei der Diagnose komplexer Probleme und wenn professionelle Unterstützung erforderlich ist.
-
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Log](../../interface_guide/log.md).
+    Zusätzlich verfügt die Seite über eine Schaltfläche Export Log, mit der Sie alle gesammelten Protokolle zur Analyse durch den technischen Support exportieren können. Diese Funktion ist besonders wertvoll bei der Diagnose komplexer Probleme und wenn professionelle Unterstützung erforderlich ist. Weitere Informationen finden Sie unter [Log](../../interface_guide/log.md).
 
 === "Security"
 
@@ -396,18 +361,12 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     * Local Access Control: Verwalten und beschränken Sie den Zugriff auf die Router-Oberfläche von Geräten aus Ihrem lokalen Netzwerk.
     * Remote Access Control: Konfigurieren und beschränken Sie den Zugriff auf die Router-Oberfläche von entfernten Standorten über das Internet, um die Sicherheit gegenüber externen Bedrohungen zu erhöhen.
 
-    Diese Einstellungen helfen Ihnen, eine sichere Netzwerkumgebung aufrechtzuerhalten und sowohl Ihren Router als auch die verbundenen Geräte zu schützen.
-
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Security](../../interface_guide/security.md).
+    Diese Einstellungen helfen Ihnen, eine sichere Netzwerkumgebung aufrechtzuerhalten und sowohl Ihren Router als auch die verbundenen Geräte zu schützen. Weitere Informationen finden Sie unter [Security](../../interface_guide/security.md).
 
 === "Reset Firmware"
 
-    Auf der Seite Reset Firmware können Sie die aktuell installierte Firmware-Version Ihres Routers auf die Werkseinstellungen zurücksetzen, wobei alle benutzerdefinierten Konfigurationen gelöscht werden. Dieser Vorgang stellt die Standardeinstellungen der derzeit installierten Firmware-Version wieder her. Das kann hilfreich sein, um hartnäckige Probleme zu beheben oder mit einer sauberen Standardkonfiguration der aktuellen Firmware neu zu beginnen.
-
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Reset Firmware](../../interface_guide/reset_firmware.md).
+    Auf der Seite Reset Firmware können Sie die aktuell installierte Firmware-Version Ihres Routers auf die Werkseinstellungen zurücksetzen, wobei alle benutzerdefinierten Konfigurationen gelöscht werden. Dieser Vorgang stellt die Standardeinstellungen der derzeit installierten Firmware-Version wieder her. Das kann hilfreich sein, um hartnäckige Probleme zu beheben oder mit einer sauberen Standardkonfiguration der aktuellen Firmware neu zu beginnen. Weitere Informationen finden Sie unter [Reset Firmware](../../interface_guide/reset_firmware.md).
 
 === "Advanced Settings"
 
-    Die Seite Advanced Settings bietet Zugriff auf erweiterte Konfigurationsoptionen über die OpenWrt-LuCI-Oberfläche. Damit können erfahrene Benutzer die Einstellungen und Funktionen ihres Routers über die grundlegenden Oberflächenoptionen hinaus fein abstimmen. Dazu gehören detaillierte Netzwerkkonfigurationen, Firewall-Einstellungen und weitere erweiterte Systemanpassungen.
-
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Advanced Settings](../../interface_guide/advanced_settings.md).
+    Die Seite Advanced Settings bietet Zugriff auf erweiterte Konfigurationsoptionen über die OpenWrt-LuCI-Oberfläche. Damit können erfahrene Benutzer die Einstellungen und Funktionen ihres Routers über die grundlegenden Oberflächenoptionen hinaus fein abstimmen. Dazu gehören detaillierte Netzwerkkonfigurationen, Firewall-Einstellungen und weitere erweiterte Systemanpassungen. Weitere Informationen finden Sie unter [Advanced Settings](../../interface_guide/advanced_settings.md).

@@ -102,9 +102,7 @@ Web ブラウザーを開き、アドレスバーに `192.168.8.1` を入力し�
 
 Web管理パネルの左側で、**INTERNET**に移動します。
 
-このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。Setup Wizardを使用すると、案内に従ってインターネット接続を設定できます。
-
-設定方法は、[Internet](../../interface_guide/internet.md)を参照してください。
+このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。Setup Wizardを使用すると、案内に従ってインターネット接続を設定できます。 詳細は、[Internet](../../interface_guide/internet.md)を参照してください。
 
 ## Wireless {#wireless}
 
@@ -144,21 +142,33 @@ Web管理パネルの左側で、**CLOUD SERVICES**に移動します。
 
 Web管理パネルの左側で、**VPN**に移動します。
 
-VPN（仮想プライベートネットワーク）は、デバイスと VPN サーバー間に安全な暗号化トラフィックを作成します。VPN クライアントとしてプライバシーとセキュリティを強化できるほか、VPN サーバーとしてリモートネットワークへアクセスすることもできます。Slate 7 Pro は OpenVPN と WireGuard をサポートしています。
+VPN（仮想プライベートネットワーク）は、デバイスとVPNサーバーの間に安全な暗号化トンネルを作成します。VPNクライアントのプライバシーとセキュリティを強化し、VPNサーバー側のリモートネットワークへのアクセスを可能にします。
 
-=== "OpenVPN"
+OpenVPN は、仮想プライベートネットワークの技術を使用して、安全なサイトツーサイト接続やポイントツーポイント接続を確立するオープンソースのVPNプロトコルです。
 
-    Slate 7 Pro（および他の GL.iNet ルーター）は、高いセキュリティを備えた OpenVPN プロトコルをサポートしています。OpenVPN を設定するには、以下のチュートリアルを参照してください。
+WireGuard® は、最先端の暗号技術を使用する、シンプルで高速な最新のVPNです。IPSec よりも高速で、シンプルかつ軽量で使いやすく、複雑な設定の手間を減らすことを目指しています。
 
-    * [OpenVPN クライアントの設定方法](../../interface_guide/openvpn_client.md)
-    * [OpenVPN サーバーの設定方法](../../interface_guide/openvpn_server.md)
+以下のタブをクリックすると、GL.iNetルーターのVPN機能を確認できます。
 
-=== "WireGuard"
+=== "VPN Dashboard"
 
-    Slate 7 Pro（および他の GL.iNet ルーター）は、高速で扱いやすい WireGuard プロトコルをサポートしています。WireGuard を設定するには、以下のチュートリアルを参照してください。
+    VPN Dashboard には、ルーティングルール、接続先サーバー、トラフィック統計、クライアント仮想IP、接続ログなどのVPN接続情報が表示されます。また、VPNキルスイッチ、IPマスカレーディング、MTUなどの詳細設定も行えます。詳細は、[VPN Dashboard](../../interface_guide/vpn_dashboard.md)を参照してください。
 
-    * [WireGuard クライアントの設定方法](../../interface_guide/wireguard_client.md)
-    * [WireGuard サーバーの設定方法](../../interface_guide/wireguard_server.md)
+=== "OpenVPN Client"
+
+    OpenVPN Client ページでは、統合されているVPNサービス NordVPN にログインし、VPN接続に使用するプロファイルを簡単にダウンロードできます。他のVPNサービスを契約している場合は、設定ファイルを手動でアップロードすることもできます。詳細は、[OpenVPN Client](../../interface_guide/openvpn_client.md)を参照してください。
+
+=== "OpenVPN Server"
+
+    OpenVPN Server ページでは、ルーターをOpenVPNサーバーとして設定できます。トンネルIP、通信プロトコル、待受ポート、認証方法などのパラメーターを変更する場合は、クライアントの接続に使用する設定ファイルをエクスポートする前に、このページで直接設定できます。詳細は、[OpenVPN Server](../../interface_guide/openvpn_server.md)を参照してください。
+
+=== "WireGuard Client"
+
+    WireGuard Client ページでは、統合されている一部のVPNサービスにログインし、VPN接続に使用するプロファイルを簡単にダウンロードできます。他のVPNサービスを契約している場合は、設定ファイルを手動でアップロードすることもできます。詳細は、[WireGuard Client](../../interface_guide/wireguard_client.md)を参照してください。
+
+=== "WireGuard Server"
+
+    WireGuard Server ページでは、ルーターをWireGuardサーバーとして設定できます。Tunnel IP、Listen Port、PrivateKey&PublicKeyなどのパラメーターを変更する場合は、クライアントの接続に使用する設定ファイルをエクスポートする前に、このページで直接設定できます。詳細は、[WireGuard Server](../../interface_guide/wireguard_server.md)を参照してください。
 
 ## ネットワーク {#network}
 
@@ -182,7 +192,7 @@ Web管理パネルの左側で、**NETWORK**に移動します。
 
     ゲストネットワークの設定については、[Guest Network](../../interface_guide/guest_network.md) を参照してください。
 
----
+<br>
 
 === "DNS"
 
@@ -202,7 +212,7 @@ Web管理パネルの左側で、**NETWORK**に移動します。
 
     IPV6 の設定については、[IPV6](../../interface_guide/ipv6.md) を参照してください。
 
----
+<br>
 
 === "IGMP Snooping"
 
@@ -218,12 +228,7 @@ Web管理パネルの左側で、**NETWORK**に移動します。
 
 === "Drop-in Gateway"
 
-    Drop-in Gatewayは、既存のメインルーターを交換または再設定せずに機能を拡張できる柔軟な機能です。GL.iNetルーターをDrop-in Gatewayとして設定することで、既存のネットワークへAdGuard Home、VPN、暗号化DNSなどの高度な機能を追加できます。
-
-    ドロップインゲートウェイの設定については、以下のリンクを参照してください。
-
-    - [Drop-in Gateway](../../interface_guide/drop-in_gateway.md)
-    - [ドロップインゲートウェイの設定方法](../../tutorials/how_to_set_up_drop_in_gateway.md)
+    Drop-in Gatewayは、既存のメインルーターを交換または再設定せずに機能を拡張できる柔軟な機能です。GL.iNetルーターをDrop-in Gatewayとして設定することで、既存のネットワークへAdGuard Home、VPN、暗号化DNSなどの高度な機能を追加できます。 詳細は、[Drop-in Gateway](../../interface_guide/drop-in_gateway.md)を参照してください。
 
 === "Network Acceleration"
 
@@ -239,41 +244,29 @@ Web管理パネルの左側で、**FLOW CONTROL**に移動します。
 
     DPI（Deep Packet Inspection）は、インテリジェントなネットワーク管理を支える中核機能です。従来のルーターが送信元または宛先アドレスの識別にとどまるのに対し、パケットペイロードを詳細に解析し、シグネチャライブラリとの照合によってユーザーがアクセスしているアプリケーションや Web サイトを正確に識別できます。これにより、より細かなトラフィック分類と制御が可能になります。
 
-    [Netify](https://www.netify.ai/){target="_blank"} と統合された GL.iNet の DPI 機能は、軽量な組み込みプラグインを採用して効率的な展開を実現しています。Netify のオンライン更新シグネチャデータベースにより、より正確かつ効率的なネットワーク管理を行えます。
-
-    詳細は[DPI Engine](../../interface_guide/dpi_engine.md)を参照してください。
+    [Netify](https://www.netify.ai/){target="_blank"} と統合された GL.iNet の DPI 機能は、軽量な組み込みプラグインを採用して効率的な展開を実現しています。Netify のオンライン更新シグネチャデータベースにより、より正確かつ効率的なネットワーク管理を行えます。 詳細は、[DPI Engine](../../interface_guide/dpi_engine.md)を参照してください。
 
 === "Data Statistics"
 
-    Data Statistics は、アプリケーション別にネットワーク使用量を分類して可視化するインテリジェントなトラフィック分析ダッシュボードです。リアルタイムおよび履歴トラフィックを監視し、ネットワークの状況把握と制御に役立ちます。
-
-    詳細は[Data Statistics](../../interface_guide/data_statistics.md)を参照してください。
+    Data Statistics は、アプリケーション別にネットワーク使用量を分類して可視化するインテリジェントなトラフィック分析ダッシュボードです。リアルタイムおよび履歴トラフィックを監視し、ネットワークの状況把握と制御に役立ちます。 詳細は、[Data Statistics](../../interface_guide/data_statistics.md)を参照してください。
 
 === "Content Filter"
 
-    Content Filter は、DPI ベースの分類により、有害または悪意のある Web サイトを自動的にブロックするオンライン安全機能です。ネットワークをクリーンで安全な状態に保つのに役立ちます。
+    Content Filter は、DPI ベースの分類により、有害または悪意のある Web サイトを自動的にブロックするオンライン安全機能です。ネットワークをクリーンで安全な状態に保つのに役立ちます。 詳細は、[Content Filter](../../interface_guide/content_filter.md)を参照してください。
 
-    詳細は[Content Filter](../../interface_guide/content_filter.md)を参照してください。
-
----
+<br>
 
 === "Parental Control"
 
-    Parental Control は、子どものデバイスを管理・制御するための機能です。スクリーンタイムの制限や、特定コンテンツへのアクセス制限などが含まれます。
-
-    詳細は[Parental Control](../../interface_guide/parental_control.md)を参照してください。
+    Parental Control は、子どものデバイスを管理・制御するための機能です。スクリーンタイムの制限や、特定コンテンツへのアクセス制限などが含まれます。 詳細は、[Parental Control](../../interface_guide/parental_control.md)を参照してください。
 
 === "QoS"
 
-    QoS（Quality of Service）は、ネットワーク混雑時にビデオ通話やゲームなどの重要な通信を優先し、帯域配分を最適化することで、遅延を減らしてネットワーク全体のパフォーマンスを向上させます。これはローカルクライアントトラフィックと VPN クライアントトンネルトラフィックに適用されますが、ルーターが VPN サーバーとして受信するトラフィックには適用されません。
-
-    詳細は[QoS](../../interface_guide/qos.md)を参照してください。
+    QoS（Quality of Service）は、ネットワーク混雑時にビデオ通話やゲームなどの重要な通信を優先し、帯域配分を最適化することで、遅延を減らしてネットワーク全体のパフォーマンスを向上させます。これはローカルクライアントトラフィックと VPN クライアントトンネルトラフィックに適用されますが、ルーターが VPN サーバーとして受信するトラフィックには適用されません。 詳細は、[QoS](../../interface_guide/qos.md)を参照してください。
 
 === "SQM"
 
-    SQM（Smart Queue Management）は、ルーターのネットワークトラフィックをインテリジェントに管理し、遅延やバッファブロートを最小限に抑えることで、ゲームや音声通話をより滑らかにします。
-
-    詳細は[SQM](../../interface_guide/sqm.md)を参照してください。
+    SQM（Smart Queue Management）は、ルーターのネットワークトラフィックをインテリジェントに管理し、遅延やバッファブロートを最小限に抑えることで、ゲームや音声通話をより滑らかにします。 詳細は、[SQM](../../interface_guide/sqm.md)を参照してください。
 
 ## セキュリティ {#security}
 
@@ -281,9 +274,7 @@ Web管理パネルの左側で、**SECURITY**に移動します。
 
 === "Port Forwarding"
 
-    ポートフォワーディングにより、インターネット上のリモートサーバーやデバイスが、プライベートネットワーク内のデバイスへアクセスできるようになります。
-
-    詳細は[Port Forwarding](../../interface_guide/port_forwarding.md)を参照してください。
+    ポートフォワーディングにより、インターネット上のリモートサーバーやデバイスが、プライベートネットワーク内のデバイスへアクセスできるようになります。 詳細は、[Port Forwarding](../../interface_guide/port_forwarding.md)を参照してください。
 
 === "Admin Access"
 
@@ -293,13 +284,11 @@ Web管理パネルの左側で、**SECURITY**に移動します。
     * Remote Access Control: インターネット経由でリモートからルーターのインターフェースへのアクセスを構成・制限し、外部からの脅威に対するセキュリティを強化します。
     * Open Ports on Router: ルーター上で開放するポートを管理し、潜在的な脆弱性や不正アクセスのリスクを抑えます。
 
-    詳細は[Admin Access](../../interface_guide/admin_access.md)を参照してください。
+    詳細は、[Admin Access](../../interface_guide/admin_access.md)を参照してください。
 
 === "NAT Mode"
 
-    NAT Mode ページでは、Full Cone NAT と SIP ALG（Application Layer Gateway）機能の有効 / 無効を切り替えられます。
-
-    詳細は[NAT Mode](../../interface_guide/nat_settings.md)を参照してください。
+    NAT Mode ページでは、Full Cone NAT と SIP ALG（Application Layer Gateway）機能の有効 / 無効を切り替えられます。 詳細は、[NAT Mode](../../interface_guide/nat_settings.md)を参照してください。
 
 ## アプリケーション {#applications}
 
@@ -323,7 +312,7 @@ Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
     ネットワークストレージの設定については、[Network Storage](../../interface_guide/network_storage.md) を参照してください。
 
----
+<br>
 
 === "AdGuard Home"
 
@@ -363,15 +352,11 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * Device Info: 稼働時間、ホスト名、モデル、アーキテクチャ、OpenWrt バージョン、カーネルバージョン、デバイス ID、デバイス MAC、デバイス S/N などの詳細情報を確認できます。
     * External Storage: USB ドライブや TF カードなど、接続された外部ストレージデバイスの状態を確認できます。
 
-    これらの機能により、ルーターの動作を効果的に管理・監視できます。
-
-    詳細は[Overview](../../interface_guide/system_overview.md)を参照してください。
+    これらの機能により、ルーターの動作を効果的に管理・監視できます。 詳細は、[Overview](../../interface_guide/system_overview.md)を参照してください。
 
 === "Admin Password"
 
-    Admin Passwordページでは、ルーターの管理インターフェース用パスワードを管理し、許可されたユーザーだけが設定を変更できるようにします。
-
-    詳細は[Admin Password](../../interface_guide/admin_password.md)を参照してください。
+    Admin Passwordページでは、ルーターの管理インターフェース用パスワードを管理し、許可されたユーザーだけが設定を変更できるようにします。 詳細は、[Admin Password](../../interface_guide/admin_password.md)を参照してください。
 
 === "Upgrade"
 
@@ -380,9 +365,9 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * Firmware Online Upgrade: メーカーのサーバーで最新のファームウェアバージョンを自動的に確認します。オンラインで利用できる場合はインストールできます。
     * Firmware Local Upgrade: コンピューターからファームウェアファイルを手動でアップロードし、アップグレードするバージョンやタイミングを管理できます。
 
-    詳細は[Upgrade](../../interface_guide/upgrade.md)を参照してください。
+    詳細は、[Upgrade](../../interface_guide/upgrade.md)を参照してください。
 
----
+<br>
 
 === "Scheduled Tasks"
 
@@ -392,9 +377,7 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * Schedule Reboot: 指定した間隔でルーターを自動再起動するよう設定し、最適なパフォーマンスと安定性の維持に役立ちます。
     * Wi-Fi Status Schedule: 6GHz / 5GHz / 2.4GHz / MLO Wi-Fiバンドを制御するスケジュールを設定し、ネットワークの可用性を管理して消費電力を抑えます。
 
-    これらの設定により、ルーターの動作をより柔軟にコントロールできます。
-
-    詳細は[Scheduled Tasks](../../interface_guide/scheduled_tasks.md)を参照してください。
+    これらの設定により、ルーターの動作をより柔軟にコントロールできます。 詳細は、[Scheduled Tasks](../../interface_guide/scheduled_tasks.md)を参照してください。
 
 === "Display Management"
 
@@ -406,27 +389,21 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     ‒ Screen Always On: タッチスクリーンを常時点灯させるか、無操作時に消灯させるかを切り替えます。
     ‒ Enable Screen Passcode: タッチスクリーン用のパスコードを設定し、追加のセキュリティを確保します。
 
-    詳細は[Display Management](../../interface_guide/display_management.md)を参照してください。
+    詳細は、[Display Management](../../interface_guide/display_management.md)を参照してください。
 
 === "Time Zone"
 
-    Time Zone ページでは、ルーターのタイムゾーンを正しく設定できます。これにより、すべてのスケジュールタスク、ログ、システムイベントに記録される時刻が現地時間に合わせて正確になります。この設定は、正確な記録の維持と、時間ベースの設定を正しく実行するために重要です。
+    Time Zone ページでは、ルーターのタイムゾーンを正しく設定できます。これにより、すべてのスケジュールタスク、ログ、システムイベントに記録される時刻が現地時間に合わせて正確になります。この設定は、正確な記録の維持と、時間ベースの設定を正しく実行するために重要です。 詳細は、[Time Zone](../../interface_guide/time_zone.md)を参照してください。
 
-    詳細は[Time Zone](../../interface_guide/time_zone.md)を参照してください。
-
----
+<br>
 
 === "Toggle Button Settings"
 
-    Toggle Button Settings ページでは、ルーターの物理トグルボタンに特定の機能を割り当て、すばやく操作できるように設定できます。よく使う機能へのショートカットとして利用でき、ルーター管理をより簡単にします。
-
-    詳細は[Toggle Button Settings](../../interface_guide/toggle_button_settings.md)を参照してください。
+    Toggle Button Settings ページでは、ルーターの物理トグルボタンに特定の機能を割り当て、すばやく操作できるように設定できます。よく使う機能へのショートカットとして利用でき、ルーター管理をより簡単にします。 詳細は、[Toggle Button Settings](../../interface_guide/toggle_button_settings.md)を参照してください。
 
 === "Reset Firmware"
 
-    Reset Firmware ページでは、ルーターの現在のファームウェアバージョンをデフォルト設定にリセットし、すべてのカスタム設定を消去できます。この処理により、ルーターは現在インストールされているファームウェアバージョンのデフォルト設定に戻ります。継続的な問題のトラブルシューティングや、現在のファームウェアのデフォルト設定からやり直す場合に便利です。
-
-    詳細は[Reset Firmware](../../interface_guide/reset_firmware.md)を参照してください。
+    Reset Firmware ページでは、ルーターの現在のファームウェアバージョンをデフォルト設定にリセットし、すべてのカスタム設定を消去できます。この処理により、ルーターは現在インストールされているファームウェアバージョンのデフォルト設定に戻ります。継続的な問題のトラブルシューティングや、現在のファームウェアのデフォルト設定からやり直す場合に便利です。 詳細は、[Reset Firmware](../../interface_guide/reset_firmware.md)を参照してください。
 
 === "Log"
 
@@ -438,12 +415,8 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * Cloud Log: ルーターに統合された GoodCloud サービスに関する操作ログ
     * Nginx Log: ルーターで使用されている場合、Nginx Web サーバーのアクセスや動作に関するログ
 
-    さらに、このページには Export Log ボタンがあり、収集したすべてのログをテクニカルサポートの分析用にエクスポートできます。この機能は、複雑な問題の診断や専門的なサポートを受ける際に非常に役立ちます。
-
-    詳細は[Log](../../interface_guide/log.md)を参照してください。
+    さらに、このページには Export Log ボタンがあり、収集したすべてのログをテクニカルサポートの分析用にエクスポートできます。この機能は、複雑な問題の診断や専門的なサポートを受ける際に非常に役立ちます。 詳細は、[Log](../../interface_guide/log.md)を参照してください。
 
 === "Advanced Settings"
 
-    Advanced Settings ページでは、OpenWrt LuCI インターフェースを通じて高度な設定オプションにアクセスできます。基本インターフェースでは扱わない、詳細なネットワーク設定、ファイアウォール設定、システムカスタマイズなどを行いたい上級ユーザー向けの機能です。
-
-    詳細は[Advanced Settings](../../interface_guide/advanced_settings.md)を参照してください。
+    Advanced Settings ページでは、OpenWrt LuCI インターフェースを通じて高度な設定オプションにアクセスできます。基本インターフェースでは扱わない、詳細なネットワーク設定、ファイアウォール設定、システムカスタマイズなどを行いたい上級ユーザー向けの機能です。 詳細は、[Advanced Settings](../../interface_guide/advanced_settings.md)を参照してください。

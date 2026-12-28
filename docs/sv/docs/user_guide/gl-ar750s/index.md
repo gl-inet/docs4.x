@@ -16,10 +16,9 @@ Förpackningen innehåller:
 - 1 x Slate (GL-AR750S)
 - 1 x Ethernet-kabel
 - 1 x tackkort
-- 1 x garantikort
 - 1 x nätadapter (vald kontakttyp)
 
-![gl-ar750s unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750s/first_time_setup/ar750s_unboxing.jpg){class="glboxshadow"}
+![gl-ar750s unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750s/first_time_setup/ar750s_unboxing.png){class="glboxshadow"}
 
 ## Specifikationer {#specifications}
 

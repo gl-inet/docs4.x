@@ -62,7 +62,7 @@ Kontrollera att de anslutna enheterna kan nå nätverket. Om HaLow-länken är s
 
 *Wi-Fi HaLow kan ha en räckvidd på upp till 1 km (0.6 miles), beroende på hinder, störningar och installationsmiljön.*
 
-## Användningsfall 1. Utöka täckningen med en enda enhet {#use-case-1-using-a-single-unit-to-extend-coverage}
+## Utöka täckningen med en enda enhet {#using-a-single-unit-to-extend-coverage}
 
 Om den befintliga huvudroutern inte stöder Sub-1 GHz Wi-Fi kan räckvidden vara för begränsad för att nå avlägsna IoT-enheter. Lägg till en HaLowLink 2-router för att utöka täckningen över långa avstånd med dess Sub-1 GHz-radio (HaLow), som når upp till 1 km (0.6 miles), och hålla avlägsna kameror, sensorer och andra smarta enheter anslutna.
 
@@ -70,7 +70,7 @@ Om den befintliga huvudroutern inte stöder Sub-1 GHz Wi-Fi kan räckvidden vara
 
 Som visas ovan ansluter **HaLowLink 2** `192.168.20.0/24` till huvudroutern **GL-BE9300 Flint 3** `192.168.8.0/24` uppströms via en Ethernet-kabel eller Wi-Fi. För Wi-Fi konfigurerar du HaLowLink 2 som repeater. Enheter som kameror och sensorer kan därmed fortfarande ansluta till Wi-Fi via 2.4 GHz eller Sub-1 GHz, även om de befinner sig långt bort.
 
-## Användningsfall 2. Nå längre med två enheter {#use-case-2-using-two-units-for-further-distance}
+## Nå längre med två enheter {#using-two-units-for-further-distance}
 
 Om kameror, sensorer och andra IoT-enheter befinner sig för långt från huvudbyggnaden kan du installera två HaLowLink 2-enheter. Huvudenheten ansluter till internet via Ethernet, medan fjärrenheten ansluter tillbaka via en Sub-1 GHz Wi-Fi-anslutning (HaLow) med lång räckvidd, upp till 1 km*, och tillhandahåller 2.4 GHz Wi-Fi på den avlägsna platsen.
 
@@ -184,7 +184,7 @@ Gå till **CLOUD SERVICES** till vänster i webbadministrationspanelen.
 
 Gå till **VPN** till vänster i webbadministrationspanelen.
 
-Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafiktunnel mellan din enhet och VPN-servern. Det ger VPN-klienten ett extra lager av integritet och säkerhet och låter dig få åtkomst till ett fjärrnätverk på VPN-serverns sida.
+Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad tunnel mellan din enhet och VPN-servern. Det ger VPN-klienten ett extra lager av integritet och säkerhet och låter dig få åtkomst till ett fjärrnätverk på VPN-serverns sida.
 
 Klicka på flikarna nedan för att läsa om VPN-funktionerna på GL.iNet-routrar.
 
@@ -195,6 +195,9 @@ Klicka på flikarna nedan för att läsa om VPN-funktionerna på GL.iNet-routrar
 === "VPN Client Profile"
 
     På sidan VPN Client Profile kan du hantera VPN-klientanslutningar enklare. Du kan logga in på vissa integrerade VPN-tjänster och enkelt hämta deras profiler för VPN-anslutningen, eller manuellt ladda upp konfigurationsfiler som du har exporterat från en annan VPN-leverantörs webbplats. Mer information finns i [VPN Client Profile](../../interface_guide/vpn_client_profile.md).
+
+    - Om du vill konfigurera routern som OpenVPN-klient, se [OpenVPN Client](../../interface_guide/openvpn_client.md).
+    - Om du vill konfigurera routern som WireGuard-klient, se [WireGuard Client](../../interface_guide/wireguard_client.md).
 
 === "OpenVPN Server"
 
@@ -228,7 +231,7 @@ Gå till **NETWORK** till vänster i webbadministrationspanelen.
 
     På sidan DNS kan du ange anpassade DNS-servrar, aktivera skydd mot DNS-rebinding-attacker, åsidosätta DNS-inställningarna för alla klienter och tillåta att anpassad DNS åsidosätter VPN-DNS. Du kan använda DNS-servrar som hämtas automatiskt från uppströmsenheter eller ange anpassade DNS-servrar manuellt. Mer information finns i [DNS](../../interface_guide/dns.md).
 
----
+<br>
 
 === "IPv6"
 
@@ -326,7 +329,7 @@ Gå till **SYSTEM** till vänster i webbadministrationspanelen.
 
     Dessa schemaalternativ ger dig större kontroll över routerns drift så att den uppfyller dina behov och önskemål. Mer information finns i [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
 
----
+<br>
 
 === "Time Zone"
 

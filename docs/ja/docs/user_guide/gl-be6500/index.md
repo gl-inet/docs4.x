@@ -61,9 +61,7 @@ Webブラウザーでアドレスバーに`192.168.8.1`を入力してログイ�
 
     Flint 3eのWANポートをEthernetケーブルで上位デバイス（モデムなど）に接続します。
     
-    インターネットに正常に接続されると、INTERNETページのEthernetセクションに緑色のドットが表示されます。
-
-    詳細な手順については、[Ethernetケーブルでインターネットに接続する](../../interface_guide/internet_ethernet.md)を参照してください。
+    インターネットに正常に接続されると、INTERNETページのEthernetセクションに緑色のドットが表示されます。 詳細は、[Ethernetケーブルでインターネットに接続する](../../interface_guide/internet_ethernet.md)を参照してください。
 
 === "Repeater"
 
@@ -73,9 +71,7 @@ Webブラウザーでアドレスバーに`192.168.8.1`を入力してログイ�
     2. 利用可能なWi-Fiネットワークから選択します。
     3. パスワードを入力し、**Apply**をクリックします。
     
-    インターネットに正常に接続されると、INTERNETページのRepeaterセクションに緑色のドットが表示されます。
-
-    詳細な手順については、[既存のWi-Fiネットワークでインターネットに接続する](../../interface_guide/internet_repeater.md)を参照してください。
+    インターネットに正常に接続されると、INTERNETページのRepeaterセクションに緑色のドットが表示されます。 詳細は、[既存のWi-Fiネットワークでインターネットに接続する](../../interface_guide/internet_repeater.md)を参照してください。
 
 === "Tethering"
 
@@ -85,9 +81,7 @@ Webブラウザーでアドレスバーに`192.168.8.1`を入力してログイ�
     2. モバイルデバイスでSettingsを開き、USB Tetheringを有効にします。
     3. Web管理パネルのINTERNETページで、Tetheringセクションの**Connect**をクリックします。
     
-    ルーターがインターネットに正常に接続されると、INTERNETページのTetheringセクションに緑色のドットが表示されます。
-
-    詳細な手順については、[USBテザリングでインターネットに接続する](../../interface_guide/internet_tethering.md)を参照してください。
+    ルーターがインターネットに正常に接続されると、INTERNETページのTetheringセクションに緑色のドットが表示されます。 詳細は、[USBテザリングでインターネットに接続する](../../interface_guide/internet_tethering.md)を参照してください。
 
 === "Cellular"
 
@@ -95,9 +89,7 @@ Webブラウザーでアドレスバーに`192.168.8.1`を入力してログイ�
 
     Flint 3eのUSBポートにセルラーUSBモデムを挿入します。USBモデムのインターネット接続を、接続中のすべてのデバイスで共有する場合に便利です。
 
-    インターネットに正常に接続されると、INTERNETページのCellularセクションに緑色のドットが表示されます。
-
-    詳細な手順については、[Cellularでインターネットに接続する](../../interface_guide/internet_cellular.md)を参照してください。
+    インターネットに正常に接続されると、INTERNETページのCellularセクションに緑色のドットが表示されます。 詳細は、[Cellularでインターネットに接続する](../../interface_guide/internet_cellular.md)を参照してください。
 
 ---
 
@@ -107,9 +99,7 @@ Webブラウザーでアドレスバーに`192.168.8.1`を入力してログイ�
 
 Web管理パネルの左側で、**INTERNET**に移動します。
 
-このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。Setup Wizardを使用すると、案内に従ってインターネット接続を設定できます。
-
-設定方法は、[Internet](../../interface_guide/internet.md)を参照してください。
+このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。Setup Wizardを使用すると、案内に従ってインターネット接続を設定できます。 詳細は、[Internet](../../interface_guide/internet.md)を参照してください。
 
 ## Wireless {#wireless}
 
@@ -147,21 +137,28 @@ Web管理パネルの左側で、**CLOUD SERVICES**に移動します。
 
 Web管理パネルの左側で、**VPN**に移動します。
 
-VPN（仮想プライベートネットワーク）は、デバイスと VPN サーバー間に安全で暗号化された通信を作成します。プライバシーとセキュリティを強化し（VPN クライアント）、リモートネットワークへのアクセス（VPN サーバー）も可能にします。Flint 3e は OpenVPN と WireGuard に対応しています。
+VPN（仮想プライベートネットワーク）は、デバイスとVPNサーバーの間に、安全で暗号化されたトラフィックトンネルを作成します。VPNクライアントのプライバシーとセキュリティを強化し、VPNサーバー側のリモートネットワークへのアクセスを可能にします。
 
-=== "OpenVPN"
-    
-    Flint 3e（およびその他のGL.iNetルーター）は強力なセキュリティを提供するOpenVPNプロトコルをサポートしています。OpenVPNを設定するには、以下のチュートリアルに従ってください：
+以下のタブをクリックすると、GL.iNetルーターのVPN機能を確認できます。
 
-    * [OpenVPNクライアントの設定方法](../../interface_guide/openvpn_client.md)
-    * [OpenVPNサーバーの設定方法](../../interface_guide/openvpn_server.md)
+=== "VPN Dashboard"
 
-=== "WireGuard"
-    
-    Flint 3e（およびその他のGL.iNetルーター）は、高速性と利便性を備えたWireGuardプロトコルをサポートしています。WireGuardを設定するには、以下のチュートリアルに従ってください：
+    VPN Dashboardには、ルーティングルール、接続中のサーバー、トラフィック統計、クライアント仮想IP、接続ログなどのVPN接続の詳細が表示されます。また、VPNキルスイッチ、IPマスカレーディング、MTUなどの詳細設定も行えます。詳細は、[VPN Dashboard](../../interface_guide/vpn_dashboard.md)を参照してください。
 
-    * [WireGuardクライアントの設定方法](../../interface_guide/wireguard_client.md)
-    * [WireGuardサーバーの設定方法](../../interface_guide/wireguard_server.md)
+=== "VPN Client Profile"
+
+    VPN Client Profileページでは、VPNクライアント接続をより簡単に管理できます。統合されている一部のVPNサービスにログインして接続プロファイルをダウンロードしたり、他のVPNプロバイダーのWebサイトからエクスポートした設定ファイルを手動でアップロードしたりできます。詳細は、[VPN Client Profile](../../interface_guide/vpn_client_profile.md)を参照してください。
+
+    - ルーターをOpenVPNクライアントとして設定するには、[OpenVPN Client](../../interface_guide/openvpn_client.md)を参照してください。
+    - ルーターをWireGuardクライアントとして設定するには、[WireGuard Client](../../interface_guide/wireguard_client.md)を参照してください。
+
+=== "OpenVPN Server"
+
+    OpenVPNは、仮想プライベートネットワークの技術を使用して、安全なサイトツーサイト接続またはポイントツーポイント接続を確立するオープンソースのVPNプロトコルです。 ルーターをOpenVPNサーバーとして設定できます。 詳細は、[OpenVPN Server](../../interface_guide/openvpn_server.md)を参照してください。
+
+=== "WireGuard Server"
+
+    WireGuard®は、最新の暗号技術を利用する、シンプルで高速な現代的なVPNです。IPSecより高速で、シンプルかつ軽量で、使いやすく、複雑さを回避することを目指しています。 ルーターをWireGuardサーバーとして設定できます。 詳細は、[WireGuard Server](../../interface_guide/wireguard_server.md)を参照してください。
 
 ## ネットワーク {#network}
 
@@ -191,7 +188,7 @@ Web管理パネルの左側で、**NETWORK**に移動します。
 
     IoT Network の設定については、[IoT Network](../../interface_guide/iot_network.md)を参照してください。
 
----
+<br>
 
 === "DNS"
 
@@ -217,7 +214,7 @@ Web管理パネルの左側で、**NETWORK**に移動します。
     
     IGMPスヌーピングの設定については、[IGMP Snooping](../../interface_guide/igmp_snooping.md)を参照してください。
 
----
+<br>
 
 === "Network Mode"
 
@@ -227,12 +224,7 @@ Web管理パネルの左側で、**NETWORK**に移動します。
 
 === "Drop-in gateway"
 
-    ドロップインゲートウェイは、AdGuard Home、暗号化DNS、VPNクライアントを含むメインルーターの機能を拡張します。
-    
-    ドロップインゲートウェイの設定については、以下のリンクを参照してください：
-    
-    - [Drop-in Gateway](../../interface_guide/drop-in_gateway.md)
-    - [ドロップインゲートウェイの設定方法](../../tutorials/how_to_set_up_drop_in_gateway.md)
+    ドロップインゲートウェイは、AdGuard Home、暗号化DNS、VPNクライアントを含むメインルーターの機能を拡張します。 詳細は、[Drop-in Gateway](../../interface_guide/drop-in_gateway.md)を参照してください。
 
 === "Network Acceleration"
 
@@ -248,35 +240,25 @@ Web管理パネルの左側で、**FLOW CONTROL**に移動します。
 
     DPI（Deep Packet Inspection）は、インテリジェントなネットワーク管理の中核となる機能です。送信元または宛先アドレスのみを識別する従来のルーターの制約を超え、パケットのペイロードを詳細に分析します。シグネチャライブラリとの照合により、ユーザーが利用するアプリケーションやWebサイトを正確に識別し、きめ細かなトラフィックの分類と制御を実現します。
     
-    GL.iNetのDPI機能は[Netify](https://www.netify.ai/){target="_blank"}と統合され、効率的に導入できる軽量な組み込みプラグインを使用しています。Netifyのオンライン更新対応シグネチャデータベースにより、信頼性の高い管理と、より正確で効率的なネットワーク制御が可能になります。
-
-    詳細な手順については、[DPI Engine](../../interface_guide/dpi_engine.md)を参照してください。
+    GL.iNetのDPI機能は[Netify](https://www.netify.ai/){target="_blank"}と統合され、効率的に導入できる軽量な組み込みプラグインを使用しています。Netifyのオンライン更新対応シグネチャデータベースにより、信頼性の高い管理と、より正確で効率的なネットワーク制御が可能になります。 詳細は、[DPI Engine](../../interface_guide/dpi_engine.md)を参照してください。
 
 === "Data Statistics"
 
-    Data Statisticsは、アプリケーション別にネットワーク使用量を分類して可視化するインテリジェントなトラフィック分析ダッシュボードです。リアルタイムと過去のトラフィックを監視し、ネットワークの状態を把握して管理できます。
-
-    詳細な手順については、[Data Statistics](../../interface_guide/data_statistics.md)を参照してください。
+    Data Statisticsは、アプリケーション別にネットワーク使用量を分類して可視化するインテリジェントなトラフィック分析ダッシュボードです。リアルタイムと過去のトラフィックを監視し、ネットワークの状態を把握して管理できます。 詳細は、[Data Statistics](../../interface_guide/data_statistics.md)を参照してください。
 
 === "Content Filter"
 
-    Content Filterは、DPIベースの分類を利用したオンライン保護機能です。有害または悪意のあるWebサイトを自動的にブロックし、ネットワークを安全に保ちます。
+    Content Filterは、DPIベースの分類を利用したオンライン保護機能です。有害または悪意のあるWebサイトを自動的にブロックし、ネットワークを安全に保ちます。 詳細は、[Content Filter](../../interface_guide/content_filter.md)を参照してください。
 
-    詳細な手順については、[Content Filter](../../interface_guide/content_filter.md)を参照してください。
-
----
+<br>
 
 === "QoS"
 
-    QoS（Quality of Service）は、ネットワークの混雑時にビデオ通話やゲームなどの重要な通信を優先し、帯域幅の割り当てを最適化します。これにより、遅延を軽減してネットワーク全体の性能を向上させます。この機能はローカルクライアントのトラフィックとVPNクライアントのトンネルトラフィックに適用されますが、ルーターがVPNサーバーとして受信するトラフィックには適用されません。
-
-    詳細な手順については、[QoS](../../interface_guide/qos.md)を参照してください。
+    QoS（Quality of Service）は、ネットワークの混雑時にビデオ通話やゲームなどの重要な通信を優先し、帯域幅の割り当てを最適化します。これにより、遅延を軽減してネットワーク全体の性能を向上させます。この機能はローカルクライアントのトラフィックとVPNクライアントのトンネルトラフィックに適用されますが、ルーターがVPNサーバーとして受信するトラフィックには適用されません。 詳細は、[QoS](../../interface_guide/qos.md)を参照してください。
 
 === "SQM"
 
-    SQM（Smart Queue Management）は、ルーターのネットワークトラフィックをインテリジェントに管理して遅延と「バッファブロート」を抑え、ゲームや音声通話をより滑らかにします。
-
-    詳細な手順については、[SQM](../../interface_guide/sqm.md)を参照してください。
+    SQM（Smart Queue Management）は、ルーターのネットワークトラフィックをインテリジェントに管理して遅延と「バッファブロート」を抑え、ゲームや音声通話をより滑らかにします。 詳細は、[SQM](../../interface_guide/sqm.md)を参照してください。
 
 === "Parental Control"
 
@@ -296,9 +278,7 @@ Web管理パネルの左側で、**SECURITY**に移動します。
 
 === "ACL"
 
-    ACL（Access Control List）では、接続プロトコル、デバイスアドレス、ポートに基づくルールを作成し、ネットワークトラフィックを管理できます。ネットワークアクセスを許可するかブロックするかを制御します。複数のACLルールが競合する場合は、優先度の高いルールが適用されます。
-
-    詳細は[ACL](../../interface_guide/acl.md)を参照してください。
+    ACL（Access Control List）では、接続プロトコル、デバイスアドレス、ポートに基づくルールを作成し、ネットワークトラフィックを管理できます。ネットワークアクセスを許可するかブロックするかを制御します。複数のACLルールが競合する場合は、優先度の高いルールが適用されます。 詳細は、[ACL](../../interface_guide/acl.md)を参照してください。
 
 === "Admin Access"
 
@@ -308,7 +288,7 @@ Web管理パネルの左側で、**SECURITY**に移動します。
     * リモートアクセス制御：インターネット経由でリモートの場所からルーターのインターフェースへのアクセスを構成および制限し、外部脅威に対するセキュリティを強化します。
     * ルーターで開いているポート：ルーター上で開いているポートを制御し、潜在的な脆弱性と不正アクセスを制限します。
 
-    詳細は[Admin Access](../../interface_guide/admin_access.md)を参照してください。
+    詳細は、[Admin Access](../../interface_guide/admin_access.md)を参照してください。
 
 === "NAT Mode"
 
@@ -338,7 +318,7 @@ Web管理パネルの左側で、**APPLICATIONS**に移動します。
     
     ネットワークストレージの設定については、[Network Storage](../../interface_guide/network_storage.md)を参照してください。
 
----
+<br>
 
 === "AdGuard Home"
 
@@ -348,9 +328,7 @@ Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
 === "Bark"
 
-    Flint 3eに統合されたBarkサービスは、子どものデジタル環境を保護し、包括的なオンライン保護を提供します。通常は有料サブスクリプションが必要ですが、Barkとの提携により、GL.iNetはFlint 3eを含む一部のルーターモデルでBark Homeプランを無料提供しています。追加料金なしで高度な監視とアラートを利用できます。
-
-    詳細は[Bark](../../interface_guide/bark.md)を参照してください。
+    Flint 3eに統合されたBarkサービスは、子どものデジタル環境を保護し、包括的なオンライン保護を提供します。通常は有料サブスクリプションが必要ですが、Barkとの提携により、GL.iNetはFlint 3eを含む一部のルーターモデルでBark Homeプランを無料提供しています。追加料金なしで高度な監視とアラートを利用できます。 詳細は、[Bark](../../interface_guide/bark.md)を参照してください。
 
 === "Tailscale"
 
@@ -366,9 +344,7 @@ Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
 === "Tor"
 
-    Tor（The Onion Routerの略）は、インターネット上での匿名通信を可能にするプライバシー重視のネットワークです。インターネットトラフィックをボランティアが運営する一連のサーバー（ノード）経由でルーティングしてユーザーの位置情報や利用状況を隠し、オンライン活動の追跡を困難にします。
-    
-    詳細は[Tor](../../interface_guide/tor.md)を参照してください。
+    Tor（The Onion Routerの略）は、インターネット上での匿名通信を可能にするプライバシー重視のネットワークです。インターネットトラフィックをボランティアが運営する一連のサーバー（ノード）経由でルーティングしてユーザーの位置情報や利用状況を隠し、オンライン活動の追跡を困難にします。 詳細は、[Tor](../../interface_guide/tor.md)を参照してください。
 
 ## システム {#system}
 
@@ -385,15 +361,11 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * デバイス情報：ルーターのシステムに関する詳細情報（アップタイム、ホスト名、モデル、アーキテクチャ、OpenWrtバージョン、カーネルバージョン、デバイスID、デバイスMAC、デバイスS/N）にアクセスします。
     * 外部ストレージ：ルーターに接続されたUSBドライブやTFカードなどの外部ストレージデバイスの状態を確認します。
     
-    これらの機能は、ルーターの操作を効果的に管理および監視するのに役立つ重要な洞察とコントロールを提供します。
-
-    詳細な手順については、[Overview](../../interface_guide/system_overview.md)を参照してください。
+    これらの機能は、ルーターの操作を効果的に管理および監視するのに役立つ重要な洞察とコントロールを提供します。 詳細は、[Overview](../../interface_guide/system_overview.md)を参照してください。
 
 === "Admin Password"
 
-    Admin Passwordページでは、ルーターの管理インターフェース用パスワードを管理し、許可されたユーザーだけが設定を変更できるようにします。
-
-    詳細は[Admin Password](../../interface_guide/admin_password.md)を参照してください。
+    Admin Passwordページでは、ルーターの管理インターフェース用パスワードを管理し、許可されたユーザーだけが設定を変更できるようにします。 詳細は、[Admin Password](../../interface_guide/admin_password.md)を参照してください。
 
 === "Upgrade"
 
@@ -402,9 +374,7 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * ファームウェアオンラインアップグレード：メーカーのサーバーで最新のファームウェアバージョンを自動的に確認します。オンラインで利用できる場合はインストールできます。
     * ファームウェアローカルアップグレード：コンピューターからファームウェアファイルを手動でアップロードしてルーターをアップデートし、アップグレードバージョンとタイミングを制御できます。
 
-    これらのオプションにより、最新の改善と修正でルーターを最新の状態に保つことができます。
-
-    詳細な手順については、[Upgrade](../../interface_guide/upgrade.md)を参照してください。
+    これらのオプションにより、最新の改善と修正でルーターを最新の状態に保つことができます。 詳細は、[Upgrade](../../interface_guide/upgrade.md)を参照してください。
 
 === "Scheduled Tasks"
 
@@ -414,23 +384,17 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * スケジュール再起動：ルーターを指定した間隔で自動的に再起動するように設定し、最適なパフォーマンスと安定性の維持に役立ちます。
     * Wi-Fiステータススケジュール：5GHz / 2.4GHz / MLO Wi-Fiバンドを制御するスケジュールを設定し、ネットワーク可用性と消費電力の管理を改善できます。
     
-    これらのスケジューリングオプションは、ルーターの操作をより詳細に制御し、特定のニーズと好みに合わせることができます。
+    これらのスケジューリングオプションは、ルーターの操作をより詳細に制御し、特定のニーズと好みに合わせることができます。 詳細は、[Scheduled Tasks](../../interface_guide/scheduled_tasks.md)を参照してください。
 
-    詳細な手順については、[Scheduled Tasks](../../interface_guide/scheduled_tasks.md)を参照してください。
-
----
+<br>
 
 === "Time Zone"
 
-    Time Zoneページでは、ルーターの正しいタイムゾーンを設定でき、すべてのスケジュールタスク、ログ、システムイベントが現地時間に従って正確にタイムスタンプ付けられます。この設定は、正確な記録の維持と、時間ベースの構成の適切な実行に不可欠です。
-
-    詳細な手順については、[Time Zone](../../interface_guide/time_zone.md)を参照してください。
+    Time Zoneページでは、ルーターの正しいタイムゾーンを設定でき、すべてのスケジュールタスク、ログ、システムイベントが現地時間に従って正確にタイムスタンプ付けられます。この設定は、正確な記録の維持と、時間ベースの構成の適切な実行に不可欠です。 詳細は、[Time Zone](../../interface_guide/time_zone.md)を参照してください。
 
 === "Reset Firmware"
 
-    Reset Firmwareページでは、ルーターの現在のファームウェアバージョンをデフォルト設定にリセットし、すべてのカスタム設定を消去できます。この処理により、ルーターは現在インストールされているファームウェアバージョンのデフォルト設定に戻ります。継続的な問題のトラブルシューティングや、現在のファームウェアのデフォルト設定からやり直す場合に便利です。
-
-    詳細な手順については、[Reset Firmware](../../interface_guide/reset_firmware.md)を参照してください。
+    Reset Firmwareページでは、ルーターの現在のファームウェアバージョンをデフォルト設定にリセットし、すべてのカスタム設定を消去できます。この処理により、ルーターは現在インストールされているファームウェアバージョンのデフォルト設定に戻ります。継続的な問題のトラブルシューティングや、現在のファームウェアのデフォルト設定からやり直す場合に便利です。 詳細は、[Reset Firmware](../../interface_guide/reset_firmware.md)を参照してください。
 
 === "Log"
 
@@ -442,12 +406,8 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * クラウドログ：ルーターに統合されたGoodCloudサービスに関連するインタラクションとアクティビティのログ。
     * Nginxログ：ルーターで使用されている場合は、Nginx Webサーバーからのログ。Webトラフィックとサーバー操作の詳細。
     
-    さらに、ページにはExport Logボタンがあり、収集したすべてのログをテクニカルサポートの分析用にエクスポートできます。この機能は、複雑な問題の診断や専門的なサポートを受ける際に非常に役立ちます。
-
-    詳細な手順については、[Log](../../interface_guide/log.md)を参照してください。
+    さらに、ページにはExport Logボタンがあり、収集したすべてのログをテクニカルサポートの分析用にエクスポートできます。この機能は、複雑な問題の診断や専門的なサポートを受ける際に非常に役立ちます。 詳細は、[Log](../../interface_guide/log.md)を参照してください。
 
 === "Advanced Settings"
 
-    Advanced Settingsページは、OpenWrt LuCIインターフェースを通じて高度な構成オプションへのアクセスを提供し、経験豊富なユーザーが基本インターフェースオプションを超えてルーターの設定と機能を微調整できます。これには、詳細なネットワーク設定、ファイアウォール設定、その他の高度なシステムカスタマイズが含まれます。
-
-    詳細な手順については、[Advanced Settings](../../interface_guide/advanced_settings.md)を参照してください。
+    Advanced Settingsページは、OpenWrt LuCIインターフェースを通じて高度な構成オプションへのアクセスを提供し、経験豊富なユーザーが基本インターフェースオプションを超えてルーターの設定と機能を微調整できます。これには、詳細なネットワーク設定、ファイアウォール設定、その他の高度なシステムカスタマイズが含まれます。 詳細は、[Advanced Settings](../../interface_guide/advanced_settings.md)を参照してください。

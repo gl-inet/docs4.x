@@ -62,7 +62,7 @@ HaLowLink 2는 가정, 농장, 창고, 별채 등에서 IoT 장치를 연결하�
 
 *Wi-Fi HaLow의 연결 거리는 장애물, 간섭 및 설치 환경에 따라 최대 1 km(0.6마일)에 이를 수 있습니다.*
 
-## 사용 사례 1. 한 대로 연결 범위 확장 {#use-case-1-using-a-single-unit-to-extend-coverage}
+## 한 대로 연결 범위 확장 {#using-a-single-unit-to-extend-coverage}
 
 기존 메인 라우터가 Sub-1 GHz Wi-Fi를 지원하지 않으면 멀리 있는 IoT 장치까지 연결 범위가 미치지 못할 수 있습니다. HaLowLink 2 라우터를 추가하면 최대 1 km(0.6마일)에 이르는 Sub-1 GHz(HaLow) 무선 연결로 범위를 확장하여 원격 카메라, 센서 및 기타 스마트 장치를 연결할 수 있습니다.
 
@@ -70,7 +70,7 @@ HaLowLink 2는 가정, 농장, 창고, 별채 등에서 IoT 장치를 연결하�
 
 위 그림과 같이 **HaLowLink 2** `192.168.20.0/24`는 이더넷 케이블 또는 Wi-Fi를 통해 업스트림 메인 라우터 **GL-BE9300 Flint 3** `192.168.8.0/24`에 연결됩니다(Wi-Fi를 사용하는 경우 리피터로 설정). 따라서 멀리 있는 카메라나 센서도 2.4 GHz 또는 Sub-1 GHz Wi-Fi를 통해 연결할 수 있습니다.
 
-## 사용 사례 2. 두 대로 더 먼 거리 연결 {#use-case-2-using-two-units-for-further-distance}
+## 두 대로 더 먼 거리 연결 {#using-two-units-for-further-distance}
 
 카메라, 센서 및 기타 IoT 장치가 메인 건물에서 너무 멀리 떨어져 있으면 HaLowLink 2 두 대를 설치할 수 있습니다. 메인 장치는 이더넷으로 인터넷에 연결되고, 원격 장치는 최대 1 km*의 장거리 Sub-1 GHz(HaLow) Wi-Fi를 통해 메인 장치에 연결되어 원격 위치에 2.4 GHz Wi-Fi를 제공합니다.
 
@@ -184,7 +184,7 @@ Clients 페이지에는 연결된 장치에 관한 정보가 표시됩니다. �
 
 웹 관리 패널 왼쪽에서 **VPN**으로 이동하세요.
 
-VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화된 트래픽 터널을 생성합니다. VPN 클라이언트에 추가적인 개인정보 보호와 보안을 제공하고 VPN 서버 측의 원격 네트워크에 액세스할 수 있도록 합니다.
+VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화된 터널을 생성합니다. VPN 클라이언트에 추가적인 개인정보 보호와 보안을 제공하고 VPN 서버 측의 원격 네트워크에 액세스할 수 있도록 합니다.
 
 아래 탭을 클릭하여 GL.iNet 라우터의 VPN 기능을 알아보세요.
 
@@ -195,6 +195,9 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 === "VPN Client Profile"
 
     VPN Client Profile 페이지에서는 VPN 클라이언트 연결을 더 간편하게 관리할 수 있습니다. 일부 통합 VPN 서비스에 로그인하여 연결용 프로필을 쉽게 다운로드하거나 다른 VPN 제공업체 웹사이트에서 내보낸 구성 파일을 수동으로 업로드할 수 있습니다. 자세한 내용은 [VPN 클라이언트 프로필](../../interface_guide/vpn_client_profile.md)을 참조하세요.
+
+    - 라우터를 OpenVPN 클라이언트로 설정하려면 [OpenVPN Client](../../interface_guide/openvpn_client.md)를 참조하세요.
+    - 라우터를 WireGuard 클라이언트로 설정하려면 [WireGuard Client](../../interface_guide/wireguard_client.md)를 참조하세요.
 
 === "OpenVPN Server"
 
@@ -228,7 +231,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
     DNS 페이지에서는 사용자 지정 DNS 서버 설정, DNS 리바인딩 공격 방지 활성화, 모든 클라이언트의 DNS 설정 재정의 및 사용자 지정 DNS가 VPN DNS를 재정의하도록 허용하는 설정을 구성할 수 있습니다. 업스트림 장치에서 자동으로 받은 DNS 서버를 사용하거나 사용자 지정 DNS 서버를 수동으로 지정할 수 있습니다. 자세한 내용은 [DNS](../../interface_guide/dns.md)를 참조하세요.
 
----
+<br>
 
 === "IPv6"
 
@@ -268,7 +271,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
     * Remote Access Control: 인터넷을 통한 원격 위치에서 라우터 인터페이스로의 액세스를 설정하고 제한하여 외부 위협에 대한 보안을 강화합니다.
     * Open Ports on Router: 라우터에서 열리는 포트를 제어하여 잠재적인 취약점과 무단 액세스를 제한합니다.
 
-    자세한 내용은 [관리자 액세스](../../interface_guide/admin_access.md)를 참조하세요.
+    자세한 내용은 [관리자 액세스](../../interface_guide/admin_access.md) 문서를 참조하세요.
 
 === "NAT Mode"
 
@@ -326,7 +329,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화�
 
     이러한 예약 옵션을 통해 라우터 작동을 더 세밀하게 제어하고 필요와 선호에 맞게 사용할 수 있습니다. 자세한 내용은 [예약 작업](../../interface_guide/scheduled_tasks.md)을 참조하세요.
 
----
+<br>
 
 === "Time Zone"
 

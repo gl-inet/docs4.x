@@ -62,7 +62,7 @@ Verifica che i dispositivi collegati possano accedere alla rete. Se il collegame
 
 *La portata del Wi-Fi HaLow può raggiungere 1 km (0.6 miglia), a seconda degli ostacoli, delle interferenze e dell'ambiente di installazione.*
 
-## Caso d'uso 1. Estendere la copertura con una sola unità {#use-case-1-using-a-single-unit-to-extend-coverage}
+## Estendere la copertura con una sola unità {#using-a-single-unit-to-extend-coverage}
 
 Se il router principale non supporta il Wi-Fi Sub-1 GHz, la sua portata potrebbe essere insufficiente per raggiungere dispositivi IoT lontani. Aggiungi un router HaLowLink 2 per estendere la copertura su lunghe distanze con la radio Sub-1 GHz (HaLow), che raggiunge fino a 1 km (0.6 miglia), mantenendo connessi telecamere remote, sensori e altri dispositivi intelligenti.
 
@@ -70,7 +70,7 @@ Se il router principale non supporta il Wi-Fi Sub-1 GHz, la sua portata potrebbe
 
 Come mostrato sopra, **HaLowLink 2** `192.168.20.0/24` si collega al router principale **GL-BE9300 Flint 3** `192.168.8.0/24` a monte tramite un cavo Ethernet o Wi-Fi, configurandolo cioè come ripetitore. In questo modo, dispositivi come telecamere e sensori possono continuare a collegarsi al Wi-Fi tramite 2.4 GHz o Sub-1 GHz, anche se si trovano lontano.
 
-## Caso d'uso 2. Coprire distanze maggiori con due unità {#use-case-2-using-two-units-for-further-distance}
+## Coprire distanze maggiori con due unità {#using-two-units-for-further-distance}
 
 Se le telecamere, i sensori e gli altri dispositivi IoT si trovano troppo lontano dall'edificio principale, puoi installare una coppia di unità HaLowLink 2. L'unità principale si collega a Internet tramite Ethernet, mentre l'unità remota si collega alla principale tramite una connessione Wi-Fi Sub-1 GHz (HaLow) a lungo raggio, fino a 1 km*, e fornisce Wi-Fi a 2.4 GHz nella posizione remota.
 
@@ -184,7 +184,7 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLOUD S
 
 Nel menu laterale sinistro del pannello di amministrazione web, vai su **VPN**.
 
-Una VPN (rete privata virtuale) crea un tunnel di traffico sicuro e crittografato tra il dispositivo e il server VPN. Offre un ulteriore livello di privacy e sicurezza al client VPN e consente di accedere a una rete remota sul lato del server VPN.
+Una VPN (rete privata virtuale) crea un tunnel sicuro e crittografato tra il dispositivo e il server VPN. Offre un ulteriore livello di privacy e sicurezza al client VPN e consente di accedere a una rete remota sul lato del server VPN.
 
 Fai clic sulle schede seguenti per conoscere le funzioni VPN dei router GL.iNet.
 
@@ -195,6 +195,9 @@ Fai clic sulle schede seguenti per conoscere le funzioni VPN dei router GL.iNet.
 === "VPN Client Profile"
 
     La pagina VPN Client Profile semplifica la gestione delle connessioni del client VPN. Consente di accedere ad alcuni servizi VPN integrati e scaricarne facilmente i profili per la connessione VPN, oppure caricare manualmente i file di configurazione esportati dal sito web di un altro provider VPN. Per ulteriori informazioni, consulta [VPN Client Profile](../../interface_guide/vpn_client_profile.md).
+
+    - Per configurare il router come client OpenVPN, consulta [OpenVPN Client](../../interface_guide/openvpn_client.md).
+    - Per configurare il router come client WireGuard, consulta [WireGuard Client](../../interface_guide/wireguard_client.md).
 
 === "OpenVPN Server"
 
@@ -228,7 +231,7 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **NETWORK
 
     La pagina DNS consente di impostare server DNS personalizzati, abilitare la protezione dagli attacchi DNS rebinding, sovrascrivere le impostazioni DNS di tutti i client e consentire ai DNS personalizzati di sovrascrivere i DNS della VPN. Puoi utilizzare i server DNS ottenuti automaticamente dai dispositivi a monte oppure specificare manualmente server DNS personalizzati. Per ulteriori informazioni, consulta [DNS](../../interface_guide/dns.md).
 
----
+<br>
 
 === "IPv6"
 
@@ -326,7 +329,7 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM*
 
     Queste opzioni di pianificazione offrono un maggiore controllo sul funzionamento del router per adattarlo alle tue esigenze e preferenze. Per ulteriori informazioni, consulta [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
 
----
+<br>
 
 === "Time Zone"
 

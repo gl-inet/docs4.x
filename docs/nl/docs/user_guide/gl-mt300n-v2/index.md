@@ -44,9 +44,7 @@ Configureer je Mango met een van de ondersteunde methoden voor internetverbindin
 
     Sluit een Ethernet-kabel aan tussen de WAN-poort van je router en een upstream apparaat, zoals een modem.
 
-    Zodra de internetverbinding tot stand is gebracht, verschijnt in het gedeelte Ethernet op de pagina INTERNET een groene stip.
-
-    Raadpleeg [Verbinding maken met internet via een Ethernet-kabel](../../interface_guide/internet_ethernet.md) voor uitgebreide instructies.
+    Zodra de internetverbinding tot stand is gebracht, verschijnt in het gedeelte Ethernet op de pagina INTERNET een groene stip. Raadpleeg [Verbinding maken met internet via een Ethernet-kabel](../../interface_guide/internet_ethernet.md) voor meer informatie.
 
 === "Repeater"
 
@@ -56,9 +54,7 @@ Configureer je Mango met een van de ondersteunde methoden voor internetverbindin
     2. Selecteer een Wi-Fi-netwerk uit de beschikbare netwerken.
     3. Voer het wachtwoord in en klik op **Apply**.
 
-    Zodra de internetverbinding tot stand is gebracht, verschijnt in het gedeelte Repeater op de pagina INTERNET een groene stip.
-
-    Raadpleeg [Verbinding maken met internet via een bestaand Wi-Fi-netwerk](../../interface_guide/internet_repeater.md) voor uitgebreide instructies.
+    Zodra de internetverbinding tot stand is gebracht, verschijnt in het gedeelte Repeater op de pagina INTERNET een groene stip. Raadpleeg [Verbinding maken met internet via een bestaand Wi-Fi-netwerk](../../interface_guide/internet_repeater.md) voor meer informatie.
 
 === "Tethering"
 
@@ -68,9 +64,7 @@ Configureer je Mango met een van de ondersteunde methoden voor internetverbindin
     2. Ga op je mobiele apparaat naar Settings en schakel USB Tethering in.
     3. Klik op de pagina INTERNET van het webbeheerpaneel in het gedeelte Tethering op **Connect**.
 
-    Zodra de internetverbinding tot stand is gebracht, verschijnt in het gedeelte Tethering op de pagina INTERNET een groene stip.
-
-    Raadpleeg [Verbinding maken met internet via USB-tethering](../../interface_guide/internet_tethering.md) voor uitgebreide instructies.
+    Zodra de internetverbinding tot stand is gebracht, verschijnt in het gedeelte Tethering op de pagina INTERNET een groene stip. Raadpleeg [Verbinding maken met internet via USB-tethering](../../interface_guide/internet_tethering.md) voor meer informatie.
 
 === "Cellular"
 
@@ -82,7 +76,7 @@ Configureer je Mango met een van de ondersteunde methoden voor internetverbindin
     2. Zoek op de pagina INTERNET van het webbeheerpaneel het gedeelte Cellular en klik op **Connect**.
     3. Zodra de internetverbinding tot stand is gebracht, verschijnt in het gedeelte Cellular op de pagina INTERNET een groene stip.
 
-    Raadpleeg [Verbinding maken met internet via een USB-modem](../../interface_guide/internet_cellular.md) voor uitgebreide instructies.
+    Raadpleeg [Verbinding maken met internet via een USB-modem](../../interface_guide/internet_cellular.md) voor meer informatie.
 
 ---
 
@@ -92,45 +86,51 @@ De volgende gedeelten beschrijven elk menu in de linkernavigatiebalk van het web
 
 Ga links in het webbeheerpaneel naar **INTERNET**.
 
-Deze pagina toont de status van de internetverbinding van je router, de Wi-Fi-status en het aantal verbonden apparaten. Je kunt ook maximaal vier methoden voor internettoegang configureren: Ethernet, Repeater, Tethering en Cellular, afhankelijk van je routermodel.
-
-Raadpleeg [Internet](../../interface_guide/internet.md).
+Deze pagina toont de status van de internetverbinding van je router, de Wi-Fi-status en het aantal verbonden apparaten. Je kunt ook maximaal vier methoden voor internettoegang configureren: Ethernet, Repeater, Tethering en Cellular, afhankelijk van je routermodel. Raadpleeg [Internet](../../interface_guide/internet.md) voor meer informatie.
 
 ## Wireless {#wireless}
 
 Ga links in het webbeheerpaneel naar **WIRELESS**.
 
-Op de pagina Wireless kun je instellingen voor de Wi-Fi-netwerken op 2.4 GHz configureren, waaronder het inschakelen van Wi-Fi, het zendvermogen, de Wi-Fi-naam (SSID), de Wi-Fi-beveiligingsmodus en het wachtwoord, de zichtbaarheid van de SSID, de Wi-Fi-modus, bandbreedte en het kanaal.
-
-Raadpleeg [Wireless](../../interface_guide/wireless_v4.8.md) voor meer informatie.
+Op de pagina Wireless kun je instellingen voor de Wi-Fi-netwerken op 2.4 GHz configureren, waaronder het inschakelen van Wi-Fi, het zendvermogen, de Wi-Fi-naam (SSID), de Wi-Fi-beveiligingsmodus en het wachtwoord, de zichtbaarheid van de SSID, de Wi-Fi-modus, bandbreedte en het kanaal. Raadpleeg [Wireless](../../interface_guide/wireless_v4.8.md) voor meer informatie.
 
 ## Clients {#clients}
 
 Ga links in het webbeheerpaneel naar **CLIENTS**.
 
-De pagina Clients toont informatie over verbonden apparaten. Voor elke client worden de naam, het IP- en MAC-adres, de download- en uploadsnelheid en het totale verkeer weergegeven. Je kunt de client ook blokkeren en andere handelingen uitvoeren.
-
-Raadpleeg [Clients](../../interface_guide/clients.md) om Clients in te stellen.
+De pagina Clients toont informatie over verbonden apparaten. Voor elke client worden de naam, het IP- en MAC-adres, de download- en uploadsnelheid en het totale verkeer weergegeven. Je kunt de client ook blokkeren en andere handelingen uitvoeren. Raadpleeg [Clients](../../interface_guide/clients.md) voor meer informatie.
 
 ## VPN {#vpn}
 
 Ga links in het webbeheerpaneel naar **VPN**.
 
-Een VPN (virtual private network) maakt een beveiligde, versleutelde verbinding voor verkeer tussen je apparaat en de VPN-server. Een VPN biedt extra privacy en beveiliging via een VPN-client en geeft je via een VPN-server toegang tot een extern netwerk. Mango en andere GL.iNet-routers ondersteunen OpenVPN en WireGuard.
+Een VPN (virtual private network) maakt een beveiligde, versleutelde tunnel tussen je apparaat en de VPN-server. Het biedt extra privacy en beveiliging voor de VPN-client en geeft je toegang tot een extern netwerk aan de kant van de VPN-server.
 
-=== "OpenVPN"
+OpenVPN is een opensource-VPN-protocol dat technieken voor virtuele privénetwerken gebruikt om beveiligde site-to-site- of punt-tot-puntverbindingen tot stand te brengen.
 
-    Mango en andere GL.iNet-routers ondersteunen het OpenVPN-protocol, dat een sterke beveiliging biedt. Volg deze tutorials om OpenVPN in te stellen:
+WireGuard® is een eenvoudige, snelle en moderne VPN die geavanceerde cryptografie gebruikt. Het is bedoeld om sneller, eenvoudiger, compacter en nuttiger dan IPSec te zijn, zonder de bijbehorende complexiteit.
 
-    * [Een OpenVPN-client instellen](../../interface_guide/openvpn_client.md)
-    * [Een OpenVPN-server instellen](../../interface_guide/openvpn_server.md)
+Klik op de onderstaande tabbladen voor meer informatie over VPN-functies op GL.iNet-routers.
 
-=== "WireGuard"
+=== "VPN Dashboard"
 
-    Mango en andere GL.iNet-routers ondersteunen het WireGuard-protocol, dat hoge snelheden en gebruiksgemak biedt. Volg deze tutorials om WireGuard in te stellen:
+    Het VPN Dashboard toont gegevens over de VPN-verbinding, zoals routeringsregels, de verbonden server, verkeersstatistieken, het virtuele IP-adres van de client en het verbindingslogboek. Je kunt ook geavanceerde instellingen configureren, zoals de VPN Kill Switch, IP-masquerading en MTU. Raadpleeg [VPN Dashboard](../../interface_guide/vpn_dashboard.md) voor meer informatie.
 
-    * [Een WireGuard-client instellen](../../interface_guide/wireguard_client.md)
-    * [Een WireGuard-server instellen](../../interface_guide/wireguard_server.md)
+=== "OpenVPN Client"
+
+    Op de pagina OpenVPN Client kun je je aanmelden bij de geïntegreerde VPN-dienst NordVPN en de profielen voor een VPN-verbinding downloaden. Als je een abonnement op andere VPN-diensten hebt, kun je ook handmatig je configuratiebestanden uploaden. Raadpleeg [OpenVPN Client](../../interface_guide/openvpn_client.md) voor meer informatie.
+
+=== "OpenVPN Server"
+
+    Op de pagina OpenVPN Server kun je je router als OpenVPN-server instellen. Je kunt parameters zoals het tunnel-IP-adres, het overdrachtsprotocol, de luisterpoort en de verificatiemethode rechtstreeks op de pagina wijzigen voordat je het configuratiebestand exporteert waarmee je client verbinding maakt. Raadpleeg [OpenVPN Server](../../interface_guide/openvpn_server.md) voor meer informatie.
+
+=== "WireGuard Client"
+
+    Op de pagina WireGuard Client kun je je aanmelden bij geïntegreerde VPN-diensten en de profielen voor een VPN-verbinding downloaden. Als je een abonnement op andere VPN-diensten hebt, kun je ook handmatig je configuratiebestanden uploaden. Raadpleeg [WireGuard Client](../../interface_guide/wireguard_client.md) voor meer informatie.
+
+=== "WireGuard Server"
+
+    Op de pagina WireGuard Server kun je je router als WireGuard-server instellen. Je kunt parameters zoals Tunnel IP, Listen Port en PrivateKey&PublicKey rechtstreeks op de pagina wijzigen voordat je het configuratiebestand exporteert waarmee je client verbinding maakt. Raadpleeg [WireGuard Server](../../interface_guide/wireguard_server.md) voor meer informatie.
 
 ## Toepassingen {#applications}
 
@@ -138,21 +138,15 @@ Ga links in het webbeheerpaneel naar **APPLICATIONS**.
 
 === "Plug-ins"
 
-    Plug-ins zijn aanvullende functies die de mogelijkheden van je router uitbreiden.
-
-    Raadpleeg [Plug-ins](../../interface_guide/plugins.md) om plug-ins in te stellen.
+    Plug-ins zijn aanvullende functies die de mogelijkheden van je router uitbreiden. Raadpleeg [Plug-ins](../../interface_guide/plugins.md) voor meer informatie.
 
 === "Dynamic DNS"
 
-    Dynamic DNS (DDNS) detecteert en actualiseert automatisch en in realtime het IP-adres dat aan een domein is gekoppeld. Het koppelt een domeinnaam aan het dynamische openbare IP-adres van je router, zodat je zonder statisch IP-adres op afstand toegang hebt tot je netwerk.
-
-    Raadpleeg [Dynamic DNS](../../interface_guide/ddns.md) om Dynamic DNS in te stellen.
+    Dynamic DNS (DDNS) detecteert en actualiseert automatisch en in realtime het IP-adres dat aan een domein is gekoppeld. Het koppelt een domeinnaam aan het dynamische openbare IP-adres van je router, zodat je zonder statisch IP-adres op afstand toegang hebt tot je netwerk. Raadpleeg [Dynamic DNS](../../interface_guide/ddns.md) voor meer informatie.
 
 === "GoodCloud"
 
-    De cloudbeheerdienst [GoodCloud](https://www.goodcloud.xyz){target="_blank"} van GL.iNet biedt een eenvoudige manier om GL.iNet-routers op afstand te openen en beheren.
-
-    Raadpleeg [GoodCloud](../../interface_guide/cloud.md) om GoodCloud in te stellen.
+    De cloudbeheerdienst [GoodCloud](https://www.goodcloud.xyz){target="_blank"} van GL.iNet biedt een eenvoudige manier om GL.iNet-routers op afstand te openen en beheren. Raadpleeg [GoodCloud](../../interface_guide/cloud.md) voor meer informatie.
 
 ## Netwerk {#network}
 
@@ -166,13 +160,11 @@ Ga links in het webbeheerpaneel naar **NETWORK**.
     * Open Ports: bewaak en bepaal welke poorten op je router openstaan om onbevoegde toegang en mogelijke beveiligingsrisico's te voorkomen.
     * DMZ (Demilitarized Zone): maak één apparaat vanaf internet bereikbaar door al het inkomende verkeer ernaartoe door te sturen.
 
-    Raadpleeg [Firewall](../../interface_guide/firewall.md) om firewallinstellingen te configureren.
+    Raadpleeg [Firewall](../../interface_guide/firewall.md) voor meer informatie.
 
 === "Multi-WAN"
 
-    Multi-WAN is een netwerkfunctie waarmee je op je router meerdere internetverbindingen tegelijk kunt instellen, zoals Cellular, Repeater en Ethernet. Als de huidige internetverbinding uitvalt, schakelt de router automatisch over naar een andere internetverbinding. Dit zorgt voor soepele en ononderbroken internettoegang.
-
-    Raadpleeg [Multi-WAN](../../interface_guide/multi-wan.md) om Multi-WAN in te stellen.
+    Multi-WAN is een netwerkfunctie waarmee je op je router meerdere internetverbindingen tegelijk kunt instellen, zoals Cellular, Repeater en Ethernet. Als de huidige internetverbinding uitvalt, schakelt de router automatisch over naar een andere internetverbinding. Dit zorgt voor soepele en ononderbroken internettoegang. Raadpleeg [Multi-WAN](../../interface_guide/multi-wan.md) voor meer informatie.
 
 === "LAN"
 
@@ -183,9 +175,9 @@ Ga links in het webbeheerpaneel naar **NETWORK**.
     * DHCP: schakel het Dynamic Host Configuration Protocol in of configureer het. Dit protocol wijst automatisch IP-adressen toe aan apparaten in je netwerk.
     * Address Reservation: reserveer specifieke IP-adressen voor bepaalde apparaten, zodat deze altijd hetzelfde IP-adres van de DHCP-server krijgen.
 
-    Raadpleeg [LAN](../../interface_guide/lan.md) om het LAN in te stellen.
+    Raadpleeg [LAN](../../interface_guide/lan.md) voor meer informatie.
 
----
+<br>
 
 === "DNS"
 
@@ -195,9 +187,7 @@ Ga links in het webbeheerpaneel naar **NETWORK**.
     * Manual DNS: stel handmatig de gewenste DNS-servers in voor aangepaste controle over DNS-query's en mogelijk snellere omzetting.
     * DNS Proxy: schakel de DNS-proxy in om DNS-verzoeken van je apparaten via een opgegeven DNS-server te routeren. Dit biedt extra controle over DNS-verkeer.
 
-    Met deze instellingen kun je de DNS-prestaties en beveiliging van je netwerk op je specifieke behoeften afstemmen.
-
-    Raadpleeg [DNS](../../interface_guide/dns.md) om DNS in te stellen.
+    Met deze instellingen kun je de DNS-prestaties en beveiliging van je netwerk op je specifieke behoeften afstemmen. Raadpleeg [DNS](../../interface_guide/dns.md) voor meer informatie.
 
 === "Network Mode"
 
@@ -208,7 +198,7 @@ Ga links in het webbeheerpaneel naar **NETWORK**.
     * Extender: werkt als bereikvergroter, versterkt het signaal van je bestaande draadloze netwerk voor een groter bereik en voorkomt zones zonder dekking.
     * WDS (Wireless Distribution System): vergelijkbaar met Extender. Selecteer WDS als je hoofdrouter de WDS-modus ondersteunt.
 
-    Raadpleeg [Network Mode](../../interface_guide/network_mode.md) om de netwerkmodus in te stellen.
+    Raadpleeg [Network Mode](../../interface_guide/network_mode.md) voor meer informatie.
 
 === "IPv6"
 
@@ -219,11 +209,9 @@ Ga links in het webbeheerpaneel naar **NETWORK**.
     * NAT6: gebruik Network Address Translation for IPv6 (NAT6) om interne en externe IPv6-adressen te vertalen, vergelijkbaar met de werking van NAT voor IPv4.
     * Static IPv6: configureer handmatig een statisch IPv6-adres voor je router voor een vast adres, consistente connectiviteit en eenvoudiger beheer van netwerkdiensten.
 
-    Deze modi bieden flexibele IPv6-configuratieopties voor verschillende netwerkomgevingen.
+    Deze modi bieden flexibele IPv6-configuratieopties voor verschillende netwerkomgevingen. Raadpleeg [IPv6](../../interface_guide/ipv6.md) voor meer informatie.
 
-    Raadpleeg [IPv6](../../interface_guide/ipv6.md) om IPv6 in te stellen.
-
----
+<br>
 
 === "MAC Address"
 
@@ -233,23 +221,17 @@ Ga links in het webbeheerpaneel naar **NETWORK**.
     * Clone: kloon het MAC-adres van een specifiek clientapparaat. Dit is vooral nuttig wanneer netwerktoegang tot bepaalde apparaten is beperkt.
     * Manual: geef handmatig een aangepast MAC-adres voor je router op. Je kunt ook de knop Random gebruiken om een willekeurig MAC-adres te genereren, voor meer flexibiliteit en privacy.
 
-    Met deze functies kun je de MAC-adressen van je router effectief beheren en compatibiliteit en flexibiliteit in verschillende netwerkomgevingen waarborgen.
-
-    Raadpleeg [MAC Address](../../interface_guide/mac_address.md) om het MAC-adres te beheren.
+    Met deze functies kun je de MAC-adressen van je router effectief beheren en compatibiliteit en flexibiliteit in verschillende netwerkomgevingen waarborgen. Raadpleeg [MAC Address](../../interface_guide/mac_address.md) voor meer informatie.
 
 === "Drop-in Gateway"
 
-    Drop-in Gateway breidt de functies van je hoofdrouter uit met functies die deze mogelijk niet heeft, waaronder AdGuard Home, versleutelde DNS en VPN.
-
-    Raadpleeg [Een Drop-in Gateway instellen](../../tutorials/how_to_set_up_drop_in_gateway.md) om Drop-in Gateway in te stellen.
+    Drop-in Gateway breidt de functies van je hoofdrouter uit met functies die deze mogelijk niet heeft, waaronder AdGuard Home, versleutelde DNS en VPN. Raadpleeg [Drop-in Gateway](../../interface_guide/drop-in_gateway.md) voor meer informatie.
 
 === "IGMP Snooping"
 
     Op de pagina IGMP Snooping kun je instellingen configureren die het beheer van multicastverkeer in je netwerk optimaliseren. IGMP Snooping luistert naar IGMP-protocolpakketten, haalt er informatie uit en maakt en onderhoudt Layer 2-doorstuurtabellen voor multicast. Hierdoor worden gegevens van een multicastgroep alleen doorgestuurd naar hosts die zich bij de groep hebben aangesloten en bereikt ongewenst multicastverkeer geen andere hosts.
 
-    Deze instellingen helpen de netwerkprestaties en efficiëntie te optimaliseren, vooral in omgevingen met veel multicastverkeer, zoals videostreaming of online gaming.
-
-    Raadpleeg [IGMP Snooping](../../interface_guide/igmp_snooping.md) om IGMP snooping in te stellen.
+    Deze instellingen helpen de netwerkprestaties en efficiëntie te optimaliseren, vooral in omgevingen met veel multicastverkeer, zoals videostreaming of online gaming. Raadpleeg [IGMP Snooping](../../interface_guide/igmp_snooping.md) voor meer informatie.
 
 ## Systeem {#system}
 
@@ -265,9 +247,7 @@ Ga links in het webbeheerpaneel naar **SYSTEM**.
     * LED Control: schakel de leds van de router in of uit om de visuele indicatoren van het apparaat aan te passen.
     * System Info: bekijk uitgebreide informatie over het systeem van je router, waaronder firmwareversie, uptime en netwerkstatus.
 
-    Deze functies bieden essentiële informatie en bedieningselementen om de werking van je router effectief te beheren en bewaken.
-
-    Raadpleeg [Overview](../../interface_guide/system_overview.md) voor uitgebreide instructies.
+    Deze functies bieden essentiële informatie en bedieningselementen om de werking van je router effectief te beheren en bewaken. Raadpleeg [Overview](../../interface_guide/system_overview.md) voor meer informatie.
 
 === "Upgrade"
 
@@ -276,9 +256,7 @@ Ga links in het webbeheerpaneel naar **SYSTEM**.
     * Online Upgrade: controleer automatisch op de server van de fabrikant of de nieuwste firmwareversie beschikbaar is. Als deze online beschikbaar is, kun je de nieuwste versie installeren.
     * Local Upgrade: upload handmatig een firmwarebestand vanaf je computer om de router bij te werken. Zo bepaal je zelf de versie en het moment van de upgrade.
 
-    Met deze opties houd je je router bijgewerkt met de nieuwste verbeteringen en correcties.
-
-    Raadpleeg [Upgrade](../../interface_guide/upgrade.md) voor uitgebreide instructies.
+    Met deze opties houd je je router bijgewerkt met de nieuwste verbeteringen en correcties. Raadpleeg [Upgrade](../../interface_guide/upgrade.md) voor meer informatie.
 
 === "Scheduled Tasks"
 
@@ -288,31 +266,23 @@ Ga links in het webbeheerpaneel naar **SYSTEM**.
     * Schedule Reboot: configureer de router om met ingestelde intervallen automatisch opnieuw op te starten. Dit helpt optimale prestaties en stabiliteit te behouden.
     * 2.4GHz Wi-Fi Status Schedule: stel een schema in om de 2.4GHz-Wi-Fi-band te beheren en zo de beschikbaarheid van het netwerk en het energieverbruik beter te regelen.
 
-    Met deze planningsopties heb je meer controle over de werking van je router en kun je deze afstemmen op je specifieke behoeften en voorkeuren.
+    Met deze planningsopties heb je meer controle over de werking van je router en kun je deze afstemmen op je specifieke behoeften en voorkeuren. Raadpleeg [Scheduled Tasks](../../interface_guide/scheduled_tasks.md) voor meer informatie.
 
-    Raadpleeg [Scheduled Tasks](../../interface_guide/scheduled_tasks.md) voor uitgebreide instructies.
-
----
+<br>
 
 === "Admin Password"
 
-    Op de pagina Admin Password kun je het wachtwoord voor de beheerinterface van je router instellen of wijzigen, zodat alleen bevoegde gebruikers de routerinstellingen kunnen openen en aanpassen. Dit wachtwoord is essentieel voor de beveiliging en integriteit van je netwerk en beschermt tegen onbevoegde toegang en configuratiewijzigingen.
-
-    Raadpleeg [Admin Password](../../interface_guide/admin_password.md) voor uitgebreide instructies.
+    Op de pagina Admin Password kun je het wachtwoord voor de beheerinterface van je router instellen of wijzigen, zodat alleen bevoegde gebruikers de routerinstellingen kunnen openen en aanpassen. Dit wachtwoord is essentieel voor de beveiliging en integriteit van je netwerk en beschermt tegen onbevoegde toegang en configuratiewijzigingen. Raadpleeg [Admin Password](../../interface_guide/admin_password.md) voor meer informatie.
 
 === "Time Zone"
 
-    Op de pagina Time Zone kun je de juiste tijdzone voor je router instellen. Hierdoor krijgen alle geplande taken, logboeken en systeemgebeurtenissen een nauwkeurig tijdstempel op basis van je lokale tijd. Deze instelling is essentieel voor nauwkeurige registraties en een correcte uitvoering van tijdgebonden configuraties.
-
-    Raadpleeg [Time Zone](../../interface_guide/time_zone.md) voor uitgebreide instructies.
+    Op de pagina Time Zone kun je de juiste tijdzone voor je router instellen. Hierdoor krijgen alle geplande taken, logboeken en systeemgebeurtenissen een nauwkeurig tijdstempel op basis van je lokale tijd. Deze instelling is essentieel voor nauwkeurige registraties en een correcte uitvoering van tijdgebonden configuraties. Raadpleeg [Time Zone](../../interface_guide/time_zone.md) voor meer informatie.
 
 === "Toggle Button Settings"
 
-    Op de pagina Toggle Button Settings kun je de fysieke schakelaarknop van je router configureren en er specifieke functies aan toewijzen voor snelle toegang en bediening. De functie biedt handige snelkoppelingen voor veelvoorkomende taken en instellingen en vereenvoudigt het routerbeheer.
+    Op de pagina Toggle Button Settings kun je de fysieke schakelaarknop van je router configureren en er specifieke functies aan toewijzen voor snelle toegang en bediening. De functie biedt handige snelkoppelingen voor veelvoorkomende taken en instellingen en vereenvoudigt het routerbeheer. Raadpleeg [Toggle Button Settings](../../interface_guide/toggle_button_settings.md) voor meer informatie.
 
-    Raadpleeg [Toggle Button Settings](../../interface_guide/toggle_button_settings.md) voor uitgebreide instructies.
-
----
+<br>
 
 === "Log"
 
@@ -324,18 +294,12 @@ Ga links in het webbeheerpaneel naar **SYSTEM**.
     * Cloud Log: logboeken van interacties en activiteiten met betrekking tot de GoodCloud-diensten die in de router zijn geïntegreerd.
     * Nginx Log: logboeken van de Nginx-webserver, als deze door de router wordt gebruikt, met gegevens over webverkeer en serveractiviteiten.
 
-    Daarnaast bevat de pagina de knop Export Log, waarmee je alle verzamelde logboeken kunt exporteren voor analyse door technische ondersteuning. Deze functie is zeer waardevol voor het vaststellen van complexe problemen en het verkrijgen van professionele hulp.
-
-    Raadpleeg [Log](../../interface_guide/log.md) voor uitgebreide instructies.
+    Daarnaast bevat de pagina de knop Export Log, waarmee je alle verzamelde logboeken kunt exporteren voor analyse door technische ondersteuning. Deze functie is zeer waardevol voor het vaststellen van complexe problemen en het verkrijgen van professionele hulp. Raadpleeg [Log](../../interface_guide/log.md) voor meer informatie.
 
 === "Reset Firmware"
 
-    Op de pagina Reset Firmware kun je de huidige firmwareversie van je router terugzetten naar de standaardinstellingen. Alle aangepaste configuraties worden daarbij gewist. Dit proces herstelt de standaardinstellingen van de firmwareversie die momenteel is geïnstalleerd. Dit kan nuttig zijn om aanhoudende problemen op te lossen of opnieuw te beginnen met de standaardconfiguratie van de huidige firmware.
-
-    Raadpleeg [Reset Firmware](../../interface_guide/reset_firmware.md) voor uitgebreide instructies.
+    Op de pagina Reset Firmware kun je de huidige firmwareversie van je router terugzetten naar de standaardinstellingen. Alle aangepaste configuraties worden daarbij gewist. Dit proces herstelt de standaardinstellingen van de firmwareversie die momenteel is geïnstalleerd. Dit kan nuttig zijn om aanhoudende problemen op te lossen of opnieuw te beginnen met de standaardconfiguratie van de huidige firmware. Raadpleeg [Reset Firmware](../../interface_guide/reset_firmware.md) voor meer informatie.
 
 === "Advanced Settings"
 
-    De pagina Advanced Settings biedt via de OpenWrt LuCI-interface toegang tot geavanceerde configuratieopties. Ervaren gebruikers kunnen hiermee de instellingen en functies van hun router nauwkeurig aanpassen buiten de mogelijkheden van de basisinterface. Dit omvat uitgebreide netwerkconfiguraties, firewallinstellingen en andere geavanceerde systeemaanpassingen.
-
-    Raadpleeg [Advanced Settings](../../interface_guide/advanced_settings.md) voor uitgebreide instructies.
+    De pagina Advanced Settings biedt via de OpenWrt LuCI-interface toegang tot geavanceerde configuratieopties. Ervaren gebruikers kunnen hiermee de instellingen en functies van hun router nauwkeurig aanpassen buiten de mogelijkheden van de basisinterface. Dit omvat uitgebreide netwerkconfiguraties, firewallinstellingen en andere geavanceerde systeemaanpassingen. Raadpleeg [Advanced Settings](../../interface_guide/advanced_settings.md) voor meer informatie.

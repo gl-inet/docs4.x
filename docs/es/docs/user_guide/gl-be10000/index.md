@@ -102,9 +102,7 @@ Las siguientes secciones describen cada menú de la barra de navegación izquier
 
 En el menú lateral izquierdo del panel de administración web, vaya a **INTERNET**.
 
-Esta página muestra el estado de la conexión a Internet del router, el estado de Wi-Fi y el número de dispositivos conectados. También permite configurar hasta cuatro métodos de acceso a Internet: Ethernet, Repeater, Tethering y Cellular, según el modelo de router. Puede utilizar Setup Wizard para guiarle en la configuración del acceso a Internet.
-
-Para configurar Internet, consulte [Internet](../../interface_guide/internet.md).
+Esta página muestra el estado de la conexión a Internet del router, el estado de Wi-Fi y el número de dispositivos conectados. También permite configurar hasta cuatro métodos de acceso a Internet: Ethernet, Repeater, Tethering y Cellular, según el modelo de router. Puede utilizar Setup Wizard para guiarle en la configuración del acceso a Internet. Consulte [Internet](../../interface_guide/internet.md) para obtener más información.
 
 ## Wireless {#wireless}
 
@@ -112,17 +110,13 @@ En el menú lateral izquierdo del panel de administración web, vaya a **WIRELES
 
 La página Wireless le permite configurar ajustes para las redes Wi-Fi de 6 GHz, 5 GHz y 2,4 GHz, incluyendo activar el Wi-Fi, ajustar la potencia TX, definir el nombre de la red Wi-Fi (SSID), activar el BSSID aleatorio, seleccionar el modo de seguridad Wi-Fi y la contraseña, configurar la visibilidad del SSID y elegir el modo Wi-Fi, el ancho de banda y el canal.
 
-Además, Slate 7 Pro admite Wi-Fi MLO, es decir, Multi-Link Operation, combinando varias redes inalámbricas al mismo tiempo para lograr mayor ancho de banda y conexiones más fiables.
-
-Para configurar Wireless, consulte [Wireless](../../interface_guide/wireless.md).
+Además, Slate 7 Pro admite Wi-Fi MLO, es decir, Multi-Link Operation, combinando varias redes inalámbricas al mismo tiempo para lograr mayor ancho de banda y conexiones más fiables. Consulte [Wireless](../../interface_guide/wireless.md) para obtener más información.
 
 ## Clients {#clients}
 
 En el menú lateral izquierdo del panel de administración web, vaya a **CLIENTS**.
 
-La página Clients muestra información sobre los dispositivos conectados. Para cada cliente, muestra el nombre, las direcciones IP y MAC, las velocidades de descarga y carga, el tráfico total, y ofrece la posibilidad de bloquear el cliente o realizar otras acciones.
-
-Para configurar Clients, consulte [Clients](../../interface_guide/clients.md).
+La página Clients muestra información sobre los dispositivos conectados. Para cada cliente, muestra el nombre, las direcciones IP y MAC, las velocidades de descarga y carga, el tráfico total, y ofrece la posibilidad de bloquear el cliente o realizar otras acciones. Consulte [Clients](../../interface_guide/clients.md) para obtener más información.
 
 ## Servicios en la nube {#cloud-services}
 
@@ -130,35 +124,43 @@ En el menú lateral izquierdo del panel de administración web, vaya a **CLOUD S
 
 === "GoodCloud"
 
-    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} proporciona una forma sencilla de acceder de forma remota a los routers GL.iNet y gestionarlos.
-
-    Para configurar GoodCloud, consulte [GoodCloud](../../interface_guide/cloud.md).
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} proporciona una forma sencilla de acceder de forma remota a los routers GL.iNet y gestionarlos. Consulte [GoodCloud](../../interface_guide/cloud.md) para obtener más información.
 
 === "AstroWarp"
 
-    AstroWarp es una función de red avanzada integrada en los routers GL.iNet. Permite acceder de forma remota y sin interrupciones a su red doméstica sin necesidad de registrarse ni iniciar sesión. Gracias al protocolo AmneziaWG con ofuscación de tráfico integrada, mantiene la conexión estable y segura, por lo que resulta ideal para un acceso remoto fiable desde cualquier lugar. Los usuarios pueden configurar una red AstroWarp directamente desde el panel de administración del router GL.iNet. Solo tiene que emparejar sus routers con un código de acceso y podrá conectar de forma segura su router de viaje a su red doméstica en cuestión de segundos.
-
-    Para configurar AstroWarp, consulte [AstroWarp](../../interface_guide/astrowarp.md).
+    AstroWarp es una función de red avanzada integrada en los routers GL.iNet. Permite acceder de forma remota y sin interrupciones a su red doméstica sin necesidad de registrarse ni iniciar sesión. Gracias al protocolo AmneziaWG con ofuscación de tráfico integrada, mantiene la conexión estable y segura, por lo que resulta ideal para un acceso remoto fiable desde cualquier lugar. Los usuarios pueden configurar una red AstroWarp directamente desde el panel de administración del router GL.iNet. Solo tiene que emparejar sus routers con un código de acceso y podrá conectar de forma segura su router de viaje a su red doméstica en cuestión de segundos. Consulte [AstroWarp](../../interface_guide/astrowarp.md) para obtener más información.
 
 ## VPN {#vpn}
 
 En el menú lateral izquierdo del panel de administración web, vaya a **VPN**.
 
-Una VPN, red privada virtual, crea tráfico seguro y cifrado entre su dispositivo y el servidor VPN. Proporciona una capa adicional de privacidad y seguridad, cliente VPN, y le permite acceder a una red remota, servidor VPN. Slate 7 Pro es compatible con los protocolos OpenVPN y WireGuard.
+Una VPN (red privada virtual) crea un túnel seguro y cifrado entre su dispositivo y el servidor VPN. Proporciona una capa adicional de privacidad y seguridad para el cliente VPN y permite acceder a una red remota del lado del servidor VPN.
 
-=== "OpenVPN"
+OpenVPN es un protocolo VPN de código abierto que utiliza técnicas de redes privadas virtuales para establecer conexiones seguras de sitio a sitio o punto a punto.
 
-    Slate 7 Pro, al igual que otros routers GL.iNet, es compatible con el protocolo OpenVPN, que ofrece una gran seguridad. Para configurar OpenVPN, siga estos tutoriales:
+WireGuard® es una VPN sencilla, rápida y moderna que utiliza criptografía de última generación. Su objetivo es ser más rápida, sencilla, ligera y útil que IPSec, evitando complicaciones.
 
-    * [Cómo configurar un cliente OpenVPN](../../interface_guide/openvpn_client.md)
-    * [Cómo configurar un servidor OpenVPN](../../interface_guide/openvpn_server.md)
+Haga clic en las siguientes pestañas para conocer las funciones VPN de los routers GL.iNet.
 
-=== "WireGuard"
+=== "VPN Dashboard"
 
-    Slate 7 Pro, al igual que otros routers GL.iNet, es compatible con el protocolo WireGuard, que ofrece gran velocidad y comodidad de uso. Para configurar WireGuard, siga estos tutoriales:
+    VPN Dashboard muestra detalles de la conexión VPN, como las reglas de enrutamiento, el servidor conectado, las estadísticas de tráfico, la IP virtual del cliente y el registro de conexión, y permite configurar ajustes avanzados como el interruptor de corte de la VPN, el enmascaramiento de IP y la MTU. Consulte [VPN Dashboard](../../interface_guide/vpn_dashboard.md) para obtener más información.
 
-    * [Cómo configurar un cliente WireGuard](../../interface_guide/wireguard_client.md)
-    * [Cómo configurar un servidor WireGuard](../../interface_guide/wireguard_server.md)
+=== "OpenVPN Client"
+
+    La página OpenVPN Client permite iniciar sesión en el servicio VPN integrado NordVPN y descargar fácilmente sus perfiles para establecer una conexión VPN. Si está suscrito a otros servicios VPN, también puede cargar manualmente sus archivos de configuración. Consulte [OpenVPN Client](../../interface_guide/openvpn_client.md) para obtener más información.
+
+=== "OpenVPN Server"
+
+    La página OpenVPN Server permite configurar el router como servidor OpenVPN. Si desea cambiar parámetros como la IP del túnel, el protocolo de transmisión, el puerto de escucha o el método de autenticación, puede hacerlo directamente en esta página antes de exportar el archivo de configuración que utilizará el cliente para conectarse. Consulte [OpenVPN Server](../../interface_guide/openvpn_server.md) para obtener más información.
+
+=== "WireGuard Client"
+
+    La página WireGuard Client permite iniciar sesión en algunos servicios VPN integrados y descargar fácilmente sus perfiles para establecer una conexión VPN. Si está suscrito a otros servicios VPN, también puede cargar manualmente sus archivos de configuración. Consulte [WireGuard Client](../../interface_guide/wireguard_client.md) para obtener más información.
+
+=== "WireGuard Server"
+
+    La página WireGuard Server permite configurar el router como servidor WireGuard. Si desea cambiar parámetros como Tunnel IP, Listen Port o PrivateKey&PublicKey, puede hacerlo directamente en esta página antes de exportar el archivo de configuración que utilizará el cliente para conectarse. Consulte [WireGuard Server](../../interface_guide/wireguard_server.md) para obtener más información.
 
 ## Network {#network}
 
@@ -166,70 +168,47 @@ En el menú lateral izquierdo del panel de administración web, vaya a **NETWORK
 
 === "Multi-WAN"
 
-    Multi-WAN es una función de red que le permite configurar el router con varias conexiones a Internet, por ejemplo cellular, repeater y ethernet, al mismo tiempo. Si falla la conexión a Internet actual, el router cambiará automáticamente a otra conexión. Esto garantiza un acceso a Internet fluido e ininterrumpido.
-
-    Para configurar Multi-WAN, consulte [Multi-WAN](../../interface_guide/multi-wan.md).
+    Multi-WAN es una función de red que le permite configurar el router con varias conexiones a Internet, por ejemplo cellular, repeater y ethernet, al mismo tiempo. Si falla la conexión a Internet actual, el router cambiará automáticamente a otra conexión. Esto garantiza un acceso a Internet fluido e ininterrumpido. Consulte [Multi-WAN](../../interface_guide/multi-wan.md) para obtener más información.
 
 === "LAN"
 
-    LAN, o Local Area Network, es una red que conecta ordenadores y dispositivos dentro de un área geográfica limitada, como una vivienda u oficina. Permite transferencias de datos de alta velocidad y compartir recursos, lo que hace posible que los dispositivos se comuniquen entre sí de forma eficiente.
-
-    Para configurar LAN, consulte [LAN](../../interface_guide/lan.md).
+    LAN, o Local Area Network, es una red que conecta ordenadores y dispositivos dentro de un área geográfica limitada, como una vivienda u oficina. Permite transferencias de datos de alta velocidad y compartir recursos, lo que hace posible que los dispositivos se comuniquen entre sí de forma eficiente. Consulte [LAN](../../interface_guide/lan.md) para obtener más información.
 
 === "Guest Network"
 
-    Le permite establecer una subred dentro de los rangos de direcciones privadas IPv4 192.168.0.0/16, 172.16.0.0/12 o 10.0.0.0/8, especificar las direcciones IP de puerta de enlace y máscara de red, y configurar ajustes de seguridad como el aislamiento AP para la red de invitados.
+    Le permite establecer una subred dentro de los rangos de direcciones privadas IPv4 192.168.0.0/16, 172.16.0.0/12 o 10.0.0.0/8, especificar las direcciones IP de puerta de enlace y máscara de red, y configurar ajustes de seguridad como el aislamiento AP para la red de invitados. Consulte [Guest Network](../../interface_guide/guest_network.md) para obtener más información.
 
-    Para configurar Guest Network, consulte [Guest Network](../../interface_guide/guest_network.md).
-
----
+<br>
 
 === "DNS"
 
-    La página DNS le permite establecer servidores DNS personalizados, activar la protección contra ataques de reenlace DNS, anular la configuración DNS de todos los clientes y permitir que el DNS personalizado anule el DNS de la VPN. Puede utilizar servidores DNS obtenidos automáticamente de los dispositivos de la red superior o especificar manualmente servidores DNS personalizados.
-
-    Para configurar DNS, consulte [DNS](../../interface_guide/dns.md).
+    La página DNS le permite establecer servidores DNS personalizados, activar la protección contra ataques de reenlace DNS, anular la configuración DNS de todos los clientes y permitir que el DNS personalizado anule el DNS de la VPN. Puede utilizar servidores DNS obtenidos automáticamente de los dispositivos de la red superior o especificar manualmente servidores DNS personalizados. Consulte [DNS](../../interface_guide/dns.md) para obtener más información.
 
 === "Ethernet Port"
 
-    La página Ethernet Port permite administrar la función de los puertos Ethernet (WAN/LAN), especificar el modo MAC y la dirección MAC de la interfaz WAN y consultar la velocidad negociada del puerto de red.
-
-    Para gestionar los puertos Ethernet, consulte [Ethernet Port](../../interface_guide/ethernet_port.md).
+    La página Ethernet Port permite administrar la función de los puertos Ethernet (WAN/LAN), especificar el modo MAC y la dirección MAC de la interfaz WAN y consultar la velocidad negociada del puerto de red. Consulte [Ethernet Port](../../interface_guide/ethernet_port.md) para obtener más información.
 
 === "IPv6"
 
-    IPv6, abreviatura de Internet Protocol version 6, es la versión más reciente del protocolo de Internet diseñada para sustituir a IPv4. Proporciona un espacio de direcciones muchísimo mayor, lo que permite un número prácticamente ilimitado de direcciones IP únicas, algo esencial para dar cabida al creciente número de dispositivos conectados a Internet.
+    IPv6, abreviatura de Internet Protocol version 6, es la versión más reciente del protocolo de Internet diseñada para sustituir a IPv4. Proporciona un espacio de direcciones muchísimo mayor, lo que permite un número prácticamente ilimitado de direcciones IP únicas, algo esencial para dar cabida al creciente número de dispositivos conectados a Internet. Consulte [IPv6](../../interface_guide/ipv6.md) para obtener más información.
 
-    Para configurar IPv6, consulte [IPv6](../../interface_guide/ipv6.md).
-
----
+<br>
 
 === "IGMP Snooping"
 
-    IGMP Snooping es una técnica de optimización de red utilizada en switches Ethernet para gestionar y controlar el tráfico multicast.
-
-    Para configurar IGMP Snooping, consulte [IGMP Snooping](../../interface_guide/igmp_snooping.md).
+    IGMP Snooping es una técnica de optimización de red utilizada en switches Ethernet para gestionar y controlar el tráfico multicast. Consulte [IGMP Snooping](../../interface_guide/igmp_snooping.md) para obtener más información.
 
 === "Network Mode"
 
-    Network Mode se refiere a las distintas funciones y modos de funcionamiento que puede asumir un router para satisfacer diferentes necesidades de implementación. Entre los modos habituales se incluyen el modo router, el modo extensor y el modo de punto de acceso.
-
-    Para configurar Network Mode, consulte [Network Mode](../../interface_guide/network_mode.md).
+    Network Mode se refiere a las distintas funciones y modos de funcionamiento que puede asumir un router para satisfacer diferentes necesidades de implementación. Entre los modos habituales se incluyen el modo router, el modo extensor y el modo de punto de acceso. Consulte [Network Mode](../../interface_guide/network_mode.md) para obtener más información.
 
 === "Drop-in Gateway"
 
-    Drop-in Gateway es una función flexible que permite ampliar las capacidades de un router principal existente sin sustituirlo ni volver a configurarlo. Al establecer un router GL.iNet como Drop-in Gateway, puede incorporar a la infraestructura existente funciones avanzadas como AdGuard Home, VPN y DNS cifrado.
-
-    Para configurar drop-in gateway, consulte estos enlaces:
-
-    - [Drop-in Gateway](../../interface_guide/drop-in_gateway.md)
-    - [Cómo configurar Drop-in Gateway](../../tutorials/how_to_set_up_drop_in_gateway.md)
+    Drop-in Gateway es una función flexible que permite ampliar las capacidades de un router principal existente sin sustituirlo ni volver a configurarlo. Al establecer un router GL.iNet como Drop-in Gateway, puede incorporar a la infraestructura existente funciones avanzadas como AdGuard Home, VPN y DNS cifrado. Consulte [Drop-in Gateway](../../interface_guide/drop-in_gateway.md) para obtener más información.
 
 === "Network Acceleration"
 
-    Network acceleration puede reducir la carga de la CPU y acelerar el reenvío de paquetes de tráfico.
-
-    Para configurar la aceleración de red, consulte [Network Acceleration](../../interface_guide/network_acceleration.md).
+    Network acceleration puede reducir la carga de la CPU y acelerar el reenvío de paquetes de tráfico. Consulte [Network Acceleration](../../interface_guide/network_acceleration.md) para obtener más información.
 
 ## Control de flujo {#flow-control}
 
@@ -239,41 +218,29 @@ En el menú lateral izquierdo del panel de administración web, vaya a **FLOW CO
 
     DPI, Deep Packet Inspection, es una capacidad central de la gestión inteligente de redes. Puede superar la limitación de los routers tradicionales, que solo identifican direcciones de origen o destino, analizar en profundidad la carga útil de los paquetes de datos e identificar con precisión las aplicaciones y sitios web a los que accede el usuario mediante la comparación con bibliotecas de firmas, lo que permite una clasificación y un control del tráfico más detallados.
 
-    Integrada con [Netify](https://www.netify.ai/){target="_blank"}, la función DPI de GL.iNet adopta un complemento integrado ligero para un despliegue eficiente. Con la base de datos de firmas de Netify actualizada en línea, permite una gestión fiable y hace que el control de red sea más preciso y eficiente.
-
-    Para obtener más información, consulte [DPI Engine](../../interface_guide/dpi_engine.md).
+    Integrada con [Netify](https://www.netify.ai/){target="_blank"}, la función DPI de GL.iNet adopta un complemento integrado ligero para un despliegue eficiente. Con la base de datos de firmas de Netify actualizada en línea, permite una gestión fiable y hace que el control de red sea más preciso y eficiente. Consulte [DPI Engine](../../interface_guide/dpi_engine.md) para obtener más información.
 
 === "Data Statistics"
 
-    Data Statistics ofrece un panel inteligente de análisis de tráfico que clasifica y visualiza el uso de la red por aplicaciones, lo que le ayuda a supervisar el tráfico en tiempo real e histórico para lograr una mejor visibilidad y control de la red.
-
-    Para obtener más información, consulte [Data Statistics](../../interface_guide/data_statistics.md).
+    Data Statistics ofrece un panel inteligente de análisis de tráfico que clasifica y visualiza el uso de la red por aplicaciones, lo que le ayuda a supervisar el tráfico en tiempo real e histórico para lograr una mejor visibilidad y control de la red. Consulte [Data Statistics](../../interface_guide/data_statistics.md) para obtener más información.
 
 === "Content Filter"
 
-    Content Filter proporciona seguridad inteligente en línea mediante clasificación basada en DPI y bloquea automáticamente sitios web dañinos o maliciosos para mantener su red limpia y segura.
+    Content Filter proporciona seguridad inteligente en línea mediante clasificación basada en DPI y bloquea automáticamente sitios web dañinos o maliciosos para mantener su red limpia y segura. Consulte [Content Filter](../../interface_guide/content_filter.md) para obtener más información.
 
-    Para obtener más información, consulte [Content Filter](../../interface_guide/content_filter.md).
-
----
+<br>
 
 === "Parental Control"
 
-    Parental Control está diseñado para ayudarle a administrar y controlar los dispositivos de sus hijos. Incluye limitar el tiempo de pantalla y restringir el acceso a determinados contenidos.
-
-    Para obtener más información, consulte [Parental Control](../../interface_guide/parental_control.md).
+    Parental Control está diseñado para ayudarle a administrar y controlar los dispositivos de sus hijos. Incluye limitar el tiempo de pantalla y restringir el acceso a determinados contenidos. Consulte [Parental Control](../../interface_guide/parental_control.md) para obtener más información.
 
 === "QoS"
 
-    QoS, Quality of Service, optimiza la asignación del ancho de banda al priorizar actividades críticas, por ejemplo videollamadas o juegos, durante la congestión de la red, reduciendo la latencia y mejorando el rendimiento general. Tenga en cuenta que esto se aplica al tráfico de clientes locales y al tráfico del túnel de cliente VPN, pero no al tráfico recibido cuando el router funciona como servidor VPN.
-
-    Para obtener más información, consulte [QoS](../../interface_guide/qos.md).
+    QoS, Quality of Service, optimiza la asignación del ancho de banda al priorizar actividades críticas, por ejemplo videollamadas o juegos, durante la congestión de la red, reduciendo la latencia y mejorando el rendimiento general. Tenga en cuenta que esto se aplica al tráfico de clientes locales y al tráfico del túnel de cliente VPN, pero no al tráfico recibido cuando el router funciona como servidor VPN. Consulte [QoS](../../interface_guide/qos.md) para obtener más información.
 
 === "SQM"
 
-    SQM, Smart Queue Management, gestiona de forma inteligente el tráfico de red del router para minimizar la latencia y el bufferbloat, garantizando una experiencia más fluida en juegos y llamadas de voz.
-
-    Para obtener más información, consulte [SQM](../../interface_guide/sqm.md).
+    SQM, Smart Queue Management, gestiona de forma inteligente el tráfico de red del router para minimizar la latencia y el bufferbloat, garantizando una experiencia más fluida en juegos y llamadas de voz. Consulte [SQM](../../interface_guide/sqm.md) para obtener más información.
 
 ## Seguridad {#security}
 
@@ -281,9 +248,7 @@ En el menú lateral izquierdo del panel de administración web, vaya a **SECURIT
 
 === "Port Forwarding"
 
-    El reenvío de puertos permite que servidores y dispositivos remotos en Internet accedan a dispositivos dentro de una red privada.
-
-    Para obtener más información, consulte [Port Forwarding](../../interface_guide/port_forwarding.md).
+    El reenvío de puertos permite que servidores y dispositivos remotos en Internet accedan a dispositivos dentro de una red privada. Consulte [Port Forwarding](../../interface_guide/port_forwarding.md) para obtener más información.
 
 === "Admin Access"
 
@@ -293,13 +258,11 @@ En el menú lateral izquierdo del panel de administración web, vaya a **SECURIT
     * Remote Access Control: configure y restrinja el acceso a la interfaz del router desde ubicaciones remotas a través de Internet, reforzando la seguridad frente a amenazas externas.
     * Open Ports on Router: controle qué puertos están abiertos en el router para limitar posibles vulnerabilidades y accesos no autorizados.
 
-    Para obtener más información, consulte [Admin Access](../../interface_guide/admin_access.md).
+    Consulte [Admin Access](../../interface_guide/admin_access.md) para obtener más información.
 
 === "NAT Mode"
 
-    La página NAT Mode le permite activar o desactivar las funciones Full Cone NAT y SIP ALG, Application Layer Gateway.
-
-    Para obtener más información, consulte [NAT Mode](../../interface_guide/nat_settings.md).
+    La página NAT Mode le permite activar o desactivar las funciones Full Cone NAT y SIP ALG, Application Layer Gateway. Consulte [NAT Mode](../../interface_guide/nat_settings.md) para obtener más información.
 
 ## Aplicaciones {#applications}
 
@@ -307,47 +270,33 @@ En el menú lateral izquierdo del panel de administración web, vaya a **APPLICA
 
 === "Plug-ins"
 
-    Un complemento es un componente de software que añade funciones o características específicas a un programa existente, lo que permite personalizarlo y ampliar sus capacidades.
-
-    Para configurar complementos, consulte [Plug-ins](../../interface_guide/plugins.md).
+    Un complemento es un componente de software que añade funciones o características específicas a un programa existente, lo que permite personalizarlo y ampliar sus capacidades. Consulte [Plug-ins](../../interface_guide/plugins.md) para obtener más información.
 
 === "Dynamic DNS"
 
-    Dynamic DNS, DDNS, detecta y actualiza automáticamente en tiempo real la dirección IP asociada a un dominio. Asigna un nombre de dominio a la dirección IP pública dinámica de su router, de modo que pueda acceder a su red de forma remota sin necesidad de una dirección IP estática.
-
-    Para configurar Dynamic DNS, consulte [Dynamic DNS](../../interface_guide/ddns.md).
+    Dynamic DNS, DDNS, detecta y actualiza automáticamente en tiempo real la dirección IP asociada a un dominio. Asigna un nombre de dominio a la dirección IP pública dinámica de su router, de modo que pueda acceder a su red de forma remota sin necesidad de una dirección IP estática. Consulte [Dynamic DNS](../../interface_guide/ddns.md) para obtener más información.
 
 === "Network Storage"
 
-    Network storage se refiere a una solución centralizada de almacenamiento de datos que permite a varios usuarios y dispositivos acceder a archivos y compartirlos a través de una red.
+    Network storage se refiere a una solución centralizada de almacenamiento de datos que permite a varios usuarios y dispositivos acceder a archivos y compartirlos a través de una red. Consulte [Network Storage](../../interface_guide/network_storage.md) para obtener más información.
 
-    Para configurar Network Storage, consulte [Network Storage](../../interface_guide/network_storage.md).
-
----
+<br>
 
 === "AdGuard Home"
 
-    AdGuard Home es una solución de bloqueo de anuncios y rastreadores para toda la red que actúa como servidor DNS para filtrar contenido no deseado en todos los dispositivos conectados a la red doméstica.
-
-    Para configurar AdGuard Home, consulte [AdGuard Home](../../interface_guide/adguardhome.md).
+    AdGuard Home es una solución de bloqueo de anuncios y rastreadores para toda la red que actúa como servidor DNS para filtrar contenido no deseado en todos los dispositivos conectados a la red doméstica. Consulte [AdGuard Home](../../interface_guide/adguardhome.md) para obtener más información.
 
 === "Tailscale"
 
-    Tailscale es un servicio VPN que le permite acceder a sus dispositivos y aplicaciones desde cualquier lugar.
-
-    Para configurar Tailscale, consulte [Tailscale](../../interface_guide/tailscale.md).
+    Tailscale es un servicio VPN que le permite acceder a sus dispositivos y aplicaciones desde cualquier lugar. Consulte [Tailscale](../../interface_guide/tailscale.md) para obtener más información.
 
 === "ZeroTier"
 
-    ZeroTier es una solución de red definida por software que permite a los usuarios crear redes virtuales seguras a través de Internet, conectando dispositivos como si estuvieran en la misma red local.
-
-    Para configurar ZeroTier, consulte [ZeroTier](../../interface_guide/zerotier.md).
+    ZeroTier es una solución de red definida por software que permite a los usuarios crear redes virtuales seguras a través de Internet, conectando dispositivos como si estuvieran en la misma red local. Consulte [ZeroTier](../../interface_guide/zerotier.md) para obtener más información.
 
 === "Tor"
 
-    Tor, abreviatura de The Onion Router, es una red centrada en la privacidad que permite la comunicación anónima a través de Internet. Enruta el tráfico por Internet a través de una serie de servidores operados por voluntarios, nodos, para ocultar la ubicación y el uso del usuario, lo que dificulta rastrear sus actividades en línea.
-
-    Para configurar Tor, consulte [Tor](../../interface_guide/tor.md).
+    Tor, abreviatura de The Onion Router, es una red centrada en la privacidad que permite la comunicación anónima a través de Internet. Enruta el tráfico por Internet a través de una serie de servidores operados por voluntarios, nodos, para ocultar la ubicación y el uso del usuario, lo que dificulta rastrear sus actividades en línea. Consulte [Tor](../../interface_guide/tor.md) para obtener más información.
 
 ## Sistema {#system}
 
@@ -363,15 +312,11 @@ En el menú lateral izquierdo del panel de administración web, vaya a **SYSTEM*
     * Device Info: acceda a información detallada sobre el sistema del router, incluyendo tiempo de actividad, hostname, modelo, arquitectura, versión de OpenWrt, versión del kernel, ID del dispositivo, MAC del dispositivo y S/N del dispositivo.
     * External Storage: compruebe el estado de cualquier dispositivo de almacenamiento externo conectado al router, como unidades USB o tarjetas TF.
 
-    Estas funciones proporcionan información y controles esenciales para ayudarle a gestionar y supervisar eficazmente el funcionamiento del router.
-
-    Para obtener más información, consulte [Overview](../../interface_guide/system_overview.md).
+    Estas funciones proporcionan información y controles esenciales para ayudarle a gestionar y supervisar eficazmente el funcionamiento del router. Consulte [Overview](../../interface_guide/system_overview.md) para obtener más información.
 
 === "Admin Password"
 
-    La página Admin Password permite administrar la contraseña de la interfaz de administración del router para garantizar que solo los usuarios autorizados puedan modificar la configuración.
-
-    Para obtener más información, consulte [Admin Password](../../interface_guide/admin_password.md).
+    La página Admin Password permite administrar la contraseña de la interfaz de administración del router para garantizar que solo los usuarios autorizados puedan modificar la configuración. Consulte [Admin Password](../../interface_guide/admin_password.md) para obtener más información.
 
 === "Upgrade"
 
@@ -380,9 +325,9 @@ En el menú lateral izquierdo del panel de administración web, vaya a **SYSTEM*
     * Firmware Online Upgrade: comprueba automáticamente en el servidor del fabricante si existe una versión más reciente del firmware. Puede instalarla si está disponible en línea.
     * Firmware Local Upgrade: permite cargar manualmente un archivo de firmware desde su ordenador para actualizar el router, proporcionando control sobre la versión y el momento de la actualización.
 
-    Para obtener más información, consulte [Upgrade](../../interface_guide/upgrade.md).
+    Consulte [Upgrade](../../interface_guide/upgrade.md) para obtener más información.
 
----
+<br>
 
 === "Scheduled Tasks"
 
@@ -392,9 +337,7 @@ En el menú lateral izquierdo del panel de administración web, vaya a **SYSTEM*
     * Schedule Reboot: configure el reinicio automático del router a intervalos especificados para ayudar a mantener un rendimiento y una estabilidad óptimos.
     * Wi-Fi Status Schedule: establezca un horario para controlar las bandas Wi-Fi de 6 GHz / 5 GHz / 2,4 GHz / MLO, administrar la disponibilidad de la red y reducir el consumo de energía.
 
-    Estas opciones de programación le ofrecen un mayor control sobre el funcionamiento del router, asegurando que se adapte a sus necesidades y preferencias específicas.
-
-    Para obtener más información, consulte [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
+    Estas opciones de programación le ofrecen un mayor control sobre el funcionamiento del router, asegurando que se adapte a sus necesidades y preferencias específicas. Consulte [Scheduled Tasks](../../interface_guide/scheduled_tasks.md) para obtener más información.
 
 === "Display Management"
 
@@ -406,27 +349,21 @@ En el menú lateral izquierdo del panel de administración web, vaya a **SYSTEM*
     ‒ Screen Always On: active o desactive esta opción para decidir si la pantalla táctil permanece encendida continuamente o se apaga tras un período de inactividad.
     ‒ Enable Screen Passcode: establezca un código de acceso para la pantalla táctil y añada una capa extra de seguridad.
 
-    Para obtener más información, consulte [Display Management](../../interface_guide/display_management.md).
+    Consulte [Display Management](../../interface_guide/display_management.md) para obtener más información.
 
 === "Time Zone"
 
-    La página Time Zone le permite establecer la zona horaria correcta para el router, asegurando que todas las tareas programadas, registros y eventos del sistema queden marcados con precisión según su hora local. Este ajuste es fundamental para mantener registros precisos y para la correcta ejecución de configuraciones basadas en tiempo.
+    La página Time Zone le permite establecer la zona horaria correcta para el router, asegurando que todas las tareas programadas, registros y eventos del sistema queden marcados con precisión según su hora local. Este ajuste es fundamental para mantener registros precisos y para la correcta ejecución de configuraciones basadas en tiempo. Consulte [Time Zone](../../interface_guide/time_zone.md) para obtener más información.
 
-    Para obtener más información, consulte [Time Zone](../../interface_guide/time_zone.md).
-
----
+<br>
 
 === "Toggle Button Settings"
 
-    La página Toggle Button Settings le permite configurar el botón físico de alternancia del router, de modo que pueda asignarle funciones específicas para un acceso y control rápidos. Esta función proporciona accesos directos prácticos para tareas y ajustes comunes, mejora la experiencia del usuario y simplifica la gestión del router.
-
-    Para obtener más información, consulte [Toggle Button Settings](../../interface_guide/toggle_button_settings.md).
+    La página Toggle Button Settings le permite configurar el botón físico de alternancia del router, de modo que pueda asignarle funciones específicas para un acceso y control rápidos. Esta función proporciona accesos directos prácticos para tareas y ajustes comunes, mejora la experiencia del usuario y simplifica la gestión del router. Consulte [Toggle Button Settings](../../interface_guide/toggle_button_settings.md) para obtener más información.
 
 === "Reset Firmware"
 
-    La página Reset Firmware le permite restablecer la versión de firmware actual del router a su configuración predeterminada y borrar todas las configuraciones personalizadas. Este proceso restaurará el router a la configuración predeterminada de la versión de firmware instalada actualmente. Puede resultar útil para resolver problemas persistentes o para empezar de nuevo con la configuración predeterminada del firmware actual.
-
-    Para obtener más información, consulte [Reset Firmware](../../interface_guide/reset_firmware.md).
+    La página Reset Firmware le permite restablecer la versión de firmware actual del router a su configuración predeterminada y borrar todas las configuraciones personalizadas. Este proceso restaurará el router a la configuración predeterminada de la versión de firmware instalada actualmente. Puede resultar útil para resolver problemas persistentes o para empezar de nuevo con la configuración predeterminada del firmware actual. Consulte [Reset Firmware](../../interface_guide/reset_firmware.md) para obtener más información.
 
 === "Log"
 
@@ -438,15 +375,11 @@ En el menú lateral izquierdo del panel de administración web, vaya a **SYSTEM*
     * Cloud Log: registros de interacciones y actividades relacionadas con los servicios GoodCloud integrados en el router.
     * Nginx Log: registros del servidor web Nginx, si se utiliza en el router, con detalles del tráfico web y de las operaciones del servidor.
 
-    Además, la página ofrece un botón Export Log, que le permite exportar todos los registros recopilados para su análisis por soporte técnico. Esta función es muy útil para diagnosticar problemas complejos y obtener asistencia profesional.
-
-    Para obtener más información, consulte [Log](../../interface_guide/log.md).
+    Además, la página ofrece un botón Export Log, que le permite exportar todos los registros recopilados para su análisis por soporte técnico. Esta función es muy útil para diagnosticar problemas complejos y obtener asistencia profesional. Consulte [Log](../../interface_guide/log.md) para obtener más información.
 
 === "Advanced Settings"
 
-    La página Advanced Settings proporciona acceso a opciones de configuración avanzadas a través de la interfaz LuCI de OpenWrt, lo que permite a los usuarios experimentados ajustar con precisión la configuración y las funciones del router más allá de las opciones básicas de la interfaz. Esto incluye configuraciones de red detalladas, ajustes del firewall y otras personalizaciones avanzadas del sistema.
-
-    Para obtener más información, consulte [Advanced Settings](../../interface_guide/advanced_settings.md).
+    La página Advanced Settings proporciona acceso a opciones de configuración avanzadas a través de la interfaz LuCI de OpenWrt, lo que permite a los usuarios experimentados ajustar con precisión la configuración y las funciones del router más allá de las opciones básicas de la interfaz. Esto incluye configuraciones de red detalladas, ajustes del firewall y otras personalizaciones avanzadas del sistema. Consulte [Advanced Settings](../../interface_guide/advanced_settings.md) para obtener más información.
 
 ## Declaración de Conformidad {#declaration-of-conformity}
 

@@ -112,41 +112,31 @@ Le sezioni seguenti descrivono ogni menu nella barra di navigazione sinistra del
 
 Nel menu laterale sinistro del pannello di amministrazione web, vai su **INTERNET**.
 
-Questa pagina mostra lo stato della connessione Internet del router, lo stato del Wi-Fi e il numero di dispositivi collegati. Consente inoltre di configurare fino a quattro metodi di accesso a Internet: Ethernet, Repeater, Tethering e Cellular, a seconda del modello di router. Puoi utilizzare Setup Wizard per farti guidare nella configurazione dell’accesso a Internet.
-
-Per configurare Internet, consulta [Internet](../../interface_guide/internet.md).
+Questa pagina mostra lo stato della connessione Internet del router, lo stato del Wi-Fi e il numero di dispositivi collegati. Consente inoltre di configurare fino a quattro metodi di accesso a Internet: Ethernet, Repeater, Tethering e Cellular, a seconda del modello di router. Puoi utilizzare Setup Wizard per farti guidare nella configurazione dell’accesso a Internet. Per ulteriori informazioni, consulta [Internet](../../interface_guide/internet.md).
 
 ## DNS {#dns}
 
 Nel menu laterale sinistro del pannello di amministrazione web, vai su **DNS**.
 
-Le impostazioni DNS del router controllano la risoluzione dei nomi di dominio in indirizzi IP. Questa pagina consente di utilizzare i server DNS ottenuti automaticamente dai dispositivi a monte o di impostarne di personalizzati. Puoi anche configurare le opzioni DNS e modificare le regole degli host statici.
-
-Per configurare DNS, consulta [DNS](../../interface_guide/dns_v4.11.md).
+Le impostazioni DNS del router controllano la risoluzione dei nomi di dominio in indirizzi IP. Questa pagina consente di utilizzare i server DNS ottenuti automaticamente dai dispositivi a monte o di impostarne di personalizzati. Puoi anche configurare le opzioni DNS e modificare le regole degli host statici. Per ulteriori informazioni, consulta [DNS](../../interface_guide/dns_v4.11.md).
 
 ## Senza fili {#wireless}
 
 Nel menu laterale sinistro del pannello di amministrazione web, vai su **WIRELESS**.
 
-La pagina Wireless ti consente di configurare le reti Wi-Fi di Fortify, tra cui Rete principale, Rete ospite e Rete IoT. Ciascuna rete supporta entrambe le bande da 2,4 GHz e 5 GHz.
-
-Per impostare la modalità wireless, fare riferimento a [Wireless](../../interface_guide/wireless.md).
+La pagina Wireless ti consente di configurare le reti Wi-Fi di Fortify, tra cui Rete principale, Rete ospite e Rete IoT. Ciascuna rete supporta entrambe le bande da 2,4 GHz e 5 GHz. Per ulteriori informazioni, consulta [Wireless](../../interface_guide/wireless.md).
 
 ## Mesh {#mesh}
 
 Nel menu laterale sinistro del pannello di amministrazione web, vai su **MESH**.
 
-Mesh è una funzionalità basata sullo standard Wi-Fi EasyMesh™ che estende la copertura Wi-Fi a tutta la casa e consente il roaming senza interruzioni. Se disponi di più router GL.iNet, configurane uno come router principale e gli altri come nodi Mesh per il roaming Wi-Fi senza interruzioni in tutta la casa.
-
-Per configurare Mesh, consulta [Mesh](../../interface_guide/mesh.md).
+Mesh è una funzionalità basata sullo standard Wi-Fi EasyMesh™ che estende la copertura Wi-Fi a tutta la casa e consente il roaming senza interruzioni. Se disponi di più router GL.iNet, configurane uno come router principale e gli altri come nodi Mesh per il roaming Wi-Fi senza interruzioni in tutta la casa. Per ulteriori informazioni, consulta [Mesh](../../interface_guide/mesh.md).
 
 ## Clienti {#clients}
 
 Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLIENTS**.
 
-La pagina Client visualizza informazioni sui dispositivi connessi, inclusi nome del dispositivo, tipo di connessione, indirizzi IP e MAC, velocità di download e upload, traffico e offre la possibilità di bloccare client specifici con un clic o eseguire altre azioni.
-
-Per i dettagli fare riferimento a [Clienti](../../interface_guide/clients.md).
+La pagina Client visualizza informazioni sui dispositivi connessi, inclusi nome del dispositivo, tipo di connessione, indirizzi IP e MAC, velocità di download e upload, traffico e offre la possibilità di bloccare client specifici con un clic o eseguire altre azioni. Per ulteriori informazioni, consulta [Clienti](../../interface_guide/clients.md).
 
 ## Servizi cloud {#cloud-services}
 
@@ -154,23 +144,15 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLOUD S
 
 === "GL.iNet Account"
 
-    GL.iNet Account consente di collegare e gestire i dispositivi e i servizi cloud. Puoi accedere agevolmente sia a GoodCloud sia alla glinet App, con un’esperienza sicura e migliorata. In questo modo puoi gestire la rete più comodamente, ovunque e in qualsiasi momento.
-
-    Per ulteriori informazioni, consulta [GL.iNet Account](../../interface_guide/glinet_account.md).
+    GL.iNet Account consente di collegare e gestire i dispositivi e i servizi cloud. Puoi accedere agevolmente sia a GoodCloud sia alla glinet App, con un’esperienza sicura e migliorata. In questo modo puoi gestire la rete più comodamente, ovunque e in qualsiasi momento. Per ulteriori informazioni, consulta [GL.iNet Account](../../interface_guide/glinet_account.md).
 
 === "GoodCloud"
 
-    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} offre un modo semplice per accedere da remoto e gestire i router GL.iNet.
-
-    Per configurare GoodCloud, consulta [GoodCloud](../../interface_guide/cloud.md).
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} offre un modo semplice per accedere da remoto e gestire i router GL.iNet. Per ulteriori informazioni, consulta [GoodCloud](../../interface_guide/cloud.md).
 
 === "GoodPAS"
 
-    GoodPAS è una funzione di rete avanzata progettata per semplificare l’accesso remoto e la gestione dei dispositivi. La funzione GoodPAS integrata nei router GL.iNet utilizza il protocollo AmneziaWG con offuscamento del traffico integrato per fornire connessioni sicure e stabili.
-
-    GoodPAS stabilisce connessioni sicure tra un Main Node e uno o più Client Nodes. Consente a Fortify di funzionare come Main Node nella rete domestica. I Client Nodes collegati possono accedere da remoto alla rete domestica e instradare il traffico Internet attraverso di essa.
-
-    Per configurare GoodPAS, consulta [GoodPAS](../../interface_guide/goodpas_4.11.md).
+    GoodPAS è una funzione di rete progettata per l’accesso remoto e la gestione dei dispositivi senza interruzioni. Utilizza il protocollo AmneziaWG con offuscamento del traffico per ridurre la probabilità che le connessioni VPN vengano rilevate e intercettate. Con GoodPAS puoi stabilire connessioni sicure tra un Main Node e uno o più Client Nodes. Fortify può agire come Main Node sulla rete domestica. I Client Nodes connessi possono accedere da remoto a tale rete e instradarvi il traffico Internet. Per ulteriori informazioni, consulta [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
 ## VPN {#vpn}
 
@@ -192,27 +174,19 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **NETWORK
 
 === "Multi-WAN"
 
-    Multi-WAN è una funzionalità di rete che consente di configurare il router con più connessioni Internet (ad esempio cellulare, ripetitore ed Ethernet) contemporaneamente. Se la tua attuale connessione Internet non funziona, il router passerà automaticamente a un'altra connessione Internet. Ciò garantisce un accesso a Internet fluido e ininterrotto.
-
-    Per i dettagli fare riferimento a [Multi-WAN](../../interface_guide/multi-wan.md).
+    Multi-WAN è una funzionalità di rete che consente di configurare il router con più connessioni Internet (ad esempio cellulare, ripetitore ed Ethernet) contemporaneamente. Se la tua attuale connessione Internet non funziona, il router passerà automaticamente a un'altra connessione Internet. Ciò garantisce un accesso a Internet fluido e ininterrotto. Per ulteriori informazioni, consulta [Multi-WAN](../../interface_guide/multi-wan.md).
 
 === "LAN"
 
-    La pagina LAN centralizza la configurazione e la gestione di Main Network, Guest Network, IoT Network e delle reti VLAN personalizzate. Puoi creare e gestire più sottoreti per isolare diversi tipi di dispositivi o traffico.
-
-    Per ulteriori informazioni, consulta [LAN](../../interface_guide/lan_4.11.md).
+    La pagina LAN centralizza la configurazione e la gestione di Main Network, Guest Network, IoT Network e delle reti VLAN personalizzate. Puoi creare e gestire più sottoreti per isolare diversi tipi di dispositivi o traffico. Per ulteriori informazioni, consulta [LAN](../../interface_guide/lan_4.11.md).
 
 === "Ethernet Port"
 
-    La pagina Ethernet Port consente di visualizzare lo stato di connessione di ogni porta, gestire i ruoli delle porte Ethernet (WAN/LAN) e consultare dettagli come indirizzo MAC e velocità negoziata. Puoi anche assegnare le porte fisiche a qualsiasi sottorete che hai creato.
-
-    Per ulteriori informazioni, consulta [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
+    La pagina Ethernet Port consente di visualizzare lo stato di connessione di ogni porta, gestire i ruoli delle porte Ethernet (WAN/LAN) e consultare dettagli come indirizzo MAC e velocità negoziata. Puoi anche assegnare le porte fisiche a qualsiasi sottorete che hai creato. Per ulteriori informazioni, consulta [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
 
 === "IPv6"
 
-    IPv6, o Protocollo Internet versione 6, è la versione più recente del Protocollo Internet progettata per sostituire IPv4. Fornisce uno spazio di indirizzi molto più ampio, consentendo un numero virtualmente illimitato di indirizzi IP univoci, essenziale per accogliere il numero crescente di dispositivi connessi a Internet.
-
-    Per i dettagli fare riferimento a [IPV6](../../interface_guide/ipv6.md).
+    IPv6, o Protocollo Internet versione 6, è la versione più recente del Protocollo Internet progettata per sostituire IPv4. Fornisce uno spazio di indirizzi molto più ampio, consentendo un numero virtualmente illimitato di indirizzi IP univoci, essenziale per accogliere il numero crescente di dispositivi connessi a Internet. Per ulteriori informazioni, consulta [IPV6](../../interface_guide/ipv6.md).
 
 <br>
 
@@ -224,21 +198,15 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **NETWORK
 
 === "Network Mode"
 
-    La modalità di rete si riferisce alle impostazioni di configurazione che determinano il modo in cui un dispositivo si connette a una rete e comunica con altri dispositivi.
-
-    Per impostare la modalità di rete, fare riferimento a [Modalità di rete](../../interface_guide/network_mode.md).
+    La modalità di rete si riferisce alle impostazioni di configurazione che determinano il modo in cui un dispositivo si connette a una rete e comunica con altri dispositivi. Per ulteriori informazioni, consulta [Modalità di rete](../../interface_guide/network_mode.md).
 
 === "Drop-in Gateway"
 
-    Drop-in Gateway estende le funzionalità del tuo router principale con funzionalità che potrebbe non avere, tra cui AdGuard Home, DNS crittografato e VPN.
-
-    Per impostare il gateway drop-in, fare riferimento a [Come impostare il gateway drop-in](../../tutorials/how_to_set_up_drop_in_gateway.md).
+    Drop-in Gateway estende le funzionalità del tuo router principale con funzionalità che potrebbe non avere, tra cui AdGuard Home, DNS crittografato e VPN. Per ulteriori informazioni, consulta [Drop-in Gateway](../../interface_guide/drop-in_gateway.md).
 
 === "Network Acceleration"
 
-    L'accelerazione della rete può ridurre il carico della CPU e accelerare l'inoltro dei pacchetti di traffico.
-
-    Per impostare l'accelerazione di rete, fare riferimento a [Accelerazione di rete](../../interface_guide/network_acceleration.md).
+    L'accelerazione della rete può ridurre il carico della CPU e accelerare l'inoltro dei pacchetti di traffico. Per ulteriori informazioni, consulta [Accelerazione di rete](../../interface_guide/network_acceleration.md).
 
 ## Controllo del flusso {#flow-control}
 
@@ -246,41 +214,29 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **FLOW CO
 
 === "Network Quality"
 
-    La dashboard Network Quality monitora la qualità della connessione Internet in tempo reale. Valuta la reattività, la latenza e le prestazioni DNS, rilevando interruzioni della connessione e perdite di pacchetti. Queste metriche aiutano a identificare instabilità della rete e problemi di connettività che i soli test della larghezza di banda potrebbero non rilevare.
-
-    Per ulteriori informazioni, consulta [Network Quality](../../interface_guide/network_quality.md).
+    La dashboard Network Quality monitora la qualità della connessione Internet in tempo reale. Valuta la reattività, la latenza e le prestazioni DNS, rilevando interruzioni della connessione e perdite di pacchetti. Queste metriche aiutano a identificare instabilità della rete e problemi di connettività che i soli test della larghezza di banda potrebbero non rilevare. Per ulteriori informazioni, consulta [Network Quality](../../interface_guide/network_quality.md).
 
 === "Data Statistics"
 
-    Data Statistics offre un dashboard intelligente per le informazioni sul traffico che classifica e visualizza l'utilizzo della rete da parte delle applicazioni, aiutandoti a monitorare il traffico storico e in tempo reale per una migliore consapevolezza e controllo della rete.
-
-    Per i dettagli fare riferimento a [Statistiche dei dati](../../interface_guide/data_statistics.md).
+    Data Statistics offre un dashboard intelligente per le informazioni sul traffico che classifica e visualizza l'utilizzo della rete da parte delle applicazioni, aiutandoti a monitorare il traffico storico e in tempo reale per una migliore consapevolezza e controllo della rete. Per ulteriori informazioni, consulta [Statistiche dei dati](../../interface_guide/data_statistics.md).
 
 === "Content Filter"
 
-    Il filtro contenuti fornisce una sicurezza online intelligente basata sulla classificazione basata su DPI, bloccando automaticamente i siti Web dannosi per mantenere la rete pulita e sicura.
-
-    Per i dettagli fare riferimento a [Filtro contenuti](../../interface_guide/content_filter.md).
+    Il filtro contenuti fornisce una sicurezza online intelligente basata sulla classificazione basata su DPI, bloccando automaticamente i siti Web dannosi per mantenere la rete pulita e sicura. Per ulteriori informazioni, consulta [Filtro contenuti](../../interface_guide/content_filter.md).
 
 <br>
 
 === "QoS"
 
-    QoS (Quality of Service) ottimizza l'allocazione della larghezza di banda dando priorità alle attività critiche (ad esempio videochiamate e giochi) durante la congestione della rete, riducendo la latenza e migliorando le prestazioni complessive della rete. Tieni presente che ciò si applica al traffico del client locale e al traffico del tunnel del client VPN, ma non al traffico ricevuto quando il router funziona come server VPN.
-
-    Per i dettagli fare riferimento a [QoS](../../interface_guide/qos.md).
+    QoS (Quality of Service) ottimizza l'allocazione della larghezza di banda dando priorità alle attività critiche (ad esempio videochiamate e giochi) durante la congestione della rete, riducendo la latenza e migliorando le prestazioni complessive della rete. Tieni presente che ciò si applica al traffico del client locale e al traffico del tunnel del client VPN, ma non al traffico ricevuto quando il router funziona come server VPN. Per ulteriori informazioni, consulta [QoS](../../interface_guide/qos.md).
 
 === "SQM"
 
-    SQM (Smart Queue Management) gestisce in modo intelligente il traffico di rete del router per ridurre al minimo la latenza e il "bufferbloat", garantendo giochi e chiamate vocali più fluidi.
-
-    Per i dettagli fare riferimento a [SQM](../../interface_guide/sqm.md).
+    SQM (Smart Queue Management) gestisce in modo intelligente il traffico di rete del router per ridurre al minimo la latenza e il "bufferbloat", garantendo giochi e chiamate vocali più fluidi. Per ulteriori informazioni, consulta [SQM](../../interface_guide/sqm.md).
 
 === "Parental Control"
 
-    Parental Control consente di gestire le attività online dei tuoi figli tramite orari flessibili e restrizioni dei contenuti. Puoi bloccare app e siti web inappropriati con un clic oppure inserire manualmente i domini in base alle necessità.
-
-    Per i dettagli fare riferimento a [Controllo genitoriale](../../interface_guide/parental_control_v4.9.md).
+    Parental Control consente di gestire le attività online dei tuoi figli tramite orari flessibili e restrizioni dei contenuti. Puoi bloccare app e siti web inappropriati con un clic oppure inserire manualmente i domini in base alle necessità. Per ulteriori informazioni, consulta [Controllo genitoriale](../../interface_guide/parental_control_v4.9.md).
 
 ## Sicurezza {#security}
 
@@ -288,29 +244,23 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **SECURIT
 
 === "Security Scan"
 
-    Security Scan esegue un controllo di sicurezza del router. Valuta le impostazioni di sicurezza e genera un punteggio di sicurezza, insieme ad avvisi sui rischi e suggerimenti di ottimizzazione. Puoi modificare la configurazione in base ai risultati della scansione per migliorare la sicurezza del router.
-
-    Per ulteriori informazioni, consulta [Security Scan](../../interface_guide/security_scan.md).
+    Security Scan esegue un controllo di sicurezza del router. Valuta le impostazioni di sicurezza e genera un punteggio di sicurezza, insieme ad avvisi sui rischi e suggerimenti di ottimizzazione. Puoi modificare la configurazione in base ai risultati della scansione per migliorare la sicurezza del router. Per ulteriori informazioni, consulta [Security Scan](../../interface_guide/security_scan.md).
 
 === "ACL"
 
-    ACL, abbreviazione di Access Control List, consente di creare regole per gestire il traffico di rete in base a protocolli di connessione, indirizzi di dispositivi e porte. Controlla se consentire o bloccare l'accesso alla rete. Se più regole ACL sono in conflitto, il sistema applica quella con priorità più alta.
+    ACL, abbreviazione di Access Control List, consente di creare regole per gestire il traffico di rete in base a protocolli di connessione, indirizzi di dispositivi e porte. Controlla se consentire o bloccare l'accesso alla rete. Se più regole ACL sono in conflitto, il sistema applica quella con priorità più alta. Per ulteriori informazioni, consulta [ACL](../../interface_guide/acl.md).
 
-    Per i dettagli fare riferimento a [ACL](../../interface_guide/acl.md).
-
-=== "Port forwarding"
+=== "Port Forwarding"
 
     Il port forwarding consente ai server e ai dispositivi remoti su Internet di accedere ai dispositivi su una rete privata.
 
     Fare riferimento a [Port Forwarding](../../interface_guide/port_forwarding.md) per i dettagli.
 
----
+<br>
 
 === "UPnP"
 
-    UPnP (Universal Plug and Play) consente ai dispositivi e alle applicazioni LAN compatibili di richiedere automaticamente mappature delle porte sui router GL.iNet. Queste mappature inoltrano il traffico WAN in entrata a indirizzi IP e porte LAN specifici, consentendo ai client esterni di connettersi ai servizi locali senza configurare manualmente regole di port forwarding.
-
-    Per ulteriori informazioni, consulta [UPnP](../../interface_guide/upnp.md).
+    UPnP (Universal Plug and Play) consente ai dispositivi e alle applicazioni LAN compatibili di richiedere automaticamente mappature delle porte sui router GL.iNet. Queste mappature inoltrano il traffico WAN in entrata a indirizzi IP e porte LAN specifici, consentendo ai client esterni di connettersi ai servizi locali senza configurare manualmente regole di port forwarding. Per ulteriori informazioni, consulta [UPnP](../../interface_guide/upnp.md).
 
 === "Admin Access"
 
@@ -340,9 +290,7 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **APPLICA
 
 === "Dynamic DNS"
 
-    Il DNS dinamico (DDNS) rileva e aggiorna automaticamente l'indirizzo IP associato a un dominio in tempo reale. Collega un nome di dominio all'indirizzo IP pubblico dinamico del router, consentendo l'accesso remoto alla rete senza un indirizzo IP statico.
-
-    Per i dettagli fare riferimento a [DNS dinamico](../../interface_guide/ddns.md).
+    Il DNS dinamico (DDNS) rileva e aggiorna automaticamente l'indirizzo IP associato a un dominio in tempo reale. Collega un nome di dominio all'indirizzo IP pubblico dinamico del router, consentendo l'accesso remoto alla rete senza un indirizzo IP statico. Per ulteriori informazioni, consulta [DNS dinamico](../../interface_guide/ddns.md).
 
 === "Network Storage"
 
@@ -352,9 +300,7 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **APPLICA
 
 === "AdGuard Home"
 
-    AdGuard Home è una soluzione di blocco di annunci e tracker su tutta la rete che funge da server DNS per filtrare i contenuti indesiderati su tutti i dispositivi collegati a una rete domestica.
-
-    Per i dettagli fare riferimento a [AdGuard Home](../../interface_guide/adguardhome.md).
+    AdGuard Home è una soluzione di blocco di annunci e tracker su tutta la rete che funge da server DNS per filtrare i contenuti indesiderati su tutti i dispositivi collegati a una rete domestica. Per ulteriori informazioni, consulta [AdGuard Home](../../interface_guide/adguardhome.md).
 
 <br>
 
@@ -374,9 +320,7 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **APPLICA
 
 === "ZeroTier"
 
-    ZeroTier è una soluzione di rete definita dal software che consente agli utenti di creare reti virtuali sicure su Internet, connettendo i dispositivi come se fossero sulla stessa rete locale.
-
-    Per i dettagli fare riferimento a [ZeroTier](../../interface_guide/zerotier.md).
+    ZeroTier è una soluzione di rete definita dal software che consente agli utenti di creare reti virtuali sicure su Internet, connettendo i dispositivi come se fossero sulla stessa rete locale. Per ulteriori informazioni, consulta [ZeroTier](../../interface_guide/zerotier.md).
 
 === "Tor"
 
@@ -399,9 +343,7 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM*
     * Informazioni sul dispositivo: accedi a informazioni dettagliate sul sistema del tuo router, inclusi tempo di attività, nome host, modello, architettura, versione OpenWrt, versione del kernel, ID dispositivo, MAC dispositivo e S/N dispositivo.
     * Archiviazione esterna: controlla lo stato di eventuali dispositivi di archiviazione esterni collegati al router, come unità USB o schede TF.
 
-    Queste funzionalità forniscono informazioni e controlli essenziali, aiutandoti a gestire e monitorare in modo efficace il funzionamento del router.
-
-    Per i dettagli fare riferimento a [Panoramica](../../interface_guide/system_overview.md).
+    Queste funzionalità forniscono informazioni e controlli essenziali, aiutandoti a gestire e monitorare in modo efficace il funzionamento del router. Per ulteriori informazioni, consulta [Panoramica](../../interface_guide/system_overview.md).
 
 === "Admin Password"
 
@@ -426,17 +368,13 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM*
     * Pianifica riavvio: configura il router in modo che si riavvii automaticamente a intervalli specificati, contribuendo a mantenere prestazioni e stabilità ottimali.
     * Pianificazione stato Wi-Fi 5GHz/2,4GHz: imposta una pianificazione per controllare la banda Wi-Fi 5GHz/2,4GHz, consentendo una migliore gestione della disponibilità della rete e del consumo energetico.
 
-    Queste opzioni di pianificazione ti offrono un maggiore controllo sulle operazioni del router, garantendo che soddisfi le tue esigenze e preferenze specifiche.
-
-    Per i dettagli fare riferimento a [Attività pianificate](../../interface_guide/scheduled_tasks.md).
+    Queste opzioni di pianificazione ti offrono un maggiore controllo sulle operazioni del router, garantendo che soddisfi le tue esigenze e preferenze specifiche. Per ulteriori informazioni, consulta [Attività pianificate](../../interface_guide/scheduled_tasks.md).
 
 <br>
 
 === "Time Zone"
 
-    La pagina Fuso orario ti consente di impostare il fuso orario corretto per il tuo router, assicurando che tutte le attività pianificate, i registri e gli eventi di sistema abbiano un timestamp accurato in base all'ora locale. Questa impostazione è fondamentale per mantenere registrazioni precise e per la corretta esecuzione delle configurazioni basate sul tempo.
-
-    Per i dettagli fare riferimento a [Fuso orario](../../interface_guide/time_zone.md).
+    La pagina Fuso orario ti consente di impostare il fuso orario corretto per il tuo router, assicurando che tutte le attività pianificate, i registri e gli eventi di sistema abbiano un timestamp accurato in base all'ora locale. Questa impostazione è fondamentale per mantenere registrazioni precise e per la corretta esecuzione delle configurazioni basate sul tempo. Per ulteriori informazioni, consulta [Fuso orario](../../interface_guide/time_zone.md).
 
 === "Reset Firmware"
 
@@ -460,6 +398,4 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM*
 
 === "Advanced Settings"
 
-    La pagina Impostazioni avanzate fornisce l'accesso alle opzioni di configurazione avanzate tramite l'interfaccia OpenWrt LuCI, consentendo agli utenti esperti di ottimizzare le impostazioni e le funzionalità del proprio router oltre le opzioni dell'interfaccia di base. Ciò include configurazioni di rete dettagliate, impostazioni del firewall e altre personalizzazioni avanzate del sistema.
-
-    Per i dettagli fare riferimento a [Impostazioni avanzate](../../interface_guide/advanced_settings.md).
+    La pagina Impostazioni avanzate fornisce l'accesso alle opzioni di configurazione avanzate tramite l'interfaccia OpenWrt LuCI, consentendo agli utenti esperti di ottimizzare le impostazioni e le funzionalità del proprio router oltre le opzioni dell'interfaccia di base. Ciò include configurazioni di rete dettagliate, impostazioni del firewall e altre personalizzazioni avanzate del sistema. Per ulteriori informazioni, consulta [Impostazioni avanzate](../../interface_guide/advanced_settings.md).

@@ -232,21 +232,32 @@ Mesh는 Wi-Fi EasyMesh™ 표준에 기반한 기능으로, 집 전체의 Wi-Fi 
 
 웹 관리 패널 왼쪽에서 **VPN**으로 이동하세요.
 
-VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전한 암호화 터널을 만듭니다. 개인정보 보호와 보안을 한층 강화하고(VPN 클라이언트), 원격 네트워크에 접속할 수 있게 합니다(VPN 서버). Velica 7 Mesh Hub는 OpenVPN 및 WireGuard 프로토콜을 지원합니다.
+VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전하고 암호화된 트래픽 터널을 생성합니다. VPN 클라이언트에 추가적인 개인정보 보호와 보안을 제공하고 VPN 서버 측의 원격 네트워크에 액세스할 수 있도록 합니다.
 
-=== "OpenVPN"
-    
-    Velica 7 Mesh Hub(및 다른 GL.iNet 라우터)는 강력한 보안을 제공하는 OpenVPN 프로토콜을 지원합니다. OpenVPN을 설정하려면 다음 튜토리얼을 따르세요.
+아래 탭을 클릭하여 GL.iNet 라우터의 VPN 기능을 알아보세요.
 
-    * [OpenVPN 클라이언트 설정 방법](../../interface_guide/openvpn_client.md)
-    * [OpenVPN 서버 설정 방법](../../interface_guide/openvpn_server.md)
+=== "VPN Dashboard"
 
-=== "WireGuard"
+    VPN 대시보드에는 라우팅 규칙, 연결된 서버, 트래픽 통계, 클라이언트 가상 IP 및 연결 로그 등의 VPN 연결 정보가 표시됩니다. 또한 VPN 킬 스위치, IP 마스커레이딩 및 MTU 등의 고급 설정을 구성할 수 있습니다. 자세한 내용은 [VPN 대시보드](../../interface_guide/vpn_dashboard.md)를 참조하세요.
 
-    Velica 7 Mesh Hub(및 다른 GL.iNet 라우터)는 뛰어난 속도와 편의성을 제공하는 WireGuard 프로토콜을 지원합니다. WireGuard를 설정하려면 다음 튜토리얼을 따르세요.
+=== "VPN Client Profile"
 
-    * [WireGuard 클라이언트 설정 방법](../../interface_guide/wireguard_client.md)
-    * [WireGuard 서버 설정 방법](../../interface_guide/wireguard_server.md)
+    VPN Client Profile 페이지에서는 VPN 클라이언트 연결을 더 간편하게 관리할 수 있습니다. 일부 통합 VPN 서비스에 로그인하여 연결용 프로필을 쉽게 다운로드하거나 다른 VPN 제공업체 웹사이트에서 내보낸 구성 파일을 수동으로 업로드할 수 있습니다. 자세한 내용은 [VPN 클라이언트 프로필](../../interface_guide/vpn_client_profile.md)을 참조하세요.
+
+    - 라우터를 OpenVPN 클라이언트로 설정하려면 [OpenVPN Client](../../interface_guide/openvpn_client.md)를 참조하세요.
+    - 라우터를 WireGuard 클라이언트로 설정하려면 [WireGuard Client](../../interface_guide/wireguard_client.md)를 참조하세요.
+
+=== "OpenVPN Server"
+
+    OpenVPN은 가상 사설망 기술을 사용하여 안전한 사이트 간 연결 또는 지점 간 연결을 설정하는 오픈 소스 VPN 프로토콜입니다.
+
+    Velica 7 Mesh Hub 및 기타 GL.iNet 라우터는 OpenVPN 프로토콜을 지원하며 OpenVPN 서버로 설정할 수 있습니다. 자세한 내용은 [OpenVPN 서버](../../interface_guide/openvpn_server.md)를 참조하세요.
+
+=== "WireGuard Server"
+
+    WireGuard®는 최신 암호화 기술을 사용하는 매우 단순하면서도 빠르고 현대적인 VPN입니다. IPSec보다 더 빠르고, 단순하고, 가볍고, 유용하면서 복잡한 설정 부담을 줄이는 것을 목표로 합니다.
+
+    Velica 7 Mesh Hub 및 기타 GL.iNet 라우터는 WireGuard 프로토콜을 지원하며 WireGuard 서버로 설정할 수 있습니다. 자세한 내용은 [WireGuard 서버](../../interface_guide/wireguard_server.md)를 참조하세요.
 
 ## 네트워크 {#network}
 
@@ -353,7 +364,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전한 암호화 터�
     * Remote Access Control: 인터넷을 통한 원격 위치에서 라우터 인터페이스로의 액세스를 구성하고 제한하여 외부 위협에 대한 보안을 강화합니다.
     * Open Ports on Router: 라우터에서 열려 있는 포트를 제어하여 잠재적 취약성과 무단 액세스를 제한합니다.
 
-    자세한 내용은 [관리자 액세스](../../interface_guide/admin_access.md)를 참조하세요.
+    자세한 내용은 [관리자 액세스](../../interface_guide/admin_access.md) 문서를 참조하세요.
 
 === "NAT 모드"
 
@@ -421,7 +432,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전한 암호화 터�
     * Firmware Local Upgrade: 컴퓨터에서 펌웨어 파일을 수동으로 업로드하여 라우터를 업데이트하며, 업그레이드 버전과 시점을 직접 제어할 수 있습니다.
     * DPI Online Upgrade: DPI 엔진과 트래픽 특성 시그니처 데이터베이스의 업데이트를 확인하고 업데이트하여 데이터 통계, 콘텐츠 필터 및 기타 DPI 기반 기능에서 트래픽을 정확히 식별할 수 있게 합니다.
     
-    자세한 내용은 [업그레이드](../../interface_guide/upgrade.md)를 참조하세요.
+    자세한 내용은 [업그레이드](../../interface_guide/upgrade.md) 문서를 참조하세요.
 
 ---
 
@@ -446,13 +457,13 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전한 암호화 터�
     - Screen Always On: 이 옵션을 전환하여 터치스크린을 계속 켜 둘지, 일정 시간 동안 동작이 없으면 끌지 선택합니다.
     - Enable Screen Passcode: 보안을 한층 강화하기 위해 터치스크린에 암호를 설정합니다.
 
-    자세한 내용은 [디스플레이 관리](../../interface_guide/display_management.md)를 참조하세요.
+    자세한 내용은 [디스플레이 관리](../../interface_guide/display_management.md) 문서를 참조하세요.
 
 === "시간대"
 
     시간대 페이지에서는 라우터에 올바른 시간대를 설정하여 모든 예약 작업, 로그 및 시스템 이벤트에 현지 시간 기준의 정확한 타임스탬프가 기록되도록 할 수 있습니다. 이 설정은 정확한 기록을 유지하고 시간 기반 구성이 올바르게 실행되도록 하는 데 중요합니다.
 
-    자세한 내용은 [시간대](../../interface_guide/time_zone.md)를 참조하세요.
+    자세한 내용은 [시간대](../../interface_guide/time_zone.md) 문서를 참조하세요.
 
 ---
 
@@ -472,7 +483,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전한 암호화 터�
     
     또한 이 페이지에는 수집된 모든 로그를 기술 지원 분석용으로 내보낼 수 있는 Export Log 버튼이 있습니다. 이 기능은 복잡한 문제를 진단하고 전문적인 지원을 받는 데 매우 유용합니다.
 
-    자세한 내용은 [로그](../../interface_guide/log.md)를 참조하세요.
+    자세한 내용은 [로그](../../interface_guide/log.md) 문서를 참조하세요.
 
 === "고급 설정"
 

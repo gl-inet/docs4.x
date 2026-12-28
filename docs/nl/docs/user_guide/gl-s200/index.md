@@ -16,10 +16,9 @@ De verpakking bevat:
 - 1 x GL-S200
 - 1 x Ethernet-kabel
 - 1 x Bedankkaart
-- 1 x Garantiekaart
 - 1 x Voedingsadapter (geselecteerd stekkertype)
 
-![gl-s200 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-s200/first_time_setup/s200_unboxing.jpg){class="glboxshadow"}
+![gl-s200 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-s200/first_time_setup/s200_unboxing.png){class="glboxshadow"}
 
 Bekijk de [uitpakvideo](../../video_library/unboxing_first_set_up.md#gl-s200) van GL-S200.
 

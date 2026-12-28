@@ -16,10 +16,9 @@ Beryl (GL-MT1300) は、パワフルなハードウェアと優れたサイバ�
 - 1 x Beryl (GL-MT1300)
 - 1 x Ethernet ケーブル
 - 1 x サンキューカード
-- 1 x 保証書
 - 1 x 電源アダプター（選択されたプラグタイプ）
 
-![gl-mt1300 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-mt1300/first_time_setup/mt1300_unboxing.jpg){class="glboxshadow"}
+![gl-mt1300 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-mt1300/first_time_setup/mt1300_unboxing.png){class="glboxshadow"}
 
 Beryl の[開封動画](../../video_library/unboxing_first_set_up.md#gl-mt1300-beryl)もご覧ください。
 

@@ -46,10 +46,9 @@ Der Lieferumfang umfasst:
 - 1 x Slate (GL-AR750S)
 - 1 x Ethernet-Kabel
 - 1 x Dankeskarte
-- 1 x Garantiekarte
 - 1 x Netzadapter (ausgewählter Steckertyp)
 
-![gl-ar750s unboxing](https://static.gl-inet.com/docs/router/de/4/user_guide/gl-ar750s/first_time_setup/ar750s_unboxing.jpg){class="glboxshadow"}
+![gl-ar750s unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750s/first_time_setup/ar750s_unboxing.png){class="glboxshadow"}
 
 ## Technische Daten {#specifications}
 

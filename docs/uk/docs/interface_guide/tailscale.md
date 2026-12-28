@@ -6,7 +6,7 @@ Tailscale — служба VPN, яка забезпечує безпечний �
 
 **Примітка**:
 
-1. Оскільки Tailscale працює на основі WireGuard, не рекомендовано використовувати її одночасно з такими функціями або службами: OpenVPN Client, WireGuard Client, GoodCloud Site to Site, ZeroTier, AstroWarp. Це може спричинити конфлікти маршрутизації.
+1. Оскільки Tailscale працює на основі WireGuard, не рекомендовано використовувати її одночасно з такими функціями або службами: OpenVPN Client, WireGuard Client, GoodCloud Site to Site, ZeroTier, AstroWarp, GoodPAS. Це може спричинити конфлікти маршрутизації.
 
 2. Ця функція наразі перебуває в бета-тестуванні та може містити помилки.
 
@@ -52,7 +52,7 @@ Tailscale — служба VPN, яка забезпечує безпечний �
 
 ## Налаштування мережі Tailscale {#set-up-tailscale-network}
 
-Нижче наведено приклад для GL-MT2500.
+Нижче наведено приклад для GL-MT3000.
 
 1. Прив’яжіть пристрої.
 
@@ -78,13 +78,13 @@ Tailscale — служба VPN, яка забезпечує безпечний �
 
     У спливному вікні з’явиться посилання Tailscale. Натисніть його, щоб перейти на вебсайт Tailscale, і ввійдіть в обліковий запис.
 
-    ![Посилання прив’язування пристрою](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/tailscale_bind_link_2.png){class="glboxshadow"}
+    ![Посилання прив’язування пристрою](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/tailscale_bind_link_2.png){class="glboxshadow" width=500}
 
     Після входу підтвердьте пристрій, який потрібно підключити. Натисніть **Connect**.
 
-    ![Підтвердження підключення пристрою Tailscale](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/tailscale_connect_device.png){class="glboxshadow gl-70-desktop"}
+    ![Підтвердження підключення пристрою Tailscale](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/tailscale_connect_device.png){class="glboxshadow" width=600}
 
-    Після успішного підключення відкриється консоль адміністрування Tailscale. У цьому прикладі IP-адреса GL-MT2500 — `100.88.54.21`. Тепер за цією адресою можна відкрити маршрутизатор.
+    Після успішного підключення відкриється консоль адміністрування Tailscale. У цьому прикладі IP-адреса GL-MT3000 — `100.91.130.16`. Тепер за цією адресою можна відкрити маршрутизатор.
 
     ![Консоль адміністрування Tailscale](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/tailscale_admin_console_2.png){class="glboxshadow"}
 
@@ -102,79 +102,89 @@ Tailscale — служба VPN, яка забезпечує безпечний �
 
     * Відкрийте вебпанель адміністрування
 
-        ![Вебпанель адміністрування через Tailscale](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/web_admin_panel.png){class="glboxshadow gl-80-desktop"}
+        ![Вебпанель адміністрування через Tailscale](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/web_admin_panel.png){class="glboxshadow"}
 
-## Віддалений доступ до WAN {#allow-remote-access-wan}
+## Оголошення підмереж WAN {#advertise-wan-subnets}
 
-**Примітка**: У прошивці v4.9 та новіших версіях цю функцію перейменовано на **Advertise WAN Subnets**.
+**Примітка**: У прошивці v4.8 та старіших версіях ця функція має назву **Allow Remote Access WAN**.
 
 Якщо цей параметр увімкнено, ресурси з боку WAN пристрою доступні через віртуальну мережу Tailscale. Маршрути набувають чинності лише після схвалення в консолі адміністрування Tailscale.
 
-Наприклад, у наведеній нижче топології після ввімкнення параметра можна відкрити `GL-AXT1800` за його IP-адресою (`192.168.29.1`) з `leo-phone`. GL-AXT1800 — пристрій вищого рівня для `GL-MT2500`, а GL-MT2500 підключено до тієї самої мережі Tailscale, що й leo-phone.
+Наприклад, у наведеній нижче топології після ввімкнення параметра можна отримати доступ до `GL-BE9300` за його IP-адресою (`192.168.8.1`) з ноутбука Голлі `gl-inet-07`. Це можливо, оскільки `GL-BE9300` — пристрій вищого рівня для `GL-MT3000`, а останній підключено до тієї самої мережі Tailscale, що й `gl-inet-07`.
 
-![Топологія віддаленого доступу до WAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/tailscale_access_wan_topology.png){class="glboxshadow"}
+![Топологія віддаленого доступу до WAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/advertise-wan-subnets/tailscale_access_wan_topology.png){class="glboxshadow gl-70-desktop"}
 
-Виконайте такі дії, щоб налаштувати цю функцію.
+Виконайте такі дії, щоб налаштувати **Advertise WAN Subnets**.
 
 1. Увійдіть у вебпанель адміністрування маршрутизатора та перейдіть до **APPLICATIONS** -> **Tailscale**.
 
-    Увімкніть **Allow Remote Access WAN** і натисніть **Apply**.
+    Увімкніть **Advertise WAN Subnets** і натисніть **Apply**.
 
-    ![Увімкнення віддаленого доступу до WAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/enable_allow_remote_access_wan.png){class="glboxshadow"}
+    ![Увімкнення оголошення підмереж WAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/advertise-wan-subnets/enable_allow_remote_access_wan.png){class="glboxshadow"}
 
-2. Відкрийте консоль адміністрування Tailscale. З’явиться сповіщення, що GL-MT2500 має підмережі.
+2. Відкрийте консоль адміністрування Tailscale. З’явиться сповіщення, що GL-MT3000 має підмережі.
 
-    Натисніть значок із трьома крапками праворуч від GL-MT2500 і виберіть **Edit route settings**.
+    Натисніть значок із трьома крапками праворуч від GL-MT3000 і виберіть **Edit route settings**.
 
-    ![Сповіщення про підмережі Tailscale](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/tailscale_subnet_alert_wan.png){class="glboxshadow"}
+    ![Сповіщення про підмережі Tailscale](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/advertise-wan-subnets/tailscale_subnet_alert_wan.png){class="glboxshadow"}
 
-3. Увімкніть маршрути підмереж.
+    У спливному вікні виберіть підмережу WAN маршрутизатора (`192.168.8.0/24` у цьому прикладі) та натисніть **Save**.
 
-    ![Увімкнення маршрутів підмереж Tailscale](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/tailscale_enable_subnet_routes.png){class="glboxshadow"}
+    ![Схвалення маршруту підмережі WAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/advertise-wan-subnets/tailscale_enable_subnet_routes_1.png){class="glboxshadow" width=500}
 
-4. Тепер з інших пристроїв можна отримати доступ до GL-AXT1800 за IP-адресою (`192.168.29.1`). Також доступні всі пристрої в підмережі `192.168.29.0/24`.
+    Позначка **Subnets** під **GL-MT3000** стане синьою.
 
-    ![Віддалений доступ до GL-AXT1800](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/tailscale_access_axt1800.jpg){class="glboxshadow gl-50-desktop"}
+    ![Схвалений маршрут підмережі WAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/advertise-wan-subnets/tailscale_enable_subnet_routes_2.png){class="glboxshadow"}
 
-## Віддалений доступ до LAN {#allow-remote-access-lan}
+3. Тепер з інших пристроїв можна отримати доступ до GL-BE9300 за IP-адресою (`192.168.8.1`). Також доступні всі пристрої в підмережі `192.168.8.0/24`.
 
-**Примітка**: У прошивці v4.9 та новіших версіях цю функцію перейменовано на **Advertise LAN Subnets**.
+    ![Віддалений доступ до GL-BE9300](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/advertise-wan-subnets/tailscale_access_be9300.png){class="glboxshadow"}
+
+## Оголошення підмереж LAN {#advertise-lan-subnets}
+
+**Примітка**: У прошивці v4.8 та старіших версіях ця функція має назву **Allow Remote Access LAN**.
 
 Якщо цей параметр увімкнено, ресурси з боку LAN пристрою доступні через віртуальну мережу Tailscale. Маршрути набувають чинності лише після схвалення в консолі адміністрування Tailscale.
 
-Наприклад, у наведеній нижче топології після ввімкнення параметра можна ввійти через SSH на `Ubuntu` за його IP-адресою (`192.168.8.110`) з `leo-phone`. `Ubuntu` — пристрій нижчого рівня, підключений до `GL-MT2500`, а GL-MT2500 підключено до тієї самої мережі Tailscale, що й leo-phone.
+Наприклад, у наведеній нижче топології після ввімкнення параметра можна отримати доступ до `GL-MT3000` за його IP-адресою (`192.168.8.165`) з ноутбука Голлі `gl-inet-07`. Це можливо, оскільки `GL-BE9300` і `gl-inet-07` підключено до тієї самої мережі Tailscale.
 
-![Топологія віддаленого доступу до LAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/tailscale_access_lan_topology.png){class="glboxshadow"}
+![Топологія віддаленого доступу до LAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/advertise-lan-subnets/tailscale_access_lan_topology.png){class="glboxshadow gl-70-desktop"}
 
-Виконайте такі дії, щоб налаштувати цю функцію.
+Виконайте такі дії, щоб налаштувати **Advertise LAN Subnets**.
 
 1. Увійдіть у вебпанель адміністрування маршрутизатора та перейдіть до **APPLICATIONS** -> **Tailscale**.
 
-    Увімкніть **Allow Remote Access LAN** і натисніть **Apply**.
+    Увімкніть **Advertise LAN Subnets** і натисніть **Apply**.
 
-    ![Увімкнення віддаленого доступу до LAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/enable_allow_remote_access_lan.png){class="glboxshadow"}
+    ![Увімкнення оголошення підмереж LAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/advertise-lan-subnets/enable_allow_remote_access_lan.png){class="glboxshadow"}
 
-2. Відкрийте консоль адміністрування Tailscale. З’явиться сповіщення, що GL-MT2500 має підмережі.
+2. Відкрийте консоль адміністрування Tailscale. З’явиться сповіщення, що GL-BE9300 має підмережі.
 
-    Натисніть значок із трьома крапками праворуч від GL-MT2500 і виберіть **Edit route settings**.
+    Натисніть значок із трьома крапками праворуч від GL-BE9300 і виберіть **Edit route settings**.
 
-    ![Сповіщення про підмережі Tailscale](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/tailscale_subnet_alert_lan.png){class="glboxshadow"}
+    ![Сповіщення про підмережі Tailscale](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/advertise-lan-subnets/tailscale_subnet_alert_lan_1.png){class="glboxshadow"}
 
-3. Увімкніть маршрути підмереж.
+    У спливному вікні виберіть підмережу LAN маршрутизатора (`192.168.8.0/24` у цьому прикладі) та натисніть **Save**.
 
-    ![Увімкнення маршрутів підмереж LAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/tailscale_enable_subnet_routes_lan.png){class="glboxshadow"}
+    ![Схвалення маршруту підмережі LAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/advertise-lan-subnets/tailscale_subnet_alert_lan_2.png){class="glboxshadow" width=500}
 
-4. Тепер з інших пристроїв можна виконати ping або ввійти через SSH на Ubuntu за IP-адресою (`192.168.8.110`). Також доступні всі пристрої в підмережі `192.168.8.0/24`.
+    Позначка **Subnets** під **GL-BE9300** стане синьою.
 
-    ![Віддалений доступ до Ubuntu](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/tailscale_access_ubuntu.png){class="glboxshadow gl-80-desktop"}
+    ![Схвалений маршрут підмережі LAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/advertise-lan-subnets/tailscale_subnet_alert_lan_3.png){class="glboxshadow"}
+
+3. Після схвалення маршруту підмережі можна отримати доступ до пристроїв у підмережі `192.168.8.0/24` з іншого пристрою в тій самій мережі Tailscale, якщо цільовий пристрій дозволяє доступ до потрібної служби.
+
+    Наприклад, можна підключитися через SSH до GL-MT3000 за адресою `192.168.8.165`, як показано нижче.
+
+    ![Віддалений доступ до GL-MT3000](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/advertise-lan-subnets/tailscale_access_mt3000.png){class="glboxshadow gl-80-desktop"}
 
 ## Власні вихідні вузли {#custom-exit-nodes}
 
 За замовчуванням Tailscale працює як накладена мережа: вона маршрутизує лише трафік між пристроями, на яких працює Tailscale, і не обробляє трафік публічного інтернету, наприклад під час перегляду вебсайтів на кшталт Google.
 
-Однак іноді потрібно спрямувати трафік публічного інтернету через Tailscale. Наприклад, якщо ви перебуваєте поза домом або подорожуєте за кордоном і потребуєте доступу до онлайн-служб (зокрема банківських), доступних лише у вашій країні, налаштуйте домашній комп’ютер із публічною IP-адресою як вихідний вузол. На інших пристроях тієї самої мережі Tailnet, наприклад GL-AXT1800 і GL-MT3000 на зображенні нижче, налаштуйте передавання трафіку через нього. Тоді весь трафік публічного інтернету пересилатиметься через вихідний вузол.
+Однак іноді потрібно спрямувати трафік публічного інтернету через Tailscale. Наприклад, якщо ви перебуваєте поза домом або подорожуєте за кордоном і потребуєте доступу до онлайн-служб (зокрема банківських), доступних лише у вашій країні, налаштуйте домашній ноутбук (`gl-inet-07`) із публічною IP-адресою як вихідний вузол. На інших пристроях тієї самої мережі Tailnet, наприклад `GL-BE9300` і `GL-MT3000` на зображенні нижче, налаштуйте передавання трафіку через нього. Тоді весь трафік публічного інтернету пересилатиметься через вихідний вузол.
 
-![Топологія власного вихідного вузла](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes/exitnode.jpg){class="glboxshadow"}
+![Топологія власного вихідного вузла](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes/exitnode.png){class="glboxshadow"}
 
 Коли весь трафік спрямовується через вихідний вузол, використовуються маршрути за замовчуванням (0.0.0.0/0, ::/0), аналогічно звичайному з’єднанню VPN.
 
@@ -184,45 +194,53 @@ Tailscale — служба VPN, яка забезпечує безпечний �
 
 ---
 
-У цьому прикладі маршрутизатор GL.iNet **GL-MT2500** і **Leo-Desktop** перебувають в одній мережі Tailnet.
+У цьому прикладі маршрутизатор GL.iNet **GL-MT3000** і домашній ноутбук **gl-inet-07** перебувають в одній мережі Tailnet.
 
-Виконайте наведені нижче дії, щоб налаштувати Leo-Desktop як вихідний вузол. Інший спосіб налаштування власного вихідного вузла описано в розділі [Маскарадинг IP](#ip-masquerading).
+Виконайте наведені нижче дії, щоб налаштувати gl-inet-07 як вихідний вузол. Інший спосіб налаштування власного вихідного вузла описано в розділі [Маскарадинг IP](#ip-masquerading).
 
-1. Увімкніть маршрути підмереж GL-MT2500 у консолі адміністрування Tailscale.
+1. Увімкніть і схваліть маршрути підмереж LAN маршрутизатора.
 
-    Відкрийте консоль адміністрування Tailscale, натисніть значок із трьома крапками праворуч від GL-MT2500 і виберіть **Edit route settings**.
+    У вебпанелі адміністрування GL-MT3000 перейдіть до **APPLICATIONS** -> **Tailscale**, увімкніть **Advertise LAN Subnets** і натисніть **Apply**.
 
-    ![Редагування маршрутів Tailscale](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/tailscale_subnet_alert_wan.png){class="glboxshadow"}
+    ![Увімкнення оголошення підмереж LAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes/enable_allow_remote_access_lan.png){class="glboxshadow"}
 
-    У спливному вікні ввімкніть маршрути підмереж.
+    Відкрийте консоль адміністрування Tailscale, натисніть значок із трьома крапками поруч із GL-MT3000 і виберіть **Edit route settings**.
 
-    ![Увімкнення маршрутів підмереж Tailscale](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/tailscale_enable_subnet_routes.png){class="glboxshadow"}
+    ![Редагування маршрутів Tailscale](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes/tailscale_subnet_alert_lan.png){class="glboxshadow"}
 
-2. На пристрої, який використовуватиметься як вихідний вузол (у цьому прикладі Leo-Desktop), виберіть **Run exit node**. Нижче наведено приклад для Windows.
+    У спливному вікні схваліть маршрути підмереж LAN маршрутизатора та натисніть **Save**.
 
-    ![Запуск вихідного вузла у Windows](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes/tailscale_run_exit_node.png){class="glboxshadow"}
+    ![Схвалення маршрутів підмереж LAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes/tailscale_enable_subnet_routes.png){class="glboxshadow" width=500}
+
+2. На пристрої, який використовуватиметься як вихідний вузол (у цьому прикладі gl-inet-07), виберіть **Run exit node**. Нижче наведено приклад для Windows.
+
+    ![Запуск вихідного вузла у Windows](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes/tailscale_run_exit_node.png){class="glboxshadow" width=600}
 
     Потім натисніть **Yes**.
 
-    ![Підтвердження запуску вихідного вузла](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes/tailscale_run_exit_node_alert.png){class="glboxshadow"}
+    ![Підтвердження запуску вихідного вузла](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes/tailscale_run_exit_node_alert.png){class="glboxshadow" width=500}
 
-3. У консолі адміністрування Tailscale налаштуйте Leo-Desktop як вихідний вузол.
+3. У консолі адміністрування Tailscale натисніть значок із трьома крапками праворуч від gl-inet-07 і виберіть **Edit exit node**.
 
-    ![Редагування маршрутів Tailscale](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes/tailscale_exit_node_alert.png){class="glboxshadow"}
+    ![Редагування вихідного вузла Tailscale](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes/tailscale_exit_node_alert.png){class="glboxshadow"}
 
-    ![Дозвіл використання вихідного вузла](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes/tailscale_use_as_exit_node.png){class="glboxshadow"}
+    У спливному вікні виберіть **Allow exit node routing for gl-inet-07** і натисніть **Save**.
 
-4. Увійдіть у вебпанель адміністрування GL-MT2500, перейдіть до **APPLICATIONS** -> **Tailscale** та ввімкніть **Custom Exit Nodes**. Натисніть кнопку оновлення, виберіть IP-адресу Leo-Desktop із розкривного списку та натисніть **Apply**.
+    ![Дозвіл використання вихідного вузла](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes/tailscale_use_as_exit_node.png){class="glboxshadow" width=500}
+
+4. Увійдіть у вебпанель адміністрування GL-MT3000, перейдіть до **APPLICATIONS** -> **Tailscale** та ввімкніть **Custom Exit Node**.
+
+    Натисніть кнопку оновлення, виберіть IP-адресу gl-inet-07 із розкривного списку та натисніть **Apply**.
 
     ![Вибір власного вихідного вузла](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes/custom_exit_node.png){class="glboxshadow"}
 
     Підключені до маршрутизатора пристрої спрямовуватимуть свій трафік через вихідний вузол для доступу до інтернету. Весь інтернет-трафік виглядатиме так, наче походить із місця розташування вихідного вузла.
 
-5. **Усунення несправностей**: Якщо після ввімкнення Custom Exit Node підключені до маршрутизатора GL.iNet пристрої не мають доступу до інтернету, перевірте, чи ввімкнено маршрути підмереж маршрутизатора в консолі адміністрування Tailscale.
+5. **Усунення несправностей**: Якщо після ввімкнення Custom Exit Node підключені до маршрутизатора GL.iNet пристрої не мають доступу до інтернету, перевірте, чи ввімкнено маршрути підмереж LAN маршрутизатора в консолі адміністрування Tailscale.
 
     У вебпанелі адміністрування маршрутизатора може з’явитися відповідне повідомлення, як показано нижче.
 
-    ![Повідомлення про налаштування маршрутів підмереж](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes/troubleshooting.jpg){class="glboxshadow"}
+    ![Повідомлення про налаштування маршрутів підмереж](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes/troubleshooting.png){class="glboxshadow"}
 
     Щоб усунути проблему, увімкніть маршрути підмереж маршрутизатора в консолі адміністрування Tailscale, як описано в **кроці 1** вище.
 
@@ -232,63 +250,67 @@ Tailscale — служба VPN, яка забезпечує безпечний �
 
 Запуск вихідного вузла на маршрутизаторі дає іншим пристроям мережі Tailnet змогу спрямовувати весь вихідний інтернет-трафік через публічну IP-адресу цього маршрутизатора.
 
-У наведеній нижче топології ноутбук розташований у Бостоні, а маршрутизатор GL-BE9300 — у Гонконгу. Обидва пристрої додано до однієї мережі Tailscale Tailnet. Якщо налаштувати GL-BE9300 як вихідний вузол, увесь вихідний трафік ноутбука проходитиме через цей маршрутизатор у Гонконгу для доступу до інтернету. Зовнішня публічна IP-адреса ноутбука буде гонконзькою замість бостонської.
+У наведеній нижче топології ноутбук розташований у Бостоні, а маршрутизатор GL-MT3000 — у Гонконгу. Обидва пристрої додано до однієї мережі Tailscale Tailnet. Якщо налаштувати GL-MT3000 як вихідний вузол, увесь вихідний трафік ноутбука проходитиме через цей маршрутизатор у Гонконгу для доступу до інтернету. Зовнішня публічна IP-адреса ноутбука буде гонконзькою замість бостонської.
 
-![Топологія вихідного вузла в Гонконгу](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/topology.png){class="glboxshadow"}
+![Топологія вихідного вузла в Гонконгу](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/topology.png){class="glboxshadow" width=600}
 
 ***Порада**: Рекомендуємо скасувати обмеження терміну дії ключа вихідного вузла, щоб уникнути переривання з’єднання після завершення терміну дії ключа автентифікації вузла.*
 
-Виконайте наведені нижче дії, щоб налаштувати GL-BE9300 як вихідний вузол.
+Виконайте наведені нижче дії, щоб налаштувати GL-MT3000 як вихідний вузол.
 
-1. Додайте GL-BE9300 і ноутбук для подорожей до однієї мережі Tailscale Tailnet.
+1. Додайте GL-MT3000 і ноутбук для подорожей до однієї мережі Tailscale Tailnet.
 
     ![Пристрої однієї мережі Tailnet](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/tailnet.png){class="glboxshadow"}
 
-2. У вебпанелі адміністрування GL-BE9300 увімкніть **Run Exit Node** і натисніть **Apply**.
+2. У вебпанелі адміністрування GL-MT3000 увімкніть **Run Exit Node** і натисніть **Apply**.
 
     ![Увімкнення вихідного вузла на маршрутизаторі](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/run_exit_node1.png){class="glboxshadow"}
 
-3. Відкрийте консоль адміністрування Tailscale. Під GL-BE9300 з’явиться позначка "Exit Node".
+3. Відкрийте консоль адміністрування Tailscale. Під GL-MT3000 з’явиться позначка "Exit Node".
 
     ![Позначка вихідного вузла в Tailscale](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/run_exit_node2.png){class="glboxshadow"}
 
-4. Натисніть значок із трьома крапками праворуч від GL-BE9300 і виберіть **Edit route settings**.
+4. Натисніть значок із трьома крапками праворуч від GL-MT3000 і виберіть **Edit exit node**.
 
     ![Редагування маршрутів вихідного вузла](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/run_exit_node3.png){class="glboxshadow"}
 
-5. У спливному вікні позначте **Use as exit node** і натисніть **Save**.
+5. У спливному вікні виберіть **Allow exit node routing for gl-mt3000** і натисніть **Save**.
 
-    ![Дозвіл використання як вихідного вузла](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/run_exit_node4.png){class="glboxshadow"}
+    ![Дозвіл використання як вихідного вузла](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/run_exit_node4.png){class="glboxshadow" width=600}
+
+    Після застосування змін позначка Exit Node під GL-MT3000 стане синьою.
+
+    ![Схвалений вихідний вузол GL-MT3000](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/run_exit_node5.png){class="glboxshadow"}
 
 6. Скасуйте обмеження терміну дії ключа.
 
     З міркувань безпеки користувачі мають періодично повторно проходити автентифікацію на кожному пристрої. Щоб уникнути переривання з’єднання після завершення терміну дії ключа автентифікації вихідного вузла, рекомендуємо скасувати обмеження терміну дії ключа для цього вузла. Докладніше про термін дії ключів дивіться [тут](https://tailscale.com/docs/features/access-control/key-expiry){target="_blank"}.
 
-    Натисніть значок із трьома крапками праворуч від GL-BE9300 і виберіть **Disable key expiry**.
+    Натисніть значок із трьома крапками праворуч від GL-MT3000 і виберіть **Disable key expiry**.
 
     ![Скасування обмеження терміну дії ключа](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/disable_key_expiry1.png){class="glboxshadow"}
 
-    Після застосування під GL-BE9300 з’явиться позначка "Expiry disabled".
+    Після застосування під GL-MT3000 з’явиться позначка "Expiry disabled".
 
     ![Позначка скасованого обмеження терміну дії ключа](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/disable_key_expiry2.png){class="glboxshadow"}
 
-7. Виберіть GL-BE9300 як вихідний вузол для ноутбука, яким користуєтеся в подорожі.
+7. Виберіть GL-MT3000 як вихідний вузол для ноутбука, яким користуєтеся в подорожі.
 
     Запустіть Tailscale на ноутбуці. Значок Tailscale з’явиться в системному треї в нижньому правому куті.
 
-    Натисніть значок правою кнопкою миші, виберіть **Exit nodes**, а потім **gl-be9300**.
+    Натисніть значок правою кнопкою миші, виберіть **Exit nodes**, а потім **gl-mt3000**.
 
-    ![Вибір вихідного вузла на ноутбуці](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/run_exit_node5.png){class="glboxshadow"}
+    ![Вибір вихідного вузла на ноутбуці](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/run_exit_node6.png){class="glboxshadow" width=600}
 
-    Тепер увесь вихідний трафік цього ноутбука проходитиме через GL-BE9300 для доступу до інтернету.
+    Тепер увесь вихідний трафік цього ноутбука проходитиме через GL-MT3000 для доступу до інтернету.
 
 8. Перевірте з’єднання.
 
-    1. На ноутбуці відкрийте веббраузер і перейдіть на [ipcheck.ing](https://ipcheck.ing/){target="_blank"} або інший вебсайт перевірки IP-адреси. На сторінці відобразиться публічна IP-адреса вихідного вузла Tailscale. Це підтверджує, що ноутбук отримує доступ до інтернету через вихідний вузол (у цьому прикладі GL-BE9300 у Гонконгу).
+    1. На ноутбуці відкрийте веббраузер і перейдіть на [ipcheck.ing](https://ipcheck.ing/){target="_blank"} або інший вебсайт перевірки IP-адреси. На сторінці відобразиться публічна IP-адреса вихідного вузла Tailscale. Це підтверджує, що ноутбук отримує доступ до інтернету через вихідний вузол (у цьому прикладі GL-MT3000 у Гонконгу).
 
         ![Публічна IP-адреса вихідного вузла в Гонконгу](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/ip_hk.png){class="glboxshadow"}
 
-    2. Натисніть `Win+R`, уведіть `cmd`, щоб відкрити командний рядок, і виконайте `tracert google.com` для відстеження маршруту вихідного трафіку. Результат команди містить усі переходи маршруту інтернет-трафіку. За правильного налаштування перший зовнішній перехід проходитиме через вихідний вузол, як показано нижче, підтверджуючи, що весь вихідний інтернет-трафік проходить через цей маршрутизатор.
+    2. Натисніть `Win+R`, уведіть `cmd`, щоб відкрити командний рядок, і виконайте `tracert google.com` для відстеження маршруту вихідного трафіку. Результат команди містить усі переходи маршруту інтернет-трафіку. За правильного налаштування для першого переходу має відображатися `100.79.239.16` (IP-адреса Tailscale маршрутизатора MT3000), як показано нижче. Це означає, що вихідний інтернет-трафік спрямовується через цей маршрутизатор.
 
         ![Відстеження маршруту командою tracert через вихідний вузол](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/tracert.png){class="glboxshadow"}
 
@@ -296,7 +318,7 @@ Tailscale — служба VPN, яка забезпечує безпечний �
 
         Натисніть значок Tailscale в системному треї в нижньому правому куті правою кнопкою миші, виберіть **Exit nodes**, а потім **None**, щоб припинити використання вихідного вузла.
 
-        ![Відключення вихідного вузла для порівняння](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/comparison_test.png){class="glboxshadow"}
+        ![Відключення вихідного вузла для порівняння](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node/comparison_test.png){class="glboxshadow" width=600}
 
         Відкрийте нову вкладку браузера та перейдіть на [ipcheck.ing](https://ipcheck.ing/){target="_blank"} або інший сервіс перевірки IP-адреси. Тепер відображатиметься власна публічна IP-адреса ноутбука. Це підтверджує використання локального з’єднання з інтернетом (у цьому прикладі — у Бостоні).
 
@@ -317,47 +339,57 @@ Tailscale — служба VPN, яка забезпечує безпечний �
 
 - Якщо на пристроях LAN неможливо встановити Tailscale, але їм потрібен доступ до мереж Tailscale через маршрутизатор.
 
-У наведеному нижче прикладі маршрутизатори GL.iNet GL‑BE9300 і GL-MG1300 перебувають в одній мережі Tailnet.
+У наведеному нижче прикладі маршрутизатори GL.iNet GL‑BE9300 і GL-MT3000 перебувають в одній мережі Tailnet.
 
-![Пристрої однієї мережі Tailnet](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/tailnet.png){class="glboxshadow"}
+![Пристрої однієї мережі Tailnet](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/ip-masquerading/tailnet.png){class="glboxshadow"}
 
 Виконайте наведені нижче дії, щоб налаштувати **власний вихідний вузол** на GL‑BE9300.
 
 1. Увійдіть у вебпанель адміністрування GL-BE9300, перейдіть до **APPLICATIONS** -> **Tailscale**, увімкніть **IP Masquerading** і натисніть **Apply**.
 
-    ![Увімкнення маскарадингу IP](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/ip_masquerading.png){class="glboxshadow"}
+    ![Увімкнення маскарадингу IP](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/ip-masquerading/ip_masquerading.png){class="glboxshadow"}
 
     Коли IP Masquerading увімкнено, маршрути підмереж не потрібно налаштовувати в консолі адміністрування Tailscale. Клієнти LAN, підключені до маршрутизатора, можуть отримувати доступ до мережі Tailscale безпосередньо через віртуальну IP-адресу Tailscale маршрутизатора.
 
-    У цьому прикладі GL-BE9300 (100.115.61.35) і GL-MG1300 (100.113.50.89) мають віртуальні IP-адреси Tailscale. Якщо комп’ютер підключено до GL-BE9300, він може безпосередньо відкрити вебпанель адміністрування GL-MG1300, використовуючи IP-адресу інтерфейсу Tailscale маршрутизатора GL-BE9300 як адресу джерела.
+    У цьому прикладі GL-BE9300 (100.90.133.4) і GL-MT3000 (100.79.239.16) мають віртуальні IP-адреси Tailscale. Якщо комп’ютер підключено до GL-BE9300, він може безпосередньо відкрити вебпанель адміністрування GL-MT3000, використовуючи IP-адресу інтерфейсу Tailscale маршрутизатора GL-BE9300 як адресу джерела.
 
-    ![Перевірка доступу з маскарадингом IP](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/test_ip_masquerading.png){class="glboxshadow"}
+    ![Перевірка доступу з маскарадингом IP](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/ip-masquerading/test_ip_masquerading.png){class="glboxshadow"}
 
-2. Виберіть пристрій, який використовуватиметься як вихідний вузол (у цьому прикладі GL-MG1300), та ввімкніть **Run exit node**.
+2. Виберіть пристрій, який використовуватиметься як вихідний вузол (у цьому прикладі GL-MT3000), та ввімкніть **Run exit node**.
 
-    ![Запуск GL-MG1300 як вихідного вузла](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node_1.png){class="glboxshadow"}
+    ![Запуск GL-MT3000 як вихідного вузла](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/ip-masquerading/run_exit_node_1.png){class="glboxshadow"}
 
     Потім натисніть **Apply**.
 
-    ![Застосування налаштувань вихідного вузла](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/run_exit_node_2.png){class="glboxshadow"}
+    ![Застосування налаштувань вихідного вузла](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/ip-masquerading/run_exit_node_2.png){class="glboxshadow"}
 
-3. У консолі адміністрування Tailscale налаштуйте GL-MG1300 як вихідний вузол.
+3. У консолі адміністрування Tailscale налаштуйте GL-MT3000 як вихідний вузол.
 
-    ![Налаштування вихідного вузла в Tailscale](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/tailscale_exit_node_1.png){class="glboxshadow"}
+    Натисніть значок із трьома крапками праворуч від GL-MT3000 і виберіть **Edit exit node**.
 
-    ![Дозвіл використання GL-MG1300 як вихідного вузла](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/tailscale_exit_node_2.png){class="glboxshadow" width=500}
+    ![Налаштування вихідного вузла в Tailscale](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/ip-masquerading/tailscale_exit_node_1.png){class="glboxshadow"}
 
-    Щоб уникнути переривання з’єднання після завершення терміну дії ключа автентифікації вихідного вузла, увімкніть **Disable Key Expiry**.
+    У спливному вікні виберіть **Allow exit node routing for gl-mt3000** і натисніть **Save**.
 
-    ![Скасування обмеження терміну дії ключа GL-MG1300](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/disable_key_expiry_1.png){class="glboxshadow"}
+    ![Дозвіл використання GL-MT3000 як вихідного вузла](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/ip-masquerading/tailscale_exit_node_2.png){class="glboxshadow" width=600}
 
-    ![Позначка скасованого обмеження терміну дії ключа GL-MG1300](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/disable_key_expiry_2.png){class="glboxshadow"}
+    Після застосування змін позначка Exit Node під GL-MT3000 стане синьою.
 
-4. Поверніться до вебпанелі адміністрування GL-BE9300, перейдіть до **APPLICATIONS** -> **Tailscale** та ввімкніть **Custom Exit Nodes**. Натисніть кнопку оновлення, виберіть IP-адресу GL-MG1300 із розкривного списку та натисніть **Apply**.
+    ![Схвалений вихідний вузол GL-MT3000](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/ip-masquerading/tailscale_exit_node_3.png){class="glboxshadow"}
 
-    ![Вибір GL-MG1300 як власного вихідного вузла](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/custom_exit_nodes_1.png){class="glboxshadow"}
+4. Щоб уникнути переривання з’єднання після завершення терміну дії ключа автентифікації вихідного вузла, можна ввімкнути **Disable Key Expiry**.
 
-Після налаштування пристрої, підключені до маршрутизатора GL-BE9300, спрямовуватимуть свій трафік через вихідний вузол GL-MG1300 для доступу до інтернету. Весь інтернет-трафік виглядатиме так, наче походить із місця розташування вихідного вузла.
+    ![Скасування обмеження терміну дії ключа GL-MT3000](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/ip-masquerading/disable_key_expiry_1.png){class="glboxshadow"}
+
+    Після застосування під GL-MT3000 з’явиться позначка "Expiry disabled".
+
+    ![Позначка скасованого обмеження терміну дії ключа GL-MT3000](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/ip-masquerading/disable_key_expiry_2.png){class="glboxshadow"}
+
+5. Поверніться до вебпанелі адміністрування GL-BE9300, перейдіть до **APPLICATIONS** -> **Tailscale** та ввімкніть **Custom Exit Nodes**. Натисніть кнопку оновлення, виберіть IP-адресу GL-MT3000 із розкривного списку та натисніть **Apply**.
+
+    ![Вибір GL-MT3000 як власного вихідного вузла](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/ip-masquerading/custom_exit_nodes_1.png){class="glboxshadow"}
+
+Після налаштування пристрої, підключені до маршрутизатора GL-BE9300, спрямовуватимуть свій трафік через вихідний вузол GL-MT3000 для доступу до інтернету. Весь інтернет-трафік виглядатиме так, наче походить із місця розташування вихідного вузла.
 
 ---
 

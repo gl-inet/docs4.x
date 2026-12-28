@@ -144,9 +144,7 @@ Wireless 페이지에서는 Main Network, Guest Network 및 IoT Network를 포�
 
 웹 관리 패널 왼쪽에서 **CLIENTS** 메뉴로 이동하세요.
 
-Clients 페이지에는 장치 이름, 연결 유형, IP 및 MAC 주소, 다운로드 및 업로드 속도, 트래픽을 포함한 연결된 장치 정보가 표시되며, 한 번의 클릭으로 특정 클라이언트를 차단하거나 다른 작업을 수행할 수 있습니다.
-
-자세한 내용은 [클라이언트](../../interface_guide/clients.md)를 참조하세요.
+Clients 페이지에는 장치 이름, 연결 유형, IP 및 MAC 주소, 다운로드 및 업로드 속도, 트래픽을 포함한 연결된 장치 정보가 표시되며, 한 번의 클릭으로 특정 클라이언트를 차단하거나 다른 작업을 수행할 수 있습니다. 자세한 내용은 [클라이언트](../../interface_guide/clients.md) 문서를 참조하세요.
 
 ## 클라우드 서비스 {#cloud-services}
 
@@ -154,9 +152,7 @@ Clients 페이지에는 장치 이름, 연결 유형, IP 및 MAC 주소, 다운�
 
 === "GL.iNet 계정"
 
-    GL.iNet Account를 사용하면 장치와 클라우드 서비스를 연결하고 관리할 수 있습니다. GoodCloud와 glinet App에 모두 원활하게 액세스할 수 있어 안전하고 향상된 사용 환경을 제공합니다. 이를 통해 언제 어디서나 네트워크를 더욱 편리하게 관리할 수 있습니다.
-
-    자세한 내용은 [GL.iNet 계정](../../interface_guide/glinet_account.md)을 참조하세요.
+    GL.iNet Account를 사용하면 장치와 클라우드 서비스를 연결하고 관리할 수 있습니다. GoodCloud와 glinet App에 모두 원활하게 액세스할 수 있어 안전하고 향상된 사용 환경을 제공합니다. 이를 통해 언제 어디서나 네트워크를 더욱 편리하게 관리할 수 있습니다. 자세한 내용은 [GL.iNet 계정](../../interface_guide/glinet_account.md) 문서를 참조하세요.
 
 === "GoodCloud"
 
@@ -166,11 +162,7 @@ Clients 페이지에는 장치 이름, 연결 유형, IP 및 MAC 주소, 다운�
 
 === "GoodPAS"
 
-    GoodPAS는 원활한 원격 액세스와 장치 관리를 위해 설계된 고급 네트워킹 기능입니다. GL.iNet 라우터에 내장된 GoodPAS 기능은 트래픽 난독화가 내장된 AmneziaWG 프로토콜을 사용하여 안전하고 안정적인 연결을 제공합니다.
-
-    GoodPAS는 Main Node와 하나 이상의 Client Node 사이에 안전한 연결을 설정합니다. Fortify는 홈 네트워크에서 Main Node로 작동할 수 있습니다. 연결된 Client Node는 홈 네트워크에 원격으로 액세스하고 해당 네트워크를 통해 인터넷 트래픽을 라우팅할 수 있습니다.
-
-    GoodPAS를 설정하려면 [GoodPAS](../../interface_guide/goodpas_4.11.md)를 참조하세요.
+    GoodPAS는 원활한 원격 액세스와 장치 관리를 위한 네트워크 기능입니다. 트래픽 난독화 기능이 있는 AmneziaWG 프로토콜을 사용하여 VPN 연결이 탐지되거나 가로채질 가능성을 줄입니다. GoodPAS를 사용하면 Main Node와 하나 이상의 Client Nodes 사이에 안전한 연결을 설정할 수 있습니다. Fortify 라우터는 홈 네트워크에서 Main Node로 작동할 수 있습니다. 연결된 Client Nodes는 홈 네트워크에 원격으로 액세스하고 인터넷 트래픽을 해당 네트워크를 통해 라우팅할 수 있습니다. 자세한 내용은 [GoodPAS](../../interface_guide/goodpas_4.11.md) 문서를 참조하세요.
 
 ## VPN {#vpn}
 
@@ -192,35 +184,25 @@ WireGuard 서버 설정 방법은 [WireGuard 서버](../../interface_guide/wireg
 
 === "Multi-WAN"
 
-    Multi-WAN은 셀룰러, 리피터 및 이더넷 등의 여러 인터넷 연결을 라우터에 동시에 설정할 수 있는 네트워킹 기능입니다. 현재 인터넷 연결에 장애가 발생하면 라우터가 자동으로 다른 인터넷 연결로 전환합니다. 이를 통해 원활하고 끊김 없는 인터넷 액세스를 유지합니다.
-
-    자세한 내용은 [Multi-WAN](../../interface_guide/multi-wan.md)을 참조하세요.
+    Multi-WAN은 셀룰러, 리피터 및 이더넷 등의 여러 인터넷 연결을 라우터에 동시에 설정할 수 있는 네트워킹 기능입니다. 현재 인터넷 연결에 장애가 발생하면 라우터가 자동으로 다른 인터넷 연결로 전환합니다. 이를 통해 원활하고 끊김 없는 인터넷 액세스를 유지합니다. 자세한 내용은 [Multi-WAN](../../interface_guide/multi-wan.md) 문서를 참조하세요.
 
 === "LAN"
 
-    LAN 페이지에서는 Main Network, Guest Network, IoT Network 및 사용자 지정 VLAN 네트워크를 중앙에서 구성하고 관리할 수 있습니다. 다양한 유형의 장치 또는 트래픽을 격리하기 위해 여러 서브넷을 만들고 관리할 수 있습니다.
-
-    자세한 내용은 [LAN](../../interface_guide/lan_4.11.md)을 참조하세요.
+    LAN 페이지에서는 Main Network, Guest Network, IoT Network 및 사용자 지정 VLAN 네트워크를 중앙에서 구성하고 관리할 수 있습니다. 다양한 유형의 장치 또는 트래픽을 격리하기 위해 여러 서브넷을 만들고 관리할 수 있습니다. 자세한 내용은 [LAN](../../interface_guide/lan_4.11.md) 문서를 참조하세요.
 
 === "이더넷 포트"
 
-    Ethernet Port 페이지에서는 각 포트의 연결 상태를 확인하고, 이더넷 포트 역할(WAN/LAN)을 관리하고, MAC 주소와 협상된 속도 등의 정보를 확인할 수 있습니다. 물리적 포트를 생성한 서브넷에 할당할 수도 있습니다.
-
-    자세한 내용은 [이더넷 포트](../../interface_guide/ethernet_port_v4.10.md)를 참조하세요.
+    Ethernet Port 페이지에서는 각 포트의 연결 상태를 확인하고, 이더넷 포트 역할(WAN/LAN)을 관리하고, MAC 주소와 협상된 속도 등의 정보를 확인할 수 있습니다. 물리적 포트를 생성한 서브넷에 할당할 수도 있습니다. 자세한 내용은 [이더넷 포트](../../interface_guide/ethernet_port_v4.10.md) 문서를 참조하세요.
 
 === "IPv6"
 
-    IPv6(Internet Protocol version 6)는 IPv4를 대체하도록 설계된 최신 인터넷 프로토콜입니다. 훨씬 넓은 주소 공간을 제공하므로 사실상 무제한에 가까운 고유 IP 주소를 사용할 수 있으며, 이는 인터넷에 연결되는 장치 수의 증가에 대응하는 데 필수적입니다.
-    
-    자세한 내용은 [IPv6](../../interface_guide/ipv6.md)를 참조하세요.
+    IPv6(Internet Protocol version 6)는 IPv4를 대체하도록 설계된 최신 인터넷 프로토콜입니다. 훨씬 넓은 주소 공간을 제공하므로 사실상 무제한에 가까운 고유 IP 주소를 사용할 수 있으며, 이는 인터넷에 연결되는 장치 수의 증가에 대응하는 데 필수적입니다. 자세한 내용은 [IPv6](../../interface_guide/ipv6.md) 문서를 참조하세요.
 
 <br>
 
 === "IGMP 스누핑"
 
-    IGMP 스누핑은 이더넷 스위치에서 멀티캐스트 트래픽을 관리하고 제어하는 데 사용하는 네트워크 최적화 기법입니다.
-    
-    자세한 내용은 [IGMP 스누핑](../../interface_guide/igmp_snooping.md)을 참조하세요.
+    IGMP 스누핑은 이더넷 스위치에서 멀티캐스트 트래픽을 관리하고 제어하는 데 사용하는 네트워크 최적화 기법입니다. 자세한 내용은 [IGMP 스누핑](../../interface_guide/igmp_snooping.md) 문서를 참조하세요.
 
 === "네트워크 모드"
 
@@ -230,9 +212,7 @@ WireGuard 서버 설정 방법은 [WireGuard 서버](../../interface_guide/wireg
 
 === "드롭인 게이트웨이"
 
-    드롭인 게이트웨이는 AdGuard Home, 암호화 DNS 및 VPN 등 기본 라우터에 없을 수 있는 기능을 추가하여 기능을 확장합니다.
-    
-    드롭인 게이트웨이 설정 방법은 [드롭인 게이트웨이 설정 방법](../../tutorials/how_to_set_up_drop_in_gateway.md)을 참조하세요.
+    드롭인 게이트웨이는 AdGuard Home, 암호화 DNS 및 VPN 등 기본 라우터에 없을 수 있는 기능을 추가하여 기능을 확장합니다. 자세한 내용은 [Drop-in Gateway](../../interface_guide/drop-in_gateway.md) 문서를 참조하세요.
 
 === "네트워크 가속"
 
@@ -246,41 +226,29 @@ WireGuard 서버 설정 방법은 [WireGuard 서버](../../interface_guide/wireg
 
 === "네트워크 품질"
 
-    Network Quality 대시보드는 인터넷 연결 품질을 실시간으로 모니터링합니다. 응답성, 지연 시간 및 DNS 성능을 평가하고 연결 끊김과 패킷 손실을 감지합니다. 이러한 지표는 대역폭 테스트만으로 드러나지 않을 수 있는 네트워크 불안정과 연결 문제를 식별하는 데 도움이 됩니다.
-
-    자세한 내용은 [네트워크 품질](../../interface_guide/network_quality.md)을 참조하세요.
+    Network Quality 대시보드는 인터넷 연결 품질을 실시간으로 모니터링합니다. 응답성, 지연 시간 및 DNS 성능을 평가하고 연결 끊김과 패킷 손실을 감지합니다. 이러한 지표는 대역폭 테스트만으로 드러나지 않을 수 있는 네트워크 불안정과 연결 문제를 식별하는 데 도움이 됩니다. 자세한 내용은 [네트워크 품질](../../interface_guide/network_quality.md) 문서를 참조하세요.
 
 === "데이터 통계"
 
-    데이터 통계는 네트워크 사용량을 애플리케이션별로 분류하고 시각화하는 지능형 트래픽 분석 대시보드를 제공합니다. 실시간 트래픽과 과거 트래픽을 모니터링하여 네트워크를 더욱 잘 파악하고 제어할 수 있습니다.
-
-    자세한 내용은 [데이터 통계](../../interface_guide/data_statistics.md)를 참조하세요.
+    데이터 통계는 네트워크 사용량을 애플리케이션별로 분류하고 시각화하는 지능형 트래픽 분석 대시보드를 제공합니다. 실시간 트래픽과 과거 트래픽을 모니터링하여 네트워크를 더욱 잘 파악하고 제어할 수 있습니다. 자세한 내용은 [데이터 통계](../../interface_guide/data_statistics.md) 문서를 참조하세요.
 
 === "콘텐츠 필터"
 
-    콘텐츠 필터는 DPI 기반 분류를 활용한 지능형 온라인 안전 기능으로, 유해하거나 악성인 웹사이트를 자동으로 차단하여 네트워크를 깨끗하고 안전하게 유지합니다.
-
-    자세한 내용은 [콘텐츠 필터](../../interface_guide/content_filter.md)를 참조하세요.
+    콘텐츠 필터는 DPI 기반 분류를 활용한 지능형 온라인 안전 기능으로, 유해하거나 악성인 웹사이트를 자동으로 차단하여 네트워크를 깨끗하고 안전하게 유지합니다. 자세한 내용은 [콘텐츠 필터](../../interface_guide/content_filter.md) 문서를 참조하세요.
 
 <br>
 
 === "QoS"
 
-    QoS(Quality of Service, 서비스 품질)는 네트워크 혼잡 시 영상 통화나 게임 같은 중요한 활동에 우선순위를 부여하여 대역폭 할당을 최적화하고, 지연 시간을 줄이며 전반적인 네트워크 성능을 향상시킵니다. 로컬 클라이언트 트래픽과 VPN 클라이언트 터널 트래픽에 적용되지만, 라우터가 VPN 서버로 작동할 때 수신하는 트래픽에는 적용되지 않습니다.
-
-    자세한 내용은 [QoS](../../interface_guide/qos.md)를 참조하세요.
+    QoS(Quality of Service, 서비스 품질)는 네트워크 혼잡 시 영상 통화나 게임 같은 중요한 활동에 우선순위를 부여하여 대역폭 할당을 최적화하고, 지연 시간을 줄이며 전반적인 네트워크 성능을 향상시킵니다. 로컬 클라이언트 트래픽과 VPN 클라이언트 터널 트래픽에 적용되지만, 라우터가 VPN 서버로 작동할 때 수신하는 트래픽에는 적용되지 않습니다. 자세한 내용은 [QoS](../../interface_guide/qos.md) 문서를 참조하세요.
 
 === "SQM"
 
-    SQM(Smart Queue Management, 스마트 큐 관리)은 라우터의 네트워크 트래픽을 지능적으로 관리하여 지연 시간과 "버퍼블로트"를 최소화하고 게임과 음성 통화를 더욱 원활하게 합니다.
-
-    자세한 내용은 [SQM](../../interface_guide/sqm.md)을 참조하세요.
+    SQM(Smart Queue Management, 스마트 큐 관리)은 라우터의 네트워크 트래픽을 지능적으로 관리하여 지연 시간과 "버퍼블로트"를 최소화하고 게임과 음성 통화를 더욱 원활하게 합니다. 자세한 내용은 [SQM](../../interface_guide/sqm.md) 문서를 참조하세요.
 
 === "자녀 보호"
 
-    자녀 보호 기능은 유연한 일정과 콘텐츠 제한을 통해 자녀의 온라인 활동을 관리하도록 설계되었습니다. 부적절한 앱과 웹사이트를 한 번의 클릭으로 차단하거나 필요에 따라 도메인을 직접 입력할 수 있습니다.
-
-    자세한 내용은 [자녀 보호](../../interface_guide/parental_control_v4.9.md)를 참조하세요.
+    자녀 보호 기능은 유연한 일정과 콘텐츠 제한을 통해 자녀의 온라인 활동을 관리하도록 설계되었습니다. 부적절한 앱과 웹사이트를 한 번의 클릭으로 차단하거나 필요에 따라 도메인을 직접 입력할 수 있습니다. 자세한 내용은 [자녀 보호](../../interface_guide/parental_control_v4.9.md) 문서를 참조하세요.
 
 ## 보안 {#security}
 
@@ -288,29 +256,21 @@ WireGuard 서버 설정 방법은 [WireGuard 서버](../../interface_guide/wireg
 
 === "보안 검사"
 
-    Security Scan은 라우터의 보안을 점검합니다. 라우터의 보안 설정을 평가하고 위험 알림 및 최적화 제안과 함께 보안 점수를 제공합니다. 검사 결과를 바탕으로 구성을 조정하여 라우터의 보안을 강화할 수 있습니다.
-
-    자세한 내용은 [보안 검사](../../interface_guide/security_scan.md)를 참조하세요.
+    Security Scan은 라우터의 보안을 점검합니다. 라우터의 보안 설정을 평가하고 위험 알림 및 최적화 제안과 함께 보안 점수를 제공합니다. 검사 결과를 바탕으로 구성을 조정하여 라우터의 보안을 강화할 수 있습니다. 자세한 내용은 [보안 검사](../../interface_guide/security_scan.md) 문서를 참조하세요.
 
 === "ACL"
 
-    ACL(Access Control List, 액세스 제어 목록)을 사용하면 연결 프로토콜, 장치 주소 및 포트를 기반으로 네트워크 트래픽을 관리하는 규칙을 만들 수 있습니다. 네트워크 액세스를 허용하거나 차단할지 제어합니다. 여러 ACL 규칙이 충돌하면 시스템은 우선순위가 더 높은 규칙을 적용합니다.
-
-    자세한 내용은 [ACL](../../interface_guide/acl.md)을 참조하세요.
+    ACL(Access Control List, 액세스 제어 목록)을 사용하면 연결 프로토콜, 장치 주소 및 포트를 기반으로 네트워크 트래픽을 관리하는 규칙을 만들 수 있습니다. 네트워크 액세스를 허용하거나 차단할지 제어합니다. 여러 ACL 규칙이 충돌하면 시스템은 우선순위가 더 높은 규칙을 적용합니다. 자세한 내용은 [ACL](../../interface_guide/acl.md) 문서를 참조하세요.
 
 === "포트 포워딩"
 
-    포트 포워딩은 인터넷의 원격 서버와 장치가 사설 네트워크의 장치에 액세스할 수 있게 합니다.
-    
-    자세한 내용은 [포트 포워딩](../../interface_guide/port_forwarding.md)을 참조하세요.
+    포트 포워딩은 인터넷의 원격 서버와 장치가 사설 네트워크의 장치에 액세스할 수 있게 합니다. 자세한 내용은 [포트 포워딩](../../interface_guide/port_forwarding.md) 문서를 참조하세요.
 
----
+<br>
 
 === "UPnP"
 
-    UPnP(Universal Plug and Play)를 사용하면 호환되는 LAN 장치와 애플리케이션이 GL.iNet 라우터에서 포트 매핑을 자동으로 요청할 수 있습니다. 이 매핑은 들어오는 WAN 트래픽을 지정된 LAN IP 주소와 포트로 전달하므로 외부 클라이언트가 포트 포워딩 규칙을 수동으로 구성하지 않고도 로컬 서비스에 연결할 수 있습니다.
-
-    자세한 내용은 [UPnP](../../interface_guide/upnp.md)를 참조하세요.
+    UPnP(Universal Plug and Play)를 사용하면 호환되는 LAN 장치와 애플리케이션이 GL.iNet 라우터에서 포트 매핑을 자동으로 요청할 수 있습니다. 이 매핑은 들어오는 WAN 트래픽을 지정된 LAN IP 주소와 포트로 전달하므로 외부 클라이언트가 포트 포워딩 규칙을 수동으로 구성하지 않고도 로컬 서비스에 연결할 수 있습니다. 자세한 내용은 [UPnP](../../interface_guide/upnp.md) 문서를 참조하세요.
 
 === "관리자 액세스"
 
@@ -320,13 +280,11 @@ WireGuard 서버 설정 방법은 [WireGuard 서버](../../interface_guide/wireg
     * Remote Access Control: 인터넷을 통한 원격 위치에서 라우터 인터페이스로의 액세스를 구성하고 제한하여 외부 위협에 대한 보안을 강화합니다.
     * Open Ports on Router: 라우터에서 열려 있는 포트를 제어하여 잠재적 취약점과 무단 액세스를 제한합니다.
 
-    자세한 내용은 [관리자 액세스](../../interface_guide/admin_access.md)를 참조하세요.
+    자세한 내용은 [관리자 액세스](../../interface_guide/admin_access.md) 문서를 참조하세요.
 
 === "NAT 모드"
 
-    NAT Mode 페이지에서는 Full Cone NAT 및 SIP ALG(Application Layer Gateway) 기능을 활성화하거나 비활성화할 수 있습니다.
-
-    자세한 내용은 [NAT 모드](../../interface_guide/nat_settings.md)를 참조하세요.
+    NAT Mode 페이지에서는 Full Cone NAT 및 SIP ALG(Application Layer Gateway) 기능을 활성화하거나 비활성화할 수 있습니다. 자세한 내용은 [NAT 모드](../../interface_guide/nat_settings.md) 문서를 참조하세요.
 
 ## 애플리케이션 {#applications}
 
@@ -334,55 +292,39 @@ WireGuard 서버 설정 방법은 [WireGuard 서버](../../interface_guide/wireg
 
 === "플러그인"
 
-    플러그인은 기존 컴퓨터 프로그램에 특정 기능을 추가하여 기능을 사용자 지정하고 확장할 수 있게 하는 소프트웨어 구성 요소입니다.
-    
-    자세한 내용은 [플러그인](../../interface_guide/plugins.md)을 참조하세요.
+    플러그인은 기존 컴퓨터 프로그램에 특정 기능을 추가하여 기능을 사용자 지정하고 확장할 수 있게 하는 소프트웨어 구성 요소입니다. 자세한 내용은 [플러그인](../../interface_guide/plugins.md) 문서를 참조하세요.
 
 === "동적 DNS"
 
-    동적 DNS(DDNS)는 도메인과 연결된 IP 주소를 실시간으로 자동 감지하고 업데이트합니다. 도메인 이름을 라우터의 동적 공인 IP 주소에 매핑하므로 고정 IP 주소 없이도 네트워크에 원격으로 액세스할 수 있습니다.
-    
-    자세한 내용은 [동적 DNS](../../interface_guide/ddns.md)를 참조하세요.
+    동적 DNS(DDNS)는 도메인과 연결된 IP 주소를 실시간으로 자동 감지하고 업데이트합니다. 도메인 이름을 라우터의 동적 공인 IP 주소에 매핑하므로 고정 IP 주소 없이도 네트워크에 원격으로 액세스할 수 있습니다. 자세한 내용은 [동적 DNS](../../interface_guide/ddns.md) 문서를 참조하세요.
 
 === "네트워크 스토리지"
 
-    네트워크 스토리지는 여러 사용자와 장치가 네트워크를 통해 파일에 액세스하고 공유할 수 있게 하는 중앙 집중식 데이터 저장 솔루션입니다.
-    
-    자세한 내용은 [네트워크 스토리지](../../interface_guide/network_storage.md)를 참조하세요.
+    네트워크 스토리지는 여러 사용자와 장치가 네트워크를 통해 파일에 액세스하고 공유할 수 있게 하는 중앙 집중식 데이터 저장 솔루션입니다. 자세한 내용은 [네트워크 스토리지](../../interface_guide/network_storage.md) 문서를 참조하세요.
 
 === "AdGuard Home"
 
-    AdGuard Home은 DNS 서버로 작동하여 홈 네트워크에 연결된 모든 장치에서 원치 않는 콘텐츠를 필터링하는 네트워크 전체 광고 및 추적기 차단 솔루션입니다.
-    
-    자세한 내용은 [AdGuard Home](../../interface_guide/adguardhome.md)을 참조하세요.
+    AdGuard Home은 DNS 서버로 작동하여 홈 네트워크에 연결된 모든 장치에서 원치 않는 콘텐츠를 필터링하는 네트워크 전체 광고 및 추적기 차단 솔루션입니다. 자세한 내용은 [AdGuard Home](../../interface_guide/adguardhome.md) 문서를 참조하세요.
 
 <br>
 
 === "Bark"
 
-    [Bark](https://www.bark.us/){target="_blank"} 서비스는 자녀의 디지털 환경을 보호하고 포괄적인 온라인 보호 기능을 제공하는 데 도움이 됩니다. 일반적으로 유료 구독이 필요합니다. 다만 GL.iNet과 Bark의 파트너십에 따라 Fortify (GL-MT6000)에서는 Bark Home 요금제를 무료로 제공하여 추가 비용 없이 고급 모니터링 및 알림 기능을 사용할 수 있습니다.
-
-    자세한 내용은 [Bark](../../interface_guide/bark.md)를 참조하세요.
+    [Bark](https://www.bark.us/){target="_blank"} 서비스는 자녀의 디지털 환경을 보호하고 포괄적인 온라인 보호 기능을 제공하는 데 도움이 됩니다. 일반적으로 유료 구독이 필요합니다. 다만 GL.iNet과 Bark의 파트너십에 따라 Fortify (GL-MT6000)에서는 Bark Home 요금제를 무료로 제공하여 추가 비용 없이 고급 모니터링 및 알림 기능을 사용할 수 있습니다. 자세한 내용은 [Bark](../../interface_guide/bark.md) 문서를 참조하세요.
 
 === "Tailscale"
 
     Tailscale은 전 세계 어디서나 소유한 장치와 애플리케이션에 안전하고 간편하게 액세스할 수 있게 하는 VPN 서비스입니다.
 
-    Fortify (GL-MT6000)는 Tailscale과 통합되어 라우터를 Tailscale 가상 네트워크에 연결할 수 있습니다. 연결되면 WAN 및 LAN 리소스를 포함하여 라우터에 원격으로 액세스할 수 있습니다.
-    
-    자세한 내용은 [Tailscale](../../interface_guide/tailscale.md)을 참조하세요.
+    Fortify (GL-MT6000)는 Tailscale과 통합되어 라우터를 Tailscale 가상 네트워크에 연결할 수 있습니다. 연결되면 WAN 및 LAN 리소스를 포함하여 라우터에 원격으로 액세스할 수 있습니다. 자세한 내용은 [Tailscale](../../interface_guide/tailscale.md) 문서를 참조하세요.
 
 === "ZeroTier"
 
-    ZeroTier는 인터넷을 통해 안전한 가상 네트워크를 만들 수 있게 하는 소프트웨어 정의 네트워킹 솔루션으로, 장치가 동일한 로컬 네트워크에 있는 것처럼 연결합니다.
-    
-    자세한 내용은 [ZeroTier](../../interface_guide/zerotier.md)를 참조하세요.
+    ZeroTier는 인터넷을 통해 안전한 가상 네트워크를 만들 수 있게 하는 소프트웨어 정의 네트워킹 솔루션으로, 장치가 동일한 로컬 네트워크에 있는 것처럼 연결합니다. 자세한 내용은 [ZeroTier](../../interface_guide/zerotier.md) 문서를 참조하세요.
 
 === "Tor"
 
-    Tor(The Onion Router에서 유래)는 익명 통신을 지원하는 무료 오픈 소스 소프트웨어입니다. 개인 정보를 보호하면서 인터넷을 탐색하는 데 도움이 됩니다.
-
-    자세한 내용은 [Tor](../../interface_guide/tor.md)를 참조하세요.
+    Tor(The Onion Router에서 유래)는 익명 통신을 지원하는 무료 오픈 소스 소프트웨어입니다. 개인 정보를 보호하면서 인터넷을 탐색하는 데 도움이 됩니다. 자세한 내용은 [Tor](../../interface_guide/tor.md) 문서를 참조하세요.
 
 ## 시스템 {#system}
 
@@ -399,15 +341,11 @@ WireGuard 서버 설정 방법은 [WireGuard 서버](../../interface_guide/wireg
     * Device Info: 가동 시간, 호스트 이름, 모델, 아키텍처, OpenWrt 버전, 커널 버전, 장치 ID, 장치 MAC 및 장치 S/N을 포함한 라우터 시스템의 자세한 정보를 확인할 수 있습니다.
     * External Storage: USB 드라이브나 TF 카드 등 라우터에 연결된 외부 저장 장치의 상태를 확인할 수 있습니다.
     
-    이 기능은 라우터 작동을 효과적으로 관리하고 모니터링하는 데 필요한 정보와 제어 기능을 제공합니다.
-
-    자세한 내용은 [개요](../../interface_guide/system_overview.md)를 참조하세요.
+    이 기능은 라우터 작동을 효과적으로 관리하고 모니터링하는 데 필요한 정보와 제어 기능을 제공합니다. 자세한 내용은 [개요](../../interface_guide/system_overview.md) 문서를 참조하세요.
 
 === "관리자 비밀번호"
 
-    Admin Password 페이지에서는 라우터 관리 인터페이스의 비밀번호를 설정하거나 변경할 수 있습니다.
-
-    자세한 내용은 [관리자 비밀번호](../../interface_guide/admin_password.md)를 참조하세요.
+    Admin Password 페이지에서는 라우터 관리 인터페이스의 비밀번호를 설정하거나 변경할 수 있습니다. 자세한 내용은 [관리자 비밀번호](../../interface_guide/admin_password.md) 문서를 참조하세요.
 
 === "업그레이드"
 
@@ -416,7 +354,7 @@ WireGuard 서버 설정 방법은 [WireGuard 서버](../../interface_guide/wireg
     * Firmware Online Upgrade: 제조업체 서버에서 최신 펌웨어 버전이 있는지 자동으로 확인합니다. 온라인에서 새 버전을 사용할 수 있으면 설치할 수 있습니다.
     * Firmware Local Upgrade: 컴퓨터에서 펌웨어 파일을 수동으로 업로드하여 라우터를 업데이트하므로 업그레이드 버전과 시기를 직접 제어할 수 있습니다.
 
-    자세한 내용은 [업그레이드](../../interface_guide/upgrade.md)를 참조하세요.
+    자세한 내용은 [업그레이드](../../interface_guide/upgrade.md) 문서를 참조하세요.
 
 === "예약 작업"
 
@@ -426,23 +364,17 @@ WireGuard 서버 설정 방법은 [WireGuard 서버](../../interface_guide/wireg
     * Schedule Reboot: 지정한 간격으로 라우터를 자동 재부팅하도록 구성하여 최적의 성능과 안정성을 유지하는 데 도움이 됩니다.
     * 5GHz / 2.4GHz Wi-Fi Status Schedule: 5GHz / 2.4GHz Wi-Fi 대역을 제어하는 일정을 설정하여 네트워크 가용성과 전력 소비를 더욱 효율적으로 관리할 수 있습니다.
     
-    이 예약 옵션을 사용하면 라우터 작동을 더욱 세밀하게 제어하여 구체적인 요구 사항과 선호에 맞출 수 있습니다.
-
-    자세한 내용은 [예약 작업](../../interface_guide/scheduled_tasks.md)을 참조하세요.
+    이 예약 옵션을 사용하면 라우터 작동을 더욱 세밀하게 제어하여 구체적인 요구 사항과 선호에 맞출 수 있습니다. 자세한 내용은 [예약 작업](../../interface_guide/scheduled_tasks.md) 문서를 참조하세요.
 
 <br>
 
 === "시간대"
 
-    Time Zone 페이지에서는 라우터의 올바른 시간대를 설정하여 모든 예약 작업, 로그 및 시스템 이벤트에 현지 시간 기준의 정확한 타임스탬프가 기록되도록 할 수 있습니다. 이 설정은 정확한 기록을 유지하고 시간 기반 구성을 올바르게 실행하는 데 중요합니다.
-
-    자세한 내용은 [시간대](../../interface_guide/time_zone.md)를 참조하세요.
+    Time Zone 페이지에서는 라우터의 올바른 시간대를 설정하여 모든 예약 작업, 로그 및 시스템 이벤트에 현지 시간 기준의 정확한 타임스탬프가 기록되도록 할 수 있습니다. 이 설정은 정확한 기록을 유지하고 시간 기반 구성을 올바르게 실행하는 데 중요합니다. 자세한 내용은 [시간대](../../interface_guide/time_zone.md) 문서를 참조하세요.
 
 === "펌웨어 초기화"
 
-    Reset Firmware 페이지에서는 현재 라우터 펌웨어 버전을 기본 설정으로 초기화하고 모든 사용자 지정 구성을 삭제할 수 있습니다. 이 과정은 현재 설치된 펌웨어 버전의 기본 설정으로 라우터를 복원합니다. 지속되는 문제를 해결하거나 현재 펌웨어의 기본 구성으로 새로 시작할 때 유용합니다.
-
-    자세한 내용은 [펌웨어 초기화](../../interface_guide/reset_firmware.md)를 참조하세요.
+    Reset Firmware 페이지에서는 현재 라우터 펌웨어 버전을 기본 설정으로 초기화하고 모든 사용자 지정 구성을 삭제할 수 있습니다. 이 과정은 현재 설치된 펌웨어 버전의 기본 설정으로 라우터를 복원합니다. 지속되는 문제를 해결하거나 현재 펌웨어의 기본 구성으로 새로 시작할 때 유용합니다. 자세한 내용은 [펌웨어 초기화](../../interface_guide/reset_firmware.md) 문서를 참조하세요.
 
 === "로그"
 
@@ -454,12 +386,8 @@ WireGuard 서버 설정 방법은 [WireGuard 서버](../../interface_guide/wireg
     * Cloud Log: 라우터에 통합된 GoodCloud 서비스와 관련된 상호 작용 및 활동 로그입니다.
     * Nginx Log: 라우터에서 Nginx 웹 서버를 사용하는 경우 웹 트래픽과 서버 작동을 상세히 기록한 로그입니다.
     
-    또한 이 페이지에는 수집된 모든 로그를 내보내 기술 지원팀의 분석에 활용할 수 있는 Export Log 버튼이 있습니다. 이 기능은 복잡한 문제를 진단하고 전문적인 지원을 받는 데 매우 유용합니다.
-
-    자세한 내용은 [로그](../../interface_guide/log.md)를 참조하세요.
+    또한 이 페이지에는 수집된 모든 로그를 내보내 기술 지원팀의 분석에 활용할 수 있는 Export Log 버튼이 있습니다. 이 기능은 복잡한 문제를 진단하고 전문적인 지원을 받는 데 매우 유용합니다. 자세한 내용은 [로그](../../interface_guide/log.md) 문서를 참조하세요.
 
 === "고급 설정"
 
-    Advanced Settings 페이지에서는 OpenWrt LuCI 인터페이스를 통해 고급 구성 옵션에 액세스할 수 있습니다. 숙련된 사용자는 기본 인터페이스 옵션을 넘어 라우터 설정과 기능을 세밀하게 조정할 수 있습니다. 여기에는 상세 네트워크 구성, 방화벽 설정 및 기타 고급 시스템 사용자 지정이 포함됩니다.
-
-    자세한 내용은 [고급 설정](../../interface_guide/advanced_settings.md)을 참조하세요.
+    Advanced Settings 페이지에서는 OpenWrt LuCI 인터페이스를 통해 고급 구성 옵션에 액세스할 수 있습니다. 숙련된 사용자는 기본 인터페이스 옵션을 넘어 라우터 설정과 기능을 세밀하게 조정할 수 있습니다. 여기에는 상세 네트워크 구성, 방화벽 설정 및 기타 고급 시스템 사용자 지정이 포함됩니다. 자세한 내용은 [고급 설정](../../interface_guide/advanced_settings.md) 문서를 참조하세요.

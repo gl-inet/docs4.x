@@ -44,9 +44,7 @@ Configure su Mango utilizando uno de los métodos de conexión a Internet compat
 
     Conecte un cable Ethernet entre el puerto WAN del router y un dispositivo ascendente, como un módem.
 
-    Una vez conectado correctamente a Internet, aparecerá un punto verde en la sección Ethernet de la página INTERNET.
-
-    Consulte [Connect to the Internet via an Ethernet cable](../../interface_guide/internet_ethernet.md) para ver instrucciones detalladas.
+    Una vez conectado correctamente a Internet, aparecerá un punto verde en la sección Ethernet de la página INTERNET. Consulte [Connect to the Internet via an Ethernet cable](../../interface_guide/internet_ethernet.md) para obtener más información.
 
 === "Repeater"
 
@@ -56,9 +54,7 @@ Configure su Mango utilizando uno de los métodos de conexión a Internet compat
     2. Seleccione una red Wi-Fi de entre las redes disponibles.
     3. Introduzca la contraseña y haga clic en **Apply**.
 
-    Una vez conectado correctamente a Internet, aparecerá un punto verde en la sección Repeater de la página INTERNET.
-
-    Consulte [Connect to the Internet via an existing Wi-Fi network](../../interface_guide/internet_repeater.md) para ver instrucciones detalladas.
+    Una vez conectado correctamente a Internet, aparecerá un punto verde en la sección Repeater de la página INTERNET. Consulte [Connect to the Internet via an existing Wi-Fi network](../../interface_guide/internet_repeater.md) para obtener más información.
 
 === "Tethering"
 
@@ -68,9 +64,7 @@ Configure su Mango utilizando uno de los métodos de conexión a Internet compat
     2. En su dispositivo móvil, vaya a Settings y active USB Tethering.
     3. En la página INTERNET del panel de administración web, haga clic en **Connect** en la sección Tethering.
 
-    Una vez conectado correctamente a Internet, aparecerá un punto verde en la sección Tethering de la página INTERNET.
-
-    Consulte [Connect to the Internet via USB tethering](../../interface_guide/internet_tethering.md) para ver instrucciones detalladas.
+    Una vez conectado correctamente a Internet, aparecerá un punto verde en la sección Tethering de la página INTERNET. Consulte [Connect to the Internet via USB tethering](../../interface_guide/internet_tethering.md) para obtener más información.
 
 === "Cellular"
 
@@ -82,7 +76,7 @@ Configure su Mango utilizando uno de los métodos de conexión a Internet compat
     2. En la página INTERNET del panel de administración web, localice la sección Cellular y haga clic en **Connect**.
     3. Una vez conectado correctamente a Internet, aparecerá un punto verde en la sección Cellular de la página INTERNET.
 
-    Consulte [Connect to the Internet via a USB modem](../../interface_guide/internet_cellular.md) para ver instrucciones detalladas.
+    Consulte [Connect to the Internet via a USB modem](../../interface_guide/internet_cellular.md) para obtener más información.
 
 ---
 
@@ -92,45 +86,51 @@ Las siguientes secciones describen cada menú de la barra de navegación izquier
 
 En el menú lateral izquierdo del panel de administración web, vaya a **INTERNET**.
 
-Esta página muestra el estado de la conexión a Internet del router, el estado de Wi-Fi y el número de dispositivos conectados. También permite configurar hasta cuatro métodos de acceso a Internet: Ethernet, Repeater, Tethering y Cellular, según el modelo de router.
-
-Para configurar Internet, consulte [Internet](../../interface_guide/internet.md).
+Esta página muestra el estado de la conexión a Internet del router, el estado de Wi-Fi y el número de dispositivos conectados. También permite configurar hasta cuatro métodos de acceso a Internet: Ethernet, Repeater, Tethering y Cellular, según el modelo de router. Consulte [Internet](../../interface_guide/internet.md) para obtener más información.
 
 ## Wireless {#wireless}
 
 En el menú lateral izquierdo del panel de administración web, vaya a **WIRELESS**.
 
-La página Wireless permite configurar los ajustes de las redes Wi-Fi de 2.4 GHz, incluidos la activación de Wi-Fi, la potencia de transmisión, el nombre de Wi-Fi (SSID), el modo de seguridad y la contraseña de Wi-Fi, la visibilidad del SSID, el modo Wi-Fi, el ancho de banda y el canal.
-
-Para obtener más información, consulte [Wireless](../../interface_guide/wireless_v4.8.md).
+La página Wireless permite configurar los ajustes de las redes Wi-Fi de 2.4 GHz, incluidos la activación de Wi-Fi, la potencia de transmisión, el nombre de Wi-Fi (SSID), el modo de seguridad y la contraseña de Wi-Fi, la visibilidad del SSID, el modo Wi-Fi, el ancho de banda y el canal. Consulte [Wireless](../../interface_guide/wireless_v4.8.md) para obtener más información.
 
 ## Clients {#clients}
 
 En el menú lateral izquierdo del panel de administración web, vaya a **CLIENTS**.
 
-La página Clients muestra información sobre los dispositivos conectados. Para cada cliente, muestra el nombre, las direcciones IP y MAC, las velocidades de descarga y carga, el tráfico total, y permite bloquear el cliente o realizar otras acciones.
-
-Para configurar Clients, consulte [Clients](../../interface_guide/clients.md).
+La página Clients muestra información sobre los dispositivos conectados. Para cada cliente, muestra el nombre, las direcciones IP y MAC, las velocidades de descarga y carga, el tráfico total, y permite bloquear el cliente o realizar otras acciones. Consulte [Clients](../../interface_guide/clients.md) para obtener más información.
 
 ## VPN {#vpn}
 
 En el menú lateral izquierdo del panel de administración web, vaya a **VPN**.
 
-Una VPN (red privada virtual) crea tráfico seguro y cifrado entre su dispositivo y el servidor VPN. Proporciona una capa adicional de privacidad y seguridad, como cliente VPN, y permite acceder a una red remota, como servidor VPN. Mango, al igual que otros routers GL.iNet, es compatible con OpenVPN y WireGuard.
+Una VPN (red privada virtual) crea un túnel seguro y cifrado entre su dispositivo y el servidor VPN. Proporciona una capa adicional de privacidad y seguridad para el cliente VPN y permite acceder a una red remota del lado del servidor VPN.
 
-=== "OpenVPN"
+OpenVPN es un protocolo VPN de código abierto que utiliza técnicas de redes privadas virtuales para establecer conexiones seguras de sitio a sitio o punto a punto.
 
-    Mango, al igual que otros routers GL.iNet, es compatible con el protocolo OpenVPN, que ofrece una seguridad sólida. Para configurar OpenVPN, siga estos tutoriales:
+WireGuard® es una VPN sencilla, rápida y moderna que utiliza criptografía de última generación. Su objetivo es ser más rápida, sencilla, ligera y útil que IPSec, evitando complicaciones.
 
-    * [Cómo configurar un cliente OpenVPN](../../interface_guide/openvpn_client.md)
-    * [Cómo configurar un servidor OpenVPN](../../interface_guide/openvpn_server.md)
+Haga clic en las siguientes pestañas para conocer las funciones VPN de los routers GL.iNet.
 
-=== "WireGuard"
+=== "VPN Dashboard"
 
-    Mango, al igual que otros routers GL.iNet, es compatible con el protocolo WireGuard, que ofrece gran velocidad y comodidad. Para configurar WireGuard, siga estos tutoriales:
+    VPN Dashboard muestra detalles de la conexión VPN, como las reglas de enrutamiento, el servidor conectado, las estadísticas de tráfico, la IP virtual del cliente y el registro de conexión, y permite configurar ajustes avanzados como el interruptor de corte de la VPN, el enmascaramiento de IP y la MTU. Consulte [VPN Dashboard](../../interface_guide/vpn_dashboard.md) para obtener más información.
 
-    * [Cómo configurar un cliente WireGuard](../../interface_guide/wireguard_client.md)
-    * [Cómo configurar un servidor WireGuard](../../interface_guide/wireguard_server.md)
+=== "OpenVPN Client"
+
+    La página OpenVPN Client permite iniciar sesión en el servicio VPN integrado NordVPN y descargar fácilmente sus perfiles para establecer una conexión VPN. Si está suscrito a otros servicios VPN, también puede cargar manualmente sus archivos de configuración. Consulte [OpenVPN Client](../../interface_guide/openvpn_client.md) para obtener más información.
+
+=== "OpenVPN Server"
+
+    La página OpenVPN Server permite configurar el router como servidor OpenVPN. Si desea cambiar parámetros como la IP del túnel, el protocolo de transmisión, el puerto de escucha o el método de autenticación, puede hacerlo directamente en esta página antes de exportar el archivo de configuración que utilizará el cliente para conectarse. Consulte [OpenVPN Server](../../interface_guide/openvpn_server.md) para obtener más información.
+
+=== "WireGuard Client"
+
+    La página WireGuard Client permite iniciar sesión en algunos servicios VPN integrados y descargar fácilmente sus perfiles para establecer una conexión VPN. Si está suscrito a otros servicios VPN, también puede cargar manualmente sus archivos de configuración. Consulte [WireGuard Client](../../interface_guide/wireguard_client.md) para obtener más información.
+
+=== "WireGuard Server"
+
+    La página WireGuard Server permite configurar el router como servidor WireGuard. Si desea cambiar parámetros como Tunnel IP, Listen Port o PrivateKey&PublicKey, puede hacerlo directamente en esta página antes de exportar el archivo de configuración que utilizará el cliente para conectarse. Consulte [WireGuard Server](../../interface_guide/wireguard_server.md) para obtener más información.
 
 ## Aplicaciones {#applications}
 
@@ -138,21 +138,15 @@ En el menú lateral izquierdo del panel de administración web, vaya a **APPLICA
 
 === "Plug-ins"
 
-    Plug-ins son funciones adicionales que amplían la funcionalidad del router.
-
-    Para configurar los plug-ins, consulte [Plug-ins](../../interface_guide/plugins.md).
+    Plug-ins son funciones adicionales que amplían la funcionalidad del router. Consulte [Plug-ins](../../interface_guide/plugins.md) para obtener más información.
 
 === "Dynamic DNS"
 
-    Dynamic DNS (DDNS) detecta y actualiza automáticamente en tiempo real la dirección IP asociada a un dominio. Asigna un nombre de dominio a la dirección IP pública dinámica de su router, de modo que pueda acceder a su red de forma remota sin necesidad de una dirección IP estática.
-
-    Para configurar Dynamic DNS, consulte [Dynamic DNS](../../interface_guide/ddns.md).
+    Dynamic DNS (DDNS) detecta y actualiza automáticamente en tiempo real la dirección IP asociada a un dominio. Asigna un nombre de dominio a la dirección IP pública dinámica de su router, de modo que pueda acceder a su red de forma remota sin necesidad de una dirección IP estática. Consulte [Dynamic DNS](../../interface_guide/ddns.md) para obtener más información.
 
 === "GoodCloud"
 
-    El servicio de gestión en la nube [GoodCloud](https://www.goodcloud.xyz){target="_blank"} de GL.iNet proporciona una forma sencilla de acceder y gestionar remotamente routers GL.iNet.
-
-    Para configurar GoodCloud, consulte [GoodCloud](../../interface_guide/cloud.md).
+    El servicio de gestión en la nube [GoodCloud](https://www.goodcloud.xyz){target="_blank"} de GL.iNet proporciona una forma sencilla de acceder y gestionar remotamente routers GL.iNet. Consulte [GoodCloud](../../interface_guide/cloud.md) para obtener más información.
 
 ## Network {#network}
 
@@ -166,13 +160,11 @@ En el menú lateral izquierdo del panel de administración web, vaya a **NETWORK
     * Open Ports: Supervisa y controla qué puertos del router están abiertos, lo que ayuda a evitar accesos no autorizados y posibles amenazas de seguridad.
     * DMZ (Demilitarized Zone): Expone un dispositivo a Internet reenviándole todo el tráfico entrante.
 
-    Para configurar opciones relacionadas con el firewall, consulte [Firewall](../../interface_guide/firewall.md).
+    Consulte [Firewall](../../interface_guide/firewall.md) para obtener más información.
 
 === "Multi-WAN"
 
-    Multi-WAN es una función de red que le permite configurar el router con varias conexiones a Internet, por ejemplo cellular, repeater y ethernet, al mismo tiempo. Si falla la conexión actual, el router cambiará automáticamente a otra conexión a Internet. Esto garantiza un acceso a Internet fluido e ininterrumpido.
-
-    Para configurar Multi-WAN, consulte [Multi-WAN](../../interface_guide/multi-wan.md).
+    Multi-WAN es una función de red que le permite configurar el router con varias conexiones a Internet, por ejemplo cellular, repeater y ethernet, al mismo tiempo. Si falla la conexión actual, el router cambiará automáticamente a otra conexión a Internet. Esto garantiza un acceso a Internet fluido e ininterrumpido. Consulte [Multi-WAN](../../interface_guide/multi-wan.md) para obtener más información.
 
 === "LAN"
 
@@ -183,9 +175,9 @@ En el menú lateral izquierdo del panel de administración web, vaya a **NETWORK
     * DHCP: Active o configure el protocolo Dynamic Host Configuration Protocol, que asigna automáticamente direcciones IP a los dispositivos de la red.
     * Address Reservation: Reserve direcciones IP específicas para determinados dispositivos, garantizando que siempre reciban la misma dirección IP del servidor DHCP.
 
-    Para configurar LAN, consulte [LAN](../../interface_guide/lan.md).
+    Consulte [LAN](../../interface_guide/lan.md) para obtener más información.
 
----
+<br>
 
 === "DNS"
 
@@ -195,9 +187,7 @@ En el menú lateral izquierdo del panel de administración web, vaya a **NETWORK
     * Manual DNS: Configure manualmente los servidores DNS que prefiera, lo que permite un control personalizado sobre las consultas DNS y tiempos de resolución potencialmente más rápidos.
     * DNS Proxy: Active un proxy DNS para enrutar las solicitudes DNS de sus dispositivos a través de un servidor DNS específico, añadiendo una capa adicional de control sobre el tráfico DNS.
 
-    Estas opciones le permiten optimizar el rendimiento y la seguridad DNS de su red según sus necesidades específicas.
-
-    Para configurar DNS, consulte [DNS](../../interface_guide/dns.md).
+    Estas opciones le permiten optimizar el rendimiento y la seguridad DNS de su red según sus necesidades específicas. Consulte [DNS](../../interface_guide/dns.md) para obtener más información.
 
 === "Network Mode"
 
@@ -208,7 +198,7 @@ En el menú lateral izquierdo del panel de administración web, vaya a **NETWORK
     * Extender: Funciona como extensor de alcance, reforzando la señal de la red inalámbrica existente para cubrir una zona mayor y eliminar zonas muertas.
     * WDS (Wireless Distribution System): Similar a Extender; elija WDS si su router principal admite el modo WDS.
 
-    Para configurar Network Mode, consulte [Network Mode](../../interface_guide/network_mode.md).
+    Consulte [Network Mode](../../interface_guide/network_mode.md) para obtener más información.
 
 === "IPv6"
 
@@ -219,11 +209,9 @@ En el menú lateral izquierdo del panel de administración web, vaya a **NETWORK
     * NAT6: Utiliza Network Address Translation para IPv6 (NAT6) para traducir entre direcciones IPv6 internas y externas, de forma similar a cómo funciona NAT para IPv4.
     * Static IPv6: Configura manualmente una dirección IPv6 estática para el router, proporcionando una dirección fija para una conectividad constante y una gestión más sencilla de los servicios de red.
 
-    Estos modos ofrecen opciones flexibles de configuración de IPv6 para adaptarse a distintos entornos de red.
+    Estos modos ofrecen opciones flexibles de configuración de IPv6 para adaptarse a distintos entornos de red. Consulte [IPv6](../../interface_guide/ipv6.md) para obtener más información.
 
-    Para configurar IPv6, consulte [IPv6](../../interface_guide/ipv6.md).
-
----
+<br>
 
 === "MAC Address"
 
@@ -233,23 +221,17 @@ En el menú lateral izquierdo del panel de administración web, vaya a **NETWORK
     * Clone: Clona la dirección MAC de un dispositivo cliente específico. Esto resulta especialmente útil en entornos donde el acceso a la red está restringido a determinados dispositivos.
     * Manual: Especifique manualmente una dirección MAC personalizada para el router. Además, puede usar el botón Random para generar una dirección MAC aleatoria, proporcionando flexibilidad y mayor privacidad.
 
-    Estas funciones le permiten gestionar eficazmente las direcciones MAC del router, garantizando compatibilidad y flexibilidad en distintos entornos de red.
-
-    Para gestionar MAC Address, consulte [MAC Address](../../interface_guide/mac_address.md).
+    Estas funciones le permiten gestionar eficazmente las direcciones MAC del router, garantizando compatibilidad y flexibilidad en distintos entornos de red. Consulte [MAC Address](../../interface_guide/mac_address.md) para obtener más información.
 
 === "Drop-in Gateway"
 
-    Drop-in Gateway amplía la funcionalidad del router principal con funciones que podría no tener, incluidas AdGuard Home, DNS cifrado y VPN.
-
-    Para configurar Drop-in Gateway, consulte [Cómo configurar Drop-in Gateway](../../tutorials/how_to_set_up_drop_in_gateway.md).
+    Drop-in Gateway amplía la funcionalidad del router principal con funciones que podría no tener, incluidas AdGuard Home, DNS cifrado y VPN. Consulte [Drop-in Gateway](../../interface_guide/drop-in_gateway.md) para obtener más información.
 
 === "IGMP Snooping"
 
     La página IGMP Snooping le permite configurar opciones que optimizan la gestión del tráfico multicast dentro de la red. IGMP Snooping escucha y extrae información de paquetes del protocolo IGMP, estableciendo y manteniendo tablas de reenvío multicast de capa 2. Esto garantiza que los datos de grupos multicast se reenvíen únicamente a los hosts que se han unido al grupo multicast, evitando que tráfico multicast no deseado llegue a otros hosts.
 
-    Estas opciones ayudan a optimizar el rendimiento y la eficiencia de la red, especialmente en entornos con tráfico multicast importante, como streaming de video o juegos en línea.
-
-    Para configurar IGMP Snooping, consulte [IGMP Snooping](../../interface_guide/igmp_snooping.md).
+    Estas opciones ayudan a optimizar el rendimiento y la eficiencia de la red, especialmente en entornos con tráfico multicast importante, como streaming de video o juegos en línea. Consulte [IGMP Snooping](../../interface_guide/igmp_snooping.md) para obtener más información.
 
 ## Sistema {#system}
 
@@ -265,9 +247,7 @@ En el menú lateral izquierdo del panel de administración web, vaya a **SYSTEM*
     * LED Control: Active o desactive las luces LED del router, lo que permite personalizar los indicadores visuales del dispositivo.
     * System Info: Acceda a información detallada sobre el sistema del router, incluida la versión del firmware, el tiempo de actividad y el estado de la red.
 
-    Estas funciones proporcionan información y controles esenciales, ayudándole a gestionar y supervisar eficazmente el funcionamiento del router.
-
-    Consulte [Overview](../../interface_guide/system_overview.md) para ver instrucciones detalladas.
+    Estas funciones proporcionan información y controles esenciales, ayudándole a gestionar y supervisar eficazmente el funcionamiento del router. Consulte [Overview](../../interface_guide/system_overview.md) para obtener más información.
 
 === "Upgrade"
 
@@ -276,9 +256,7 @@ En el menú lateral izquierdo del panel de administración web, vaya a **SYSTEM*
     * Online Upgrade: Comprueba automáticamente en el servidor del fabricante si existe una versión más reciente del firmware. Puede instalarla si está disponible en línea.
     * Local Upgrade: Carga manualmente un archivo de firmware desde su ordenador para actualizar el router, proporcionando control sobre la versión y el momento de la actualización.
 
-    Estas opciones le permiten mantener el router actualizado con las últimas mejoras y correcciones.
-
-    Consulte [Upgrade](../../interface_guide/upgrade.md) para ver instrucciones detalladas.
+    Estas opciones le permiten mantener el router actualizado con las últimas mejoras y correcciones. Consulte [Upgrade](../../interface_guide/upgrade.md) para obtener más información.
 
 === "Scheduled Tasks"
 
@@ -288,31 +266,23 @@ En el menú lateral izquierdo del panel de administración web, vaya a **SYSTEM*
     * Schedule Reboot: Configure el router para reiniciarse automáticamente a intervalos especificados, lo que ayuda a mantener un rendimiento y una estabilidad óptimos.
     * 2.4GHz Wi-Fi Status Schedule: Establezca una programación para controlar la banda Wi-Fi de 2.4 GHz, lo que permite una mejor gestión de la disponibilidad de la red y del consumo energético.
 
-    Estas opciones de programación le proporcionan un mayor control sobre el funcionamiento del router, garantizando que se adapte a sus necesidades y preferencias específicas.
+    Estas opciones de programación le proporcionan un mayor control sobre el funcionamiento del router, garantizando que se adapte a sus necesidades y preferencias específicas. Consulte [Scheduled Tasks](../../interface_guide/scheduled_tasks.md) para obtener más información.
 
-    Consulte [Scheduled Tasks](../../interface_guide/scheduled_tasks.md) para ver instrucciones detalladas.
-
----
+<br>
 
 === "Admin Password"
 
-    La página Admin Password le permite establecer o cambiar la contraseña de la interfaz administrativa del router, garantizando que solo los usuarios autorizados puedan acceder y modificar la configuración del router. Esta contraseña es fundamental para mantener la seguridad e integridad de la red, protegiéndola frente a accesos no autorizados y cambios de configuración.
-
-    Consulte [Admin Password](../../interface_guide/admin_password.md) para ver instrucciones detalladas.
+    La página Admin Password le permite establecer o cambiar la contraseña de la interfaz administrativa del router, garantizando que solo los usuarios autorizados puedan acceder y modificar la configuración del router. Esta contraseña es fundamental para mantener la seguridad e integridad de la red, protegiéndola frente a accesos no autorizados y cambios de configuración. Consulte [Admin Password](../../interface_guide/admin_password.md) para obtener más información.
 
 === "Time Zone"
 
-    La página Time Zone le permite establecer la zona horaria correcta para el router, garantizando que todas las tareas programadas, los registros y los eventos del sistema tengan marcas de tiempo precisas según su hora local. Esta configuración es fundamental para mantener registros exactos y para la correcta ejecución de configuraciones basadas en tiempo.
-
-    Consulte [Time Zone](../../interface_guide/time_zone.md) para ver instrucciones detalladas.
+    La página Time Zone le permite establecer la zona horaria correcta para el router, garantizando que todas las tareas programadas, los registros y los eventos del sistema tengan marcas de tiempo precisas según su hora local. Esta configuración es fundamental para mantener registros exactos y para la correcta ejecución de configuraciones basadas en tiempo. Consulte [Time Zone](../../interface_guide/time_zone.md) para obtener más información.
 
 === "Toggle Button Settings"
 
-    La página Toggle Button Settings le permite configurar el interruptor físico del router, lo que permite asignar funciones específicas al botón para un acceso y control rápidos. Esta función proporciona accesos directos prácticos para tareas y ajustes habituales, mejora la experiencia de uso y simplifica la gestión del router.
+    La página Toggle Button Settings le permite configurar el interruptor físico del router, lo que permite asignar funciones específicas al botón para un acceso y control rápidos. Esta función proporciona accesos directos prácticos para tareas y ajustes habituales, mejora la experiencia de uso y simplifica la gestión del router. Consulte [Toggle Button Settings](../../interface_guide/toggle_button_settings.md) para obtener más información.
 
-    Consulte [Toggle Button Settings](../../interface_guide/toggle_button_settings.md) para ver instrucciones detalladas.
-
----
+<br>
 
 === "Log"
 
@@ -324,18 +294,12 @@ En el menú lateral izquierdo del panel de administración web, vaya a **SYSTEM*
     * Cloud Log: Registros de interacciones y actividades relacionadas con los servicios GoodCloud integrados en el router.
     * Nginx Log: Registros del servidor web Nginx, si lo utiliza el router, que detallan el tráfico web y las operaciones del servidor.
 
-    Además, la página incluye un botón Export Log, que le permite exportar todos los registros recopilados para que el soporte técnico los analice. Esta función es muy valiosa para diagnosticar problemas complejos y obtener asistencia profesional.
-
-    Consulte [Log](../../interface_guide/log.md) para ver instrucciones detalladas.
+    Además, la página incluye un botón Export Log, que le permite exportar todos los registros recopilados para que el soporte técnico los analice. Esta función es muy valiosa para diagnosticar problemas complejos y obtener asistencia profesional. Consulte [Log](../../interface_guide/log.md) para obtener más información.
 
 === "Reset Firmware"
 
-    La página Reset Firmware le permite restablecer la versión actual del firmware del router a su configuración predeterminada, borrando todas las configuraciones personalizadas. Este proceso restaurará el router a la configuración predeterminada de la versión de firmware actualmente instalada. Esto puede resultar útil para solucionar problemas persistentes o para comenzar de nuevo con la configuración predeterminada del firmware actual.
-
-    Consulte [Reset Firmware](../../interface_guide/reset_firmware.md) para ver instrucciones detalladas.
+    La página Reset Firmware le permite restablecer la versión actual del firmware del router a su configuración predeterminada, borrando todas las configuraciones personalizadas. Este proceso restaurará el router a la configuración predeterminada de la versión de firmware actualmente instalada. Esto puede resultar útil para solucionar problemas persistentes o para comenzar de nuevo con la configuración predeterminada del firmware actual. Consulte [Reset Firmware](../../interface_guide/reset_firmware.md) para obtener más información.
 
 === "Advanced Settings"
 
-    La página Advanced Settings proporciona acceso a opciones de configuración avanzadas a través de la interfaz OpenWrt LuCI, permitiendo a los usuarios experimentados ajustar con precisión la configuración y las funciones del router más allá de las opciones de la interfaz básica. Esto incluye configuraciones detalladas de red, ajustes del firewall y otras personalizaciones avanzadas del sistema.
-
-    Consulte [Advanced Settings](../../interface_guide/advanced_settings.md) para ver instrucciones detalladas.
+    La página Advanced Settings proporciona acceso a opciones de configuración avanzadas a través de la interfaz OpenWrt LuCI, permitiendo a los usuarios experimentados ajustar con precisión la configuración y las funciones del router más allá de las opciones de la interfaz básica. Esto incluye configuraciones detalladas de red, ajustes del firewall y otras personalizaciones avanzadas del sistema. Consulte [Advanced Settings](../../interface_guide/advanced_settings.md) para obtener más información.

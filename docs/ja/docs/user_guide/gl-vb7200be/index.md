@@ -232,21 +232,32 @@ Web管理パネルの左側で、**CLOUD SERVICES** を選択します。
 
 Web管理パネルの左側で、**VPN** を選択します。
 
-VPN（仮想プライベートネットワーク）は、デバイスとVPNサーバーの間に安全な暗号化トンネルを作成します。VPNクライアントでプライバシーとセキュリティを強化でき、VPNサーバーを介してリモートネットワークにアクセスできます。Velica 7 Mesh HubはOpenVPNとWireGuardの両プロトコルに対応しています。
+VPN（仮想プライベートネットワーク）は、デバイスとVPNサーバーの間に、安全で暗号化されたトラフィックトンネルを作成します。VPNクライアントのプライバシーとセキュリティを強化し、VPNサーバー側のリモートネットワークへのアクセスを可能にします。
 
-=== "OpenVPN"
+以下のタブをクリックすると、GL.iNetルーターのVPN機能を確認できます。
 
-    Velica 7 Mesh Hubは、他のGL.iNetルーターと同様に、高いセキュリティを備えたOpenVPNプロトコルに対応しています。OpenVPNの設定方法は、以下のチュートリアルを参照してください。
+=== "VPN Dashboard"
 
-    * [OpenVPNクライアントの設定方法](../../interface_guide/openvpn_client.md)
-    * [OpenVPNサーバーの設定方法](../../interface_guide/openvpn_server.md)
+    VPN Dashboardには、ルーティングルール、接続中のサーバー、トラフィック統計、クライアント仮想IP、接続ログなどのVPN接続の詳細が表示されます。また、VPNキルスイッチ、IPマスカレーディング、MTUなどの詳細設定も行えます。詳細は、[VPN Dashboard](../../interface_guide/vpn_dashboard.md)を参照してください。
 
-=== "WireGuard"
+=== "VPN Client Profile"
 
-    Velica 7 Mesh Hubは、他のGL.iNetルーターと同様に、高速で使いやすいWireGuardプロトコルに対応しています。WireGuardの設定方法は、以下のチュートリアルを参照してください。
+    VPN Client Profileページでは、VPNクライアント接続をより簡単に管理できます。統合されている一部のVPNサービスにログインして接続プロファイルをダウンロードしたり、他のVPNプロバイダーのWebサイトからエクスポートした設定ファイルを手動でアップロードしたりできます。詳細は、[VPN Client Profile](../../interface_guide/vpn_client_profile.md)を参照してください。
 
-    * [WireGuardクライアントの設定方法](../../interface_guide/wireguard_client.md)
-    * [WireGuardサーバーの設定方法](../../interface_guide/wireguard_server.md)
+    - ルーターをOpenVPNクライアントとして設定するには、[OpenVPN Client](../../interface_guide/openvpn_client.md)を参照してください。
+    - ルーターをWireGuardクライアントとして設定するには、[WireGuard Client](../../interface_guide/wireguard_client.md)を参照してください。
+
+=== "OpenVPN Server"
+
+    OpenVPNは、仮想プライベートネットワークの技術を使用して、安全なサイトツーサイト接続またはポイントツーポイント接続を確立するオープンソースのVPNプロトコルです。
+
+    Velica 7 Mesh Hubおよびその他のGL.iNetルーターはOpenVPNプロトコルに対応しており、OpenVPNサーバーとして設定できます。詳細は、[OpenVPN Server](../../interface_guide/openvpn_server.md)を参照してください。
+
+=== "WireGuard Server"
+
+    WireGuard®は、最新の暗号技術を利用する、シンプルで高速な現代的なVPNです。IPSecより高速で、シンプルかつ軽量で、使いやすく、複雑さを回避することを目指しています。
+
+    Velica 7 Mesh Hubおよびその他のGL.iNetルーターはWireGuardプロトコルに対応しており、WireGuardサーバーとして設定できます。詳細は、[WireGuard Server](../../interface_guide/wireguard_server.md)を参照してください。
 
 ## ネットワーク {#network}
 
@@ -353,7 +364,7 @@ Web管理パネルの左側で、**SECURITY** を選択します。
     * Remote Access Controlでは、インターネット経由で外部からルーターの管理画面にアクセスする際の設定や制限を行い、外部の脅威に対するセキュリティを強化します。
     * Open Ports on Router: ルーターで開いているポートを制御し、潜在的な脆弱性や不正アクセスを制限します。
 
-    詳しくは、[Admin Access](../../interface_guide/admin_access.md)を参照してください。
+    詳細は、[Admin Access](../../interface_guide/admin_access.md)を参照してください。
 
 === "NAT Mode"
 
@@ -421,7 +432,7 @@ Web管理パネルの左側で、**SYSTEM** を選択します。
     * Firmware Local Upgrade: コンピューターからファームウェアファイルを手動でアップロードしてルーターを更新し、アップグレードバージョンとタイミングを制御できます。
     * DPI Online Upgradeでは、DPIエンジンとシグネチャデータベースの更新を確認して適用し、Data Statistics、Content FilterなどのDPIベースの機能でトラフィックを正確に識別できるようにします。
 
-    詳しくは、[Upgrade](../../interface_guide/upgrade.md)を参照してください。
+    詳細は、[Upgrade](../../interface_guide/upgrade.md)を参照してください。
 
 ---
 
@@ -446,13 +457,13 @@ Web管理パネルの左側で、**SYSTEM** を選択します。
     - Screen Always Onでは、タッチスクリーンを常時点灯させるか、一定時間操作がないと消灯するかを切り替えられます。
     - Enable Screen Passcodeでは、タッチスクリーンにパスコードを設定してセキュリティを強化できます。
 
-    詳しくは、[Display Management](../../interface_guide/display_management.md)を参照してください。
+    詳細は、[Display Management](../../interface_guide/display_management.md)を参照してください。
 
 === "Time Zone"
 
     タイムゾーンのページでは、ルーターに正しいタイムゾーンを設定できます。これにより、スケジュールされたタスク、ログ、システムイベントに記録される時刻が、現地時間に合わせて正確になります。この設定は、正確な記録管理と、時間に依存する各種設定を正しく動作させるために重要です。
 
-    詳しくは、[Time Zone](../../interface_guide/time_zone.md)を参照してください。
+    詳細は、[Time Zone](../../interface_guide/time_zone.md)を参照してください。
 
 ---
 
@@ -472,8 +483,8 @@ Web管理パネルの左側で、**SYSTEM** を選択します。
 
     さらに、このページには Export Log ボタンがあり、収集したすべてのログを技術サポート向けにエクスポートできます。この機能は、複雑な問題の診断や専門的なサポートを受ける際に非常に有用です。
 
-    詳しくは、[Log](../../interface_guide/log.md)を参照してください。
+    詳細は、[Log](../../interface_guide/log.md)を参照してください。
 
 === "Advanced Settings"
 
-    詳細設定のページでは、OpenWrt LuCI インターフェースを通じて高度な設定オプションを利用できます。基本画面よりも細かなレベルでルーターの設定や機能を調整したい上級ユーザー向けです。これには、詳細なネットワーク設定、ファイアウォール設定、そのほかの高度なシステムカスタマイズが含まれます。詳しくは、[Advanced Settings](../../interface_guide/advanced_settings.md)を参照してください。
+    詳細は、[Advanced Settings](../../interface_guide/advanced_settings.md)を参照してください。

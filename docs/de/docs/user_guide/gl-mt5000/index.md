@@ -81,9 +81,7 @@ Richten Sie Brume 3 mit einer der unterstützten Internetverbindungsmethoden ein
 
     Verbinden Sie den WAN-Port des Brume 3 per Ethernet-Kabel mit einem vorgelagerten Gerät, beispielsweise einem Modem.
 
-    Sobald Brume 3 erfolgreich mit dem Internet verbunden ist, erscheint auf der Seite INTERNET des Web-Admin-Panels neben "Ethernet" ein grüner Punkt und die physische LED des Brume 3 leuchtet dauerhaft weiß.
-
-    Detaillierte Anweisungen finden Sie unter [Über ein Ethernet-Kabel eine Verbindung zum Internet herstellen](../../interface_guide/internet_ethernet.md).
+    Sobald Brume 3 erfolgreich mit dem Internet verbunden ist, erscheint auf der Seite INTERNET des Web-Admin-Panels neben "Ethernet" ein grüner Punkt und die physische LED des Brume 3 leuchtet dauerhaft weiß. Weitere Informationen finden Sie unter [Über ein Ethernet-Kabel eine Verbindung zum Internet herstellen](../../interface_guide/internet_ethernet.md).
 
 === "Tethering"
 
@@ -93,9 +91,7 @@ Richten Sie Brume 3 mit einer der unterstützten Internetverbindungsmethoden ein
     2. Aktivieren Sie in den Einstellungen Ihres Mobilgeräts USB-Tethering.
     3. Klicken Sie auf der Seite INTERNET des Web-Admin-Panels im Abschnitt "Tethering" auf **Connect**.
 
-    Sobald Brume 3 erfolgreich mit dem Internet verbunden ist, erscheint auf der Seite INTERNET des Web-Admin-Panels neben "Tethering" ein grüner Punkt und die physische LED des Brume 3 leuchtet dauerhaft weiß.
-
-    Detaillierte Anweisungen finden Sie unter [Über USB-Tethering eine Verbindung zum Internet herstellen](../../interface_guide/internet_tethering.md).
+    Sobald Brume 3 erfolgreich mit dem Internet verbunden ist, erscheint auf der Seite INTERNET des Web-Admin-Panels neben "Tethering" ein grüner Punkt und die physische LED des Brume 3 leuchtet dauerhaft weiß. Weitere Informationen finden Sie unter [Über USB-Tethering eine Verbindung zum Internet herstellen](../../interface_guide/internet_tethering.md).
 
 === "Cellular"
 
@@ -103,9 +99,7 @@ Richten Sie Brume 3 mit einer der unterstützten Internetverbindungsmethoden ein
 
     Schließen Sie ein Mobilfunk-USB-Modem über ein zusätzliches USB-C-auf-USB-A-Adapterkabel an den USB-Type-C-Port des Brume 3 an. Dies ist nützlich, um die Internetverbindung eines USB-Modems mit allen verbundenen Client-Geräten zu teilen.
 
-    Sobald Brume 3 erfolgreich mit dem Internet verbunden ist, erscheint auf der Seite INTERNET des Web-Admin-Panels neben "Cellular" ein grüner Punkt und die physische LED des Brume 3 leuchtet dauerhaft weiß.
-
-    Detaillierte Anweisungen finden Sie unter [Über Mobilfunk eine Verbindung zum Internet herstellen](../../interface_guide/internet_cellular.md).
+    Sobald Brume 3 erfolgreich mit dem Internet verbunden ist, erscheint auf der Seite INTERNET des Web-Admin-Panels neben "Cellular" ein grüner Punkt und die physische LED des Brume 3 leuchtet dauerhaft weiß. Weitere Informationen finden Sie unter [Über Mobilfunk eine Verbindung zum Internet herstellen](../../interface_guide/internet_cellular.md).
 
 ---
 
@@ -117,17 +111,13 @@ Die folgenden Abschnitte beschreiben die einzelnen Menüs in der linken Navigati
 
 Öffnen Sie auf der linken Seite des Web-Admin-Panels **INTERNET**.
 
-Diese Seite zeigt den Status der Internetverbindung Ihres Routers und die Anzahl der verbundenen Geräte an. Außerdem können Sie je nach Routermodell bis zu drei Internetzugangsmethoden konfigurieren: Ethernet, Tethering und Cellular. Der Setup Wizard führt Sie durch die Einrichtung des Internetzugangs.
-
-Informationen zur Einrichtung finden Sie unter [Internet](../../interface_guide/internet.md).
+Diese Seite zeigt den Status der Internetverbindung Ihres Routers und die Anzahl der verbundenen Geräte an. Außerdem können Sie je nach Routermodell bis zu drei Internetzugangsmethoden konfigurieren: Ethernet, Tethering und Cellular. Der Setup Wizard führt Sie durch die Einrichtung des Internetzugangs. Weitere Informationen finden Sie unter [Internet](../../interface_guide/internet.md).
 
 ## Clients {#clients}
 
 Öffnen Sie auf der linken Seite des Web-Admin-Panels **CLIENTS**.
 
-Auf der Seite Clients werden Informationen zu verbundenen Geräten angezeigt. Für jeden Client werden Name, IP- und MAC-Adressen, Download- und Upload-Geschwindigkeiten sowie das gesamte Datenvolumen angezeigt. Außerdem können Sie den Client blockieren oder weitere Aktionen ausführen.
-
-Informationen zur Einrichtung von Clients finden Sie unter [Clients](../../interface_guide/clients.md).
+Auf der Seite Clients werden Informationen zu verbundenen Geräten angezeigt. Für jeden Client werden Name, IP- und MAC-Adressen, Download- und Upload-Geschwindigkeiten sowie das gesamte Datenvolumen angezeigt. Außerdem können Sie den Client blockieren oder weitere Aktionen ausführen. Weitere Informationen finden Sie unter [Clients](../../interface_guide/clients.md).
 
 ## Cloud-Dienste {#cloud-services}
 
@@ -135,35 +125,38 @@ Informationen zur Einrichtung von Clients finden Sie unter [Clients](../../inter
 
 === "GoodCloud"
 
-    Der Cloud-Management-Dienst [GoodCloud](https://www.goodcloud.xyz){target="_blank"} von GL.iNet bietet eine einfache und unkomplizierte Möglichkeit, per Fernzugriff auf GL.iNet-Router zuzugreifen und sie zu verwalten.
-
-    Informationen zur Einrichtung finden Sie unter [GoodCloud](../../interface_guide/cloud.md).
+    Der Cloud-Management-Dienst [GoodCloud](https://www.goodcloud.xyz){target="_blank"} von GL.iNet bietet eine einfache und unkomplizierte Möglichkeit, per Fernzugriff auf GL.iNet-Router zuzugreifen und sie zu verwalten. Weitere Informationen finden Sie unter [GoodCloud](../../interface_guide/cloud.md).
 
 === "AstroWarp"
 
-    AstroWarp ist eine fortschrittliche Netzwerkplattform für nahtlose Fernvernetzung und Fernverwaltung von Geräten. AstroWarp wurde speziell für die Integration mit GL.iNet-Routern entwickelt und unterstützt eine umfassende Geräteverwaltung über ganze Netzwerke hinweg, einschließlich der Steuerung über- und untergeordneter Geräte. Mit seinem Fokus auf netzweite Verwaltung und künftiger Unterstützung für hardwarebasierte Steuerung bietet AstroWarp eine robuste und zuverlässige Lösung für Gerätemanagement sowie den Betrieb sicherer und stabiler Netzwerke.
-
-    Informationen zur Einrichtung finden Sie unter [AstroWarp](../../interface_guide/astrowarp.md).
+    AstroWarp ist eine Netzwerkfunktion für nahtlose Remote-Vernetzung und Fernverwaltung von Geräten. AstroWarp wurde speziell für die Integration mit GL.iNet-Routern entwickelt und unterstützt eine umfassende Geräteverwaltung über ganze Netzwerke hinweg, einschließlich der Steuerung über- und untergeordneter Geräte. Mit seinem Fokus auf netzweite Verwaltung und künftiger Unterstützung für hardwarebasierte Steuerung bietet AstroWarp eine robuste und zuverlässige Lösung für Gerätemanagement sowie den Betrieb sicherer und stabiler Netzwerke. Weitere Informationen finden Sie unter [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
 
 Öffnen Sie auf der linken Seite des Web-Admin-Panels **VPN**.
 
-Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten Datenverkehr zwischen Ihrem Gerät und dem VPN-Server. Es bietet eine zusätzliche Ebene für Datenschutz und Sicherheit (VPN-Client) und ermöglicht Ihnen den Zugriff auf ein entferntes Netzwerk (VPN-Server). Brume 3 unterstützt OpenVPN und WireGuard.
+Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten Tunnel für den Datenverkehr zwischen Ihrem Gerät und dem VPN-Server. Es bietet dem VPN-Client eine zusätzliche Ebene für Datenschutz und Sicherheit und ermöglicht den Zugriff auf ein entferntes Netzwerk auf der VPN-Serverseite.
 
-=== "OpenVPN"
+Klicken Sie auf die folgenden Registerkarten, um mehr über die VPN-Funktionen von GL.iNet-Routern zu erfahren.
 
-    Brume 3 und andere GL.iNet-Router unterstützen das OpenVPN-Protokoll, das hohe Sicherheit bietet. Folgen Sie zum Einrichten von OpenVPN diesen Anleitungen:
+=== "VPN Dashboard"
 
-    * [So richten Sie einen OpenVPN-Client ein](../../interface_guide/openvpn_client.md)
-    * [So richten Sie einen OpenVPN-Server ein](../../interface_guide/openvpn_server.md)
+    Das VPN Dashboard zeigt Details zur VPN-Verbindung an, darunter Routing-Regeln, den verbundenen Server, Datenverkehrsstatistiken, die virtuelle Client-IP und das Verbindungsprotokoll. Außerdem können Sie erweiterte Einstellungen wie VPN Kill Switch, IP-Maskierung und MTU konfigurieren. Weitere Informationen finden Sie unter [VPN Dashboard](../../interface_guide/vpn_dashboard.md).
 
-=== "WireGuard"
+=== "VPN Client Profile"
 
-    Brume 3 und andere GL.iNet-Router unterstützen das WireGuard-Protokoll, das hohe Geschwindigkeiten und eine komfortable Nutzung bietet. Folgen Sie zum Einrichten von WireGuard diesen Anleitungen:
+    Die Seite VPN Client Profile vereinfacht die Verwaltung von VPN-Client-Verbindungen. Sie können sich bei integrierten VPN-Diensten anmelden und deren Profile für die VPN-Verbindung herunterladen oder Konfigurationsdateien manuell hochladen, die Sie von der Website eines anderen VPN-Anbieters exportiert haben. Weitere Informationen finden Sie unter [VPN Client Profile](../../interface_guide/vpn_client_profile.md).
 
-    * [So richten Sie einen WireGuard-Client ein](../../interface_guide/wireguard_client.md)
-    * [So richten Sie einen WireGuard-Server ein](../../interface_guide/wireguard_server.md)
+    - Informationen zur Einrichtung Ihres Routers als OpenVPN-Client finden Sie unter [OpenVPN Client](../../interface_guide/openvpn_client.md).
+    - Informationen zur Einrichtung Ihres Routers als WireGuard-Client finden Sie unter [WireGuard Client](../../interface_guide/wireguard_client.md).
+
+=== "OpenVPN Server"
+
+    OpenVPN ist ein Open-Source-VPN-Protokoll, das mithilfe virtueller privater Netzwerktechniken sichere Site-to-Site- oder Punkt-zu-Punkt-Verbindungen herstellt. Sie können Ihren Router als OpenVPN-Server einrichten. Weitere Informationen finden Sie unter [OpenVPN Server](../../interface_guide/openvpn_server.md).
+
+=== "WireGuard Server"
+
+    WireGuard® ist ein einfaches, schnelles und modernes VPN, das aktuelle Kryptografie nutzt. Es soll schneller, einfacher, schlanker und nützlicher als IPSec sein und dessen Komplexität vermeiden. Sie können Ihren Router als WireGuard-Server einrichten. Weitere Informationen finden Sie unter [WireGuard Server](../../interface_guide/wireguard_server.md).
 
 ## Netzwerk {#network}
 
@@ -171,64 +164,43 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
 
 === "Multi-WAN"
 
-    Multi-WAN ist eine Netzwerkfunktion, mit der Sie Ihren Router gleichzeitig mit mehreren Internetverbindungen, z. B. Ethernet, Tethering und Cellular, einrichten können. Wenn Ihre aktuelle Internetverbindung ausfällt, wechselt der Router automatisch zu einer anderen Internetverbindung. So bleibt der Internetzugang reibungslos und unterbrechungsfrei.
-
-    Informationen zur Einrichtung finden Sie unter [Multi-WAN](../../interface_guide/multi-wan.md).
+    Multi-WAN ist eine Netzwerkfunktion, mit der Sie Ihren Router gleichzeitig mit mehreren Internetverbindungen, z. B. Ethernet, Tethering und Cellular, einrichten können. Wenn Ihre aktuelle Internetverbindung ausfällt, wechselt der Router automatisch zu einer anderen Internetverbindung. So bleibt der Internetzugang reibungslos und unterbrechungsfrei. Weitere Informationen finden Sie unter [Multi-WAN](../../interface_guide/multi-wan.md).
 
 === "LAN"
 
-    LAN, kurz für Local Area Network, ist ein Netzwerk, das Computer und Geräte innerhalb eines begrenzten geografischen Bereichs wie eines Hauses oder Büros verbindet. Es ermöglicht Hochgeschwindigkeits-Datenübertragung und gemeinsame Ressourcennutzung, sodass Geräte effizient miteinander kommunizieren können.
-
-    Informationen zur Einrichtung finden Sie unter [LAN](../../interface_guide/lan.md).
+    LAN, kurz für Local Area Network, ist ein Netzwerk, das Computer und Geräte innerhalb eines begrenzten geografischen Bereichs wie eines Hauses oder Büros verbindet. Es ermöglicht Hochgeschwindigkeits-Datenübertragung und gemeinsame Ressourcennutzung, sodass Geräte effizient miteinander kommunizieren können. Weitere Informationen finden Sie unter [LAN](../../interface_guide/lan.md).
 
 === "DNS"
 
-    Auf der Seite DNS können Sie benutzerdefinierte DNS-Server festlegen, den Schutz vor DNS-Rebinding-Angriffen aktivieren, die DNS-Einstellungen aller Clients überschreiben und zulassen, dass benutzerdefiniertes DNS VPN-DNS überschreibt. Sie können automatisch von vorgeschalteten Geräten bezogene DNS-Server verwenden oder benutzerdefinierte DNS-Server manuell angeben.
+    Auf der Seite DNS können Sie benutzerdefinierte DNS-Server festlegen, den Schutz vor DNS-Rebinding-Angriffen aktivieren, die DNS-Einstellungen aller Clients überschreiben und zulassen, dass benutzerdefiniertes DNS VPN-DNS überschreibt. Sie können automatisch von vorgeschalteten Geräten bezogene DNS-Server verwenden oder benutzerdefinierte DNS-Server manuell angeben. Weitere Informationen finden Sie unter [DNS](../../interface_guide/dns.md).
 
-    Informationen zur Einrichtung finden Sie unter [DNS](../../interface_guide/dns.md).
-
----
+<br>
 
 === "Ethernet Port"
 
-    Auf der Seite Ethernet Port können Sie die WAN- und LAN-Ports konfigurieren, die WAN/LAN-Schnittstelle auf Ethernet festlegen, den MAC-Modus und die MAC-Adresse für die WAN-Schnittstelle angeben sowie die ausgehandelte Portgeschwindigkeit anzeigen.
-
-    Informationen zur Verwaltung finden Sie unter [Ethernet Port](../../interface_guide/ethernet_port.md).
+    Auf der Seite Ethernet Port können Sie die WAN- und LAN-Ports konfigurieren, die WAN/LAN-Schnittstelle auf Ethernet festlegen, den MAC-Modus und die MAC-Adresse für die WAN-Schnittstelle angeben sowie die ausgehandelte Portgeschwindigkeit anzeigen. Weitere Informationen finden Sie unter [Ethernet Port](../../interface_guide/ethernet_port.md).
 
 === "IPv6"
 
-    IPv6, auch Internet Protocol Version 6, ist die neueste Version des Internetprotokolls und wurde als Nachfolger von IPv4 entwickelt. Es stellt einen deutlich größeren Adressraum bereit, sodass nahezu unbegrenzt viele eindeutige IP-Adressen verfügbar sind, was für die wachsende Zahl internetverbundener Geräte entscheidend ist.
-
-    Informationen zur Einrichtung finden Sie unter [IPv6](../../interface_guide/ipv6.md).
+    IPv6, auch Internet Protocol Version 6, ist die neueste Version des Internetprotokolls und wurde als Nachfolger von IPv4 entwickelt. Es stellt einen deutlich größeren Adressraum bereit, sodass nahezu unbegrenzt viele eindeutige IP-Adressen verfügbar sind, was für die wachsende Zahl internetverbundener Geräte entscheidend ist. Weitere Informationen finden Sie unter [IPv6](../../interface_guide/ipv6.md).
 
 === "IGMP Snooping"
 
-    IGMP Snooping ist eine Netzwerkoptimierungstechnik, die in Ethernet-Switches verwendet wird, um Multicast-Datenverkehr zu verwalten und zu steuern.
+    IGMP Snooping ist eine Netzwerkoptimierungstechnik, die in Ethernet-Switches verwendet wird, um Multicast-Datenverkehr zu verwalten und zu steuern. Weitere Informationen finden Sie unter [IGMP Snooping](../../interface_guide/igmp_snooping.md).
 
-    Informationen zur Einrichtung finden Sie unter [IGMP Snooping](../../interface_guide/igmp_snooping.md).
-
----
+<br>
 
 === "Network Mode"
 
-    Network Mode bezeichnet die Konfigurationseinstellungen, die bestimmen, wie ein Gerät eine Verbindung zu einem Netzwerk herstellt und mit anderen Geräten kommuniziert.
-
-    Informationen zur Einrichtung finden Sie unter [Network Mode](../../interface_guide/network_mode.md).
+    Network Mode bezeichnet die Konfigurationseinstellungen, die bestimmen, wie ein Gerät eine Verbindung zu einem Netzwerk herstellt und mit anderen Geräten kommuniziert. Weitere Informationen finden Sie unter [Network Mode](../../interface_guide/network_mode.md).
 
 === "Drop-in gateway"
 
-    Drop-in Gateway erweitert die Funktionen Ihres Hauptrouters um Features wie AdGuard Home, verschlüsseltes DNS und VPN-Client.
-
-    Informationen zur Einrichtung finden Sie unter diesen Links:
-
-    - [Drop-in Gateway](../../interface_guide/drop-in_gateway.md)
-    - [Drop-in Gateway einrichten](../../tutorials/how_to_set_up_drop_in_gateway.md)
+    Drop-in Gateway erweitert die Funktionen Ihres Hauptrouters um Features wie AdGuard Home, verschlüsseltes DNS und VPN-Client. Weitere Informationen finden Sie unter [Drop-in Gateway](../../interface_guide/drop-in_gateway.md).
 
 === "Netzwerkbeschleunigung"
 
-    Netzwerkbeschleunigung kann die CPU-Last reduzieren und die Weiterleitung von Datenpaketen beschleunigen.
-
-    Informationen zur Einrichtung finden Sie unter [Network Acceleration](../../interface_guide/network_acceleration.md).
+    Netzwerkbeschleunigung kann die CPU-Last reduzieren und die Weiterleitung von Datenpaketen beschleunigen. Weitere Informationen finden Sie unter [Network Acceleration](../../interface_guide/network_acceleration.md).
 
 ## Durchflusskontrolle {#flow-control}
 
@@ -238,41 +210,29 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
 
     DPI (Deep Packet Inspection) ist eine Kernfunktion des intelligenten Netzwerkmanagements. Sie überwindet die Einschränkungen herkömmlicher Router, die nur Quell- oder Zieladressen erkennen, analysiert Nutzdatenpakete eingehend und identifiziert über den Vergleich mit Signaturdatenbanken präzise die vom Benutzer aufgerufenen Anwendungen und Websites. Dadurch wird eine feinere Klassifizierung und Steuerung des Datenverkehrs möglich.
 
-    In Verbindung mit [Netify](https://www.netify.ai/){target="_blank"} verwendet die DPI-Funktion von GL.iNet ein leichtgewichtiges eingebettetes Plug-in für eine effiziente Bereitstellung. Mit der online aktualisierten Signaturdatenbank von Netify wird ein zuverlässiges Management ermöglicht, wodurch die Netzwerkkontrolle präziser und effizienter wird.
-
-    Weitere Informationen finden Sie unter [DPI Engine](../../interface_guide/dpi_engine.md).
+    In Verbindung mit [Netify](https://www.netify.ai/){target="_blank"} verwendet die DPI-Funktion von GL.iNet ein leichtgewichtiges eingebettetes Plug-in für eine effiziente Bereitstellung. Mit der online aktualisierten Signaturdatenbank von Netify wird ein zuverlässiges Management ermöglicht, wodurch die Netzwerkkontrolle präziser und effizienter wird. Weitere Informationen finden Sie unter [DPI Engine](../../interface_guide/dpi_engine.md).
 
 === "Data Statistics"
 
-    Data Statistics bietet ein intelligentes Dashboard zur Analyse des Datenverkehrs, das die Netzwerknutzung nach Anwendungen kategorisiert und visualisiert. So können Sie Echtzeit- und Verlaufsdaten besser überwachen und Ihr Netzwerk gezielter kontrollieren.
-
-    Detaillierte Anweisungen finden Sie unter [Data Statistics](../../interface_guide/data_statistics.md).
+    Data Statistics bietet ein intelligentes Dashboard zur Analyse des Datenverkehrs, das die Netzwerknutzung nach Anwendungen kategorisiert und visualisiert. So können Sie Echtzeit- und Verlaufsdaten besser überwachen und Ihr Netzwerk gezielter kontrollieren. Weitere Informationen finden Sie unter [Data Statistics](../../interface_guide/data_statistics.md).
 
 === "Content Filter"
 
-    Content Filter bietet intelligente Online-Sicherheit auf Basis DPI-gestützter Klassifizierung und blockiert automatisch schädliche oder bösartige Websites, damit Ihr Netzwerk sauber und sicher bleibt.
+    Content Filter bietet intelligente Online-Sicherheit auf Basis DPI-gestützter Klassifizierung und blockiert automatisch schädliche oder bösartige Websites, damit Ihr Netzwerk sauber und sicher bleibt. Weitere Informationen finden Sie unter [Content Filter](../../interface_guide/content_filter.md).
 
-    Detaillierte Anweisungen finden Sie unter [Content Filter](../../interface_guide/content_filter.md).
-
----
+<br>
 
 === "QoS"
 
-    QoS (Quality of Service) optimiert die Bandbreitenzuweisung, indem kritische Aktivitäten wie Videoanrufe oder Gaming bei Netzwerkauslastung priorisiert werden. Dadurch werden Latenzen reduziert und die Gesamtleistung des Netzwerks verbessert. Beachten Sie, dass dies für lokalen Client-Datenverkehr und VPN-Client-Tunnelverkehr gilt, nicht jedoch für Datenverkehr, den der Router als VPN-Server empfängt.
-
-    Detaillierte Anweisungen finden Sie unter [QoS](../../interface_guide/qos.md).
+    QoS (Quality of Service) optimiert die Bandbreitenzuweisung, indem kritische Aktivitäten wie Videoanrufe oder Gaming bei Netzwerkauslastung priorisiert werden. Dadurch werden Latenzen reduziert und die Gesamtleistung des Netzwerks verbessert. Beachten Sie, dass dies für lokalen Client-Datenverkehr und VPN-Client-Tunnelverkehr gilt, nicht jedoch für Datenverkehr, den der Router als VPN-Server empfängt. Weitere Informationen finden Sie unter [QoS](../../interface_guide/qos.md).
 
 === "SQM"
 
-    SQM (Smart Queue Management) verwaltet den Netzwerkverkehr Ihres Routers intelligent, um Latenzen und "Bufferbloat" zu minimieren und dadurch flüssigeres Gaming sowie bessere Sprachanrufe zu ermöglichen.
-
-    Detaillierte Anweisungen finden Sie unter [SQM](../../interface_guide/sqm.md).
+    SQM (Smart Queue Management) verwaltet den Netzwerkverkehr Ihres Routers intelligent, um Latenzen und "Bufferbloat" zu minimieren und dadurch flüssigeres Gaming sowie bessere Sprachanrufe zu ermöglichen. Weitere Informationen finden Sie unter [SQM](../../interface_guide/sqm.md).
 
 === "Parental Control"
 
-    Parental Control hilft Ihnen, die Onlineaktivitäten Ihrer Kinder durch flexible Zeitpläne und Inhaltsbeschränkungen zu verwalten. Sie können ungeeignete Apps und Websites mit einem Klick sperren oder bei Bedarf Domains manuell eingeben.
-
-    Informationen zur Einrichtung von Parental Control finden Sie unter [Parental Control](../../interface_guide/parental_control_v4.9.md).
+    Parental Control hilft Ihnen, die Onlineaktivitäten Ihrer Kinder durch flexible Zeitpläne und Inhaltsbeschränkungen zu verwalten. Sie können ungeeignete Apps und Websites mit einem Klick sperren oder bei Bedarf Domains manuell eingeben. Weitere Informationen finden Sie unter [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Sicherheit {#security}
 
@@ -280,15 +240,11 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
 
 === "Port Forwarding"
 
-    Portweiterleitung ermöglicht es entfernten Servern und Geräten im Internet, auf Geräte in einem privaten Netzwerk zuzugreifen.
-
-    Informationen zur Einrichtung finden Sie unter [Port Forwarding](../../interface_guide/port_forwarding.md).
+    Portweiterleitung ermöglicht es entfernten Servern und Geräten im Internet, auf Geräte in einem privaten Netzwerk zuzugreifen. Weitere Informationen finden Sie unter [Port Forwarding](../../interface_guide/port_forwarding.md).
 
 === "ACL"
 
-    Mit ACL (Access Control List) können Sie Regeln erstellen, um den Netzwerkverkehr anhand von Verbindungsprotokollen, Geräteadressen und Ports zu verwalten. Die Regeln legen fest, ob der Netzwerkzugriff zugelassen oder blockiert wird. Wenn mehrere ACL-Regeln miteinander in Konflikt stehen, wendet das System die Regel mit der höheren Priorität an.
-
-    Weitere Informationen finden Sie unter [ACL](../../interface_guide/acl.md).
+    Mit ACL (Access Control List) können Sie Regeln erstellen, um den Netzwerkverkehr anhand von Verbindungsprotokollen, Geräteadressen und Ports zu verwalten. Die Regeln legen fest, ob der Netzwerkzugriff zugelassen oder blockiert wird. Wenn mehrere ACL-Regeln miteinander in Konflikt stehen, wendet das System die Regel mit der höheren Priorität an. Weitere Informationen finden Sie unter [ACL](../../interface_guide/acl.md).
 
 === "Admin Access"
 
@@ -302,9 +258,7 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
 
 === "NAT Mode"
 
-    Auf der Seite NAT Mode können Sie die Funktionen Full Cone NAT und SIP ALG (Application Layer Gateway) aktivieren oder deaktivieren.
-
-    Informationen zur Einrichtung finden Sie unter [NAT Mode](../../interface_guide/nat_settings.md).
+    Auf der Seite NAT Mode können Sie die Funktionen Full Cone NAT und SIP ALG (Application Layer Gateway) aktivieren oder deaktivieren. Weitere Informationen finden Sie unter [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Anwendungen {#applications}
 
@@ -312,41 +266,29 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
 
 === "Plug-ins"
 
-    Ein Plug-in ist eine Softwarekomponente, die einem bestehenden Computerprogramm bestimmte Funktionen oder Erweiterungen hinzufügt und so eine Anpassung und Erweiterung seiner Möglichkeiten erlaubt.
-
-    Informationen zur Einrichtung finden Sie unter [Plug-ins](../../interface_guide/plugins.md).
+    Ein Plug-in ist eine Softwarekomponente, die einem bestehenden Computerprogramm bestimmte Funktionen oder Erweiterungen hinzufügt und so eine Anpassung und Erweiterung seiner Möglichkeiten erlaubt. Weitere Informationen finden Sie unter [Plug-ins](../../interface_guide/plugins.md).
 
 === "Dynamic DNS"
 
-    Dynamic DNS (DDNS) erkennt und aktualisiert die mit einer Domain verknüpfte IP-Adresse automatisch in Echtzeit. Dabei wird ein Domainname der dynamischen öffentlichen IP-Adresse Ihres Routers zugeordnet, sodass Sie ohne statische IP-Adresse aus der Ferne auf Ihr Netzwerk zugreifen können.
-
-    Informationen zur Einrichtung finden Sie unter [Dynamic DNS](../../interface_guide/ddns.md).
+    Dynamic DNS (DDNS) erkennt und aktualisiert die mit einer Domain verknüpfte IP-Adresse automatisch in Echtzeit. Dabei wird ein Domainname der dynamischen öffentlichen IP-Adresse Ihres Routers zugeordnet, sodass Sie ohne statische IP-Adresse aus der Ferne auf Ihr Netzwerk zugreifen können. Weitere Informationen finden Sie unter [Dynamic DNS](../../interface_guide/ddns.md).
 
 === "Network Storage"
 
-    Network Storage bezeichnet eine zentrale Datenspeicherlösung, über die mehrere Benutzer und Geräte über ein Netzwerk auf Dateien zugreifen und sie gemeinsam nutzen können.
+    Network Storage bezeichnet eine zentrale Datenspeicherlösung, über die mehrere Benutzer und Geräte über ein Netzwerk auf Dateien zugreifen und sie gemeinsam nutzen können. Weitere Informationen finden Sie unter [Network Storage](../../interface_guide/network_storage.md).
 
-    Informationen zur Einrichtung finden Sie unter [Network Storage](../../interface_guide/network_storage.md).
-
----
+<br>
 
 === "AdGuard Home"
 
-    AdGuard Home ist eine netzwerkweite Lösung zum Blockieren von Werbung und Trackern, die als DNS-Server fungiert und unerwünschte Inhalte auf allen mit dem Heimnetzwerk verbundenen Geräten filtert.
-
-    Informationen zur Einrichtung finden Sie unter [AdGuard Home](../../interface_guide/adguardhome.md).
+    AdGuard Home ist eine netzwerkweite Lösung zum Blockieren von Werbung und Trackern, die als DNS-Server fungiert und unerwünschte Inhalte auf allen mit dem Heimnetzwerk verbundenen Geräten filtert. Weitere Informationen finden Sie unter [AdGuard Home](../../interface_guide/adguardhome.md).
 
 === "Tailscale"
 
-    Tailscale ist ein VPN-Dienst, mit dem Sie von überall auf Ihre Geräte und Anwendungen zugreifen können.
-
-    Informationen zur Einrichtung finden Sie unter [Tailscale](../../interface_guide/tailscale.md).
+    Tailscale ist ein VPN-Dienst, mit dem Sie von überall auf Ihre Geräte und Anwendungen zugreifen können. Weitere Informationen finden Sie unter [Tailscale](../../interface_guide/tailscale.md).
 
 === "ZeroTier"
 
-    ZeroTier ist eine softwaredefinierte Netzwerklösung, mit der Benutzer sichere, virtuelle Netzwerke über das Internet erstellen können, sodass Geräte so verbunden werden, als befänden sie sich im selben lokalen Netzwerk.
-
-    Informationen zur Einrichtung finden Sie unter [ZeroTier](../../interface_guide/zerotier.md).
+    ZeroTier ist eine softwaredefinierte Netzwerklösung, mit der Benutzer sichere, virtuelle Netzwerke über das Internet erstellen können, sodass Geräte so verbunden werden, als befänden sie sich im selben lokalen Netzwerk. Weitere Informationen finden Sie unter [ZeroTier](../../interface_guide/zerotier.md).
 
 === "Tor"
 
@@ -369,9 +311,7 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     * Device Info: Rufen Sie detaillierte Systeminformationen zu Ihrem Router ab, darunter Laufzeit, Hostname, Modell, Architektur, OpenWrt-Version, Kernel-Version, Geräte-ID, Geräte-MAC und Seriennummer.
     * External Storage: Prüfen Sie den Status externer Speichergeräte, die mit dem Router verbunden sind, z. B. USB-Laufwerke oder TF-Karten.
 
-    Diese Funktionen bieten wichtige Einblicke und Steuerungsmöglichkeiten, damit Sie den Betrieb Ihres Routers effektiv verwalten und überwachen können.
-
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Overview](../../interface_guide/system_overview.md).
+    Diese Funktionen bieten wichtige Einblicke und Steuerungsmöglichkeiten, damit Sie den Betrieb Ihres Routers effektiv verwalten und überwachen können. Weitere Informationen finden Sie unter [Overview](../../interface_guide/system_overview.md).
 
 === "Admin Password"
 
@@ -392,9 +332,7 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     * Firmware Online Upgrade: Prüft automatisch auf dem Server des Herstellers, ob die neueste Firmware-Version verfügbar ist. Wenn eine neuere Version online verfügbar ist, können Sie sie installieren.
     * Firmware Local Upgrade: Lädt eine Firmware-Datei manuell von Ihrem Computer hoch, damit Sie Version und Zeitpunkt des Upgrades selbst steuern können.
 
-    Mit diesen Optionen halten Sie Ihren Router mit den neuesten Verbesserungen und Fehlerbehebungen auf dem aktuellen Stand.
-
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Upgrade](../../interface_guide/upgrade.md).
+    Mit diesen Optionen halten Sie Ihren Router mit den neuesten Verbesserungen und Fehlerbehebungen auf dem aktuellen Stand. Weitere Informationen finden Sie unter [Upgrade](../../interface_guide/upgrade.md).
 
 === "Scheduled Tasks"
 
@@ -403,23 +341,17 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     * LED Display Schedule: Legen Sie einen Zeitplan fest, um die LED-Leuchten des Routers automatisch ein- oder auszuschalten und so zu bestimmten Zeiten die Lichtbelastung zu reduzieren.
     * Schedule Reboot: Konfigurieren Sie den Router so, dass er in festgelegten Intervallen automatisch neu startet, um optimale Leistung und Stabilität zu erhalten.
 
-    Diese Zeitplanoptionen geben Ihnen mehr Kontrolle über den Betrieb Ihres Routers und helfen dabei, ihn an Ihre Anforderungen und Vorlieben anzupassen.
+    Diese Zeitplanoptionen geben Ihnen mehr Kontrolle über den Betrieb Ihres Routers und helfen dabei, ihn an Ihre Anforderungen und Vorlieben anzupassen. Weitere Informationen finden Sie unter [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
 
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
-
----
+<br>
 
 === "Time Zone"
 
-    Auf der Seite Time Zone können Sie die korrekte Zeitzone für Ihren Router festlegen, damit alle geplanten Aufgaben, Protokolle und Systemereignisse mit Ihrer lokalen Zeit korrekt zeitgestempelt werden. Diese Einstellung ist entscheidend für präzise Aufzeichnungen und die ordnungsgemäße Ausführung zeitbasierter Konfigurationen.
-
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Time Zone](../../interface_guide/time_zone.md).
+    Auf der Seite Time Zone können Sie die korrekte Zeitzone für Ihren Router festlegen, damit alle geplanten Aufgaben, Protokolle und Systemereignisse mit Ihrer lokalen Zeit korrekt zeitgestempelt werden. Diese Einstellung ist entscheidend für präzise Aufzeichnungen und die ordnungsgemäße Ausführung zeitbasierter Konfigurationen. Weitere Informationen finden Sie unter [Time Zone](../../interface_guide/time_zone.md).
 
 === "Reset Firmware"
 
-    Die Seite Reset Firmware ermöglicht es Ihnen, die aktuell installierte Firmware-Version Ihres Routers auf die Standardeinstellungen zurückzusetzen, wobei alle benutzerdefinierten Konfigurationen gelöscht werden. Dadurch wird der Router auf die Standardeinstellungen der derzeit installierten Firmware-Version zurückgesetzt. Dies kann bei der Fehlerbehebung hartnäckiger Probleme hilfreich sein oder wenn Sie mit der Standardkonfiguration der aktuellen Firmware neu beginnen möchten.
-
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Reset Firmware](../../interface_guide/reset_firmware.md).
+    Die Seite Reset Firmware ermöglicht es Ihnen, die aktuell installierte Firmware-Version Ihres Routers auf die Standardeinstellungen zurückzusetzen, wobei alle benutzerdefinierten Konfigurationen gelöscht werden. Dadurch wird der Router auf die Standardeinstellungen der derzeit installierten Firmware-Version zurückgesetzt. Dies kann bei der Fehlerbehebung hartnäckiger Probleme hilfreich sein oder wenn Sie mit der Standardkonfiguration der aktuellen Firmware neu beginnen möchten. Weitere Informationen finden Sie unter [Reset Firmware](../../interface_guide/reset_firmware.md).
 
 === "Log"
 
@@ -431,12 +363,8 @@ Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten
     * Cloud Log: Protokolle von Interaktionen und Aktivitäten im Zusammenhang mit den in den Router integrierten GoodCloud-Diensten.
     * Nginx Log: Protokolle des Nginx-Webservers, sofern er vom Router verwendet wird, mit Details zum Webverkehr und Serverbetrieb.
 
-    Zusätzlich verfügt die Seite über eine Schaltfläche Export Log, mit der Sie alle gesammelten Protokolle zur Analyse durch den technischen Support exportieren können. Diese Funktion ist besonders wertvoll bei der Diagnose komplexer Probleme und beim Einholen professioneller Unterstützung.
-
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Log](../../interface_guide/log.md).
+    Zusätzlich verfügt die Seite über eine Schaltfläche Export Log, mit der Sie alle gesammelten Protokolle zur Analyse durch den technischen Support exportieren können. Diese Funktion ist besonders wertvoll bei der Diagnose komplexer Probleme und beim Einholen professioneller Unterstützung. Weitere Informationen finden Sie unter [Log](../../interface_guide/log.md).
 
 === "Advanced Settings"
 
-    Die Seite Advanced Settings bietet Zugriff auf erweiterte Konfigurationsoptionen über die OpenWrt-LuCI-Oberfläche, sodass erfahrene Benutzer die Einstellungen und Funktionen ihres Routers über die grundlegenden Oberflächenoptionen hinaus fein abstimmen können. Dazu gehören detaillierte Netzwerkkonfigurationen, Firewall-Einstellungen und weitere erweiterte Systemanpassungen.
-
-    Detaillierte Anweisungen und weitere Informationen finden Sie unter [Advanced Settings](../../interface_guide/advanced_settings.md).
+    Die Seite Advanced Settings bietet Zugriff auf erweiterte Konfigurationsoptionen über die OpenWrt-LuCI-Oberfläche, sodass erfahrene Benutzer die Einstellungen und Funktionen ihres Routers über die grundlegenden Oberflächenoptionen hinaus fein abstimmen können. Dazu gehören detaillierte Netzwerkkonfigurationen, Firewall-Einstellungen und weitere erweiterte Systemanpassungen. Weitere Informationen finden Sie unter [Advanced Settings](../../interface_guide/advanced_settings.md).

@@ -16,10 +16,9 @@ GL-S200은 BLE 프로토콜을 지원하는 소형 Thread 게이트웨이로, �
 - GL-S200 1개
 - 이더넷 케이블 1개
 - 감사 카드 1개
-- 보증서 1개
 - 전원 어댑터 1개(선택한 플러그 유형)
 
-![gl-s200 개봉](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-s200/first_time_setup/s200_unboxing.jpg){class="glboxshadow"}
+![gl-s200 개봉](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-s200/first_time_setup/s200_unboxing.png){class="glboxshadow"}
 
 GL-S200의 [개봉 동영상](../../video_library/unboxing_first_set_up.md#gl-s200)을 확인하세요.
 

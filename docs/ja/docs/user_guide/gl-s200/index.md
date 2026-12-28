@@ -16,10 +16,9 @@ GL-S200 は、BLE プロトコルに対応した小型の Thread ゲートウェ
 - 1 x GL-S200
 - 1 x イーサネットケーブル
 - 1 x サンキューカード
-- 1 x 保証書
 - 1 x 電源アダプター（選択したプラグタイプ）
 
-![gl-s200 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-s200/first_time_setup/s200_unboxing.jpg){class="glboxshadow"}
+![gl-s200 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-s200/first_time_setup/s200_unboxing.png){class="glboxshadow"}
 
 GL-S200 の[開封動画](../../video_library/unboxing_first_set_up.md#gl-s200)もご覧ください。
 

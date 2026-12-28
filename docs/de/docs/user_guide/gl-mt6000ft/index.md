@@ -142,41 +142,31 @@ Die folgenden Abschnitte beschreiben die einzelnen Menüs in der linken Navigati
 
 Öffnen Sie auf der linken Seite des Web-Admin-Panels **INTERNET**.
 
-Diese Seite zeigt den Status der Internetverbindung Ihres Routers, den Wi-Fi-Status und die Anzahl der verbundenen Geräte an. Außerdem können Sie je nach Routermodell bis zu vier Internetzugangsmethoden konfigurieren: Ethernet, Repeater, Tethering und Cellular. Der Setup Wizard führt Sie durch die Einrichtung des Internetzugangs.
-
-Informationen zur Einrichtung finden Sie unter [Internet](../../interface_guide/internet.md).
+Diese Seite zeigt den Status der Internetverbindung Ihres Routers, den Wi-Fi-Status und die Anzahl der verbundenen Geräte an. Außerdem können Sie je nach Routermodell bis zu vier Internetzugangsmethoden konfigurieren: Ethernet, Repeater, Tethering und Cellular. Der Setup Wizard führt Sie durch die Einrichtung des Internetzugangs. Weitere Informationen finden Sie unter [Internet](../../interface_guide/internet.md).
 
 ## DNS {#dns}
 
 Öffnen Sie auf der linken Seite des Web-Admin-Panels **DNS**.
 
-Die DNS-Einstellungen Ihres Routers steuern, wie Domainnamen in IP-Adressen übersetzt werden. Auf dieser Seite können Sie die automatisch von vorgeschalteten Geräten bezogenen DNS-Server verwenden oder eigene festlegen. Außerdem können Sie DNS-Optionen konfigurieren und statische Hostregeln bearbeiten.
-
-Informationen zur Einrichtung finden Sie unter [DNS](../../interface_guide/dns_v4.11.md).
+Die DNS-Einstellungen Ihres Routers steuern, wie Domainnamen in IP-Adressen übersetzt werden. Auf dieser Seite können Sie die automatisch von vorgeschalteten Geräten bezogenen DNS-Server verwenden oder eigene festlegen. Außerdem können Sie DNS-Optionen konfigurieren und statische Hostregeln bearbeiten. Weitere Informationen finden Sie unter [DNS](../../interface_guide/dns_v4.11.md).
 
 ## WLAN {#wireless}
 
 Öffnen Sie auf der linken Seite des Web-Admin-Panels **WIRELESS**.
 
-Auf der Seite „Wireless“ können Sie die Wi-Fi-Netzwerke von Fortify konfigurieren, einschließlich Hauptnetzwerk, Gastnetzwerk und IoT-Netzwerk. Jedes Netzwerk unterstützt sowohl das 2,4-GHz- als auch das 5-GHz-Band.
-
-Informationen zum Einrichten von Wireless finden Sie unter [Wireless](../../interface_guide/wireless.md).
+Auf der Seite „Wireless“ können Sie die Wi-Fi-Netzwerke von Fortify konfigurieren, einschließlich Hauptnetzwerk, Gastnetzwerk und IoT-Netzwerk. Jedes Netzwerk unterstützt sowohl das 2,4-GHz- als auch das 5-GHz-Band. Weitere Informationen finden Sie unter [Wireless](../../interface_guide/wireless.md).
 
 ## Mesh {#mesh}
 
 Öffnen Sie auf der linken Seite des Web-Admin-Panels **MESH**.
 
-Mesh basiert auf dem Standard Wi-Fi EasyMesh™ und erweitert die Wi-Fi-Abdeckung im gesamten Zuhause mit nahtlosem Roaming. Wenn Sie mehrere GL.iNet-Router haben, richten Sie einen als Hauptrouter und die übrigen als Mesh-Knoten ein, um nahtloses Wi-Fi-Roaming in Ihrem Zuhause zu ermöglichen.
-
-Weitere Informationen finden Sie unter [Mesh](../../interface_guide/mesh.md).
+Mesh basiert auf dem Standard Wi-Fi EasyMesh™ und erweitert die Wi-Fi-Abdeckung im gesamten Zuhause mit nahtlosem Roaming. Wenn Sie mehrere GL.iNet-Router haben, richten Sie einen als Hauptrouter und die übrigen als Mesh-Knoten ein, um nahtloses Wi-Fi-Roaming in Ihrem Zuhause zu ermöglichen. Weitere Informationen finden Sie unter [Mesh](../../interface_guide/mesh.md).
 
 ## Clients {#clients}
 
 Öffnen Sie auf der linken Seite des Web-Admin-Panels **CLIENTS**.
 
-Auf der Seite „Clients“ werden Informationen zu verbundenen Geräten angezeigt, darunter Gerätename, Verbindungstyp, IP- und MAC-Adressen, Download- und Upload-Geschwindigkeiten sowie Datenverkehr. Außerdem besteht die Möglichkeit, bestimmte Clients mit einem Klick zu blockieren oder andere Aktionen auszuführen.
-
-Weitere Informationen finden Sie unter [Clients](../../interface_guide/clients.md).
+Auf der Seite „Clients“ werden Informationen zu verbundenen Geräten angezeigt, darunter Gerätename, Verbindungstyp, IP- und MAC-Adressen, Download- und Upload-Geschwindigkeiten sowie Datenverkehr. Außerdem besteht die Möglichkeit, bestimmte Clients mit einem Klick zu blockieren oder andere Aktionen auszuführen. Weitere Informationen finden Sie unter [Clients](../../interface_guide/clients.md).
 
 ## Cloud-Dienste {#cloud-services}
 
@@ -184,23 +174,15 @@ Weitere Informationen finden Sie unter [Clients](../../interface_guide/clients.m
 
 === "GL.iNet Account"
 
-    Mit GL.iNet Account können Sie Ihre Geräte und Cloud-Dienste verbinden und verwalten. Sie können nahtlos auf GoodCloud und die glinet App zugreifen und Ihr Netzwerk dadurch sicher und komfortabel jederzeit und von überall verwalten.
-
-    Informationen zur Einrichtung finden Sie unter [GL.iNet Account](../../interface_guide/glinet_account.md).
+    Mit GL.iNet Account können Sie Ihre Geräte und Cloud-Dienste verbinden und verwalten. Sie können nahtlos auf GoodCloud und die glinet App zugreifen und Ihr Netzwerk dadurch sicher und komfortabel jederzeit und von überall verwalten. Weitere Informationen finden Sie unter [GL.iNet Account](../../interface_guide/glinet_account.md).
 
 === "GoodCloud"
 
-    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} bietet eine einfache Möglichkeit, aus der Ferne auf GL.iNet-Router zuzugreifen und diese zu verwalten.
-
-    Weitere Informationen finden Sie unter [GoodCloud](../../interface_guide/cloud.md).
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} bietet eine einfache Möglichkeit, aus der Ferne auf GL.iNet-Router zuzugreifen und diese zu verwalten. Weitere Informationen finden Sie unter [GoodCloud](../../interface_guide/cloud.md).
 
 === "GoodPAS"
 
-    GoodPAS ist eine erweiterte Netzwerkfunktion für nahtlosen Fernzugriff und Geräteverwaltung. Die in GL.iNet-Routern integrierte GoodPAS-Funktion nutzt das AmneziaWG-Protokoll mit integrierter Datenverkehrsverschleierung für sichere und stabile Verbindungen.
-
-    GoodPAS stellt sichere Verbindungen zwischen einem Main Node und einem oder mehreren Client Nodes her. Fortify kann dabei als Main Node in Ihrem Heimnetzwerk dienen. Verbundene Client Nodes können aus der Ferne auf Ihr Heimnetzwerk zugreifen und Internetdatenverkehr darüber leiten.
-
-    Informationen zur Einrichtung finden Sie unter [GoodPAS](../../interface_guide/goodpas_4.11.md).
+    GoodPAS ist eine Netzwerkfunktion für nahtlosen Fernzugriff und Geräteverwaltung. Es verwendet das AmneziaWG-Protokoll mit Datenverkehrsverschleierung, damit VPN-Verbindungen weniger leicht erkannt und abgefangen werden. Mit GoodPAS können Sie sichere Verbindungen zwischen einem Main Node und einem oder mehreren Client Nodes herstellen. Fortify kann als Main Node in Ihrem Heimnetzwerk dienen. Verbundene Client Nodes können per Fernzugriff auf Ihr Heimnetzwerk zugreifen und ihren Internetverkehr darüber routen. Weitere Informationen finden Sie unter [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
 ## VPN {#vpn}
 
@@ -222,53 +204,37 @@ Informationen zum Einrichten eines WireGuard-Servers finden Sie unter [WireGuard
 
 === "Multi-WAN"
 
-    Multi-WAN ist eine Netzwerkfunktion, mit der Sie Ihren Router mit mehreren Internetverbindungen (z. B. Mobilfunk, Repeater und Ethernet) gleichzeitig einrichten können. Sollte Ihre aktuelle Internetverbindung ausfallen, schaltet der Router automatisch auf eine andere Internetverbindung um. Dies gewährleistet einen reibungslosen und unterbrechungsfreien Internetzugang.
-
-    Weitere Informationen finden Sie unter [Multi-WAN](../../interface_guide/multi-wan.md).
+    Multi-WAN ist eine Netzwerkfunktion, mit der Sie Ihren Router mit mehreren Internetverbindungen (z. B. Mobilfunk, Repeater und Ethernet) gleichzeitig einrichten können. Sollte Ihre aktuelle Internetverbindung ausfallen, schaltet der Router automatisch auf eine andere Internetverbindung um. Dies gewährleistet einen reibungslosen und unterbrechungsfreien Internetzugang. Weitere Informationen finden Sie unter [Multi-WAN](../../interface_guide/multi-wan.md).
 
 === "LAN"
 
-    Die Seite LAN ermöglicht die zentrale Konfiguration und Verwaltung von Main Network, Guest Network, IoT Network und benutzerdefinierten VLAN-Netzwerken. Sie können mehrere Subnetze erstellen und verwalten, um verschiedene Gerätetypen oder Datenverkehr voneinander zu trennen.
-
-    Weitere Informationen finden Sie unter [LAN](../../interface_guide/lan_4.11.md).
+    Die Seite LAN ermöglicht die zentrale Konfiguration und Verwaltung von Main Network, Guest Network, IoT Network und benutzerdefinierten VLAN-Netzwerken. Sie können mehrere Subnetze erstellen und verwalten, um verschiedene Gerätetypen oder Datenverkehr voneinander zu trennen. Weitere Informationen finden Sie unter [LAN](../../interface_guide/lan_4.11.md).
 
 === "Ethernet Port"
 
-    Auf der Seite Ethernet Port können Sie den Verbindungsstatus jedes Ports anzeigen, die Rollen der Ethernet-Ports (WAN/LAN) verwalten und Details wie MAC-Adresse und ausgehandelte Geschwindigkeit anzeigen. Außerdem können Sie physische Ports beliebigen von Ihnen erstellten Subnetzen zuweisen.
-
-    Weitere Informationen finden Sie unter [Ethernet-Port](../../interface_guide/ethernet_port_v4.10.md).
+    Auf der Seite Ethernet Port können Sie den Verbindungsstatus jedes Ports anzeigen, die Rollen der Ethernet-Ports (WAN/LAN) verwalten und Details wie MAC-Adresse und ausgehandelte Geschwindigkeit anzeigen. Außerdem können Sie physische Ports beliebigen von Ihnen erstellten Subnetzen zuweisen. Weitere Informationen finden Sie unter [Ethernet-Port](../../interface_guide/ethernet_port_v4.10.md).
 
 === "IPv6"
 
-    IPv6 oder Internet Protocol Version 6 ist die neueste Version des Internetprotokolls, die IPv4 ersetzen soll. Es bietet einen wesentlich größeren Adressraum und ermöglicht eine praktisch unbegrenzte Anzahl eindeutiger IP-Adressen, was für die Unterbringung der wachsenden Anzahl an mit dem Internet verbundenen Geräten unerlässlich ist.
-
-    Weitere Informationen finden Sie unter [IPV6](../../interface_guide/ipv6.md).
+    IPv6 oder Internet Protocol Version 6 ist die neueste Version des Internetprotokolls, die IPv4 ersetzen soll. Es bietet einen wesentlich größeren Adressraum und ermöglicht eine praktisch unbegrenzte Anzahl eindeutiger IP-Adressen, was für die Unterbringung der wachsenden Anzahl an mit dem Internet verbundenen Geräten unerlässlich ist. Weitere Informationen finden Sie unter [IPV6](../../interface_guide/ipv6.md).
 
 <br>
 
 === "IGMP Snooping"
 
-    IGMP-Snooping ist eine Netzwerkoptimierungstechnik, die in Ethernet-Switches zur Verwaltung und Steuerung des Multicast-Verkehrs eingesetzt wird.
-
-    Weitere Informationen finden Sie unter [IGMP Snooping](../../interface_guide/igmp_snooping.md).
+    IGMP-Snooping ist eine Netzwerkoptimierungstechnik, die in Ethernet-Switches zur Verwaltung und Steuerung des Multicast-Verkehrs eingesetzt wird. Weitere Informationen finden Sie unter [IGMP Snooping](../../interface_guide/igmp_snooping.md).
 
 === "Network Mode"
 
-    Der Netzwerkmodus bezieht sich auf die Konfigurationseinstellungen, die bestimmen, wie ein Gerät eine Verbindung zu einem Netzwerk herstellt und mit anderen Geräten kommuniziert.
-
-    Informationen zum Einrichten des Netzwerkmodus finden Sie unter [Netzwerkmodus](../../interface_guide/network_mode.md).
+    Der Netzwerkmodus bezieht sich auf die Konfigurationseinstellungen, die bestimmen, wie ein Gerät eine Verbindung zu einem Netzwerk herstellt und mit anderen Geräten kommuniziert. Weitere Informationen finden Sie unter [Netzwerkmodus](../../interface_guide/network_mode.md).
 
 === "Drop-in Gateway"
 
-    Drop-in Gateway erweitert die Funktionalität Ihres Hauptrouters um Funktionen, die dieser möglicherweise nicht hat, einschließlich AdGuard Home, verschlüsseltes DNS und VPN.
-
-    Informationen zum Einrichten eines Drop-In-Gateways finden Sie unter [So richten Sie ein Drop-In-Gateway ein](../../tutorials/how_to_set_up_drop_in_gateway.md).
+    Drop-in Gateway erweitert die Funktionalität Ihres Hauptrouters um Funktionen, die dieser möglicherweise nicht hat, einschließlich AdGuard Home, verschlüsseltes DNS und VPN. Weitere Informationen finden Sie unter [Drop-in Gateway](../../interface_guide/drop-in_gateway.md).
 
 === "Network Acceleration"
 
-    Die Netzwerkbeschleunigung kann die CPU-Last reduzieren und die Weiterleitung von Verkehrspaketen beschleunigen.
-
-    Informationen zum Einrichten der Netzwerkbeschleunigung finden Sie unter [Netzwerkbeschleunigung](../../interface_guide/network_acceleration.md).
+    Die Netzwerkbeschleunigung kann die CPU-Last reduzieren und die Weiterleitung von Verkehrspaketen beschleunigen. Weitere Informationen finden Sie unter [Netzwerkbeschleunigung](../../interface_guide/network_acceleration.md).
 
 ## Durchflusskontrolle {#flow-control}
 
@@ -276,41 +242,29 @@ Informationen zum Einrichten eines WireGuard-Servers finden Sie unter [WireGuard
 
 === "Network Quality"
 
-    Das Dashboard Network Quality überwacht die Qualität Ihrer Internetverbindung in Echtzeit. Es bewertet Reaktionsfähigkeit, Latenz und DNS-Leistung und erkennt Verbindungsabbrüche und Paketverluste. Diese Messwerte helfen Ihnen, Netzwerkinstabilitäten und Verbindungsprobleme zu erkennen, die reine Bandbreitentests möglicherweise nicht aufzeigen.
-
-    Weitere Informationen finden Sie unter [Network Quality](../../interface_guide/network_quality.md).
+    Das Dashboard Network Quality überwacht die Qualität Ihrer Internetverbindung in Echtzeit. Es bewertet Reaktionsfähigkeit, Latenz und DNS-Leistung und erkennt Verbindungsabbrüche und Paketverluste. Diese Messwerte helfen Ihnen, Netzwerkinstabilitäten und Verbindungsprobleme zu erkennen, die reine Bandbreitentests möglicherweise nicht aufzeigen. Weitere Informationen finden Sie unter [Network Quality](../../interface_guide/network_quality.md).
 
 === "Data Statistics"
 
-    Data Statistics bietet ein intelligentes Traffic-Insight-Dashboard, das die Netzwerknutzung nach Anwendungen kategorisiert und visualisiert und Ihnen so hilft, Echtzeit- und historischen Datenverkehr zu überwachen, um eine bessere Netzwerkerkennung und -kontrolle zu erreichen.
-
-    Weitere Informationen finden Sie unter [Datenstatistik](../../interface_guide/data_statistics.md).
+    Data Statistics bietet ein intelligentes Traffic-Insight-Dashboard, das die Netzwerknutzung nach Anwendungen kategorisiert und visualisiert und Ihnen so hilft, Echtzeit- und historischen Datenverkehr zu überwachen, um eine bessere Netzwerkerkennung und -kontrolle zu erreichen. Weitere Informationen finden Sie unter [Datenstatistik](../../interface_guide/data_statistics.md).
 
 === "Content Filter"
 
-    Content Filter bietet intelligente Online-Sicherheit durch DPI-basierte Klassifizierung und blockiert automatisch schädliche oder bösartige Websites, um Ihr Netzwerk sauber und sicher zu halten.
-
-    Weitere Informationen finden Sie unter [Inhaltsfilter](../../interface_guide/content_filter.md).
+    Content Filter bietet intelligente Online-Sicherheit durch DPI-basierte Klassifizierung und blockiert automatisch schädliche oder bösartige Websites, um Ihr Netzwerk sauber und sicher zu halten. Weitere Informationen finden Sie unter [Inhaltsfilter](../../interface_guide/content_filter.md).
 
 <br>
 
 === "QoS"
 
-    QoS (Quality of Service) optimiert die Bandbreitenzuweisung durch Priorisierung kritischer Aktivitäten (z. B. Videoanrufe, Spiele) bei Netzwerküberlastung, reduziert die Latenz und verbessert die Gesamtleistung des Netzwerks. Beachten Sie, dass dies für den lokalen Client-Verkehr und den VPN-Client-Tunnel-Verkehr gilt, nicht jedoch für den empfangenen Verkehr, wenn der Router als VPN-Server fungiert.
-
-    Weitere Informationen finden Sie unter [QoS](../../interface_guide/qos.md).
+    QoS (Quality of Service) optimiert die Bandbreitenzuweisung durch Priorisierung kritischer Aktivitäten (z. B. Videoanrufe, Spiele) bei Netzwerküberlastung, reduziert die Latenz und verbessert die Gesamtleistung des Netzwerks. Beachten Sie, dass dies für den lokalen Client-Verkehr und den VPN-Client-Tunnel-Verkehr gilt, nicht jedoch für den empfangenen Verkehr, wenn der Router als VPN-Server fungiert. Weitere Informationen finden Sie unter [QoS](../../interface_guide/qos.md).
 
 === "SQM"
 
-    SQM (Smart Queue Management) verwaltet den Netzwerkverkehr Ihres Routers auf intelligente Weise, um Latenz und „Bufferbloat“ zu minimieren und so für reibungslosere Spiele und Sprachanrufe zu sorgen.
-
-    Weitere Informationen finden Sie unter [SQM](../../interface_guide/sqm.md).
+    SQM (Smart Queue Management) verwaltet den Netzwerkverkehr Ihres Routers auf intelligente Weise, um Latenz und „Bufferbloat“ zu minimieren und so für reibungslosere Spiele und Sprachanrufe zu sorgen. Weitere Informationen finden Sie unter [SQM](../../interface_guide/sqm.md).
 
 === "Parental Control"
 
-    Parental Control hilft Ihnen, die Onlineaktivitäten Ihrer Kinder durch flexible Zeitpläne und Inhaltsbeschränkungen zu verwalten. Sie können ungeeignete Apps und Websites mit einem Klick sperren oder bei Bedarf Domains manuell eingeben.
-
-    Weitere Informationen finden Sie unter [Kindersicherung](../../interface_guide/parental_control_v4.9.md).
+    Parental Control hilft Ihnen, die Onlineaktivitäten Ihrer Kinder durch flexible Zeitpläne und Inhaltsbeschränkungen zu verwalten. Sie können ungeeignete Apps und Websites mit einem Klick sperren oder bei Bedarf Domains manuell eingeben. Weitere Informationen finden Sie unter [Kindersicherung](../../interface_guide/parental_control_v4.9.md).
 
 ## Sicherheit {#security}
 
@@ -318,29 +272,21 @@ Informationen zum Einrichten eines WireGuard-Servers finden Sie unter [WireGuard
 
 === "Security Scan"
 
-    Security Scan führt eine Sicherheitsprüfung Ihres Routers durch. Die Funktion bewertet die Sicherheitseinstellungen Ihres Routers und erstellt eine Sicherheitsbewertung sowie Risikowarnungen und Optimierungsvorschläge. Anhand der Prüfergebnisse können Sie Ihre Konfiguration anpassen, um die Sicherheit des Routers zu verbessern.
-
-    Weitere Informationen finden Sie unter [Security Scan](../../interface_guide/security_scan.md).
+    Security Scan führt eine Sicherheitsprüfung Ihres Routers durch. Die Funktion bewertet die Sicherheitseinstellungen Ihres Routers und erstellt eine Sicherheitsbewertung sowie Risikowarnungen und Optimierungsvorschläge. Anhand der Prüfergebnisse können Sie Ihre Konfiguration anpassen, um die Sicherheit des Routers zu verbessern. Weitere Informationen finden Sie unter [Security Scan](../../interface_guide/security_scan.md).
 
 === "ACL"
 
-    Mit ACL, kurz für Access Control List, können Sie Regeln erstellen, um den Netzwerkverkehr basierend auf Verbindungsprotokollen, Geräteadressen und Ports zu verwalten. Es steuert, ob der Netzwerkzugriff zugelassen oder blockiert wird. Bei Konflikten zwischen mehreren ACL-Regeln wendet das System die Regel mit der höheren Priorität an.
-
-    Weitere Informationen finden Sie unter [ACL](../../interface_guide/acl.md).
+    Mit ACL, kurz für Access Control List, können Sie Regeln erstellen, um den Netzwerkverkehr basierend auf Verbindungsprotokollen, Geräteadressen und Ports zu verwalten. Es steuert, ob der Netzwerkzugriff zugelassen oder blockiert wird. Bei Konflikten zwischen mehreren ACL-Regeln wendet das System die Regel mit der höheren Priorität an. Weitere Informationen finden Sie unter [ACL](../../interface_guide/acl.md).
 
 === "Port forwarding"
 
-    Durch die Portweiterleitung können entfernte Server und Geräte im Internet auf Geräte in einem privaten Netzwerk zugreifen.
+    Durch die Portweiterleitung können entfernte Server und Geräte im Internet auf Geräte in einem privaten Netzwerk zugreifen. Weitere Informationen finden Sie unter [Portweiterleitung](../../interface_guide/port_forwarding.md).
 
-    Weitere Informationen finden Sie unter [Portweiterleitung](../../interface_guide/port_forwarding.md).
-
----
+<br>
 
 === "UPnP"
 
-    UPnP (Universal Plug and Play) ermöglicht kompatiblen LAN-Geräten und Anwendungen, automatisch Portzuordnungen auf GL.iNet-Routern anzufordern. Diese Zuordnungen leiten eingehenden WAN-Datenverkehr an bestimmte LAN-IP-Adressen und Ports weiter. So können externe Clients ohne manuell konfigurierte Portweiterleitungsregeln auf lokale Dienste zugreifen.
-
-    Weitere Informationen finden Sie unter [UPnP](../../interface_guide/upnp.md).
+    UPnP (Universal Plug and Play) ermöglicht kompatiblen LAN-Geräten und Anwendungen, automatisch Portzuordnungen auf GL.iNet-Routern anzufordern. Diese Zuordnungen leiten eingehenden WAN-Datenverkehr an bestimmte LAN-IP-Adressen und Ports weiter. So können externe Clients ohne manuell konfigurierte Portweiterleitungsregeln auf lokale Dienste zugreifen. Weitere Informationen finden Sie unter [UPnP](../../interface_guide/upnp.md).
 
 === "Admin Access"
 
@@ -354,9 +300,7 @@ Informationen zum Einrichten eines WireGuard-Servers finden Sie unter [WireGuard
 
 === "NAT Mode"
 
-    Auf der Seite „NAT-Modus“ können Sie die Funktionen „Full Cone NAT“ und „SIP ALG“ (Application Layer Gateway) aktivieren oder deaktivieren.
-
-    Weitere Informationen finden Sie unter [NAT-Modus](../../interface_guide/nat_settings.md).
+    Auf der Seite „NAT-Modus“ können Sie die Funktionen „Full Cone NAT“ und „SIP ALG“ (Application Layer Gateway) aktivieren oder deaktivieren. Weitere Informationen finden Sie unter [NAT-Modus](../../interface_guide/nat_settings.md).
 
 ## Anwendungen {#applications}
 
@@ -364,35 +308,25 @@ Informationen zum Einrichten eines WireGuard-Servers finden Sie unter [WireGuard
 
 === "Plug-ins"
 
-    Ein Plug-in ist eine Softwarekomponente, die einem vorhandenen Computerprogramm bestimmte Features oder Funktionalitäten hinzufügt und so eine individuelle Anpassung und Erweiterung seiner Fähigkeiten ermöglicht.
-
-    Weitere Informationen finden Sie unter [Plug-ins](../../interface_guide/plugins.md).
+    Ein Plug-in ist eine Softwarekomponente, die einem vorhandenen Computerprogramm bestimmte Features oder Funktionalitäten hinzufügt und so eine individuelle Anpassung und Erweiterung seiner Fähigkeiten ermöglicht. Weitere Informationen finden Sie unter [Plug-ins](../../interface_guide/plugins.md).
 
 === "Dynamic DNS"
 
-    Dynamisches DNS (DDNS) erkennt und aktualisiert automatisch die einer Domäne zugeordnete IP-Adresse in Echtzeit. Dabei wird ein Domainname der dynamischen öffentlichen IP-Adresse Ihres Routers zugeordnet, sodass Sie ohne statische IP-Adresse aus der Ferne auf Ihr Netzwerk zugreifen können.
-
-    Weitere Informationen finden Sie unter [Dynamic DNS](../../interface_guide/ddns.md).
+    Dynamisches DNS (DDNS) erkennt und aktualisiert automatisch die einer Domäne zugeordnete IP-Adresse in Echtzeit. Dabei wird ein Domainname der dynamischen öffentlichen IP-Adresse Ihres Routers zugeordnet, sodass Sie ohne statische IP-Adresse aus der Ferne auf Ihr Netzwerk zugreifen können. Weitere Informationen finden Sie unter [Dynamic DNS](../../interface_guide/ddns.md).
 
 === "Network Storage"
 
-    Unter Netzwerkspeicher versteht man eine zentralisierte Datenspeicherlösung, die es mehreren Benutzern und Geräten ermöglicht, über ein Netzwerk auf Dateien zuzugreifen und diese zu teilen.
-
-    Weitere Informationen finden Sie unter [Netzwerkspeicher](../../interface_guide/network_storage.md).
+    Unter Netzwerkspeicher versteht man eine zentralisierte Datenspeicherlösung, die es mehreren Benutzern und Geräten ermöglicht, über ein Netzwerk auf Dateien zuzugreifen und diese zu teilen. Weitere Informationen finden Sie unter [Netzwerkspeicher](../../interface_guide/network_storage.md).
 
 === "AdGuard Home"
 
-    AdGuard Home ist eine netzwerkweite Lösung zum Blockieren von Werbung und Trackern, die als DNS-Server fungiert, um unerwünschte Inhalte auf allen mit einem Heimnetzwerk verbundenen Geräten zu filtern.
-
-    Weitere Informationen finden Sie unter [AdGuard Home](../../interface_guide/adguardhome.md).
+    AdGuard Home ist eine netzwerkweite Lösung zum Blockieren von Werbung und Trackern, die als DNS-Server fungiert, um unerwünschte Inhalte auf allen mit einem Heimnetzwerk verbundenen Geräten zu filtern. Weitere Informationen finden Sie unter [AdGuard Home](../../interface_guide/adguardhome.md).
 
 <br>
 
 === "Bark"
 
-    Der Dienst [Bark](https://www.bark.us/){target="_blank"} kann dazu beitragen, die digitale Welt Ihres Kindes zu schützen und umfassenden Online-Schutz zu bieten. Normalerweise ist ein kostenpflichtiges Abonnement erforderlich. Im Rahmen der GL.iNet-Partnerschaft mit Bark bieten wir jedoch den Bark Home-Plan kostenlos auf Fortify (GL-MT6000) an und bieten erweiterte Überwachung und Warnungen ohne zusätzliche Kosten.
-
-    Weitere Informationen finden Sie unter [Bark](../../interface_guide/bark.md).
+    Der Dienst [Bark](https://www.bark.us/){target="_blank"} kann dazu beitragen, die digitale Welt Ihres Kindes zu schützen und umfassenden Online-Schutz zu bieten. Normalerweise ist ein kostenpflichtiges Abonnement erforderlich. Im Rahmen der GL.iNet-Partnerschaft mit Bark bieten wir jedoch den Bark Home-Plan kostenlos auf Fortify (GL-MT6000) an und bieten erweiterte Überwachung und Warnungen ohne zusätzliche Kosten. Weitere Informationen finden Sie unter [Bark](../../interface_guide/bark.md).
 
 === "Tailscale"
 
@@ -404,15 +338,11 @@ Informationen zum Einrichten eines WireGuard-Servers finden Sie unter [WireGuard
 
 === "ZeroTier"
 
-    ZeroTier ist eine softwaredefinierte Netzwerklösung, die es Benutzern ermöglicht, sichere, virtuelle Netzwerke über das Internet zu erstellen und Geräte so zu verbinden, als ob sie sich im selben lokalen Netzwerk befänden.
-
-    Weitere Informationen finden Sie unter [ZeroTier](../../interface_guide/zerotier.md).
+    ZeroTier ist eine softwaredefinierte Netzwerklösung, die es Benutzern ermöglicht, sichere, virtuelle Netzwerke über das Internet zu erstellen und Geräte so zu verbinden, als ob sie sich im selben lokalen Netzwerk befänden. Weitere Informationen finden Sie unter [ZeroTier](../../interface_guide/zerotier.md).
 
 === "Tor"
 
-    Tor (abgeleitet von The Onion Router) ist eine kostenlose Open-Source-Software zur Ermöglichung anonymer Kommunikation. Es hilft Benutzern, das Internet vertraulich zu erkunden.
-
-    Weitere Informationen finden Sie unter [Tor](../../interface_guide/tor.md).
+    Tor (abgeleitet von The Onion Router) ist eine kostenlose Open-Source-Software zur Ermöglichung anonymer Kommunikation. Es hilft Benutzern, das Internet vertraulich zu erkunden. Weitere Informationen finden Sie unter [Tor](../../interface_guide/tor.md).
 
 ## System {#system}
 
@@ -429,15 +359,11 @@ Informationen zum Einrichten eines WireGuard-Servers finden Sie unter [WireGuard
     * Geräteinformationen: Greifen Sie auf detaillierte Informationen über das System Ihres Routers zu, einschließlich Betriebszeit, Hostname, Modell, Architektur, OpenWrt-Version, Kernel-Version, Geräte-ID, Geräte-MAC und Geräte-S/N.
     * Externer Speicher: Überprüfen Sie den Status aller externen Speichergeräte, die an den Router angeschlossen sind, z. B. USB-Laufwerke oder TF-Karten.
 
-    Diese Funktionen bieten wichtige Einblicke und Kontrollen und helfen Ihnen, den Betrieb Ihres Routers effektiv zu verwalten und zu überwachen.
-
-    Weitere Informationen finden Sie unter [Übersicht](../../interface_guide/system_overview.md).
+    Diese Funktionen bieten wichtige Einblicke und Kontrollen und helfen Ihnen, den Betrieb Ihres Routers effektiv zu verwalten und zu überwachen. Weitere Informationen finden Sie unter [Übersicht](../../interface_guide/system_overview.md).
 
 === "Admin Password"
 
-    Auf der Seite „Administratorkennwort“ können Sie das Kennwort für die Verwaltungsschnittstelle des Routers festlegen oder ändern.
-
-    Weitere Informationen finden Sie unter [Admin-Passwort](../../interface_guide/admin_password.md).
+    Auf der Seite „Administratorkennwort“ können Sie das Kennwort für die Verwaltungsschnittstelle des Routers festlegen oder ändern. Weitere Informationen finden Sie unter [Admin-Passwort](../../interface_guide/admin_password.md).
 
 === "Upgrade"
 
@@ -456,17 +382,13 @@ Informationen zum Einrichten eines WireGuard-Servers finden Sie unter [WireGuard
     * Neustart planen: Konfigurieren Sie Ihren Router so, dass er in bestimmten Intervallen automatisch neu startet, um optimale Leistung und Stabilität zu gewährleisten.
     * 5-GHz-/2,4-GHz-WLAN-Statusplan: Legen Sie einen Zeitplan zur Steuerung des 5-GHz-/2,4-GHz-WLAN-Bands fest, um eine bessere Verwaltung der Netzwerkverfügbarkeit und des Stromverbrauchs zu ermöglichen.
 
-    Diese Planungsoptionen bieten Ihnen eine bessere Kontrolle über den Betrieb Ihres Routers und stellen sicher, dass er Ihren spezifischen Anforderungen und Vorlieben entspricht.
-
-    Weitere Informationen finden Sie unter [Geplante Aufgaben](../../interface_guide/scheduled_tasks.md).
+    Diese Planungsoptionen bieten Ihnen eine bessere Kontrolle über den Betrieb Ihres Routers und stellen sicher, dass er Ihren spezifischen Anforderungen und Vorlieben entspricht. Weitere Informationen finden Sie unter [Geplante Aufgaben](../../interface_guide/scheduled_tasks.md).
 
 <br>
 
 === "Time Zone"
 
-    Auf der Seite „Zeitzone“ können Sie die richtige Zeitzone für Ihren Router festlegen und so sicherstellen, dass alle geplanten Aufgaben, Protokolle und Systemereignisse genau mit der Zeitstempel Ihrer Ortszeit versehen sind. Diese Einstellung ist entscheidend für die Aufrechterhaltung präziser Aufzeichnungen und für die ordnungsgemäße Ausführung zeitbasierter Konfigurationen.
-
-    Weitere Informationen finden Sie unter [Zeitzone](../../interface_guide/time_zone.md).
+    Auf der Seite „Zeitzone“ können Sie die richtige Zeitzone für Ihren Router festlegen und so sicherstellen, dass alle geplanten Aufgaben, Protokolle und Systemereignisse genau mit der Zeitstempel Ihrer Ortszeit versehen sind. Diese Einstellung ist entscheidend für die Aufrechterhaltung präziser Aufzeichnungen und für die ordnungsgemäße Ausführung zeitbasierter Konfigurationen. Weitere Informationen finden Sie unter [Zeitzone](../../interface_guide/time_zone.md).
 
 === "Reset Firmware"
 
@@ -484,12 +406,8 @@ Auf der Seite „Firmware zurücksetzen“ können Sie die aktuelle Firmware-Ver
     * Cloud-Protokoll: Protokolle von Interaktionen und Aktivitäten im Zusammenhang mit den in den Router integrierten GoodCloud-Diensten.
     * Nginx-Protokoll: Protokolle vom Nginx-Webserver, sofern dieser vom Router verwendet wird, mit detaillierten Angaben zum Webverkehr und den Servervorgängen.
 
-    Darüber hinaus verfügt die Seite über eine Schaltfläche „Protokoll exportieren“, mit der Sie alle gesammelten Protokolle zur Analyse durch den technischen Support exportieren können. Diese Funktion ist von unschätzbarem Wert für die Diagnose komplexer Probleme und die Inanspruchnahme professioneller Hilfe.
-
-    Weitere Informationen finden Sie unter [Log](../../interface_guide/log.md).
+    Darüber hinaus verfügt die Seite über eine Schaltfläche „Protokoll exportieren“, mit der Sie alle gesammelten Protokolle zur Analyse durch den technischen Support exportieren können. Diese Funktion ist von unschätzbarem Wert für die Diagnose komplexer Probleme und die Inanspruchnahme professioneller Hilfe. Weitere Informationen finden Sie unter [Log](../../interface_guide/log.md).
 
 === "Advanced Settings"
 
-    Die Seite „Erweiterte Einstellungen“ bietet Zugriff auf erweiterte Konfigurationsoptionen über die OpenWrt-LuCI-Schnittstelle und ermöglicht erfahrenen Benutzern die Feinabstimmung der Einstellungen und Funktionen ihres Routers über die grundlegenden Schnittstellenoptionen hinaus. Dazu gehören detaillierte Netzwerkkonfigurationen, Firewall-Einstellungen und andere erweiterte Systemanpassungen.
-
-    Weitere Informationen finden Sie unter [Erweiterte Einstellungen](../../interface_guide/advanced_settings.md).
+    Die Seite „Erweiterte Einstellungen“ bietet Zugriff auf erweiterte Konfigurationsoptionen über die OpenWrt-LuCI-Schnittstelle und ermöglicht erfahrenen Benutzern die Feinabstimmung der Einstellungen und Funktionen ihres Routers über die grundlegenden Schnittstellenoptionen hinaus. Dazu gehören detaillierte Netzwerkkonfigurationen, Firewall-Einstellungen und andere erweiterte Systemanpassungen. Weitere Informationen finden Sie unter [Erweiterte Einstellungen](../../interface_guide/advanced_settings.md).

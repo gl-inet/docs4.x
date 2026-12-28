@@ -51,7 +51,7 @@ Guarda questo video di configurazione oppure segui i passaggi qui sotto.
 
 ### 1. Accensione {#1-power-on}
 
-Assembla l'alimentatore in due parti. Collegalo al router e inseriscilo in una presa di corrente. Il dispositivo si avviera automaticamente.
+Assembla l'alimentatore in due parti. Collegalo al router e inseriscilo in una presa di corrente. Il dispositivo si avvierà automaticamente.
 
 ### 2. Collegare un dispositivo {#2-connect-device}
 
@@ -83,9 +83,7 @@ Configura Puli AX utilizzando uno dei metodi di connessione Internet supportati:
 
     Se hai già inserito la SIM nel router, la connessione Internet dovrebbe attivarsi automaticamente. Dovresti vedere il nome dell'operatore della SIM e un punto verde comparire nella sezione Cellular.
     
-    In caso contrario, spegni il router, reinserisci la SIM e riaccendilo.
-    
-    Per istruzioni dettagliate, fai riferimento a [Connessione a Internet tramite rete cellulare](../../interface_guide/internet_cellular.md#setup-for-dual-sim-models).
+    In caso contrario, spegni il router, reinserisci la SIM e riaccendilo. Per ulteriori informazioni, consulta [Connessione a Internet tramite rete cellulare](../../interface_guide/internet_cellular.md#setup-for-dual-sim-models).
 
     Scopri come usare la scheda eSIM fisica sui router GL.iNet [qui](../../tutorials/how_to_use_esim_physical_card_with_glinet_routers.md)
 
@@ -97,9 +95,7 @@ Configura Puli AX utilizzando uno dei metodi di connessione Internet supportati:
     
     Collega un cavo Ethernet tra la porta WAN del router e un dispositivo a monte, ad esempio un modem.
 
-    Una volta stabilità correttamente la connessione a Internet, nella sezione Ethernet della pagina INTERNET comparira un punto verde.
-
-    Per istruzioni dettagliate, fai riferimento a [Connessione a Internet tramite cavo Ethernet](../../interface_guide/internet_ethernet.md).
+    Una volta stabilità correttamente la connessione a Internet, nella sezione Ethernet della pagina INTERNET comparira un punto verde. Per ulteriori informazioni, consulta [Connessione a Internet tramite cavo Ethernet](../../interface_guide/internet_ethernet.md).
 
 === "Repeater"
 
@@ -109,9 +105,7 @@ Configura Puli AX utilizzando uno dei metodi di connessione Internet supportati:
     2. Seleziona una rete Wi-Fi tra quelle disponibili.
     3. Inserisci la password, quindi fai clic su **Apply**.
     
-    Una volta stabilità correttamente la connessione a Internet, nella sezione Repeater della pagina INTERNET comparira un punto verde.
-
-    Per istruzioni dettagliate, fai riferimento a [Connessione a Internet tramite una rete Wi-Fi esistente](../../interface_guide/internet_repeater.md).
+    Una volta stabilità correttamente la connessione a Internet, nella sezione Repeater della pagina INTERNET comparira un punto verde. Per ulteriori informazioni, consulta [Connessione a Internet tramite una rete Wi-Fi esistente](../../interface_guide/internet_repeater.md).
 
 === "Tethering"
 
@@ -121,9 +115,7 @@ Configura Puli AX utilizzando uno dei metodi di connessione Internet supportati:
     2. Sul dispositivo mobile, vai nelle impostazioni e abilita il tethering USB.
     3. Nella pagina INTERNET del pannello di amministrazione web, fai clic su **Connect** nella sezione Tethering.
     
-    Una volta stabilità correttamente la connessione a Internet, nella sezione Tethering della pagina INTERNET comparira un punto verde.
-
-    Per istruzioni dettagliate, fai riferimento a [Connessione a Internet tramite tethering USB](../../interface_guide/internet_tethering.md).
+    Una volta stabilità correttamente la connessione a Internet, nella sezione Tethering della pagina INTERNET comparira un punto verde. Per ulteriori informazioni, consulta [Connessione a Internet tramite tethering USB](../../interface_guide/internet_tethering.md).
 
 ---
 
@@ -133,25 +125,19 @@ Le sezioni seguenti descrivono ogni menu nella barra di navigazione sinistra del
 
 Nel menu laterale sinistro del pannello di amministrazione web, vai su **INTERNET**.
 
-Questa pagina mostra lo stato della connessione Internet del router, lo stato del Wi-Fi e il numero di dispositivi collegati. Consente inoltre di configurare fino a quattro metodi di accesso a Internet: Ethernet, Repeater, Tethering e Cellular, a seconda del modello di router. Puoi utilizzare Setup Wizard per farti guidare nella configurazione dell’accesso a Internet.
-
-Per configurare Internet, consulta [Internet](../../interface_guide/internet.md).
+Questa pagina mostra lo stato della connessione Internet del router, lo stato del Wi-Fi e il numero di dispositivi collegati. Consente inoltre di configurare fino a quattro metodi di accesso a Internet: Ethernet, Repeater, Tethering e Cellular, a seconda del modello di router. Puoi utilizzare Setup Wizard per farti guidare nella configurazione dell’accesso a Internet. Per ulteriori informazioni, consulta [Internet](../../interface_guide/internet.md).
 
 ## Wireless {#wireless}
 
 Nel menu laterale sinistro del pannello di amministrazione web, vai su **WIRELESS**.
 
-La pagina Wireless consente di configurare le impostazioni delle reti Wi-Fi sia a 5 GHz sia a 2,4 GHz, tra cui abilitazione del Wi-Fi, impostazione della potenza TX, definizione del nome della rete Wi-Fi (SSID), abilitazione del BSSID casuale, selezione della modalità di sicurezza Wi-Fi e della password, configurazione della visibilità dell'SSID, scelta della modalità Wi-Fi, della larghezza di banda e del canale.
-
-Per ulteriori informazioni, consulta [Wireless](../../interface_guide/wireless_v4.8.md).
+La pagina Wireless consente di configurare le impostazioni delle reti Wi-Fi sia a 5 GHz sia a 2,4 GHz, tra cui abilitazione del Wi-Fi, impostazione della potenza TX, definizione del nome della rete Wi-Fi (SSID), abilitazione del BSSID casuale, selezione della modalità di sicurezza Wi-Fi e della password, configurazione della visibilità dell'SSID, scelta della modalità Wi-Fi, della larghezza di banda e del canale. Per ulteriori informazioni, consulta [Wireless](../../interface_guide/wireless_v4.8.md).
 
 ## Client {#clients}
 
 Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLIENTS**.
 
-La pagina Client mostra le informazioni sui dispositivi connessi. Per ogni client visualizza nome, indirizzi IP e MAC, velocità di download e upload, traffico totale e offre la possibilità di bloccare il client o eseguire altre azioni.
-
-Per configurare i client, fai riferimento a [Clients](../../interface_guide/clients.md).
+La pagina Client mostra le informazioni sui dispositivi connessi. Per ogni client visualizza nome, indirizzi IP e MAC, velocità di download e upload, traffico totale e offre la possibilità di bloccare il client o eseguire altre azioni. Per ulteriori informazioni, consulta [Clients](../../interface_guide/clients.md).
 
 ## Servizi cloud {#cloud-services}
 
@@ -159,41 +145,47 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **CLOUD S
 
 === "GoodCloud"
 
-    Il servizio GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} offre un modo semplice e pratico per accedere da remoto ai router GL.iNet e gestirli.
-    
-    Per configurare GoodCloud, fai riferimento a [GoodCloud](../../interface_guide/cloud.md).
+    Il servizio GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} offre un modo semplice e pratico per accedere da remoto ai router GL.iNet e gestirli. Per ulteriori informazioni, consulta [GoodCloud](../../interface_guide/cloud.md).
 
 === "AstroWarp"
 
-    AstroWarp e una piattaforma di rete avanzata progettata per offrire networking remoto senza interruzioni e gestione remota dei dispositivi. Sviluppata appositamente per l'integrazione con i router GL.iNet, AstroWarp supporta una gestione completa dei dispositivi in intere reti, consentendo il controllo sia dei dispositivi a monte sia di quelli a valle. Grazie all'attenzione alla gestione dell'intera rete e al futuro supporto per il controllo a livello hardware, AstroWarp offre una soluzione più solida e affidabile per la gestione dei dispositivi e il mantenimento di reti sicure e stabili.
-    
-    Per configurare AstroWarp, fai riferimento a [AstroWarp](../../interface_guide/astrowarp.md).
+    AstroWarp è una piattaforma di rete progettata per offrire connettività e gestione dei dispositivi da remoto senza interruzioni. Sviluppata appositamente per l'integrazione con i router GL.iNet, AstroWarp supporta una gestione completa dei dispositivi in intere reti, consentendo il controllo sia dei dispositivi a monte sia di quelli a valle. Grazie all'attenzione alla gestione dell'intera rete e al futuro supporto per il controllo a livello hardware, AstroWarp offre una soluzione più solida e affidabile per la gestione dei dispositivi e il mantenimento di reti sicure e stabili. Per ulteriori informazioni, consulta [AstroWarp](../../interface_guide/astrowarp.md).
 
 ## VPN {#vpn}
 
 Nel menu laterale sinistro del pannello di amministrazione web, vai su **VPN**.
 
-Una VPN (rete privata virtuale) crea un traffico sicuro e crittografato tra il tuo dispositivo e il server VPN. Offre un ulteriore livello di privacy e sicurezza, nel caso del client VPN, e permette di accedere a una rete remota, nel caso del server VPN. Puli AX, come gli altri router GL.iNet, supporta OpenVPN e WireGuard. Inoltre supporta Tor.
+Una VPN (rete privata virtuale) crea un tunnel sicuro e crittografato tra il tuo dispositivo e il server VPN. Offre un ulteriore livello di privacy e sicurezza per il client VPN e consente di accedere a una rete remota sul lato del server VPN.
 
-=== "OpenVPN"
+OpenVPN è un protocollo VPN open source che utilizza tecniche di rete privata virtuale per stabilire connessioni sicure site-to-site o punto-punto.
 
-    Puli AX, come gli altri router GL.iNet, supporta il protocollo OpenVPN, che offre un elevato livello di sicurezza. Per configurare OpenVPN, segui queste guide:
-    
-    * [Come configurare un client OpenVPN](../../interface_guide/openvpn_client.md)
-    * [Come configurare un server OpenVPN](../../interface_guide/openvpn_server.md)
+WireGuard® è una VPN semplice, veloce e moderna che utilizza tecniche crittografiche all'avanguardia. Mira a essere più veloce, semplice, snella e utile di IPSec, evitandone la complessità.
 
-=== "WireGuard"
+Fai clic sulle schede seguenti per conoscere le funzioni VPN dei router GL.iNet.
 
-    Puli AX, come gli altri router GL.iNet, supporta il protocollo WireGuard, che offre ottime velocità e praticita. Per configurare WireGuard, segui queste guide:
+=== "VPN Dashboard"
 
-    * [Come configurare un client WireGuard](../../interface_guide/wireguard_client.md)
-    * [Come configurare un server WireGuard](../../interface_guide/wireguard_server.md)
+    La VPN Dashboard mostra i dettagli della connessione VPN, come le regole di routing, il server connesso, le statistiche del traffico, l'IP virtuale del client e il registro delle connessioni. Consente inoltre di configurare impostazioni avanzate come il Kill Switch VPN, il mascheramento IP e l'MTU. Per maggiori dettagli, consulta [VPN Dashboard](../../interface_guide/vpn_dashboard.md).
+
+=== "OpenVPN Client"
+
+    La pagina OpenVPN Client consente di accedere al servizio VPN integrato NordVPN e scaricare i suoi profili per la connessione VPN. Se hai un abbonamento ad altri servizi VPN, puoi anche caricare manualmente i file di configurazione. Per maggiori dettagli, consulta [OpenVPN Client](../../interface_guide/openvpn_client.md).
+
+=== "OpenVPN Server"
+
+    La pagina OpenVPN Server consente di configurare il router come server OpenVPN. Puoi modificare direttamente nella pagina parametri come l'IP del tunnel, il protocollo di trasmissione, la porta di ascolto e il metodo di autenticazione, prima di esportare il file di configurazione con cui il client si connetterà al server. Per maggiori dettagli, consulta [OpenVPN Server](../../interface_guide/openvpn_server.md).
+
+=== "WireGuard Client"
+
+    La pagina WireGuard Client consente di accedere ad alcuni servizi VPN integrati e scaricare i loro profili per la connessione VPN. Se hai un abbonamento ad altri servizi VPN, puoi anche caricare manualmente i file di configurazione. Per maggiori dettagli, consulta [WireGuard Client](../../interface_guide/wireguard_client.md).
+
+=== "WireGuard Server"
+
+    La pagina WireGuard Server consente di configurare il router come server WireGuard. Puoi modificare direttamente nella pagina parametri come Tunnel IP, Listen Port e PrivateKey&PublicKey, prima di esportare il file di configurazione con cui il client si connetterà al server. Per maggiori dettagli, consulta [WireGuard Server](../../interface_guide/wireguard_server.md).
 
 === "Tor"
 
-    Tor, abbreviazione di The Onion Router, e una rete incentrata sulla privacy che consente comunicazioni anonime su Internet. Instrada il traffico Internet attraverso una serie di server volontari, chiamati nodi, per oscurare la posizione e l'utilizzo dell'utente, rendendo difficile tracciare le attività online.
-    
-    * [Come configurare Tor](../../interface_guide/tor.md).
+    Tor, abbreviazione di The Onion Router, è una rete orientata alla privacy che consente comunicazioni anonime su Internet. Instrada il traffico Internet attraverso una serie di server gestiti da volontari (nodi) per nascondere posizione e utilizzo dell'utente, rendendo difficile tracciare le attività online. Per maggiori dettagli, consulta [Come configurare Tor](../../interface_guide/tor.md).
 
 ## Applicazioni {#applications}
 
@@ -201,51 +193,37 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **APPLICA
 
 === "Plug-in"
 
-    Un plug-in e un componente software che aggiunge funzionalità specifiche a un programma esistente, consentendo la personalizzazione e l'ampliamento delle sue capacità.
-    
-    Per configurare i plug-in, fai riferimento a [Plug-ins](../../interface_guide/plugins.md).
+    Un plug-in è un componente software che aggiunge funzionalità specifiche a un programma esistente, consentendo la personalizzazione e l'ampliamento delle sue capacità. Per ulteriori informazioni, consulta [Plug-ins](../../interface_guide/plugins.md).
 
 === "Dynamic DNS"
 
-    Dynamic DNS (DDNS) rileva e aggiorna automaticamente in tempo reale l'indirizzo IP associato a un dominio. Collega un nome di dominio all'indirizzo IP pubblico dinamico del router, consentendo l'accesso remoto alla rete senza un indirizzo IP statico.
-    
-    Per configurare Dynamic DNS, fai riferimento a [Dynamic DNS](../../interface_guide/ddns.md).
+    Dynamic DNS (DDNS) rileva e aggiorna automaticamente in tempo reale l'indirizzo IP associato a un dominio. Collega un nome di dominio all'indirizzo IP pubblico dinamico del router, consentendo l'accesso remoto alla rete senza un indirizzo IP statico. Per ulteriori informazioni, consulta [Dynamic DNS](../../interface_guide/ddns.md).
 
 === "Archiviazione di rete"
 
-    L'archiviazione di rete e una soluzione di archiviazione dati centralizzata che consente a più utenti e dispositivi di accedere ai file e condividerli tramite una rete.
-    
-    Per configurare l'archiviazione di rete, fai riferimento a [Network Storage](../../interface_guide/network_storage.md).
+    L'archiviazione di rete e una soluzione di archiviazione dati centralizzata che consente a più utenti e dispositivi di accedere ai file e condividerli tramite una rete. Per ulteriori informazioni, consulta [Network Storage](../../interface_guide/network_storage.md).
 
 === "AdGuard Home"
 
-    AdGuard Home e una soluzione di blocco degli annunci e dei tracker a livello di rete che funziona come server DNS per filtrare i contenuti indesiderati su tutti i dispositivi collegati alla rete domestica.
-    
-    Per configurare AdGuard Home, fai riferimento a [AdGuard Home](../../interface_guide/adguardhome.md).
+    AdGuard Home è una soluzione di blocco degli annunci e dei tracker a livello di rete che funziona come server DNS per filtrare i contenuti indesiderati su tutti i dispositivi collegati alla rete domestica. Per ulteriori informazioni, consulta [AdGuard Home](../../interface_guide/adguardhome.md).
 
----
+<br>
 
 === "Controllo genitori"
 
-    Il controllo genitori e un insieme di impostazioni progettate per aiutarti a gestire e controllare i dispositivi dei tuoi figli. Include la limitazione del tempo di utilizzo dello schermo e la restrizione dell'accesso a determinati contenuti.
-
-    Per configurare il controllo genitori, fai riferimento a [Parental controls](../../interface_guide/parental_control.md).
+    Il controllo genitori e un insieme di impostazioni progettate per aiutarti a gestire e controllare i dispositivi dei tuoi figli. Include la limitazione del tempo di utilizzo dello schermo e la restrizione dell'accesso a determinati contenuti. Per ulteriori informazioni, consulta [Parental controls](../../interface_guide/parental_control.md).
 
 === "ZeroTier"
 
-    ZeroTier e una soluzione di rete definita dal software che consente agli utenti di creare reti virtuali sicure su Internet, collegando i dispositivi come se si trovassero sulla stessa rete locale.
-    
-    Per configurare ZeroTier, fai riferimento a [ZeroTier](../../interface_guide/zerotier.md).
+    ZeroTier è una soluzione di rete definita dal software che consente agli utenti di creare reti virtuali sicure su Internet, collegando i dispositivi come se si trovassero sulla stessa rete locale. Per ulteriori informazioni, consulta [ZeroTier](../../interface_guide/zerotier.md).
 
 === "Tailscale"
 
-    Tailscale e un servizio VPN che consente di accedere ai propri dispositivi e applicazioni ovunque.
-    
-    Per configurare Tailscale, fai riferimento a [Tailscale](../../interface_guide/tailscale.md).
+    Tailscale è un servizio VPN che consente di accedere ai propri dispositivi e applicazioni ovunque. Per ulteriori informazioni, consulta [Tailscale](../../interface_guide/tailscale.md).
 
-=== "Gestione eSIM"
+=== "eSIM Management"
 
-    Per sapere come configurare e gestire la eSIM sul dispositivo, fai riferimento a [questa guida](../../tutorials/how_to_use_esim_physical_card_with_glinet_routers.md).
+    eSIM Management consente di controllare lo stato della scheda eSIM fisica e gestire i profili eSIM. Include due sezioni: Current eSIM Status e eSIM Profile List. Per ulteriori informazioni, consulta [eSIM Management](../../interface_guide/esim_management.md).
 
     <iframe width="560" height="315" src="https://www.youtube.com/embed/hyHh8pAxgVw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
@@ -253,81 +231,57 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **APPLICA
 
 Nel menu laterale sinistro del pannello di amministrazione web, vai su **NETWORK SETTINGS**.
 
-=== "Port forwarding"
+=== "Port Forwarding"
 
     Il port forwarding consente a server remoti e dispositivi su Internet di accedere ai dispositivi presenti su una rete privata. Per configurare il port forwarding, fai riferimento a [Port Forwards](../../interface_guide/port_forwarding.md).
 
 === "Multi-WAN"
 
-    Multi-WAN e una funzione di rete che consente di configurare il router con più connessioni Internet contemporaneamente, ad esempio rete cellulare, repeater ed Ethernet. Se la connessione Internet corrente si interrompe, il router passera automaticamente a un'altra connessione Internet. Questo garantisce un accesso a Internet fluido e senza interruzioni.
-
-    Per configurare Multi-WAN, fai riferimento a [Multi-WAN](../../interface_guide/multi-wan.md).
+    Multi-WAN è una funzione di rete che consente di configurare il router con più connessioni Internet contemporaneamente, ad esempio rete cellulare, repeater ed Ethernet. Se la connessione Internet corrente si interrompe, il router passerà automaticamente a un'altra connessione Internet. Questo garantisce un accesso a Internet fluido e senza interruzioni. Per ulteriori informazioni, consulta [Multi-WAN](../../interface_guide/multi-wan.md).
 
 === "LAN"
 
-    La LAN, o Local Area Network, e una rete che collega computer e dispositivi all'interno di un'area geografica limitata, ad esempio una casa o un ufficio. Consente trasferimenti dati ad alta velocità e la condivisione delle risorse, permettendo ai dispositivi di comunicare tra loro in modo efficiente.
-    
-    Per configurare la LAN, fai riferimento a [LAN](../../interface_guide/lan.md).
+    La LAN, o Local Area Network, è una rete che collega computer e dispositivi all'interno di un'area geografica limitata, ad esempio una casa o un ufficio. Consente trasferimenti dati ad alta velocità e la condivisione delle risorse, permettendo ai dispositivi di comunicare tra loro in modo efficiente. Per ulteriori informazioni, consulta [LAN](../../interface_guide/lan.md).
 
----
+<br>
 
 === "Rete ospite"
 
-    Consente di impostare una sottorete all'interno degli intervalli di indirizzi privati IPv4 192.168.0.0/16, 172.16.0.0/12 o 10.0.0.0/8, specificare gli indirizzi IP di gateway e netmask e configurare impostazioni di sicurezza come l'isolamento AP per la rete ospite.
-
-    Per configurare la rete ospite, fai riferimento a [Guest Network](../../interface_guide/guest_network.md).
+    Consente di impostare una sottorete all'interno degli intervalli di indirizzi privati IPv4 192.168.0.0/16, 172.16.0.0/12 o 10.0.0.0/8, specificare gli indirizzi IP di gateway e netmask e configurare impostazioni di sicurezza come l'isolamento AP per la rete ospite. Per ulteriori informazioni, consulta [Guest Network](../../interface_guide/guest_network.md).
 
 === "DNS"
 
-    La pagina DNS consente di impostare server DNS personalizzati, abilitare la protezione dagli attacchi DNS rebinding, sovrascrivere le impostazioni DNS di tutti i client e consentire ai DNS personalizzati di sovrascrivere i DNS della VPN. Puoi utilizzare i server DNS ottenuti automaticamente dai dispositivi a monte oppure specificare manualmente server DNS personalizzati.
-
-    Per configurare il DNS, fai riferimento a [DNS](../../interface_guide/dns.md).
+    La pagina DNS consente di impostare server DNS personalizzati, abilitare la protezione dagli attacchi DNS rebinding, sovrascrivere le impostazioni DNS di tutti i client e consentire ai DNS personalizzati di sovrascrivere i DNS della VPN. Puoi utilizzare i server DNS ottenuti automaticamente dai dispositivi a monte oppure specificare manualmente server DNS personalizzati. Per ulteriori informazioni, consulta [DNS](../../interface_guide/dns.md).
 
 === "Porta Ethernet"
 
-    La pagina Porta Ethernet consente di configurare le porte WAN e LAN, impostare l'interfaccia WAN/LAN su Ethernet, specificare la modalità MAC e l'indirizzo MAC per l'interfaccia WAN e mostrare la velocità negoziata della porta di rete.
+    La pagina Porta Ethernet consente di configurare le porte WAN e LAN, impostare l'interfaccia WAN/LAN su Ethernet, specificare la modalità MAC e l'indirizzo MAC per l'interfaccia WAN e mostrare la velocità negoziata della porta di rete. Per ulteriori informazioni, consulta [Ethernet Port](../../interface_guide/ethernet_port.md).
 
-    Per gestire le porte Ethernet, fai riferimento a [Ethernet Port](../../interface_guide/ethernet_port.md).
-
----
+<br>
 
 === "Modalità di rete"
 
-    La modalità di rete si riferisce alle impostazioni di configurazione che determinano come un dispositivo si connette a una rete e comunica con altri dispositivi.
-    
-    Per configurare la modalità di rete, fai riferimento a [Network Mode](../../interface_guide/network_mode.md).
+    La modalità di rete si riferisce alle impostazioni di configurazione che determinano come un dispositivo si connette a una rete e comunica con altri dispositivi. Per ulteriori informazioni, consulta [Network Mode](../../interface_guide/network_mode.md).
 
 === "IPv6"
 
-    IPv6, o Internet Protocol versione 6, e la versione più recente del protocollo Internet, progettata per sostituire IPv4. Offre uno spazio di indirizzamento molto più ampio, consentendo un numero virtualmente illimitato di indirizzi IP univoci, indispensabile per supportare il numero crescente di dispositivi connessi a Internet.
-    
-    Per configurare IPv6, fai riferimento a [IPv6](../../interface_guide/ipv6.md).
+    IPv6, o Internet Protocol versione 6, e la versione più recente del protocollo Internet, progettata per sostituire IPv4. Offre uno spazio di indirizzamento molto più ampio, consentendo un numero virtualmente illimitato di indirizzi IP univoci, indispensabile per supportare il numero crescente di dispositivi connessi a Internet. Per ulteriori informazioni, consulta [IPv6](../../interface_guide/ipv6.md).
 
 === "Drop-in Gateway"
 
-    Drop-in Gateway estende le funzionalità del router principale con caratteristiche che potrebbe non avere, tra cui AdGuard Home, DNS crittografato e VPN.
-    
-    Per configurare Drop-in Gateway, fai riferimento a [Come configurare Drop-in Gateway](../../tutorials/how_to_set_up_drop_in_gateway.md).
-
----
+    Drop-in Gateway estende le funzionalità del router principale con caratteristiche che potrebbe non avere, tra cui AdGuard Home, DNS crittografato e VPN. Per ulteriori informazioni, consulta [Drop-in Gateway](../../interface_guide/drop-in_gateway.md).
 
 === "IGMP Snooping"
 
-    L'IGMP Snooping e una tecnica di ottimizzazione della rete utilizzata negli switch Ethernet per gestire e controllare il traffico multicast.
-    
-    Per configurare IGMP Snooping, fai riferimento a [IGMP Snooping](../../interface_guide/igmp_snooping.md).
+    L'IGMP Snooping e una tecnica di ottimizzazione della rete utilizzata negli switch Ethernet per gestire e controllare il traffico multicast. Per ulteriori informazioni, consulta [IGMP Snooping](../../interface_guide/igmp_snooping.md).
 
 === "Accelerazione di rete"
 
-    L'accelerazione hardware si riferisce all'uso di componenti hardware specializzati per eseguire attività specifiche in modo più efficiente rispetto alle CPU generiche.
-    
-    Per configurare l'accelerazione di rete, fai riferimento alla guida [Network Acceleration](../../interface_guide/network_acceleration.md).
+    L'accelerazione hardware si riferisce all'uso di componenti hardware specializzati per eseguire attività specifiche in modo più efficiente rispetto alle CPU generiche. Per ulteriori informazioni, consulta [Network Acceleration](../../interface_guide/network_acceleration.md).
 
 === "Impostazioni NAT"
 
-    La pagina Impostazioni NAT consente di abilitare o disabilitare le funzionalità Full Cone NAT e SIP ALG (Application Layer Gateway).
-
-    Per configurare le impostazioni NAT, fai riferimento a [NAT Settings](../../interface_guide/nat_settings.md).
+    La pagina Impostazioni NAT consente di abilitare o disabilitare le funzionalità Full Cone NAT e SIP ALG (Application Layer Gateway). Per ulteriori informazioni, consulta [NAT Settings](../../interface_guide/nat_settings.md).
 
 ## Sistema {#system}
 
@@ -338,15 +292,13 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM*
     La pagina Panoramica fornisce un quadro completo dello stato attuale del router e delle sue metriche di prestazione. In questa pagina puoi visualizzare:
 
     * Carico medio CPU: monitora il carico medio sulla CPU del router, aiutandoti a valutare le prestazioni e a individuare eventuali colli di bottiglia.
-    * Utilizzo memoria: verifica quanta memoria del router e in uso, per aiutarti nella gestione delle risorse.
+    * Utilizzo memoria: verifica quanta memoria del router è in uso, per aiutarti nella gestione delle risorse.
     * Controllo LED: attiva o disattiva i LED del router, consentendo di personalizzare gli indicatori visivi del dispositivo.
     * Utilizzo flash: visualizza l'utilizzo della memoria flash del router, assicurando spazio sufficiente per firmware e dati di configurazione.
     * Informazioni sul dispositivo: accedi alle informazioni dettagliate del sistema del router, inclusi uptime, hostname, modello, architettura, versione OpenWrt, versione del kernel, ID dispositivo, MAC del dispositivo e numero di serie.
-    * Archiviazione esterna: verifica lo stato di eventuali dispositivi di archiviazione esterni collegati al router, come unita USB o schede TF.
+    * Archiviazione esterna: verifica lo stato di eventuali dispositivi di archiviazione esterni collegati al router, come unità USB o schede TF.
     
-    Queste funzioni forniscono informazioni e controlli essenziali, aiutandoti a gestire e monitorare in modo efficace il funzionamento del router.
-
-    Per istruzioni dettagliate, fai riferimento a [Overview](../../interface_guide/system_overview.md).
+    Queste funzioni forniscono informazioni e controlli essenziali, aiutandoti a gestire e monitorare in modo efficace il funzionamento del router. Per ulteriori informazioni, consulta [Overview](../../interface_guide/system_overview.md).
 
 === "Upgrade"
 
@@ -357,9 +309,7 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM*
     * Aggiornamento modulo online: verifica automaticamente sul server del produttore la disponibilità della versione più recente del modulo 4G/5G. Se disponibile online, è possibile installarla.
     * Aggiornamento modulo locale: carica manualmente un file del modulo dal computer per aggiornare il modulo 4G/5G.
 
-    Queste opzioni ti consentono di mantenere il router aggiornato con gli ultimi miglioramenti e le ultime correzioni.
-
-    Per istruzioni dettagliate, fai riferimento a [Upgrade](../../interface_guide/upgrade.md).
+    Queste opzioni ti consentono di mantenere il router aggiornato con gli ultimi miglioramenti e le ultime correzioni. Per ulteriori informazioni, consulta [Upgrade](../../interface_guide/upgrade.md).
 
 === "Attività pianificate"
 
@@ -370,17 +320,13 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM*
     * Pianificazione stato Wi-Fi 5GHz: imposta una pianificazione per controllare la banda Wi-Fi a 5GHz, consentendo una migliore gestione della disponibilità di rete e del consumo energetico.
     * Pianificazione stato Wi-Fi 2.4GHz: imposta una pianificazione per controllare la banda Wi-Fi a 2.4GHz, consentendo una migliore gestione della disponibilità di rete e del consumo energetico.
     
-    Queste opzioni di pianificazione ti offrono un maggiore controllo sul funzionamento del router, assicurando che risponda alle tue esigenze e preferenze specifiche.
-
-    Per istruzioni dettagliate, fai riferimento a [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
+    Queste opzioni di pianificazione ti offrono un maggiore controllo sul funzionamento del router, assicurando che risponda alle tue esigenze e preferenze specifiche. Per ulteriori informazioni, consulta [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
 
 === "Fuso orario"
 
-    La pagina Fuso orario consente di impostare il fuso orario corretto del router, garantendo che tutte le attività pianificate, i log e gli eventi di sistema vengano registrati correttamente in base all'ora locale. Questa impostazione e fondamentale per mantenere registrazioni precise e per il corretto funzionamento delle configurazioni basate sul tempo.
+    La pagina Fuso orario consente di impostare il fuso orario corretto del router, garantendo che tutte le attività pianificate, i log e gli eventi di sistema vengano registrati correttamente in base all'ora locale. Questa impostazione e fondamentale per mantenere registrazioni precise e per il corretto funzionamento delle configurazioni basate sul tempo. Per ulteriori informazioni, consulta [Time Zone](../../interface_guide/time_zone.md).
 
-    Per istruzioni dettagliate, fai riferimento a [Time Zone](../../interface_guide/time_zone.md).
-
----
+<br>
 
 === "Log"
 
@@ -392,9 +338,7 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM*
     * Log cloud: registri delle interazioni e delle attività relative ai servizi GoodCloud integrati nel router.
     * Log Nginx: registri del server web Nginx, se utilizzato dal router, che descrivono il traffico web e le operazioni del server.
     
-    Inoltre, la pagina include un pulsante Export Log che consente di esportare tutti i log raccolti per l'analisi da parte del supporto tecnico. Questa funzione e preziosa per diagnosticare problemi complessi e ottenere assistenza professionale.
-
-    Per istruzioni dettagliate, fai riferimento a [Log](../../interface_guide/log.md).
+    Inoltre, la pagina include un pulsante Export Log che consente di esportare tutti i log raccolti per l'analisi da parte del supporto tecnico. Questa funzione e preziosa per diagnosticare problemi complessi e ottenere assistenza professionale. Per ulteriori informazioni, consulta [Log](../../interface_guide/log.md).
 
 === "Sicurezza"
 
@@ -405,18 +349,12 @@ Nel menu laterale sinistro del pannello di amministrazione web, vai su **SYSTEM*
     * Controllo accesso remoto: configura e limita l'accesso all'interfaccia del router da posizioni remote tramite Internet, migliorando la sicurezza contro le minacce esterne.
     * Porte aperte sul router: controlla quali porte sono aperte sul router, limitando possibili vulnerabilita e accessi non autorizzati.
 
-    Queste impostazioni aiutano a mantenere un ambiente di rete sicuro, proteggendo sia il router sia i dispositivi collegati.
-
-    Per istruzioni dettagliate, fai riferimento a [Security](../../interface_guide/security.md).
+    Queste impostazioni aiutano a mantenere un ambiente di rete sicuro, proteggendo sia il router sia i dispositivi collegati. Per ulteriori informazioni, consulta [Security](../../interface_guide/security.md).
 
 === "Ripristino firmware"
 
-    La pagina Ripristino firmware consente di reimpostare il firmware attualmente installato alle impostazioni predefinite, cancellando tutte le configurazioni personalizzate. Questo processo ripristina il router alle impostazioni predefinite della versione firmware attualmente installata. Può essere utile per risolvere problemi persistenti o per ripartire da una configurazione pulita con le impostazioni predefinite del firmware corrente.
-
-    Per istruzioni dettagliate, fai riferimento a [Reset Firmware](../../interface_guide/reset_firmware.md).
+    La pagina Ripristino firmware consente di reimpostare il firmware attualmente installato alle impostazioni predefinite, cancellando tutte le configurazioni personalizzate. Questo processo ripristina il router alle impostazioni predefinite della versione firmware attualmente installata. Può essere utile per risolvere problemi persistenti o per ripartire da una configurazione pulita con le impostazioni predefinite del firmware corrente. Per ulteriori informazioni, consulta [Reset Firmware](../../interface_guide/reset_firmware.md).
 
 === "Impostazioni avanzate"
 
-    La pagina Impostazioni avanzate fornisce accesso a opzioni di configurazione avanzata tramite l'interfaccia OpenWrt LuCI, consentendo agli utenti esperti di regolare in dettaglio le impostazioni e le funzionalità del router oltre le opzioni di base dell'interfaccia. Cio include configurazioni di rete dettagliate, impostazioni del firewall e altre personalizzazioni avanzate del sistema.
-
-    Per istruzioni dettagliate, fai riferimento a [Advanced Settings](../../interface_guide/advanced_settings.md).
+    La pagina Impostazioni avanzate fornisce accesso a opzioni di configurazione avanzata tramite l'interfaccia OpenWrt LuCI, consentendo agli utenti esperti di regolare in dettaglio le impostazioni e le funzionalità del router oltre le opzioni di base dell'interfaccia. Cio include configurazioni di rete dettagliate, impostazioni del firewall e altre personalizzazioni avanzate del sistema. Per ulteriori informazioni, consulta [Advanced Settings](../../interface_guide/advanced_settings.md).

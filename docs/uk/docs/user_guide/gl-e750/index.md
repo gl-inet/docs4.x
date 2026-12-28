@@ -26,13 +26,12 @@ Mudi V2 (GL-E750V2) — це портативний дорожній маршр�
 
 ## Комплект постачання {#package-contents}
 
-![Комплект gl-e750v2](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/first_time_setup/e750v2_unboxing.jpg){class="glboxshadow"}
+![Комплект gl-e750v2](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/first_time_setup/e750v2_unboxing.png){class="glboxshadow"}
 
 - 1 x Mudi V2 (GL-E750V2) — портативний маршрутизатор 4G LTE
 - 1 x Адаптер живлення
 - 4 x Перехідники (вилки US, EU, UK і AU)
 - 1 X Посібник користувача
-- 1 x Гарантійна картка
 - 1 x Кабель Ethernet
 - 1 x Розширювач портів USB-C
 - 1 x Кабель USB-C–USB-C
@@ -48,34 +47,29 @@ Mudi V2 (GL-E750V2) — це портативний дорожній маршр�
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/4FzEgmYyy7k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-### 1. Установлення SIM-картки {#1-insert-a-sim-card}
+1. Зніміть задню кришку.
 
-Вставте SIM-картку та, за потреби, карту MicroSD у Mudi V2 (GL-E750V2).
+    Скористайтеся виїмкою на задній стороні Mudi V2 як точкою опори, щоб підчепити невелику задню кришку. Коли кришка трохи підніметься (приблизно під кутом від 25 до 30 градусів), потягніть її вгору, щоб відкрити.
 
-Примітка: Якщо ви використовуєте SIM-картку, її потрібно вставити у пристрій до ввімкнення живлення.
+2. Вставте SIM-картку в слот відповідно до символу біля кута.
 
-1. Поверніть Mudi V2 (GL-E750V2) задньою стороною до себе.
-2. Вставте палець у заглиблення біля краю кришки.
-3. Проведіть уздовж краю.
-4. Коли кришка трохи підніметься (приблизно під кутом від 25 до 30 градусів), підніміть її, щоб відкрити.
-5. Вставте картку в слот відповідно до символу біля кута.
-6. Натисніть кришку вниз, щоб закрити її.
+3. Установіть задню кришку на місце.
 
-### 2. Увімкнення {#2-power-on}
+4. Натисніть кнопку живлення, щоб увімкнути Mudi V2.
 
-Натисніть кнопку живлення, щоб увімкнути пристрій.
+    ![Увімкнення gl-e750v2](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_power-on.png){class="glboxshadow"}
 
-![Увімкнення gl-e750v2](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_power-on.png){class="glboxshadow"}
+**Поради**:
 
-Навіть коли Mudi V2 (GL-E750V2) вимкнено, стан акумулятора можна перевірити натисканням кнопки живлення. Після натискання стан акумулятора відобразиться на OLED-екрані.
+- Перед увімкненням Mudi V2 вставте SIM-картку та, за потреби, карту MicroSD.
 
-![Акумулятор gl-e750v2](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_battery.png){class="glboxshadow"}
+- Навіть коли Mudi V2 вимкнено, стан акумулятора можна перевірити, натиснувши кнопку живлення один раз. Стан акумулятора відобразиться на OLED-екрані.
 
-Переконайтеся, що використовуєте стандартний адаптер живлення 5V/2A. Інакше пристрій може працювати неправильно.
+    ![Акумулятор gl-e750v2](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_battery.png){class="glboxshadow"}
 
-![Акумулятор gl-e750v2](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_charge.png){class="glboxshadow"}
+- Для заряджання пристрою використовуйте стандартний адаптер живлення 5V/2A. Інакше пристрій може працювати неправильно.
 
----
+    ![Акумулятор gl-e750v2](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_charge.png){class="glboxshadow"}
 
 ## Інтернет {#internet}
 

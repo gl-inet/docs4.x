@@ -62,7 +62,7 @@ Controleer of de verbonden apparaten toegang hebben tot het netwerk. Als de HaLo
 
 *Het bereik van Wi-Fi HaLow kan oplopen tot 1 km (0.6 mijl), afhankelijk van obstakels, interferentie en de installatieomgeving.*
 
-## Gebruikssituatie 1. Het bereik uitbreiden met één eenheid {#use-case-1-using-a-single-unit-to-extend-coverage}
+## Het bereik uitbreiden met één eenheid {#using-a-single-unit-to-extend-coverage}
 
 Als je bestaande hoofdrouter geen Sub-1 GHz-Wi-Fi ondersteunt, kan het bereik te beperkt zijn om verafgelegen IoT-apparaten te bereiken. Voeg een HaLowLink 2-router toe om de dekking over grote afstanden uit te breiden met de Sub-1 GHz-radio (HaLow), die een bereik heeft tot 1 km (0.6 mijl). Zo blijven afgelegen camera's, sensoren en andere slimme apparaten verbonden.
 
@@ -70,7 +70,7 @@ Als je bestaande hoofdrouter geen Sub-1 GHz-Wi-Fi ondersteunt, kan het bereik te
 
 Zoals hierboven weergegeven, maakt **HaLowLink 2** `192.168.20.0/24` via een Ethernet-kabel of Wi-Fi verbinding met de hoofdrouter **GL-BE9300 Flint 3** `192.168.8.0/24` upstream. Voor Wi-Fi stel je HaLowLink 2 in als repeater. Apparaten zoals camera's en sensoren kunnen daardoor via 2.4 GHz of Sub-1 GHz verbinding blijven maken met Wi-Fi, ook als ze zich ver weg bevinden.
 
-## Gebruikssituatie 2. Grotere afstanden overbruggen met twee eenheden {#use-case-2-using-two-units-for-further-distance}
+## Grotere afstanden overbruggen met twee eenheden {#using-two-units-for-further-distance}
 
 Als je camera's, sensoren en andere IoT-apparaten te ver van je hoofdgebouw staan, kun je twee HaLowLink 2-eenheden inzetten. De hoofdeenheid maakt via Ethernet verbinding met internet. De externe eenheid maakt via een Sub-1 GHz-Wi-Fi-verbinding (HaLow) met groot bereik, tot 1 km*, verbinding met de hoofdeenheid en biedt 2.4 GHz-Wi-Fi op de externe locatie.
 
@@ -184,7 +184,7 @@ Ga links in het webbeheerpaneel naar **CLOUD SERVICES**.
 
 Ga links in het webbeheerpaneel naar **VPN**.
 
-Een VPN (virtual private network) maakt een beveiligde, versleutelde verkeerstunnel tussen je apparaat en de VPN-server. Een VPN biedt extra privacy en beveiliging voor de VPN-client en geeft je toegang tot een extern netwerk aan de kant van de VPN-server.
+Een VPN (virtual private network) maakt een beveiligde, versleutelde tunnel tussen je apparaat en de VPN-server. Een VPN biedt extra privacy en beveiliging voor de VPN-client en geeft je toegang tot een extern netwerk aan de kant van de VPN-server.
 
 Klik op de volgende tabbladen om meer te lezen over de VPN-functies op GL.iNet-routers.
 
@@ -195,6 +195,9 @@ Klik op de volgende tabbladen om meer te lezen over de VPN-functies op GL.iNet-r
 === "VPN Client Profile"
 
     De pagina VPN Client Profile vereenvoudigt het beheer van VPN-clientverbindingen. Je kunt je aanmelden bij bepaalde geïntegreerde VPN-diensten en eenvoudig hun profielen downloaden voor een VPN-verbinding, of handmatig configuratiebestanden uploaden die je van de website van een andere VPN-aanbieder hebt geëxporteerd. Raadpleeg [VPN Client Profile](../../interface_guide/vpn_client_profile.md) voor meer informatie.
+
+    - Raadpleeg [OpenVPN Client](../../interface_guide/openvpn_client.md) om je router als OpenVPN-client in te stellen.
+    - Raadpleeg [WireGuard Client](../../interface_guide/wireguard_client.md) om je router als WireGuard-client in te stellen.
 
 === "OpenVPN Server"
 
@@ -228,7 +231,7 @@ Ga links in het webbeheerpaneel naar **NETWORK**.
 
     Op de pagina DNS kun je aangepaste DNS-servers instellen, bescherming tegen DNS-rebindingaanvallen inschakelen, de DNS-instellingen van alle clients overschrijven en toestaan dat aangepaste DNS de VPN-DNS overschrijft. Je kunt DNS-servers gebruiken die automatisch van upstreamapparaten zijn verkregen of handmatig aangepaste DNS-servers opgeven. Raadpleeg [DNS](../../interface_guide/dns.md) voor meer informatie.
 
----
+<br>
 
 === "IPv6"
 
@@ -326,7 +329,7 @@ Ga links in het webbeheerpaneel naar **SYSTEM**.
 
     Deze schema's geven je meer controle over de werking van de router, zodat deze aan je wensen en behoeften voldoet. Raadpleeg [Scheduled Tasks](../../interface_guide/scheduled_tasks.md) voor meer informatie.
 
----
+<br>
 
 === "Time Zone"
 

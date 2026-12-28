@@ -24,13 +24,12 @@ Mudi V2 (GL-E750V2)는 전 세계 통신사와 호환되는 휴대용 4G LTE 여
 
 ## 패키지 구성품 {#package-contents}
 
-![gl-e750v2 개봉](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/first_time_setup/e750v2_unboxing.jpg){class="glboxshadow"}
+![gl-e750v2 개봉](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/first_time_setup/e750v2_unboxing.png){class="glboxshadow"}
 
 - Mudi V2 (GL-E750V2) 휴대용 4G LTE 라우터 1개
 - 전원 어댑터 1개
 - 변환 플러그 4개(US, EU, UK 및 AU 플러그)
 - 사용 설명서 1개
-- 보증서 1개
 - 이더넷 케이블 1개
 - USB-C 포트 리플리케이터 1개
 - USB-C to USB-C 케이블 1개
@@ -46,34 +45,29 @@ Mudi V2 (GL-E750V2)는 전 세계 통신사와 호환되는 휴대용 4G LTE 여
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/4FzEgmYyy7k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-### 1. SIM 카드 삽입 {#1-insert-a-sim-card}
+1. 뒷면 덮개를 분리하세요.
 
-Mudi V2 (GL-E750V2)에 SIM 카드와 선택 사항인 MicroSD 카드를 삽입하세요.
+    Mudi V2 뒷면의 홈을 지렛대 지점으로 사용하여 작은 뒷면 덮개를 들어 올리세요. 덮개가 약 25도에서 30도 정도로 약간 올라가면 위로 당겨 여세요.
 
-참고: SIM 카드를 사용하는 경우 전원을 켜기 전에 장치에 삽입해야 합니다.
+2. 모서리 근처 기호에 표시된 방향에 따라 슬롯에 SIM 카드를 삽입하세요.
 
-1. Mudi V2 (GL-E750V2)의 뒷면을 향하게 하세요.
-2. 덮개 가장자리 근처의 구멍에 손가락을 넣으세요.
-3. 가장자리를 따라 미세요.
-4. 덮개가 약 25도에서 30도 정도로 약간 올라가면 위로 당겨 여세요.
-5. 모서리 근처 기호에 표시된 방향에 따라 카드 슬롯에 카드를 삽입하세요.
-6. 덮개를 눌러 커버 플레이트를 닫으세요.
+3. 뒷면 덮개를 다시 장착하세요.
 
-### 2. 전원 켜기 {#2-power-on}
+4. 전원 버튼을 눌러 Mudi V2를 켜세요.
 
-전원 버튼을 눌러 장치를 켜세요.
+    ![gl-e750v2 전원 켜기](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_power-on.png){class="glboxshadow"}
 
-![gl-e750v2 전원 켜기](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_power-on.png){class="glboxshadow"}
+**팁**:
 
-Mudi V2 (GL-E750V2)의 전원이 꺼져 있어도 전원 버튼을 눌러 배터리 상태를 확인할 수 있습니다. 전원 버튼을 누르면 OLED 화면에 배터리 상태가 표시됩니다.
+- Mudi V2의 전원을 켜기 전에 SIM 카드와 필요한 경우 MicroSD 카드를 삽입하세요.
 
-![gl-e750v2 배터리](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_battery.png){class="glboxshadow"}
+- Mudi V2의 전원이 꺼져 있어도 전원 버튼을 한 번 누르면 OLED 화면에서 배터리 상태를 확인할 수 있습니다.
 
-표준 5V/2A 전원 어댑터를 사용하세요. 그렇지 않으면 오작동이 발생할 수 있습니다.
+    ![gl-e750v2 배터리](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_battery.png){class="glboxshadow"}
 
-![gl-e750v2 배터리](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_charge.png){class="glboxshadow"}
+- 장치를 충전할 때는 표준 5V/2A 전원 어댑터를 사용하세요. 그렇지 않으면 오작동이 발생할 수 있습니다.
 
----
+    ![gl-e750v2 배터리](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_charge.png){class="glboxshadow"}
 
 ## 인터넷 {#internet}
 

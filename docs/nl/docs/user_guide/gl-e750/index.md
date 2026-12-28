@@ -26,13 +26,12 @@ Houd de aan-uitknop 3 seconden ingedrukt om Standby Mode in of uit te schakelen.
 
 ## Inhoud van de verpakking {#package-contents}
 
-![gl-e750v2 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/first_time_setup/e750v2_unboxing.jpg){class="glboxshadow"}
+![gl-e750v2 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/first_time_setup/e750v2_unboxing.png){class="glboxshadow"}
 
 - 1 x Mudi V2 (GL-E750V2) portable 4G LTE router
 - 1 x Voedingsadapter
 - 4 x Adapters (US-, EU-, UK- en AU-stekkers)
 - 1 X Gebruikershandleiding
-- 1 x Garantiekaart
 - 1 x Ethernet-kabel
 - 1 x USB-C-poortreplicator
 - 1 x USB-C-naar-USB-C-kabel
@@ -48,34 +47,29 @@ Bekijk deze video of volg de stappen om Mudi V2 in te stellen.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/4FzEgmYyy7k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-### 1. Een simkaart plaatsen {#1-insert-a-sim-card}
+1. Verwijder het achterdeksel.
 
-Plaats een simkaart en eventueel een MicroSD-kaart in Mudi V2 (GL-E750V2).
+    Gebruik de inkeping aan de achterkant van Mudi V2 als aangrijpingspunt om het kleine achterdeksel open te wrikken. Trek het deksel omhoog om het te openen wanneer het iets omhoogkomt, tot ongeveer 25 à 30 graden.
 
-Opmerking: als je een simkaart gebruikt, moet je deze in het apparaat plaatsen voordat je het inschakelt.
+2. Plaats een simkaart in de sleuf zoals aangegeven door het symbool bij de hoek.
 
-1. Draai Mudi V2 (GL-E750V2) om.
-2. Steek je vinger in de opening bij de rand van het deksel.
-3. Schuif langs de rand.
-4. Trek het deksel omhoog om het te openen wanneer het iets omhoogkomt, tot ongeveer 25 à 30 graden.
-5. Plaats de kaart in de kaartsleuf zoals aangegeven door het symbool bij de hoek.
-6. Druk het deksel omlaag om het te sluiten.
+3. Plaats het achterdeksel terug.
 
-### 2. Inschakelen {#2-power-on}
+4. Druk op de aan-uitknop om Mudi V2 in te schakelen.
 
-Druk op de aan-uitknop om het apparaat in te schakelen.
+    ![gl-e750v2 poweron](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_power-on.png){class="glboxshadow"}
 
-![gl-e750v2 poweron](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_power-on.png){class="glboxshadow"}
+**Tips**:
 
-Wanneer Mudi V2 (GL-E750V2) is uitgeschakeld, kun je de accustatus nog steeds controleren door op de aan-uitknop te drukken. Het OLED-scherm toont dan de accustatus.
+- Plaats een simkaart en eventueel een MicroSD-kaart in Mudi V2 voordat je het apparaat inschakelt.
 
-![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_battery.png){class="glboxshadow"}
+- Wanneer Mudi V2 is uitgeschakeld, kun je de accustatus nog steeds controleren door eenmaal op de aan-uitknop te drukken. Het OLED-scherm toont dan de accustatus.
 
-Gebruik een standaard 5V/2A-voedingsadapter. Een andere adapter kan storingen veroorzaken.
+    ![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_battery.png){class="glboxshadow"}
 
-![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_charge.png){class="glboxshadow"}
+- Gebruik een standaard 5V/2A-voedingsadapter om het apparaat op te laden. Een andere adapter kan storingen veroorzaken.
 
----
+    ![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_charge.png){class="glboxshadow"}
 
 ## INTERNET {#internet}
 

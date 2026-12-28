@@ -107,33 +107,25 @@ Ethernet、Repeater、Tethering、Cellularのいずれかを使用してMango 2�
 
 Web管理パネルの左側で、**INTERNET**に移動します。
 
-このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。Setup Wizardを使用すると、案内に従ってインターネット接続を設定できます。
-
-設定方法は、[Internet](../../interface_guide/internet.md)を参照してください。
+このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。Setup Wizardを使用すると、案内に従ってインターネット接続を設定できます。詳細は、[Internet](../../interface_guide/internet.md)を参照してください。
 
 ## DNS {#dns}
 
 Web管理パネルの左側で、**DNS**に移動します。
 
-ルーターのDNS設定は、ドメイン名をIPアドレスに変換する方法を制御します。このページでは、上流デバイスから自動取得したDNSサーバーを使用するか、独自のDNSサーバーを設定できます。また、DNSオプションの設定や静的ホストルールの編集も行えます。
-
-設定方法は、[DNS](../../interface_guide/dns_v4.11.md)を参照してください。
+ルーターのDNS設定は、ドメイン名をIPアドレスに変換する方法を制御します。このページでは、上流デバイスから自動取得したDNSサーバーを使用するか、独自のDNSサーバーを設定できます。また、DNSオプションの設定や静的ホストルールの編集も行えます。詳細は、[DNS](../../interface_guide/dns_v4.11.md)を参照してください。
 
 ## Wireless {#wireless}
 
 Web管理パネルの左側で、**WIRELESS**に移動します。
 
-Wirelessページでは、Mango 2のWi-Fiネットワーク（Main Network、Guest Network、IoT Network）を設定できます。各ネットワークは2.4 GHzと5 GHzの帯域に対応しており、それぞれ個別に設定できます。
-
-Wirelessの設定については、[Wireless](../../interface_guide/wireless.md)を参照してください。
+Wirelessページでは、Mango 2のWi-Fiネットワーク（Main Network、Guest Network、IoT Network）を設定できます。各ネットワークは2.4 GHzと5 GHzの帯域に対応しており、それぞれ個別に設定できます。詳細は、[Wireless](../../interface_guide/wireless.md)を参照してください。
 
 ## Clients {#clients}
 
 Web管理パネルの左側で、**CLIENTS**に移動します。
 
-Clients ページには、接続中のデバイスに関する情報が表示されます。各クライアントについて、名前、IPアドレス、MACアドレス、ダウンロード速度、アップロード速度、合計トラフィックを確認でき、クライアントをブロックしたり、その他の操作を実行したりできます。
-
-Clientsの設定については、[Clients](../../interface_guide/clients.md)を参照してください。
+Clients ページには、接続中のデバイスに関する情報が表示されます。各クライアントについて、名前、IPアドレス、MACアドレス、ダウンロード速度、アップロード速度、合計トラフィックを確認でき、クライアントをブロックしたり、その他の操作を実行したりできます。詳細は、[Clients](../../interface_guide/clients.md)を参照してください。
 
 ## クラウドサービス {#cloud-services}
 
@@ -141,43 +133,46 @@ Web管理パネルの左側で、**CLOUD SERVICES**に移動します。
 
 === "GL.iNet Account"
 
-    GL.iNet Accountを使用すると、デバイスとクラウドサービスを接続して管理できます。GoodCloudとglinet Appの両方にシームレスにアクセスでき、安全で快適に利用できます。これにより、いつでもどこからでも、より便利にネットワークを管理できます。
-
-    GL.iNet Accountの設定については、[GL.iNet Account](../../interface_guide/glinet_account.md)を参照してください。
+    GL.iNet Accountを使用すると、デバイスとクラウドサービスを接続して管理できます。GoodCloudとglinet Appの両方にシームレスにアクセスでき、安全で快適に利用できます。これにより、いつでもどこからでも、より便利にネットワークを管理できます。詳細は、[GL.iNet Account](../../interface_guide/glinet_account.md)を参照してください。
 
 === "GoodCloud"
 
-    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"}を使用すると、GL.iNetルーターに簡単にリモートアクセスして管理できます。
-
-    設定方法は、[GoodCloud](../../interface_guide/cloud.md)を参照してください。
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"}を使用すると、GL.iNetルーターに簡単にリモートアクセスして管理できます。詳細は、[GoodCloud](../../interface_guide/cloud.md)を参照してください。
 
 === "GoodPAS"
 
-    GoodPASは、シームレスなリモートアクセスとデバイス管理のための高度なネットワーク機能です。GL.iNetルーターに内蔵されたGoodPAS機能は、トラフィック難読化を内蔵したAmneziaWGプロトコルを使用して、安全で安定した接続を提供します。
-
-    GoodPASは、Main Nodeと1つ以上のClient Nodeの間に安全な接続を確立します。Mango 2はClient Nodeとして動作し、Main Nodeに接続できます。自宅のネットワークにMain Nodeを設定すると、Mango 2に接続したデバイスから自宅のネットワークにリモートアクセスし、そのネットワーク経由でインターネットトラフィックを送信できます。
-
-    設定方法は、[GoodPAS](../../interface_guide/goodpas_4.11.md)を参照してください。
+    GoodPASは、シームレスなリモートアクセスとデバイス管理のためのネットワーク機能です。トラフィック難読化機能を備えたAmneziaWGプロトコルを使用し、VPN接続が検出・傍受される可能性を低減します。GoodPASでは、Main Nodeと1つ以上のClient Nodeの間に安全な接続を確立できます。Mango 2はClient NodeとしてMain Nodeに接続できます。ホームネットワークにMain Nodeを設定すると、Mango 2に接続されたデバイスからホームネットワークにリモートアクセスし、そのホームネットワーク経由でインターネットトラフィックを送信できます。詳細は、[GoodPAS](../../interface_guide/goodpas_4.11.md)を参照してください。
 
 ## VPN {#vpn}
 
 Web管理パネルの左側で、**VPN**に移動します。
 
-VPN（仮想プライベートネットワーク）は、デバイスとVPNサーバー間に安全な暗号化接続を確立します。プライバシーとセキュリティを強化し（VPNクライアント）、リモートネットワークへのアクセスを可能にします（VPNサーバー）。Mango 2はOpenVPNとWireGuardに対応しています。
+VPN（仮想プライベートネットワーク）は、デバイスとVPNサーバーの間に、安全で暗号化されたトラフィックトンネルを作成します。VPNクライアントのプライバシーとセキュリティを強化し、VPNサーバー側のリモートネットワークへのアクセスを可能にします。
 
-=== "OpenVPN"
+以下のタブをクリックすると、GL.iNetルーターのVPN機能を確認できます。
 
-    Mango 2（およびその他の GL.iNet ルーター）は、高いセキュリティを提供する OpenVPN プロトコルをサポートしています。OpenVPN を設定するには、以下のチュートリアルを参照してください。
+=== "VPN Dashboard"
 
-    * [OpenVPNクライアントの設定方法](../../interface_guide/openvpn_client.md)
-    * [OpenVPNサーバーの設定方法](../../interface_guide/openvpn_server.md)
+    VPN Dashboardには、ルーティングルール、接続中のサーバー、トラフィック統計、クライアント仮想IP、接続ログなどのVPN接続の詳細が表示されます。また、VPNキルスイッチ、IPマスカレーディング、MTUなどの詳細設定も行えます。詳細は、[VPN Dashboard](../../interface_guide/vpn_dashboard.md)を参照してください。
 
-=== "WireGuard"
+=== "VPN Client Profile"
 
-    Mango 2（およびその他の GL.iNet ルーター）は、高速で使いやすい WireGuard プロトコルをサポートしています。WireGuard を設定するには、以下のチュートリアルを参照してください。
+    VPN Client Profileページでは、VPNクライアント接続をより簡単に管理できます。統合されている一部のVPNサービスにログインして接続プロファイルをダウンロードしたり、他のVPNプロバイダーのWebサイトからエクスポートした設定ファイルを手動でアップロードしたりできます。詳細は、[VPN Client Profile](../../interface_guide/vpn_client_profile.md)を参照してください。
 
-    * [WireGuardクライアントの設定方法](../../interface_guide/wireguard_client.md)
-    * [WireGuardサーバーの設定方法](../../interface_guide/wireguard_server.md)
+    - ルーターをOpenVPNクライアントとして設定するには、[OpenVPN Client](../../interface_guide/openvpn_client.md)を参照してください。
+    - ルーターをWireGuardクライアントとして設定するには、[WireGuard Client](../../interface_guide/wireguard_client.md)を参照してください。
+
+=== "OpenVPN Server"
+
+    OpenVPNは、仮想プライベートネットワークの技術を使用して、安全なサイトツーサイト接続またはポイントツーポイント接続を確立するオープンソースのVPNプロトコルです。
+
+    Mango 2およびその他のGL.iNetルーターはOpenVPNプロトコルに対応しており、OpenVPNサーバーとして設定できます。詳細は、[OpenVPN Server](../../interface_guide/openvpn_server.md)を参照してください。
+
+=== "WireGuard Server"
+
+    WireGuard®は、最新の暗号技術を利用する、シンプルで高速な現代的なVPNです。IPSecより高速で、シンプルかつ軽量で、使いやすく、複雑さを回避することを目指しています。
+
+    Mango 2およびその他のGL.iNetルーターはWireGuardプロトコルに対応しており、WireGuardサーバーとして設定できます。詳細は、[WireGuard Server](../../interface_guide/wireguard_server.md)を参照してください。
 
 ## ネットワーク {#network}
 
@@ -185,55 +180,39 @@ Web管理パネルの左側で、**NETWORK**に移動します。
 
 === "Multi-WAN"
 
-    Multi-WANは、ルーターに複数のインターネット接続（セルラー、リピーター、イーサネットなど）を同時に設定できるネットワーク機能です。現在のインターネット接続に障害が発生すると、ルーターは自動的に別のインターネット接続に切り替えます。これにより、スムーズで途切れないインターネットアクセスが確保されます。
-
-    Multi-WANの設定については、[Multi-WAN](../../interface_guide/multi-wan.md)を参照してください。
+    Multi-WANは、ルーターに複数のインターネット接続（セルラー、リピーター、イーサネットなど）を同時に設定できるネットワーク機能です。現在のインターネット接続に障害が発生すると、ルーターは自動的に別のインターネット接続に切り替えます。これにより、スムーズで途切れないインターネットアクセスが確保されます。詳細は、[Multi-WAN](../../interface_guide/multi-wan.md)を参照してください。
 
 === "LAN"
 
-    このページでは、**Main Network**、**Guest Network**、**IoT Network**、カスタムの**VLAN Networks**を一元的に設定・管理できます。複数のサブネットを作成・管理して、異なる種類のデバイスやトラフィックを分離できます。
-
-    設定方法については、[LAN](../../interface_guide/lan_4.11.md)を参照してください。
+    このページでは、**Main Network**、**Guest Network**、**IoT Network**、カスタムの**VLAN Networks**を一元的に設定・管理できます。複数のサブネットを作成・管理して、異なる種類のデバイスやトラフィックを分離できます。詳細は、[LAN](../../interface_guide/lan_4.11.md)を参照してください。
 
 === "Ethernet Port"
 
-    Ethernet Portページでは、各ポートの接続状態の確認、Ethernetポートの役割（WAN/LAN）の管理、MACアドレスやネゴシエート速度などの詳細の確認ができます。また、作成済みの任意のサブネットに物理ポートを割り当てることもできます。
+    Ethernet Portページでは、各ポートの接続状態の確認、Ethernetポートの役割（WAN/LAN）の管理、MACアドレスやネゴシエート速度などの詳細の確認ができます。また、作成済みの任意のサブネットに物理ポートを割り当てることもできます。詳細は、[Ethernet Port](../../interface_guide/ethernet_port_v4.10.md)を参照してください。
 
-    Ethernet Portの設定については、[Ethernet Port](../../interface_guide/ethernet_port_v4.10.md)を参照してください。
-
----
+<br>
 
 === "IPv6"
 
-    IPv6（Internet Protocol version 6）は、IPv4 を置き換えるために設計された最新のインターネットプロトコルです。ほぼ無制限の固有IPアドレスを提供する広大なアドレス空間を備え、インターネット接続デバイスの増加に対応するうえで不可欠です。
-
-    IPV6の設定については、[IPV6](../../interface_guide/ipv6.md)を参照してください。
+    IPv6（Internet Protocol version 6）は、IPv4 を置き換えるために設計された最新のインターネットプロトコルです。ほぼ無制限の固有IPアドレスを提供する広大なアドレス空間を備え、インターネット接続デバイスの増加に対応するうえで不可欠です。詳細は、[IPV6](../../interface_guide/ipv6.md)を参照してください。
 
 === "IGMP Snooping"
 
-    IGMPスヌーピングは、イーサネットスイッチでマルチキャストトラフィックを管理および制御するために使用されるネットワーク最適化技術です。
-    
-    IGMPスヌーピングの設定については、[IGMP Snooping](../../interface_guide/igmp_snooping.md)を参照してください。
+    IGMPスヌーピングは、イーサネットスイッチでマルチキャストトラフィックを管理および制御するために使用されるネットワーク最適化技術です。詳細は、[IGMP Snooping](../../interface_guide/igmp_snooping.md)を参照してください。
 
 === "Network Mode"
 
-    Network Modeページでは、さまざまなネットワーク展開要件に合わせてルーターの動作役割を設定できます。家庭のWi-Fiカバレッジから企業向けマルチリンクネットワークまで、用途に応じたモードを選択でき、各モードでは特定のルーター機能を有効または無効にして性能を最適化します。
-
-    設定方法については、[Network Mode](../../interface_guide/network_mode.md)を参照してください。
+    Network Modeページでは、さまざまなネットワーク展開要件に合わせてルーターの動作役割を設定できます。家庭のWi-Fiカバレッジから企業向けマルチリンクネットワークまで、用途に応じたモードを選択でき、各モードでは特定のルーター機能を有効または無効にして性能を最適化します。詳細は、[Network Mode](../../interface_guide/network_mode.md)を参照してください。
 
 === "Network Acceleration"
 
-    ネットワークアクセラレーションは、CPU負荷を削減し、トラフィックパケットの転送を高速化できます。
-
-    ネットワークアクセラレーションの設定については、[Network Acceleration](../../interface_guide/network_acceleration.md)を参照してください。
+    ネットワークアクセラレーションは、CPU負荷を削減し、トラフィックパケットの転送を高速化できます。詳細は、[Network Acceleration](../../interface_guide/network_acceleration.md)を参照してください。
 
 ## フロー制御 {#flow-control}
 
-Web管理パネルの左側で、**FLOW CONTROL**に移動します。
+Web管理パネルの左側で、**FLOW CONTROL**に移動します。ここでParental Controlを有効にできます。
 
-Parental Controlでは、柔軟なスケジュール設定とコンテンツ制限により、お子様のオンライン活動を管理できます。不適切なアプリやWebサイトをワンクリックでブロックしたり、必要に応じてドメインを手動で入力したりできます。
-
-ペアレンタルコントロールの設定については、[Parental Control](../../interface_guide/parental_control_v4.9.md)を参照してください。
+お子様がよく使用するスマートフォンやタブレットなどのデバイスで、インターネットをブロックする時間帯を設定できます。また、不適切なアプリやWebサイトをブロックし、お子様の睡眠の質とオンライン環境を守ることができます。詳細は、[Parental Control](../../interface_guide/parental_control_v4.9.md)を参照してください。
 
 ## セキュリティ {#security}
 
@@ -241,21 +220,15 @@ Web管理パネルの左側で、**SECURITY**に移動します。
 
 === "Port Forwarding"
 
-    ポートフォワーディングにより、リモートサーバーとインターネット上のデバイスがプライベートネットワーク上のデバイスにアクセスできます。
-
-    ポートフォワーディングの設定については、[Port Forwarding](../../interface_guide/port_forwarding.md)を参照してください。
+    ポートフォワーディングにより、リモートサーバーとインターネット上のデバイスがプライベートネットワーク上のデバイスにアクセスできます。詳細は、[Port Forwarding](../../interface_guide/port_forwarding.md)を参照してください。
 
 === "Admin Access"
 
-    Admin Accessでは、不正アクセスからネットワークとルーターを保護するための各種セキュリティ設定を構成できます。
-
-    設定方法については、[Admin Access](../../interface_guide/admin_access.md)を参照してください。
+    Admin Accessでは、不正アクセスからネットワークとルーターを保護するための各種セキュリティ設定を構成できます。詳細は、[Admin Access](../../interface_guide/admin_access.md)を参照してください。
 
 === "NAT Mode"
 
-    NAT Modeページでは、Full Cone NATとSIP ALG（Application Layer Gateway）機能を有効または無効にできます。
-
-    NAT設定については、[NAT Mode](../../interface_guide/nat_settings.md)を参照してください。
+    NAT Modeページでは、Full Cone NATとSIP ALG（Application Layer Gateway）機能を有効または無効にできます。詳細は、[NAT Mode](../../interface_guide/nat_settings.md)を参照してください。
 
 ## アプリケーション {#applications}
 
@@ -263,27 +236,19 @@ Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
 === "Plug-ins"
 
-    プラグインは、既存のコンピュータープログラムに特定の機能を追加するソフトウェアコンポーネントで、機能のカスタマイズや拡張を可能にします。
-
-    プラグインの設定については、[Plug-ins](../../interface_guide/plugins.md)を参照してください。
+    プラグインは、既存のコンピュータープログラムに特定の機能を追加するソフトウェアコンポーネントで、機能のカスタマイズや拡張を可能にします。詳細は、[Plug-ins](../../interface_guide/plugins.md)を参照してください。
 
 === "Dynamic DNS"
 
-    Dynamic DNS（DDNS）は、ドメインに関連付けられたIPアドレスをリアルタイムで自動的に検出およびアップデートします。ドメイン名をルーターの動的なパブリックIPアドレスに対応付けるため、固定IPアドレスがなくてもネットワークにリモートアクセスできます。
-
-    Dynamic DNSの設定については、[Dynamic DNS](../../interface_guide/ddns.md)を参照してください。
+    Dynamic DNS（DDNS）は、ドメインに関連付けられたIPアドレスをリアルタイムで自動的に検出およびアップデートします。ドメイン名をルーターの動的なパブリックIPアドレスに対応付けるため、固定IPアドレスがなくてもネットワークにリモートアクセスできます。詳細は、[Dynamic DNS](../../interface_guide/ddns.md)を参照してください。
 
 === "Network Storage"
 
-    ネットワークストレージとは、複数のユーザーとデバイスがネットワーク上でファイルにアクセスして共有できる集中型データストレージソリューションを指します。
-
-    ネットワークストレージの設定については、[Network Storage](../../interface_guide/network_storage.md)を参照してください。
+    ネットワークストレージとは、複数のユーザーとデバイスがネットワーク上でファイルにアクセスして共有できる集中型データストレージソリューションを指します。詳細は、[Network Storage](../../interface_guide/network_storage.md)を参照してください。
 
 === "Tailscale"
 
-    Tailscaleは、どこからでもデバイスやアプリケーションにアクセスできるVPNサービスです。
-
-    Tailscaleの設定については、[Tailscale](../../interface_guide/tailscale.md)を参照してください。
+    Tailscaleは、どこからでもデバイスやアプリケーションにアクセスできるVPNサービスです。詳細は、[Tailscale](../../interface_guide/tailscale.md)を参照してください。
 
 ## システム {#system}
 
@@ -300,19 +265,17 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * デバイス情報：ルーターのシステムに関する詳細情報（アップタイム、ホスト名、モデル、アーキテクチャ、OpenWrtバージョン、カーネルバージョン、デバイスID、デバイスMAC、デバイスS/N）にアクセスします。
     * 外部ストレージ：ルーターに接続されたUSBドライブやTFカードなどの外部ストレージデバイスの状態を確認します。
 
-    これらの機能により、ルーターの動作を効果的に管理・監視するための重要な情報と制御を利用できます。
-
-    詳細な手順については、[Overview](../../interface_guide/system_overview.md)を参照してください。
+    これらの機能により、ルーターの動作を効果的に管理・監視するための重要な情報と制御を利用できます。詳細は、[Overview](../../interface_guide/system_overview.md)を参照してください。
 
 === "Admin Password"
 
-    Admin Passwordページでは、ルーターの管理インターフェース用パスワードを設定または変更できます。
-
-    管理者パスワードは次の要件を満たす必要があります。
+    Admin Passwordページでは、ルーターの管理インターフェース用パスワードを設定または変更できます。管理者パスワードは次の要件を満たす必要があります。
 
     * 10文字以上63文字以下。
     * 英字（大文字と小文字を区別）、数字、および記号 `` ! @ # $ % ^ & * ( ) _ + - = , . > < | ? / \ [ ] { } : ; " ' ` ~ `` を使用できます。
     * 大文字、小文字、数字、記号のうち、少なくとも2種類を含める必要があります。
+
+    詳細は、[Admin Password](../../interface_guide/admin_password.md)を参照してください。
 
 === "Upgrade"
 
@@ -321,11 +284,9 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * ファームウェアオンラインアップグレード：メーカーのサーバーで最新のファームウェアバージョンを自動的に確認します。オンラインで利用できる場合はインストールできます。
     * ファームウェアローカルアップグレード：コンピューターからファームウェアファイルをアップロードしてルーターをアップデートし、アップグレードバージョンとタイミングを制御できます。
 
-    これらのオプションにより、最新の改善や修正を適用した状態にルーターを保てます。
+    これらのオプションにより、最新の改善や修正を適用した状態にルーターを保てます。詳細は、[Upgrade](../../interface_guide/upgrade.md)を参照してください。
 
-    詳細な手順については、[Upgrade](../../interface_guide/upgrade.md)を参照してください。
-
----
+<br>
 
 === "Scheduled Tasks"
 
@@ -335,29 +296,21 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * スケジュール再起動：ルーターを指定した間隔で自動的に再起動するように設定し、最適なパフォーマンスと安定性の維持に役立ちます。
     * Wi-Fiステータススケジュール：5GHz / 2.4GHzバンドを制御するスケジュールを設定し、ネットワーク可用性と消費電力の管理を改善できます。
 
-    これらのスケジュール機能により、ルーターの動作をより細かく制御し、特定のニーズや好みに合わせられます。
-
-    詳細な手順については、[Scheduled Tasks](../../interface_guide/scheduled_tasks.md)を参照してください。
+    これらのスケジュール機能により、ルーターの動作をより細かく制御し、特定のニーズや好みに合わせられます。詳細は、[Scheduled Tasks](../../interface_guide/scheduled_tasks.md)を参照してください。
 
 === "Time Zone"
 
-    Time Zoneページでは、ルーターの正しいタイムゾーンを設定でき、すべてのスケジュールタスク、ログ、システムイベントが現地時間に基づく正確なタイムスタンプが付けられます。この設定は、正確な記録の維持と、時間ベースの構成の適切な実行に不可欠です。
-
-    詳細な手順については、[Time Zone](../../interface_guide/time_zone.md)を参照してください。
+    Time Zoneページでは、ルーターの正しいタイムゾーンを設定でき、すべてのスケジュールタスク、ログ、システムイベントが現地時間に基づく正確なタイムスタンプが付けられます。この設定は、正確な記録の維持と、時間ベースの構成の適切な実行に不可欠です。詳細は、[Time Zone](../../interface_guide/time_zone.md)を参照してください。
 
 === "Toggle Button Settings"
 
-    Toggle Button Settingsページでは、ルーターの物理トグルボタンを構成でき、ボタンに特定の機能を割り当ててクイックアクセスと制御を可能にします。この機能は、一般的なタスクと設定への便利なショートカットを提供し、ユーザーエクスペリエンスを向上させ、ルーターの管理を簡素化します。
-
-    詳細な手順については、[Toggle Button Settings](../../interface_guide/toggle_button_settings.md)を参照してください。
+    Toggle Button Settingsページでは、ルーターの物理トグルボタンを構成でき、ボタンに特定の機能を割り当ててクイックアクセスと制御を可能にします。この機能は、一般的なタスクと設定への便利なショートカットを提供し、ユーザーエクスペリエンスを向上させ、ルーターの管理を簡素化します。詳細は、[Toggle Button Settings](../../interface_guide/toggle_button_settings.md)を参照してください。
 
 ---
 
 === "Reset Firmware"
 
-    Reset Firmwareページでは、ルーターの現在のファームウェアバージョンをデフォルト設定にリセットし、すべてのカスタム設定を消去できます。この処理により、ルーターは現在インストールされているファームウェアバージョンのデフォルト設定に戻ります。継続的な問題のトラブルシューティングや、現在のファームウェアのデフォルト設定からやり直す場合に便利です。
-
-    詳細な手順については、[Reset Firmware](../../interface_guide/reset_firmware.md)を参照してください。
+    Reset Firmwareページでは、ルーターの現在のファームウェアバージョンをデフォルト設定にリセットし、すべてのカスタム設定を消去できます。この処理により、ルーターは現在インストールされているファームウェアバージョンのデフォルト設定に戻ります。継続的な問題のトラブルシューティングや、現在のファームウェアのデフォルト設定からやり直す場合に便利です。詳細は、[Reset Firmware](../../interface_guide/reset_firmware.md)を参照してください。
 
 === "Log"
 
@@ -369,12 +322,8 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
     * クラウドログ：ルーターに統合されたGoodCloudサービスに関連するインタラクションとアクティビティのログ。
     * Nginxログ：ルーターでNginx Webサーバーを使用している場合のログ。Webトラフィックやサーバー動作の詳細を記録します。
 
-    さらに、このページにはExport Logボタンがあり、収集されたすべてのログをテクニカルサポートによる分析用にエクスポートできます。この機能は、複雑な問題の診断や専門的な支援を受ける際に役立ちます。
-
-    詳細な手順については、[Log](../../interface_guide/log.md)を参照してください。
+    さらに、このページにはExport Logボタンがあり、収集されたすべてのログをテクニカルサポートによる分析用にエクスポートできます。この機能は、複雑な問題の診断や専門的な支援を受ける際に役立ちます。詳細は、[Log](../../interface_guide/log.md)を参照してください。
 
 === "Advanced Settings"
 
-    Advanced Settings ページでは、OpenWrt LuCI インターフェースを通じて高度な設定オプションにアクセスできます。経験豊富なユーザーは、基本インターフェースの範囲を超えて、詳細なネットワーク設定、ファイアウォール設定、その他の高度なシステムカスタマイズを行えます。
-
-    詳細な手順については、[Advanced Settings](../../interface_guide/advanced_settings.md)を参照してください。
+    Advanced Settings ページでは、OpenWrt LuCI インターフェースを通じて高度な設定オプションにアクセスできます。経験豊富なユーザーは、基本インターフェースの範囲を超えて、詳細なネットワーク設定、ファイアウォール設定、その他の高度なシステムカスタマイズを行えます。詳細は、[Advanced Settings](../../interface_guide/advanced_settings.md)を参照してください。

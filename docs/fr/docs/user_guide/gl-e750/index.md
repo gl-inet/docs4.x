@@ -26,13 +26,12 @@ Pour activer ou désactiver le mode veille, appuyez sur le bouton d'alimentation
 
 ## Contenu du colis {#package-contents}
 
-![gl-e750v2 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/first_time_setup/e750v2_unboxing.jpg){class="glboxshadow"}
+![gl-e750v2 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/first_time_setup/e750v2_unboxing.png){class="glboxshadow"}
 
 - 1 x Routeur portable 4G LTE Mudi V2 (GL-E750V2)
 - 1 x Adaptateur secteur
 - 4 x Convertisseurs (prises US, EU, UK et AU)
 - 1 x Manuel d'utilisation
-- 1 x Carte de garantie
 - 1 x Câble Ethernet
 - 1 x Réplicateur de ports USB-C
 - 1 x Câble USB-C vers USB-C
@@ -48,34 +47,29 @@ Regardez cette vidéo ou suivez les étapes ci-dessous pour configurer Mudi V2.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/4FzEgmYyy7k" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-### 1. Insérer une carte SIM {#1-insert-a-sim-card}
+1. Retirez le couvercle arrière.
 
-Insérez une carte SIM et, si nécessaire, une carte MicroSD dans Mudi V2 (GL-E750V2).
+    Utilisez l'encoche à l'arrière du Mudi V2 comme point d'appui pour soulever le petit couvercle arrière. Lorsque le couvercle se soulève légèrement (d'environ 25 à 30 degrés), tirez-le vers le haut pour l'ouvrir.
 
-Remarque : si vous utilisez une carte SIM, vous devez l'insérer dans l'appareil avant de l'allumer.
+2. Insérez une carte SIM dans l'emplacement prévu, en suivant le symbole situé près du coin.
 
-1. Retournez Mudi V2 (GL-E750V2).
-2. Insérez votre doigt dans l'encoche située près du bord du couvercle.
-3. Faites glisser le long du bord.
-4. Lorsque le couvercle se soulève légèrement (d'environ 25 à 30 degrés), tirez-le vers le haut pour l'ouvrir.
-5. Insérez la carte dans l'emplacement prévu, en suivant le symbole situé près du coin.
-6. Appuyez sur le couvercle pour refermer la plaque arrière.
+3. Remettez le couvercle arrière en place.
 
-### 2. Mise sous tension {#2-power-on}
+4. Appuyez sur le bouton d'alimentation pour allumer votre Mudi V2.
 
-Appuyez sur le bouton d'alimentation pour allumer l'appareil.
+    ![gl-e750v2 poweron](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_power-on.png){class="glboxshadow"}
 
-![gl-e750v2 poweron](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_power-on.png){class="glboxshadow"}
+**Conseils** :
 
-Lorsque Mudi V2 (GL-E750V2) est éteint, vous pouvez toujours vérifier l'état de la batterie en appuyant sur le bouton d'alimentation. L'écran OLED affiche l'état de la batterie lorsque vous appuyez sur le bouton.
+- Insérez une carte SIM et, si nécessaire, une carte MicroSD dans Mudi V2 avant de l'allumer.
 
-![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_battery.png){class="glboxshadow"}
+- Lorsque Mudi V2 est éteint, vous pouvez vérifier l'état de la batterie en appuyant une fois sur le bouton d'alimentation. L'écran OLED affiche alors l'état de la batterie.
 
-Assurez-vous d'utiliser un adaptateur secteur standard 5V/2A. Dans le cas contraire, cela peut provoquer un dysfonctionnement.
+    ![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_battery.png){class="glboxshadow"}
 
-![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_charge.png){class="glboxshadow"}
+- Pour charger l'appareil, utilisez un adaptateur secteur standard 5V/2A. Dans le cas contraire, cela peut provoquer un dysfonctionnement.
 
----
+    ![gl-e750v2 battery](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e750/internet/e750v2_charge.png){class="glboxshadow"}
 
 ## INTERNET {#internet}
 

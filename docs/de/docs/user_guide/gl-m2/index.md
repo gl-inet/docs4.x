@@ -55,17 +55,20 @@ Sehen Sie sich dieses Video an oder folgen Sie den untenstehenden Schritten.
 
 GL-M2 (mit installiertem 5G-Modul RM520N-GL) ist mit den folgenden Modellen kompatibel:
 
-- Slate 7 Pro (GL-BE10000)
-- Brume 3 (GL-MT5000)
-- Beryl 7 (GL-MT3600BE)
-- Flint 3e (GL-BE6500)
-- Flint 3 (GL-BE9300)
-- Slate 7 (GL-BE3600)
-- Flint 2 (GL-MT6000)
-- Flint (GL-AX1800)
-- Beryl AX (GL-MT3000)
-- Slate AX (GL-AXT1800)
-- Brume 2 (GL-MT2500)
+- GL-MT6000 (Fortify)
+- GL-MG1300 (Mango 2)
+- GL-BE14000 (Flint 4)
+- GL-BE10000 (Slate 7 Pro)
+- GL-MT5000 (Brume 3)
+- GL-MT3600BE (Beryl 7)
+- GL-BE6500 (Flint 3e)
+- GL-BE9300 (Flint 3)
+- GL-BE3600 (Slate 7)
+- GL-MT6000 (Flint 2)
+- GL-AX1800 (Flint)
+- GL-MT3000 (Beryl AX)
+- GL-AXT1800 (Slate AX)
+- GL-MT2500 (Brume 2)
 
 **Hinweis**: Die oben aufgeführte Liste kompatibler Router wurde mit dem 5G-Modul **RM520N‑GL** validiert. Die Kompatibilität mit anderen Modulen ist nicht garantiert.
 

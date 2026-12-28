@@ -16,10 +16,9 @@ Slate (GL-AR750S) — наш перший дводіапазонний доро�
 - 1 x Slate (GL-AR750S)
 - 1 x Кабель Ethernet
 - 1 x Картка з подякою
-- 1 x Гарантійна картка
 - 1 x Адаптер живлення (вибраний тип вилки)
 
-![Комплект gl-ar750s](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750s/first_time_setup/ar750s_unboxing.jpg){class="glboxshadow"}
+![Комплект gl-ar750s](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750s/first_time_setup/ar750s_unboxing.png){class="glboxshadow"}
 
 ## Технічні характеристики {#specifications}
 

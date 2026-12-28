@@ -44,9 +44,7 @@ Konfigurera Mango med någon av de internetanslutningsmetoder som stöds: Ethern
 
     Anslut routerns WAN-port till en uppströms enhet, till exempel ett modem, med en Ethernet-kabel.
 
-    När internetanslutningen har upprättats visas en grön punkt i avsnittet Ethernet på sidan INTERNET.
-
-    Detaljerade anvisningar finns i [Anslut till internet via en Ethernet-kabel](../../interface_guide/internet_ethernet.md).
+    När internetanslutningen har upprättats visas en grön punkt i avsnittet Ethernet på sidan INTERNET. Mer information finns i [Anslut till internet via en Ethernet-kabel](../../interface_guide/internet_ethernet.md).
 
 === "Repeater"
 
@@ -56,9 +54,7 @@ Konfigurera Mango med någon av de internetanslutningsmetoder som stöds: Ethern
     2. Välj ett Wi-Fi-nätverk bland de tillgängliga nätverken.
     3. Ange lösenordet och klicka sedan på **Apply**.
 
-    När internetanslutningen har upprättats visas en grön punkt i avsnittet Repeater på sidan INTERNET.
-
-    Detaljerade anvisningar finns i [Anslut till internet via ett befintligt Wi-Fi-nätverk](../../interface_guide/internet_repeater.md).
+    När internetanslutningen har upprättats visas en grön punkt i avsnittet Repeater på sidan INTERNET. Mer information finns i [Anslut till internet via ett befintligt Wi-Fi-nätverk](../../interface_guide/internet_repeater.md).
 
 === "Tethering"
 
@@ -68,9 +64,7 @@ Konfigurera Mango med någon av de internetanslutningsmetoder som stöds: Ethern
     2. Öppna Settings på den mobila enheten och aktivera USB Tethering.
     3. Klicka på **Connect** i avsnittet Tethering på sidan INTERNET i webbadministrationspanelen.
 
-    När internetanslutningen har upprättats visas en grön punkt i avsnittet Tethering på sidan INTERNET.
-
-    Detaljerade anvisningar finns i [Anslut till internet via internetdelning med USB](../../interface_guide/internet_tethering.md).
+    När internetanslutningen har upprättats visas en grön punkt i avsnittet Tethering på sidan INTERNET. Mer information finns i [Anslut till internet via internetdelning med USB](../../interface_guide/internet_tethering.md).
 
 === "Cellular"
 
@@ -82,7 +76,7 @@ Konfigurera Mango med någon av de internetanslutningsmetoder som stöds: Ethern
     2. Leta reda på avsnittet Cellular på sidan INTERNET i webbadministrationspanelen och klicka på **Connect**.
     3. När internetanslutningen har upprättats visas en grön punkt i avsnittet Cellular på sidan INTERNET.
 
-    Detaljerade anvisningar finns i [Anslut till internet via ett USB-modem](../../interface_guide/internet_cellular.md).
+    Mer information finns i [Anslut till internet via ett USB-modem](../../interface_guide/internet_cellular.md).
 
 ---
 
@@ -92,45 +86,51 @@ Följande avsnitt beskriver varje meny i navigeringsfältet till vänster i webb
 
 Gå till **INTERNET** till vänster i webbadministrationspanelen.
 
-Den här sidan visar routerns internetanslutningsstatus, Wi-Fi-status och antalet anslutna enheter. Du kan också konfigurera upp till fyra metoder för internetåtkomst: Ethernet, Repeater, Tethering och Cellular, beroende på routermodell.
-
-Läs [Internet](../../interface_guide/internet.md).
+Den här sidan visar routerns internetanslutningsstatus, Wi-Fi-status och antalet anslutna enheter. Du kan också konfigurera upp till fyra metoder för internetåtkomst: Ethernet, Repeater, Tethering och Cellular, beroende på routermodell. Mer information finns i [Internet](../../interface_guide/internet.md).
 
 ## Wireless {#wireless}
 
 Gå till **WIRELESS** till vänster i webbadministrationspanelen.
 
-På sidan Wireless kan du konfigurera inställningar för Wi-Fi-nätverken på 2.4 GHz, bland annat aktivering av Wi-Fi, sändareffekt, Wi-Fi-namn (SSID), säkerhetsläge och lösenord för Wi-Fi, SSID-synlighet, Wi-Fi-läge, bandbredd och kanal.
-
-Mer information finns i [Wireless](../../interface_guide/wireless_v4.8.md).
+På sidan Wireless kan du konfigurera inställningar för Wi-Fi-nätverken på 2.4 GHz, bland annat aktivering av Wi-Fi, sändareffekt, Wi-Fi-namn (SSID), säkerhetsläge och lösenord för Wi-Fi, SSID-synlighet, Wi-Fi-läge, bandbredd och kanal. Mer information finns i [Wireless](../../interface_guide/wireless_v4.8.md).
 
 ## Clients {#clients}
 
 Gå till **CLIENTS** till vänster i webbadministrationspanelen.
 
-På sidan Clients visas information om anslutna enheter. För varje klient visas namn, IP- och MAC-adresser, nedladdnings- och uppladdningshastighet samt total trafik. Du kan även blockera klienten eller utföra andra åtgärder.
-
-Information om hur du konfigurerar Clients finns i [Clients](../../interface_guide/clients.md).
+På sidan Clients visas information om anslutna enheter. För varje klient visas namn, IP- och MAC-adresser, nedladdnings- och uppladdningshastighet samt total trafik. Du kan även blockera klienten eller utföra andra åtgärder. Mer information finns i [Clients](../../interface_guide/clients.md).
 
 ## VPN {#vpn}
 
 Gå till **VPN** till vänster i webbadministrationspanelen.
 
-Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad trafikförbindelse mellan din enhet och VPN-servern. Det ger ett extra lager av integritet och säkerhet (VPN-klient) och låter dig få åtkomst till ett fjärrnätverk (VPN-server). Mango och andra GL.iNet-routrar stöder OpenVPN och WireGuard.
+Ett VPN (virtuellt privat nätverk) skapar en säker, krypterad tunnel mellan din enhet och VPN-servern. Det ger ett extra lager av integritet och säkerhet för VPN-klienten och låter dig nå ett fjärrnätverk på VPN-serverns sida.
 
-=== "OpenVPN"
+OpenVPN är ett VPN-protokoll med öppen källkod som använder teknik för virtuella privata nätverk för att upprätta säkra plats-till-plats- eller punkt-till-punkt-anslutningar.
 
-    Mango och andra GL.iNet-routrar stöder OpenVPN-protokollet, som erbjuder hög säkerhet. Följ guiderna nedan för att konfigurera OpenVPN:
+WireGuard® är ett enkelt, snabbt och modernt VPN som använder avancerad kryptografi. Det är avsett att vara snabbare, enklare, smidigare och mer användbart än IPSec, utan den tillhörande komplexiteten.
 
-    * [Konfigurera en OpenVPN-klient](../../interface_guide/openvpn_client.md)
-    * [Konfigurera en OpenVPN-server](../../interface_guide/openvpn_server.md)
+Klicka på flikarna nedan för mer information om VPN-funktioner på GL.iNet-routrar.
 
-=== "WireGuard"
+=== "VPN Dashboard"
 
-    Mango och andra GL.iNet-routrar stöder WireGuard-protokollet, som erbjuder hög hastighet och enkel användning. Följ guiderna nedan för att konfigurera WireGuard:
+    VPN Dashboard visar information om VPN-anslutningen, till exempel routningsregler, ansluten server, trafikstatistik, klientens virtuella IP-adress och anslutningslogg. Du kan även konfigurera avancerade inställningar som VPN Kill Switch, IP-maskering och MTU. Mer information finns i [VPN Dashboard](../../interface_guide/vpn_dashboard.md).
 
-    * [Konfigurera en WireGuard-klient](../../interface_guide/wireguard_client.md)
-    * [Konfigurera en WireGuard-server](../../interface_guide/wireguard_server.md)
+=== "OpenVPN Client"
+
+    På sidan OpenVPN Client kan du logga in på den integrerade VPN-tjänsten NordVPN och hämta dess profiler för VPN-anslutning. Om du prenumererar på andra VPN-tjänster kan du även ladda upp dina konfigurationsfiler manuellt. Mer information finns i [OpenVPN Client](../../interface_guide/openvpn_client.md).
+
+=== "OpenVPN Server"
+
+    På sidan OpenVPN Server kan du konfigurera routern som en OpenVPN-server. Du kan ändra parametrar som tunnelns IP-adress, överföringsprotokoll, lyssningsport och autentiseringsmetod direkt på sidan innan du exporterar konfigurationsfilen som klienten använder för att ansluta. Mer information finns i [OpenVPN Server](../../interface_guide/openvpn_server.md).
+
+=== "WireGuard Client"
+
+    På sidan WireGuard Client kan du logga in på integrerade VPN-tjänster och hämta deras profiler för VPN-anslutning. Om du prenumererar på andra VPN-tjänster kan du även ladda upp dina konfigurationsfiler manuellt. Mer information finns i [WireGuard Client](../../interface_guide/wireguard_client.md).
+
+=== "WireGuard Server"
+
+    På sidan WireGuard Server kan du konfigurera routern som en WireGuard-server. Du kan ändra parametrar som Tunnel IP, Listen Port och PrivateKey&PublicKey direkt på sidan innan du exporterar konfigurationsfilen som klienten använder för att ansluta. Mer information finns i [WireGuard Server](../../interface_guide/wireguard_server.md).
 
 ## Program {#applications}
 
@@ -138,21 +138,15 @@ Gå till **APPLICATIONS** till vänster i webbadministrationspanelen.
 
 === "Plug-ins"
 
-    Insticksprogram är tilläggsfunktioner som utökar routerns funktionalitet.
-
-    Information om hur du konfigurerar insticksprogram finns i [Plug-ins](../../interface_guide/plugins.md).
+    Insticksprogram är tilläggsfunktioner som utökar routerns funktionalitet. Mer information finns i [Plug-ins](../../interface_guide/plugins.md).
 
 === "Dynamic DNS"
 
-    Dynamic DNS (DDNS) identifierar och uppdaterar automatiskt IP-adressen som är kopplad till en domän i realtid. Tjänsten kopplar ett domännamn till routerns dynamiska offentliga IP-adress, så att du kan fjärransluta till nätverket utan en statisk IP-adress.
-
-    Information om hur du konfigurerar Dynamic DNS finns i [Dynamic DNS](../../interface_guide/ddns.md).
+    Dynamic DNS (DDNS) identifierar och uppdaterar automatiskt IP-adressen som är kopplad till en domän i realtid. Tjänsten kopplar ett domännamn till routerns dynamiska offentliga IP-adress, så att du kan fjärransluta till nätverket utan en statisk IP-adress. Mer information finns i [Dynamic DNS](../../interface_guide/ddns.md).
 
 === "GoodCloud"
 
-    GL.iNets molnhanteringstjänst [GoodCloud](https://www.goodcloud.xyz){target="_blank"} är ett enkelt sätt att fjärransluta till och hantera GL.iNet-routrar.
-
-    Information om hur du konfigurerar GoodCloud finns i [GoodCloud](../../interface_guide/cloud.md).
+    GL.iNets molnhanteringstjänst [GoodCloud](https://www.goodcloud.xyz){target="_blank"} är ett enkelt sätt att fjärransluta till och hantera GL.iNet-routrar. Mer information finns i [GoodCloud](../../interface_guide/cloud.md).
 
 ## Network {#network}
 
@@ -166,13 +160,11 @@ Gå till **NETWORK** till vänster i webbadministrationspanelen.
     * Open Ports: Övervaka och styr vilka portar som är öppna på routern för att förhindra obehörig åtkomst och möjliga säkerhetshot.
     * DMZ (Demilitarized Zone): Exponera en enhet mot internet genom att vidarebefordra all inkommande trafik till den.
 
-    Information om hur du konfigurerar brandväggsrelaterade inställningar finns i [Firewall](../../interface_guide/firewall.md).
+    Mer information finns i [Firewall](../../interface_guide/firewall.md).
 
 === "Multi-WAN"
 
-    Multi-WAN är en nätverksfunktion som gör att du kan konfigurera routern med flera internetanslutningar (t.ex. mobilnät, repeater och Ethernet) samtidigt. Om den aktuella internetanslutningen slutar fungera växlar routern automatiskt till en annan internetanslutning. Det ger en smidig och oavbruten internetåtkomst.
-
-    Information om hur du konfigurerar Multi-WAN finns i [Multi-WAN](../../interface_guide/multi-wan.md).
+    Multi-WAN är en nätverksfunktion som gör att du kan konfigurera routern med flera internetanslutningar (t.ex. mobilnät, repeater och Ethernet) samtidigt. Om den aktuella internetanslutningen slutar fungera växlar routern automatiskt till en annan internetanslutning. Det ger en smidig och oavbruten internetåtkomst. Mer information finns i [Multi-WAN](../../interface_guide/multi-wan.md).
 
 === "LAN"
 
@@ -183,9 +175,9 @@ Gå till **NETWORK** till vänster i webbadministrationspanelen.
     * DHCP: Aktivera eller konfigurera Dynamic Host Configuration Protocol, som automatiskt tilldelar IP-adresser till enheter i nätverket.
     * Address Reservation: Reservera särskilda IP-adresser för vissa enheter så att de alltid får samma IP-adress från DHCP-servern.
 
-    Information om hur du konfigurerar LAN finns i [Lan](../../interface_guide/lan.md).
+    Mer information finns i [Lan](../../interface_guide/lan.md).
 
----
+<br>
 
 === "DNS"
 
@@ -195,9 +187,7 @@ Gå till **NETWORK** till vänster i webbadministrationspanelen.
     * Manual DNS: Ange valfria DNS-servrar manuellt för anpassad kontroll över DNS-frågor och eventuellt snabbare uppslagning.
     * DNS Proxy: Aktivera DNS-proxy för att dirigera DNS-förfrågningar från enheterna via en angiven DNS-server och få ytterligare kontroll över DNS-trafiken.
 
-    Med dessa inställningar kan du optimera nätverkets DNS-prestanda och säkerhet efter dina behov.
-
-    Information om hur du konfigurerar DNS finns i [DNS](../../interface_guide/dns.md).
+    Med dessa inställningar kan du optimera nätverkets DNS-prestanda och säkerhet efter dina behov. Mer information finns i [DNS](../../interface_guide/dns.md).
 
 === "Network Mode"
 
@@ -208,7 +198,7 @@ Gå till **NETWORK** till vänster i webbadministrationspanelen.
     * Extender: Fungerar som räckviddsförlängare och förstärker signalen från det befintliga trådlösa nätverket för att täcka ett större område och eliminera döda zoner.
     * WDS (Wireless Distribution System): Liknar Extender. Välj WDS om huvudroutern stöder WDS-läge.
 
-    Information om hur du konfigurerar nätverksläget finns i [Network Mode](../../interface_guide/network_mode.md).
+    Mer information finns i [Network Mode](../../interface_guide/network_mode.md).
 
 === "IPv6"
 
@@ -219,11 +209,9 @@ Gå till **NETWORK** till vänster i webbadministrationspanelen.
     * NAT6: Använd Network Address Translation för IPv6 (NAT6) för att översätta mellan interna och externa IPv6-adresser på ett sätt som liknar NAT för IPv4.
     * Static IPv6: Konfigurera en statisk IPv6-adress för routern manuellt. En fast adress ger en konsekvent anslutning och enklare hantering av nätverkstjänster.
 
-    Dessa lägen ger flexibla konfigurationsalternativ för IPv6 som passar olika nätverksmiljöer.
+    Dessa lägen ger flexibla konfigurationsalternativ för IPv6 som passar olika nätverksmiljöer. Mer information finns i [IPV6](../../interface_guide/ipv6.md).
 
-    Information om hur du konfigurerar IPV6 finns i [IPV6](../../interface_guide/ipv6.md).
-
----
+<br>
 
 === "MAC Address"
 
@@ -233,23 +221,17 @@ Gå till **NETWORK** till vänster i webbadministrationspanelen.
     * Clone: Klona MAC-adressen för en viss klientenhet. Detta är särskilt användbart när nätverksåtkomsten är begränsad till vissa enheter.
     * Manual: Ange en anpassad MAC-adress för routern manuellt. Du kan även använda knappen Random för att generera en slumpmässig MAC-adress, vilket ger flexibilitet och förbättrad integritet.
 
-    Med dessa funktioner kan du hantera routerns MAC-adresser effektivt och säkerställa kompatibilitet och flexibilitet i olika nätverksmiljöer.
-
-    Information om hur du hanterar MAC-adresser finns i [MAC Address](../../interface_guide/mac_address.md).
+    Med dessa funktioner kan du hantera routerns MAC-adresser effektivt och säkerställa kompatibilitet och flexibilitet i olika nätverksmiljöer. Mer information finns i [MAC Address](../../interface_guide/mac_address.md).
 
 === "Drop-in Gateway"
 
-    Drop-in Gateway utökar huvudrouterns funktioner med funktioner som den kanske saknar, däribland AdGuard Home, krypterad DNS och VPN.
-
-    Information om hur du konfigurerar Drop-in Gateway finns i [Konfigurera Drop-in Gateway](../../tutorials/how_to_set_up_drop_in_gateway.md).
+    Drop-in Gateway utökar huvudrouterns funktioner med funktioner som den kanske saknar, däribland AdGuard Home, krypterad DNS och VPN. Mer information finns i [Drop-in Gateway](../../interface_guide/drop-in_gateway.md).
 
 === "IGMP Snooping"
 
     På sidan IGMP Snooping kan du konfigurera inställningar som optimerar hanteringen av multicast-trafik i nätverket. IGMP Snooping lyssnar på och hämtar information från IGMP-protokollpaket och upprättar och underhåller vidarebefordringstabeller för multicast på lager 2. Det säkerställer att multicast-gruppdata endast vidarebefordras till värdar som har anslutit till multicast-gruppen och förhindrar att oönskad multicast-trafik når andra värdar.
 
-    Inställningarna optimerar nätverkets prestanda och effektivitet, särskilt i miljöer med omfattande multicast-trafik, till exempel videoströmning och onlinespel.
-
-    Information om hur du konfigurerar IGMP snooping finns i [IGMP Snooping](../../interface_guide/igmp_snooping.md).
+    Inställningarna optimerar nätverkets prestanda och effektivitet, särskilt i miljöer med omfattande multicast-trafik, till exempel videoströmning och onlinespel. Mer information finns i [IGMP Snooping](../../interface_guide/igmp_snooping.md).
 
 ## System {#system}
 
@@ -265,9 +247,7 @@ Gå till **SYSTEM** till vänster i webbadministrationspanelen.
     * LED Control: Slå på eller av routerns LED-lampor för att anpassa enhetens visuella indikatorer.
     * System Info: Visa detaljerad information om routersystemet, däribland firmwareversion, drifttid och nätverksstatus.
 
-    Dessa funktioner ger viktig information och viktiga kontroller som hjälper dig att effektivt hantera och övervaka routern.
-
-    Detaljerade anvisningar finns i [Overview](../../interface_guide/system_overview.md).
+    Dessa funktioner ger viktig information och viktiga kontroller som hjälper dig att effektivt hantera och övervaka routern. Mer information finns i [Overview](../../interface_guide/system_overview.md).
 
 === "Upgrade"
 
@@ -276,9 +256,7 @@ Gå till **SYSTEM** till vänster i webbadministrationspanelen.
     * Online Upgrade: Sök automatiskt efter den senaste firmwareversionen på tillverkarens server. Du kan installera den senaste versionen om den är tillgänglig online.
     * Local Upgrade: Ladda upp en firmwarefil manuellt från datorn för att uppdatera routern. På så sätt styr du uppgraderingsversionen och tidpunkten.
 
-    Med dessa alternativ kan du hålla routern uppdaterad med de senaste förbättringarna och korrigeringarna.
-
-    Detaljerade anvisningar finns i [Upgrade](../../interface_guide/upgrade.md).
+    Med dessa alternativ kan du hålla routern uppdaterad med de senaste förbättringarna och korrigeringarna. Mer information finns i [Upgrade](../../interface_guide/upgrade.md).
 
 === "Scheduled Tasks"
 
@@ -288,31 +266,23 @@ Gå till **SYSTEM** till vänster i webbadministrationspanelen.
     * Schedule Reboot: Konfigurera routern så att den startas om automatiskt med angivna intervall för att upprätthålla optimal prestanda och stabilitet.
     * 2.4GHz Wi-Fi Status Schedule: Ange ett schema som styr Wi-Fi-bandet 2.4GHz för bättre hantering av nätverkets tillgänglighet och strömförbrukning.
 
-    Dessa schemaläggningsalternativ ger dig större kontroll över routerns funktioner, så att den kan uppfylla dina särskilda behov och önskemål.
+    Dessa schemaläggningsalternativ ger dig större kontroll över routerns funktioner, så att den kan uppfylla dina särskilda behov och önskemål. Mer information finns i [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
 
-    Detaljerade anvisningar finns i [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
-
----
+<br>
 
 === "Admin Password"
 
-    På sidan Admin Password kan du ange eller ändra lösenordet för routerns administratörsgränssnitt, så att endast behöriga användare kan öppna och ändra routerns inställningar. Lösenordet är avgörande för nätverkets säkerhet och integritet och skyddar mot obehörig åtkomst och konfigurationsändringar.
-
-    Detaljerade anvisningar finns i [Admin Password](../../interface_guide/admin_password.md).
+    På sidan Admin Password kan du ange eller ändra lösenordet för routerns administratörsgränssnitt, så att endast behöriga användare kan öppna och ändra routerns inställningar. Lösenordet är avgörande för nätverkets säkerhet och integritet och skyddar mot obehörig åtkomst och konfigurationsändringar. Mer information finns i [Admin Password](../../interface_guide/admin_password.md).
 
 === "Time Zone"
 
-    På sidan Time Zone kan du ange rätt tidszon för routern. Då tidsstämplas alla schemalagda uppgifter, loggar och systemhändelser korrekt enligt din lokala tid. Inställningen är viktig för korrekta register och för att tidsbaserade konfigurationer ska köras på rätt sätt.
-
-    Detaljerade anvisningar finns i [Time Zone](../../interface_guide/time_zone.md).
+    På sidan Time Zone kan du ange rätt tidszon för routern. Då tidsstämplas alla schemalagda uppgifter, loggar och systemhändelser korrekt enligt din lokala tid. Inställningen är viktig för korrekta register och för att tidsbaserade konfigurationer ska köras på rätt sätt. Mer information finns i [Time Zone](../../interface_guide/time_zone.md).
 
 === "Toggle Button Settings"
 
-    På sidan Toggle Button Settings kan du konfigurera routerns fysiska växlingsknapp och tilldela den särskilda funktioner för snabb åtkomst och styrning. Funktionen ger praktiska genvägar till vanliga uppgifter och inställningar och förenklar routerhanteringen.
+    På sidan Toggle Button Settings kan du konfigurera routerns fysiska växlingsknapp och tilldela den särskilda funktioner för snabb åtkomst och styrning. Funktionen ger praktiska genvägar till vanliga uppgifter och inställningar och förenklar routerhanteringen. Mer information finns i [Toggle Button Settings](../../interface_guide/toggle_button_settings.md).
 
-    Detaljerade anvisningar finns i [Toggle Button Settings](../../interface_guide/toggle_button_settings.md).
-
----
+<br>
 
 === "Log"
 
@@ -324,18 +294,12 @@ Gå till **SYSTEM** till vänster i webbadministrationspanelen.
     * Cloud Log: Loggar över interaktioner och aktiviteter som rör GoodCloud-tjänster som är integrerade med routern.
     * Nginx Log: Loggar från Nginx-webbservern, om den används av routern, med information om webbtrafik och serveråtgärder.
 
-    Sidan har dessutom knappen Export Log, som låter dig exportera alla insamlade loggar för analys av den tekniska supporten. Funktionen är mycket användbar för diagnostisering av komplicerade problem och för att få professionell hjälp.
-
-    Detaljerade anvisningar finns i [Log](../../interface_guide/log.md).
+    Sidan har dessutom knappen Export Log, som låter dig exportera alla insamlade loggar för analys av den tekniska supporten. Funktionen är mycket användbar för diagnostisering av komplicerade problem och för att få professionell hjälp. Mer information finns i [Log](../../interface_guide/log.md).
 
 === "Reset Firmware"
 
-    På sidan Reset Firmware kan du återställa routerns aktuella firmwareversion till standardinställningarna. Alla anpassade konfigurationer raderas. Processen återställer routern till standardinställningarna för den installerade firmwareversionen. Det kan vara användbart vid felsökning av återkommande problem eller om du vill börja om med standardkonfigurationen för aktuell firmware.
-
-    Detaljerade anvisningar finns i [Reset Firmware](../../interface_guide/reset_firmware.md).
+    På sidan Reset Firmware kan du återställa routerns aktuella firmwareversion till standardinställningarna. Alla anpassade konfigurationer raderas. Processen återställer routern till standardinställningarna för den installerade firmwareversionen. Det kan vara användbart vid felsökning av återkommande problem eller om du vill börja om med standardkonfigurationen för aktuell firmware. Mer information finns i [Reset Firmware](../../interface_guide/reset_firmware.md).
 
 === "Advanced Settings"
 
-    Sidan Advanced Settings ger åtkomst till avancerade konfigurationsalternativ via OpenWrt LuCI-gränssnittet. Erfarna användare kan finjustera routerns inställningar och funktioner utöver alternativen i det grundläggande gränssnittet. Det omfattar detaljerade nätverkskonfigurationer, brandväggsinställningar och andra avancerade systemanpassningar.
-
-    Detaljerade anvisningar finns i [Advanced Settings](../../interface_guide/advanced_settings.md).
+    Sidan Advanced Settings ger åtkomst till avancerade konfigurationsalternativ via OpenWrt LuCI-gränssnittet. Erfarna användare kan finjustera routerns inställningar och funktioner utöver alternativen i det grundläggande gränssnittet. Det omfattar detaljerade nätverkskonfigurationer, brandväggsinställningar och andra avancerade systemanpassningar. Mer information finns i [Advanced Settings](../../interface_guide/advanced_settings.md).

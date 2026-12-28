@@ -2,7 +2,7 @@
 
 ## Panoramica del prodotto {#product-overview}
 
-Beryl (GL-MT1300) e un router tascabile ad alte prestazioni che offre hardware potente, protocolli di cybersicurezza di alto livello e un design unico e moderno. Come versione avanzata del nostro best-seller Slate (GL-AR750S), Beryl rappresenta la nuova generazione di travel router.
+Beryl (GL-MT1300) è un router tascabile ad alte prestazioni che offre hardware potente, protocolli di cybersicurezza di alto livello e un design unico e moderno. Come versione avanzata del nostro best-seller Slate (GL-AR750S), Beryl rappresenta la nuova generazione di travel router.
 
 ![gl-mt1300 interface](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-mt1300/hardware_info/mt1300_interface.jpg){class="glboxshadow"}
 
@@ -16,10 +16,9 @@ La confezione include:
 - 1 x Beryl (GL-MT1300)
 - 1 x Cavo Ethernet
 - 1 x Biglietto di ringraziamento
-- 1 x Scheda di garanzia
 - 1 x Alimentatore, con tipo di spina selezionato
 
-![gl-mt1300 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-mt1300/first_time_setup/mt1300_unboxing.jpg){class="glboxshadow"}
+![gl-mt1300 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-mt1300/first_time_setup/mt1300_unboxing.png){class="glboxshadow"}
 
 Guarda il [video di unboxing](../../video_library/unboxing_first_set_up.md#gl-mt1300-beryl) di Beryl.
 
@@ -47,7 +46,7 @@ Collega il router a un modem attivo o a un dispositivo di rete attivo tramite un
 
 ### Repeater {#repeater}
 
-Configura il router come repeater per estendere la copertura Wi-Fi di una rete Wi-Fi esistente. Come repeater, riceve e ritrasmette i segnali wireless all'interno del proprio raggio d'azione, estendendone così la copertura. Questo metodo e utile quando un solo router non riesce a coprire l'intera area di utilizzo.
+Configura il router come repeater per estendere la copertura Wi-Fi di una rete Wi-Fi esistente. Come repeater, riceve e ritrasmette i segnali wireless all'interno del proprio raggio d'azione, estendendone così la copertura. Questo metodo è utile quando un solo router non riesce a coprire l'intera area di utilizzo.
 
 [Fai clic qui per scoprire come collegarti a Internet tramite una rete Wi-Fi esistente](../../interface_guide/internet_repeater.md)
 
@@ -63,7 +62,7 @@ Collega la porta USB del router a uno smartphone con dati mobili attivi tramite 
 
 ### Cellular {#cellular}
 
-Collega il router a Internet inserendo un modem USB con supporto cellulare nella porta USB del router. Questo metodo e utile per condividere la connessione Internet di un modem USB con tutti i dispositivi collegati.
+Collega il router a Internet inserendo un modem USB con supporto cellulare nella porta USB del router. Questo metodo è utile per condividere la connessione Internet di un modem USB con tutti i dispositivi collegati.
 
 [Fai clic qui per scoprire come collegarti a Internet tramite modem USB](../../interface_guide/internet_cellular.md)
 
@@ -71,7 +70,7 @@ Collega il router a Internet inserendo un modem USB con supporto cellulare nella
 
 ### Multi-WAN {#multi-wan}
 
-Multi-WAN e una funzione di rete che consente di configurare il router con più connessioni Internet, ad esempio Ethernet e Repeater, contemporaneamente. Se la connessione Internet con priorità più alta si interrompe, il router passera automaticamente a un'altra connessione Internet. Questa funzione e chiamata anche Failover e garantisce un accesso a Internet fluido e ininterrotto.
+Multi-WAN è una funzione di rete che consente di configurare il router con più connessioni Internet, ad esempio Ethernet e Repeater, contemporaneamente. Se la connessione Internet con priorità più alta si interrompe, il router passerà automaticamente a un'altra connessione Internet. Questa funzione e chiamata anche Failover e garantisce un accesso a Internet fluido e ininterrotto.
 
 Vai a [Multi-WAN](../../interface_guide/multi-wan.md) per impostare la priorità di ciascuna connessione Internet.
 
@@ -225,7 +224,7 @@ Visita il tutorial [**Log**](../../interface_guide/log.md).
 
 ### Security {#security}
 
-Questa funzione e disponibile a partire dalla v4.5.
+Questa funzione è disponibile a partire dalla v4.5.
 
 Visita il tutorial [**Security**](../../interface_guide/security.md).
 

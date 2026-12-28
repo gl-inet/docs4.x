@@ -59,9 +59,7 @@ Configurez votre Flint 3 à l'aide de l'une des méthodes de connexion Internet 
 
     Connectez le port WAN du Flint 3 à un appareil en amont (par exemple un modem) à l'aide d'un câble Ethernet.
     
-    Une fois la connexion Internet établie avec succès, un point vert apparaît dans la section Ethernet de la page INTERNET.
-
-    Veuillez consulter [Se connecter à Internet via un câble Ethernet](../../interface_guide/internet_ethernet.md) pour des instructions détaillées.
+    Une fois la connexion Internet établie avec succès, un point vert apparaît dans la section Ethernet de la page INTERNET. Consultez [Se connecter à Internet via un câble Ethernet](../../interface_guide/internet_ethernet.md) pour plus de détails.
 
 === "Repeater"
 
@@ -71,9 +69,7 @@ Configurez votre Flint 3 à l'aide de l'une des méthodes de connexion Internet 
     2. Sélectionnez un réseau Wi-Fi dans la liste des réseaux disponibles.
     3. Saisissez le mot de passe, puis cliquez sur **Apply**.
     
-    Une fois la connexion Internet établie avec succès, un point vert apparaît dans la section Repeater de la page INTERNET.
-
-    Veuillez consulter [Se connecter à Internet via un réseau Wi-Fi existant](../../interface_guide/internet_repeater.md) pour des instructions détaillées.
+    Une fois la connexion Internet établie avec succès, un point vert apparaît dans la section Repeater de la page INTERNET. Consultez [Se connecter à Internet via un réseau Wi-Fi existant](../../interface_guide/internet_repeater.md) pour plus de détails.
 
 === "Tethering"
 
@@ -83,9 +79,7 @@ Configurez votre Flint 3 à l'aide de l'une des méthodes de connexion Internet 
     2. Sur votre appareil mobile, accédez à Settings et activez USB Tethering.
     3. Sur la page INTERNET du panneau d'administration web, cliquez sur **Connect** dans la section Tethering.
     
-    Une fois la connexion Internet établie avec succès, un point vert apparaît dans la section Tethering de la page INTERNET.
-
-    Veuillez consulter [Se connecter à Internet via le partage de connexion USB](../../interface_guide/internet_tethering.md) pour des instructions détaillées.
+    Une fois la connexion Internet établie avec succès, un point vert apparaît dans la section Tethering de la page INTERNET. Consultez [Se connecter à Internet via le partage de connexion USB](../../interface_guide/internet_tethering.md) pour plus de détails.
 
 === "Cellular"
 
@@ -93,9 +87,7 @@ Configurez votre Flint 3 à l'aide de l'une des méthodes de connexion Internet 
 
     Branchez un modem USB cellulaire sur le port USB du Flint 3. Cette méthode est utile pour partager la connexion Internet d'un modem USB avec tous les appareils connectés.
 
-    Une fois la connexion Internet établie avec succès, un point vert apparaît dans la section Cellular de la page INTERNET.
-
-    Veuillez consulter [Se connecter à Internet via le réseau cellulaire](../../interface_guide/internet_cellular.md) pour des instructions détaillées.
+    Une fois la connexion Internet établie avec succès, un point vert apparaît dans la section Cellular de la page INTERNET. Consultez [Se connecter à Internet via le réseau cellulaire](../../interface_guide/internet_cellular.md) pour plus de détails.
 
 ---
     
@@ -105,33 +97,25 @@ Les sections suivantes décrivent chaque menu de la barre de navigation gauche d
 
 Dans la partie gauche du panneau d’administration web, allez dans **INTERNET**.
 
-Cette page affiche l’état de la connexion Internet de votre routeur, l’état du Wi-Fi et le nombre d’appareils connectés. Selon le modèle de votre routeur, elle permet également de configurer jusqu’à quatre méthodes d’accès à Internet : Ethernet, Repeater, Tethering et Cellular. Le Setup Wizard vous guide dans la configuration de l’accès à Internet.
-
-Pour les instructions de configuration, consultez [Internet](../../interface_guide/internet.md).
+Cette page affiche l’état de la connexion Internet de votre routeur, l’état du Wi-Fi et le nombre d’appareils connectés. Selon le modèle de votre routeur, elle permet également de configurer jusqu’à quatre méthodes d’accès à Internet : Ethernet, Repeater, Tethering et Cellular. Le Setup Wizard vous guide dans la configuration de l’accès à Internet. Consultez [Internet](../../interface_guide/internet.md) pour plus de détails.
 
 ## Sans fil {#wireless}
 
 Dans la partie gauche du panneau d’administration web, allez dans **WIRELESS**.
 
-La page Wireless permet de configurer le Wi-Fi MLO ainsi que les réseaux Main Network, Guest Network et IoT Network. Lors de la création d’un réseau Wi-Fi MLO, sélectionnez au moins deux bandes parmi 2.4 GHz, 5 GHz et 6 GHz. Pour les réseaux Main Network, Guest Network et IoT Network, vous pouvez activer et configurer chaque bande séparément, mais le réseau IoT Network ne prend pas en charge la bande 6 GHz.
-
-Pour configurer le Wi-Fi, consultez [Wi-Fi](../../interface_guide/wireless.md).
+La page Wireless permet de configurer le Wi-Fi MLO ainsi que les réseaux Main Network, Guest Network et IoT Network. Lors de la création d’un réseau Wi-Fi MLO, sélectionnez au moins deux bandes parmi 2.4 GHz, 5 GHz et 6 GHz. Pour les réseaux Main Network, Guest Network et IoT Network, vous pouvez activer et configurer chaque bande séparément, mais le réseau IoT Network ne prend pas en charge la bande 6 GHz. Consultez [Wi-Fi](../../interface_guide/wireless.md) pour plus de détails.
 
 ## Mesh {#mesh}
 
 Dans la partie gauche du panneau d’administration web, allez dans **MESH**.
 
-Mesh est une fonctionnalité basée sur la norme Wi-Fi EasyMesh™ qui étend la couverture Wi-Fi à tout le domicile et permet une itinérance transparente. Si vous disposez de plusieurs routeurs GL.iNet, configurez-en un comme routeur principal et les autres comme nœuds mesh pour bénéficier d’une itinérance Wi-Fi transparente dans votre domicile.
-
-Pour configurer Mesh, consultez [Mesh](../../interface_guide/mesh.md).
+Mesh est une fonctionnalité basée sur la norme Wi-Fi EasyMesh™ qui étend la couverture Wi-Fi à tout le domicile et permet une itinérance transparente. Si vous disposez de plusieurs routeurs GL.iNet, configurez-en un comme routeur principal et les autres comme nœuds mesh pour bénéficier d’une itinérance Wi-Fi transparente dans votre domicile. Consultez [Mesh](../../interface_guide/mesh.md) pour plus de détails.
 
 ## Clients {#clients}
 
 Dans la partie gauche du panneau d’administration web, allez dans **CLIENTS**.
 
-La page Clients affiche les informations sur les appareils connectés. Pour chaque client, elle indique le nom, les adresses IP et MAC, les vitesses de téléchargement et d'envoi, le trafic total, et permet également de bloquer le client ou d'effectuer d'autres actions.
-
-Pour configurer les clients, consultez [Clients](../../interface_guide/clients.md).
+La page Clients affiche les informations sur les appareils connectés. Pour chaque client, elle indique le nom, les adresses IP et MAC, les vitesses de téléchargement et d'envoi, le trafic total, et permet également de bloquer le client ou d'effectuer d'autres actions. Consultez [Clients](../../interface_guide/clients.md) pour plus de détails.
 
 ## Services cloud {#cloud-services}
 
@@ -139,41 +123,42 @@ Dans la partie gauche du panneau d’administration web, allez dans **CLOUD SERV
 
 === "GL.iNet Account"
 
-    GL.iNet Account permet de connecter et de gérer vos appareils et services Cloud. Vous pouvez accéder facilement à GoodCloud et à la glinet App afin de gérer votre réseau de façon sécurisée et pratique, où que vous soyez et à tout moment.
-
-    Pour configurer GL.iNet Account, consultez [GL.iNet Account](../../interface_guide/glinet_account.md).
+    GL.iNet Account permet de connecter et de gérer vos appareils et services Cloud. Vous pouvez accéder facilement à GoodCloud et à la glinet App afin de gérer votre réseau de façon sécurisée et pratique, où que vous soyez et à tout moment. Consultez [GL.iNet Account](../../interface_guide/glinet_account.md) pour plus de détails.
 
 === "GoodCloud"
 
-    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} offre une solution simple et pratique pour accéder à distance aux routeurs GL.iNet et les gérer.
-    
-    Pour configurer GoodCloud, consultez [GoodCloud](../../interface_guide/cloud.md).
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} offre une solution simple et pratique pour accéder à distance aux routeurs GL.iNet et les gérer. Consultez [GoodCloud](../../interface_guide/cloud.md) pour plus de détails.
 
 === "GoodPAS"
 
-    GoodPAS est une fonction réseau avancée conçue pour offrir un accès à distance et une gestion des appareils fluides. Développé spécialement pour l'intégration aux routeurs GL.iNet, GoodPAS utilise le protocole AmneziaWG avec obfuscation intégrée du trafic afin d'assurer des connexions sécurisées et stables. GoodPAS vous permet d’accéder à distance à votre réseau domestique. Lorsque votre routeur domestique sert de nœud de sortie GoodPAS, le trafic Internet envoyé via GoodPAS utilise l’adresse IP publique WAN de ce routeur.
-
-    Pour configurer GoodPAS, consultez [GoodPAS](../../interface_guide/goodpas.md).
+    GoodPAS est une fonctionnalité réseau conçue pour faciliter l’accès à distance et la gestion des appareils. Elle utilise le protocole AmneziaWG avec obfuscation du trafic pour réduire les risques de détection et d’interception des connexions VPN. GoodPAS permet d’établir des connexions sécurisées entre un Main Node et un ou plusieurs Client Nodes. Flint 3 peut agir comme Main Node sur votre réseau domestique. Les Client Nodes connectés peuvent accéder à distance à ce réseau et y acheminer leur trafic Internet. Consultez [GoodPAS](../../interface_guide/goodpas.md) pour plus de détails.
 
 ## VPN {#vpn}
 
 Dans la partie gauche du panneau d’administration web, allez dans **VPN**.
 
-Un VPN (réseau privé virtuel) crée un trafic sécurisé et chiffré entre votre appareil et le serveur VPN. Il ajoute une couche supplémentaire de confidentialité et de sécurité (client VPN) et vous permet d'accéder à un réseau distant (serveur VPN). Flint 3 prend en charge OpenVPN et WireGuard.
+Un VPN (réseau privé virtuel) crée un tunnel de trafic sécurisé et chiffré entre votre appareil et le serveur VPN. Il renforce la confidentialité et la sécurité du client VPN et permet d’accéder à un réseau distant du côté du serveur VPN.
 
-=== "OpenVPN" 
-    
-    Flint 3 (comme les autres routeurs GL.iNet) prend en charge le protocole OpenVPN, qui offre un haut niveau de sécurité. Pour configurer OpenVPN, suivez ces tutoriels :
+Cliquez sur les onglets suivants pour découvrir les fonctions VPN des routeurs GL.iNet.
 
-    * [Comment configurer un client OpenVPN](../../interface_guide/openvpn_client.md)
-    * [Comment configurer un serveur OpenVPN](../../interface_guide/openvpn_server.md)
+=== "VPN Dashboard"
 
-=== "WireGuard"
+    Le VPN Dashboard affiche les détails de la connexion VPN, notamment les règles de routage, le serveur connecté, les statistiques de trafic, l’IP virtuelle du client et le journal de connexion. Il permet aussi de configurer des paramètres avancés comme le Kill Switch VPN, le masquage IP et la MTU. Pour plus d’informations, consultez [VPN Dashboard](../../interface_guide/vpn_dashboard.md).
 
-    Flint 3 (comme les autres routeurs GL.iNet) prend en charge le protocole WireGuard, qui offre d'excellentes performances et une grande simplicité d'utilisation. Pour configurer WireGuard, suivez ces tutoriels :
+=== "VPN Client Profile"
 
-    * [Comment configurer un client WireGuard](../../interface_guide/wireguard_client.md)
-    * [Comment configurer un serveur WireGuard](../../interface_guide/wireguard_server.md)
+    La page VPN Client Profile simplifie la gestion des connexions du client VPN. Vous pouvez vous connecter à certains services VPN intégrés et télécharger facilement leurs profils de connexion, ou importer manuellement des fichiers de configuration exportés depuis le site d’un autre fournisseur VPN. Pour plus d’informations, consultez [VPN Client Profile](../../interface_guide/vpn_client_profile.md).
+
+    - Pour configurer le routeur comme client OpenVPN, consultez [OpenVPN Client](../../interface_guide/openvpn_client.md).
+    - Pour configurer le routeur comme client WireGuard, consultez [WireGuard Client](../../interface_guide/wireguard_client.md).
+
+=== "OpenVPN Server"
+
+    OpenVPN est un protocole VPN open source qui utilise des techniques de réseau privé virtuel pour établir des connexions sécurisées de site à site ou de point à point. Vous pouvez configurer le routeur comme serveur OpenVPN. Consultez [OpenVPN Server](../../interface_guide/openvpn_server.md) pour plus de détails.
+
+=== "WireGuard Server"
+
+    WireGuard® est un VPN simple, rapide et moderne qui utilise des techniques cryptographiques de pointe. Il vise à être plus rapide, plus simple, plus léger et plus utile qu’IPSec, sans sa complexité. Vous pouvez configurer le routeur comme serveur WireGuard. Consultez [WireGuard Server](../../interface_guide/wireguard_server.md) pour plus de détails.
 
 ## Réseau {#network}
 
@@ -181,64 +166,43 @@ Dans la partie gauche du panneau d’administration web, allez dans **NETWORK**.
 
 === "Multi-WAN"
 
-    Multi-WAN est une fonctionnalité réseau qui vous permet de configurer votre routeur avec plusieurs connexions Internet (par exemple Cellular, Repeater et Ethernet) en même temps. Si votre connexion Internet actuelle échoue, le routeur bascule automatiquement vers une autre connexion Internet. Cela garantit un accès Internet fluide et ininterrompu.
-
-    Pour configurer Multi-WAN, consultez [Multi-WAN](../../interface_guide/multi-wan.md).
+    Multi-WAN est une fonctionnalité réseau qui vous permet de configurer votre routeur avec plusieurs connexions Internet (par exemple Cellular, Repeater et Ethernet) en même temps. Si votre connexion Internet actuelle échoue, le routeur bascule automatiquement vers une autre connexion Internet. Cela garantit un accès Internet fluide et ininterrompu. Consultez [Multi-WAN](../../interface_guide/multi-wan.md) pour plus de détails.
 
 === "Subnet"
 
-    Cette page permet de configurer et de gérer de manière centralisée **Main Network**, **Guest Network**, **IoT Network** et les **VLAN Networks** personnalisés. Vous pouvez créer et gérer plusieurs sous-réseaux afin d’isoler différents types d’appareils ou de trafic.
-
-    Pour configurer cette fonction, consultez [Subnet](../../interface_guide/subnet.md).
+    Cette page permet de configurer et de gérer de manière centralisée **Main Network**, **Guest Network**, **IoT Network** et les **VLAN Networks** personnalisés. Vous pouvez créer et gérer plusieurs sous-réseaux afin d’isoler différents types d’appareils ou de trafic. Consultez [Subnet](../../interface_guide/subnet.md) pour plus de détails.
 
 === "Ethernet Port"
 
-    La page Ethernet Port permet de consulter l’état de connexion de chaque port, de gérer le rôle des ports Ethernet (WAN/LAN) et d’afficher des détails comme l’adresse MAC et la vitesse négociée. Vous pouvez également affecter des ports physiques aux sous-réseaux que vous avez créés.
+    La page Ethernet Port permet de consulter l’état de connexion de chaque port, de gérer le rôle des ports Ethernet (WAN/LAN) et d’afficher des détails comme l’adresse MAC et la vitesse négociée. Vous pouvez également affecter des ports physiques aux sous-réseaux que vous avez créés. Consultez [Port Ethernet](../../interface_guide/ethernet_port_v4.10.md) pour plus de détails.
 
-    Pour gérer les ports Ethernet, consultez [Port Ethernet](../../interface_guide/ethernet_port_v4.10.md).
-
----
+<br>
 
 === "DNS"
 
-    La page DNS vous permet de définir des serveurs DNS personnalisés, d’activer la protection contre les attaques de rebinding DNS, de remplacer les paramètres DNS de tous les clients et d’autoriser les DNS personnalisés à remplacer les DNS VPN. Vous pouvez utiliser les serveurs DNS obtenus automatiquement auprès des appareils en amont ou spécifier manuellement des serveurs DNS personnalisés.
-
-    Pour configurer le DNS, consultez [DNS](../../interface_guide/dns.md).
+    La page DNS vous permet de définir des serveurs DNS personnalisés, d’activer la protection contre les attaques de rebinding DNS, de remplacer les paramètres DNS de tous les clients et d’autoriser les DNS personnalisés à remplacer les DNS VPN. Vous pouvez utiliser les serveurs DNS obtenus automatiquement auprès des appareils en amont ou spécifier manuellement des serveurs DNS personnalisés. Consultez [DNS](../../interface_guide/dns.md) pour plus de détails.
 
 === "IPv6"
 
-    IPv6, ou Internet Protocol version 6, est la version la plus récente du protocole Internet, conçue pour remplacer IPv4. Elle offre un espace d'adressage bien plus vaste, permettant un nombre pratiquement illimité d'adresses IP uniques, ce qui est essentiel pour répondre au nombre croissant d'appareils connectés à Internet.
-    
-    Pour configurer IPv6, consultez [IPv6](../../interface_guide/ipv6.md).
+    IPv6, ou Internet Protocol version 6, est la version la plus récente du protocole Internet, conçue pour remplacer IPv4. Elle offre un espace d'adressage bien plus vaste, permettant un nombre pratiquement illimité d'adresses IP uniques, ce qui est essentiel pour répondre au nombre croissant d'appareils connectés à Internet. Consultez [IPv6](../../interface_guide/ipv6.md) pour plus de détails.
 
 === "IGMP Snooping"
 
-    L'IGMP snooping est une technique d'optimisation réseau utilisée dans les commutateurs Ethernet pour gérer et contrôler le trafic multicast.
+    L'IGMP snooping est une technique d'optimisation réseau utilisée dans les commutateurs Ethernet pour gérer et contrôler le trafic multicast. Consultez [IGMP Snooping](../../interface_guide/igmp_snooping.md) pour plus de détails.
     
-    Pour configurer IGMP Snooping, consultez [IGMP Snooping](../../interface_guide/igmp_snooping.md).
-    
----
+<br>
 
 === "Network Mode"
 
-    La page Network Mode permet de configurer le rôle opérationnel du routeur pour répondre à différents besoins de déploiement réseau. Vous pouvez choisir parmi plusieurs modes, de la couverture Wi-Fi domestique aux réseaux multi-liens d'entreprise ; chaque mode active ou désactive des fonctions précises du routeur afin d'optimiser les performances.
-
-    Pour configurer cette fonction, consultez [Network Mode](../../interface_guide/network_mode.md).
+    La page Network Mode permet de configurer le rôle opérationnel du routeur pour répondre à différents besoins de déploiement réseau. Vous pouvez choisir parmi plusieurs modes, de la couverture Wi-Fi domestique aux réseaux multi-liens d'entreprise ; chaque mode active ou désactive des fonctions précises du routeur afin d'optimiser les performances. Consultez [Network Mode](../../interface_guide/network_mode.md) pour plus de détails.
 
 === "Drop-in Gateway"
 
-    Drop-in Gateway étend les fonctionnalités de votre routeur principal, notamment AdGuard Home, le DNS chiffré et le client VPN.
-    
-    Pour configurer Drop-in Gateway, consultez les liens suivants :
-    
-    - [Drop-in Gateway](../../interface_guide/drop-in_gateway.md)
-    - [Comment configurer Drop-in Gateway](../../tutorials/how_to_set_up_drop_in_gateway.md)
+    Drop-in Gateway étend les fonctionnalités de votre routeur principal, notamment AdGuard Home, le DNS chiffré et le client VPN. Consultez [Drop-in Gateway](../../interface_guide/drop-in_gateway.md) pour plus de détails.
 
 === "Accélération réseau"
 
-    L'accélération réseau peut réduire la charge du CPU et accélérer le transfert des paquets réseau.
-    
-    Pour configurer l'accélération réseau, consultez [Accélération réseau](../../interface_guide/network_acceleration.md).
+    L'accélération réseau peut réduire la charge du CPU et accélérer le transfert des paquets réseau. Consultez [Accélération réseau](../../interface_guide/network_acceleration.md) pour plus de détails.
 
 ## Contrôle du trafic {#flow-control}
 
@@ -248,41 +212,29 @@ Dans la partie gauche du panneau d’administration web, allez dans **FLOW CONTR
 
     DPI (Deep Packet Inspection) est une fonction essentielle de la gestion intelligente des réseaux. Elle dépasse les limites des routeurs traditionnels, qui identifient uniquement les adresses source ou de destination, en analysant en profondeur le contenu des paquets. La comparaison avec une bibliothèque de signatures identifie avec précision les applications et sites Web consultés afin d’affiner la classification et le contrôle du trafic.
     
-    Intégrée à [Netify](https://www.netify.ai/){target="_blank"}, la fonction DPI de GL.iNet utilise un module embarqué léger pour un déploiement efficace. Grâce à la base de signatures Netify mise à jour en ligne, elle assure une gestion fiable et un contrôle du réseau plus précis et efficace.
-
-    Pour plus de détails, consultez [DPI Engine](../../interface_guide/dpi_engine.md).
+    Intégrée à [Netify](https://www.netify.ai/){target="_blank"}, la fonction DPI de GL.iNet utilise un module embarqué léger pour un déploiement efficace. Grâce à la base de signatures Netify mise à jour en ligne, elle assure une gestion fiable et un contrôle du réseau plus précis et efficace. Consultez [DPI Engine](../../interface_guide/dpi_engine.md) pour plus de détails.
 
 === "Data Statistics"
 
-    Data Statistics propose un tableau de bord intelligent qui classe et représente l’utilisation du réseau par application. Il permet de surveiller le trafic en temps réel et l’historique afin de mieux comprendre et contrôler le réseau.
-
-    Pour plus de détails, consultez [Data Statistics](../../interface_guide/data_statistics.md).
+    Data Statistics propose un tableau de bord intelligent qui classe et représente l’utilisation du réseau par application. Il permet de surveiller le trafic en temps réel et l’historique afin de mieux comprendre et contrôler le réseau. Consultez [Data Statistics](../../interface_guide/data_statistics.md) pour plus de détails.
 
 === "Content Filter"
 
-    Content Filter assure une sécurité en ligne intelligente grâce à la classification DPI et bloque automatiquement les sites Web dangereux ou malveillants afin de préserver la sécurité du réseau.
+    Content Filter assure une sécurité en ligne intelligente grâce à la classification DPI et bloque automatiquement les sites Web dangereux ou malveillants afin de préserver la sécurité du réseau. Consultez [Content Filter](../../interface_guide/content_filter.md) pour plus de détails.
 
-    Pour plus de détails, consultez [Content Filter](../../interface_guide/content_filter.md).
-
----
+<br>
 
 === "QoS"
 
-    QoS (Quality of Service) optimise l’attribution de la bande passante en donnant la priorité aux activités importantes, par exemple les appels vidéo et les jeux, en cas de congestion. Cela réduit la latence et améliore les performances globales du réseau. Cette fonction s’applique au trafic des clients locaux et des tunnels VPN Client, mais pas au trafic reçu lorsque le routeur fonctionne comme VPN Server.
-
-    Pour plus de détails, consultez [QoS](../../interface_guide/qos.md).
+    QoS (Quality of Service) optimise l’attribution de la bande passante en donnant la priorité aux activités importantes, par exemple les appels vidéo et les jeux, en cas de congestion. Cela réduit la latence et améliore les performances globales du réseau. Cette fonction s’applique au trafic des clients locaux et des tunnels VPN Client, mais pas au trafic reçu lorsque le routeur fonctionne comme VPN Server. Consultez [QoS](../../interface_guide/qos.md) pour plus de détails.
 
 === "SQM"
 
-    SQM (Smart Queue Management) gère intelligemment le trafic réseau du routeur afin de réduire la latence et le « bufferbloat », pour des jeux et des appels vocaux plus fluides.
-
-    Pour plus de détails, consultez [SQM](../../interface_guide/sqm.md).
+    SQM (Smart Queue Management) gère intelligemment le trafic réseau du routeur afin de réduire la latence et le « bufferbloat », pour des jeux et des appels vocaux plus fluides. Consultez [SQM](../../interface_guide/sqm.md) pour plus de détails.
 
 === "Parental Control"
 
-    Parental Control vous permet de gérer les activités en ligne de vos enfants grâce à des horaires flexibles et à des restrictions de contenu. Vous pouvez bloquer les applications et sites web inappropriés en un clic ou saisir manuellement des domaines selon vos besoins.
-
-    Pour configurer le contrôle parental, consultez [contrôle parental](../../interface_guide/parental_control_v4.9.md).
+    Parental Control vous permet de gérer les activités en ligne de vos enfants grâce à des horaires flexibles et à des restrictions de contenu. Vous pouvez bloquer les applications et sites web inappropriés en un clic ou saisir manuellement des domaines selon vos besoins. Consultez [contrôle parental](../../interface_guide/parental_control_v4.9.md) pour plus de détails.
 
 ## Sécurité {#security}
 
@@ -290,15 +242,11 @@ Dans la partie gauche du panneau d’administration web, allez dans **SECURITY**
 
 === "Port Forwarding"
 
-    La redirection de port permet à des serveurs et appareils distants sur Internet d'accéder à des appareils situés sur un réseau privé.
-    
-    Pour configurer la redirection de port, consultez [Redirection de port](../../interface_guide/port_forwarding.md).
+    La redirection de port permet à des serveurs et appareils distants sur Internet d'accéder à des appareils situés sur un réseau privé. Consultez [Redirection de port](../../interface_guide/port_forwarding.md) pour plus de détails.
 
 === "ACL"
 
-    ACL, ou Access Control List, permet de créer des règles de gestion du trafic réseau selon les protocoles de connexion, les adresses des appareils et les ports. Ces règles autorisent ou bloquent l’accès au réseau. Si plusieurs règles ACL sont en conflit, le système applique celle dont la priorité est la plus élevée.
-
-    Pour plus de détails, consultez [ACL](../../interface_guide/acl.md).
+    ACL, ou Access Control List, permet de créer des règles de gestion du trafic réseau selon les protocoles de connexion, les adresses des appareils et les ports. Ces règles autorisent ou bloquent l’accès au réseau. Si plusieurs règles ACL sont en conflit, le système applique celle dont la priorité est la plus élevée. Consultez [ACL](../../interface_guide/acl.md) pour plus de détails.
 
 === "Admin Access"
 
@@ -308,13 +256,11 @@ Dans la partie gauche du panneau d’administration web, allez dans **SECURITY**
     * Contrôle d'accès à distance : configurer et restreindre l'accès à l'interface du routeur depuis des emplacements distants via Internet, renforçant ainsi la protection contre les menaces externes.
     * Ouvrir des ports sur le routeur : contrôler quels ports sont ouverts sur le routeur afin de limiter les vulnérabilités potentielles et les accès non autorisés.
 
-    Pour plus de détails, consultez [Admin Access](../../interface_guide/admin_access.md).
+    Consultez [Admin Access](../../interface_guide/admin_access.md) pour plus de détails.
 
 === "NAT Mode"
 
-    La page NAT Mode vous permet d'activer ou de désactiver les fonctions Full Cone NAT et SIP ALG.
-
-    Pour configurer les paramètres NAT, consultez [NAT Mode](../../interface_guide/nat_settings.md).
+    La page NAT Mode vous permet d'activer ou de désactiver les fonctions Full Cone NAT et SIP ALG. Consultez [NAT Mode](../../interface_guide/nat_settings.md) pour plus de détails.
 
 ## Applications {#applications}
 
@@ -322,53 +268,37 @@ Dans la partie gauche du panneau d’administration web, allez dans **APPLICATIO
 
 === "Plug-ins"
 
-    Un plug-in est un composant logiciel qui ajoute des fonctions ou fonctionnalités spécifiques à un programme informatique existant, afin de permettre sa personnalisation et d'étendre ses capacités.
-    
-    Pour configurer les plug-ins, consultez [Plug-ins](../../interface_guide/plugins.md).
+    Un plug-in est un composant logiciel qui ajoute des fonctions ou fonctionnalités spécifiques à un programme informatique existant, afin de permettre sa personnalisation et d'étendre ses capacités. Consultez [Plug-ins](../../interface_guide/plugins.md) pour plus de détails.
 
 === "Dynamic DNS"
 
-    Le DNS dynamique (DDNS) détecte et met automatiquement à jour en temps réel l'adresse IP associée à un domaine. Il associe un nom de domaine à l'adresse IP publique dynamique de votre routeur, ce qui vous permet d'accéder à votre réseau à distance sans adresse IP statique.
-    
-    Pour configurer le DNS dynamique, consultez [Dynamic DNS](../../interface_guide/ddns.md).
+    Le DNS dynamique (DDNS) détecte et met automatiquement à jour en temps réel l'adresse IP associée à un domaine. Il associe un nom de domaine à l'adresse IP publique dynamique de votre routeur, ce qui vous permet d'accéder à votre réseau à distance sans adresse IP statique. Consultez [Dynamic DNS](../../interface_guide/ddns.md) pour plus de détails.
 
 === "Stockage réseau"
 
-    Le stockage réseau désigne une solution de stockage de données centralisée qui permet à plusieurs utilisateurs et appareils d'accéder aux fichiers et de les partager sur un réseau.
-    
-    Pour configurer le stockage réseau, consultez [Stockage réseau](../../interface_guide/network_storage.md).
+    Le stockage réseau désigne une solution de stockage de données centralisée qui permet à plusieurs utilisateurs et appareils d'accéder aux fichiers et de les partager sur un réseau. Consultez [Stockage réseau](../../interface_guide/network_storage.md) pour plus de détails.
 
 === "AdGuard Home"
 
-    AdGuard Home est une solution de blocage des publicités et des traqueurs à l'échelle du réseau. Elle fonctionne comme un serveur DNS pour filtrer les contenus indésirables sur tous les appareils connectés à un réseau domestique.
-    
-    Pour configurer AdGuard Home, consultez [AdGuard Home](../../interface_guide/adguardhome.md).
+    AdGuard Home est une solution de blocage des publicités et des traqueurs à l'échelle du réseau. Elle fonctionne comme un serveur DNS pour filtrer les contenus indésirables sur tous les appareils connectés à un réseau domestique. Consultez [AdGuard Home](../../interface_guide/adguardhome.md) pour plus de détails.
 
----
+<br>
 
 === "Bark"
 
-    Intégré à Flint 3, le service Bark aide à protéger l’environnement numérique de votre enfant et offre une protection en ligne complète. Il nécessite généralement un abonnement payant. Cependant, dans le cadre de son partenariat avec Bark, GL.iNet offre gratuitement l’offre Bark Home sur certains modèles de routeurs, dont Flint 3, avec une surveillance avancée et des alertes sans frais supplémentaires.
-
-    Pour plus de détails, consultez [Bark](../../interface_guide/bark.md).
+    Intégré à Flint 3, le service Bark aide à protéger l’environnement numérique de votre enfant et offre une protection en ligne complète. Il nécessite généralement un abonnement payant. Cependant, dans le cadre de son partenariat avec Bark, GL.iNet offre gratuitement l’offre Bark Home sur certains modèles de routeurs, dont Flint 3, avec une surveillance avancée et des alertes sans frais supplémentaires. Consultez [Bark](../../interface_guide/bark.md) pour plus de détails.
 
 === "Tailscale"
 
-    Tailscale est un service VPN qui vous permet d'accéder à vos appareils et applications où que vous soyez.
-    
-    Pour configurer Tailscale, consultez [Tailscale](../../interface_guide/tailscale.md).
+    Tailscale est un service VPN qui vous permet d'accéder à vos appareils et applications où que vous soyez. Consultez [Tailscale](../../interface_guide/tailscale.md) pour plus de détails.
 
 === "ZeroTier"
 
-    ZeroTier est une solution de réseau défini par logiciel qui permet de créer des réseaux virtuels sécurisés via Internet, en connectant les appareils comme s'ils se trouvaient sur le même réseau local.
-    
-    Pour configurer ZeroTier, consultez [ZeroTier](../../interface_guide/zerotier.md).
+    ZeroTier est une solution de réseau défini par logiciel qui permet de créer des réseaux virtuels sécurisés via Internet, en connectant les appareils comme s'ils se trouvaient sur le même réseau local. Consultez [ZeroTier](../../interface_guide/zerotier.md) pour plus de détails.
 
 === "Tor"
 
-    Tor, abréviation de The Onion Router, est un réseau axé sur la confidentialité qui permet une communication anonyme sur Internet. Il fait transiter le trafic Internet par une série de serveurs (nœuds) exploités par des bénévoles afin de masquer l'emplacement et l'utilisation de l'utilisateur, ce qui rend les activités en ligne difficiles à tracer.
-    
-    Pour plus de détails, consultez [Tor](../../interface_guide/tor.md).
+    Tor, abréviation de The Onion Router, est un réseau axé sur la confidentialité qui permet une communication anonyme sur Internet. Il fait transiter le trafic Internet par une série de serveurs (nœuds) exploités par des bénévoles afin de masquer l'emplacement et l'utilisation de l'utilisateur, ce qui rend les activités en ligne difficiles à tracer. Consultez [Tor](../../interface_guide/tor.md) pour plus de détails.
 
 ## Système {#system}
 
@@ -385,15 +315,11 @@ Dans la partie gauche du panneau d’administration web, allez dans **SYSTEM**.
     * Informations sur l'appareil : accédez aux informations détaillées du système de votre routeur, notamment la durée de fonctionnement, le nom d'hôte, le modèle, l'architecture, la version d'OpenWrt, la version du noyau, l'ID de l'appareil, la MAC de l'appareil et le S/N de l'appareil.
     * Stockage externe : vérifiez l'état des périphériques de stockage externes connectés au routeur, tels que les clés USB ou les cartes TF.
     
-    Ces fonctions fournissent des informations essentielles et des commandes utiles pour vous aider à gérer et surveiller efficacement le fonctionnement de votre routeur.
-
-    Veuillez consulter [Aperçu](../../interface_guide/system_overview.md) pour des instructions détaillées.
+    Ces fonctions fournissent des informations essentielles et des commandes utiles pour vous aider à gérer et surveiller efficacement le fonctionnement de votre routeur. Consultez [Aperçu](../../interface_guide/system_overview.md) pour plus de détails.
 
 === "Admin Password"
 
-    La page Admin Password permet de gérer le mot de passe de l’interface d’administration du routeur afin que seuls les utilisateurs autorisés puissent modifier les paramètres.
-
-    Pour plus de détails, consultez [Admin Password](../../interface_guide/admin_password.md).
+    La page Admin Password permet de gérer le mot de passe de l’interface d’administration du routeur afin que seuls les utilisateurs autorisés puissent modifier les paramètres. Consultez [Admin Password](../../interface_guide/admin_password.md) pour plus de détails.
 
 === "Mise à niveau"
 
@@ -402,9 +328,7 @@ Dans la partie gauche du panneau d’administration web, allez dans **SYSTEM**.
     * Mise à niveau du firmware en ligne : recherche automatiquement la dernière version du firmware sur le serveur du fabricant. Vous pouvez l'installer si elle est disponible en ligne.
     * Mise à niveau locale du firmware : téléversez manuellement un fichier de firmware depuis votre ordinateur pour mettre à jour le routeur, ce qui vous permet de choisir la version et le moment de la mise à niveau.
 
-    Ces options vous permettent de maintenir votre routeur à jour avec les dernières améliorations et corrections.
-
-    Veuillez consulter [Mise à niveau](../../interface_guide/upgrade.md) pour des instructions détaillées.
+    Ces options vous permettent de maintenir votre routeur à jour avec les dernières améliorations et corrections. Consultez [Mise à niveau](../../interface_guide/upgrade.md) pour plus de détails.
 
 === "Tâches planifiées"
 
@@ -414,23 +338,17 @@ Dans la partie gauche du panneau d’administration web, allez dans **SYSTEM**.
     * Redémarrage planifié : configurez votre routeur pour qu'il redémarre automatiquement à des intervalles définis, afin de maintenir des performances et une stabilité optimales.
     * Programmation de l'état du Wi-Fi : définissez un planning pour contrôler les bandes Wi-Fi 6GHz / 5GHz / 2.4GHz / MLO, afin de mieux gérer la disponibilité du réseau et la consommation d'énergie.
     
-    Ces options de planification vous offrent un meilleur contrôle sur le fonctionnement de votre routeur afin qu'il réponde à vos besoins et préférences.
+    Ces options de planification vous offrent un meilleur contrôle sur le fonctionnement de votre routeur afin qu'il réponde à vos besoins et préférences. Consultez [Tâches planifiées](../../interface_guide/scheduled_tasks.md) pour plus de détails.
 
-    Veuillez consulter [Tâches planifiées](../../interface_guide/scheduled_tasks.md) pour des instructions détaillées.
-
----
+<br>
 
 === "Fuseau horaire"
 
-    La page Fuseau horaire vous permet de définir le fuseau horaire correct pour votre routeur, afin que toutes les tâches planifiées, les journaux et les événements système soient horodatés avec précision selon votre heure locale. Ce paramètre est essentiel pour conserver des enregistrements précis et pour exécuter correctement les configurations basées sur le temps.
-
-    Veuillez consulter [Fuseau horaire](../../interface_guide/time_zone.md) pour des instructions détaillées.
+    La page Fuseau horaire vous permet de définir le fuseau horaire correct pour votre routeur, afin que toutes les tâches planifiées, les journaux et les événements système soient horodatés avec précision selon votre heure locale. Ce paramètre est essentiel pour conserver des enregistrements précis et pour exécuter correctement les configurations basées sur le temps. Consultez [Fuseau horaire](../../interface_guide/time_zone.md) pour plus de détails.
 
 === "Reset Firmware"
 
-    La page Réinitialiser le firmware vous permet de rétablir les paramètres par défaut de la version actuelle du firmware de votre routeur, en effaçant toutes les configurations personnalisées. Ce processus restaure les paramètres par défaut de la version actuellement installée du firmware. Cela peut être utile pour résoudre des problèmes persistants ou repartir d'une configuration propre avec les paramètres par défaut du firmware actuel.
-
-    Pour plus de détails, consultez [Reset Firmware](../../interface_guide/reset_firmware.md).
+    La page Réinitialiser le firmware vous permet de rétablir les paramètres par défaut de la version actuelle du firmware de votre routeur, en effaçant toutes les configurations personnalisées. Ce processus restaure les paramètres par défaut de la version actuellement installée du firmware. Cela peut être utile pour résoudre des problèmes persistants ou repartir d'une configuration propre avec les paramètres par défaut du firmware actuel. Consultez [Reset Firmware](../../interface_guide/reset_firmware.md) pour plus de détails.
 
 === "Journal"
 
@@ -442,15 +360,11 @@ Dans la partie gauche du panneau d’administration web, allez dans **SYSTEM**.
     * Journal Cloud : journaux des interactions et activités liées aux services GoodCloud intégrés au routeur.
     * Journal Nginx : journaux du serveur web Nginx, s'il est utilisé par le routeur, détaillant le trafic web et les opérations du serveur.
     
-    De plus, la page comporte un bouton Export Log, qui vous permet d'exporter tous les journaux collectés pour analyse par le support technique. Cette fonction est précieuse pour diagnostiquer des problèmes complexes et obtenir une assistance professionnelle.
-
-    Veuillez consulter [Journal](../../interface_guide/log.md) pour des instructions détaillées.
+    De plus, la page comporte un bouton Export Log, qui vous permet d'exporter tous les journaux collectés pour analyse par le support technique. Cette fonction est précieuse pour diagnostiquer des problèmes complexes et obtenir une assistance professionnelle. Consultez [Journal](../../interface_guide/log.md) pour plus de détails.
 
 === "Paramètres avancés"
 
-    La page Paramètres avancés donne accès à des options de configuration avancées via l'interface OpenWrt LuCI, permettant aux utilisateurs expérimentés d'affiner les paramètres et fonctionnalités du routeur au-delà des options proposées par l'interface de base. Cela inclut des configurations réseau détaillées, les paramètres du pare-feu et d'autres personnalisations système avancées.
-
-    Veuillez consulter [Paramètres avancés](../../interface_guide/advanced_settings.md) pour des instructions détaillées.
+    La page Paramètres avancés donne accès à des options de configuration avancées via l'interface OpenWrt LuCI, permettant aux utilisateurs expérimentés d'affiner les paramètres et fonctionnalités du routeur au-delà des options proposées par l'interface de base. Cela inclut des configurations réseau détaillées, les paramètres du pare-feu et d'autres personnalisations système avancées. Consultez [Paramètres avancés](../../interface_guide/advanced_settings.md) pour plus de détails.
 
 ## Déclaration UE de conformité {#declaration-of-conformity}
 

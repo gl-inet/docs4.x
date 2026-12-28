@@ -16,10 +16,9 @@ GL-S200 — це мініатюрний шлюз Thread із підтримко�
 - 1 x GL-S200
 - 1 x Кабель Ethernet
 - 1 x Картка з подякою
-- 1 x Гарантійна картка
 - 1 x Адаптер живлення (вибраний тип вилки)
 
-![Комплект gl-s200](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-s200/first_time_setup/s200_unboxing.jpg){class="glboxshadow"}
+![Комплект gl-s200](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-s200/first_time_setup/s200_unboxing.png){class="glboxshadow"}
 
 Перегляньте [відео розпакування](../../video_library/unboxing_first_set_up.md#gl-s200) GL-S200.
 

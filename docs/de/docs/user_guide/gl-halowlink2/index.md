@@ -62,7 +62,7 @@ Prüfen Sie, ob die verbundenen Geräte auf das Netzwerk zugreifen können. Wenn
 
 *Die Reichweite von Wi-Fi HaLow kann abhängig von Hindernissen, Störungen und der Installationsumgebung bis zu 1 km (0.6 miles) betragen.*
 
-## Anwendungsfall 1: Reichweite mit einer Einheit erweitern {#use-case-1-using-a-single-unit-to-extend-coverage}
+## Reichweite mit einer Einheit erweitern {#using-a-single-unit-to-extend-coverage}
 
 Wenn Ihr vorhandener Hauptrouter kein Wi-Fi unter 1 GHz unterstützt, reicht seine Abdeckung möglicherweise nicht bis zu weit entfernten IoT-Geräten. Ergänzen Sie einen HaLowLink-2-Router, um die Abdeckung mit seinem HaLow-Funkmodul unter 1 GHz über größere Entfernungen von bis zu 1 km (0.6 miles) zu erweitern. So bleiben entfernte Kameras, Sensoren und andere intelligente Geräte verbunden.
 
@@ -70,7 +70,7 @@ Wenn Ihr vorhandener Hauptrouter kein Wi-Fi unter 1 GHz unterstützt, reicht sei
 
 Wie oben dargestellt, verbindet sich **HaLowLink 2** `192.168.20.0/24` über ein Ethernet-Kabel oder Wi-Fi mit dem vorgeschalteten Hauptrouter **GL-BE9300 Flint 3** `192.168.8.0/24`. Für die Wi-Fi-Verbindung richten Sie HaLowLink 2 als Repeater ein. Dadurch können Geräte wie Kameras und Sensoren auch aus größerer Entfernung über 2.4 GHz oder unter 1 GHz eine Wi-Fi-Verbindung herstellen.
 
-## Anwendungsfall 2: Größere Entfernungen mit zwei Einheiten überbrücken {#use-case-2-using-two-units-for-further-distance}
+## Größere Entfernungen mit zwei Einheiten überbrücken {#using-two-units-for-further-distance}
 
 Wenn Ihre Kameras, Sensoren und anderen IoT-Geräte zu weit von Ihrem Hauptgebäude entfernt sind, können Sie zwei HaLowLink-2-Einheiten einsetzen. Die Haupteinheit verbindet sich über Ethernet mit dem Internet. Die entfernte Einheit stellt über eine HaLow-Wi-Fi-Verbindung unter 1 GHz mit großer Reichweite von bis zu 1 km* die Verbindung zur Haupteinheit her und bietet am entfernten Standort 2.4-GHz-Wi-Fi.
 
@@ -196,6 +196,9 @@ Klicken Sie auf die folgenden Registerkarten, um mehr über die VPN-Funktionen v
 
     Die Seite VPN Client Profile vereinfacht die Verwaltung von VPN-Client-Verbindungen. Sie können sich bei integrierten VPN-Diensten anmelden und deren Profile für die VPN-Verbindung herunterladen oder Konfigurationsdateien manuell hochladen, die Sie von der Website eines anderen VPN-Anbieters exportiert haben. Weitere Informationen finden Sie unter [VPN Client Profile](../../interface_guide/vpn_client_profile.md).
 
+    - Informationen zur Einrichtung Ihres Routers als OpenVPN-Client finden Sie unter [OpenVPN Client](../../interface_guide/openvpn_client.md).
+    - Informationen zur Einrichtung Ihres Routers als WireGuard-Client finden Sie unter [WireGuard Client](../../interface_guide/wireguard_client.md).
+
 === "OpenVPN Server"
 
     OpenVPN ist ein Open-Source-VPN-Protokoll, das mithilfe virtueller privater Netzwerktechniken sichere Site-to-Site- oder Punkt-zu-Punkt-Verbindungen herstellt.
@@ -228,7 +231,7 @@ Klicken Sie auf die folgenden Registerkarten, um mehr über die VPN-Funktionen v
 
     Auf der Seite DNS können Sie benutzerdefinierte DNS-Server festlegen, den Schutz vor DNS-Rebinding-Angriffen aktivieren, die DNS-Einstellungen aller Clients überschreiben und zulassen, dass benutzerdefiniertes DNS VPN-DNS überschreibt. Sie können automatisch von vorgeschalteten Geräten bezogene DNS-Server verwenden oder eigene DNS-Server manuell festlegen. Weitere Informationen finden Sie unter [DNS](../../interface_guide/dns.md).
 
----
+<br>
 
 === "IPv6"
 
@@ -326,7 +329,7 @@ Sie können damit Zeiten für die Internetsperre auf häufig genutzten Geräten 
 
     Diese Zeitplanoptionen geben Ihnen mehr Kontrolle über den Routerbetrieb, damit er Ihren Anforderungen und Vorlieben entspricht. Weitere Informationen finden Sie unter [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
 
----
+<br>
 
 === "Time Zone"
 

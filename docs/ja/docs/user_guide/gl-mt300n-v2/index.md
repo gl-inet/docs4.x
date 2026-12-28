@@ -92,17 +92,13 @@ Wi-Fi 情報を変更した場合は、新しい認証情報を使ってデバ�
 
 Web管理パネルの左側で、**INTERNET**に移動します。
 
-このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。
-
-設定方法は、[Internet](../../interface_guide/internet.md)を参照してください。
+このページには、ルーターのインターネット接続状態、Wi-Fiの状態、接続デバイス数が表示されます。また、ルーターのモデルに応じて最大4種類のインターネット接続方法（Ethernet、Repeater、Tethering、Cellular）を設定できます。 詳細は、[Internet](../../interface_guide/internet.md)を参照してください。
 
 ## Wireless {#wireless}
 
 Web管理パネルの左側で、**WIRELESS**に移動します。
 
-Wirelessページでは、2.4 GHzのWi-Fiネットワークの設定を行えます。Wi-Fiの有効化、送信電力、Wi-Fi名（SSID）、Wi-Fiセキュリティモードとパスワード、SSIDの表示、Wi-Fiモード、帯域幅、チャネルなどを設定できます。
-
-詳細については、[Wireless](../../interface_guide/wireless_v4.8.md)を参照してください。
+Wirelessページでは、2.4 GHzのWi-Fiネットワークの設定を行えます。Wi-Fiの有効化、送信電力、Wi-Fi名（SSID）、Wi-Fiセキュリティモードとパスワード、SSIDの表示、Wi-Fiモード、帯域幅、チャネルなどを設定できます。 詳細は、[Wireless](../../interface_guide/wireless_v4.8.md)を参照してください。
 
 ## Clients {#clients}
 
@@ -116,21 +112,33 @@ Clients の設定については、[Clients](../../interface_guide/clients.md)�
 
 Web管理パネルの左側で、**VPN**に移動します。
 
-VPN（仮想プライベートネットワーク）は、デバイスと VPN サーバーの間に安全で暗号化された通信を作成します。プライバシーとセキュリティを強化し（VPN クライアント）、リモートネットワークへのアクセスも可能にします（VPN サーバー）。Mango（およびその他の GL.iNet ルーター）は、OpenVPN と WireGuard に対応しています。
+VPN（仮想プライベートネットワーク）は、デバイスとVPNサーバーの間に安全な暗号化トンネルを作成します。VPNクライアントのプライバシーとセキュリティを強化し、VPNサーバー側のリモートネットワークへのアクセスを可能にします。
 
-=== "OpenVPN"
+OpenVPN は、仮想プライベートネットワークの技術を使用して、安全なサイトツーサイト接続やポイントツーポイント接続を確立するオープンソースのVPNプロトコルです。
 
-    Mango（およびその他の GL.iNet ルーター）は、高いセキュリティを提供する OpenVPN プロトコルに対応しています。OpenVPN を設定するには、次のチュートリアルをご覧ください。
+WireGuard® は、最先端の暗号技術を使用する、シンプルで高速な最新のVPNです。IPSec よりも高速で、シンプルかつ軽量で使いやすく、複雑な設定の手間を減らすことを目指しています。
 
-    * [OpenVPN クライアントの設定方法](../../interface_guide/openvpn_client.md)
-    * [OpenVPN サーバーの設定方法](../../interface_guide/openvpn_server.md)
+以下のタブをクリックすると、GL.iNetルーターのVPN機能を確認できます。
 
-=== "WireGuard"
+=== "VPN Dashboard"
 
-    Mango（およびその他の GL.iNet ルーター）は、高速かつ使いやすい WireGuard プロトコルに対応しています。WireGuard を設定するには、次のチュートリアルをご覧ください。
+    VPN Dashboard には、ルーティングルール、接続先サーバー、トラフィック統計、クライアント仮想IP、接続ログなどのVPN接続情報が表示されます。また、VPNキルスイッチ、IPマスカレーディング、MTUなどの詳細設定も行えます。詳細は、[VPN Dashboard](../../interface_guide/vpn_dashboard.md)を参照してください。
 
-    * [WireGuard クライアントの設定方法](../../interface_guide/wireguard_client.md)
-    * [WireGuard サーバーの設定方法](../../interface_guide/wireguard_server.md)
+=== "OpenVPN Client"
+
+    OpenVPN Client ページでは、統合されているVPNサービス NordVPN にログインし、VPN接続に使用するプロファイルを簡単にダウンロードできます。他のVPNサービスを契約している場合は、設定ファイルを手動でアップロードすることもできます。詳細は、[OpenVPN Client](../../interface_guide/openvpn_client.md)を参照してください。
+
+=== "OpenVPN Server"
+
+    OpenVPN Server ページでは、ルーターをOpenVPNサーバーとして設定できます。トンネルIP、通信プロトコル、待受ポート、認証方法などのパラメーターを変更する場合は、クライアントの接続に使用する設定ファイルをエクスポートする前に、このページで直接設定できます。詳細は、[OpenVPN Server](../../interface_guide/openvpn_server.md)を参照してください。
+
+=== "WireGuard Client"
+
+    WireGuard Client ページでは、統合されている一部のVPNサービスにログインし、VPN接続に使用するプロファイルを簡単にダウンロードできます。他のVPNサービスを契約している場合は、設定ファイルを手動でアップロードすることもできます。詳細は、[WireGuard Client](../../interface_guide/wireguard_client.md)を参照してください。
+
+=== "WireGuard Server"
+
+    WireGuard Server ページでは、ルーターをWireGuardサーバーとして設定できます。Tunnel IP、Listen Port、PrivateKey&PublicKeyなどのパラメーターを変更する場合は、クライアントの接続に使用する設定ファイルをエクスポートする前に、このページで直接設定できます。詳細は、[WireGuard Server](../../interface_guide/wireguard_server.md)を参照してください。
 
 ## アプリケーション {#applications}
 
@@ -138,21 +146,15 @@ Web管理パネルの左側で、**APPLICATIONS**に移動します。
 
 === "プラグイン"
 
-    プラグインは、ルーターの機能を拡張する追加機能です。
-
-    設定方法は [プラグイン](../../interface_guide/plugins.md) をご参照ください。
+    プラグインは、ルーターの機能を拡張する追加機能です。 詳細は、[プラグイン](../../interface_guide/plugins.md)を参照してください。
 
 === "ダイナミック DNS"
 
-    ダイナミック DNS（DDNS）は、ドメインに関連付けられた IP アドレスをリアルタイムで自動検出し、更新します。ドメイン名をルーターの動的なパブリックIPアドレスに対応付けるため、固定IPアドレスがなくてもネットワークにリモートアクセスできます。
-
-    設定方法は [Dynamic DNS](../../interface_guide/ddns.md) をご参照ください。
+    ダイナミック DNS（DDNS）は、ドメインに関連付けられた IP アドレスをリアルタイムで自動検出し、更新します。ドメイン名をルーターの動的なパブリックIPアドレスに対応付けるため、固定IPアドレスがなくてもネットワークにリモートアクセスできます。 詳細は、[Dynamic DNS](../../interface_guide/ddns.md)を参照してください。
 
 === "GoodCloud"
 
-    GL.iNet の [GoodCloud](https://www.goodcloud.xyz){target="_blank"} クラウド管理サービスを使うと、GL.iNet ルーターへ簡単にリモートアクセスして管理できます。
-
-    設定方法は [GoodCloud](../../interface_guide/cloud.md) をご参照ください。
+    GL.iNet の [GoodCloud](https://www.goodcloud.xyz){target="_blank"} クラウド管理サービスを使うと、GL.iNet ルーターへ簡単にリモートアクセスして管理できます。 詳細は、[GoodCloud](../../interface_guide/cloud.md)を参照してください。
 
 ## ネットワーク {#network}
 
@@ -166,13 +168,11 @@ Web管理パネルの左側で、**NETWORK**に移動します。
     * Open Ports：ルーターで開放されているポートを監視・制御し、不正アクセスや潜在的なセキュリティ脅威を防ぐのに役立ちます。
     * DMZ（Demilitarized Zone）：すべての受信トラフィックを1台のデバイスに転送し、そのデバイスをインターネットに公開します。
 
-    設定方法は [ファイアウォール](../../interface_guide/firewall.md) をご参照ください。
+    詳細は、[ファイアウォール](../../interface_guide/firewall.md)を参照してください。
 
 === "マルチWAN"
 
-    マルチWANは、ルーターで複数のインターネット接続（例：セルラー、リピーター、イーサネット）を同時に使用できるネットワーク機能です。現在のインターネット接続に障害が発生すると、ルーターは自動的に別のインターネット接続へ切り替えます。これにより、安定した途切れのないインターネット接続を維持できます。
-
-    設定方法は [Multi-WAN](../../interface_guide/multi-wan.md) をご参照ください。
+    マルチWANは、ルーターで複数のインターネット接続（例：セルラー、リピーター、イーサネット）を同時に使用できるネットワーク機能です。現在のインターネット接続に障害が発生すると、ルーターは自動的に別のインターネット接続へ切り替えます。これにより、安定した途切れのないインターネット接続を維持できます。 詳細は、[Multi-WAN](../../interface_guide/multi-wan.md)を参照してください。
 
 === "LAN"
 
@@ -185,7 +185,7 @@ Web管理パネルの左側で、**NETWORK**に移動します。
 
     LANの設定については、[LAN](../../interface_guide/lan.md)を参照してください。
 
----
+<br>
 
 === "DNS"
 
@@ -195,9 +195,7 @@ Web管理パネルの左側で、**NETWORK**に移動します。
     * Manual DNS：任意の DNS サーバーを手動で設定し、DNS クエリを細かく制御したり、名前解決時間の短縮を図ったりできます。
     * DNS Proxy：DNS プロキシを有効にすると、デバイスからの DNS リクエストを指定した DNS サーバー経由でルーティングでき、DNS トラフィックの制御性が高まります。
 
-    これらの設定により、用途に応じてネットワークの DNS 性能とセキュリティを最適化できます。
-
-    設定方法は [DNS](../../interface_guide/dns.md) をご参照ください。
+    これらの設定により、用途に応じてネットワークの DNS 性能とセキュリティを最適化できます。 詳細は、[DNS](../../interface_guide/dns.md)を参照してください。
 
 === "ネットワークモード"
 
@@ -208,7 +206,7 @@ Web管理パネルの左側で、**NETWORK**に移動します。
     * Extender：中継器として動作し、既存の無線ネットワークの信号を強化して、より広いエリアをカバーし、不感帯を減らします。
     * WDS (Wireless Distribution System)：Extender に似ています。メインルーターが WDS モードに対応している場合は、WDS を選択してください。
 
-    設定方法は [ネットワークモード](../../interface_guide/network_mode.md) をご参照ください。
+    詳細は、[ネットワークモード](../../interface_guide/network_mode.md)を参照してください。
 
 === "IPv6"
 
@@ -219,11 +217,9 @@ Web管理パネルの左側で、**NETWORK**に移動します。
     * NAT6：IPv6 向けの Network Address Translation（NAT6）を使用して、内部と外部の IPv6 アドレスを変換します。IPv4 における NAT と同様の動作です。
     * Static IPv6：ルーターに固定 IPv6 アドレスを手動設定し、安定した接続とネットワークサービス管理のしやすさを確保します。
 
-    これらのモードにより、さまざまなネットワーク環境に合わせてIPv6を柔軟に設定できます。
+    これらのモードにより、さまざまなネットワーク環境に合わせてIPv6を柔軟に設定できます。 詳細は、[IPv6](../../interface_guide/ipv6.md)を参照してください。
 
-    設定方法は [IPv6](../../interface_guide/ipv6.md) をご参照ください。
-
----
+<br>
 
 === "MACアドレス"
 
@@ -239,17 +235,13 @@ Web管理パネルの左側で、**NETWORK**に移動します。
 
 === "ドロップイン・ゲートウェイ"
 
-    ドロップイン・ゲートウェイは、AdGuard Home、暗号化 DNS、VPN など、メインルーターにはない機能を追加して拡張します。
-
-    設定方法は、[ドロップイン・ゲートウェイの設定方法](../../tutorials/how_to_set_up_drop_in_gateway.md)をご参照ください。
+    ドロップイン・ゲートウェイは、AdGuard Home、暗号化 DNS、VPN など、メインルーターにはない機能を追加して拡張します。 詳細は、[Drop-in Gateway](../../interface_guide/drop-in_gateway.md)を参照してください。
 
 === "IGMPスヌーピング"
 
     IGMP スヌーピングのページでは、ネットワーク内のマルチキャストトラフィック管理を最適化するための設定ができます。IGMP スヌーピングは、IGMP プロトコルパケットを監視して情報を抽出し、レイヤー 2 のマルチキャスト転送テーブルを作成・維持します。これにより、マルチキャストグループのデータは、そのグループに参加しているホストにだけ転送され、不要なマルチキャストトラフィックが他のホストへ届くのを防ぎます。
 
-    これらの設定は、ストリーミング動画やオンラインゲームのようにマルチキャストトラフィックが多い環境で、ネットワーク性能と効率の向上に役立ちます。
-
-    設定方法は [IGMP Snooping](../../interface_guide/igmp_snooping.md) をご参照ください。
+    これらの設定は、ストリーミング動画やオンラインゲームのようにマルチキャストトラフィックが多い環境で、ネットワーク性能と効率の向上に役立ちます。 詳細は、[IGMP Snooping](../../interface_guide/igmp_snooping.md)を参照してください。
 
 ## システム {#system}
 
@@ -292,7 +284,7 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
 
     詳しい手順は、[スケジュールされたタスク](../../interface_guide/scheduled_tasks.md)をご参照ください。
 
----
+<br>
 
 === "管理者パスワード"
 
@@ -312,7 +304,7 @@ Web管理パネルの左側で、**SYSTEM**に移動します。
 
     詳しい手順は、[トグルボタンの設定](../../interface_guide/toggle_button_settings.md)をご参照ください。
 
----
+<br>
 
 === "ログ"
 

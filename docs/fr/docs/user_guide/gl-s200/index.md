@@ -16,10 +16,9 @@ Le colis comprend :
 - 1 x GL-S200
 - 1 x Câble Ethernet
 - 1 x Carte de remerciement
-- 1 x Carte de garantie
 - 1 x Adaptateur secteur (type de prise sélectionné)
 
-![gl-s200 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-s200/first_time_setup/s200_unboxing.jpg){class="glboxshadow"}
+![gl-s200 unboxing](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-s200/first_time_setup/s200_unboxing.png){class="glboxshadow"}
 
 Regardez la [vidéo de déballage du GL-S200](../../video_library/unboxing_first_set_up.md#gl-s200).
 

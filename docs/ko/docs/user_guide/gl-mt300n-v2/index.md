@@ -44,9 +44,7 @@ Wi-Fi 정보를 변경하면 변경된 인증 정보로 장치를 라우터의 W
 
     이더넷 케이블로 라우터의 WAN 포트와 모뎀 등의 업스트림 장치를 연결하세요.
 
-    인터넷에 성공적으로 연결되면 INTERNET 페이지의 Ethernet 영역에 녹색 점이 표시됩니다.
-
-    자세한 안내는 [이더넷 케이블로 인터넷에 연결](../../interface_guide/internet_ethernet.md)을 참조하세요.
+    인터넷에 성공적으로 연결되면 INTERNET 페이지의 Ethernet 영역에 녹색 점이 표시됩니다. 자세한 내용은 [이더넷 케이블로 인터넷에 연결](../../interface_guide/internet_ethernet.md) 문서를 참조하세요.
 
 === "리피터"
 
@@ -56,9 +54,7 @@ Wi-Fi 정보를 변경하면 변경된 인증 정보로 장치를 라우터의 W
     2. 사용 가능한 네트워크에서 Wi-Fi 네트워크를 선택하세요.
     3. 비밀번호를 입력한 다음 **Apply**를 클릭하세요.
 
-    인터넷에 성공적으로 연결되면 INTERNET 페이지의 Repeater 영역에 녹색 점이 표시됩니다.
-
-    자세한 안내는 [기존 Wi-Fi 네트워크를 통해 인터넷에 연결](../../interface_guide/internet_repeater.md)을 참조하세요.
+    인터넷에 성공적으로 연결되면 INTERNET 페이지의 Repeater 영역에 녹색 점이 표시됩니다. 자세한 내용은 [기존 Wi-Fi 네트워크를 통해 인터넷에 연결](../../interface_guide/internet_repeater.md) 문서를 참조하세요.
 
 === "테더링"
 
@@ -68,9 +64,7 @@ Wi-Fi 정보를 변경하면 변경된 인증 정보로 장치를 라우터의 W
     2. 모바일 장치에서 Settings로 이동하여 USB Tethering을 활성화하세요.
     3. 웹 관리 패널의 INTERNET 페이지에서 Tethering 영역의 **Connect**를 클릭하세요.
 
-    인터넷에 성공적으로 연결되면 INTERNET 페이지의 Tethering 영역에 녹색 점이 표시됩니다.
-
-    자세한 안내는 [USB 테더링으로 인터넷에 연결](../../interface_guide/internet_tethering.md)을 참조하세요.
+    인터넷에 성공적으로 연결되면 INTERNET 페이지의 Tethering 영역에 녹색 점이 표시됩니다. 자세한 내용은 [USB 테더링으로 인터넷에 연결](../../interface_guide/internet_tethering.md) 문서를 참조하세요.
 
 === "셀룰러"
 
@@ -82,7 +76,7 @@ Wi-Fi 정보를 변경하면 변경된 인증 정보로 장치를 라우터의 W
     2. 웹 관리 패널의 INTERNET 페이지에서 Cellular 영역을 찾아 **Connect**를 클릭하세요.
     3. 인터넷에 성공적으로 연결되면 INTERNET 페이지의 Cellular 영역에 녹색 점이 표시됩니다.
 
-    자세한 안내는 [USB 모뎀으로 인터넷에 연결](../../interface_guide/internet_cellular.md)을 참조하세요.
+    자세한 내용은 [USB 모뎀으로 인터넷에 연결](../../interface_guide/internet_cellular.md) 문서를 참조하세요.
 
 ---
 
@@ -116,21 +110,33 @@ Clients 페이지에는 연결된 장치의 정보가 표시됩니다. 각 클�
 
 웹 관리 패널 왼쪽에서 **VPN** 메뉴로 이동하세요.
 
-VPN(가상 사설망)은 장치와 VPN 서버 간에 안전한 암호화 트래픽을 생성합니다. 개인정보 보호와 보안을 강화하고(VPN 클라이언트), 원격 네트워크에 액세스할 수 있게 합니다(VPN 서버). Mango 및 다른 GL.iNet 라우터는 OpenVPN과 WireGuard를 지원합니다.
+VPN(가상 사설망)은 장치와 VPN 서버 사이에 안전한 암호화 터널을 생성합니다. VPN 클라이언트의 개인정보 보호와 보안을 강화하고 VPN 서버 측의 원격 네트워크에 액세스할 수 있도록 합니다.
 
-=== "OpenVPN"
+OpenVPN은 가상 사설망 기술을 사용하여 안전한 사이트 간 연결(site-to-site) 또는 지점 간 연결(point-to-point)을 설정하는 오픈 소스 VPN 프로토콜입니다.
 
-    Mango 및 다른 GL.iNet 라우터는 강력한 보안을 제공하는 OpenVPN 프로토콜을 지원합니다. OpenVPN을 설정하려면 다음 튜토리얼을 따르세요.
+WireGuard®는 최신 암호화 기술을 사용하는 간단하고 빠른 현대적인 VPN입니다. IPSec보다 빠르고 간단하며 가볍고 유용하면서도 복잡한 설정의 부담을 줄이는 것을 목표로 합니다.
 
-    * [OpenVPN 클라이언트 설정 방법](../../interface_guide/openvpn_client.md)
-    * [OpenVPN 서버 설정 방법](../../interface_guide/openvpn_server.md)
+아래 탭을 클릭하여 GL.iNet 라우터의 VPN 기능을 확인하세요.
 
-=== "WireGuard"
+=== "VPN Dashboard"
 
-    Mango 및 다른 GL.iNet 라우터는 뛰어난 속도와 편의성을 제공하는 WireGuard 프로토콜을 지원합니다. WireGuard를 설정하려면 다음 튜토리얼을 따르세요.
+    VPN Dashboard에는 라우팅 규칙, 연결된 서버, 트래픽 통계, 클라이언트 가상 IP, 연결 로그 등 VPN 연결 세부 정보가 표시됩니다. 또한 VPN 킬 스위치, IP 마스커레이딩, MTU 등의 고급 설정을 구성할 수 있습니다. 자세한 내용은 [VPN Dashboard](../../interface_guide/vpn_dashboard.md)를 참조하세요.
 
-    * [WireGuard 클라이언트 설정 방법](../../interface_guide/wireguard_client.md)
-    * [WireGuard 서버 설정 방법](../../interface_guide/wireguard_server.md)
+=== "OpenVPN Client"
+
+    OpenVPN Client 페이지에서는 통합된 VPN 서비스인 NordVPN에 로그인하고 VPN 연결에 사용할 프로필을 간편하게 다운로드할 수 있습니다. 다른 VPN 서비스에 가입한 경우 구성 파일을 수동으로 업로드할 수도 있습니다. 자세한 내용은 [OpenVPN 클라이언트](../../interface_guide/openvpn_client.md)를 참조하세요.
+
+=== "OpenVPN Server"
+
+    OpenVPN Server 페이지에서는 라우터를 OpenVPN 서버로 설정할 수 있습니다. 터널 IP, 전송 프로토콜, 수신 대기 포트, 인증 방법 등의 매개변수를 변경하려면 클라이언트 연결에 사용할 구성 파일을 내보내기 전에 이 페이지에서 직접 설정할 수 있습니다. 자세한 내용은 [OpenVPN 서버](../../interface_guide/openvpn_server.md)를 참조하세요.
+
+=== "WireGuard Client"
+
+    WireGuard Client 페이지에서는 일부 통합 VPN 서비스에 로그인하고 VPN 연결에 사용할 프로필을 간편하게 다운로드할 수 있습니다. 다른 VPN 서비스에 가입한 경우 구성 파일을 수동으로 업로드할 수도 있습니다. 자세한 내용은 [WireGuard 클라이언트](../../interface_guide/wireguard_client.md)를 참조하세요.
+
+=== "WireGuard Server"
+
+    WireGuard Server 페이지에서는 라우터를 WireGuard 서버로 설정할 수 있습니다. Tunnel IP, Listen Port, PrivateKey&PublicKey 등의 매개변수를 변경하려면 클라이언트 연결에 사용할 구성 파일을 내보내기 전에 이 페이지에서 직접 설정할 수 있습니다. 자세한 내용은 [WireGuard 서버](../../interface_guide/wireguard_server.md)를 참조하세요.
 
 ## 애플리케이션 {#applications}
 
@@ -185,7 +191,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 간에 안전한 암호화 트래�
 
     LAN 설정 방법은 [LAN](../../interface_guide/lan.md)을 참조하세요.
 
----
+<br>
 
 === "DNS"
 
@@ -223,7 +229,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 간에 안전한 암호화 트래�
 
     IPv6 설정 방법은 [IPv6](../../interface_guide/ipv6.md)를 참조하세요.
 
----
+<br>
 
 === "MAC 주소"
 
@@ -239,9 +245,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 간에 안전한 암호화 트래�
 
 === "드롭인 게이트웨이"
 
-    드롭인 게이트웨이는 기본 라우터에 없을 수 있는 AdGuard Home, 암호화된 DNS, VPN 등의 기능을 추가하여 기능을 확장합니다.
-
-    드롭인 게이트웨이 설정 방법은 [드롭인 게이트웨이 설정 방법](../../tutorials/how_to_set_up_drop_in_gateway.md)을 참조하세요.
+    드롭인 게이트웨이는 기본 라우터에 없을 수 있는 AdGuard Home, 암호화된 DNS, VPN 등의 기능을 추가하여 기능을 확장합니다. 자세한 내용은 [Drop-in Gateway](../../interface_guide/drop-in_gateway.md) 문서를 참조하세요.
 
 === "IGMP 스누핑"
 
@@ -265,9 +269,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 간에 안전한 암호화 트래�
     * LED Control: 라우터의 LED 조명을 켜거나 꺼서 장치의 시각적 표시를 사용자 지정할 수 있습니다.
     * System Info: 펌웨어 버전, 가동 시간, 네트워크 상태 등 라우터 시스템의 상세 정보를 확인할 수 있습니다.
 
-    이러한 기능은 필수적인 정보와 제어 기능을 제공하여 라우터의 작동을 효과적으로 관리하고 모니터링하는 데 도움이 됩니다.
-
-    자세한 안내는 [개요](../../interface_guide/system_overview.md)를 참조하세요.
+    이러한 기능은 필수적인 정보와 제어 기능을 제공하여 라우터의 작동을 효과적으로 관리하고 모니터링하는 데 도움이 됩니다. 자세한 내용은 [개요](../../interface_guide/system_overview.md) 문서를 참조하세요.
 
 === "업그레이드"
 
@@ -276,9 +278,7 @@ VPN(가상 사설망)은 장치와 VPN 서버 간에 안전한 암호화 트래�
     * Online Upgrade: 제조업체 서버에서 최신 펌웨어 버전을 자동으로 확인합니다. 온라인에서 최신 버전을 사용할 수 있으면 설치할 수 있습니다.
     * Local Upgrade: 컴퓨터에서 펌웨어 파일을 수동으로 업로드하여 라우터를 업데이트합니다. 업그레이드 버전과 시점을 직접 제어할 수 있습니다.
 
-    이러한 옵션을 사용하면 최신 개선 사항과 수정 사항을 적용하여 라우터를 최신 상태로 유지할 수 있습니다.
-
-    자세한 안내는 [업그레이드](../../interface_guide/upgrade.md)를 참조하세요.
+    이러한 옵션을 사용하면 최신 개선 사항과 수정 사항을 적용하여 라우터를 최신 상태로 유지할 수 있습니다. 자세한 내용은 [업그레이드](../../interface_guide/upgrade.md) 문서를 참조하세요.
 
 === "예약 작업"
 
@@ -288,31 +288,23 @@ VPN(가상 사설망)은 장치와 VPN 서버 간에 안전한 암호화 트래�
     * Schedule Reboot: 지정된 간격으로 라우터를 자동 재부팅하도록 구성하여 최적의 성능과 안정성을 유지하는 데 도움이 됩니다.
     * 2.4GHz Wi-Fi Status Schedule: 2.4GHz Wi-Fi 대역을 제어하는 일정을 설정하여 네트워크 가용성과 전력 소비를 더 효과적으로 관리합니다.
 
-    이러한 예약 옵션을 사용하면 라우터의 작동을 더욱 세밀하게 제어하여 필요와 선호에 맞출 수 있습니다.
+    이러한 예약 옵션을 사용하면 라우터의 작동을 더욱 세밀하게 제어하여 필요와 선호에 맞출 수 있습니다. 자세한 내용은 [예약 작업](../../interface_guide/scheduled_tasks.md) 문서를 참조하세요.
 
-    자세한 안내는 [예약 작업](../../interface_guide/scheduled_tasks.md)을 참조하세요.
-
----
+<br>
 
 === "관리자 비밀번호"
 
-    Admin Password 페이지에서는 라우터 관리 인터페이스의 비밀번호를 설정하거나 변경하여 권한이 있는 사용자만 라우터 설정에 액세스하고 수정할 수 있도록 합니다. 이 비밀번호는 무단 액세스와 구성 변경을 방지하여 네트워크의 보안과 무결성을 유지하는 데 중요합니다.
-
-    자세한 안내는 [관리자 비밀번호](../../interface_guide/admin_password.md)를 참조하세요.
+    Admin Password 페이지에서는 라우터 관리 인터페이스의 비밀번호를 설정하거나 변경하여 권한이 있는 사용자만 라우터 설정에 액세스하고 수정할 수 있도록 합니다. 이 비밀번호는 무단 액세스와 구성 변경을 방지하여 네트워크의 보안과 무결성을 유지하는 데 중요합니다. 자세한 내용은 [관리자 비밀번호](../../interface_guide/admin_password.md) 문서를 참조하세요.
 
 === "시간대"
 
-    Time Zone 페이지에서는 라우터의 시간대를 올바르게 설정하여 모든 예약 작업, 로그, 시스템 이벤트에 현지 시간에 맞는 정확한 타임스탬프가 기록되도록 합니다. 이 설정은 정확한 기록을 유지하고 시간 기반 구성이 올바르게 실행되도록 하는 데 중요합니다.
-
-    자세한 안내는 [시간대](../../interface_guide/time_zone.md)를 참조하세요.
+    Time Zone 페이지에서는 라우터의 시간대를 올바르게 설정하여 모든 예약 작업, 로그, 시스템 이벤트에 현지 시간에 맞는 정확한 타임스탬프가 기록되도록 합니다. 이 설정은 정확한 기록을 유지하고 시간 기반 구성이 올바르게 실행되도록 하는 데 중요합니다. 자세한 내용은 [시간대](../../interface_guide/time_zone.md) 문서를 참조하세요.
 
 === "토글 버튼 설정"
 
-    Toggle Button Settings 페이지에서는 라우터의 물리적 토글 버튼에 특정 기능을 할당하여 빠르게 액세스하고 제어할 수 있도록 구성할 수 있습니다. 이 기능은 자주 사용하는 작업과 설정에 편리한 바로가기를 제공하여 사용 편의성을 높이고 라우터 관리를 간소화합니다.
+    Toggle Button Settings 페이지에서는 라우터의 물리적 토글 버튼에 특정 기능을 할당하여 빠르게 액세스하고 제어할 수 있도록 구성할 수 있습니다. 이 기능은 자주 사용하는 작업과 설정에 편리한 바로가기를 제공하여 사용 편의성을 높이고 라우터 관리를 간소화합니다. 자세한 내용은 [토글 버튼 설정](../../interface_guide/toggle_button_settings.md) 문서를 참조하세요.
 
-    자세한 안내는 [토글 버튼 설정](../../interface_guide/toggle_button_settings.md)을 참조하세요.
-
----
+<br>
 
 === "로그"
 
@@ -324,18 +316,12 @@ VPN(가상 사설망)은 장치와 VPN 서버 간에 안전한 암호화 트래�
     * Cloud Log: 라우터에 통합된 GoodCloud 서비스와 관련된 상호 작용 및 활동 로그입니다.
     * Nginx Log: 라우터가 Nginx 웹 서버를 사용하는 경우, 웹 트래픽과 서버 작동을 상세히 기록한 해당 서버의 로그입니다.
 
-    또한 이 페이지에는 수집된 모든 로그를 내보내 기술 지원팀의 분석에 활용할 수 있는 Export Log 버튼이 있습니다. 이 기능은 복잡한 문제를 진단하고 전문적인 지원을 받는 데 매우 유용합니다.
-
-    자세한 안내는 [로그](../../interface_guide/log.md)를 참조하세요.
+    또한 이 페이지에는 수집된 모든 로그를 내보내 기술 지원팀의 분석에 활용할 수 있는 Export Log 버튼이 있습니다. 이 기능은 복잡한 문제를 진단하고 전문적인 지원을 받는 데 매우 유용합니다. 자세한 내용은 [로그](../../interface_guide/log.md) 문서를 참조하세요.
 
 === "펌웨어 초기화"
 
-    Reset Firmware 페이지에서는 라우터의 현재 펌웨어 버전을 기본 설정으로 초기화하며, 모든 사용자 지정 구성을 삭제합니다. 이 과정은 라우터를 현재 설치된 펌웨어 버전의 기본 설정으로 복원합니다. 지속적인 문제를 해결하거나 현재 펌웨어의 기본 구성으로 새로 시작할 때 유용할 수 있습니다.
-
-    자세한 안내는 [펌웨어 초기화](../../interface_guide/reset_firmware.md)를 참조하세요.
+    Reset Firmware 페이지에서는 라우터의 현재 펌웨어 버전을 기본 설정으로 초기화하며, 모든 사용자 지정 구성을 삭제합니다. 이 과정은 라우터를 현재 설치된 펌웨어 버전의 기본 설정으로 복원합니다. 지속적인 문제를 해결하거나 현재 펌웨어의 기본 구성으로 새로 시작할 때 유용할 수 있습니다. 자세한 내용은 [펌웨어 초기화](../../interface_guide/reset_firmware.md) 문서를 참조하세요.
 
 === "고급 설정"
 
-    Advanced Settings 페이지에서는 OpenWrt LuCI 인터페이스를 통해 고급 구성 옵션에 액세스할 수 있습니다. 숙련된 사용자는 기본 인터페이스의 옵션을 넘어 라우터의 설정과 기능을 세밀하게 조정할 수 있습니다. 여기에는 상세 네트워크 구성, 방화벽 설정, 기타 고급 시스템 사용자 지정이 포함됩니다.
-
-    자세한 안내는 [고급 설정](../../interface_guide/advanced_settings.md)을 참조하세요.
+    Advanced Settings 페이지에서는 OpenWrt LuCI 인터페이스를 통해 고급 구성 옵션에 액세스할 수 있습니다. 숙련된 사용자는 기본 인터페이스의 옵션을 넘어 라우터의 설정과 기능을 세밀하게 조정할 수 있습니다. 여기에는 상세 네트워크 구성, 방화벽 설정, 기타 고급 시스템 사용자 지정이 포함됩니다. 자세한 내용은 [고급 설정](../../interface_guide/advanced_settings.md) 문서를 참조하세요.

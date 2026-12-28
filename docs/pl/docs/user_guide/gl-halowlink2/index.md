@@ -62,7 +62,7 @@ Sprawdź, czy podłączone urządzenia mają dostęp do sieci. Jeśli sygnał Ha
 
 *Zasięg Wi-Fi HaLow może wynosić do 1 km (0.6 mili), zależnie od przeszkód, zakłóceń i warunków instalacji.*
 
-## Przykład 1. Rozszerzenie zasięgu za pomocą jednej jednostki {#use-case-1-using-a-single-unit-to-extend-coverage}
+## Rozszerzenie zasięgu za pomocą jednej jednostki {#using-a-single-unit-to-extend-coverage}
 
 Jeśli główny router nie obsługuje Wi-Fi w paśmie poniżej 1 GHz, jego zasięg może być niewystarczający do połączenia z odległymi urządzeniami IoT. Dodaj router HaLowLink 2, aby rozszerzyć zasięg dzięki modułowi radiowemu HaLow w paśmie poniżej 1 GHz, który może sięgać do 1 km (0.6 mili). Pozwala to utrzymać połączenie z odległymi kamerami, czujnikami i innymi urządzeniami inteligentnymi.
 
@@ -70,7 +70,7 @@ Jeśli główny router nie obsługuje Wi-Fi w paśmie poniżej 1 GHz, jego zasi�
 
 Jak pokazano powyżej, **HaLowLink 2** `192.168.20.0/24` łączy się z głównym routerem nadrzędnym **GL-BE9300 Flint 3** `192.168.8.0/24` przez kabel Ethernet lub Wi-Fi. W przypadku połączenia Wi-Fi skonfiguruj go jako repeater. Dzięki temu urządzenia, takie jak kamery i czujniki, mogą nadal łączyć się z Wi-Fi w paśmie 2.4 GHz lub poniżej 1 GHz, nawet z dużej odległości.
 
-## Przykład 2. Połączenie na większą odległość za pomocą dwóch jednostek {#use-case-2-using-two-units-for-further-distance}
+## Połączenie na większą odległość za pomocą dwóch jednostek {#using-two-units-for-further-distance}
 
 Jeśli kamery, czujniki i inne urządzenia IoT znajdują się zbyt daleko od głównego budynku, możesz zastosować parę jednostek HaLowLink 2. Jednostka główna łączy się z Internetem przez Ethernet. Jednostka zdalna łączy się z nią przez Wi-Fi HaLow w paśmie poniżej 1 GHz o zasięgu do 1 km* i udostępnia Wi-Fi 2.4 GHz w odległej lokalizacji.
 
@@ -196,6 +196,9 @@ Kliknij poniższe karty, aby poznać funkcje VPN w routerach GL.iNet.
 
     Strona VPN Client Profile upraszcza zarządzanie połączeniami klienta VPN. Umożliwia logowanie do niektórych zintegrowanych usług VPN i łatwe pobieranie ich profili połączeń lub ręczne przesyłanie plików konfiguracyjnych wyeksportowanych z witryny innego dostawcy VPN. Więcej informacji znajdziesz w artykule [VPN Client Profile](../../interface_guide/vpn_client_profile.md).
 
+    - Aby skonfigurować router jako klienta OpenVPN, zobacz [OpenVPN Client](../../interface_guide/openvpn_client.md).
+    - Aby skonfigurować router jako klienta WireGuard, zobacz [WireGuard Client](../../interface_guide/wireguard_client.md).
+
 === "OpenVPN Server"
 
     OpenVPN to protokół VPN typu open source, który wykorzystuje techniki wirtualnej sieci prywatnej do ustanawiania bezpiecznych połączeń site-to-site lub punkt-punkt.
@@ -228,7 +231,7 @@ Po lewej stronie panelu administracyjnego przejdź do **NETWORK**.
 
     Strona DNS umożliwia ustawianie własnych serwerów DNS, włączenie ochrony przed atakami DNS rebinding, nadpisywanie ustawień DNS wszystkich klientów oraz zezwolenie własnym serwerom DNS na zastępowanie DNS VPN. Możesz używać serwerów DNS pobranych automatycznie z urządzeń nadrzędnych lub ręcznie wskazać własne. Więcej informacji znajdziesz w artykule [DNS](../../interface_guide/dns.md).
 
----
+<br>
 
 === "IPv6"
 
@@ -326,7 +329,7 @@ Po lewej stronie panelu administracyjnego przejdź do **SYSTEM**.
 
     Te opcje dają większą kontrolę nad działaniem routera, umożliwiając dostosowanie go do własnych potrzeb i preferencji. Więcej informacji znajdziesz w artykule [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
 
----
+<br>
 
 === "Time Zone"
 

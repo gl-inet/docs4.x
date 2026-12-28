@@ -136,33 +136,25 @@ Die folgenden Abschnitte beschreiben die einzelnen Menüs in der linken Navigati
 
 Öffnen Sie auf der linken Seite des Web-Admin-Panels **INTERNET**.
 
-Diese Seite zeigt den Status der Internetverbindung Ihres Routers, den Wi-Fi-Status und die Anzahl der verbundenen Geräte an. Außerdem können Sie je nach Routermodell bis zu vier Internetzugangsmethoden konfigurieren: Ethernet, Repeater, Tethering und Cellular. Der Setup Wizard führt Sie durch die Einrichtung des Internetzugangs.
-
-Informationen zur Einrichtung finden Sie unter [Internet](../../interface_guide/internet.md).
+Diese Seite zeigt den Status der Internetverbindung Ihres Routers, den Wi-Fi-Status und die Anzahl der verbundenen Geräte an. Außerdem können Sie je nach Routermodell bis zu vier Internetzugangsmethoden konfigurieren: Ethernet, Repeater, Tethering und Cellular. Der Setup Wizard führt Sie durch die Einrichtung des Internetzugangs. Weitere Informationen finden Sie unter [Internet](../../interface_guide/internet.md).
 
 ## DNS {#dns}
 
 Öffnen Sie auf der linken Seite des Web-Admin-Panels **DNS**.
 
-Die DNS-Einstellungen Ihres Routers steuern, wie Domainnamen in IP-Adressen übersetzt werden. Auf dieser Seite können Sie die automatisch von vorgeschalteten Geräten bezogenen DNS-Server verwenden oder eigene festlegen. Außerdem können Sie DNS-Optionen konfigurieren und statische Hostregeln bearbeiten.
-
-Informationen zur Einrichtung finden Sie unter [DNS](../../interface_guide/dns_v4.11.md).
+Die DNS-Einstellungen Ihres Routers steuern, wie Domainnamen in IP-Adressen übersetzt werden. Auf dieser Seite können Sie die automatisch von vorgeschalteten Geräten bezogenen DNS-Server verwenden oder eigene festlegen. Außerdem können Sie DNS-Optionen konfigurieren und statische Hostregeln bearbeiten. Weitere Informationen finden Sie unter [DNS](../../interface_guide/dns_v4.11.md).
 
 ## WLAN {#wireless}
 
 Öffnen Sie auf der linken Seite des Web-Admin-Panels **WIRELESS**.
 
-Auf der Seite Wireless können Sie die Wi-Fi-Netzwerke von Mango 2 konfigurieren, darunter Main Network, Guest Network und IoT Network. Jedes Netzwerk unterstützt die Bänder 2.4 GHz und 5 GHz, die Sie separat konfigurieren können.
-
-Informationen zur Einrichtung von Wireless finden Sie unter [Wireless](../../interface_guide/wireless.md).
+Auf der Seite Wireless können Sie die Wi-Fi-Netzwerke von Mango 2 konfigurieren, darunter Main Network, Guest Network und IoT Network. Jedes Netzwerk unterstützt die Bänder 2.4 GHz und 5 GHz, die Sie separat konfigurieren können. Weitere Informationen finden Sie unter [Wireless](../../interface_guide/wireless.md).
 
 ## Clients {#clients}
 
 Öffnen Sie auf der linken Seite des Web-Admin-Panels **CLIENTS**.
 
-Auf der Seite Clients werden Informationen zu verbundenen Geräten angezeigt. Für jeden Client werden Name, IP- und MAC-Adresse, Download- und Upload-Geschwindigkeit sowie das gesamte Datenvolumen angezeigt. Außerdem können Sie den Client blockieren oder weitere Aktionen ausführen.
-
-Informationen zur Einrichtung von Clients finden Sie unter [Clients](../../interface_guide/clients.md).
+Auf der Seite Clients werden Informationen zu verbundenen Geräten angezeigt. Für jeden Client werden Name, IP- und MAC-Adresse, Download- und Upload-Geschwindigkeit sowie das gesamte Datenvolumen angezeigt. Außerdem können Sie den Client blockieren oder weitere Aktionen ausführen. Weitere Informationen finden Sie unter [Clients](../../interface_guide/clients.md).
 
 ## Cloud-Dienste {#cloud-services}
 
@@ -170,43 +162,46 @@ Informationen zur Einrichtung von Clients finden Sie unter [Clients](../../inter
 
 === "GL.iNet Account"
 
-    Das GL.iNet Account ermöglicht Ihnen, Ihre Geräte und Cloud-Dienste zu verbinden und zu verwalten. Sie können nahtlos auf GoodCloud und die glinet App zugreifen und Ihr Netzwerk dadurch sicher und komfortabel jederzeit und von überall verwalten.
-
-    Informationen zur Einrichtung finden Sie unter [GL.iNet Account](../../interface_guide/glinet_account.md).
+    Der GL.iNet Account ermöglicht Ihnen, Ihre Geräte und Cloud-Dienste zu verbinden und zu verwalten. Sie können nahtlos auf GoodCloud und die glinet App zugreifen und Ihr Netzwerk dadurch sicher und komfortabel jederzeit und von überall verwalten. Weitere Informationen finden Sie unter [GL.iNet Account](../../interface_guide/glinet_account.md).
 
 === "GoodCloud"
 
-    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} ermöglicht den einfachen Fernzugriff auf GL.iNet-Router und deren Verwaltung.
-
-    Informationen zur Einrichtung finden Sie unter [GoodCloud](../../interface_guide/cloud.md).
+    GL.iNet [GoodCloud](https://www.goodcloud.xyz){target="_blank"} ermöglicht den einfachen Fernzugriff auf GL.iNet-Router und deren Verwaltung. Weitere Informationen finden Sie unter [GoodCloud](../../interface_guide/cloud.md).
 
 === "GoodPAS"
 
-    GoodPAS ist eine erweiterte Netzwerkfunktion für nahtlosen Fernzugriff und Geräteverwaltung. Die in GL.iNet-Routern integrierte GoodPAS-Funktion nutzt das AmneziaWG-Protokoll mit integrierter Datenverkehrsverschleierung für sichere und stabile Verbindungen.
-
-    GoodPAS stellt sichere Verbindungen zwischen einem Main Node und einem oder mehreren Client Nodes her. Mango 2 kann dabei als Client Node eine Verbindung zu einem Main Node herstellen. Wenn Sie einen Main Node in Ihrem Heimnetzwerk einrichten, können mit Mango 2 verbundene Geräte aus der Ferne auf Ihr Heimnetzwerk zugreifen und Internetdatenverkehr darüber leiten.
-
-    Informationen zur Einrichtung finden Sie unter [GoodPAS](../../interface_guide/goodpas_4.11.md).
+    GoodPAS ist eine Netzwerkfunktion für nahtlosen Fernzugriff und Geräteverwaltung. Es verwendet das AmneziaWG-Protokoll mit Datenverkehrsverschleierung, damit VPN-Verbindungen weniger leicht erkannt und abgefangen werden. Mit GoodPAS können Sie sichere Verbindungen zwischen einem Main Node und einem oder mehreren Client Nodes herstellen. Mango 2 kann als Client Node eine Verbindung zu einem Main Node herstellen. Wenn Sie einen Main Node in Ihrem Heimnetzwerk einrichten, können die mit Mango 2 verbundenen Geräte per Fernzugriff auf Ihr Heimnetzwerk zugreifen und ihren Internetverkehr darüber routen. Weitere Informationen finden Sie unter [GoodPAS](../../interface_guide/goodpas_4.11.md).
 
 ## VPN {#vpn}
 
 Öffnen Sie auf der linken Seite des Web-Admin-Panels **VPN**.
 
-Ein VPN (virtuelles privates Netzwerk) erstellt eine sichere, verschlüsselte Verbindung zwischen Ihrem Gerät und dem VPN-Server. Es bietet zusätzliche Privatsphäre und Sicherheit (VPN-Client) und ermöglicht den Zugriff auf ein entferntes Netzwerk (VPN-Server). Mango 2 unterstützt OpenVPN und WireGuard.
+Ein VPN (virtuelles privates Netzwerk) erstellt einen sicheren, verschlüsselten Tunnel für den Datenverkehr zwischen Ihrem Gerät und dem VPN-Server. Es bietet dem VPN-Client eine zusätzliche Ebene für Datenschutz und Sicherheit und ermöglicht den Zugriff auf ein entferntes Netzwerk auf der VPN-Serverseite.
 
-=== "OpenVPN"
+Klicken Sie auf die folgenden Registerkarten, um mehr über die VPN-Funktionen von GL.iNet-Routern zu erfahren.
 
-    Mango 2 und andere GL.iNet-Router unterstützen das OpenVPN-Protokoll, das eine hohe Sicherheit bietet. Folgen Sie zur Einrichtung von OpenVPN diesen Anleitungen:
+=== "VPN Dashboard"
 
-    * [So richten Sie einen OpenVPN-Client ein](../../interface_guide/openvpn_client.md)
-    * [So richten Sie einen OpenVPN-Server ein](../../interface_guide/openvpn_server.md)
+    Das VPN Dashboard zeigt Details zur VPN-Verbindung an, darunter Routing-Regeln, den verbundenen Server, Datenverkehrsstatistiken, die virtuelle Client-IP und das Verbindungsprotokoll. Außerdem können Sie erweiterte Einstellungen wie VPN Kill Switch, IP-Maskierung und MTU konfigurieren. Weitere Informationen finden Sie unter [VPN Dashboard](../../interface_guide/vpn_dashboard.md).
 
-=== "WireGuard"
+=== "VPN Client Profile"
 
-    Mango 2 und andere GL.iNet-Router unterstützen das WireGuard-Protokoll, das hohe Geschwindigkeiten und eine komfortable Einrichtung bietet. Folgen Sie zur Einrichtung von WireGuard diesen Anleitungen:
+    Die Seite VPN Client Profile vereinfacht die Verwaltung von VPN-Client-Verbindungen. Sie können sich bei integrierten VPN-Diensten anmelden und deren Profile für die VPN-Verbindung herunterladen oder Konfigurationsdateien manuell hochladen, die Sie von der Website eines anderen VPN-Anbieters exportiert haben. Weitere Informationen finden Sie unter [VPN Client Profile](../../interface_guide/vpn_client_profile.md).
 
-    * [So richten Sie einen WireGuard-Client ein](../../interface_guide/wireguard_client.md)
-    * [So richten Sie einen WireGuard-Server ein](../../interface_guide/wireguard_server.md)
+    - Informationen zur Einrichtung Ihres Routers als OpenVPN-Client finden Sie unter [OpenVPN Client](../../interface_guide/openvpn_client.md).
+    - Informationen zur Einrichtung Ihres Routers als WireGuard-Client finden Sie unter [WireGuard Client](../../interface_guide/wireguard_client.md).
+
+=== "OpenVPN Server"
+
+    OpenVPN ist ein Open-Source-VPN-Protokoll, das mithilfe virtueller privater Netzwerktechniken sichere Site-to-Site- oder Punkt-zu-Punkt-Verbindungen herstellt.
+
+    Mango 2 und andere GL.iNet-Router unterstützen das OpenVPN-Protokoll und können als OpenVPN-Server eingerichtet werden. Weitere Informationen finden Sie unter [OpenVPN Server](../../interface_guide/openvpn_server.md).
+
+=== "WireGuard Server"
+
+    WireGuard® ist ein einfaches, schnelles und modernes VPN, das aktuelle Kryptografie nutzt. Es soll schneller, einfacher, schlanker und nützlicher als IPSec sein und dessen Komplexität vermeiden.
+
+    Mango 2 und andere GL.iNet-Router unterstützen das WireGuard-Protokoll und können als WireGuard-Server eingerichtet werden. Weitere Informationen finden Sie unter [WireGuard Server](../../interface_guide/wireguard_server.md).
 
 ## Netzwerk {#network}
 
@@ -214,55 +209,39 @@ Ein VPN (virtuelles privates Netzwerk) erstellt eine sichere, verschlüsselte Ve
 
 === "Multi-WAN"
 
-    Multi-WAN ist eine Netzwerkfunktion, mit der Sie Ihren Router gleichzeitig mit mehreren Internetverbindungen einrichten können, zum Beispiel Cellular, Repeater und Ethernet. Wenn Ihre aktuelle Internetverbindung ausfällt, wechselt der Router automatisch zu einer anderen Internetverbindung. So bleibt der Internetzugang stabil und unterbrechungsfrei.
-
-    Informationen zur Einrichtung von Multi-WAN finden Sie unter [Multi-WAN](../../interface_guide/multi-wan.md).
+    Multi-WAN ist eine Netzwerkfunktion, mit der Sie Ihren Router gleichzeitig mit mehreren Internetverbindungen einrichten können, zum Beispiel Cellular, Repeater und Ethernet. Wenn Ihre aktuelle Internetverbindung ausfällt, wechselt der Router automatisch zu einer anderen Internetverbindung. So bleibt der Internetzugang stabil und unterbrechungsfrei. Weitere Informationen finden Sie unter [Multi-WAN](../../interface_guide/multi-wan.md).
 
 === "LAN"
 
-    Diese Seite ermöglicht die zentrale Konfiguration und Verwaltung von **Main Network**, **Guest Network**, **IoT Network** und benutzerdefinierten **VLAN Networks**. Sie können mehrere Subnetze erstellen und verwalten, um verschiedene Gerätetypen oder Datenverkehr voneinander zu trennen.
-
-    Informationen zur Einrichtung finden Sie unter [LAN](../../interface_guide/lan_4.11.md).
+    Diese Seite ermöglicht die zentrale Konfiguration und Verwaltung von **Main Network**, **Guest Network**, **IoT Network** und benutzerdefinierten **VLAN Networks**. Sie können mehrere Subnetze erstellen und verwalten, um verschiedene Gerätetypen oder Datenverkehr voneinander zu trennen. Weitere Informationen finden Sie unter [LAN](../../interface_guide/lan_4.11.md).
 
 === "Ethernet Port"
 
-    Auf der Seite Ethernet Port können Sie den Verbindungsstatus jedes Ports anzeigen, die Rollen der Ethernet-Ports (WAN/LAN) verwalten und Details wie MAC-Adresse und ausgehandelte Geschwindigkeit anzeigen. Außerdem können Sie physische Ports beliebigen von Ihnen erstellten Subnetzen zuweisen.
+    Auf der Seite Ethernet Port können Sie den Verbindungsstatus jedes Ports anzeigen, die Rollen der Ethernet-Ports (WAN/LAN) verwalten und Details wie MAC-Adresse und ausgehandelte Geschwindigkeit anzeigen. Außerdem können Sie physische Ports beliebigen von Ihnen erstellten Subnetzen zuweisen. Weitere Informationen finden Sie unter [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
 
-    Informationen zur Verwaltung der Ethernet-Ports finden Sie unter [Ethernet Port](../../interface_guide/ethernet_port_v4.10.md).
-
----
+<br>
 
 === "IPv6"
 
-    IPv6, also Internet Protocol Version 6, ist die neueste Version des Internetprotokolls und wurde als Nachfolger von IPv4 entwickelt. Es bietet einen deutlich größeren Adressraum und damit eine nahezu unbegrenzte Anzahl eindeutiger IP-Adressen, was für die wachsende Zahl internetfähiger Geräte entscheidend ist.
-
-    Informationen zur Einrichtung von IPv6 finden Sie unter [IPV6](../../interface_guide/ipv6.md).
+    IPv6, also Internet Protocol Version 6, ist die neueste Version des Internetprotokolls und wurde als Nachfolger von IPv4 entwickelt. Es bietet einen deutlich größeren Adressraum und damit eine nahezu unbegrenzte Anzahl eindeutiger IP-Adressen, was für die wachsende Zahl internetfähiger Geräte entscheidend ist. Weitere Informationen finden Sie unter [IPV6](../../interface_guide/ipv6.md).
 
 === "IGMP Snooping"
 
-    IGMP Snooping ist eine Netzwerkoptimierungstechnik, die in Ethernet-Switches eingesetzt wird, um Multicast-Datenverkehr zu verwalten und zu steuern.
-    
-    Informationen zur Einrichtung von IGMP Snooping finden Sie unter [IGMP Snooping](../../interface_guide/igmp_snooping.md).
+    IGMP Snooping ist eine Netzwerkoptimierungstechnik, die in Ethernet-Switches eingesetzt wird, um Multicast-Datenverkehr zu verwalten und zu steuern. Weitere Informationen finden Sie unter [IGMP Snooping](../../interface_guide/igmp_snooping.md).
 
 === "Network Mode"
 
-    Auf der Seite Network Mode können Sie die Betriebsrolle des Routers an unterschiedliche Netzwerkanforderungen anpassen. Es stehen verschiedene Modi für Szenarien von der WLAN-Abdeckung zu Hause bis zur unternehmensweiten Multi-Link-Vernetzung zur Verfügung. Dabei werden jeweils bestimmte Routerfunktionen aktiviert oder deaktiviert, um die Leistung zu optimieren.
-
-    Informationen zur Einrichtung finden Sie unter [Network Mode](../../interface_guide/network_mode.md).
+    Auf der Seite Network Mode können Sie die Betriebsrolle des Routers an unterschiedliche Netzwerkanforderungen anpassen. Es stehen verschiedene Modi für Szenarien von der WLAN-Abdeckung zu Hause bis zur unternehmensweiten Multi-Link-Vernetzung zur Verfügung. Dabei werden jeweils bestimmte Routerfunktionen aktiviert oder deaktiviert, um die Leistung zu optimieren. Weitere Informationen finden Sie unter [Network Mode](../../interface_guide/network_mode.md).
 
 === "Network Acceleration"
 
-    Die Netzwerkbeschleunigung kann die CPU-Last verringern und die Weiterleitung von Datenpaketen beschleunigen.
-
-    Informationen zur Einrichtung der Netzwerkbeschleunigung finden Sie unter [Network Acceleration](../../interface_guide/network_acceleration.md).
+    Die Netzwerkbeschleunigung kann die CPU-Last verringern und die Weiterleitung von Datenpaketen beschleunigen. Weitere Informationen finden Sie unter [Network Acceleration](../../interface_guide/network_acceleration.md).
 
 ## Datenverkehrssteuerung {#flow-control}
 
-Öffnen Sie auf der linken Seite des Web-Admin-Panels **FLOW CONTROL**.
+Öffnen Sie auf der linken Seite des Web-Admin-Panels **FLOW CONTROL**. Hier können Sie Parental Control aktivieren.
 
-Parental Control hilft Ihnen, die Onlineaktivitäten Ihrer Kinder durch flexible Zeitpläne und Inhaltsbeschränkungen zu verwalten. Sie können ungeeignete Apps und Websites mit einem Klick sperren oder bei Bedarf Domains manuell eingeben.
-
-Informationen zur Einrichtung von Parental Control finden Sie unter [Parental Control](../../interface_guide/parental_control_v4.9.md).
+Sie können damit Zeiten für die Internetsperre auf häufig genutzten Geräten Ihrer Kinder festlegen, z. B. Smartphones und Tablets. Außerdem können Sie ungeeignete Apps und Websites blockieren, um die Schlafqualität und die Onlineumgebung Ihrer Kinder zu schützen. Weitere Informationen finden Sie unter [Parental Control](../../interface_guide/parental_control_v4.9.md).
 
 ## Sicherheit {#security}
 
@@ -270,21 +249,15 @@ Informationen zur Einrichtung von Parental Control finden Sie unter [Parental Co
 
 === "Port Forwarding"
 
-    Mit der Portweiterleitung können entfernte Server und Geräte im Internet auf Geräte in einem privaten Netzwerk zugreifen.
-
-    Informationen zur Einrichtung der Portweiterleitung finden Sie unter [Port Forwarding](../../interface_guide/port_forwarding.md).
+    Mit der Portweiterleitung können entfernte Server und Geräte im Internet auf Geräte in einem privaten Netzwerk zugreifen. Weitere Informationen finden Sie unter [Port Forwarding](../../interface_guide/port_forwarding.md).
 
 === "Admin Access"
 
-    Admin Access ermöglicht die Konfiguration verschiedener Sicherheitseinstellungen, die Ihr Netzwerk und den Router vor unbefugtem Zugriff schützen.
-
-    Informationen zur Einrichtung finden Sie unter [Admin Access](../../interface_guide/admin_access.md).
+    Admin Access ermöglicht die Konfiguration verschiedener Sicherheitseinstellungen, die Ihr Netzwerk und den Router vor unbefugtem Zugriff schützen. Weitere Informationen finden Sie unter [Admin Access](../../interface_guide/admin_access.md).
 
 === "NAT Mode"
 
-    Auf der Seite NAT Settings können Sie die Funktionen Full Cone NAT und SIP ALG (Application Layer Gateway) aktivieren oder deaktivieren.
-
-    Informationen zur Einrichtung der NAT-Einstellungen finden Sie unter [NAT Settings](../../interface_guide/nat_settings.md).
+    Auf der Seite NAT Mode können Sie die Funktionen Full Cone NAT und SIP ALG (Application Layer Gateway) aktivieren oder deaktivieren. Weitere Informationen finden Sie unter [NAT Mode](../../interface_guide/nat_settings.md).
 
 ## Anwendungen {#applications}
 
@@ -292,27 +265,19 @@ Informationen zur Einrichtung von Parental Control finden Sie unter [Parental Co
 
 === "Plug-ins"
 
-    Ein Plug-in ist eine Softwarekomponente, die einem bestehenden Computerprogramm bestimmte Funktionen oder Erweiterungen hinzufügt und so dessen Fähigkeiten anpassbar erweitert.
-
-    Informationen zur Einrichtung von Plug-ins finden Sie unter [Plug-ins](../../interface_guide/plugins.md).
+    Ein Plug-in ist eine Softwarekomponente, die einem bestehenden Computerprogramm bestimmte Funktionen oder Erweiterungen hinzufügt und so dessen Fähigkeiten anpassbar erweitert. Weitere Informationen finden Sie unter [Plug-ins](../../interface_guide/plugins.md).
 
 === "Dynamic DNS"
 
-    Dynamic DNS (DDNS) erkennt die mit einer Domain verknüpfte IP-Adresse automatisch und aktualisiert sie in Echtzeit. Dabei wird ein Domainname der dynamischen öffentlichen IP-Adresse Ihres Routers zugeordnet, sodass Sie ohne statische IP-Adresse aus der Ferne auf Ihr Netzwerk zugreifen können.
-
-    Informationen zur Einrichtung von Dynamic DNS finden Sie unter [Dynamic DNS](../../interface_guide/ddns.md).
+    Dynamic DNS (DDNS) erkennt die mit einer Domain verknüpfte IP-Adresse automatisch und aktualisiert sie in Echtzeit. Dabei wird ein Domainname der dynamischen öffentlichen IP-Adresse Ihres Routers zugeordnet, sodass Sie ohne statische IP-Adresse aus der Ferne auf Ihr Netzwerk zugreifen können. Weitere Informationen finden Sie unter [Dynamic DNS](../../interface_guide/ddns.md).
 
 === "Network Storage"
 
-    Network Storage bezeichnet eine zentrale Datenspeicherlösung, über die mehrere Benutzer und Geräte über ein Netzwerk auf Dateien zugreifen und sie gemeinsam nutzen können.
-
-    Informationen zur Einrichtung von Network Storage finden Sie unter [Network Storage](../../interface_guide/network_storage.md).
+    Network Storage bezeichnet eine zentrale Datenspeicherlösung, über die mehrere Benutzer und Geräte über ein Netzwerk auf Dateien zugreifen und sie gemeinsam nutzen können. Weitere Informationen finden Sie unter [Network Storage](../../interface_guide/network_storage.md).
 
 === "Tailscale"
 
-    Tailscale ist ein VPN-Dienst, mit dem Sie überall auf Ihre Geräte und Anwendungen zugreifen können.
-
-    Informationen zur Einrichtung von Tailscale finden Sie unter [Tailscale](../../interface_guide/tailscale.md).
+    Tailscale ist ein VPN-Dienst, mit dem Sie überall auf Ihre Geräte und Anwendungen zugreifen können. Weitere Informationen finden Sie unter [Tailscale](../../interface_guide/tailscale.md).
 
 ## System {#system}
 
@@ -324,24 +289,22 @@ Informationen zur Einrichtung von Parental Control finden Sie unter [Parental Co
 
     * Durchschnittliche CPU-Auslastung: Überwachen Sie die durchschnittliche Belastung der CPU Ihres Routers, um die Leistung zu beurteilen und mögliche Engpässe zu erkennen.
     * Speicherauslastung: Prüfen Sie, wie viel Arbeitsspeicher Ihres Routers verwendet wird, um Ressourcen besser verwalten zu können.
-    * LED-Steuerung: Schalten Sie die LED-Leuchten des Routers ein oder aus, um die optischen Anzeigen des Geräts anzupassen.
+    * LED Control: Schalten Sie die LED-Leuchten des Routers ein oder aus, um die optischen Anzeigen des Geräts anzupassen.
     * Flash: Zeigen Sie die Nutzung des Flashspeichers Ihres Routers an, um sicherzustellen, dass genügend Platz für Firmware und Konfigurationsdaten vorhanden ist.
     * Geräteinformationen: Greifen Sie auf detaillierte Informationen über Ihr Routersystem zu, darunter Betriebszeit, Hostname, Modell, Architektur, OpenWrt-Version, Kernel-Version, Geräte-ID, Geräte-MAC und Geräte-S/N.
     * Externer Speicher: Prüfen Sie den Status externer Speichermedien, die mit dem Router verbunden sind, zum Beispiel USB-Laufwerke oder TF-Karten.
 
-    Diese Funktionen liefern wichtige Einblicke und Steuerungsmöglichkeiten, damit Sie den Betrieb Ihres Routers effektiv verwalten und überwachen können.
-
-    Detaillierte Anweisungen finden Sie unter [Overview](../../interface_guide/system_overview.md).
+    Diese Funktionen liefern wichtige Einblicke und Steuerungsmöglichkeiten, damit Sie den Betrieb Ihres Routers effektiv verwalten und überwachen können. Weitere Informationen finden Sie unter [Overview](../../interface_guide/system_overview.md).
 
 === "Admin Password"
 
-    Auf der Seite Admin Password können Sie das Passwort für die Administrationsoberfläche des Routers festlegen oder ändern.
-
-    Das Admin-Passwort muss folgende Anforderungen erfüllen:
+    Auf der Seite Admin Password können Sie das Passwort für die Administrationsoberfläche des Routers festlegen oder ändern. Das Admin-Passwort muss folgende Anforderungen erfüllen:
 
     * Mindestens 10 und höchstens 63 Zeichen.
     * Buchstaben (Groß-/Kleinschreibung beachten), Zahlen und die Symbole `` ! @ # $ % ^ & * ( ) _ + - = , . > < | ? / \ [ ] { } : ; " ' ` ~ `` sind zulässig.
     * Mindestens zwei der folgenden Zeichentypen sind erforderlich: Großbuchstaben, Kleinbuchstaben, Zahlen und Symbole.
+
+    Weitere Informationen finden Sie unter [Admin Password](../../interface_guide/admin_password.md).
 
 === "Upgrade"
 
@@ -350,43 +313,33 @@ Informationen zur Einrichtung von Parental Control finden Sie unter [Parental Co
     * Firmware Online Upgrade: Prüft automatisch auf dem Server des Herstellers, ob die neueste Firmware-Version verfügbar ist. Wenn eine neuere Version online verfügbar ist, können Sie sie installieren.
     * Firmware Local Upgrade: Laden Sie eine Firmware-Datei manuell von Ihrem Computer hoch, um den Router zu aktualisieren. Dadurch haben Sie Kontrolle über Version und Zeitpunkt des Upgrades.
 
-    Mit diesen Optionen bleibt Ihr Router mit den neuesten Verbesserungen und Fehlerbehebungen auf dem aktuellen Stand.
+    Mit diesen Optionen bleibt Ihr Router mit den neuesten Verbesserungen und Fehlerbehebungen auf dem aktuellen Stand. Weitere Informationen finden Sie unter [Upgrade](../../interface_guide/upgrade.md).
 
-    Detaillierte Anweisungen finden Sie unter [Upgrade](../../interface_guide/upgrade.md).
-
----
+<br>
 
 === "Scheduled Tasks"
 
     Auf der Seite Scheduled Tasks können Sie verschiedene Routerfunktionen nach einem vordefinierten Zeitplan automatisieren, was Komfort und Effizienz erhöht. Zu den wichtigsten Funktionen dieser Seite gehören:
 
-    * LED-Steuerung: Schalten Sie die LED-Leuchten des Routers ein oder aus, um die optischen Anzeigen des Geräts anzupassen.
-    * Geplanter Neustart: Konfigurieren Sie Ihren Router so, dass er in festgelegten Intervallen automatisch neu startet, um Leistung und Stabilität aufrechtzuerhalten.
-    * Zeitplan für Wi-Fi-Status: Legen Sie einen Zeitplan fest, um das 5-GHz-, 2,4-GHz- oder MLO-Wi-Fi-Band zu steuern und so Netzwerkverfügbarkeit und Stromverbrauch besser zu verwalten.
+    * LED Control: Schalten Sie die LED-Leuchten des Routers ein oder aus, um die optischen Anzeigen des Geräts anzupassen.
+    * Schedule Reboot: Konfigurieren Sie Ihren Router so, dass er in festgelegten Intervallen automatisch neu startet, um Leistung und Stabilität aufrechtzuerhalten.
+    * Wi-Fi Status Schedule: Legen Sie einen Zeitplan fest, um das 5GHz- oder 2.4GHz-Band zu steuern und so Netzwerkverfügbarkeit und Stromverbrauch besser zu verwalten.
 
-    Diese Zeitplanoptionen geben Ihnen mehr Kontrolle über den Betrieb Ihres Routers und helfen dabei, ihn an Ihre Anforderungen und Vorlieben anzupassen.
-
-    Detaillierte Anweisungen finden Sie unter [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
+    Diese Zeitplanoptionen geben Ihnen mehr Kontrolle über den Betrieb Ihres Routers und helfen dabei, ihn an Ihre Anforderungen und Vorlieben anzupassen. Weitere Informationen finden Sie unter [Scheduled Tasks](../../interface_guide/scheduled_tasks.md).
 
 === "Time Zone"
 
-    Auf der Seite Time Zone können Sie die richtige Zeitzone für Ihren Router festlegen, sodass alle geplanten Aufgaben, Protokolle und Systemereignisse korrekt mit Ihrer lokalen Zeit versehen werden. Diese Einstellung ist wichtig für präzise Aufzeichnungen und die korrekte Ausführung zeitbasierter Konfigurationen.
-
-    Detaillierte Anweisungen finden Sie unter [Time Zone](../../interface_guide/time_zone.md).
+    Auf der Seite Time Zone können Sie die richtige Zeitzone für Ihren Router festlegen, sodass alle geplanten Aufgaben, Protokolle und Systemereignisse korrekt mit Ihrer lokalen Zeit versehen werden. Diese Einstellung ist wichtig für präzise Aufzeichnungen und die korrekte Ausführung zeitbasierter Konfigurationen. Weitere Informationen finden Sie unter [Time Zone](../../interface_guide/time_zone.md).
 
 === "Toggle Button Settings"
 
-    Auf der Seite Toggle Button Settings können Sie den physischen Kippschalter Ihres Routers konfigurieren und ihm bestimmte Funktionen für den schnellen Zugriff und die direkte Steuerung zuweisen. Diese Funktion bietet praktische Kurzbefehle für häufig verwendete Aufgaben und Einstellungen, verbessert die Benutzererfahrung und vereinfacht die Routerverwaltung.
-
-    Detaillierte Anweisungen finden Sie unter [Toggle Button Settings](../../interface_guide/toggle_button_settings.md).
+    Auf der Seite Toggle Button Settings können Sie den physischen Kippschalter Ihres Routers konfigurieren und ihm bestimmte Funktionen für den schnellen Zugriff und die direkte Steuerung zuweisen. Diese Funktion bietet praktische Kurzbefehle für häufig verwendete Aufgaben und Einstellungen, verbessert die Benutzererfahrung und vereinfacht die Routerverwaltung. Weitere Informationen finden Sie unter [Toggle Button Settings](../../interface_guide/toggle_button_settings.md).
 
 ---
 
 === "Reset Firmware"
 
-    Auf der Seite Reset Firmware können Sie die aktuell installierte Firmware-Version Ihres Routers auf ihre Standardeinstellungen zurücksetzen und dabei alle benutzerdefinierten Konfigurationen löschen. Dabei werden die Standardeinstellungen der derzeit installierten Firmware-Version wiederhergestellt. Das kann nützlich sein, um hartnäckige Probleme zu beheben oder mit der Standardkonfiguration der aktuellen Firmware neu zu beginnen.
-
-    Detaillierte Anweisungen finden Sie unter [Reset Firmware](../../interface_guide/reset_firmware.md).
+    Auf der Seite Reset Firmware können Sie die aktuell installierte Firmware-Version Ihres Routers auf ihre Standardeinstellungen zurücksetzen und dabei alle benutzerdefinierten Konfigurationen löschen. Dabei werden die Standardeinstellungen der derzeit installierten Firmware-Version wiederhergestellt. Das kann nützlich sein, um hartnäckige Probleme zu beheben oder mit der Standardkonfiguration der aktuellen Firmware neu zu beginnen. Weitere Informationen finden Sie unter [Reset Firmware](../../interface_guide/reset_firmware.md).
 
 === "Log"
 
@@ -398,15 +351,11 @@ Informationen zur Einrichtung von Parental Control finden Sie unter [Parental Co
     * Cloud Log: Protokolle über Interaktionen und Aktivitäten im Zusammenhang mit GoodCloud-Diensten, die in den Router integriert sind.
     * Nginx Log: Protokolle des Nginx-Webservers, sofern er vom Router verwendet wird, einschließlich Informationen über Webverkehr und Serverbetrieb.
 
-    Zusätzlich gibt es auf der Seite die Schaltfläche Export Log, mit der Sie alle gesammelten Protokolle zur Analyse durch den technischen Support exportieren können. Diese Funktion ist besonders wertvoll bei der Diagnose komplexer Probleme und beim Einholen professioneller Unterstützung.
-
-    Detaillierte Anweisungen finden Sie unter [Log](../../interface_guide/log.md).
+    Zusätzlich gibt es auf der Seite die Schaltfläche Export Log, mit der Sie alle gesammelten Protokolle zur Analyse durch den technischen Support exportieren können. Diese Funktion ist besonders wertvoll bei der Diagnose komplexer Probleme und beim Einholen professioneller Unterstützung. Weitere Informationen finden Sie unter [Log](../../interface_guide/log.md).
 
 === "Advanced Settings"
 
-    Die Seite Advanced Settings bietet Zugriff auf erweiterte Konfigurationsoptionen über die OpenWrt-LuCI-Oberfläche. So können erfahrene Benutzer die Einstellungen und Funktionen ihres Routers über die grundlegenden Oberflächenoptionen hinaus fein abstimmen. Dazu gehören detaillierte Netzwerkkonfigurationen, Firewall-Einstellungen und weitere erweiterte Systemanpassungen.
-
-    Detaillierte Anweisungen finden Sie unter [Advanced Settings](../../interface_guide/advanced_settings.md).
+    Die Seite Advanced Settings bietet Zugriff auf erweiterte Konfigurationsoptionen über die OpenWrt-LuCI-Oberfläche. So können erfahrene Benutzer die Einstellungen und Funktionen ihres Routers über die grundlegenden Oberflächenoptionen hinaus fein abstimmen. Dazu gehören detaillierte Netzwerkkonfigurationen, Firewall-Einstellungen und weitere erweiterte Systemanpassungen. Weitere Informationen finden Sie unter [Advanced Settings](../../interface_guide/advanced_settings.md).
 
 ## Konformitätserklärung {#declaration-of-conformity}
 

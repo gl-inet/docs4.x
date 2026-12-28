@@ -6,7 +6,7 @@ Creta (GL-AR750) es un router AC de doble banda para viajes. La compatibilidad s
 
 ![ar750 overview](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750/product_info/ar750_overview.png){class="glboxshadow"}
 
-### Especificaciones {#specifications}
+## Especificaciones {#specifications}
 
 [Especificaciones del GL-AR750](https://www.gl-inet.com/products/gl-ar750/#specs){target="_blank"}
 
@@ -37,15 +37,13 @@ Conecte su ordenador o dispositivo móvil al router mediante Wi-Fi o Ethernet.
 
     Conecte su dispositivo al puerto LAN del router mediante un cable Ethernet.
 
-### 3. Conectar Creta a Internet {#3-connect-creta-to-the-internet}
+### 3. Iniciar sesión en el panel de administración web {#3-log-in-to-web-admin-panel}
+
+Abra un navegador web e introduzca `192.168.8.1` en la barra de direcciones. Elija su idioma, establezca la contraseña de administrador y haga clic en **Apply**.
+
+### 4. Conectar Creta a Internet {#4-connect-creta-to-the-internet}
 
 **Nota:** Las siguientes instrucciones están dirigidas a quienes conectan el router a Internet mediante el panel de administración web. Si prefiere usar la aplicación GL.iNet en lugar del panel de administración web, [descargue la aplicación](https://www.gl-inet.com/app/){target="_blank"} y siga las instrucciones que aparecen en pantalla.
-
-#### 1. Iniciar sesión en el panel de administración web del router {#1-log-in-to-the-router-web-admin-panel}
-
-En la barra de direcciones del navegador web, introduzca `192.168.8.1`. Elija su idioma y haga clic en **Next**. Establezca la contraseña de administrador y haga clic en **Apply**.
-
-#### 2. Configurar el método de conexión a Internet {#2-set-up-your-internet-connection-methods}
 
 === "Ethernet"
 

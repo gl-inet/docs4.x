@@ -2,11 +2,11 @@
 
 ## Panoramica del prodotto {#product-overview}
 
-Creta (GL-AR750) e un router da viaggio AC dual-band. Il dual-band simultaneo supporta una velocità di trasmissione wireless fino a 733 Mbps (2,4 GHz: 300 Mbps + 5 GHz: 433 Mbps). Creta può convertire una rete pubblica in una rete Wi-Fi privata per una navigazione sicura. L'archiviazione esterna supporta schede MicroSD fino a 128 GB. OpenWrt/LEDE e OpenVPN sono preinstallati. Per questo motivo, Creta offre agli utenti attenti alla privacy una VPN veloce e semplice che utilizza crittografia all'avanguardia.
+Creta (GL-AR750) è un router da viaggio AC dual-band. Il dual-band simultaneo supporta una velocità di trasmissione wireless fino a 733 Mbps (2,4 GHz: 300 Mbps + 5 GHz: 433 Mbps). Creta può convertire una rete pubblica in una rete Wi-Fi privata per una navigazione sicura. L'archiviazione esterna supporta schede MicroSD fino a 128 GB. OpenWrt/LEDE e OpenVPN sono preinstallati. Per questo motivo, Creta offre agli utenti attenti alla privacy una VPN veloce e semplice che utilizza crittografia all'avanguardia.
 
 ![ar750 overview](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-ar750/product_info/ar750_overview.png){class="glboxshadow"}
 
-### Specifiche {#specifications}
+## Specifiche {#specifications}
 
 [Specifiche GL-AR750](https://www.gl-inet.com/products/gl-ar750/#specs){target="_blank"}
 
@@ -37,15 +37,13 @@ Collega il computer o il dispositivo mobile al router tramite Wi-Fi o Ethernet.
 
     Collega il dispositivo alla porta LAN del router utilizzando un cavo Ethernet.
 
-### 3. Collega Creta a Internet {#3-connect-creta-to-the-internet}
+### 3. Accedere al pannello di amministrazione web {#3-log-in-to-web-admin-panel}
+
+Apri un browser web e inserisci `192.168.8.1` nella barra degli indirizzi. Scegli la lingua, imposta la password di amministratore e fai clic su **Apply**.
+
+### 4. Connettere Creta a Internet {#4-connect-creta-to-the-internet}
 
 **Note:** Le istruzioni seguenti sono state scritte per chi collega il router a Internet tramite il pannello di amministrazione web. Se desideri usare l'app GL.iNet invece del pannello di amministrazione web, [scarica l'app](https://www.gl-inet.com/app/){target="_blank"} e segui le istruzioni mostrate sullo schermo.
-
-#### 1. Accedi al pannello di amministrazione web del router {#1-log-in-to-the-router-web-admin-panel}
-
-Nella barra degli indirizzi di un browser web, inserisci `192.168.8.1`. Scegli la lingua, quindi fai clic su **Next**. Imposta la password di amministrazione, quindi fai clic su **Apply**.
-
-#### 2. Configura il metodo o i metodi di connessione Internet {#2-set-up-your-internet-connection-methods}
 
 === "Ethernet"
 
@@ -141,7 +139,7 @@ Una VPN (rete privata virtuale) crea traffico sicuro e crittografato tra il disp
 
 === "Multi-WAN"
 
-    Multi-WAN e una funzione di rete che consente di configurare il router con più connessioni Internet, ad esempio cellular, repeater ed ethernet, contemporaneamente. Se la connessione Internet attuale si interrompe, il router passera automaticamente a un'altra connessione Internet. In questo modo l'accesso a Internet rimane fluido e ininterrotto.
+    Multi-WAN è una funzione di rete che consente di configurare il router con più connessioni Internet, ad esempio cellular, repeater ed ethernet, contemporaneamente. Se la connessione Internet attuale si interrompe, il router passerà automaticamente a un'altra connessione Internet. In questo modo l'accesso a Internet rimane fluido e ininterrotto.
 
     Per configurarlo, fai riferimento a [Multi-WAN](../../interface_guide/multi-wan.md).
 
@@ -201,7 +199,7 @@ Una VPN (rete privata virtuale) crea traffico sicuro e crittografato tra il disp
     La pagina MAC Address consente di visualizzare e gestire gli indirizzi Media Access Control (MAC) associati al router. Le funzioni principali disponibili in questa pagina includono:
 
     * Factory Default: mostra gli indirizzi MAC predefiniti del router per le modalità Ethernet e Repeater, fornendo un riferimento per le impostazioni hardware originali.
-    * Clone: clona l'indirizzo MAC di uno specifico dispositivo client. Questa funzione e particolarmente utile negli scenari in cui l'accesso alla rete e limitato a determinati dispositivi.
+    * Clone: clona l'indirizzo MAC di uno specifico dispositivo client. Questa funzione è particolarmente utile negli scenari in cui l'accesso alla rete è limitato a determinati dispositivi.
     * Manual: consente di specificare manualmente un indirizzo MAC personalizzato per il router. Inoltre, puoi usare il pulsante Random per generare un indirizzo MAC casuale, offrendo maggiore flessibilità e privacy.
 
     Queste funzioni consentono di gestire in modo efficace gli indirizzi MAC del router, garantendo compatibilità e flessibilità in diversi ambienti di rete.
@@ -227,7 +225,7 @@ Una VPN (rete privata virtuale) crea traffico sicuro e crittografato tra il disp
     La pagina Overview fornisce una panoramica completa dello stato attuale del router e delle relative metriche di prestazione. In questa pagina puoi visualizzare:
 
     * CPU Average Load: monitora il carico medio della CPU del router per valutare le prestazioni e individuare eventuali colli di bottiglia.
-    * Memory Usage: controlla quanta memoria del router e in uso, facilitando la gestione delle risorse.
+    * Memory Usage: controlla quanta memoria del router è in uso, facilitando la gestione delle risorse.
     * Flash Usage: visualizza l'utilizzo della memoria flash del router, assicurandoti che ci sia spazio sufficiente per firmware e dati di configurazione.
     * LED Control: attiva o disattiva i LED del router, personalizzando gli indicatori visivi del dispositivo.
     * System Info: accedi a informazioni dettagliate sul sistema del router, tra cui versione del firmware, uptime e stato della rete.
@@ -249,7 +247,7 @@ Una VPN (rete privata virtuale) crea traffico sicuro e crittografato tra il disp
 
 === "Scheduled Tasks"
 
-    La pagina Scheduled Tasks consente di automatizzare diverse funzioni del router in base a una pianificazione predefinita, migliorando praticita ed efficienza. Le funzioni principali di questa pagina includono:
+    La pagina Scheduled Tasks consente di automatizzare diverse funzioni del router in base a una pianificazione predefinita, migliorando praticità ed efficienza. Le funzioni principali di questa pagina includono:
 
     * LED Display Schedule: imposta una pianificazione per accendere o spegnere automaticamente i LED del router, riducendo l'inquinamento luminoso in determinati orari.
     * Schedule Reboot: configura il riavvio automatico del router a intervalli specifici per mantenere prestazioni e stabilità ottimali.
@@ -270,7 +268,7 @@ Una VPN (rete privata virtuale) crea traffico sicuro e crittografato tra il disp
 
 === "Time Zone"
 
-    La pagina Time Zone consente di impostare il fuso orario corretto per il router, assicurando che tutte le attività pianificate, i log e gli eventi di sistema riportino timestamp accurati in base all'ora locale. Questa impostazione e essenziale per mantenere registrazioni precise e per la corretta esecuzione delle configurazioni basate sull'orario.
+    La pagina Time Zone consente di impostare il fuso orario corretto per il router, assicurando che tutte le attività pianificate, i log e gli eventi di sistema riportino timestamp accurati in base all'ora locale. Questa impostazione è essenziale per mantenere registrazioni precise e per la corretta esecuzione delle configurazioni basate sull'orario.
 
     Per istruzioni dettagliate e ulteriori informazioni, fai riferimento a [Time Zone](../../interface_guide/time_zone.md).
 
@@ -292,7 +290,7 @@ Una VPN (rete privata virtuale) crea traffico sicuro e crittografato tra il disp
     * Cloud Log: log delle interazioni e delle attività legate ai servizi GoodCloud integrati nel router.
     * Nginx Log: log del server web Nginx, se usato dal router, che riportano traffico web e operazioni del server.
     
-    Inoltre, la pagina include il pulsante Export Log, che consente di esportare tutti i log raccolti per l'analisi da parte del supporto tecnico. Questa funzione e molto utile per diagnosticare problemi complessi e ottenere assistenza professionale.
+    Inoltre, la pagina include il pulsante Export Log, che consente di esportare tutti i log raccolti per l'analisi da parte del supporto tecnico. Questa funzione è molto utile per diagnosticare problemi complessi e ottenere assistenza professionale.
 
     Per istruzioni dettagliate e ulteriori informazioni, fai riferimento a [Log](../../interface_guide/log.md).
 

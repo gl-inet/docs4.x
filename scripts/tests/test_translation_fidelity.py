@@ -65,10 +65,10 @@ LITERALS = {
     'content_filter': ('**Select All**', '**Confirm**', '**Game**', 'google.com'),
     'tailscale': tuple(f'**{label}**' for label in (
         'APPLICATIONS', 'Tailscale', 'Apply', 'Device Bind Link', 'Connect',
-        'Advertise WAN Subnets', 'Allow Remote Access WAN', 'Edit route settings',
-        'Advertise LAN Subnets', 'Allow Remote Access LAN', 'NETWORK', 'DNS',
-        'Run exit node', 'Yes', 'Custom Exit Nodes', 'Run Exit Node', 'Use as exit node',
-        'Save', 'Disable key expiry', 'Exit nodes', 'gl-be9300', 'None',
+        'Allow Remote Access WAN', 'Edit route settings',
+        'Allow Remote Access LAN', 'NETWORK', 'DNS',
+        'Run exit node', 'Yes', 'Custom Exit Nodes', 'Run Exit Node',
+        'Save', 'Disable key expiry', 'Exit nodes', 'None',
         'IP Masquerading', 'Disable Key Expiry')),
     'zerotier': tuple(f'**{label}**' for label in (
         'New Central', 'Legacy Central', 'Network ID', 'APPLICATIONS', 'ZeroTier',
@@ -79,9 +79,18 @@ LITERALS = {
     'tor': ('**gl-sdk4-ui-torview**', '**Custom Exit Nodes**', 'TCP', 'UDP', 'IPv6', 'AdGuard Home'),
     'how_to_retrieve_the_mobile_app_log': ('APP LOG(BETA)', '**Enable**', '**Show Log-Window**', '**L**'),
 }
-# Identifier examples are literal data, not arbitrary numbers in prose.
+# Source-relative fields retain exact values and per-section counts. Identifier
+# examples are literal data, not arbitrary numbers in prose.
 FIELDS = {'where_to_find_the_device_id_mac_sn': (
-    r'\*\*((?:[0-9A-F]{2}:){5}[0-9A-F]{2}|[a-z0-9]{7}|[a-f0-9]{16})\*\*',)}
+    r'\*\*((?:[0-9A-F]{2}:){5}[0-9A-F]{2}|[a-z0-9]{7}|[a-f0-9]{16})\*\*',),
+    'tailscale': (
+        # Feature names also occur in setup introductions; emphasis is optional.
+        r'\bAdvertise (?:WAN|LAN) Subnets\b',
+        # Both the recorded English baseline and the updated UI are supported.
+        # Compare the complete matched label, including its actual device name.
+        r'\*\*(?:Use as exit node|Allow exit node routing for [a-z0-9-]+)\*\*',
+        r'\*\*gl-[a-z0-9-]+\*\*',),
+}
 PROTOCOLS = r'DHCP|PPPoE|IPoE|IPTV|VoIP|VLAN|EAP|MAP-E|DS-Lite|ONT|BBIX|IP Passthrough|\d+'
 TABLES = {
     'internet_connection_troubleshooting': (Table('isp-information', (
@@ -153,6 +162,43 @@ class TranslationFidelityTests(unittest.TestCase):
                                fields=FIELDS.get(stem, ()))
                 self.assertEqual([], compare(en, ko, **options))
                 self.assertTrue(compare(en, ko.replace(old, new, 1), **options))
+
+    def test_tailscale_fields_follow_pending_and_current_sources(self):
+        rel = 'interface_guide/tailscale.md'
+        pending, _ = self.pair(rel)
+        current = (ROOT / 'docs/en/docs' / rel).read_text(encoding='utf-8')
+        options = dict(literals=LITERALS['tailscale'], fields=FIELDS['tailscale'])
+        import re
+
+        for name, source in (('pending', pending), ('current', current)):
+            with self.subTest(baseline=name):
+                # Reproduce PR #370: the Korean setup introductions emphasize
+                # feature names that are plain text in the English source.
+                target = source
+                for label in ('Advertise WAN Subnets', 'Advertise LAN Subnets'):
+                    target = target.replace(f'set up {label}.', f'set up **{label}**.')
+                self.assertEqual([], compare(source, target, **options))
+
+                # Formatting tolerance must not hide a missing or changed UI
+                # label, a stale device name, or an obsolete exit-node option.
+                for pattern in FIELDS['tailscale']:
+                    matches = set(re.findall(pattern, source))
+                    self.assertTrue(matches)
+                    for value in matches:
+                        literal = value if value.startswith('**') else f'**{value}**'
+                        self.assertIn(literal, target)
+                        with self.subTest(field=literal):
+                            for replacement in ('', '**Wrong label**'):
+                                self.assertTrue(compare(
+                                    source, target.replace(literal, replacement, 1), **options))
+
+                # Replacing both source and target device names remains valid;
+                # the profile must not freeze either gl-be9300 or gl-mt3000.
+                devices = set(re.findall(FIELDS['tailscale'][-1], source))
+                for device in devices:
+                    self.assertEqual([], compare(
+                        source.replace(device, '**gl-test123**'),
+                        target.replace(device, '**gl-test123**'), **options))
 
 
 class FidelityBaselineTests(unittest.TestCase):

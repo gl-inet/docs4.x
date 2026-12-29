@@ -2,6 +2,8 @@
 
 **Obs!** Funktionen IoT Network introducerades i firmware v4.9.
 
+I firmware v4.10 finns IoT-nätverket på sidan [Subnet](subnet.md). Från och med firmware v4.11 finns det på sidan [LAN](lan_4.11.md).
+
 ---
 
 Öppna **NETWORK** -> **IoT Network** på vänster sida i webbadministrationspanelen.

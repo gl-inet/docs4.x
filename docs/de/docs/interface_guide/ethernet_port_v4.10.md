@@ -12,9 +12,11 @@
 
 Navigieren Sie auf der linken Seite des webbasierten Admin Panels zu **NETWORK** -> **Ethernet Port**.
 
-Auf dieser Seite werden alle Schnittstellen des Routers angezeigt. Sie können den Verbindungsstatus jeder Schnittstelle prüfen, die Rollen der Ethernet-Ports (WAN oder LAN) verwalten und Portdetails wie MAC-Adresse, ausgehandelte Geschwindigkeit und aktuellen Verbindungsstatus anzeigen. Darüber hinaus können Sie die physischen Schnittstellen beliebigen von Ihnen erstellten Subnetzen zuweisen.
+Auf dieser Seite werden alle Schnittstellen des Routers angezeigt. Sie können den Verbindungsstatus jeder Schnittstelle prüfen, die Rollen der Ethernet-Ports (WAN oder LAN) verwalten und Portdetails wie MAC-Adresse und ausgehandelte Geschwindigkeit anzeigen. Darüber hinaus können Sie die physischen Schnittstellen beliebigen von Ihnen erstellten Subnetzen zuweisen.
 
-![ethernet port](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/ethernet_port.png){class="glboxshadow"}
+Im folgenden Beispiel wird Slate 7 (GL-BE3600) verwendet. Die verfügbaren Ports können je nach Modell variieren.
+
+![ethernet port](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/ethernet_port.png){class="glboxshadow"}
 
 - **Link Up**: Wenn das Portsymbol blau hervorgehoben ist, ist die physische Verbindung aktiv.
 
@@ -24,11 +26,11 @@ Auf dieser Seite werden alle Schnittstellen des Routers angezeigt. Sie können d
 
 - **MAC**: MAC-Adresse des Ports.
 
-- **VLAN Mode**: Der Betriebsmodus von LAN-Ports kann auf Standard oder Multiple VLANs eingestellt werden.
+- **VLAN Mode**: Der Betriebsmodus von LAN-Ports kann auf Standard Mode oder Multiple VLANs Mode eingestellt werden.
 
 - **Native Network**: Das dem LAN-Port standardmäßig zugewiesene ungetaggte Subnetz.
 
-- **Allowed VLANs**: Gibt die getaggten VLANs an, die diesen Port im Modus Multiple VLANs passieren dürfen.
+- **Allowed VLANs**: Gibt die getaggten VLANs an, die diesen Port im Modus Multiple VLANs Mode passieren dürfen.
 
 - **Settings**: Klicken Sie hier, um die Konfigurationsseite des jeweiligen Ports aufzurufen.
 
@@ -36,7 +38,7 @@ Auf dieser Seite werden alle Schnittstellen des Routers angezeigt. Sie können d
 
 In diesem Abschnitt werden der Portmodus (WAN oder LAN), die MAC-Adresse und die ausgehandelte Geschwindigkeit angezeigt.
 
-![wan](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/wan_1.png){class="glboxshadow" width=600}
+![wan](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/wan_1.png){class="glboxshadow" width=600}
 
 - **Port Mode**: Der aktuelle Betriebsmodus des physischen WAN-Ports. Sie können ihn bei Bedarf auf LAN einstellen.
 
@@ -48,39 +50,39 @@ In diesem Abschnitt werden der Portmodus (WAN oder LAN), die MAC-Adresse und die
 
 ## LAN {#lan}
 
-In diesem Abschnitt wird die Konfiguration der LAN-Ports angezeigt. Sie können den Ethernet Mode je nach Bedarf auf **Standard** oder **Multiple VLANs** einstellen.
+In diesem Abschnitt können Sie die ausgehandelte Verbindungsgeschwindigkeit des LAN-Ports anzeigen sowie dessen VLAN-Modus und Netzwerkzuordnungen konfigurieren.
 
-### Standardmodus {#standard-mode}
+![lan](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/lan.png){class="glboxshadow" width=600}
 
-Im Standardmodus ist nur ein VLAN (Untagged) zulässig. Dieser Modus dient zum Anschließen von Endgeräten.
+- **Port Mode**: Gibt die Betriebsrolle des physischen LAN-Ports an. Die Standardeinstellung ist **LAN**.
 
-![lan 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/lan1.png){class="glboxshadow" width=600}
-
-- **Negotiated Network Port Rate**: Die ausgehandelte Verbindungsgeschwindigkeit der LAN-Schnittstelle. Sie wird nur angezeigt, wenn eine gültige Verbindung erkannt wurde.
-
-- **Ethernet Mode**: Standardmäßig ist Standard Mode eingestellt.
-
-- **Access Network**: Mit Access Network können Sie eine Netzwerkisolierung umsetzen, indem Sie LAN-Ports verschiedenen Subnetzen zuweisen.
-
-Nach Abschluss der Konfiguration können Sie zur Seite Ethernet Port zurückkehren und die Einstellungen überprüfen.
-
-### Modus Multiple VLANs {#multiple-vlans-mode}
-
-Der Modus Multiple VLANs erlaubt mehrere VLANs (Tagged) an einem Port und wird in der Regel zum Anschließen von APs oder weiteren Switches verwendet.
-
-![lan 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/lan2.png){class="glboxshadow" width=600}
+    Bei unterstützten Modellen kann ein dafür vorgesehener LAN-Port als zweiter WAN-Port konfiguriert werden. Einzelheiten finden Sie unter [Dual-Ethernet WAN](#dual-ethernet-wan).
 
 - **Negotiated Network Port Rate**: Die ausgehandelte Verbindungsgeschwindigkeit der LAN-Schnittstelle. Sie wird nur angezeigt, wenn eine gültige Verbindung erkannt wurde.
 
-- **VLAN Mode**: Klicken Sie auf die Registerkarte Multiple VLANs, um in den Modus Multiple VLANs zu wechseln.
+- **Mode**: Sie können je nach Bedarf zwischen zwei VLAN-Modi wählen (**Standard Mode** und **Multiple VLANs Mode**). Einzelheiten finden Sie unten.
 
-- **Untagged Traffic Handling**: Legen Sie fest, wie der Port ungetaggte Pakete verarbeitet. Sie können diese Pakete entweder direkt verwerfen oder sie an ein anderes Subnetz als natives PVID-Netzwerk weiterleiten.
+    ??? "Standard Mode"
 
-- **Allowed Tagged Networks**: Gibt an, welche VLANs diesen Port im getaggten Modus passieren dürfen. Sie können VLAN-Netzwerke aus der Liste auswählen; nur der entsprechende Datenverkehr wird weitergeleitet.
+        Im Standard Mode überträgt ein Port ungetaggten Datenverkehr für ein einzelnes VLAN. Dieser Modus wird in der Regel zum Anschließen von Endgeräten wie Computern, Druckern und IP-Kameras verwendet.
 
-Nach Abschluss der Konfiguration können Sie zur Seite Ethernet Port zurückkehren und die Einstellungen überprüfen.
+        ![lan 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/lan1.png){class="glboxshadow" width=600}
 
-Einige Modelle unterstützen für Dual-Ethernet-WAN-Szenarien das Umschalten von LAN 1 auf einen WAN-Port. Weitere Informationen finden Sie unter [Dual-Ethernet WAN](#dual-ethernet-wan).
+        - **Native Network**: Gibt das Netzwerk an, dem ungetaggter Datenverkehr zugewiesen wird, der an diesem Port eingeht. Datenverkehr des ausgewählten VLANs wird über diesen Port ohne VLAN-Tags gesendet. Sie können für diesen Port ein Netzwerk aus der Dropdown-Liste auswählen: eines der Standardnetzwerke (`main (1)`, `guest (9)` oder `iot (10)`) oder ein von Ihnen erstelltes Subnetz.
+
+            Wenn Sie beispielsweise `guest (9)` als Native Network für diesen LAN-Port auswählen und einen Computer daran anschließen, wird der vom Computer empfangene ungetaggte Datenverkehr `VLAN 9` zugewiesen. Der Computer wird dem Gastnetzwerk zugeordnet und unterliegt dessen Zugriffskontrollregeln.
+
+    ??? "Multiple VLANs Mode"
+
+        Im Multiple VLANs Mode kann ein Port getaggten Datenverkehr für mehrere VLANs und optional ungetaggten Datenverkehr für ein natives Netzwerk übertragen. Dieser Modus wird in der Regel zum Anschließen von VLAN-fähigen Switches oder Access Points verwendet.
+
+        ![lan 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/lan2.png){class="glboxshadow" width=600}
+
+        - **Native Network**: Gibt das Standardnetzwerk für ungetaggten Datenverkehr an diesem Port an. Sie können ein Netzwerk aus der Dropdown-Liste auswählen oder **Drop Untagged Packets** wählen, um sämtlichen eingehenden Datenverkehr ohne VLAN-Tags zu verwerfen.
+
+        - **Allowed Tagged Networks**: Gibt an, welche VLANs diesen Port im getaggten Modus passieren dürfen. Sie können VLAN-Netzwerke aus der Liste auswählen; nur der entsprechende Datenverkehr wird weitergeleitet.
+
+            Stellen Sie beispielsweise Native Network auf `main (1)` ein und wählen Sie unter Allowed Tagged Networks `guest (9)` und `iot (10)` aus. Der Port überträgt dann ungetaggten Datenverkehr für das Hauptnetzwerk und getaggten Datenverkehr für das Gast- und das IoT-Netzwerk über ein einziges Ethernet-Kabel.
 
 ## Dual-Ethernet WAN {#dual-ethernet-wan}
 
@@ -91,7 +93,7 @@ Mit der Funktion Dual-Ethernet WAN kann ein standardmäßiger LAN-Ethernet-Port 
     - GL-BE14000 (Flint 4)
     - GL-BE10000 (Slate 7 Pro)
     - GL-MG1300 (Mango 2)
-    - ※GL-E5800 (Mudi 7)
+    - ※ GL-E5800 (Mudi 7)
     - GL-MT3600BE (Beryl 7)
     - GL-MT5000 (Brume 3)
     - GL-BE6500 (Flint 3e)
@@ -123,19 +125,55 @@ Mit der Funktion Dual-Ethernet WAN kann ein standardmäßiger LAN-Ethernet-Port 
     - GL-B1300 (Convexa-B)
     - GL-X300B (Collie)
 
-Führen Sie die folgenden Schritte aus, um einen LAN-Port in einen WAN-Port umzuschalten. Als Beispiel wird Flint 3 (GL-BE9300) verwendet.
+Führen Sie die folgenden Schritte aus, um einen LAN-Port in einen WAN-Port umzuschalten. Als Beispiel wird Slate 7 (GL-BE3600) verwendet.
 
-1. Klicken Sie auf der Seite **Ethernet Port** auf die Einstellung **LAN1**, um die Konfigurationsseite aufzurufen. Ändern Sie anschließend die Portrolle in WAN und klicken Sie auf **Apply**.
+1. Klicken Sie auf der Seite **Ethernet Port** für den LAN-Port, den Sie konfigurieren möchten, auf **Settings**.
 
-    ![dual ethernet wan ](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/dual_ethernet_wan.png){class="glboxshadow"}
+    ![dual ethernet wan ](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/dual_ethernet_wan.png){class="glboxshadow"}
 
-    ![dual ethernet wan 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/dual_ethernet_wan_1.png){class="glboxshadow" width=600}
+    Ändern Sie anschließend die Portrolle in **WAN** und klicken Sie auf **Apply**.
+
+    ![dual ethernet wan 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/dual_ethernet_wan_1.png){class="glboxshadow" width=600}
 
 2. Sie können zur Seite Ethernet Port zurückkehren und überprüfen, ob die Portrolle zu WAN gewechselt wurde.
 
-    ![dual ethernet wan 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/dual_ethernet_wan_2.png){class="glboxshadow"}
+    ![dual ethernet wan 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/dual_ethernet_wan_2.png){class="glboxshadow"}
 
 3. Der ausgewählte Port arbeitet nun als WAN-Port. Anschließend können Sie [hier](multi-wan.md) Multi-WAN konfigurieren.
+
+## VLAN {#vlan}
+
+### Was ist ein VLAN? {#what-is-vlan}
+
+VLAN (Virtual Local Area Network) ist eine Technologie, die ein physisches Netzwerk in mehrere logische Netzwerke unterteilt. Damit lässt sich der Datenverkehr verschiedener Gerätegruppen trennen, und ihre Netzwerkzugriffsrechte können unabhängig voneinander verwaltet werden.
+
+Geräte, die mit demselben Switch verbunden sind, können verschiedenen VLANs zugewiesen werden. Geräte im selben VLAN können normalerweise direkt miteinander kommunizieren, während verschiedene VLANs auf Layer 2 voneinander isoliert sind. Die Kommunikation zwischen VLANs erfordert Routing auf Layer 3 und muss durch die geltenden Firewall- oder Zugriffskontrollregeln zugelassen sein.
+
+![vlan overview](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/vlan.png){class="glboxshadow"}
+
+### VLAN-Anwendungsfälle {#vlan-use-cases}
+
+VLANs werden in den folgenden Szenarien empfohlen:
+
+- **Büro- und Gastnetzwerke trennen**: Weisen Sie Büro- und Gastgeräte verschiedenen VLANs zu. Erlauben Sie Gästen den Internetzugriff und beschränken Sie gleichzeitig mithilfe von Zugriffskontrollregeln deren Zugriff auf interne Ressourcen wie Bürocomputer und NAS-Geräte.
+
+- **IoT-Geräte getrennt verwalten**: Platzieren Sie Kameras, Smart-Home-Geräte und andere IoT-Geräte in einem separaten Netzwerk mit eigenen Zugriffsrechten.
+
+- **Mehrere Netzwerke über ein Ethernet-Kabel übertragen**: Schließen Sie einen VLAN-fähigen Switch oder AP an, um Büro-, Gast- und andere Netzwerke über ein einziges Kabel zu übertragen und so den Verkabelungsaufwand zu reduzieren.
+
+### VLAN-ID und VLAN-Tag im Vergleich {#vlan-id-vs-vlan-tag}
+
+Netzwerkgeräte verwenden **VLAN-IDs**, um VLANs zu unterscheiden, und **VLAN-Tags**, um VLAN-Informationen in Ethernet-Frames zu übertragen.
+
+- Die **VLAN-ID** ist eine numerische Kennung für ein VLAN im Bereich von **1** bis **4094**, beispielsweise `VLAN 8` oder `VLAN 20`.
+
+- Ein **VLAN-Tag** ist ein in einen Ethernet-Frame eingefügtes Feld, das die VLAN-ID enthält. Damit können Netzwerkgeräte bestimmen, zu welchem VLAN der Datenverkehr gehört.
+
+Datenverkehr kann **ungetaggt** oder **getaggt** sein, je nachdem, ob er ein VLAN-Tag enthält:
+
+- **Ungetaggter Datenverkehr**: Datenverkehr ohne VLAN-Tag. Endgeräte wie Computer und Drucker senden in der Regel ungetaggten Datenverkehr. Der empfangende Port weist ihn anhand seiner Konfiguration einem VLAN zu. Wird beispielsweise das Native Network eines Ports auf ein Netzwerk mit der VLAN-ID 20 eingestellt, wird eingehender ungetaggter Datenverkehr `VLAN 20` zugewiesen.
+
+- **Getaggter Datenverkehr**: Datenverkehr mit einem VLAN-Tag. Er wird häufig auf Verbindungen zwischen Routern, Switches oder APs verwendet, um mehrere VLANs über ein einziges Ethernet-Kabel zu übertragen. Die VLAN-ID in jedem Tag unterscheidet den Datenverkehr. Die verbundenen Geräte müssen für die Verarbeitung der entsprechenden VLANs konfiguriert sein.
 
 ---
 

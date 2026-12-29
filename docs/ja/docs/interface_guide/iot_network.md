@@ -2,6 +2,8 @@
 
 **注意**: IoT Network 機能は、ファームウェア v4.9 で導入されました。
 
+ファームウェア v4.10 では [Subnet](subnet.md) ページに、v4.11 以降では [LAN](lan_4.11.md) ページに IoT ネットワークの設定があります。
+
 ---
 
 Web 管理パネルの左側で、**NETWORK** -> **IoT Network** に移動します。

@@ -12,9 +12,11 @@
 
 Web管理パネルの左側で、**NETWORK** -> **Ethernet Port** の順に移動します。
 
-このページには、ルーターのすべてのインターフェースが表示されます。各インターフェースの接続状態を確認し、Ethernetポートの役割（WANまたはLAN）を管理できるほか、MACアドレス、ネゴシエート速度、現在のリンク状態など、ポートの詳細を確認できます。また、作成済みの任意のサブネットに物理インターフェースを割り当てることもできます。
+このページには、ルーターのすべてのインターフェースが表示されます。各インターフェースの接続状態を確認し、Ethernetポートの役割（WANまたはLAN）を管理できるほか、MACアドレスやネゴシエート速度など、ポートの詳細を確認できます。また、作成済みの任意のサブネットに物理インターフェースを割り当てることもできます。
 
-![ethernet port](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/ethernet_port.png){class="glboxshadow"}
+以下の例では、Slate 7（GL-BE3600）を使用します。利用できるポートはモデルによって異なります。
+
+![ethernet port](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/ethernet_port.png){class="glboxshadow"}
 
 - **Link Up**：ポートアイコンが青色で強調表示されている場合、物理リンクは有効です。
 
@@ -24,11 +26,11 @@ Web管理パネルの左側で、**NETWORK** -> **Ethernet Port** の順に移�
 
 - **MAC**：ポートのMACアドレスです。
 
-- **VLAN Mode**：LANポートの動作モードをStandardまたはMultiple VLANsに設定できます。
+- **VLAN Mode**：LANポートの動作モードをStandard ModeまたはMultiple VLANs Modeに設定できます。
 
 - **Native Network**：LANポートに割り当てられる、タグなしのデフォルトサブネットです。
 
-- **Allowed VLANs**：Multiple VLANsモードで、このポートの通過を許可するタグ付きVLANを指定します。
+- **Allowed VLANs**：Multiple VLANs Modeで、このポートの通過を許可するタグ付きVLANを指定します。
 
 - **Settings**：クリックすると、各ポートの設定ページが開きます。
 
@@ -36,7 +38,7 @@ Web管理パネルの左側で、**NETWORK** -> **Ethernet Port** の順に移�
 
 このセクションには、ポートモード（WANまたはLAN）、MACアドレス、ネゴシエート速度が表示されます。
 
-![wan](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/wan_1.png){class="glboxshadow" width=600}
+![wan](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/wan_1.png){class="glboxshadow" width=600}
 
 - **Port Mode**：物理WANポートの現在の動作モードです。必要に応じてLANに設定できます。
 
@@ -48,39 +50,39 @@ Web管理パネルの左側で、**NETWORK** -> **Ethernet Port** の順に移�
 
 ## LAN {#lan}
 
-このセクションにはLANポートの設定が表示されます。必要に応じてEthernet Modeを**Standard**または**Multiple VLANs**に設定できます。
+このセクションでは、LANポートのネゴシエート速度を確認し、VLANモードとネットワークの割り当てを設定できます。
 
-### Standardモード {#standard-mode}
+![lan](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/lan.png){class="glboxshadow" width=600}
 
-Standardモードでは、端末の接続に使用する1つのVLAN（Untagged）のみを設定できます。
+- **Port Mode**：物理LANポートの動作上の役割を指定します。デフォルトは**LAN**です。
 
-![lan 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/lan1.png){class="glboxshadow" width=600}
-
-- **Negotiated Network Port Rate**：LANインターフェースのネゴシエート速度です。有効なリンクが検出された場合にのみ表示されます。
-
-- **Ethernet Mode**：デフォルトはStandard Modeです。
-  
-- **Access Network**：LANポートを異なるサブネットへ割り当てることで、ネットワークを分離できます。
-
-設定後、Ethernet Portページに戻って設定内容を確認できます。
-
-### Multiple VLANsモード {#multiple-vlans-mode}
-
-Multiple VLANsモードでは、1つのポートで複数のVLAN（Tagged）を使用できます。通常はAPや他のスイッチを接続する場合に使用します。
-
-![lan 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/lan2.png){class="glboxshadow" width=600}
+    対応モデルでは、所定のLANポートを2つ目のWANポートとして設定できます。詳細は[Dual-Ethernet WAN](#dual-ethernet-wan)を参照してください。
 
 - **Negotiated Network Port Rate**：LANインターフェースのネゴシエート速度です。有効なリンクが検出された場合にのみ表示されます。
 
-- **VLAN Mode**：Multiple VLANsモードへ切り替えるには、Multiple VLANsタブをクリックします。
+- **Mode**：必要に応じて、2つのVLANモード（**Standard Mode**と**Multiple VLANs Mode**）から選択できます。詳細は以下を参照してください。
 
-- **Untagged Traffic Handling**：ポートでのタグなしパケットの処理方法を設定します。パケットを直接破棄するか、ネイティブPVIDネットワークとして別のサブネットへ転送するかを選択できます。
+    ??? "Standard Mode"
 
-- **Allowed Tagged Networks**：タグ付きモードでこのポートの通過を許可するVLANを指定します。リストからVLANネットワークを選択でき、一致するトラフィックのみが転送されます。
+        Standard Modeでは、1つのポートで単一のVLANのタグなしトラフィックを伝送できます。通常は、コンピューター、プリンター、IPカメラなどの端末を接続する場合に使用します。
 
-設定後、Ethernet Portページに戻って設定内容を確認できます。
+        ![lan 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/lan1.png){class="glboxshadow" width=600}
 
-一部のモデルでは、デュアルEthernet WAN構成でLAN 1をWANポートに切り替えることができます。詳細は[Dual-Ethernet WAN](#dual-ethernet-wan)を参照してください。
+        - **Native Network**：このポートで受信したタグなしトラフィックを割り当てるネットワークを指定します。選択したVLANに属するトラフィックは、このポートからVLANタグなしで送信されます。ドロップダウンリストから、デフォルトのネットワーク（`main (1)`、`guest (9)`、`iot (10)`）または作成済みのサブネットを選択できます。
+
+            たとえば、このLANポートのNative Networkとして`guest (9)`を選択し、コンピューターを接続すると、コンピューターから受信したタグなしトラフィックは`VLAN 9`に割り当てられます。コンピューターはゲストネットワークに参加し、そのネットワークのアクセス制御ルールに従います。
+
+    ??? "Multiple VLANs Mode"
+
+        Multiple VLANs Modeでは、1つのポートで複数のVLANのタグ付きトラフィックを伝送でき、必要に応じてネイティブネットワークのタグなしトラフィックも伝送できます。通常は、VLAN対応のスイッチやアクセスポイントを接続する場合に使用します。
+
+        ![lan 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/lan2.png){class="glboxshadow" width=600}
+
+        - **Native Network**：このポートのタグなしトラフィックに使用するデフォルトのネットワークを指定します。ドロップダウンリストからネットワークを選択するか、**Drop Untagged Packets**を選択して、VLANタグのない受信トラフィックをすべて破棄できます。
+
+        - **Allowed Tagged Networks**：タグ付きモードでこのポートの通過を許可するVLANを指定します。リストからVLANネットワークを選択でき、一致するトラフィックのみが転送されます。
+
+            たとえば、Native Networkを`main (1)`に設定し、Allowed Tagged Networksで`guest (9)`と`iot (10)`を選択します。このポートは、1本のEthernetケーブルで、メインネットワークのタグなしトラフィックと、ゲストネットワークおよびIoTネットワークのタグ付きトラフィックを伝送します。
 
 ## Dual-Ethernet WAN {#dual-ethernet-wan}
 
@@ -91,7 +93,7 @@ Dual-Ethernet WAN機能では、デフォルトのLAN Ethernetポートを2つ�
     - GL-BE14000 (Flint 4)
     - GL-BE10000 (Slate 7 Pro)
     - GL-MG1300 (Mango 2)
-    - ※GL-E5800 (Mudi 7)
+    - ※ GL-E5800 (Mudi 7)
     - GL-MT3600BE (Beryl 7)
     - GL-MT5000 (Brume 3)
     - GL-BE6500 (Flint 3e)
@@ -122,19 +124,55 @@ Dual-Ethernet WAN機能では、デフォルトのLAN Ethernetポートを2つ�
     - GL-B1300 (Convexa-B)
     - GL-X300B (Collie)
 
-以下では、Flint 3（GL-BE9300）を例に、LANポートをWANポートへ切り替える手順を説明します。
+以下では、Slate 7（GL-BE3600）を例に、LANポートをWANポートへ切り替える手順を説明します。
 
-1. **Ethernet Port**ページで**LAN1**の設定をクリックし、Configurationページを開きます。ポートの役割をWANへ切り替え、**Apply**をクリックします。
+1. **Ethernet Port**ページで、設定するLANポートの**Settings**をクリックします。
    
-    ![dual ethernet wan ](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/dual_ethernet_wan.png){class="glboxshadow"}
+    ![dual ethernet wan ](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/dual_ethernet_wan.png){class="glboxshadow"}
 
-    ![dual ethernet wan 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/dual_ethernet_wan_1.png){class="glboxshadow" width=600}
+    次に、ポートの役割を**WAN**へ切り替え、**Apply**をクリックします。
+
+    ![dual ethernet wan 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/dual_ethernet_wan_1.png){class="glboxshadow" width=600}
 
 2. Ethernet Portページに戻り、ポートの役割がWANへ切り替わったことを確認します。
    
-    ![dual ethernet wan 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/dual_ethernet_wan_2.png){class="glboxshadow"}
+    ![dual ethernet wan 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/dual_ethernet_wan_2.png){class="glboxshadow"}
 
 3. 選択したポートがWANポートとして動作します。続いて、[こちら](multi-wan.md)からMulti-WANを設定できます。
+
+## VLAN {#vlan}
+
+### VLANとは {#what-is-vlan}
+
+VLAN（Virtual Local Area Network）は、物理ネットワークを複数の論理ネットワークに分割する技術です。異なるデバイスグループのトラフィックを分離し、各グループのネットワークアクセス権限を個別に管理できます。
+
+同じスイッチに接続されたデバイスを、異なるVLANに割り当てることができます。同じVLAN内のデバイスは通常、直接通信できますが、異なるVLANはレイヤー2で分離されます。VLAN間の通信にはレイヤー3のルーティングが必要であり、適用されるファイアウォールまたはアクセス制御ルールで許可されている必要があります。
+
+![vlan overview](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/vlan.png){class="glboxshadow"}
+
+### VLANの使用例 {#vlan-use-cases}
+
+次のような場合にVLANの使用を推奨します。
+
+- **オフィスネットワークとゲストネットワークの分離**：オフィスのデバイスとゲストのデバイスを異なるVLANに割り当てます。ゲストにはインターネットへのアクセスを許可しながら、アクセス制御ルールを使用して、オフィスのコンピューターやNASデバイスなどの内部リソースへのアクセスを制限します。
+
+- **IoTデバイスの個別管理**：カメラ、スマートホームデバイス、その他のIoTデバイスを、専用のアクセス権限を設定した別のネットワークに配置します。
+
+- **1本のEthernetケーブルで複数のネットワークを伝送**：VLAN対応のスイッチまたはAPを接続し、オフィス、ゲスト、その他のネットワークを1本のケーブルで伝送することで、配線を減らします。
+
+### VLAN IDとVLANタグの違い {#vlan-id-vs-vlan-tag}
+
+ネットワークデバイスは、**VLAN ID**でVLANを識別し、**VLANタグ**でEthernetフレーム内にVLAN情報を格納して伝送します。
+
+- **VLAN ID**は、VLANを識別する**1**から**4094**までの数値です。たとえば、`VLAN 8`や`VLAN 20`などです。
+
+- **VLANタグ**は、Ethernetフレームに挿入される、VLAN IDを含むフィールドです。これにより、ネットワークデバイスはトラフィックが属するVLANを判断できます。
+
+トラフィックは、VLANタグの有無によって**タグなし**または**タグ付き**に分けられます。
+
+- **タグなしトラフィック**：VLANタグのないトラフィックです。コンピューターやプリンターなどの端末は通常、タグなしトラフィックを送信します。受信ポートは、その設定に基づいてトラフィックをVLANに割り当てます。たとえば、ポートのNative NetworkをVLAN ID 20のネットワークに設定すると、受信したタグなしトラフィックは`VLAN 20`に割り当てられます。
+
+- **タグ付きトラフィック**：VLANタグを含むトラフィックです。1本のEthernetケーブルで複数のVLANを伝送するために、ルーター、スイッチ、AP間の接続でよく使用されます。各タグのVLAN IDでトラフィックを識別します。接続されるデバイスは、対応するVLANを処理するように設定する必要があります。
 
 ---
 

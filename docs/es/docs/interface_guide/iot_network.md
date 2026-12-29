@@ -1,6 +1,10 @@
 # IoT Network {#iot-network}
 
-> La función IoT Network se introdujo en el firmware v4.9.
+**Nota**: La función IoT Network se introdujo en el firmware v4.9.
+
+En el firmware v4.10, la red IoT se configura en la página [Subred](subnet.md). En el firmware v4.11 y posteriores, se configura en la página [LAN](lan_4.11.md).
+
+---
 
 En el lado izquierdo del panel de administración web, vaya a **NETWORK** -> **IoT Network**.
 

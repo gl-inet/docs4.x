@@ -12,9 +12,11 @@
 
 On the left side of the web Admin Panel, go to **NETWORK** -> **Ethernet Port**.
 
-This page displays all router interfaces. You can view the connection status of each interface, manage Ethernet port roles (WAN or LAN), and view port details such as MAC address, negotiated speed, and current link status. Additionally, you can assign physical interfaces to any subnets you have created.
+This page displays all router interfaces. You can view the connection status of each interface, manage Ethernet port roles (WAN or LAN), and view port details such as MAC address and negotiated speed. Additionally, you can assign physical interfaces to any subnets you have created.
 
-![ethernet port](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/ethernet_port.png){class="glboxshadow"}
+The following example uses Slate 7 (GL-BE3600). The available ports may vary by model.
+
+![ethernet port](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/ethernet_port.png){class="glboxshadow"}
 
 - **Link Up**: When the port icon is highlighted in blue, the physical link is active.
 
@@ -24,11 +26,11 @@ This page displays all router interfaces. You can view the connection status of 
 
 - **MAC**: MAC address of the port.
 
-- **VLAN Mode**: The working mode of LAN ports can be set to either Standard or Multiple VLANs mode.
+- **VLAN Mode**: The working mode of LAN ports can be set to either Standard or Multiple VLANs Mode.
 
 - **Native Network**:  Default untagged subnet assigned to the LAN port.
 
-- **Allowed VLANs**: Specifies tagged VLANs permitted to pass through this port under Multiple VLANs mode.
+- **Allowed VLANs**: Specifies tagged VLANs permitted to pass through this port under Multiple VLANs Mode.
 
 - **Settings**: Click to access the configuration page for each individual port.
 
@@ -36,7 +38,7 @@ This page displays all router interfaces. You can view the connection status of 
 
 This section displays the Port Mode (WAN or LAN), MAC address, and negotiated rate.
 
-![wan](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/wan_1.png){class="glboxshadow" width=600}
+![wan](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/wan_1.png){class="glboxshadow" width=600}
 
 - **Port Mode**: The current operating mode of the physical WAN port. You can set it to LAN as needed.
 
@@ -48,39 +50,39 @@ This section displays the Port Mode (WAN or LAN), MAC address, and negotiated ra
 
 ## LAN {#lan}
 
-This section displays the LAN port configuration. You can set the Ethernet Mode to either **Standard** or **Multiple VLANs** as needed.
+This section allows you to view the LAN port's negotiated link speed and configure its VLAN mode and network assignments.
 
-### Standard Mode {#standard-mode}
+![lan](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/lan.png){class="glboxshadow" width=600}
 
-Standard Mode allows only one VLAN (Untagged), used for connecting end devices. 
+- **Port Mode**: Specifies the operating role of the physical LAN port. The default is **LAN**.
 
-![lan 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/lan1.png){class="glboxshadow" width=600}
-
-- **Negotiated Network Port Rate**: The negotiated link speed of the LAN interface, displayed only when a valid link is detected.
-
-- **Ethernet Mode**: Defaults to Standard Mode.
-  
-- **Access Network**: The Access Network allows you to achieve network isolation by assigning LAN ports to different subnets.
-
-Once configured, you can return to the Ethernet Port page to verify the settings.
-
-### Multiple VLANs Mode {#multiple-vlans-mode}
-
-Multiple VLANs mode allows multiple VLANs (Tagged) on one port, typically for connecting APs or other switches.
-
-![lan 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/lan2.png){class="glboxshadow" width=600}
+    On supported models, a designated LAN port can be configured as a secondary WAN port. See [Dual-Ethernet WAN](#dual-ethernet-wan) for details.
 
 - **Negotiated Network Port Rate**: The negotiated link speed of the LAN interface, displayed only when a valid link is detected.
 
-- **VLAN Mode**: To switch to Multiple VLANs mode, click the Multiple VLANs tab.
+- **Mode**: You can choose between two VLAN modes (**Standard Mode** and **Multiple VLANs Mode**) as needed. See below for details.
 
-- **Untagged Traffic Handling**: Configure untagged packet handling for the port. You can select to either drop such packets directly or forward them to another subnet as the native PVID network.
+    ??? "Standard Mode"
 
-- **Allowed Tagged Networks**: Specifies the VLANs allowed to pass through this port in tagged mode. You can select VLAN networks from the list, and only matching traffic will be forwarded.
+        Standard Mode allows a port to carry untagged traffic for a single VLAN and is typically used to connect end devices, such as computers, printers, and IP cameras.
 
-Once configured, you can return to the Ethernet Port page to verify the settings.
+        ![lan 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/lan1.png){class="glboxshadow" width=600}
 
-Some models support switching LAN 1 to a WAN port for dual-Ethernet WAN scenario. Click [Dual-Ethernet WAN](#dual-ethernet-wan) for details.
+        - **Native Network**: Specifies the network to which untagged traffic received on this port is assigned. Traffic belonging to the selected VLAN is sent through this port without VLAN tags. You can select a network for this port from the drop-down list, either one of the default networks (`main (1)`, `guest (9)`, or `iot (10)`) or a subnet you have created.
+
+            For example, if you select `guest (9)` as the Native Network for this LAN port and connect a computer to it, untagged traffic received from the computer will be assigned to `VLAN 9`. The computer will join the Guest Network and follow that network's access control rules.
+
+    ??? "Multiple VLANs Mode"
+
+        Multiple VLANs Mode allows a port to carry tagged traffic for multiple VLANs and, optionally, untagged traffic for a native network. It is typically used to connect VLAN-capable switches or access points.
+
+        ![lan 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/lan2.png){class="glboxshadow" width=600}
+
+        - **Native Network**: Specifies the default network for untagged traffic on this port. You can select a network from the drop-down list or choose **Drop Untagged Packets** to discard all incoming traffic without VLAN tags.
+
+        - **Allowed Tagged Networks**: Specifies the VLANs allowed to pass through this port in tagged mode. You can select VLAN networks from the list, and only matching traffic will be forwarded.
+
+            For example, set Native Network to `main (1)` and select `guest (9)` and `iot (10)` under Allowed Tagged Networks. The port will carry untagged traffic for the Main Network and tagged traffic for the Guest and IoT networks through a single Ethernet cable.
 
 ## Dual-Ethernet WAN {#dual-ethernet-wan}
 
@@ -91,7 +93,7 @@ The Dual-Ethernet WAN feature lets you switch a default LAN Ethernet port to a s
     - GL-BE14000 (Flint 4)
     - GL-BE10000 (Slate 7 Pro)
     - GL-MG1300 (Mango 2)
-    - ※GL-E5800 (Mudi 7)
+    - ※ GL-E5800 (Mudi 7)
     - GL-MT3600BE (Beryl 7)
     - GL-MT5000 (Brume 3)
     - GL-BE6500 (Flint 3e)
@@ -122,19 +124,55 @@ The Dual-Ethernet WAN feature lets you switch a default LAN Ethernet port to a s
     - GL-B1300 (Convexa-B)
     - GL-X300B (Collie)
 
-Follow the steps below to switch a LAN port to a WAN port, using the Flint 3 (GL-BE9300) as an example.
+Follow the steps below to switch a LAN port to a WAN port, using the Slate 7 (GL-BE3600) as an example.
 
-1. On the **Ethernet Port** page, click the **LAN1** setting to enter the Configuration page. Then, switch the port role to WAN and click **Apply**.
-   
-    ![dual ethernet wan ](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/dual_ethernet_wan.png){class="glboxshadow"}
+1. On the **Ethernet Port** page, click **Settings** for the LAN port you want to configure.
 
-    ![dual ethernet wan 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/dual_ethernet_wan_1.png){class="glboxshadow" width=600}
+    ![dual ethernet wan ](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/dual_ethernet_wan.png){class="glboxshadow"}
+
+    Then, switch the port role to **WAN** and click **Apply**.
+
+    ![dual ethernet wan 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/dual_ethernet_wan_1.png){class="glboxshadow" width=600}
 
 2.  You can return to the Ethernet Port page to verify that the port role has switched to WAN.
    
-    ![dual ethernet wan 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/dual_ethernet_wan_2.png){class="glboxshadow"}
+    ![dual ethernet wan 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/dual_ethernet_wan_2.png){class="glboxshadow"}
 
 3. The selected port will now operate as a WAN port. You may proceed to configure Multi-WAN [here](multi-wan.md).
+
+## VLAN {#vlan}
+
+### What is VLAN? {#what-is-vlan}
+
+VLAN (Virtual Local Area Network) is a technology that divides a physical network into multiple logical networks. It helps separate traffic from different groups of devices and allows you to manage their network access permissions independently.
+
+Devices connected to the same switch can be assigned to different VLANs. Devices in the same VLAN can normally communicate directly, while different VLANs are isolated at Layer 2. Communication between VLANs requires Layer 3 routing and must be permitted by the applicable firewall or access control rules.
+
+![vlan overview](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/vlan.png){class="glboxshadow"}
+
+### VLAN Use Cases {#vlan-use-cases}
+
+VLANs are recommended in the following scenarios:
+
+- **Separate office and guest networks**: Assign office and guest devices to different VLANs. Allow guests to access the Internet while using access control rules to restrict their access to internal resources, such as office computers and NAS devices.
+
+- **Manage IoT devices separately**: Place cameras, smart home devices, and other IoT devices on a separate network with their own access permissions.
+
+- **Carry multiple networks over one Ethernet cable**: Connect a VLAN-capable switch or AP to carry office, guest, and other networks over a single cable, reducing cabling.
+
+### VLAN ID vs. VLAN Tag {#vlan-id-vs-vlan-tag}
+
+Network devices use **VLAN IDs** to distinguish VLANs and **VLAN Tags** to carry VLAN information in Ethernet frames.
+
+- **VLAN ID** is a numeric identifier for a VLAN, ranging from **1** to **4094**, such as `VLAN 8` or `VLAN 20`.
+
+- **VLAN Tag** is a field inserted into an Ethernet frame that carries the VLAN ID, enabling network devices to determine the VLAN membership of the traffic.
+
+Traffic can be **untagged** or **tagged**, depending on whether it carries a VLAN tag:
+
+- **Untagged traffic**: Traffic without a VLAN tag. End devices, such as computers and printers, typically send untagged traffic. The receiving port assigns it to a VLAN based on the port’s configuration. For example, setting a port's Native Network to a network with VLAN ID 20 assigns incoming untagged traffic to `VLAN 20`.
+
+- **Tagged traffic**: Traffic that carries a VLAN tag. It is commonly used on links between routers, switches, or APs to carry multiple VLANs over a single Ethernet cable. The VLAN ID in each tag distinguishes the traffic, and the connected devices must be configured to handle the corresponding VLANs.
 
 ---
 

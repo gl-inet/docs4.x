@@ -24,7 +24,7 @@ Follow the steps below to log in to the LuCI interface.
 
     ![luci logged in](https://static.gl-inet.com/docs/router/en/4/faq/what_is_luci/luci_logged_in.jpg){class="glboxshadow"}
 
-If you no longer need LuCI, you can click **Uninstall LuCI** to remove it. Note that this option is available in firmware v4.8.x and later, but availability may vary by model.
+If you no longer need LuCI, you can click **Uninstall LuCI** to remove it. Note that this option is available in firmware v4.8 and later, but availability may vary by model.
 
 ![uninstall luci](https://static.gl-inet.com/docs/router/en/4/faq/what_is_luci/uninstall_luci.png){class="glboxshadow" width=700}
 

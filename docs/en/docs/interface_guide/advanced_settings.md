@@ -16,7 +16,7 @@ You will be logged into the LuCI page. This is an example of the LuCI page for G
 
 ![luci logged in](https://static.gl-inet.com/docs/router/en/4/interface_guide/advanced_settings/luci_logged_in.jpg){class="glboxshadow"}
 
-If you no longer need LuCI, you can click **Uninstall LuCI** to remove it. Note that this option is available in firmware v4.8.x and later, but availability may vary by model.
+If you no longer need LuCI, you can click **Uninstall LuCI** to remove it. Note that this option is available in firmware v4.8 and later, but availability may vary by model.
 
 ![uninstall luci](https://static.gl-inet.com/docs/router/en/4/interface_guide/advanced_settings/uninstall_luci.png){class="glboxshadow" width=700}
 

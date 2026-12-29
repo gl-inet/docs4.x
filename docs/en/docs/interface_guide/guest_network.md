@@ -2,7 +2,7 @@
 
 **Note**: The content on this page applies to firmware v4.5 to v4.9. 
 
-In firmware v4.10, the Guest Network is on the [Subnet](subnet.md) page; In firmware v4.11 and later, it is on the [LAN](lan_4.11.md) page.
+In firmware v4.10, the Guest Network is on the [Subnet](subnet.md) page; in firmware v4.11 and later, it is on the [LAN](lan_4.11.md) page.
 
 ---
 

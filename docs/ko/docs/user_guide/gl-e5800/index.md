@@ -60,7 +60,7 @@ Power 버튼을 **3초** 동안 길게 누르거나 전원 어댑터를 연결�
 
 가로로 스크롤하거나 스와이프하여 터치스크린 화면을 살펴보세요. 화면의 안내에 따라 **화면 암호**, **관리자 비밀번호** 및 **Wi-Fi 정보**를 설정하세요.
 
-!!! Tip
+!!! Tips
 
     1. 기본 관리자 비밀번호는 장치 S/N의 마지막 9자리 뒤에 # 문자를 붙인 값입니다. 기본 비밀번호를 사용하거나 사용자 지정 비밀번호를 설정할 수 있습니다.
 
@@ -73,13 +73,6 @@ Power 버튼을 **3초** 동안 길게 누르거나 전원 어댑터를 연결�
 ![부팅 중](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/booting.png){width="200"}
 
 <figcaption>시작 중</figcaption>
-</figure>
-
-<figure markdown="1">
-
-![언어](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/language.png){width="200"}
-
-<figcaption>언어 선택</figcaption>
 </figure>
 
 <figure markdown="1">

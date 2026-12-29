@@ -60,7 +60,7 @@ Mudi 7 に Nano-SIM カードを挿入します。eSIM を使用する場合は�
 
 横方向にスクロールまたはスワイプして、タッチスクリーンの各画面を確認できます。画面の指示に従い、**画面のパスコード**、**管理者パスワード**、**Wi-Fi名**、**Wi-Fiパスワード**、**周波数帯**などの基本設定を行います。
 
-!!! Tip
+!!! Tips
 
     1. デフォルトの管理者パスワードは、デバイスのS/Nの末尾9文字に「#」を追加したものです。デフォルトのパスワードを使うか、独自のパスワードを設定できます。
 
@@ -73,13 +73,6 @@ Mudi 7 に Nano-SIM カードを挿入します。eSIM を使用する場合は�
 ![booting](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/booting.png){width="200"}
 
 <figcaption>起動中</figcaption>
-</figure>
-
-<figure markdown="1">
-
-![language](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/language.png){width="200"}
-
-<figcaption>言語を選択します。</figcaption>
 </figure>
 
 <figure markdown="1">

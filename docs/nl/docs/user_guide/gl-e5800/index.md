@@ -60,7 +60,7 @@ Houd de Power-knop **3 seconden** ingedrukt of sluit een voedingsadapter aan.
 
 Scrol of veeg horizontaal om de schermen te bekijken. Volg de instructies op het scherm om basisinstellingen te configureren, waaronder **screen passcode**, **admin password**, **Wi-Fi name**, **Wi-Fi password** en **frequency bands**.
 
-!!! Tip
+!!! Tips
 
     1. Het standaardbeheerderswachtwoord bestaat uit de laatste 9 tekens van het serienummer van het apparaat, gevolgd door een #-teken. Je kunt het standaardwachtwoord gebruiken of een aangepast wachtwoord instellen.
 
@@ -73,13 +73,6 @@ Scrol of veeg horizontaal om de schermen te bekijken. Volg de instructies op het
 ![booting](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/booting.png){width="200"}
 
 <figcaption>Opstarten</figcaption>
-</figure>
-
-<figure markdown="1">
-
-![language](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/language.png){width="200"}
-
-<figcaption>Kies je taal</figcaption>
 </figure>
 
 <figure markdown="1">

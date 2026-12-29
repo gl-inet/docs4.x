@@ -60,7 +60,7 @@ Naciśnij i przytrzymaj przycisk zasilania przez **3 sekundy** albo podłącz za
 
 Przewijaj lub przesuwaj palcem w poziomie, aby zobaczyć kolejne ekrany. Postępuj zgodnie z instrukcjami wyświetlanymi na ekranie, aby skonfigurować podstawowe ustawienia, w tym **kod blokady ekranu**, **hasło administratora**, **nazwę Wi-Fi**, **hasło Wi-Fi** oraz **pasma częstotliwości**.
 
-!!! Tip
+!!! Tips
 
     1. Domyślne hasło administratora to ostatnie 9 znaków numeru seryjnego urządzenia (S/N), po których występuje znak #. Możesz użyć hasła domyślnego albo ustawić własne.
 
@@ -73,13 +73,6 @@ Przewijaj lub przesuwaj palcem w poziomie, aby zobaczyć kolejne ekrany. Postęp
 ![booting](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/booting.png){width="200"}
 
 <figcaption>Uruchamianie</figcaption>
-</figure>
-
-<figure markdown="1">
-
-![language](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/language.png){width="200"}
-
-<figcaption>Wybierz język</figcaption>
 </figure>
 
 <figure markdown="1">

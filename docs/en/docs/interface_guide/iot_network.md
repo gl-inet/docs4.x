@@ -2,6 +2,8 @@
 
 **Note**: The IoT Network feature was introduced in firmware v4.9.
 
+In firmware v4.10, the IoT Network is on the [Subnet](subnet.md) page; In firmware v4.11 and later, it is on the [LAN](lan_4.11.md) page.
+
 ---
 
 On the left side of the web Admin Panel, go to **NETWORK** -> **IoT Network**. 

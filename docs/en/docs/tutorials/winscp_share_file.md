@@ -2,11 +2,11 @@
 
 You can use **WinSCP** to access your share files with the file sharing function of **GL-Routers**.
 
-Please setup your **WebDAV** links in our network storage tab. For detail setup, please refer to the setup [WebDAV](../interface_guide/network_storage.md#set-up-webdav)
+Please set up your **WebDAV** links in our network storage tab. For detailed setup instructions, refer to [Set up WebDAV](../interface_guide/network_storage.md#set-up-webdav)
 
 ## Setup links in WinSCP {#setup-links-in-winscp}
 
-After setup your WebDAV, you can go back to the **Share Folders** page of network storage.
+After setting up WebDAV, you can go back to the **Share Folders** page of network storage.
 
 ![webdav1](https://static.gl-inet.com/docs/router/en/4/tutorials/network_storage/webdav_client/webdav1.png){class="glboxshadow gl-80-desktop"}
 

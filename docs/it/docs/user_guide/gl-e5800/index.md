@@ -60,7 +60,7 @@ Tieni premuto il pulsante di accensione per **3 secondi**, oppure collega un ali
 
 Scorri orizzontalmente per vedere le schermate del touchscreen. Segui le istruzioni sullo schermo per configurare le impostazioni di base, inclusi il **codice dello schermo**, la **password di amministratore** e i **dati Wi-Fi**.
 
-!!! Tip
+!!! Tips
 
     1. La password amministratore predefinita corrisponde agli ultimi 9 caratteri del numero di serie del dispositivo, seguiti dal carattere `#`. Puoi usare la password predefinita oppure impostarne una personalizzata.
 
@@ -73,13 +73,6 @@ Scorri orizzontalmente per vedere le schermate del touchscreen. Segui le istruzi
 ![booting](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/booting.png){width="200"}
 
 <figcaption>Avvio</figcaption>
-</figure>
-
-<figure markdown="1">
-
-![language](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/language.png){width="200"}
-
-<figcaption>Seleziona la lingua</figcaption>
 </figure>
 
 <figure markdown="1">

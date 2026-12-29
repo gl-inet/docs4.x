@@ -90,7 +90,7 @@ Halten Sie die Ein-/Aus-Taste **3 Sekunden** lang gedrückt oder schließen Sie 
 
 Scrollen oder wischen Sie horizontal, um die Touchscreen-Ansichten zu sehen. Folgen Sie den Anweisungen auf dem Bildschirm, um die Grundeinstellungen zu konfigurieren, darunter **Bildschirm-Passcode**, **Admin-Passwort**, **Wi-Fi-Name**, **Wi-Fi-Passwort** und **Frequenzbänder**.
 
-!!! Tip
+!!! Tips
 
     1. Das Standard-Admin-Passwort besteht aus den letzten 9 Zeichen der S/N des Geräts, gefolgt von einem `#`. Sie können dieses Standard-Passwort verwenden oder ein eigenes festlegen.
 
@@ -103,13 +103,6 @@ Scrollen oder wischen Sie horizontal, um die Touchscreen-Ansichten zu sehen. Fol
 ![booting](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/booting.png){width="200"}
 
 <figcaption>Startvorgang</figcaption>
-</figure>
-
-<figure markdown="1">
-
-![language](https://static.gl-inet.com/docs/router/en/4/user_guide/gl-e5800/touchscreen/language.png){width="200"}
-
-<figcaption>Sprache auswählen</figcaption>
 </figure>
 
 <figure markdown="1">

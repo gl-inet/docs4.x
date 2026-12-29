@@ -173,7 +173,7 @@ After enabling remote access, specific locations can be set to allow access, suc
 
 ## Open Ports on Router {#open-ports-on-router}
 
-The router's services, such as web and FTP, requires their respective ports to be opened on the router in order to be publicly reachable.
+The router's services, such as web and FTP, require their respective ports to be opened on the router in order to be publicly reachable.
 
 To open a port, click **Add**.
 

@@ -162,7 +162,7 @@ If your configured settings fail to take effect, check the following possible ca
 
 1. DNS cache issue.
   
-    Browsers and operating systems maintain DNS caches, which may delay the application of configuration changes. Clear the DNS cache to apply changes immediately.
+    Browsers and operating systems maintain DNS caches, which may delay the application of configuration changes. Clear the DNS cache to apply changes immediately. For the steps on each device, see [How to clear your DNS cache](https://dnsfresh.com/flush-dns#devices){target="_blank"}.
 
 2. The profile schedule has not yet started.
 

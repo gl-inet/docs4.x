@@ -2,7 +2,7 @@
 
 W lewym panelu bocznym panelu administracyjnego przejdź do **SYSTEM** -> **Upgrade**, aby zaktualizować firmware routera.
 
-W przypadku niektórych modeli komórkowych możesz również w razie potrzeby zaktualizować wersję modułu.
+W przypadku niektórych modeli komórkowych możesz również w razie potrzeby zaktualizować wersję modułu. Zobacz [Aktualizacja modemu](#modem-upgrade).
 
 !!! Warning
 
@@ -23,7 +23,7 @@ Aktualną wersję firmware znajdziesz w sekcji **Firmware Online Upgrade**.
     Po włączeniu tej opcji można wypróbować nowe funkcje przed wydaniem wersji finalnej i przekazać opinię. Te aktualizacje mogą być niestabilne.
 
 
-**Uwaga**: Jeśli podczas próby aktualizacji online pojawi się komunikat **Download Failed**, przejdź do **System** -> **Time Zone** i popraw ustawienia strefy czasowej (synchronizacja z przeglądarką).
+**Uwaga**: Jeśli podczas próby aktualizacji online pojawi się komunikat **Download Failed**, przejdź do **SYSTEM** -> **Time Zone** i popraw ustawienia strefy czasowej (synchronizacja z przeglądarką).
 
 ![online download failed](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/online_download_failed.jpg){class="glboxshadow" width="360"}
 
@@ -31,11 +31,11 @@ Aktualną wersję firmware znajdziesz w sekcji **Firmware Online Upgrade**.
 
 ### Aktualizacja lokalna {#local-upgrade}
 
-Wybierz plik firmware lub przeciągnij go i upuść, aby przeprowadzić aktualizację. Firmware możesz pobrać z naszego [centrum pobierania](https://dl.gl-inet.com){target="_blank"}.
+Najpierw pobierz plik firmware z naszego [centrum pobierania](https://dl.gl-inet.com){target="_blank"}, a następnie przejdź do **Firmware Local Upgrade**.
 
 ![local upgrade](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/local_upgrade.png){class="glboxshadow"}
 
-Po przesłaniu pliku system zweryfikuje firmware.
+Wybierz plik lub przeciągnij go i upuść w obszarze przesyłania. System zweryfikuje firmware.
 
 ![local upgrade uploaded](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/local_upgrade_uploaded.png){class="glboxshadow"}
 
@@ -65,11 +65,13 @@ W razie potrzeby ręcznie prześlij z komputera plik firmware modemu, aby zaktua
 
 ## Aktualizacja DPI online {#dpi-online-upgrade}
 
+**Uwaga**: Ta funkcja została wprowadzona w firmware v4.11.
+
 Aktualizacja DPI online sprawdza i aktualizuje silnik DPI oraz jego bazę sygnatur, zapewniając dokładne rozpoznawanie ruchu dla statystyk danych, filtra treści i innych funkcji korzystających z DPI.
 
-**Uwaga**: ta funkcja została wprowadzona w firmware v4.11.
+Gdy dostępna jest nowa wersja bazy danych DPI, zostanie wyświetlona na tej stronie. Kliknij **Upgrade**, aby zaktualizować ją do najnowszej wersji.
 
-![dpi online upgrade](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_online_upgrade.png){class="glboxshadow" width=700}
+![dostępna aktualizacja DPI](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_upgrade111.png){class="glboxshadow"}
 
 ---
 

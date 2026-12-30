@@ -2,7 +2,7 @@
 
 Sul lato sinistro del pannello di amministrazione web, vai su **SYSTEM** -> **Upgrade** per aggiornare il firmware del router.
 
-Per alcuni modelli cellulari, se necessario puoi anche aggiornare la versione del modulo.
+Per alcuni modelli cellulari, se necessario puoi anche aggiornare la versione del modulo. Consulta [Aggiornamento modem](#modem-upgrade).
 
 !!! Warning
 
@@ -22,7 +22,7 @@ Puoi trovare la versione firmware corrente in **Firmware Online Upgrade**.
 
     Se abilitata, questa opzione consente di provare nuove funzioni prima del rilascio della versione definitiva e inviare un feedback. Questi aggiornamenti potrebbero non essere stabili.
 
-**Nota**: se durante un aggiornamento online compare **Download Failed**, vai su System -> Time Zone e correggi l'errore del fuso orario, sincronizzazione con il browser.
+**Nota**: se durante un aggiornamento online compare **Download Failed**, vai su **SYSTEM** -> **Time Zone** e correggi l'errore del fuso orario (sincronizzazione con il browser).
 
 ![online download failed](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/online_download_failed.jpg){class="glboxshadow" width="360"}
 
@@ -66,11 +66,13 @@ Carica manualmente dal computer un file firmware del modem per aggiornare il mod
 
 ## Aggiornamento online DPI {#dpi-online-upgrade}
 
-L'aggiornamento online DPI controlla e aggiorna il motore DPI e il relativo database delle firme, garantendo un'identificazione accurata del traffico per Statistiche dati, Filtro contenuti e altre funzioni basate su DPI.
-
 **Nota**: questa funzione è stata introdotta nel firmware v4.11.
 
-![dpi online upgrade](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_online_upgrade.png){class="glboxshadow" width=700}
+L'aggiornamento online DPI controlla e aggiorna il motore DPI e il relativo database delle firme, garantendo un'identificazione accurata del traffico per Statistiche dati, Filtro contenuti e altre funzioni basate su DPI.
+
+Quando è disponibile una nuova versione del database DPI, viene mostrata in questa pagina. Fai clic su **Upgrade** per aggiornare alla versione più recente.
+
+![dpi upgrade available](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_upgrade111.png){class="glboxshadow"}
 
 ---
 

@@ -2,7 +2,7 @@
 
 Öppna **SYSTEM** -> **Upgrade** för att uppdatera routerns firmware.
 
-På vissa mobilnätsmodeller kan modulversionen också uppgraderas.
+På vissa mobilnätsmodeller kan modulversionen också uppgraderas. Se [Modem Upgrade](#modem-upgrade).
 
 !!! Warning
 
@@ -22,7 +22,7 @@ Aktuell firmwareversion visas under **Firmware Online Upgrade**.
 
     När alternativet är aktiverat kan du prova nya funktioner före slutversionen och ge feedback. Versionerna kan vara instabila.
 
-**Obs!** Om **Download Failed** visas öppnar du System -> Time Zone och synkroniserar tidszonen med webbläsaren.
+**Obs!** Om **Download Failed** visas öppnar du **SYSTEM** -> **Time Zone** och synkroniserar tidszonen med webbläsaren.
 
 ![online download failed](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/online_download_failed.jpg){class="glboxshadow" width="360"}
 
@@ -66,11 +66,13 @@ Ladda vid behov upp en modemfirmwarefil manuellt.
 
 ## DPI Online Upgrade {#dpi-online-upgrade}
 
+**Obs!** Den här funktionen introducerades i firmware v4.11.
+
 DPI Online Upgrade uppdaterar DPI-motorn och signaturdatabasen för korrekt trafikidentifiering i Data Statistics, Content Filter och andra DPI-funktioner.
 
-**Note**: This feature was introduced in firmware v4.11.
+När en ny version av DPI-databasen blir tillgänglig visas den på den här sidan. Klicka på **Upgrade** för att uppdatera till den senaste versionen.
 
-![dpi online upgrade](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_online_upgrade.png){class="glboxshadow" width=700}
+![dpi upgrade available](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_upgrade111.png){class="glboxshadow"}
 
 ---
 

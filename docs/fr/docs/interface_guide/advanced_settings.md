@@ -2,21 +2,23 @@
 
 Sur le côté gauche du panneau d’administration web, allez à **SYSTEM** -> **Advanced Settings**.
 
-Vous pouvez modifier les paramètres avancés avec LuCI, l’interface web utilisateur par défaut d’OpenWrt.
+LuCI est l’interface utilisateur web d’OpenWrt, qui vous permet de configurer des paramètres avancés. Il s’agit d’un projet ouvert et indépendant maintenu par OpenWrt. GL.iNet n’est pas responsable de la maintenance de LuCI.
 
-![advanced settings](https://static.gl-inet.com/docs/router/en/4/interface_guide/advanced_settings/go_to_luci.png){class="glboxshadow"}
+Cliquez sur le bouton **Go To LuCI** pour être redirigé vers la page de connexion LuCI.
 
-En tant que projet ouvert et indépendant maintenu par OpenWrt, LuCI est fourni en l’état. GL.iNet n’est pas responsable de la maintenance de LuCI.
+![advanced settings](https://static.gl-inet.com/docs/router/en/4/interface_guide/advanced_settings/go_to_luci.png){class="glboxshadow" width=700}
 
-Cliquez sur le bouton **Go To LuCI** pour être redirigé vers la page de connexion de LuCI.
+Saisissez le mot de passe de connexion, identique à celui du panneau d'administration web.
 
 ![luci login](https://static.gl-inet.com/docs/router/en/4/interface_guide/advanced_settings/luci_login.jpg){class="glboxshadow"}
-
-Saisissez le mot de passe de connexion, qui est le même que celui du panneau d’administration web.
 
 Vous serez alors connecté à la page LuCI. Voici un exemple de la page LuCI pour le GL-AX1800 (Flint).
 
 ![luci logged in](https://static.gl-inet.com/docs/router/en/4/interface_guide/advanced_settings/luci_logged_in.jpg){class="glboxshadow"}
+
+Si vous n'avez plus besoin de LuCI, cliquez sur **Uninstall LuCI** pour le supprimer. Cette option est disponible à partir du firmware v4.8, mais sa disponibilité peut varier selon le modèle.
+
+![uninstall luci](https://static.gl-inet.com/docs/router/en/4/interface_guide/advanced_settings/uninstall_luci.png){class="glboxshadow" width=700}
 
 ---
 

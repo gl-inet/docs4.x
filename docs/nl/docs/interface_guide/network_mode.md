@@ -10,7 +10,7 @@ Network Mode bepaalt de rollen en functies van een router voor verschillende imp
 
     2. **In Access Point-, WDS- of Bridge-modus kun je het webbeheerpaneel niet via het oorspronkelijke LAN-IP-adres openen.** Meld je aan bij de upstream router, zoek het toegewezen IP-adres en gebruik dit voor het webbeheerpaneel. Houd zonder toegang tot de upstream router de resetknop 4 seconden ingedrukt om naar de standaard Router-modus terug te keren.
 
-    3. **In een niet-routermodus zijn de volgende functies niet beschikbaar**: Access Control (Allowlist en Blocklist), AstroWarp, VPN, AdGuard Home, Parental Control, ZeroTier, Tailscale, Port Forwarding, Multi-WAN, DHCP Server, Address Reservation, Guest Network, DNS, Port Management, IPv6, Drop-in Gateway, IGMP Snooping, Network Acceleration en NAT Settings.
+    3. **In een niet-routermodus zijn de volgende functies niet beschikbaar**: Access Control (Allowlist en Blocklist), GoodPAS, VPN, AdGuard Home, Parental Control, ZeroTier, Tailscale, Port Forwarding, Multi-WAN, DHCP Server, Address Reservation, Guest Network, DNS, Port Management, IPv6, Drop-in Gateway, IGMP Snooping, Network Acceleration en NAT Settings.
 
 ## Modellen met Wi-Fi {#for-models-with-wi-fi}
 

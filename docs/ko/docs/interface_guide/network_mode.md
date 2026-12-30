@@ -10,7 +10,7 @@
 
     2. **라우터가 Access Point / WDS / Bridge 모드이면 기존 LAN IP 주소로 웹 관리 패널에 액세스할 수 없습니다.** 대신 상위 라우터에 로그인하여 이 라우터에 할당된 IP 주소를 확인한 다음 해당 IP 주소로 웹 관리 패널에 액세스해야 합니다. 상위 라우터에 액세스할 수 없으면 Reset 버튼을 4초 동안 눌러 기본 Router 모드로 되돌리세요.
 
-    3. **Router 이외의 모드에서는 다음 기능을 사용할 수 없습니다**: Access Control (Allowlist and Blocklist), AstroWarp, VPN, AdGuard Home, Parental Control, ZeroTier, Tailscale, Port Forwarding, Multi-WAN, DHCP Server, Address Reservation, Guest Network, DNS, Port Management, IPv6, Drop-in Gateway, IGMP Snooping, Network Acceleration, NAT Settings.
+    3. **Router 이외의 모드에서는 다음 기능을 사용할 수 없습니다**: Access Control (Allowlist and Blocklist), GoodPAS, VPN, AdGuard Home, Parental Control, ZeroTier, Tailscale, Port Forwarding, Multi-WAN, DHCP Server, Address Reservation, Guest Network, DNS, Port Management, IPv6, Drop-in Gateway, IGMP Snooping, Network Acceleration, NAT Settings.
 
 ## Wi-Fi가 있는 모델 {#for-models-with-wi-fi}
 

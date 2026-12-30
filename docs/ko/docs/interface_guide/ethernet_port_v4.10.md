@@ -12,9 +12,11 @@
 
 웹 관리 패널의 왼쪽에서 **NETWORK** -> **Ethernet Port**로 이동하세요.
 
-이 페이지에는 라우터의 모든 인터페이스가 표시됩니다. 각 인터페이스의 연결 상태를 확인하고, 이더넷 포트의 역할(WAN 또는 LAN)을 관리하며, MAC 주소, 협상된 속도, 현재 링크 상태 등의 포트 세부 정보를 확인할 수 있습니다. 또한 생성한 서브넷에 물리적 인터페이스를 할당할 수 있습니다.
+이 페이지에는 라우터의 모든 인터페이스가 표시됩니다. 각 인터페이스의 연결 상태를 확인하고, 이더넷 포트의 역할(WAN 또는 LAN)을 관리하며, MAC 주소와 협상된 속도 등의 포트 세부 정보를 확인할 수 있습니다. 또한 생성한 서브넷에 물리적 인터페이스를 할당할 수 있습니다.
 
-![이더넷 포트](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/ethernet_port.png){class="glboxshadow"}
+다음 예에서는 Slate 7 (GL-BE3600)을 사용합니다. 사용 가능한 포트는 모델에 따라 다를 수 있습니다.
+
+![이더넷 포트](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/ethernet_port.png){class="glboxshadow"}
 
 - **Link Up**: 포트 아이콘이 파란색으로 강조 표시되면 물리적 링크가 활성 상태입니다.
 
@@ -24,11 +26,11 @@
 
 - **MAC**: 포트의 MAC 주소입니다.
 
-- **VLAN Mode**: LAN 포트의 작동 모드를 Standard 또는 Multiple VLANs 모드로 설정할 수 있습니다.
+- **VLAN Mode**: LAN 포트의 작동 모드를 Standard Mode 또는 Multiple VLANs Mode로 설정할 수 있습니다.
 
 - **Native Network**: LAN 포트에 할당된 기본 비태그 서브넷입니다.
 
-- **Allowed VLANs**: Multiple VLANs 모드에서 이 포트를 통과할 수 있는 태그 VLAN을 지정합니다.
+- **Allowed VLANs**: Multiple VLANs Mode에서 이 포트를 통과할 수 있는 태그 VLAN을 지정합니다.
 
 - **Settings**: 클릭하면 각 포트의 설정 페이지에 액세스합니다.
 
@@ -36,7 +38,7 @@
 
 이 영역에는 포트 모드(WAN 또는 LAN), MAC 주소, 협상된 속도가 표시됩니다.
 
-![WAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/wan_1.png){class="glboxshadow" width=600}
+![WAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/wan_1.png){class="glboxshadow" width=600}
 
 - **Port Mode**: 물리적 WAN 포트의 현재 작동 모드입니다. 필요에 따라 LAN으로 설정할 수 있습니다.
 
@@ -48,39 +50,39 @@
 
 ## LAN {#lan}
 
-이 영역에는 LAN 포트 설정이 표시됩니다. 필요에 따라 Ethernet Mode를 **Standard** 또는 **Multiple VLANs**로 설정할 수 있습니다.
+이 영역에서는 LAN 포트의 협상된 링크 속도를 확인하고 VLAN 모드와 네트워크 할당을 설정할 수 있습니다.
 
-### 표준 모드 {#standard-mode}
+![LAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/lan.png){class="glboxshadow" width=600}
 
-표준 모드는 하나의 VLAN(비태그)만 허용하며, 최종 기기를 연결하는 데 사용됩니다.
+- **Port Mode**: 물리적 LAN 포트의 작동 역할을 지정합니다. 기본값은 **LAN**입니다.
 
-![LAN 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/lan1.png){class="glboxshadow" width=600}
-
-- **Negotiated Network Port Rate**: LAN 인터페이스의 협상된 링크 속도이며, 유효한 링크가 감지될 때만 표시됩니다.
-
-- **Ethernet Mode**: 기본값은 Standard Mode입니다.
-
-- **Access Network**: LAN 포트를 서로 다른 서브넷에 할당하여 네트워크를 격리할 수 있습니다.
-
-설정을 완료한 후 Ethernet Port 페이지로 돌아가 설정을 확인할 수 있습니다.
-
-### 다중 VLAN 모드 {#multiple-vlans-mode}
-
-다중 VLAN 모드는 하나의 포트에서 여러 VLAN(태그)을 허용하며, 일반적으로 AP 또는 다른 스위치를 연결하는 데 사용됩니다.
-
-![LAN 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/lan2.png){class="glboxshadow" width=600}
+    지원되는 모델에서는 지정된 LAN 포트를 보조 WAN 포트로 설정할 수 있습니다. 자세한 내용은 [듀얼 이더넷 WAN](#dual-ethernet-wan)을 참고하세요.
 
 - **Negotiated Network Port Rate**: LAN 인터페이스의 협상된 링크 속도이며, 유효한 링크가 감지될 때만 표시됩니다.
 
-- **VLAN Mode**: 다중 VLAN 모드로 전환하려면 Multiple VLANs 탭을 클릭하세요.
+- **Mode**: 필요에 따라 두 가지 VLAN 모드(**Standard Mode** 및 **Multiple VLANs Mode**) 중에서 선택할 수 있습니다. 자세한 내용은 아래를 참고하세요.
 
-- **Untagged Traffic Handling**: 포트의 비태그 패킷 처리 방식을 설정합니다. 이러한 패킷을 바로 삭제하거나, 네이티브 PVID 네트워크로 사용할 다른 서브넷으로 전달하도록 선택할 수 있습니다.
+    ??? "Standard Mode"
 
-- **Allowed Tagged Networks**: 태그 모드에서 이 포트를 통과할 수 있는 VLAN을 지정합니다. 목록에서 VLAN 네트워크를 선택할 수 있으며, 일치하는 트래픽만 전달됩니다.
+        Standard Mode에서는 포트가 단일 VLAN의 비태그 트래픽을 전달할 수 있습니다. 일반적으로 컴퓨터, 프린터, IP 카메라와 같은 최종 기기를 연결하는 데 사용됩니다.
 
-설정을 완료한 후 Ethernet Port 페이지로 돌아가 설정을 확인할 수 있습니다.
+        ![LAN 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/lan1.png){class="glboxshadow" width=600}
 
-일부 모델은 듀얼 이더넷 WAN 구성에 사용할 수 있도록 LAN 1을 WAN 포트로 전환하는 기능을 지원합니다. 자세한 내용은 [듀얼 이더넷 WAN](#dual-ethernet-wan)을 클릭하세요.
+        - **Native Network**: 이 포트에서 수신한 비태그 트래픽을 할당할 네트워크를 지정합니다. 선택한 VLAN에 속하는 트래픽은 VLAN 태그 없이 이 포트를 통해 전송됩니다. 드롭다운 목록에서 기본 네트워크(`main (1)`, `guest (9)`, `iot (10)`) 중 하나 또는 생성한 서브넷을 이 포트의 네트워크로 선택할 수 있습니다.
+
+            예를 들어 이 LAN 포트의 Native Network로 `guest (9)`를 선택하고 컴퓨터를 연결하면 컴퓨터에서 수신한 비태그 트래픽이 `VLAN 9`에 할당됩니다. 컴퓨터는 게스트 네트워크에 연결되며 해당 네트워크의 액세스 제어 규칙을 따릅니다.
+
+    ??? "Multiple VLANs Mode"
+
+        Multiple VLANs Mode에서는 포트가 여러 VLAN의 태그 트래픽을 전달할 수 있으며, 선택적으로 네이티브 네트워크의 비태그 트래픽도 전달할 수 있습니다. 일반적으로 VLAN을 지원하는 스위치나 액세스 포인트를 연결하는 데 사용됩니다.
+
+        ![LAN 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/lan2.png){class="glboxshadow" width=600}
+
+        - **Native Network**: 이 포트의 비태그 트래픽에 사용할 기본 네트워크를 지정합니다. 드롭다운 목록에서 네트워크를 선택하거나 **Drop Untagged Packets**를 선택하여 VLAN 태그가 없는 모든 수신 트래픽을 삭제할 수 있습니다.
+
+        - **Allowed Tagged Networks**: 태그 모드에서 이 포트를 통과할 수 있는 VLAN을 지정합니다. 목록에서 VLAN 네트워크를 선택할 수 있으며, 일치하는 트래픽만 전달됩니다.
+
+            예를 들어 Native Network를 `main (1)`로 설정하고 Allowed Tagged Networks에서 `guest (9)`와 `iot (10)`을 선택하세요. 이 포트는 하나의 이더넷 케이블을 통해 기본 네트워크의 비태그 트래픽과 게스트 및 IoT 네트워크의 태그 트래픽을 전달합니다.
 
 ## 듀얼 이더넷 WAN {#dual-ethernet-wan}
 
@@ -91,7 +93,7 @@
     - GL-BE14000 (Flint 4)
     - GL-BE10000 (Slate 7 Pro)
     - GL-MG1300 (Mango 2)
-    - ※GL-E5800 (Mudi 7)
+    - ※ GL-E5800 (Mudi 7)
     - GL-MT3600BE (Beryl 7)
     - GL-MT5000 (Brume 3)
     - GL-BE6500 (Flint 3e)
@@ -122,19 +124,55 @@
     - GL-B1300 (Convexa-B)
     - GL-X300B (Collie)
 
-아래 단계에 따라 LAN 포트를 WAN 포트로 전환하세요. 여기서는 Flint 3 (GL-BE9300)를 예로 사용합니다.
+아래 단계에 따라 LAN 포트를 WAN 포트로 전환하세요. 여기서는 Slate 7 (GL-BE3600)을 예로 사용합니다.
 
-1. **Ethernet Port** 페이지에서 **LAN1** 설정을 클릭하여 설정 페이지로 이동하세요. 그런 다음 포트 역할을 WAN으로 전환하고 **Apply**를 클릭하세요.
+1. **Ethernet Port** 페이지에서 설정하려는 LAN 포트의 **Settings**를 클릭하세요.
 
-    ![듀얼 이더넷 WAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/dual_ethernet_wan.png){class="glboxshadow"}
+    ![듀얼 이더넷 WAN](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/dual_ethernet_wan.png){class="glboxshadow"}
 
-    ![듀얼 이더넷 WAN 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/dual_ethernet_wan_1.png){class="glboxshadow" width=600}
+    그런 다음 포트 역할을 **WAN**으로 전환하고 **Apply**를 클릭하세요.
+
+    ![듀얼 이더넷 WAN 1](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/dual_ethernet_wan_1.png){class="glboxshadow" width=600}
 
 2. Ethernet Port 페이지로 돌아가 포트 역할이 WAN으로 전환되었는지 확인할 수 있습니다.
 
-    ![듀얼 이더넷 WAN 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/ehternet_port_v4.10/dual_ethernet_wan_2.png){class="glboxshadow"}
+    ![듀얼 이더넷 WAN 2](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/dual_ethernet_wan_2.png){class="glboxshadow"}
 
 3. 이제 선택한 포트가 WAN 포트로 작동합니다. 이어서 [여기](multi-wan.md)에서 Multi-WAN을 설정할 수 있습니다.
+
+## VLAN {#vlan}
+
+### VLAN이란? {#what-is-vlan}
+
+VLAN(Virtual Local Area Network)은 물리적 네트워크를 여러 논리적 네트워크로 나누는 기술입니다. 서로 다른 기기 그룹의 트래픽을 분리하고 각 그룹의 네트워크 액세스 권한을 독립적으로 관리할 수 있습니다.
+
+동일한 스위치에 연결된 기기를 서로 다른 VLAN에 할당할 수 있습니다. 같은 VLAN에 속한 기기는 일반적으로 직접 통신할 수 있지만, 서로 다른 VLAN은 계층 2에서 격리됩니다. VLAN 간 통신에는 계층 3 라우팅이 필요하며, 적용되는 방화벽 또는 액세스 제어 규칙에서 이를 허용해야 합니다.
+
+![VLAN 개요](https://static.gl-inet.com/docs/router/en/4/interface_guide/ethernet_port_v4.10/vlan.png){class="glboxshadow"}
+
+### VLAN 사용 사례 {#vlan-use-cases}
+
+다음과 같은 경우에 VLAN 사용을 권장합니다.
+
+- **사무실 네트워크와 게스트 네트워크 분리**: 사무실 기기와 게스트 기기를 서로 다른 VLAN에 할당하세요. 게스트의 인터넷 액세스를 허용하면서 액세스 제어 규칙을 사용하여 사무실 컴퓨터 및 NAS 기기와 같은 내부 리소스에 대한 액세스를 제한하세요.
+
+- **IoT 기기 별도 관리**: 카메라, 스마트 홈 기기 및 기타 IoT 기기를 자체 액세스 권한을 가진 별도의 네트워크에 배치하세요.
+
+- **하나의 이더넷 케이블로 여러 네트워크 전달**: VLAN을 지원하는 스위치나 AP를 연결하여 사무실, 게스트 및 기타 네트워크를 하나의 케이블로 전달하고 배선 수를 줄이세요.
+
+### VLAN ID와 VLAN 태그의 차이 {#vlan-id-vs-vlan-tag}
+
+네트워크 기기는 **VLAN ID**로 VLAN을 구분하고 **VLAN 태그**로 이더넷 프레임에 VLAN 정보를 담아 전달합니다.
+
+- **VLAN ID**는 VLAN을 식별하는 숫자로, **1**부터 **4094**까지의 값을 가집니다. 예를 들면 `VLAN 8` 또는 `VLAN 20`이 있습니다.
+
+- **VLAN 태그**는 이더넷 프레임에 삽입되는 필드로, VLAN ID를 포함하여 네트워크 기기가 트래픽이 속한 VLAN을 판단할 수 있게 합니다.
+
+트래픽은 VLAN 태그의 포함 여부에 따라 **비태그** 또는 **태그** 트래픽으로 구분됩니다.
+
+- **비태그 트래픽**: VLAN 태그가 없는 트래픽입니다. 컴퓨터나 프린터와 같은 최종 기기는 일반적으로 비태그 트래픽을 전송합니다. 수신 포트는 포트 설정에 따라 이를 VLAN에 할당합니다. 예를 들어 포트의 Native Network를 VLAN ID가 20인 네트워크로 설정하면 수신한 비태그 트래픽이 `VLAN 20`에 할당됩니다.
+
+- **태그 트래픽**: VLAN 태그가 포함된 트래픽입니다. 일반적으로 라우터, 스위치 또는 AP 간 연결에서 하나의 이더넷 케이블로 여러 VLAN을 전달하는 데 사용됩니다. 각 태그의 VLAN ID로 트래픽을 구분하며, 연결된 기기는 해당 VLAN을 처리하도록 설정되어 있어야 합니다.
 
 ---
 

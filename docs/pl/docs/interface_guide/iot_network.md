@@ -2,6 +2,10 @@
 
 > Funkcja IoT Network została wprowadzona w firmware v4.9.
 
+W firmware v4.10 ustawienia sieci IoT znajdują się na stronie [Subnet](subnet.md), a od v4.11 na stronie [LAN](lan_4.11.md).
+
+---
+
 Po lewej stronie webowego panelu administracyjnego przejdź do **NETWORK** -> **IoT Network**.
 
 Ta strona umożliwia utworzenie dedykowanej sieci Wi‑Fi dla urządzeń IoT. Odizolowana od sieci głównej zapewnia lepszą kompatybilność i wyższy poziom bezpieczeństwa.

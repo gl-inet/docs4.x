@@ -10,7 +10,7 @@ Nätverksläge anger routerns roll för olika nätverksbehov, från Wi-Fi-täckn
 
     2. **I Access Point/WDS/Bridge-läge kan webbadministrationspanelen inte öppnas med den ursprungliga LAN-IP-adressen.** Hitta adressen som den uppströms routern har tilldelat och använd den. Om du saknar åtkomst till den uppströms routern håller du återställningsknappen intryckt i 4 sekunder för Router-läge.
 
-    3. **In Non-Router mode, the following features will be unavailable**: Access Control (Allowlist and Blocklist), AstroWarp, VPN, AdGuard Home, Parental Control, ZeroTier, Tailscale, Port Forwarding, Multi-WAN, DHCP Server, Address Reservation, Guest Network, DNS, Port Management, IPv6, Drop-in Gateway, IGMP Snooping, Network Acceleration, NAT Settings.
+    3. **I Non-Router-läge är följande funktioner inte tillgängliga**: Access Control (Allowlist och Blocklist), GoodPAS, VPN, AdGuard Home, Parental Control, ZeroTier, Tailscale, Port Forwarding, Multi-WAN, DHCP Server, Address Reservation, Guest Network, DNS, Port Management, IPv6, Drop-in Gateway, IGMP Snooping, Network Acceleration, NAT Settings.
 
 ## För modeller med Wi-Fi {#for-models-with-wi-fi}
 

@@ -10,7 +10,7 @@
 
     2. **У режимах Access Point / WDS / Bridge вебпанель адміністрування буде недоступна за початковою IP-адресою LAN.** Увійдіть у маршрутизатор вищого рівня, знайдіть IP-адресу, яку він призначив цьому маршрутизатору, та відкрийте вебпанель за цією адресою. Якщо у вас немає доступу до маршрутизатора вищого рівня, натисніть і утримуйте кнопку скидання протягом 4 секунд, щоб повернутися до режиму Router за замовчуванням.
 
-    3. **У режимі Non-Router такі функції недоступні**: Access Control (Allowlist і Blocklist), AstroWarp, VPN, AdGuard Home, Parental Control, ZeroTier, Tailscale, Port Forwarding, Multi-WAN, DHCP Server, Address Reservation, Guest Network, DNS, Port Management, IPv6, Drop-in Gateway, IGMP Snooping, Network Acceleration, NAT Settings.
+    3. **У режимі Non-Router такі функції недоступні**: Access Control (Allowlist і Blocklist), GoodPAS, VPN, AdGuard Home, Parental Control, ZeroTier, Tailscale, Port Forwarding, Multi-WAN, DHCP Server, Address Reservation, Guest Network, DNS, Port Management, IPv6, Drop-in Gateway, IGMP Snooping, Network Acceleration, NAT Settings.
 
 ## Моделі з Wi-Fi {#for-models-with-wi-fi}
 

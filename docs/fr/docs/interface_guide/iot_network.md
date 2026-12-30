@@ -2,6 +2,10 @@
 
 > La fonction IoT Network a été introduite dans le firmware v4.9.
 
+Avec le firmware v4.10, le réseau IoT se trouve sur la page [Sous-réseau](subnet.md). À partir du firmware v4.11, il se trouve sur la page [LAN](lan_4.11.md).
+
+---
+
 Sur la gauche du panneau d'administration web, accédez à **NETWORK** -> **IoT Network**. 
 
 Cette page vous permet de créer un réseau Wi‑Fi dédié aux appareils IoT. Isolé du réseau principal, il offre une meilleure compatibilité et une sécurité renforcée.

@@ -8,7 +8,7 @@ Web 管理パネル の左側で、**NETWORK** -> **Network Mode** に移動し�
 
     1. ルーターのネットワークモードを変更すると、すべてのクライアントデバイスを再接続する必要がある場合があります。
     2. **ルーターが Access Point / WDS / Bridge mode のときは、元の LAN IP アドレスでは Web 管理パネル にアクセスできません。** 上位ルーターにログインして、このルーターに割り当てられた IP アドレスを確認し、その IP アドレスで Web 管理パネル にアクセスしてください。上位ルーターにアクセスできない場合は、リセットボタンを 4 秒間長押ししてデフォルトの Router mode に戻してください。
-    3. **Non-Router mode では、次の機能は利用できません**: Access Control (Allowlist and Blocklist), AstroWarp, VPN, AdGuard Home, Parental Control, ZeroTier, Tailscale, Port Forwarding, Multi-WAN, DHCP Server, Address Reservation, Guest Network, DNS, Port Management, IPv6, Drop-in Gateway, IGMP Snooping, Network Acceleration, NAT Settings.
+    3. **Non-Router mode では、次の機能は利用できません**: Access Control (Allowlist and Blocklist), GoodPAS, VPN, AdGuard Home, Parental Control, ZeroTier, Tailscale, Port Forwarding, Multi-WAN, DHCP Server, Address Reservation, Guest Network, DNS, Port Management, IPv6, Drop-in Gateway, IGMP Snooping, Network Acceleration, NAT Settings.
 
 ## Wi-Fi搭載モデルの場合 {#for-models-with-wi-fi}
 

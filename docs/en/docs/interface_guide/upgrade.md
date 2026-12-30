@@ -22,7 +22,7 @@ You can find the current firmware version in the **Firmware Online Upgrade**.
 
     If enabled, you can try new features before the final version is issued and provide us with feedback. Note that these upgrades may not be stable.
 
-**Note**: When trying to perform an online upgrade, if it displays **Download Failed**, please go to **System** -> **Time Zone**, and fix the time zone error (sync to browser).
+**Note**: When trying to perform an online upgrade, if it displays **Download Failed**, please go to **SYSTEM** -> **Time Zone**, and fix the time zone error (sync to browser).
 
 ![online download failed](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/online_download_failed.jpg){class="glboxshadow" width="360"}
 

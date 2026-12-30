@@ -2,7 +2,7 @@
 
 On the left side of the web Admin Panel, go to **SYSTEM** -> **Upgrade** to update your router's firmware.
 
-For some cellular models, you can also upgrade the module version if needed.
+For some cellular models, you can also upgrade the module version. See [Modem Upgrade](#modem-upgrade).
 
 !!! Warning
 
@@ -22,7 +22,7 @@ You can find the current firmware version in the **Firmware Online Upgrade**.
 
     If enabled, you can try new features before the final version is issued and provide us with feedback. Note that these upgrades may not be stable.
 
-**Note**: When trying to perform an online upgrade, if it displays **Download Failed**, please go to System -> Time Zone, and fix the time zone error (sync to browser).
+**Note**: When trying to perform an online upgrade, if it displays **Download Failed**, please go to **System** -> **Time Zone**, and fix the time zone error (sync to browser).
 
 ![online download failed](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/online_download_failed.jpg){class="glboxshadow" width="360"}
 
@@ -66,11 +66,13 @@ Manually upload a modem firmware file from your computer to update the cellular 
 
 ## DPI Online Upgrade {#dpi-online-upgrade}
 
-The DPI Online Upgrade checks for and updates the DPI engine and its signature database, ensuring accurate traffic identification for Data Statistics, Content Filter, and other DPI-related features.
-
 **Note**: This feature was introduced in firmware v4.11.
 
-![dpi online upgrade](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_online_upgrade.png){class="glboxshadow" width=700}
+The DPI Online Upgrade checks for and updates the DPI engine and its signature database, ensuring accurate traffic identification for Data Statistics, Content Filter, and other DPI-related features.
+
+When a new DPI database version becomes available, it is shown on this page. Click **Upgrade** to update to the latest version.
+
+![dpi upgrade available](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_upgrade111.png){class="glboxshadow"}
 
 ---
 

@@ -8,17 +8,19 @@ Asegúrese de que el router haya arrancado completamente antes de realizar el re
 
 ## Reparación de la red {#network-repair}
 
-Esta operación reinicia la interfaz de Internet (WAN) y restablece su configuración predeterminada. Por ejemplo, si la conexión WAN es Ethernet, el protocolo de conexión volverá a ser DHCP y se borrarán la IP estática, las credenciales de PPPoE, los DNS personalizados y los valores de MTU, si se habían configurado. Se conserva la configuración de Wi-Fi, VPN y del resto del sistema.
+Esta operación reinicia la interfaz de Internet (WAN) y restablece su configuración predeterminada. Por ejemplo, si la conexión WAN es Ethernet, el protocolo de conexión volverá a ser DHCP y se borrarán la IP estática, las credenciales de PPPoE, los DNS personalizados y los valores de MTU, si se habían configurado. Se conservan la configuración de Wi-Fi, la dirección IP de la LAN y la configuración de VPN.
 
 Mantenga pulsado el botón Reset durante **4 segundos** y suéltelo.
 
 **Nota**:
 
-1. Se interrumpirá la conexión a Internet y se conservarán la interfaz LAN y su configuración. Se desconectarán todos los túneles VPN que utilicen la conexión WAN, tanto si el router actúa como cliente VPN como si actúa como servidor VPN. Es posible que los clientes remotos deban volver a conectarse cuando se restablezca la conexión WAN. Si la interfaz WAN obtiene una nueva dirección IP, deberá actualizar la configuración de los clientes VPN remotos que usen una IP fija. Los clientes que usen DDNS pueden tardar unos minutos en volver a conectarse.
+1. **Acerca de WAN**: Se interrumpirá la conexión a Internet. Se desconectarán todos los túneles VPN que utilicen la conexión WAN, tanto si el router actúa como cliente VPN como si actúa como servidor VPN. Es posible que los clientes remotos deban volver a conectarse cuando se restablezca la conexión WAN. Si la interfaz WAN obtiene una nueva dirección IP, deberá actualizar la configuración de los clientes VPN remotos que usen una IP fija. Los clientes que usen DDNS pueden tardar unos minutos en volver a conectarse.
 
-2. Se conserva la configuración de Wi-Fi. Si el Wi-Fi estaba desactivado, volverá a activarse.
+2. **Acerca de LAN y VLAN**: Se eliminarán las subredes VLAN personalizadas creadas en el panel de administración web, incluidos sus puentes, ajustes de DHCP, asignaciones DHCP estáticas y reglas de firewall asociadas. Todos los puertos LAN físicos volverán a Main LAN (VLAN 1, sin etiquetar) y se borrarán sus asignaciones VLAN personalizadas. Se conserva la dirección IP de Main LAN, pero se vuelve a activar DHCP con la configuración predeterminada del rango de direcciones y del tiempo de concesión.
 
-3. Esta operación también permite volver rápidamente del modo AP/Extender/WDS/Bridge al modo Router.
+3. Se conserva la configuración de Wi-Fi. Si el Wi-Fi estaba desactivado, volverá a activarse.
+
+4. Esta operación también permite volver rápidamente del modo AP/Extender/WDS/Bridge al modo Router.
 
 ## Restablecimiento de fábrica {#factory-reset}
 

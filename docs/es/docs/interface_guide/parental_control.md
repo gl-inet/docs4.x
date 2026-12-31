@@ -159,7 +159,7 @@ Si la configuración que ha establecido no surte efecto, compruebe las siguiente
 
 1. Problema de caché DNS.
 
-   Los navegadores y los sistemas operativos mantienen cachés DNS, por lo que los cambios de configuración pueden tardar en aplicarse. Borre la caché DNS para aplicar los cambios de inmediato.
+   Los navegadores y los sistemas operativos mantienen cachés DNS, por lo que los cambios de configuración pueden tardar en aplicarse. Borre la caché DNS para aplicar los cambios de inmediato. Para ver los pasos correspondientes a cada dispositivo, consulte [Cómo borrar la caché DNS](https://dnsfresh.com/flush-dns#devices){target="_blank"}.
 
 2. La programación del perfil aún no ha comenzado.
 

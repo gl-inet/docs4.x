@@ -20,7 +20,6 @@ Aprenda a utilizar nuestros dispositivos y a resolver algunos problemas comunes.
 ## Notificación de problemas {#problem-notification}
 
 - [Notificación de problema para GL-MT2500/GL-X3000/GL-XE3000](problem_notification_for_mt2500_x3000_xe3000.md)
-- [Notificación de problema y soluciones para el fallo de GL-X3000/GL-X2000 al funcionar con tarjetas SIM de EE](problem_notification_and_solutions_for_x3000_x2000_failure_to_work_with_ee_sim_cards.md)
 
 ## Solución de problemas {#troubleshooting}
 

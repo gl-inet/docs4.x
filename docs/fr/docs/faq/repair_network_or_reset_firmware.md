@@ -8,15 +8,19 @@ Assurez-vous que le routeur a complètement démarré avant d'effectuer une réi
 
 ## Réparation du réseau {#network-repair}
 
-Cette opération redémarre l’interface Internet (WAN) et rétablit ses paramètres par défaut. Par exemple, si votre connexion WAN utilise Ethernet, le protocole repasse à DHCP et l’adresse IP statique, les identifiants PPPoE, le DNS personnalisé et les valeurs MTU sont effacés s’ils étaient configurés. Les paramètres Wi-Fi, VPN et les autres paramètres système sont conservés.
+Cette opération redémarre l’interface Internet (WAN) et rétablit ses paramètres par défaut. Par exemple, si votre connexion WAN utilise Ethernet, le protocole repasse à DHCP et l’adresse IP statique, les identifiants PPPoE, le DNS personnalisé et les valeurs MTU sont effacés s’ils étaient configurés. Les paramètres Wi-Fi, l’adresse IP du LAN et les paramètres VPN sont conservés.
 
 Maintenez le bouton Reset enfoncé pendant **4 secondes**, puis relâchez-le.
 
 **Remarque** :
 
-1. La connexion Internet en cours est interrompue. L’interface LAN et ses paramètres restent inchangés. Tout tunnel VPN utilisant la connexion WAN est déconnecté, que le routeur soit client ou serveur VPN. Les clients distants peuvent devoir se reconnecter une fois la connexion WAN rétablie. Si l’interface WAN obtient une nouvelle adresse IP, mettez à jour les clients VPN distants configurés avec une adresse IP fixe. Les clients utilisant DDNS peuvent mettre quelques minutes à se reconnecter.
-2. Les paramètres Wi-Fi sont conservés, mais le Wi-Fi est réactivé s’il était désactivé.
-3. Cette opération permet aussi de revenir rapidement du mode AP, Extender, WDS ou Bridge au mode Router.
+1. **À propos du WAN** : La connexion Internet en cours est interrompue. Tout tunnel VPN utilisant la connexion WAN est déconnecté, que le routeur soit client ou serveur VPN. Les clients distants peuvent devoir se reconnecter une fois la connexion WAN rétablie. Si l’interface WAN obtient une nouvelle adresse IP, mettez à jour les clients VPN distants configurés avec une adresse IP fixe. Les clients utilisant DDNS peuvent mettre quelques minutes à se reconnecter.
+
+2. **À propos du LAN et des VLAN** : Les sous-réseaux VLAN personnalisés créés dans le panneau d’administration web sont supprimés, y compris leurs ponts, paramètres DHCP, associations DHCP statiques et règles de pare-feu associées. Tous les ports LAN physiques reviennent à Main LAN (VLAN 1, non étiqueté) et leurs affectations VLAN personnalisées sont effacées. L’adresse IP de Main LAN est conservée, mais DHCP est réactivé avec les paramètres par défaut de la plage d’adresses et de la durée du bail.
+
+3. Les paramètres Wi-Fi sont conservés, mais le Wi-Fi est réactivé s’il était désactivé.
+
+4. Cette opération permet aussi de revenir rapidement du mode AP, Extender, WDS ou Bridge au mode Router.
 
 ## Réinitialisation d’usine {#factory-reset}
 

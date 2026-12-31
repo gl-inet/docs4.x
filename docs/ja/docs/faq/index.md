@@ -20,7 +20,6 @@ hide:
 ## 問題通知 {#problem-notification}
 
 * [GL-MT2500/GL-X3000/GL-XE3000の問題通知](problem_notification_for_mt2500_x3000_xe3000.md)
-* [GL-X3000/GL-X2000がEE SIMカードで動作しない問題通知と解決策](problem_notification_and_solutions_for_x3000_x2000_failure_to_work_with_ee_sim_cards.md)
 
 ## トラブルシューティング {#troubleshooting}
 

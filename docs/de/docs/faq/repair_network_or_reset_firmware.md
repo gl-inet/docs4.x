@@ -8,15 +8,19 @@ Stellen Sie sicher, dass der Router vollständig hochgefahren ist, bevor Sie ein
 
 ## Netzwerk reparieren {#network-repair}
 
-Dabei wird die Internetschnittstelle (WAN) neu gestartet und auf die Standardeinstellungen zurückgesetzt. Bei einer Ethernet-WAN-Verbindung wird beispielsweise DHCP wieder als Verbindungsprotokoll eingestellt. Eine statische IP-Adresse, PPPoE-Zugangsdaten, benutzerdefinierte DNS-Einstellungen und MTU-Werte werden dabei gelöscht, sofern sie konfiguriert waren. WLAN-, VPN- und andere Systemeinstellungen bleiben erhalten.
+Dabei wird die Internetschnittstelle (WAN) neu gestartet und auf die Standardeinstellungen zurückgesetzt. Bei einer Ethernet-WAN-Verbindung wird beispielsweise DHCP wieder als Verbindungsprotokoll eingestellt. Eine statische IP-Adresse, PPPoE-Zugangsdaten, benutzerdefinierte DNS-Einstellungen und MTU-Werte werden dabei gelöscht, sofern sie konfiguriert waren. WLAN-Einstellungen, die LAN-IP-Adresse und VPN-Einstellungen bleiben erhalten.
 
 Halten Sie die Reset-Taste **4 Sekunden** lang gedrückt und lassen Sie sie dann los.
 
 **Hinweis**:
 
-1. Die aktuelle Internetverbindung wird getrennt. Die LAN-Schnittstelle und ihre Einstellungen bleiben erhalten. Alle VPN-Tunnel, die die WAN-Verbindung nutzen, werden getrennt, unabhängig davon, ob der Router als VPN-Client oder VPN-Server arbeitet. Nach Wiederherstellung der WAN-Verbindung müssen sich entfernte Clients gegebenenfalls erneut verbinden. Erhält die WAN-Schnittstelle eine neue IP-Adresse, müssen entfernte VPN-Clients mit fest konfigurierter IP-Adresse angepasst werden. Bei Clients mit DDNS kann die Wiederverbindung einige Minuten dauern.
-2. Die WLAN-Einstellungen bleiben erhalten. War WLAN deaktiviert, wird es wieder aktiviert.
-3. So können Sie das Gerät auch schnell vom AP-, Extender-, WDS- oder Bridge-Modus zurück in den Router-Modus schalten.
+1. **Zu WAN**: Die aktuelle Internetverbindung wird getrennt. Alle VPN-Tunnel, die die WAN-Verbindung nutzen, werden getrennt, unabhängig davon, ob der Router als VPN-Client oder VPN-Server arbeitet. Nach Wiederherstellung der WAN-Verbindung müssen sich entfernte Clients gegebenenfalls erneut verbinden. Erhält die WAN-Schnittstelle eine neue IP-Adresse, müssen entfernte VPN-Clients mit fest konfigurierter IP-Adresse angepasst werden. Bei Clients mit DDNS kann die Wiederverbindung einige Minuten dauern.
+
+2. **Zu LAN und VLAN**: Die im Web-Admin-Panel erstellten benutzerdefinierten VLAN-Subnetze werden einschließlich ihrer Bridges, DHCP-Einstellungen, statischen DHCP-Zuordnungen und zugehörigen Firewall-Regeln gelöscht. Alle physischen LAN-Ports kehren zu Main LAN (VLAN 1, ungetaggt) zurück, und ihre benutzerdefinierten VLAN-Zuweisungen werden gelöscht. Die IP-Adresse von Main LAN bleibt erhalten, aber DHCP wird mit dem Standardadresspool und der Standard-Lease-Zeit wieder aktiviert.
+
+3. Die WLAN-Einstellungen bleiben erhalten. War WLAN deaktiviert, wird es wieder aktiviert.
+
+4. So können Sie das Gerät auch schnell vom AP-, Extender-, WDS- oder Bridge-Modus zurück in den Router-Modus schalten.
 
 ## Auf Werkseinstellungen zurücksetzen {#factory-reset}
 

@@ -161,7 +161,7 @@ Jeśli skonfigurowane ustawienia nie działają, sprawdź poniższe możliwe prz
 
 1. Problem z pamięcią podręczną DNS.
   
-    Przeglądarki i systemy operacyjne utrzymują pamięć podręczną DNS, dlatego zastosowanie zmian konfiguracji może zająć trochę czasu. Wyczyść pamięć podręczną DNS, aby zastosować zmiany od razu.
+    Przeglądarki i systemy operacyjne utrzymują pamięć podręczną DNS, dlatego zastosowanie zmian konfiguracji może zająć trochę czasu. Wyczyść pamięć podręczną DNS, aby zastosować zmiany od razu. Instrukcje dla poszczególnych urządzeń znajdziesz w artykule [Jak wyczyścić pamięć podręczną DNS](https://dnsfresh.com/flush-dns#devices){target="_blank"}.
 
 2. Harmonogram profilu jeszcze się nie rozpoczął.
 

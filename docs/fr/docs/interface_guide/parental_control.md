@@ -161,7 +161,7 @@ Si les paramètres que vous avez configurés ne prennent pas effet, vérifiez le
 
 1. Problème de cache DNS.
   
-    Les navigateurs et les systèmes d'exploitation conservent des caches DNS ; les modifications de configuration peuvent donc mettre un certain temps à prendre effet. Videz le cache DNS pour appliquer les changements immédiatement.
+    Les navigateurs et les systèmes d'exploitation conservent des caches DNS ; les modifications de configuration peuvent donc mettre un certain temps à prendre effet. Videz le cache DNS pour appliquer les changements immédiatement. Pour connaître les étapes propres à chaque appareil, consultez [Comment vider le cache DNS](https://dnsfresh.com/flush-dns#devices){target="_blank"}.
 
 2. L'horaire du profil n'a pas encore démarré.
 

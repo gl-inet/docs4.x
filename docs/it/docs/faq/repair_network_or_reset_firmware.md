@@ -8,15 +8,19 @@ Assicurati che il router abbia completato l'avvio prima di eseguire un reset. **
 
 ## Riparazione della rete {#network-repair}
 
-Questa operazione riavvia l’interfaccia Internet (WAN) e ne ripristina le impostazioni predefinite. Per esempio, se la connessione WAN usa Ethernet, il protocollo torna a DHCP. Eventuali indirizzi IP statici, credenziali PPPoE, DNS personalizzati e valori MTU vengono cancellati. Le impostazioni Wi-Fi, VPN e le altre impostazioni di sistema vengono conservate.
+Questa operazione riavvia l’interfaccia Internet (WAN) e ne ripristina le impostazioni predefinite. Per esempio, se la connessione WAN usa Ethernet, il protocollo torna a DHCP. Eventuali indirizzi IP statici, credenziali PPPoE, DNS personalizzati e valori MTU vengono cancellati. Le impostazioni Wi-Fi, l’indirizzo IP della LAN e le impostazioni VPN vengono conservati.
 
 Tieni premuto il pulsante Reset per **4 secondi**, quindi rilascialo.
 
 **Nota**:
 
-1. La connessione Internet in corso si interrompe. L’interfaccia LAN e le relative impostazioni restano invariate. Tutti i tunnel VPN che usano la WAN si disconnettono, sia che il router funzioni come client sia che funzioni come server VPN. I client remoti potrebbero dover riconnettersi una volta ripristinata la WAN. Se l’interfaccia WAN riceve un nuovo indirizzo IP, aggiorna i client VPN remoti configurati con un IP fisso. I client che usano DDNS potrebbero impiegare alcuni minuti per riconnettersi.
-2. Le impostazioni Wi-Fi vengono conservate. Se il Wi-Fi era disattivato, viene riattivato.
-3. Puoi usare questa operazione anche per tornare rapidamente alla modalità Router dalle modalità AP, Extender, WDS o Bridge.
+1. **Informazioni sulla WAN**: La connessione Internet in corso si interrompe. Tutti i tunnel VPN che usano la WAN si disconnettono, sia che il router funzioni come client sia che funzioni come server VPN. I client remoti potrebbero dover riconnettersi una volta ripristinata la WAN. Se l’interfaccia WAN riceve un nuovo indirizzo IP, aggiorna i client VPN remoti configurati con un IP fisso. I client che usano DDNS potrebbero impiegare alcuni minuti per riconnettersi.
+
+2. **Informazioni su LAN e VLAN**: Le sottoreti VLAN personalizzate create nel pannello di amministrazione web vengono eliminate, inclusi i relativi bridge, le impostazioni DHCP, le associazioni DHCP statiche e le regole del firewall associate. Tutte le porte LAN fisiche tornano a Main LAN (VLAN 1, senza tag) e le relative assegnazioni VLAN personalizzate vengono cancellate. L’indirizzo IP di Main LAN viene conservato, ma DHCP viene riattivato con le impostazioni predefinite del pool di indirizzi e della durata del lease.
+
+3. Le impostazioni Wi-Fi vengono conservate. Se il Wi-Fi era disattivato, viene riattivato.
+
+4. Puoi usare questa operazione anche per tornare rapidamente alla modalità Router dalle modalità AP, Extender, WDS o Bridge.
 
 ## Ripristino delle impostazioni di fabbrica {#factory-reset}
 

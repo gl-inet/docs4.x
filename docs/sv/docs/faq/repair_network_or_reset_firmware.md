@@ -8,15 +8,19 @@ Kontrollera att routern har startat helt innan du återställer den. Tryck **INT
 
 ## Reparera nätverket {#network-repair}
 
-Åtgärden startar om internetgränssnittet (WAN) och återställer dess standardinställningar. Om WAN-anslutningen till exempel använder Ethernet återställs anslutningsprotokollet till DHCP. Eventuella statiska IP-adresser, PPPoE-inloggningsuppgifter, anpassade DNS-inställningar och MTU-värden rensas. Inställningarna för Wi-Fi, VPN och övriga systemfunktioner bevaras.
+Åtgärden startar om internetgränssnittet (WAN) och återställer dess standardinställningar. Om WAN-anslutningen till exempel använder Ethernet återställs anslutningsprotokollet till DHCP. Eventuella statiska IP-adresser, PPPoE-inloggningsuppgifter, anpassade DNS-inställningar och MTU-värden rensas. Wi-Fi-inställningarna, LAN-IP-adressen och VPN-inställningarna bevaras.
 
 Håll Reset-knappen intryckt i **4 sekunder** och släpp den sedan.
 
 **Obs!**
 
-1. Den aktuella internetanslutningen bryts. LAN-gränssnittet och dess inställningar påverkas inte. Alla VPN-tunnlar som använder WAN-anslutningen kopplas från, både när routern fungerar som VPN-klient och när den fungerar som VPN-server. Fjärrklienter kan behöva återansluta när WAN-anslutningen fungerar igen. Om WAN-gränssnittet får en ny IP-adress behöver du uppdatera fjärrklienter vars VPN har konfigurerats med en fast IP-adress. För klienter som använder DDNS kan det ta några minuter att återansluta.
-2. Wi-Fi-inställningarna bevaras. Om Wi-Fi var inaktiverat aktiveras det igen.
-3. Du kan också använda åtgärden för att snabbt återgå till routerläget från AP-, Extender-, WDS- eller Bridge-läget.
+1. **Om WAN**: Den aktuella internetanslutningen bryts. Alla VPN-tunnlar som använder WAN-anslutningen kopplas från, både när routern fungerar som VPN-klient och när den fungerar som VPN-server. Fjärrklienter kan behöva återansluta när WAN-anslutningen fungerar igen. Om WAN-gränssnittet får en ny IP-adress behöver du uppdatera fjärrklienter vars VPN har konfigurerats med en fast IP-adress. För klienter som använder DDNS kan det ta några minuter att återansluta.
+
+2. **Om LAN och VLAN**: De anpassade VLAN-subnät som skapats i webbadministrationspanelen tas bort, inklusive deras bryggor, DHCP-inställningar, statiska DHCP-bindningar och tillhörande brandväggsregler. Alla fysiska LAN-portar återgår till Main LAN (VLAN 1, otaggat) och deras anpassade VLAN-tilldelningar rensas. IP-adressen för Main LAN bevaras, men DHCP aktiveras igen med standardinställningarna för adresspoolen och lånetiden.
+
+3. Wi-Fi-inställningarna bevaras. Om Wi-Fi var inaktiverat aktiveras det igen.
+
+4. Du kan också använda åtgärden för att snabbt återgå till routerläget från AP-, Extender-, WDS- eller Bridge-läget.
 
 ## Återställ till fabriksinställningarna {#factory-reset}
 

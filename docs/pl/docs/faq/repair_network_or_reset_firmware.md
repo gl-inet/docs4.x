@@ -8,15 +8,19 @@ Przed wykonaniem resetu upewnij się, że router całkowicie się uruchomił. **
 
 ## Naprawa sieci {#network-repair}
 
-Ta operacja uruchamia ponownie interfejs internetowy (WAN) i przywraca jego ustawienia domyślne. Jeśli na przykład połączenie WAN korzysta z Ethernetu, protokół połączenia zostanie zmieniony z powrotem na DHCP. Skonfigurowany statyczny adres IP, dane logowania PPPoE, niestandardowe ustawienia DNS i wartości MTU zostaną usunięte. Ustawienia Wi-Fi, VPN i pozostałe ustawienia systemowe zostaną zachowane.
+Ta operacja uruchamia ponownie interfejs internetowy (WAN) i przywraca jego ustawienia domyślne. Jeśli na przykład połączenie WAN korzysta z Ethernetu, protokół połączenia zostanie zmieniony z powrotem na DHCP. Skonfigurowany statyczny adres IP, dane logowania PPPoE, niestandardowe ustawienia DNS i wartości MTU zostaną usunięte. Ustawienia Wi-Fi, adres IP sieci LAN i ustawienia VPN zostaną zachowane.
 
 Naciśnij i przytrzymaj przycisk Reset przez **4 sekundy**, a następnie go zwolnij.
 
 **Uwaga**:
 
-1. Bieżące połączenie z Internetem zostanie przerwane. Interfejs LAN i jego ustawienia pozostaną bez zmian. Wszystkie tunele VPN korzystające z połączenia WAN zostaną rozłączone bez względu na to, czy router działa jako klient, czy jako serwer VPN. Po przywróceniu połączenia WAN klienci zdalni mogą potrzebować ponownego połączenia. Jeśli interfejs WAN otrzyma nowy adres IP, zaktualizuj konfigurację klientów zdalnych VPN korzystających ze stałego adresu IP. Klienci korzystający z DDNS mogą potrzebować kilku minut na ponowne połączenie.
-2. Ustawienia Wi-Fi zostaną zachowane. Jeśli Wi-Fi było wyłączone, zostanie ponownie włączone.
-3. Tej operacji można też użyć, aby szybko wrócić do trybu routera z trybu AP, Extender, WDS lub Bridge.
+1. **Informacje o WAN**: Bieżące połączenie z Internetem zostanie przerwane. Wszystkie tunele VPN korzystające z połączenia WAN zostaną rozłączone bez względu na to, czy router działa jako klient, czy jako serwer VPN. Po przywróceniu połączenia WAN klienci zdalni mogą potrzebować ponownego połączenia. Jeśli interfejs WAN otrzyma nowy adres IP, zaktualizuj konfigurację klientów zdalnych VPN korzystających ze stałego adresu IP. Klienci korzystający z DDNS mogą potrzebować kilku minut na ponowne połączenie.
+
+2. **Informacje o LAN i VLAN**: Niestandardowe podsieci VLAN utworzone w webowym panelu administracyjnym zostaną usunięte wraz z ich mostami, ustawieniami DHCP, statycznymi przypisaniami DHCP i powiązanymi regułami zapory. Wszystkie fizyczne porty LAN powrócą do Main LAN (VLAN 1, bez tagowania), a ich niestandardowe przypisania VLAN zostaną wyczyszczone. Adres IP sieci Main LAN zostanie zachowany, ale DHCP zostanie ponownie włączone z domyślnymi ustawieniami puli adresów i czasu dzierżawy.
+
+3. Ustawienia Wi-Fi zostaną zachowane. Jeśli Wi-Fi było wyłączone, zostanie ponownie włączone.
+
+4. Tej operacji można też użyć, aby szybko wrócić do trybu routera z trybu AP, Extender, WDS lub Bridge.
 
 ## Przywracanie ustawień fabrycznych {#factory-reset}
 

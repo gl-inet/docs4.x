@@ -162,7 +162,7 @@ Controleer de volgende mogelijke oorzaken als instellingen niet werken.
 
 1. Probleem met DNS-cache.
 
-    Browsers en besturingssystemen bewaren een DNS-cache, waardoor wijzigingen vertraagd kunnen worden toegepast. Wis de cache om wijzigingen direct toe te passen.
+    Browsers en besturingssystemen bewaren een DNS-cache, waardoor wijzigingen vertraagd kunnen worden toegepast. Wis de cache om wijzigingen direct toe te passen. Raadpleeg [Je DNS-cache wissen](https://dnsfresh.com/flush-dns#devices){target="_blank"} voor de stappen per apparaat.
 
 2. Het profielschema is nog niet begonnen.
 

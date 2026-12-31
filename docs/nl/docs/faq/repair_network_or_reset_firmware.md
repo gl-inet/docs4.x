@@ -8,15 +8,19 @@ Controleer vóór een reset of de router volledig is opgestart. Druk **NIET** di
 
 ## Netwerkherstel {#network-repair}
 
-Met deze handeling start je de internetinterface (WAN) opnieuw en herstel je de standaardinstellingen. Bij een Ethernet-WAN-verbinding wordt bijvoorbeeld DHCP weer het verbindingsprotocol. Een ingesteld statisch IP-adres, PPPoE-inloggegevens, aangepaste DNS-instellingen en MTU-waarden worden gewist. Instellingen voor wifi, VPN en andere systeemfuncties blijven behouden.
+Met deze handeling start je de internetinterface (WAN) opnieuw en herstel je de standaardinstellingen. Bij een Ethernet-WAN-verbinding wordt bijvoorbeeld DHCP weer het verbindingsprotocol. Een ingesteld statisch IP-adres, PPPoE-inloggegevens, aangepaste DNS-instellingen en MTU-waarden worden gewist. De wifi-instellingen, het LAN-IP-adres en de VPN-instellingen blijven behouden.
 
 Houd de Reset-knop **4 seconden** ingedrukt en laat hem dan los.
 
 **Opmerking**:
 
-1. De huidige internetverbinding wordt verbroken. De LAN-interface en de bijbehorende instellingen blijven behouden. Alle VPN-tunnels die de WAN-verbinding gebruiken, worden verbroken, ongeacht of de router als VPN-client of VPN-server werkt. Externe clients moeten mogelijk opnieuw verbinding maken zodra de WAN-verbinding is hersteld. Krijgt de WAN-interface een nieuw IP-adres, werk dan de instellingen bij op externe VPN-clients die een vast IP-adres gebruiken. Clients die DDNS gebruiken, kunnen enkele minuten nodig hebben om opnieuw verbinding te maken.
-2. De wifi-instellingen blijven behouden. Was wifi uitgeschakeld, dan wordt het weer ingeschakeld.
-3. Je kunt zo ook snel terugkeren naar de routermodus vanuit de AP-, extender-, WDS- of bridgemodus.
+1. **Over WAN**: De huidige internetverbinding wordt verbroken. Alle VPN-tunnels die de WAN-verbinding gebruiken, worden verbroken, ongeacht of de router als VPN-client of VPN-server werkt. Externe clients moeten mogelijk opnieuw verbinding maken zodra de WAN-verbinding is hersteld. Krijgt de WAN-interface een nieuw IP-adres, werk dan de instellingen bij op externe VPN-clients die een vast IP-adres gebruiken. Clients die DDNS gebruiken, kunnen enkele minuten nodig hebben om opnieuw verbinding te maken.
+
+2. **Over LAN en VLAN**: De aangepaste VLAN-subnetten die in het webbeheerpaneel zijn aangemaakt, worden verwijderd, inclusief hun bridges, DHCP-instellingen, statische DHCP-toewijzingen en bijbehorende firewallregels. Alle fysieke LAN-poorten keren terug naar Main LAN (VLAN 1, ongetagd) en hun aangepaste VLAN-toewijzingen worden gewist. Het IP-adres van Main LAN blijft behouden, maar DHCP wordt opnieuw ingeschakeld met de standaardinstellingen voor de adrespool en de leasetijd.
+
+3. De wifi-instellingen blijven behouden. Was wifi uitgeschakeld, dan wordt het weer ingeschakeld.
+
+4. Je kunt zo ook snel terugkeren naar de routermodus vanuit de AP-, extender-, WDS- of bridgemodus.
 
 ## Fabrieksinstellingen herstellen {#factory-reset}
 

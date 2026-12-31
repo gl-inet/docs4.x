@@ -161,7 +161,7 @@ Se le impostazioni configurate non hanno effetto, verifica le seguenti possibili
 
 1. Problema di cache DNS.
 
-    Browser e sistemi operativi mantengono una cache DNS, quindi le modifiche di configurazione potrebbero richiedere del tempo per avere effetto. Svuota la cache DNS per applicare subito le modifiche.
+    Browser e sistemi operativi mantengono una cache DNS, quindi le modifiche di configurazione potrebbero richiedere del tempo per avere effetto. Svuota la cache DNS per applicare subito le modifiche. Per i passaggi da seguire su ciascun dispositivo, consulta [Come svuotare la cache DNS](https://dnsfresh.com/flush-dns#devices){target="_blank"}.
 
 2. La pianificazione del profilo non è ancora iniziata.
 

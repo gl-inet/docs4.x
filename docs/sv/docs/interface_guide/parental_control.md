@@ -162,7 +162,7 @@ Om inställningarna inte får effekt kontrollerar du följande orsaker.
 
 1. DNS cache issue.
 
-    DNS-cache i webbläsare och operativsystem kan fördröja ändringar. Rensa cachen.
+    DNS-cache i webbläsare och operativsystem kan fördröja ändringar. Rensa cachen. Anvisningar för varje enhet finns i [Så rensar du DNS-cachen](https://dnsfresh.com/flush-dns#devices){target="_blank"}.
 
 2. Profilschemat har inte börjat.
 

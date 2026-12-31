@@ -20,7 +20,6 @@ Learn how to use our devices and how to solve some common problems.
 ## Problem Notification {#problem-notification}
 
 * [Problem Notification for GL-MT2500/GL-X3000/GL-XE3000](problem_notification_for_mt2500_x3000_xe3000.md)
-* [Probleemmelding en oplossingen wanneer GL-X3000/GL-X2000 niet met EE-simkaarten werkt](problem_notification_and_solutions_for_x3000_x2000_failure_to_work_with_ee_sim_cards.md)
 
 ## Probleemoplossing {#troubleshooting}
 

@@ -8,17 +8,19 @@ Ensure the router has fully booted up before performing a reset. **Do NOT** pres
 
 ## Network repair {#network-repair}
 
-This operation restarts the Internet (WAN) interface and returns it to default settings, e.g., if your WAN connection is Ethernet, the connection protocol will be reset to DHCP, and any static IP, PPPoE credentials, custom DNS, and MTU values are cleared (if any). Wi-Fi settings, VPN settings, and other system settings are preserved.
+This operation restarts the Internet (WAN) interface and returns it to default settings, e.g., if your WAN connection is Ethernet, the connection protocol will be reset to DHCP, and any static IP, PPPoE credentials, custom DNS, and MTU values are cleared (if any). Wi-Fi settings, LAN IP address and VPN settings are preserved.
 
 Press and hold the Reset button for **4 seconds**, then release.
 
 **Note**: 
 
-1. The current Internet connection will drop, and the LAN interface and its settings are left unchanged. Any VPN tunnel that uses the WAN connection will disconnect, whether the router is acting as a VPN client or a VPN server, and remote clients may need to reconnect once the WAN is restored. If the WAN interface obtains a new IP address, remote VPN clients configured with a fixed IP will need to be updated; clients using DDNS may take a few minutes to reconnect.
+1. **About WAN**: The current Internet connection will drop. Any VPN tunnel that uses the WAN connection will disconnect, whether the router is acting as a VPN client or a VPN server, and remote clients may need to reconnect once the WAN is restored. If the WAN interface obtains a new IP address, remote VPN clients configured with a fixed IP will need to be updated; clients using DDNS may take a few minutes to reconnect.
 
-2. Wi-Fi settings are kept, but if Wi-Fi was disabled it will be re-enabled.  
+2. **About LAN and VLAN**: The custom VLAN subnets created in the web Admin Panel will be deleted, including their bridges, DHCP settings, static DHCP bindings, and associated firewall rules. All physical LAN ports return to Main LAN (VLAN 1, untagged), and their custom VLAN assignments are cleared. The Main LAN IP address is preserved, but DHCP is re-enabled with the default address pool settings and lease time.
 
-3. This can also be used to quickly switch the device from AP/Extender/WDS/Bridge mode back to Router mode.
+3. Wi-Fi settings are kept, but if Wi-Fi was disabled it will be re-enabled.  
+
+4. This can also be used to quickly switch the device from AP/Extender/WDS/Bridge mode back to Router mode.
 
 ## Factory reset {#factory-reset}
 

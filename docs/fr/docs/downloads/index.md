@@ -24,6 +24,7 @@ Aucune déclaration, donnée ou recommandation contenue dans ces documents ne co
 - [GL-X2000 (Spitz Plus)](https://static.gl-inet.com/docs/router/fr/4/user_manual/gl-x2000_user_manual_fr.pdf){target="_blank"}
 - [GL-B3000 (Marble)](https://static.gl-inet.com/docs/router/fr/4/user_manual/gl-b3000_user_manual_fr.pdf){target="_blank"}
 - [GL-MT6000 (Flint 2)](https://static.gl-inet.com/docs/router/fr/4/user_manual/gl-mt6000_user_manual_fr.pdf){target="_blank"}
+- [GL-XE3000 (Puli AX)](https://static.gl-inet.com/docs/router/fr/4/user_manual/gl-xe3000_user_manual_fr.pdf){target="_blank"}
 - [GL-X3000 (Spitz AX)](https://static.gl-inet.com/docs/router/fr/4/user_manual/gl-x3000_user_manual_fr.pdf){target="_blank"}
 - [GL-MT3000 (Beryl AX)](https://static.gl-inet.com/docs/router/fr/4/user_manual/gl-mt3000_user_manual_fr.pdf){target="_blank"}
 - [GL-AXT1800 (Slate AX)](https://static.gl-inet.com/docs/router/fr/4/user_manual/gl-axt1800_user_manual_fr.pdf){target="_blank"}

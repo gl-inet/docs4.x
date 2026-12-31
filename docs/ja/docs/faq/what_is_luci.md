@@ -1,22 +1,32 @@
 # LuCIとは？ {#what-is-luci}
 
-LuCIはOpenWrtのWebユーザーインターフェースで、高度な設定を行うことができます。
+LuCIはOpenWrt向けのWebユーザーインターフェースで、高度な設定を構成できます。
 
 LuCIはOpenWrtがメンテナンスしているオープンで独立したプロジェクトです。GL.iNetはLuCIのメンテナンスについて責任を負いません。
 
-LuCIにアクセスするには、Web管理パネルの左側で SYSTEM -> Advanced Settings に移動します。
+LuCIインターフェースにログインするには、以下の手順に従ってください。
 
-![advanced settings](https://static.gl-inet.com/docs/router/en/4/faq/what_is_luci/go_to_luci.png){class="glboxshadow"}
+1. Web管理パネルの左サイドバーで **SYSTEM** -> **Advanced Settings** に移動します。
 
-**Go To LuCI** ボタンをクリックすると、LuCIのログインページに移動します。
+    LuCIがインストールされていない場合は、**Install Now** をクリックして、インストールが完了するまで待ちます。
 
-![luci login](https://static.gl-inet.com/docs/router/en/4/faq/what_is_luci/luci_login.jpg){class="glboxshadow"}
+    ![install luci](https://static.gl-inet.com/docs/router/en/4/faq/what_is_luci/install_luci.png){class="glboxshadow" width=700}
 
-ログインパスワードを入力します。パスワードはWeb管理パネルと同じです。
+2. **Go To LuCI** ボタンをクリックすると、LuCIのログインページに移動します。
 
-LuCIページにログインします。以下はGL-AX1800 (Flint)のLuCIページの例です。
+    ![advanced settings](https://static.gl-inet.com/docs/router/en/4/faq/what_is_luci/go_to_luci.png){class="glboxshadow" width=700}
 
-![luci logged in](https://static.gl-inet.com/docs/router/en/4/faq/what_is_luci/luci_logged_in.jpg){class="glboxshadow"}
+3. ログインパスワードを入力します。Web管理パネルのパスワードと同じです。
+
+    ![luci login](https://static.gl-inet.com/docs/router/en/4/faq/what_is_luci/luci_login.jpg){class="glboxshadow"}
+
+    LuCIページにログインします。以下はGL-AX1800 (Flint)のLuCIページの例です。
+
+    ![luci logged in](https://static.gl-inet.com/docs/router/en/4/faq/what_is_luci/luci_logged_in.jpg){class="glboxshadow"}
+
+LuCIが不要になった場合は、**Uninstall LuCI** をクリックして削除できます。このオプションはファームウェア v4.8以降で利用できますが、モデルによって利用できない場合があります。
+
+![uninstall luci](https://static.gl-inet.com/docs/router/en/4/faq/what_is_luci/uninstall_luci.png){class="glboxshadow" width=700}
 
 ---
 

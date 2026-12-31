@@ -2,7 +2,7 @@
 
 Gehen Sie auf der linken Seite des Web-Admin-Panels zu **SYSTEM** -> **Upgrade**, um die Firmware Ihres Routers zu aktualisieren.
 
-Bei einigen Mobilfunkmodellen können Sie bei Bedarf auch die Modulversion aktualisieren.
+Bei einigen Mobilfunkmodellen können Sie bei Bedarf auch die Modulversion aktualisieren. Weitere Informationen finden Sie unter [Modem-Upgrade](#modem-upgrade).
 
 !!! Warning
 
@@ -22,7 +22,7 @@ Die aktuelle Firmware-Version finden Sie unter **Firmware Online Upgrade**.
 
     Wenn diese Option aktiviert ist, können Sie neue Funktionen vor der endgültigen Veröffentlichung ausprobieren und uns Feedback geben. Beachten Sie, dass diese Upgrades möglicherweise nicht stabil sind.
 
-**Hinweis**: Wenn Sie ein Online-Upgrade durchführen möchten und **Download Failed** angezeigt wird, gehen Sie bitte zu System -> Time Zone und beheben Sie den Fehler bei der Zeitzone (mit dem Browser synchronisieren).
+**Hinweis**: Wenn Sie ein Online-Upgrade durchführen möchten und **Download Failed** angezeigt wird, gehen Sie bitte zu **SYSTEM** -> **Time Zone** und beheben Sie den Fehler bei der Zeitzone (mit dem Browser synchronisieren).
 
 ![online download failed](https://static.gl-inet.com/docs/router/de/4/interface_guide/upgrade/online_download_failed.jpg){class="glboxshadow" width="360"}
 
@@ -66,11 +66,13 @@ Laden Sie bei Bedarf manuell eine Modem-Firmware-Datei von Ihrem Computer hoch, 
 
 ## DPI-Online-Upgrade {#dpi-online-upgrade}
 
-DPI Online Upgrade sucht nach Aktualisierungen für die DPI-Engine und ihre Signaturdatenbank und installiert sie. Dadurch bleibt die Datenverkehrserkennung für Data Statistics, Content Filter und andere DPI-bezogene Funktionen präzise.
-
 **Hinweis**: Diese Funktion wurde mit Firmware v4.11 eingeführt.
 
-![dpi online upgrade](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_online_upgrade.png){class="glboxshadow" width=700}
+DPI Online Upgrade sucht nach einer neuen Version der DPI-Engine und ihrer Signaturdatenbank und aktualisiert beide, um eine präzise Datenverkehrserkennung für Data Statistics, Content Filter und andere DPI-bezogene Funktionen sicherzustellen.
+
+Wenn eine neue Version der DPI-Datenbank verfügbar ist, wird sie auf dieser Seite angezeigt. Klicken Sie auf **Upgrade**, um auf die neueste Version zu aktualisieren.
+
+![DPI-Upgrade verfügbar](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_upgrade111.png){class="glboxshadow"}
 
 ---
 

@@ -2,7 +2,7 @@
 
 Ga links in het webbeheerpaneel naar **SYSTEM** -> **Upgrade** om de firmware bij te werken.
 
-Bij sommige mobiele modellen kun je zo nodig ook de moduleversie bijwerken.
+Bij sommige mobiele modellen kun je zo nodig ook de moduleversie bijwerken. Zie [Modem upgraden](#modem-upgrade).
 
 !!! Warning
 
@@ -22,7 +22,7 @@ De huidige firmwareversie staat onder **Firmware Online Upgrade**.
 
     Wanneer dit is ingeschakeld, kun je vóór de definitieve versie nieuwe functies proberen en feedback geven. Deze upgrades zijn mogelijk niet stabiel.
 
-**Opmerking**: als bij een online upgrade **Download Failed** verschijnt, ga je naar System -> Time Zone en synchroniseer je de tijdzone met de browser.
+**Opmerking**: als bij een online upgrade **Download Failed** verschijnt, ga je naar **SYSTEM** -> **Time Zone** en synchroniseer je de tijdzone met de browser.
 
 ![online download failed](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/online_download_failed.jpg){class="glboxshadow" width="360"}
 
@@ -66,11 +66,13 @@ Upload zo nodig handmatig een modemfirmwarebestand vanaf je computer om de mobie
 
 ## DPI online upgraden {#dpi-online-upgrade}
 
-DPI Online Upgrade controleert en actualiseert de DPI-engine en kenmerkendatabase voor nauwkeurige verkeersidentificatie door Data Statistics, Content Filter en andere DPI-functies.
-
 **Opmerking**: deze functie is geïntroduceerd in firmware v4.11.
 
-![dpi online upgrade](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_online_upgrade.png){class="glboxshadow" width=700}
+DPI Online Upgrade controleert en actualiseert de DPI-engine en kenmerkendatabase voor nauwkeurige verkeersidentificatie door Data Statistics, Content Filter en andere DPI-functies.
+
+Wanneer een nieuwe versie van de DPI-database beschikbaar is, wordt die op deze pagina weergegeven. Klik op **Upgrade** om de nieuwste versie te installeren.
+
+![dpi upgrade available](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_upgrade111.png){class="glboxshadow"}
 
 ---
 

@@ -2,7 +2,7 @@
 
 En el lado izquierdo del panel de administración web, vaya a **SYSTEM** -> **Upgrade** para actualizar el firmware del router.
 
-En algunos modelos celulares, también puede actualizar la versión del módulo si es necesario.
+En algunos modelos celulares, también puede actualizar la versión del módulo. Consulte [Actualización del módem](#modem-upgrade).
 
 !!! Warning
 
@@ -22,7 +22,7 @@ Puede consultar la versión actual del firmware en **Firmware Online Upgrade**.
 
     Si activa esta opción, podrá probar nuevas funciones antes de la versión final y enviarnos sus comentarios. Tenga en cuenta que estas actualizaciones pueden ser inestables.
 
-**Nota**: Si al intentar realizar una actualización en línea aparece **Download Failed**, vaya a **System** -> **Time Zone** y corrija el error de zona horaria sincronizando con el navegador.
+**Nota**: Si al intentar realizar una actualización en línea aparece **Download Failed**, vaya a **SYSTEM** -> **Time Zone** y corrija el error de zona horaria sincronizando con el navegador.
 
 ![online download failed](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/online_download_failed.jpg){class="glboxshadow" width="360"}
 
@@ -36,7 +36,7 @@ Primero descargue el archivo de firmware desde nuestro [centro de descargas](htt
 
 ![local upgrade](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/local_upgrade.png){class="glboxshadow"}
 
-Después de subirlo, se verificará el firmware.
+Seleccione el archivo o arrástrelo y suéltelo en el área de carga. El sistema verificará el firmware.
 
 ![local upgrade uploaded](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/local_upgrade_uploaded.png){class="glboxshadow"}
 
@@ -66,11 +66,13 @@ Suba manualmente un archivo de firmware del módem desde su ordenador para actua
 
 ## Actualización en línea de DPI {#dpi-online-upgrade}
 
-DPI Online Upgrade busca e instala actualizaciones del motor DPI y de su base de datos de firmas, lo que garantiza una identificación precisa del tráfico para Data Statistics, Content Filter y otras funciones relacionadas con DPI.
-
 **Nota**: Esta función se incorporó en el firmware v4.11.
 
-![dpi online upgrade](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_online_upgrade.png){class="glboxshadow" width=700}
+La actualización en línea de DPI comprueba y actualiza el motor DPI y su base de datos de firmas para garantizar una identificación precisa del tráfico en Data Statistics, Content Filter y otras funciones relacionadas con DPI.
+
+Cuando hay una nueva versión de la base de datos de DPI, se muestra en esta página. Haga clic en **Upgrade** para actualizar a la versión más reciente.
+
+![actualización de DPI disponible](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_upgrade111.png){class="glboxshadow"}
 
 ---
 

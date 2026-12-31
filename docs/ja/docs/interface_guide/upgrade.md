@@ -2,7 +2,7 @@
 
 Web管理パネルの左側で、**SYSTEM** -> **Upgrade** に移動すると、ルーターのファームウェアを更新できます。
 
-一部のセルラーモデルでは、必要に応じてモジュールバージョンもアップグレードできます。
+一部のセルラーモデルでは、モジュールバージョンもアップグレードできます。詳しくは[モデムアップグレード](#modem-upgrade)をご覧ください。
 
 !!! Warning "警告"
 
@@ -67,11 +67,13 @@ GL.iNet のセルラールーターでは、Web管理パネルからセルラー
 
 ## DPIオンラインアップグレード {#dpi-online-upgrade}
 
+**注**：この機能はファームウェア v4.11 で導入されました。
+
 DPIオンラインアップグレードは、DPIエンジンとシグネチャデータベースを確認して更新し、データ統計、コンテンツフィルター、その他のDPI関連機能でトラフィックを正確に識別できるようにします。
 
-**注**：この機能はファームウェアv4.11で導入されました。
+新しいDPIデータベースのバージョンが利用可能になると、このページに表示されます。**Upgrade** をクリックして最新バージョンに更新します。
 
-![dpi online upgrade](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_online_upgrade.png){class="glboxshadow" width=700}
+![dpi upgrade available](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_upgrade111.png){class="glboxshadow"}
 
 ---
 

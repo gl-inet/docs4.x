@@ -2,7 +2,7 @@
 
 Dans la partie gauche du panneau d'administration web, accédez à **SYSTEM** -> **Upgrade** pour mettre à jour le firmware de votre routeur.
 
-Pour certains modèles cellulaires, vous pouvez également mettre à niveau la version du module si nécessaire.
+Pour certains modèles cellulaires, vous pouvez également mettre à niveau la version du module. Consultez [Mise à niveau du modem](#modem-upgrade).
 
 !!! Warning
 
@@ -22,7 +22,7 @@ Vous trouverez la version actuelle du firmware dans **Firmware Online Upgrade**.
 
     Si cette option est activée, vous pouvez essayer de nouvelles fonctionnalités avant la sortie de la version finale et nous faire part de vos retours. Notez que ces mises à niveau peuvent être instables.
 
-**Remarque** : si une mise à niveau en ligne affiche **Download Failed**, accédez à `System -> Time Zone` et corrigez l'erreur de fuseau horaire (synchronisation avec le navigateur).
+**Remarque** : si une mise à niveau en ligne affiche **Download Failed**, accédez à **SYSTEM** -> **Time Zone** et corrigez l'erreur de fuseau horaire (synchronisation avec le navigateur).
 
 ![online download failed](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/online_download_failed.jpg){class="glboxshadow" width="360"}
 
@@ -66,11 +66,13 @@ Téléversez manuellement depuis votre ordinateur un fichier de firmware modem a
 
 ## Mise à niveau en ligne de DPI {#dpi-online-upgrade}
 
-DPI Online Upgrade recherche et installe les mises à jour du moteur DPI et de sa base de signatures, afin de garantir une identification précise du trafic pour Data Statistics, Content Filter et les autres fonctionnalités liées au DPI.
-
 **Remarque** : cette fonctionnalité a été introduite dans le firmware v4.11.
 
-![dpi online upgrade](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_online_upgrade.png){class="glboxshadow" width=700}
+DPI Online Upgrade recherche et installe les mises à jour du moteur DPI et de sa base de signatures, afin de garantir une identification précise du trafic pour Data Statistics, Content Filter et les autres fonctionnalités liées au DPI.
+
+Lorsqu'une nouvelle version de la base de données DPI est disponible, elle s'affiche sur cette page. Cliquez sur **Upgrade** pour installer la dernière version.
+
+![dpi upgrade available](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_upgrade111.png){class="glboxshadow"}
 
 ---
 

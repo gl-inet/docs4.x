@@ -1,22 +1,32 @@
 # Vad är LuCI? {#what-is-luci}
 
-LuCI är OpenWrts webbaserade användargränssnitt där du kan göra vissa avancerade inställningar.
+LuCI är OpenWrts webbaserade användargränssnitt som låter dig konfigurera avancerade inställningar.
 
 Det är ett öppet och oberoende projekt som underhålls av OpenWrt. GL.iNet ansvarar inte för underhållet av LuCI.
 
-För att öppna LuCI går du till SYSTEM på vänster sida i webbadministrationspanelen -> Advanced Settings.
+Följ stegen nedan för att logga in på LuCI-gränssnittet.
 
-![advanced settings](https://static.gl-inet.com/docs/router/en/4/faq/what_is_luci/go_to_luci.png){class="glboxshadow"}
+1. Gå till **SYSTEM** -> **Advanced Settings** i den vänstra sidomenyn i webbadministrationspanelen.
 
-Klicka på knappen **Go To LuCI**. Du omdirigeras till LuCI:s inloggningssida.
+    Om LuCI inte är installerat klickar du på **Install Now** och väntar tills installationen är klar.
 
-![luci login](https://static.gl-inet.com/docs/router/en/4/faq/what_is_luci/luci_login.jpg){class="glboxshadow"}
+    ![install luci](https://static.gl-inet.com/docs/router/en/4/faq/what_is_luci/install_luci.png){class="glboxshadow" width=700}
 
-Ange inloggningslösenordet, som är samma lösenord som för webbadministrationspanelen.
+2. Klicka på knappen **Go To LuCI** så omdirigeras du till LuCI:s inloggningssida.
 
-Du loggas in på LuCI-sidan. Bilden nedan visar ett exempel på LuCI-sidan för GL-AX1800 (Flint).
+    ![advanced settings](https://static.gl-inet.com/docs/router/en/4/faq/what_is_luci/go_to_luci.png){class="glboxshadow" width=700}
 
-![luci logged in](https://static.gl-inet.com/docs/router/en/4/faq/what_is_luci/luci_logged_in.jpg){class="glboxshadow"}
+3. Ange inloggningslösenordet, som är samma lösenord som för webbadministrationspanelen.
+
+    ![luci login](https://static.gl-inet.com/docs/router/en/4/faq/what_is_luci/luci_login.jpg){class="glboxshadow"}
+
+    Du loggas in på LuCI-sidan. Bilden nedan visar ett exempel på LuCI-sidan för GL-AX1800 (Flint).
+
+    ![luci logged in](https://static.gl-inet.com/docs/router/en/4/faq/what_is_luci/luci_logged_in.jpg){class="glboxshadow"}
+
+Om du inte längre behöver LuCI kan du klicka på **Uninstall LuCI** för att ta bort det. Alternativet är tillgängligt i firmware v4.8 och senare, men tillgängligheten kan variera beroende på modell.
+
+![uninstall luci](https://static.gl-inet.com/docs/router/en/4/faq/what_is_luci/uninstall_luci.png){class="glboxshadow" width=700}
 
 ---
 

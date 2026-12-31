@@ -2,7 +2,7 @@
 
 웹 관리 패널 왼쪽에서 **SYSTEM** -> **Upgrade**로 이동하여 라우터 펌웨어를 업데이트하세요.
 
-일부 셀룰러 모델에서는 필요한 경우 모듈 버전도 업그레이드할 수 있습니다.
+일부 셀룰러 모델에서는 필요한 경우 모듈 버전도 업그레이드할 수 있습니다. [모뎀 업그레이드](#modem-upgrade)를 참조하세요.
 
 !!! Warning
 
@@ -22,7 +22,7 @@
 
     이 옵션을 활성화하면 정식 버전이 출시되기 전에 새로운 기능을 사용해 보고 피드백을 제공할 수 있습니다. 이러한 업그레이드 버전은 불안정할 수 있습니다.
 
-**참고**: 온라인 업그레이드 시 **Download Failed**가 표시되면 System -> Time Zone으로 이동하여 시간대 오류를 수정하세요(브라우저와 동기화).
+**참고**: 온라인 업그레이드 시 **Download Failed**가 표시되면 **SYSTEM** -> **Time Zone**으로 이동하여 시간대 오류를 수정하세요(브라우저와 동기화).
 
 ![온라인 업그레이드 다운로드 실패](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/online_download_failed.jpg){class="glboxshadow" width="360"}
 
@@ -66,11 +66,13 @@ GL.iNet 셀룰러 라우터에서는 웹 관리 패널을 통해 셀룰러 모�
 
 ## DPI 온라인 업그레이드 {#dpi-online-upgrade}
 
-DPI 온라인 업그레이드는 DPI 엔진과 시그니처 데이터베이스의 업데이트를 확인하고 적용하여 Data Statistics, Content Filter 및 기타 DPI 관련 기능에서 트래픽을 정확하게 식별할 수 있도록 합니다.
-
 **참고**: 이 기능은 펌웨어 v4.11에서 도입되었습니다.
 
-![DPI 온라인 업그레이드](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_online_upgrade.png){class="glboxshadow" width=700}
+DPI 온라인 업그레이드는 DPI 엔진과 시그니처 데이터베이스의 업데이트를 확인하고 적용하여 Data Statistics, Content Filter 및 기타 DPI 관련 기능에서 트래픽을 정확하게 식별할 수 있도록 합니다.
+
+새 DPI 데이터베이스 버전을 사용할 수 있게 되면 이 페이지에 표시됩니다. **Upgrade**를 클릭하여 최신 버전으로 업데이트하세요.
+
+![dpi upgrade available](https://static.gl-inet.com/docs/router/en/4/interface_guide/upgrade/dpi_upgrade111.png){class="glboxshadow"}
 
 ---
 

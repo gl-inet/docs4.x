@@ -8,7 +8,7 @@ Ensure the router has fully booted up before performing a reset. **Do NOT** pres
 
 ## Network repair {#network-repair}
 
-This operation restarts the Internet (WAN) interface and returns it to default settings, e.g., if your WAN connection is Ethernet, the connection protocol will be reset to DHCP, and any static IP, PPPoE credentials, custom DNS, and MTU values are cleared (if any). Wi-Fi settings, VPN settings, and other system settings are preserved.
+This operation restarts the Internet (WAN) interface and returns it to default settings, e.g., if your WAN connection is Ethernet, the connection protocol will be reset to DHCP, and any static IP, PPPoE credentials, custom DNS, and MTU values are cleared (if any). Wi-Fi settings, LAN IP address and VPN settings are preserved.
 
 Press and hold the Reset button for **4 seconds**, then release.
 

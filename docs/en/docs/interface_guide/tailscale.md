@@ -104,6 +104,94 @@ The following is an example of the GL-MT3000.
 
         ![web admin panel](https://static.gl-inet.com/docs/router/en/4/interface_guide/tailscale/web_admin_panel.png){class="glboxshadow"}
 
+## Enable Tailscale via SSH {#enable-tailscale-via-ssh}
+
+Use this procedure when the router's web Admin Panel is inaccessible but you already have SSH access to the router—for example, through a Raspberry Pi on the home network when you are away, or through another secure remote access method. This procedure does not require GoodCloud or create an SSH access path. Do not expose SSH directly to the WAN or open additional firewall ports.
+
+This procedure was tested on a GL-MT6000 (Flint 2) running stock GL.iNet firmware. Behavior may vary on other firmware versions.
+
+**Prerequisites:**
+
+- A supported GL.iNet router with Tailscale installed.
+- An active internet connection.
+- Existing SSH access to the router with root privileges. See [SSH Log in to the Router](../tutorials/ssh_log_in_to_the_router.md) for SSH instructions.
+- A Tailscale account.
+
+1. Connect to the router via SSH.
+
+2. Check the current Tailscale configuration:
+
+    ```sh
+    uci show tailscale
+    ```
+
+    The configuration may contain a `tailscale.settings` section without an `enabled` option. The GL.iNet Tailscale init script treats a missing `enabled` option as disabled. If the `tailscale.settings` section is missing, verify the firmware and Tailscale support for your router before proceeding.
+
+3. Enable Tailscale and register the service for startup:
+
+    ```sh
+    uci set tailscale.settings.enabled='1'
+    uci commit tailscale
+    /etc/init.d/tailscale enable
+    /etc/init.d/tailscale restart
+    sleep 3
+    tailscale up
+    ```
+
+    The UCI commands save GL.iNet's Tailscale setting. `/etc/init.d/tailscale enable` registers the OpenWrt service to start at boot; this autostart registration is separate from the UCI setting.
+
+4. If authentication is required, open the URL shown in the terminal in a web browser and sign in to your Tailscale account.
+
+5. Verify the connection:
+
+    ```sh
+    tailscale status
+    tailscale ip -4
+    ```
+
+    Confirm that the router appears as a connected device in `tailscale status` and that `tailscale ip -4` returns its Tailscale IPv4 address. To check whether service autostart is registered, run:
+
+    ```sh
+    /etc/init.d/tailscale enabled && echo "Enabled" || echo "Disabled"
+    ```
+
+!!! note
+    If `tailscale up` returns `failed to connect to local tailscaled; it doesn't appear to be running`, the local daemon may not have started. On the tested firmware, `/etc/init.d/tailscale` reads the `enabled` option with a default of `0` and starts the daemon only when it is `1`:
+
+    ```sh
+    config_get enabled "settings" enabled 0
+    if [ "$enabled" -eq "1" ];then
+    ```
+
+    When Tailscale is disabled or the option is absent, `/etc/init.d/tailscale start` may return without launching `tailscaled`.
+
+### Advertise the Router as an Exit Node {#advertise-the-router-as-an-exit-node}
+
+To advertise the router as an exit node from the command line, run:
+
+```sh
+tailscale set --advertise-exit-node
+```
+
+Approve the exit node in the Tailscale Admin Console unless automatic approval is configured. See [Run Exit Node](#run-exit-node) for the existing setup instructions.
+
+The warning `Some peers are advertising routes but --accept-routes is false` does not prevent the router from advertising itself as an exit node. Accepting subnet routes advertised by other devices is a separate setting; do not enable `--accept-routes` just to suppress this warning.
+
+### Disable Tailscale {#disable-tailscale}
+
+To disable Tailscale and stop the current service, run:
+
+```sh
+uci set tailscale.settings.enabled='0'
+uci commit tailscale
+/etc/init.d/tailscale stop
+```
+
+These commands set the GL.iNet Tailscale option to `0` and stop the current daemon. They leave OpenWrt's autostart registration unchanged.
+
+!!! warning
+    Disabling Tailscale disconnects users who are currently accessing the router through Tailscale.
+
 ## Advertise WAN Subnets {#advertise-wan-subnets}
 
 **Note**: In firmware v4.8 and earlier, this feature is named **Allow Remote Access WAN**.
